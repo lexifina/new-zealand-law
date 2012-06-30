@@ -1,239 +1,249 @@
 # Schedule 1: Enactments repealed
 
-*Made under Section 185(1)*
+*Made under s 185(1)*
 
-1910, No 18—The Maori Townships Act 1910:
-Section 22.
-(1931 Reprint, Vol VI, p 363.)
+### Companies (Bond-holders Incorporation) Act 1934–35 (1934–35 No 39)
 
-1910, No 79—The Fruit Farms Settlement Act 1910.
-(1931 Reprint, Vol IV, p 855.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1915, No 45—The Discharged Soldiers Settlement Act 1915.
-(1931 Reprint, Vol IV, p 963.)
+### Deteriorated Lands Act 1925 (1925 No 42) (Reprint of Statutes, Vol IV, p 810)
 
-1916, No 4—The Discharged Soldiers Settlement Amendment Act 1916.
-(1931 Reprint, Vol IV, p 970.)
+### Discharged Soldiers Settlement Act 1915 (1915 No 45) (Reprint of Statutes, Vol IV, p 963)
 
-1917, No 17—The Discharged Soldiers Settlement Amendment Act 1917.
-(1931 Reprint, Vol IV, p 973.)
+### Discharged Soldiers Settlement Amendment Act 1916 (1916 No 4) (Reprint of Statutes, Vol IV, p 970)
 
-1918, No 14—The Repatriation Act 1918:
-Sections 17 and 18.
-(1931 Reprint, Vol VIII, p 1082.)
+### Discharged Soldiers Settlement Amendment Act 1917 (1917 No 17) (Reprint of Statutes, Vol IV, p 973)
 
-1919, No 49—The Discharged Soldiers Settlement Amendment Act 1919.
-(1931 Reprint, Vol IV, p 976.)
+### Discharged Soldiers Settlement Amendment Act 1919 (1919 No 49) (Reprint of Statutes, Vol IV, p 976)
 
-1920, No 43—The Land Laws Amendment Act 1920.
+### Discharged Soldiers Settlement Amendment Act 1921–22 (1921–22 No 53) (Reprint of Statutes, Vol IV, p 978)
 
-1921-22, No 53—The Discharged Soldiers Settlement Amendment Act 1921-22.
-(1931 Reprint, Vol IV, p 978.)
+### Discharged Soldiers Settlement Amendment Act 1923 (1923 No 14) (Reprint of Statutes, Vol IV, p 986)
 
-1923, No 14—The Discharged Soldiers Settlement Amendment Act 1923.
-(1931 Reprint, Vol IV, p 986.)
+### Discharged Soldiers Settlement Amendment Act 1924 (1924 No 57) (Reprint of Statutes, Vol IV, p 995)
 
-1924, No 31—The Land Act 1924.
-(1931 Reprint, Vol IV, p 622.)
+### Education Reserves Act 1928 (1928 No 33) (Reprint of Statutes, Vol IV, pp 1004, 1011–1021)
 
-1924, No 55—The Reserves and Other Lands Disposal and Public Bodies Empowering Act 1924:
-Sections 130 and 131.
+*Amendment(s) incorporated in the Act(s)*.
 
-1924, No 57—The Discharged Soldiers Settlement Amendment Act 1924.
-(1931 Reprint, Vol IV, p 995.)
+### Education Reserves Amendment Act 1931 (1931 No 37) (Reprint of Statutes, Vol IV, p 1022)
 
-1924, No 64—The Finance Act 1924:
-Section 17(1).
-(1931 Reprint, Vol IV, p 786.)
+### Education Reserves Amendment Act 1934 (1934 No 8)
 
-1925, No 15—The Land for Settlements Act 1925.
-(1931 Reprint, Vol IV, p 862.)
+### Finance Act 1924 (1924 No 64) (Reprint of Statutes, Vol IV, p 786)
 
-1925, No 33—The Hutt Valley Lands Settlement Act 1925.
-(1931 Reprint, Vol IV, p 950.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1925, No 42—The Deteriorated Lands Act 1925.
-(1931 Reprint, Vol IV, p 810.)
+### Finance Act 1927 (No 2) (1927 No 74) (Reprint of Statutes, Vol IV, pp 811, 968)
 
-1925, No 50—The Land Laws Amendment Act 1925.
-(1931 Reprint, Vol IV, p 817.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1926, No 45—The Hutt Valley Lands Settlement Amendment Act 1926.
-(1931 Reprint, Vol IV, p 957.)
+### Finance Act 1928 (1928 No 1) (First Session, Twenty-third Parliament) (1929 Volume, p 4)
 
-1926, No 49—The Land Laws Amendment Act 1926.
-(1931 Reprint, Vol IV, p 818.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1927, No 21—The Land for Settlements Amendment Act 1927.
-(1931 Reprint, Vol IV, p 920.)
+### Finance Act 1928 (1928 No 53) (Reprint of Statutes, Vol IV, p 955)
 
-1927, No 33—The Land Laws Amendment Act 1927.
-(1931 Reprint, Vol IV, pp 826, 899.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1927, No 43—The Hutt Valley Lands Settlement Amendment Act 1927.
-(1931 Reprint, Vol IV, p 959.)
+### Finance Act 1929 (1929 No 29) (Reprint of Statutes, Vol IV, p 969)
 
-1927, No 74—The Finance Act 1927 (No 2):
-Sections 10 and 22.
-(1931 Reprint, Vol IV, pp 811, 968.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1928, No 1 (1st Sess, 23rd Parliament)—The Finance Act 1928 (First Session, Twenty-third Parliament):
-Section 3.
-(1929 Volume, p 4.)
+### Finance Act 1930 (No 2) (1930 No 40) (Reprint of Statutes, Vol IV, p 850)
 
-1928, No 5—The Hanmer Crown Leases Act 1928.
-(1931 Reprint, Vol IV, p 855.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1928, No 33—The Education Reserves Act 1928:
-Sections 7, 22-36, and 40.
-(1931 Reprint, Vol IV, pp 1004, 1011-1021.)
+### Finance Act 1931 (No 4) (1931 No 44) (Reprint of Statutes, Vol IV, p 969)
 
-1928, No 37—The Land Laws Amendment Act 1928.
-(1931 Reprint, Vol IV, pp 832, 924.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1928, No 46—The Reserves and Other Lands Disposal Act 1928:
-Section 12.
+### Finance Act 1932 (1932 No 11)
 
-1928, No 53—The Finance Act 1928:
-Section 24.
-(1931 Reprint, Vol IV, p 955.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1929, No 8—The Land Laws Amendment Act 1929.
-(1931 Reprint, Vol IV, pp 834, 926.)
+### Finance Act 1932–33 (1932–33 No 45)
 
-1929, No 18—The Reserves and Other Lands Disposal Act 1929:
-Section 8.
+*Amendment(s) incorporated in the Act(s)*.
 
-1929, No 29—The Finance Act 1929:
-Section 12.
-(1931 Reprint, Vol IV, p 969.)
+### Finance Act 1936 (1936 No 16)
 
-1930, No 35—The Land Laws Amendment Act 1930.
-(1931 Reprint, Vol IV, p 843.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1930, No 40—The Finance Act 1930 (No 2):
-Subsection (6) of section 18 and section 19.
-(1931 Reprint, Vol IV, p 850.)
+### Finance Act 1937 (1937 No 17)
 
-1931, No 37—The Education Reserves Amendment Act 1931.
-(1931 Reprint, Vol IV, p 1022.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1931, No 40—The Land Laws Amendment Act 1931.
-(1931 Reprint, Vol IV, p 851.)
+### Finance Act 1938 (1938 No 13)
 
-1931, No 41—The Reserves and Other Lands Disposal Act 1931:
-Section 18.
+*Amendment(s) incorporated in the Act(s)*.
 
-1931, No 44—The Finance Act 1931 (No 4):
-Section 7.
-(1931 Reprint, Vol IV, p 969.)
+### Finance Act 1940 (1940 No 6)
 
-1932, No 2—The Unemployment Amendment Act 1932.
+*Amendment(s) incorporated in the Act(s)*.
 
-1932, No 9—The Land Laws Amendment Act 1932:
-Sections 2, 3, 5, 6, 7, 8, 10, 11, and 12.
+### Finance Act (No 4) 1940 (1940 No 30)
 
-1932, No 11—The Finance Act 1932:
-Sections 10 and 50.
+*Amendment(s) incorporated in the Act(s)*.
 
-1932, No 24—The Reserves and Other Lands Disposal Act 1932:
-Sections 17 and 19.
+### Fruit-farms Settlement Act 1910 (1910 No 79) (Reprint of Statutes, Vol IV, p 855)
 
-1932, No 25—The Maori Land Amendment Act 1932:
-Section 10.
+### Hanmer Crown Leases Act 1928 (1928 No 5) (Reprint of Statutes, Vol IV, p 855)
 
-1932-33, No 43—The Small Farms Act 1932-33.
+### Hutt Valley Lands Settlement Act 1925 (1925 No 33) (Reprint of Statutes, Vol IV, p 950)
 
-1932-33, No 45—The Finance Act 1932-33:
-Section 5.
+### Hutt Valley Lands Settlement Amendment Act 1926 (1926 No 45) (Reprint of Statutes, Vol IV, p 957)
 
-1932-33, No 46—The Reserves and Other Lands Disposal Act 1932-33:
-Section 12.
+### Hutt Valley Lands Settlement Amendment Act 1927 (1927 No 43) (Reprint of Statutes, Vol IV, p 959)
 
-1933, No 44—The Small Farms Amendment Act 1933.
+### Land Act 1924 (1924 No 31) (Reprint of Statutes, Vol IV, p 622)
 
-1933, No 45—The Reserves and Other Lands Disposal Act 1933:
-Section 23.
+### Land for Settlements Act 1925 (1925 No 15) (Reprint of Statutes, Vol IV, p 862)
 
-1933, No 50—The Maori Purposes Act 1933:
-Section 5.
+### Land for Settlements Amendment Act 1927 (1927 No 21) (Reprint of Statutes, Vol IV, p 920)
 
-1934, No 8—The Education Reserves Amendment Act 1934.
+### Land Laws Amendment Act 1920 (1920 No 43)
 
-1934-35, No 39—The Companies (Bondholders Incorporation) Act 1934-35:
-Section 36.
+### Land Laws Amendment Act 1925 (1925 No 50) (Reprint of Statutes, Vol IV, p 817)
 
-1935, No 9—The Small Farms Amendment Act 1935.
+### Land Laws Amendment Act 1926 (1926 No 49) (Reprint of Statutes, Vol IV, p 818)
 
-1935, No 25—The Land Laws Amendment Act 1935.
+### Land Laws Amendment Act 1927 (1927 No 33) (Reprint of Statutes, Vol IV, pp 826, 899)
 
-1935, No 30—The Reserves and Other Lands Disposal Act 1935:
-Section 21.
+### Land Laws Amendment Act 1928 (1928 No 37) (Reprint of Statutes, Vol IV, pp 832, 924)
 
-1936, No 16—The Finance Act 1936:
-Section 26.
+### Land Laws Amendment Act 1929 (1929 No 8) (Reprint of Statutes, Vol IV, pp 834, 926)
 
-1936, No 58—The Statutes Amendment Act 1936:
-Section 71.
+### Land Laws Amendment Act 1930 (1930 No 35) (Reprint of Statutes, Vol IV, p 843)
 
-1937, No 17—The Finance Act 1937:
-Section 6.
+### Land Laws Amendment Act 1931 (1931 No 40) (Reprint of Statutes, Vol IV, p 851)
 
-1937, No 39—The Reserves and Other Lands Disposal Act 1937:
-Section 28.
+### Land Laws Amendment Act 1932 (1932 No 9)
 
-1938, No 13—The Finance Act 1938:
-Section 39.
+*Amendment(s) incorporated in the Act(s)*.
 
-1938, No 19—The Reserves and Other Lands Disposal Act 1938:
-Sections 12 and 13.
+### Land Laws Amendment Act 1935 (1935 No 25)
 
-1938, No 20—The Statutes Amendment Act 1938:
-Sections 25 and 26.
+### Land Laws Amendment Act 1939 (1939 No 35)
 
-1939, No 21—The Small Farms Amendment Act 1939.
+### Land Laws Amendment Act 1944 (1944 No 34)
 
-1939, No 23—The Reserves and Other Lands Disposal Act 1939:
-Section 23.
+*Amendment(s) incorporated in the Act(s)*.
 
-1939, No 35—The Land Laws Amendment Act 1939.
+### Land Laws Amendment Act 1947 (1947 No 64)
 
-1940, No 6—The Finance Act 1940:
-Section 35.
+*Amendment(s) incorporated in the Act(s)*.
 
-1940, No 18—The Statutes Amendment Act 1940:
-Sections 8, 11, 24, 26, and 27.
+### Maori Land Amendment Act 1932 (1932 No 25)
 
-1940, No 28—The Small Farms Amendment Act 1940.
+*Amendment(s) incorporated in the Act(s)*.
 
-1940, No 30—The Finance Act (No 4) 1940:
-Section 21.
+### Maori Purposes Act 1933 (1933 No 50)
 
-1941, No 21—The Reserves and Other Lands Disposal Act 1941:
-Section 26.
+*Amendment(s) incorporated in the Act(s)*.
 
-1941, No 26—The Statutes Amendment Act 1941:
-Section 39.
+### Maori Townships Act 1910 (1910 No 18) (Reprint of Statutes, Vol VI, p 363)
 
-1942, No 18—The Statutes Amendment Act 1942:
-Sections 20, 21, 22, and 33.
+*Amendment(s) incorporated in the Act(s)*.
 
-1943, No 14—The Reserves and Other Lands Disposal Act 1943:
-Section 2.
+### Repatriation Act 1918 (1918 No 14) (Reprint of Statutes, Vol VIII, p 1082)
 
-1943, No 20—The Statutes Amendment Act 1943:
-Sections 27 and 29.
+*Amendment(s) incorporated in the Act(s)*.
 
-1944, No 34—The Land Laws Amendment Act 1944:
-Parts 1 and 4.
+### Reserves and other Lands Disposal Act 1928 (1928 No 46)
 
-1945, No 40—The Statutes Amendment Act 1945:
-Sections 29, 30, 31, 39, 40, and 41.
+*Amendment(s) incorporated in the Act(s)*.
 
-1946, No 40—The Statutes Amendment Act 1946:
-Sections 39, 40, 41, 42, 43, 44, and 72.
+### Reserves and other Lands Disposal Act 1929 (1929 No 18)
 
-1947, No 64—The Land Laws Amendment Act 1947:
-Part 1 and section 19.
+*Amendment(s) incorporated in the Act(s)*.
 
-> The reference to the Land Laws Amendment Act 1920 was inserted by section 10 Land Amendment Act 1956.
+### Reserves and other Lands Disposal Act 1931 (1931 No 41)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1932 (1932 No 24)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1932–33 (1932–33 No 46)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1933 (1933 No 45)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1935 (1935 No 30)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1937 (1937 No 39)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1938 (1938 No 19)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1939 (1939 No 23)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1941 (1941 No 21)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal Act 1943 (1943 No 14)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserves and other Lands Disposal and Public Bodies Empowering Act 1924 (1924 No 55)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Small Farms Act 1932–33 (1932–33 No 43)
+
+### Small Farms Amendment Act 1933 (1933 No 44)
+
+### Small Farms Amendment Act 1935 (1935 No 9)
+
+### Small Farms Amendment Act 1939 (1939 No 21)
+
+### Small Farms Amendment Act 1940 (1940 No 28)
+
+### Statutes Amendment Act 1936 (1936 No 58)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1938 (1938 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1940 (1940 No 18)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1941 (1941 No 26)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1942 (1942 No 18)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1943 (1943 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1945 (1945 No 40)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1946 (1946 No 40)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Unemployment Amendment Act 1932 (1932 No 2)
+
+> Schedule 1 *Land Laws Amendment Act 1920*: inserted, on 25 October 1956, by section 10 of the Land Amendment Act 1956 (1956 No 42).

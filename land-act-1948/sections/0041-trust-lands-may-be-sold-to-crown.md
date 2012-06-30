@@ -4,8 +4,12 @@
 
 - **(2)** Land purchased by Her Majesty under the last preceding section shall be deemed to be discharged from the trusts theretofore affecting it.
 
-- **(3)** All money received by the trustees in respect of the sale of the land, and all Crown land vested in them by way of exchange, shall be held by them upon the same trusts as affected the first-mentioned land immediately prior to its being so sold or exchanged; and for the purpose of giving effect to the trusts the trustees may, when necessary, apply the money in the purchase of other land:
+- **(3)** All moneys received by the trustees in respect of the sale of the land, and all Crown land vested in them by way of exchange, shall be held by them upon the same trusts as affected the first-mentioned land immediately prior to its being so sold or exchanged; and for the purpose of giving effect to the trusts the trustees may, when necessary, apply the moneys in the purchase of other land:
 
-  Provided that this subsection shall not affect the jurisdiction of the High Court to vary or modify the trusts in any case where that jurisdiction would have existed if the land had remained vested in the trustees.
+  provided that this subsection shall not affect the jurisdiction of the High Court to vary or modify the trusts in any case where that jurisdiction would have existed if the land had remained vested in the trustees.
 
 - **(4)** Nothing in this section shall authorise the sale or exchange of any land held in trust for persons of the Maori race.
+
+## History
+
+- Section 41(3) proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

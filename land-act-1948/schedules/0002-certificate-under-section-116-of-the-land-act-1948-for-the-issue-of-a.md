@@ -1,25 +1,30 @@
 # Schedule 2: Certificate under section 116 of the Land Act 1948 for the issue of a certificate of title under the Land Transfer Act 1952
 
-*Made under Section 116(3)*
+Name, occupation, and address of person entitled to Crown grant:
 
-| Name, occupation, and address of person entitled to Crown grant: |  |
-| --- | --- |
-| Statutory authority for issue of certificate of title: |  |
-| Area and description of land: |  |
-| Purchase price: |  |
-| Fees collected: |  |
-| Date from which entitled: |  |
-| Trusts, reservations, and restrictions affecting land, and general remarks: |  |
-| I hereby certify that the above particulars are correct, and the District Land Registrar is hereby authorised to issue accordingly a certificate of title under the Land Transfer Act 1952 instead of a Crown grant. |  |
-|  | ______ |
-|  | Director-General within the meaning of section 2 of the Survey Act 1986. |
+Statutory authority for issue of certificate of title:
 
-> The Land Transfer Act 1952, being the corresponding enactment in force, has been substituted in 2 places for the repealed Land Transfer Act 1915.
+Area and description of land:
 
-> The expression I was substituted for the word We, and the words Director-General of Survey and Land Information were substituted, as from 1 April 1987, for the former words, by section 32(1) of the State-Owned Enterprises Act 1986.
+Purchase price:
 
-> This Schedule was amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 5) by substituting the words Director-General within the meaning of section 2 of the Survey Act 1986 for the words Director-General of Survey and Land Information.
+Fees collected:
+
+Date from which entitled:
+
+Trusts, reservations, and restrictions affecting land, and general remarks:
+
+I hereby certify that the above particulars are correct, and the District Land Registrar is hereby authorised to issue accordingly a certificate of title under the Land Transfer Act 1952 instead of a Crown grant.
+
+Signature:(Director-General within the meaning of section 2 of the Survey Act 1986)
+
+> Schedule 2: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+
+> Schedule 2: amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+
+> Schedule 2: amended, on 1 January 1953, pursuant to section 245(1) of the Land Transfer Act 1952 (1952 No 52).
 
 ## History
 
-- Schedule 2 was added by section 8(3) Land Amendment Act 1951.
+- Schedule 2: inserted, on 5 December 1951, by section 8(3) of the Land Amendment Act 1951 (1951 No 60).
+- Schedule 2 heading: amended, on 1 January 1953, pursuant to section 245(1) of the Land Transfer Act 1952 (1952 No 52).

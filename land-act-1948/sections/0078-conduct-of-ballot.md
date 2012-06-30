@@ -8,4 +8,4 @@
 
 - **(4)** In any case where all the successful applicants within the meaning of the preceding subsections of this section forfeit their rights to be allotted the land pursuant to the said subsection (6), or surrender their rights to be allotted the land, a further ballot may be taken among the applicants whose names were not drawn at the former ballot:
 
-  Provided, however, that the further ballot shall be taken not later than 2 months from the date of the former ballot.
+  provided, however, that the further ballot shall be taken not later than 2 months from the date of the former ballot.

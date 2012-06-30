@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 24AA and 24AB were inserted, as from 1 June 2002, by section 68(1) Cadastral Survey Act 2002 (2002 No 12).
+- Section 24AA: inserted, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).

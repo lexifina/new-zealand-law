@@ -4,7 +4,7 @@
 
 - **(2)** Any such lease may be entered into on such terms and conditions as the Board thinks fit:
 
-  Provided that, before entering into the lease, the Board shall ascertain, by report and valuation by at least one competent valuer and by such other means as the Board thinks fit, the value of the land and its suitability for the use proposed in respect thereof.
+  provided that, before entering into the lease, the Board shall ascertain, by report and valuation by at least 1 competent valuer and by such other means as the Board thinks fit, the value of the land and its suitability for the use proposed in respect thereof.
 
 - **(3)** On the approval of the Minister being given to a proposal to lease private land pursuant to this section, the Board may execute all agreements, deeds, and instruments and do and perform all acts necessary to obtain the lease.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 40A was inserted by section 4(1) Land Amendment Act 1977.
+- Section 40A: inserted, on 21 November 1977, by section 4(1) of the Land Amendment Act 1977 (1977 No 51).

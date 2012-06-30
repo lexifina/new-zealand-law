@@ -9,5 +9,5 @@
 
 ## History
 
-- In subsections (1) and (2) the words the Land Valuation Tribunal were substituted for references to the Administrative Division of the Supreme Court (as substituted for references to the Land Valuation Court by section 2(4) Land Valuation Proceedings Amendment Act 1968) by section 6(3) Land Valuation Proceedings Amendment Act 1977.
-- In subsection (1) the words the Tribunal were substituted for the words the Court by section 6(3) Land Valuation Proceedings Amendment Act 1977.
+- Section 137(1): amended, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 137(2): amended, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).

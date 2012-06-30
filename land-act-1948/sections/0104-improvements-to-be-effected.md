@@ -4,13 +4,13 @@
 
 - **(2)** In determining the nature and quantity of the improvements to be effected under the last preceding subsection, the Board shall have regard to—
 
-  - **(a)** The classification of the land under subsection (1) of section 51 of this Act:
+  - **(a)** the classification of the land under subsection (1) of section 51:
 
-  - **(b)** The extent to which the land is already improved:
+  - **(b)** the extent to which the land is already improved:
 
-  - **(c)** The purpose for which the land is suited or intended to be used:
+  - **(c)** the purpose for which the land is suited or intended to be used:
 
-  - **(d)** Any other matters which in the opinion of the Board may be relevant.
+  - **(d)** any other matters which in the opinion of the Board may be relevant.
 
 - **(3)** Every determination of the Board under this section shall be made before public applications for the land are called for or, where land is disposed of without competition, shall be made when the application is approved.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- In subsection (1) the words of such nature and quantity were substituted for the words to such value by section 13(1)(a) Land Amendment Act 1965. *See* section 13(2) of that Act.
-- In subsection (2) the words nature and quantity were substituted for the word value by section 13(1)(b) Land Amendment Act 1965. *See* section 13(2) of that Act.
+- Section 104(1): amended, on 19 October 1965, by section 13(1)(a) of the Land Amendment Act 1965 (1965 No 48).
+- Section 104(2): amended, on 19 October 1965, by section 13(1)(b) of the Land Amendment Act 1965 (1965 No 48).

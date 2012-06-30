@@ -6,4 +6,4 @@
 
 ## History
 
-- In subsection (1) the Land Transfer Act 1952, being the corresponding enactment in force, has been substituted for the repealed Land Transfer Act 1915.
+- Section 115(1): amended, on 1 January 1953, pursuant to section 245(1) of the Land Transfer Act 1952 (1952 No 52).

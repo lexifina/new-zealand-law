@@ -6,4 +6,4 @@
 
 ## History
 
-- This section was inserted by section 3 Land Amendment Act 1982.
+- Section 124A: inserted, on 17 December 1982, by section 3 of the Land Amendment Act 1982 (1982 No 183).

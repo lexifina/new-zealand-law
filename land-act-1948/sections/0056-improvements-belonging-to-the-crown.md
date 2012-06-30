@@ -7,4 +7,4 @@
 
 ## History
 
-- In subsection (1) the words such rate as may be fixed by the Minister of Finance were substituted for the words such rate as may be fixed by the Governor-General, by Order in Council (as substituted by section 8(1)(a) Land Amendment Act 1965) by section 3(1) Land Amendment Act 1968.
+- Section 56(1): amended, on 1 January 1969, by section 3(1) of the Land Amendment Act 1968 (1968 No 50).

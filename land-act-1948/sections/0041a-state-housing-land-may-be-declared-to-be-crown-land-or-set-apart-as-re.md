@@ -4,6 +4,6 @@ The Minister of Lands may from time to time, by notice in the *Gazette*, declare
 
 ## History
 
-- Section 41A was inserted by section 2(1) Land Amendment Act 1954.
-- the Housing Act 1955 has been substituted for the repealed Housing Act 1919.
-- The reference to the Minister of Lands has been substituted for a reference to the Minister of Works and Development (as substituted for a reference to the Minister of Works by section 2(4)(a) Public Works Amendment Act 1973) pursuant to section 3(2) Ministry of Works and Development Abolition Act 1988.
+- Section 41A: inserted (with effect on 1 April 1954), on 28 September 1954, by section 2(1) of the Land Amendment Act 1954 (1954 No 37).
+- Section 41A: amended, on 1 April 1988, pursuant to section 3(2) of the Ministry of Works and Development Abolition Act 1988 (1988 No 42).
+- Section 41A: amended, on 21 October 1955, pursuant to section 42(1) of the Housing Act 1955 (1955 No 51).

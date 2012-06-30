@@ -9,14 +9,16 @@
 
 ### Part 1: General administration
 
+> Heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 
-*Department of lands*
+
+*Department of Lands and Survey*
 
 - [Section 3: Minister of Lands](sections/0003-minister-of-lands.md) *(repealed)*
 - [Section 3A: Department of Lands](sections/0003a-department-of-lands.md) *(repealed)*
 - [Section 4: Department of Lands and Survey](sections/0004-department-of-lands-and-survey.md) *(repealed)*
 - [Section 5: Director-General of Lands](sections/0005-director-general-of-lands.md) *(repealed)*
-- [Section 6: Appointment of Surveyor-General](sections/0006-appointment-of-surveyor-general.md) *(repealed)*
+- [Section 6: Surveyor-General](sections/0006-surveyor-general.md) *(repealed)*
 - [Section 7: Deputy Directors-General](sections/0007-deputy-directors-general.md) *(repealed)*
 - [Section 8: Fields Director](sections/0008-fields-director.md) *(repealed)*
 - [Section 9: Commissioners of Crown Lands and Chief Surveyors](sections/0009-commissioners-of-crown-lands-and-chief-surveyors.md) *(repealed)*
@@ -24,14 +26,14 @@
 - [Section 11: Appointment of deputies](sections/0011-appointment-of-deputies.md) *(repealed)*
 - [Section 11A: Delegation of powers by Minister](sections/0011a-delegation-of-powers-by-minister.md)
 
-*Land settlement board*
+*Land Settlement Board*
 
-- [Section 12](sections/0012.md) *(repealed)*
-- [Section 13](sections/0013.md) *(repealed)*
-- [Section 14](sections/0014.md) *(repealed)*
-- [Section 15](sections/0015.md) *(repealed)*
-- [Section 15A](sections/0015a.md) *(repealed)*
-- [Section 16](sections/0016.md) *(repealed)*
+- [Section 12: Land Settlement Board](sections/0012-land-settlement-board.md) *(repealed)*
+- [Section 13: Duties of Board](sections/0013-duties-of-board.md) *(repealed)*
+- [Section 14: Land Settlement Committees](sections/0014-land-settlement-committees.md) *(repealed)*
+- [Section 15: Board may delegate its powers](sections/0015-board-may-delegate-its-powers.md) *(repealed)*
+- [Section 15A: Marginal Lands Board may acquire farm land for disposal to holders of uneconomic farm units](sections/0015a-marginal-lands-board-may-acquire-farm-land-for-disposal-to-holders-of.md) *(repealed)*
+- [Section 16: Board may conduct inquiries](sections/0016-board-may-conduct-inquiries.md) *(repealed)*
 - [Section 17: Application for rehearing](sections/0017-application-for-rehearing.md)
 
 *Appeals to High Court*
@@ -56,11 +58,11 @@
 
 *Financial provisions*
 
-- [Section 27](sections/0027.md) *(repealed)*
-- [Section 28: Payments out of Consolidated Account](sections/0028-payments-out-of-consolidated-account.md)
-- [Section 29: Payments into Consolidated Account](sections/0029-payments-into-consolidated-account.md)
-- [Section 30](sections/0030.md) *(repealed)*
-- [Section 31](sections/0031.md) *(repealed)*
+- [Section 27: Land Settlement Account](sections/0027-land-settlement-account.md) *(repealed)*
+- [Section 28: Payments out of Crown Bank Account](sections/0028-payments-out-of-crown-bank-account.md)
+- [Section 29: Payments into Crown Bank Account](sections/0029-payments-into-crown-bank-account.md)
+- [Section 30: Adjustments on change of status of land](sections/0030-adjustments-on-change-of-status-of-land.md) *(repealed)*
+- [Section 31: Interest on capital of Works and Trading Account](sections/0031-interest-on-capital-of-works-and-trading-account.md) *(repealed)*
 - [Section 32: Administration expenses in respect of endowments](sections/0032-administration-expenses-in-respect-of-endowments.md)
 
 ### Part 2: Surveys
@@ -68,12 +70,12 @@
 
 *Surveys and survey marks*
 
-- [Section 33](sections/0033.md) *(repealed)*
-- [Section 34](sections/0034.md) *(repealed)*
-- [Section 35](sections/0035.md) *(repealed)*
+- [Section 33: Conduct of surveys](sections/0033-conduct-of-surveys.md) *(repealed)*
+- [Section 34: Entry on land for purposes of survey](sections/0034-entry-on-land-for-purposes-of-survey.md) *(repealed)*
+- [Section 35: Standard measurement of length](sections/0035-standard-measurement-of-length.md) *(repealed)*
 - [Section 36: Trigonometrical sites](sections/0036-trigonometrical-sites.md)
-- [Section 37](sections/0037.md) *(repealed)*
-- [Section 38](sections/0038.md) *(repealed)*
+- [Section 37: Interference with survey marks](sections/0037-interference-with-survey-marks.md) *(repealed)*
+- [Section 38: Obstruction of surveyor](sections/0038-obstruction-of-surveyor.md) *(repealed)*
 - [Section 39: Determination of limit, area, or boundaries of land](sections/0039-determination-of-limit-area-or-boundaries-of-land.md)
 
 ### Part 3: Purchase and development of land
@@ -94,7 +96,7 @@
 - [Section 45: Joint preparation of land for settlement](sections/0045-joint-preparation-of-land-for-settlement.md)
 - [Section 46: Board may enter into arrangements with trustees of certain institutions to prepare land for settlement](sections/0046-board-may-enter-into-arrangements-with-trustees-of-certain-institution.md)
 - [Section 47: Local body endowments may be prepared for settlement](sections/0047-local-body-endowments-may-be-prepared-for-settlement.md)
-- [Section 48: Land held for Government purpose may be developed or farmed or let on short tenancy](sections/0048-land-held-for-government-purpose-may-be-developed-or-farmed-or-let-on.md)
+- [Section 48: Land held for government purpose may be developed or farmed or let on short tenancy](sections/0048-land-held-for-government-purpose-may-be-developed-or-farmed-or-let-on.md)
 - [Section 49: Development and disposal of timber, flax, and minerals](sections/0049-development-and-disposal-of-timber-flax-and-minerals.md)
 - [Section 50: Water supplies](sections/0050-water-supplies.md) *(repealed)*
 - [Section 50A: Community water supply associations](sections/0050a-community-water-supply-associations.md)
@@ -110,7 +112,7 @@
 - [Section 52: Board may alienate Crown land](sections/0052-board-may-alienate-crown-land.md)
 - [Section 53: Board may call for public applications for Crown land](sections/0053-board-may-call-for-public-applications-for-crown-land.md)
 - [Section 54: Allotment of land without competition](sections/0054-allotment-of-land-without-competition.md)
-- [Section 55](sections/0055.md) *(repealed)*
+- [Section 55: Crown land in mining districts](sections/0055-crown-land-in-mining-districts.md) *(repealed)*
 - [Section 56: Improvements belonging to the Crown](sections/0056-improvements-belonging-to-the-crown.md)
 - [Section 57: Lands not immediately productive or profitable](sections/0057-lands-not-immediately-productive-or-profitable.md)
 - [Section 58: Land reserved from sale](sections/0058-land-reserved-from-sale.md) *(repealed)*
@@ -118,7 +120,7 @@
 - [Section 60: Creation of easements](sections/0060-creation-of-easements.md)
 - [Section 60AA: Crown easements over Crown land](sections/0060aa-crown-easements-over-crown-land.md)
 - [Section 60A: Board may impose building line restrictions](sections/0060a-board-may-impose-building-line-restrictions.md) *(repealed)*
-- [Section 60B: Pipe line easements](sections/0060b-pipe-line-easements.md)
+- [Section 60B: Pipeline easements](sections/0060b-pipeline-easements.md)
 - [Section 61: Exchange of Crown and other land](sections/0061-exchange-of-crown-and-other-land.md)
 
 *Tenures*
@@ -152,18 +154,20 @@
 
 ### Part 5: Leases and licences
 
+> Heading: repealed, on 23 June 1998, pursuant to section 104 of the Crown Pastoral Land Act 1998 (1998 No 65).
+
 
 *Issue of leases and licences*
 
-- [Section 81: Leases and licences: Form and execution](sections/0081-leases-and-licences-form-and-execution.md)
+- [Section 81: Leases and licences: form and execution](sections/0081-leases-and-licences-form-and-execution.md)
 - [Section 82: Registration of leases and licences](sections/0082-registration-of-leases-and-licences.md)
-- [Section 83: Registration in certain other cases](sections/0083-registration-in-certain-other-cases.md)
+- [Section 83: Registration of dealings with certain leases and licences](sections/0083-registration-of-dealings-with-certain-leases-and-licences.md)
 - [Section 84: Payment of rent](sections/0084-payment-of-rent.md)
 - [Section 85: Rebates on payments](sections/0085-rebates-on-payments.md)
 - [Section 86: Adjustments in rental value, etc, where land included in or excluded from lease or licence](sections/0086-adjustments-in-rental-value-etc-where-land-included-in-or-excluded-fro.md)
 - [Section 87: Purchase of improvements during currency of lease or licence](sections/0087-purchase-of-improvements-during-currency-of-lease-or-licence.md)
 - [Section 87A: Appeal against decision of Board where improvements purchased during currency of lease](sections/0087a-appeal-against-decision-of-board-where-improvements-purchased-during-c.md)
-- [Section 88: Money spent for protection or benefit of land](sections/0088-money-spent-for-protection-or-benefit-of-land.md)
+- [Section 88: Moneys spent for protection or benefit of land](sections/0088-moneys-spent-for-protection-or-benefit-of-land.md)
 
 *Transfer, subdivision, and mortgage of leases or licences*
 
@@ -207,7 +211,7 @@
 
 *Documents of title*
 
-- [Section 113: Adjustments where land included in or excluded from lease or licence](sections/0113-adjustments-where-land-included-in-or-excluded-from-lease-or-licence.md)
+- [Section 113: Variation of area of land or terms and conditions of lease or licence](sections/0113-variation-of-area-of-land-or-terms-and-conditions-of-lease-or-licence.md)
 - [Section 114: Bringing down interests](sections/0114-bringing-down-interests.md)
 - [Section 115: Lost lease or licence](sections/0115-lost-lease-or-licence.md)
 - [Section 116: Title to issue on payment of purchase price](sections/0116-title-to-issue-on-payment-of-purchase-price.md)
@@ -226,13 +230,13 @@
 ### Part 7: Acquisition of fee simple and modification of existing leases and licences
 
 - [Section 122: Right of acquisition of fee simple](sections/0122-right-of-acquisition-of-fee-simple.md)
-- [Section 123: Determination of value by Land Valuation Tribunal](sections/0123-determination-of-value-by-land-valuation-tribunal.md)
+- [Section 123: Appeal to Land Valuation Tribunal](sections/0123-appeal-to-land-valuation-tribunal.md)
 - [Section 124: Payment of purchase money](sections/0124-payment-of-purchase-money.md)
 - [Section 124A: Additional right to acquire fee simple in land subject to lease in perpetuity](sections/0124a-additional-right-to-acquire-fee-simple-in-land-subject-to-lease-in-per.md)
 - [Section 125: Renewals of existing leases](sections/0125-renewals-of-existing-leases.md)
 - [Section 126: Exchange of certain existing leases for renewable leases under this Act](sections/0126-exchange-of-certain-existing-leases-for-renewable-leases-under-this-ac.md)
 - [Section 126A: Exchange of pastoral leases for renewable leases](sections/0126a-exchange-of-pastoral-leases-for-renewable-leases.md) *(repealed)*
-- [Section 127: Exchange of deferred payment licences](sections/0127-exchange-of-deferred-payment-licences.md)
+- [Section 127: Exchange of deferred-payment licences](sections/0127-exchange-of-deferred-payment-licences.md)
 - [Section 128: Special provisions as to leases of unclaimed land granted under the Public Trust Office Act 1908](sections/0128-special-provisions-as-to-leases-of-unclaimed-land-granted-under-the-pu.md)
 - [Section 129: Special provisions as to certain leases of land in the Hanmer Town area](sections/0129-special-provisions-as-to-certain-leases-of-land-in-the-hanmer-town-are.md)
 
@@ -243,7 +247,7 @@
 - [Section 132: Lessee's election](sections/0132-lessee-s-election.md)
 - [Section 132A: Review of annual rent under renewable lease](sections/0132a-review-of-annual-rent-under-renewable-lease.md)
 - [Section 133: Appeal to Land Valuation Tribunal](sections/0133-appeal-to-land-valuation-tribunal.md)
-- [Section 134: Election by lessee after order of Tribunal](sections/0134-election-by-lessee-after-order-of-tribunal.md)
+- [Section 134: Election by lessee after order of court](sections/0134-election-by-lessee-after-order-of-court.md)
 - [Section 135: Failure of lessee to sign renewal lease](sections/0135-failure-of-lessee-to-sign-renewal-lease.md)
 - [Section 136: Procedure where lessee does not accept renewal](sections/0136-procedure-where-lessee-does-not-accept-renewal.md)
 - [Section 137: Appreciation or depreciation of improvements](sections/0137-appreciation-or-depreciation-of-improvements.md)
@@ -256,9 +260,9 @@
 
 - [Section 139: Application for reduction in rental value](sections/0139-application-for-reduction-in-rental-value.md)
 - [Section 140: Appeal to Land Valuation Tribunal](sections/0140-appeal-to-land-valuation-tribunal.md)
-- [Section 141: Land held under deferred payment licence](sections/0141-land-held-under-deferred-payment-licence.md)
+- [Section 141: Land held under deferred-payment licence](sections/0141-land-held-under-deferred-payment-licence.md)
 - [Section 142: Revaluation of improvements](sections/0142-revaluation-of-improvements.md)
-- [Section 143: Land reduced in value through deterioration, etc.](sections/0143-land-reduced-in-value-through-deterioration-etc.md)
+- [Section 143: Land reduced in value through deterioration, etc](sections/0143-land-reduced-in-value-through-deterioration-etc.md)
 - [Section 144: Certificate respecting revaluation](sections/0144-certificate-respecting-revaluation.md)
 
 *Surrenders and forfeitures*
@@ -283,10 +287,10 @@
 - [Section 158: Determination of 1942 basic value by Land Valuation Tribunal](sections/0158-determination-of-1942-basic-value-by-land-valuation-tribunal.md)
 - [Section 159: No second review](sections/0159-no-second-review.md)
 - [Section 160: Adjustments to be endorsed on certificate of title](sections/0160-adjustments-to-be-endorsed-on-certificate-of-title.md)
-- [Section 161](sections/0161.md) *(repealed)*
-- [Section 162](sections/0162.md) *(repealed)*
-- [Section 163](sections/0163.md) *(repealed)*
-- [Section 164](sections/0164.md) *(repealed)*
+- [Section 161: Adjustment of mortgages and agreements for sale and purchase](sections/0161-adjustment-of-mortgages-and-agreements-for-sale-and-purchase.md) *(repealed)*
+- [Section 162: Board’s determination to be final if no appeal filed](sections/0162-boards-determination-to-be-final-if-no-appeal-filed.md) *(repealed)*
+- [Section 163: No second review](sections/0163-no-second-review.md) *(repealed)*
+- [Section 164: Adjustments to be endorsed on certificate of title](sections/0164-adjustments-to-be-endorsed-on-certificate-of-title.md) *(repealed)*
 - [Section 164A: Suspensory loans](sections/0164a-suspensory-loans.md)
 - [Section 164B: No review of liability under suspensory mortgage](sections/0164b-no-review-of-liability-under-suspensory-mortgage.md)
 
@@ -313,14 +317,14 @@
 - [Section 175: Limitation on area which may be held](sections/0175-limitation-on-area-which-may-be-held.md) *(repealed)*
 - [Section 176: Trespass on or damage to Crown land](sections/0176-trespass-on-or-damage-to-crown-land.md)
 - [Section 177: Claims for compensation](sections/0177-claims-for-compensation.md)
-- [Section 178](sections/0178.md) *(repealed)*
-- [Section 179](sections/0179.md) *(repealed)*
-- [Section 180](sections/0180.md) *(repealed)*
+- [Section 178: Kauri gum reserves](sections/0178-kauri-gum-reserves.md) *(repealed)*
+- [Section 179: Land Subdivision in Counties Act 1946 not to form part of Land Act](sections/0179-land-subdivision-in-counties-act-1946-not-to-form-part-of-land-act.md) *(repealed)*
+- [Section 180: Exemption from stamp duty](sections/0180-exemption-from-stamp-duty.md) *(repealed)*
 - [Section 181: Report to Parliament](sections/0181-report-to-parliament.md)
 - [Section 182: Offences](sections/0182-offences.md)
 - [Section 183: Service of notices](sections/0183-service-of-notices.md)
 - [Section 184: Regulations](sections/0184-regulations.md)
-- [Section 184A: Regulations for fees—](sections/0184a-regulations-for-fees.md)
+- [Section 184A: Regulations for fees](sections/0184a-regulations-for-fees.md)
 - [Section 185: Repeals and savings](sections/0185-repeals-and-savings.md)
 
 ### Schedules

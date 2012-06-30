@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words a person who is not married or in a civil union or in a de facto relationship who is for the words unmarried woman.
-- Subsection (3) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words or entered into a civil union or de facto relationship with after the word married.
+- Section 98(1): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 98(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

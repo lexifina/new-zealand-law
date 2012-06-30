@@ -6,12 +6,12 @@
 
 - **(3)** A grazing permit shall not confer on the holder—
 
-  - **(a)** The exclusive right to occupy the land to which the permit relates:
+  - **(a)** the exclusive right to occupy the land to which the permit relates:
 
-  - **(b)** The status of occupier of the land for the purposes of the law relating to trespass.
+  - **(b)** the status of occupier of the land for the purposes of the law relating to trespass.
 
-- **(4)** Every grazing permit shall be revocable by the Board, at will and without compensation, by giving one month's notice in writing to the holder.
+- **(4)** Every grazing permit shall be revocable by the Board, at will and without compensation, by giving 1 month's notice in writing to the holder.
 
 ## History
 
-- This section was inserted by section 3 Land Amendment Act 1975.
+- Section 68A: inserted, on 9 October 1975, by section 3 of the Land Amendment Act 1975 (1975 No 82).

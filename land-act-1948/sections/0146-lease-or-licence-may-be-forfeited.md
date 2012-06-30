@@ -4,12 +4,12 @@
 
 - **(2)** The grounds on which a lease or licence may be declared forfeit may be any one of the following:
 
-  - **(a)** That the rent or other payments under the lease or licence have not been paid within 2 months after the time when payment was due:
+  - **(a)** that the rent or other payments under the lease or licence have not been paid within 2 months after the time when payment was due:
 
-  - **(b)** That the lessee or licensee has not occupied the land comprised in his lease or licence exclusively for his own use and benefit; or, while occupying the said land for his own use and benefit nominally, has permitted other persons to derive the virtual use and benefit thereof:
+  - **(b)** that the lessee or licensee has not occupied the land comprised in his lease or licence exclusively for his own use and benefit; or, while occupying the said land for his own use and benefit nominally, has permitted other persons to derive the virtual use and benefit thereof:
 
-  - **(c)** That the lessee or licensee has not complied with the conditions implied in his lease or licence by this Act or any former Land Act relating to residence, the proper management of the land, and the effecting of improvements, or with any other conditions expressed or implied in his lease or licence:
+  - **(c)** that the lessee or licensee has not complied with the conditions implied in his lease or licence by this Act or any former Land Act relating to residence, the proper management of the land, and the effecting of improvements, or with any other conditions expressed or implied in his lease or licence:
 
-  - **(d)** That the lessee or licensee has left New Zealand or cannot be found, or has abandoned the land comprised in his lease or licence, or is deceased and no claimant for the lease or licence can be found.
+  - **(d)** that the lessee or licensee has left New Zealand or cannot be found, or has abandoned the land comprised in his lease or licence, or is deceased and no claimant for the lease or licence can be found.
 
-- **(3)** Subject to the right of appeal under section 18 of this Act, the right, title, and interest of a lessee or licensee under any lease or licence declared to be forfeited under this section shall absolutely cease and determine as at the date of that declaration, and the land comprised in the lease or licence, with all improvements thereon, shall revert to Her Majesty, and, save as provided in section 150 or section 151 of this Act, the lessee or licensee shall not been entitled to any compensation.
+- **(3)** Subject to the right of appeal under section 18, the right, title, and interest of a lessee or licensee under any lease or licence declared to be forfeited under this section shall absolutely cease and determine as at the date of that declaration, and the land comprised in the lease or licence, with all improvements thereon, shall revert to Her Majesty, and, save as provided in section 150 or section 151, the lessee or licensee shall not be entitled to any compensation.

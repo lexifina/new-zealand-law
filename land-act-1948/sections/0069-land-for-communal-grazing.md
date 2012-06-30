@@ -6,10 +6,10 @@
 
 - **(3)** No lease or licence of any Crown land shall be granted under this section to any group or association of persons until that group or association has prescribed rules, to be approved by the Board, providing for—
 
-  - **(a)** The administration of the land and the allocation of grazing rights thereon:
+  - **(a)** the administration of the land and the allocation of grazing rights thereon:
 
-  - **(b)** The fixing of fees payable for the use of the land:
+  - **(b)** the fixing of fees payable for the use of the land:
 
-  - **(c)** The determination of the class and numbers of stock from time to time to be depastured on the land and the periods during which they may be so depastured.
+  - **(c)** the determination of the class and numbers of stock from time to time to be depastured on the land and the periods during which they may be so depastured.
 
 - **(4)** Any such rules may, with the approval of the Board, be amended from time to time.

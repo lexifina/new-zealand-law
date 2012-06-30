@@ -6,4 +6,4 @@
 
 ## History
 
-- In subsection (1) the words or interest were inserted by section 4 Land Amendment Act 1951.
+- Section 57(1): amended, on 5 December 1951, by section 4 of the Land Amendment Act 1951 (1951 No 60).

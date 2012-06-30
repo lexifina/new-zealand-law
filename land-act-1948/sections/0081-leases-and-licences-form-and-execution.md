@@ -1,4 +1,4 @@
-# Section 81: Leases and licences: Form and execution
+# Section 81: Leases and licences: form and execution
 
 - **(1)** The Board may issue leases and licences and other instruments over or in respect of Crown land.
 
@@ -11,4 +11,4 @@
 
 - **(5)** Every lease or licence shall be signed by the Commissioner and by the lessee or licensee.
 
-- **(6)** If any person who has been declared a lessee or licensee fails to sign his lease or licence within one month after being required by written notice so to do, the Board may declare the right of that person to obtain a lease or licence to be cancelled, and thereupon the amount of his deposit, and the sum paid for the lease or licence and the registration thereof shall, unless the Board otherwise determines, be deemed to be forfeited.
+- **(6)** If any person who has been declared a lessee or licensee fails to sign his lease or licence within 1 month after being required by written notice so to do, the Board may declare the right of that person to obtain a lease or licence to be cancelled, and thereupon the amount of his deposit, and the sum paid for the lease or licence and the registration thereof shall, unless the Board otherwise determines, be deemed to be forfeited.

@@ -8,9 +8,9 @@
 
 - **(4)** On the approval of the plan of the subdivision and on the payment of such fee as may be prescribed for each new lease or licence, the Board may cancel the original lease or licence and issue new leases or licences over the several lots in the subdivision for the residue of the original term and subject to the same conditions, save that the original rent or balance of the purchase price shall be apportioned between the several lots in the subdivision as the Board may determine:
 
-  Provided, however, that the yearly rent payable under any new lease or licence granted under this section shall not be less than $2.
+  provided, however, that the yearly rent payable under any new lease or licence granted under this section shall not be less than $2.
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by inserting the words in accordance with Part 10 of the Resource Management Act 1991.
-- Subsection (3) was substituted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
+- Section 93(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 93(3): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

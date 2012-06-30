@@ -2,15 +2,15 @@
 
 - **(1)** The Board may from time to time issue licences authorising the licensees to occupy such area of unalienated Crown land as is specified therein, for any of the following purposes:
 
-  Cutting, felling, or removing of timber, bark, or flax:
+  cutting, felling, or removing of timber, bark, or flax:
 
-  Removal of gravel, sand, stone, clay, lime, limestone, guano, kauri gum, or similar substances:
+  removal of gravel, sand, stone, clay, lime, limestone, guano, kauri gum, or similar substances:
 
-  Working of quarries:
+  working of quarries:
 
-  Sites for mills, yards, kilns, potteries, tanneries, and similar purposes:
+  sites for mills, yards, kilns, potteries, tanneries, and similar purposes:
 
-  Sites for tramways, railways, slipways, and similar purposes.
+  sites for tramways, railways, slipways, and similar purposes.
 
 - **(2)**
 
@@ -26,8 +26,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 26 November 1953, by section 9(1) Land Amendment Act 1953 (1953 No 67) by inserting the words kauri gum. *See* section 9(6) of that Act.
-- Subsection (1) was amended, as from 1 April 1973, by section 245 Mining Act 1971 (1971 No 25) by substituting the words considers that a mining licence under the Mining Act 1971 should be obtained, the removal for the word Removal.
-- Subsection (1) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the word Removal for the words Unless the Board considers that a mining licence under the Mining Act 1971 should be obtained, the removal.
-- Subsection (2) was repealed, and subsection (6A) was inserted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
-- Subsection 6 was repealed, as from 1 April 1971, by section 245 Mining Act 1971 (1971 No 25).
+- Section 165(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 165(1): amended, on 26 November 1953, by section 9(1) of the Land Amendment Act 1953 (1953 No 67).
+- Section 165(2): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 165(6): repealed, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
+- Section 165(6A): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

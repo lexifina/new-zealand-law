@@ -6,4 +6,5 @@
 
 ## History
 
-- In subsection (2) the Fencing Act 1978, being the corresponding enactment in force, has been substituted for the repealed Fencing Act 1908; and the words full age were substituted for the words the full age of 21 years by section 6 Age of Majority Act 1970.
+- Section 70(2): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).
+- Section 70(2): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
