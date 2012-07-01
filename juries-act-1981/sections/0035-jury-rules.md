@@ -8,7 +8,7 @@
 
     - **(ii)** the form or forms in which lists must be provided:
 
-    - **(iii)** the powers and duties of the Chief Registrar of Electors, the chief executive, registrars, and other persons:
+    - **(iii)** the powers and duties of the Electoral Commission, the chief executive, registrars, and other persons:
 
     - **(iv)** that, where more than 1 form is prescribed under subparagraph (ii), the chief executive may from time to time determine in which 1 or more of those forms the list relating to each jury district must be provided:
 
@@ -65,6 +65,7 @@
 ## History
 
 - Section 35(1)(a): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(a)(iii): amended, on 1 July 2012, by section 57(7) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 35(1)(b): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(c): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(d): substituted, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).

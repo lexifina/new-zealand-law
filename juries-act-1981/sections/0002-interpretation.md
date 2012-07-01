@@ -4,9 +4,9 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry of Justice
 
-**Chief Registrar of Electors** means the Chief Registrar of Electors holding office under section 21 of the Electoral Act 1993; and includes his or her deputy
-
 **disability** includes visual or aural impairment
+
+**Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
 **intellectual disability** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
@@ -42,8 +42,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *chief executive*: inserted, on 30 July 2000, by section 3(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 2 *chief executive*: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 2 *Chief Registrar of Electors*: substituted, on 15 December 1994, by section 2(1) of the Juries Amendment Act 1994 (1994 No 152).
+- Section 2 *Chief Registrar of Electors*: repealed, on 1 July 2012, by section 57(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 2 *disability*: inserted, on 10 September 2008, by section 5(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 2 *Electoral Commission*: inserted, on 1 July 2012, by section 57(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 2 *general electoral district* and *Maori electoral district*: repealed, on 30 July 2000, by section 3(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 2 *intellectual disability*: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2 *mental disorder*: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
