@@ -40,6 +40,7 @@
 
 - [Section 14: Auditor of public entities](sections/0014-auditor-of-public-entities.md)
 - [Section 15: Financial report audit](sections/0015-financial-report-audit.md)
+- [Section 15A: Auditor-General may ask for quality review in respect of audits of issuers](sections/0015a-auditor-general-may-ask-for-quality-review-in-respect-of-audits-of-iss.md)
 - [Section 16: Performance audit](sections/0016-performance-audit.md)
 - [Section 17: Other auditing services](sections/0017-other-auditing-services.md)
 - [Section 18: Inquiries by Auditor-General](sections/0018-inquiries-by-auditor-general.md)

@@ -8,6 +8,20 @@
 
   - **(c)** subject to subsection (2), a partnership, if all or some of the partners are persons who are qualified to be appointed as auditors of a company under section 199 of the Companies Act 1993.
 
+- **(1A)** The Auditor-General must, before appointing a person to act as the auditor of an issuer under subsection (1)(a) or (b), be satisfied that the person—
+
+  - **(a)** meets the prescribed minimum standards for the issue of a licence prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
+
+  - **(b)** has the competence, qualifications, and experience that are equivalent to, or as satisfactory as, those standards.
+
+- **(1B)** The Auditor-General must, before appointing a partnership to act as the auditor of an issuer under subsection (1)(c), be satisfied that the partnership—
+
+  - **(a)** meets the prescribed minimum standards for the registration of an audit firm prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
+
+  - **(b)** meets other requirements that are equivalent to, or as satisfactory as, those standards.
+
+- **(1C)** Subsections (1A) and (1B) apply only after the relevant minimum standards have been prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011.
+
 - **(2)** If a partnership is appointed under subsection (1)(c),—
 
   - **(a)** the appointment of the partnership is to be treated as an appointment of all the persons who are partners in the firm from time to time; and
@@ -15,3 +29,9 @@
   - **(b)** if the partnership includes persons who are not qualified to be appointed as auditors of a company under section 199 of the Companies Act 1993, the persons who are not qualified to be appointed as auditors must not act as auditors.
 
 - **(3)** An appointment must be in writing and may be made subject to any restrictions and conditions that the Auditor-General thinks fit.
+
+## History
+
+- Section 32(1A): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 32(1B): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 32(1C): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).

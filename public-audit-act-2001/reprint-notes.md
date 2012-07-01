@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Public Audit Act 2001.
-The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section
 Maori Trust Boards Amendment Act 2011 (2011 No 75): section 8(2)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
+
+Auditor Regulation Act 2011 (2011 No 21): section 82
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
