@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Financial Reporting Act 1993.
-The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -107,8 +107,6 @@ Local Government Act 2002 (2002 No 84): section 262
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): section 337(1)
 
 Financial Reporting Amendment Act 2001
-
-Public Audit Act 2001 (2001 No 10): section 53
 
 Financial Reporting Amendment Act (No 2) 1997
 
