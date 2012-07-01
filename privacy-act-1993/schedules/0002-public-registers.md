@@ -7,6 +7,7 @@
 | *Enactment* |  | *Public register provision* |
 | --- | --- | --- |
 | Animal Products Act 1999 |  | Sections 18, 52, 73, and 112 |
+| Auditor Regulation Act 2011 |  | section 38 |
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 5, 7(2), 8, 21B, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62A, and 62C |
 | Building Act 2004 |  | Sections 216, 273, and 298 |
 | Building Societies Act 1965 |  | Section 121A |
@@ -57,6 +58,8 @@
 |  |  |  |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 73 |
+
+> Schedule 2 Part 1: amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 
 > Schedule 2 Part 1: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 

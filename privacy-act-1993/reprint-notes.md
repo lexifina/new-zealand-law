@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Privacy Act 1993.
-The reprint incorporates all the amendments to the Act as at 1 April 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,7 +82,11 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Student Loan Scheme Act 2011 (2011 No 62): section 223
 
+Electoral (Administration) Amendment Act 2011 (2011 No 57): section 59
+
 Privacy Amendment Act 2011
+
+Auditor Regulation Act 2011 (2011 No 21): section 82
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
