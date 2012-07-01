@@ -57,7 +57,7 @@
 - [Section 24: Restrictions on form and asset ownership of Watercare Services Limited](sections/0024-restrictions-on-form-and-asset-ownership-of-watercare-services-limited.md)
 - [Section 25: Watercare Services Limited to administer and enforce trade waste bylaws](sections/0025-watercare-services-limited-to-administer-and-enforce-trade-waste-bylaw.md)
 - [Section 26: Offences for breach of Auckland Regional Council Trade Waste Bylaw 1991](sections/0026-offences-for-breach-of-auckland-regional-council-trade-waste-bylaw-199.md)
-- [Section 27: Requiring authority status of Watercare Services Limited](sections/0027-requiring-authority-status-of-watercare-services-limited.md)
+- [Section 27: Requiring authority status of Watercare Services Limited](sections/0027-requiring-authority-status-of-watercare-services-limited.md) *(repealed)*
 
 *Acquisition of shareholding in Auckland International Airport Limited*
 
@@ -219,7 +219,7 @@
 - [Section 93: Section 81 of Resource Management Act 1991 applies](sections/0093-section-81-of-resource-management-act-1991-applies.md)
 - [Section 94: Resource management](sections/0094-resource-management.md)
 - [Section 95: Franklin District Council development contributions not transferred to Auckland Council](sections/0095-franklin-district-council-development-contributions-not-transferred-to.md)
-- [Section 96: Hauraki District Council and Waikato District Council may require schedule development contributions](sections/0096-hauraki-district-council-and-waikato-district-council-may-require-sche.md)
+- [Section 96: Hauraki District Council and Waikato District Council may require schedule development contributions](sections/0096-hauraki-district-council-and-waikato-district-council-may-require-sche.md) *(repealed)*
 
 ### Part 2: Transitional provisions relating to employment
 
