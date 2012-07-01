@@ -8,9 +8,10 @@
 
 - **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to a person who holds office as the Commissioner or, as the case may be, is in the service of the Commissioner as an employee and (in either case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Commissioner.
 
-- **(5)** For the purposes of this clause, **Commissioner** includes any Deputy Commissioner.
+- **(5)** For the purposes of this clause, **Commissioner** includes any Deputy Commissioner or the Mental Health Commissioner.
 
 ## History
 
 - Schedule 2 clause 4(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 2 clause 4(5): added, on 18 September 2004, by section 21(2) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Schedule 2 clause 4(5): amended, on 1 July 2012, by section 5(5) of the Mental Health Commission Amendment Act 2012 (2012 No 42).

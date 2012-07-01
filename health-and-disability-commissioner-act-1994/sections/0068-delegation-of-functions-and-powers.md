@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** The Commissioner may not delegate to any person other than a Deputy Commissioner—
+- **(2)** The Commissioner may not delegate to any person other than a Deputy Commissioner or the Mental Health Commissioner—
 
   - **(a)**
 
@@ -31,6 +31,7 @@
 ## History
 
 - Section 68(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(2): amended, on 1 July 2012, by section 5(4) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Section 68(2): amended (with effect on 25 January 2005), on 20 September 2007, by section 5 of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).
 - Section 68(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(2)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -15,7 +15,7 @@
 ### Part 1: Health and Disability Commissioner
 
 - [Section 8: Health and Disability Commissioner](sections/0008-health-and-disability-commissioner.md)
-- [Section 9: Deputy Commissioners](sections/0009-deputy-commissioners.md)
+- [Section 9: Deputy Commissioners and Mental Health Commissioner](sections/0009-deputy-commissioners-and-mental-health-commissioner.md)
 - [Section 10: Qualifications for appointment](sections/0010-qualifications-for-appointment.md)
 - [Section 11: Commissioner to hold no other office](sections/0011-commissioner-to-hold-no-other-office.md) *(repealed)*
 - [Section 12: Term of office](sections/0012-term-of-office.md) *(repealed)*

@@ -34,6 +34,8 @@
 
   - **(m)** to gather such information as in the Commissioner’s opinion will assist the Commissioner in carrying out the Commissioner’s functions under this Act:
 
+  - **(ma)** to monitor mental health and addiction services and to advocate improvements to those services:
+
   - **(n)**
 
   - **(o)** to perform such functions as the Commissioner is for the time being directed to perform by the Minister in accordance with section 112 of the Crown Entities Act 2004:
@@ -64,6 +66,7 @@
 - Section 14(1)(da): inserted, on 18 September 2004, by section 7(2) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 14(1)(e): amended, on 18 September 2004, by section 7(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 14(1)(g): amended, on 18 September 2004, by section 7(4) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 14(1)(ma): inserted, on 1 July 2012, by section 5(3) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Section 14(1)(n): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 14(1)(o): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 14(2)(b): amended, on 26 November 2003, by section 37 of the Children’s Commissioner Act 2003 (2003 No 121).
