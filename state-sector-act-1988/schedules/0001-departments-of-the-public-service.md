@@ -6,15 +6,11 @@ Canterbury Earthquake Recovery Authority
 
 Crown Law Office
 
-Department of Building and Housing
-
 Department of Conservation
 
 Department of Corrections
 
 Department of Internal Affairs
-
-Department of Labour
 
 Department of the Prime Minister and Cabinet
 
@@ -32,9 +28,9 @@ Ministry for Primary Industries
 
 Ministry for the Environment
 
-Ministry of Defence
+Ministry of Business, Innovation, and Employment
 
-Ministry of Economic Development
+Ministry of Defence
 
 Ministry of Education
 
@@ -47,8 +43,6 @@ Ministry of Justice
 Ministry of Maori Development
 
 Ministry of Pacific Island Affairs
-
-Ministry of Science and Innovation
 
 Ministry of Social Development
 
@@ -78,7 +72,7 @@ The Treasury
 
 > Schedule 1 Department for Courts: repealed, on 1 October 2003, by section 7(1)(a) of the State Sector Amendment Act 2003 (2003 No 41).
 
-> Schedule 1 Department of Building and Housing: inserted, on 1 November 2004, by clause 4 of the State Sector (Department of Building and Housing) Order 2004 (SR 2004/324).
+> Schedule 1 Department of Building and Housing: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
 > Schedule 1 Department of Child, Youth and Family Services: repealed, on 1 July 2006, by clause 3 of the State Sector (Department of Child, Youth and Family Services) Order 2006 (SR 2006/128).
 
@@ -87,6 +81,8 @@ The Treasury
 > Schedule 1 Department of Health: repealed, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
 > Schedule 1 Department of Justice: repealed, on 1 December 2004, by section 6(2) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+
+> Schedule 1 Department of Labour: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
 > Schedule 1 Department of Scientific and Industrial Research: repealed, on 10 April 1998, by section 48(3) of the Crown Research Institutes Act 1992 (1992 No 47).
 
@@ -120,13 +116,15 @@ The Treasury
 
 > Schedule 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by clause 3(1) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
 
+> Schedule 1 Ministry of Business, Innovation, and Employment: inserted, on 1 July 2012, by clause 4(2) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
+
 > Schedule 1 Ministry of Commerce: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 > Schedule 1 Ministry of Cultural Affairs: repealed, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
 > Schedule 1 Ministry of Defence: amended, on 1 April 1990, by section 103 of the Defence Act 1990 (1990 No 28).
 
-> Schedule 1 Ministry of Economic Development: inserted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+> Schedule 1 Ministry of Economic Development: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
 > Schedule 1 Ministry of Energy: repealed, on 31 December 1990, by section 3(2) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
 
@@ -152,7 +150,7 @@ The Treasury
 
 > Schedule 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
-> Schedule 1 Ministry of Science and Innovation: inserted, on 1 November 2010, by clause 3 of the State Sector (Ministry of Science and Innovation) Order 2010 (SR 2010/247).
+> Schedule 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
 > Schedule 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 7(1)(b) of the State Sector Amendment Act 2003 (2003 No 41).
 

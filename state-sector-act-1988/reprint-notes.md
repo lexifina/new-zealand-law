@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the State Sector Act 1988.
-The reprint incorporates all the amendments to the Act as at 30 April 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+State Sector (Ministry of Business, Innovation, and Employment) Order 2012
+
 State Sector (Ministry for Primary Industries) Order 2012
 
 State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011
@@ -91,8 +93,6 @@ Public Records Amendment Act (No 2) 2010 (2010 No 133): section 19
 National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): section 18
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
-
-State Sector (Ministry of Science and Innovation) Order 2010
 
 State Sector (New Zealand Food Safety Authority) Order 2010
 
@@ -149,8 +149,6 @@ State Sector Amendment Act 1999
 Valuation Department (Restructuring) Act 1998 (1998 No 70): section 14(2)
 
 Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 4
-
-State Sector Order 1997
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 
