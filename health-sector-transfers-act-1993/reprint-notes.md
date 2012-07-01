@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Health Sector (Transfers) Act 1993.
-The reprint incorporates all the amendments to the Act as at 9 November 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): section 29
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): sections 26, 34
+
+New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): section 29
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 

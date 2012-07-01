@@ -22,8 +22,6 @@
 
   - **(g)** interests of any kind in any of the foregoing
 
-  **CHFA** means the Crown Health Financing Agency continued by section 57 of the New Zealand Public Health and Disability Act 2000
-
   **Crown endowment** means, in relation to land held by a DHB, a trust settled by the Crown or by or pursuant to any Act, Provincial Ordinance, grant, or Order in Council in respect of that land, whether before or after it came to be held by the DHB, being a trust—
 
   - **(a)** for the purpose of providing an income derived from that land—
@@ -66,6 +64,8 @@
 
   **hospital board** means a hospital board constituted by section 25 of the Hospitals Act 1957
 
+  **HPA** means the Health Promotion Agency established by section 57 of the New Zealand Public Health and Disability Act 2000
+
   **HQSC** means the Health Quality and Safety Commission established under section 59A of the New Zealand Public Health and Disability Act 2000
 
   **liabilities** includes—
@@ -80,7 +80,7 @@
 
   **predecessor in title**, in relation to a DHB, means any of its predecessors in title that was an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
 
-  **publicly-owned health and disability organisation** means any DHB, the CHFA, the NZBS, Pharmac, and HQSC
+  **publicly-owned health and disability organisation** means any DHB, the HPA, the NZBS, Pharmac, and HQSC
 
   **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
 
@@ -142,15 +142,18 @@
 
 ## History
 
-- Section 2(1) *CHFA*: inserted, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 2(1) *CHFA*: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *Crown endowment*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *Crown endowment land*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *Crown entity*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *employee*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *Health Benefits Limited*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *HPA*: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) *predecessor in title*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *publicly-owned health and disability organisation*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Section 2(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 29(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) *publicly-owned health and disability organisation*: amended, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) *RHMU*: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
