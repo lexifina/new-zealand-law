@@ -6,8 +6,6 @@
 
   **census** means the census of population and dwellings carried out by Statistics New Zealand under the Statistics Act 1975
 
-  **Chief Registrar of Electors** means the person who is the Chief Registrar as defined in section 3(1) of the Electoral Act 1993
-
   **close of nominations**, in relation to any election, means 12 noon on nomination day
 
   **close of voting**, in relation to any election or poll, means,—
@@ -33,6 +31,8 @@
   **election** means election to any office in, under, or in connection with any local authority, community board, or other body required by law to be filled by the election of the electors of any local government area
 
   **elector** means any person entitled under any law for the time being in force to vote at an election or poll, as the case may be, held under this Act
+
+  **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
   **electoral officer** means a person appointed under section 12(1); and includes any person for the time being exercising all or any of the duties and powers of that person
 
@@ -146,12 +146,14 @@
 
 - Section 5(1) *anonymous*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *census*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *Chief Registrar of Electors*: repealed, on 1 July 2012, by section 58(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) *Commission*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *community*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *community board*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *counting program*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *Electoral Commission*: inserted, on 1 July 2012, by section 58(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) *electoral system* paragraph (b): amended, on 25 December 2002, by section 4(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *First Past the Post*: inserted, on 7 July 2004, by section 3(1) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) *general constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).

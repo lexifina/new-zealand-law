@@ -18,4 +18,8 @@
 
   - **(c)** comply with any other prescribed requirements.
 
-- **(4)** For the purposes of determining the names and other details of residential electors to be included in the electoral roll, the electoral officer must obtain from the Chief Registrar of Electors under section 113 of the Electoral Act 1993 a computer-compiled list containing the specified information (as contained in that section) in respect of electors appearing to reside within the local government area of the local authority.
+- **(4)** For the purposes of determining the names and other details of residential electors to be included in the electoral roll, the electoral officer must obtain from the Electoral Commission under section 113 of the Electoral Act 1993 a computer-compiled list containing the specified information (as contained in that section) in respect of electors appearing to reside within the local government area of the local authority.
+
+## History
+
+- Section 38(4): amended, on 1 July 2012, by section 58(6) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

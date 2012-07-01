@@ -14,7 +14,7 @@
 
   - **(c)** in a case where the name of an elector does not appear on a roll in accordance with paragraph (a) or paragraph (b),—
 
-    - **(i)** the name of the elector is included on the most recently published electoral roll for any electoral district under the Electoral Act 1993 or is currently the subject of a direction by the Chief Registrar under section 115 of that Act (which relates to unpublished names); and
+    - **(i)** the name of the elector is included on the most recently published electoral roll for any electoral district under the Electoral Act 1993 or is currently the subject of a direction by the Electoral Commission under section 115 of that Act (which relates to unpublished names); and
 
     - **(ii)** the address for which the elector is registered as a parliamentary elector is within the local government area of the territorial authority or regional council; or
 
@@ -47,3 +47,4 @@
 ## History
 
 - Section 19ZC: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZC(2)(c)(i): amended, on 1 July 2012, by section 58(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

@@ -136,7 +136,7 @@
 - [Section 38: Compilation of electoral roll](sections/0038-compilation-of-electoral-roll.md)
 - [Section 39: Public notice of procedures for enrolment as ratepayer on electoral roll](sections/0039-public-notice-of-procedures-for-enrolment-as-ratepayer-on-electoral-ro.md)
 - [Section 40: No person to be enrolled more than once for local authority or community board](sections/0040-no-person-to-be-enrolled-more-than-once-for-local-authority-or-communi.md)
-- [Section 41: Supply of information by Chief Registrar of Electors](sections/0041-supply-of-information-by-chief-registrar-of-electors.md)
+- [Section 41: Supply of information by Electoral Commission](sections/0041-supply-of-information-by-electoral-commission.md)
 - [Section 42: Roll to be available for public inspection](sections/0042-roll-to-be-available-for-public-inspection.md)
 - [Section 43: Inspection of rolls at meetings and hui](sections/0043-inspection-of-rolls-at-meetings-and-hui.md)
 - [Section 44: Application for registration as parliamentary elector](sections/0044-application-for-registration-as-parliamentary-elector.md)
