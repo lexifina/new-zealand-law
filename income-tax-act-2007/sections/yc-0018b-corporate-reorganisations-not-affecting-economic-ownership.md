@@ -28,7 +28,7 @@
 
 ### Loss balance and credit account continuity
 
-- **(3)** For the purposes of the tests of ownership and control in Part I and subparts LP, OA, OB, OC, OE, and OP (which relate to loss balances, tax credits, and memorandum accounts), starting from when the initial parent is first treated under section YC 11(3) and (4) as holding the ownership interests in another company, the new parent is treated as—
+- **(3)** For the purposes of the tests of ownership and control in Part I and subparts LP, OA, OB, OC, and OP (which relate to loss balances, tax credits, and memorandum accounts), starting from when the initial parent is first treated under section YC 11(3) and (4) as holding the ownership interests in another company, the new parent is treated as—
 
   - **(a)** existing and having the shareholders it has immediately after the arrangement's implementation:
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section YC 18B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 570 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YC 18B(3): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 134(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

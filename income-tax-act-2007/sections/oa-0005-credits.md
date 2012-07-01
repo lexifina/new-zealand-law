@@ -30,25 +30,11 @@
 
 ### Branch equivalent tax credits
 
-- **(5)** A credit is a **branch equivalent tax credit** if it is an amount,—
+- **(5)** A credit is a **branch equivalent tax credit** if it is an amount, for a BETA person,—
 
-  - **(a)** for a branch equivalent tax account (BETA) company,—
+  - **(a)** set out in section OA 7 or OE 19:
 
-    - **(i)** set out in any of sections OA 7 and OE 6 to OE 11:
-
-    - **(ii)** described in a row of table O7: branch equivalent tax credits:
-
-  - **(b)** for a BETA person,—
-
-    - **(i)** set out in section OA 7 or OE 19:
-
-    - **(ii)** described in a row of table O9: person’s branch equivalent tax credits:
-
-  - **(c)** for a consolidated BETA group,—
-
-    - **(i)** set out in any of sections OA 7 and OP 100 to OP 104:
-
-    - **(ii)** described in a row of table O25: branch equivalent tax credits of consolidated BETA groups.
+  - **(b)** described in a row of table O9: person's branch equivalent tax credits.
 
 ### ASC credits
 
@@ -72,7 +58,7 @@
   - **(b)** described in a row of table O17:
     Maori authority credits.
 
-*Defined in this Act: amount, ASC credit, BETA company, BETA person, branch equivalent tax credit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account, PCA company, PCA person*
+*Defined in this Act: amount, ASC credit, BETA person, branch equivalent tax credit, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account, PCA company, PCA person*
 
 ## History
 
@@ -80,7 +66,10 @@
 - Section OA 5(2)(c): added, on 1 July 2010, by section 373(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 5(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 82(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 82(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 5(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 82(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(7) heading: repealed, on 1 July 2010, pursuant to section 373(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 5(7): repealed, on 1 July 2010, by section 373(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 82(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 5 list of defined terms *consolidated BETA group*: repealed, on 1 July 2012, by section 82(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5 list of defined terms *CTR credit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 82(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5 list of defined terms *policyholder credit*: repealed, on 1 July 2010, by section 373(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

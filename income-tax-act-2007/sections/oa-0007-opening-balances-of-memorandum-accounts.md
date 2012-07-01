@@ -14,13 +14,7 @@
 
   - **(c)**
 
-  - **(d)** for a branch equivalent tax account—
-
-    - **(i)** of a BETA company, the first day of the tax year; or
-
-    - **(ii)** of a BETA person, the first day of the income year; or
-
-    - **(iii)** of a consolidated BETA group, the first day of the tax year:
+  - **(d)** for a branch equivalent tax account of a BETA person, the first day of the income year:
 
   - **(e)** for an ASC account, the first day of the tax year:
 
@@ -39,12 +33,14 @@
 
   - **(c)** to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see* section OP 4 (Resident imputation subgroups).
 
-*Defined in this Act: ASC account, BETA company, BETA person, branch equivalent tax account, company, consolidated BETA account, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, PCA company, PCA person, resident imputation subgroup, tax year, trans-Tasman imputation group*
+*Defined in this Act: ASC account, BETA person, branch equivalent tax account, company, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, PCA company, PCA person, resident imputation subgroup, tax year, trans-Tasman imputation group*
 
 ## History
 
 - Section OA 7(2)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 84(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 7(2)(d): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OA 7(2)(d): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 84(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7(2)(f): repealed, on 1 July 2010, by section 375(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 7 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 84(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 7 list of defined terms *consolidated BETA account*: repealed, on 1 July 2012, by section 84(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 84(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms *policyholder credit account*: repealed, on 1 July 2010, by section 375(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

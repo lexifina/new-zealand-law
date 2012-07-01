@@ -2802,7 +2802,7 @@
 *Arrangements involving foreign dividends*
 
 - [Section GB 39: FDP arrangements: general](sections/gb-0039-fdp-arrangements-general.md) *(repealed)*
-- [Section GB 40: BETA arrangements for carrying amounts forward](sections/gb-0040-beta-arrangements-for-carrying-amounts-forward.md)
+- [Section GB 40: BETA arrangements for carrying amounts forward](sections/gb-0040-beta-arrangements-for-carrying-amounts-forward.md) *(repealed)*
 - [Section GB 41: FDPA arrangements for carrying amounts forward](sections/gb-0041-fdpa-arrangements-for-carrying-amounts-forward.md)
 
 *Arrangements involving Maori authority credits*
@@ -4366,45 +4366,49 @@
 
 #### Subpart OE: Branch equivalent tax accounts (BETA)
 
-> Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by section 103(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Heading: repealed, on 1 July 2012, by section 101(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2012, by section 101(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed, on 1 July 2012, by section 105(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 109(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 104 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Table O7 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 436(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O7 row 5: amended (with effect on 1 April 2008), on 7 December 2009, by section 92 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Table O7: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 110(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 > Table O8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 437(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provision*
 
-- [Section OE 1: General rules for companies and other persons with branch equivalent tax accounts](sections/oe-0001-general-rules-for-companies-and-other-persons-with-branch-equivalent-t.md)
+- [Section OE 1: General rules for persons with branch equivalent tax accounts](sections/oe-0001-general-rules-for-persons-with-branch-equivalent-tax-accounts.md)
 
 *Companies with branch equivalent tax accounts*
 
 
 *Introductory provisions*
 
-- [Section OE 2: Branch equivalent tax accounts of companies](sections/oe-0002-branch-equivalent-tax-accounts-of-companies.md)
-- [Section OE 3: Choosing to become BETA company](sections/oe-0003-choosing-to-become-beta-company.md)
-- [Section OE 4: When company stops being BETA company](sections/oe-0004-when-company-stops-being-beta-company.md)
+- [Section OE 2: Branch equivalent tax accounts of companies](sections/oe-0002-branch-equivalent-tax-accounts-of-companies.md) *(repealed)*
+- [Section OE 3: Choosing to become BETA company](sections/oe-0003-choosing-to-become-beta-company.md) *(repealed)*
+- [Section OE 4: When company stops being BETA company](sections/oe-0004-when-company-stops-being-beta-company.md) *(repealed)*
 - [Section OE 5: Treatment of attributed CFC income and FIF income in this subpart](sections/oe-0005-treatment-of-attributed-cfc-income-and-fif-income-in-this-subpart.md)
 
 *Branch equivalent tax credits*
 
-- [Section OE 6: BETA payment of income tax on foreign income](sections/oe-0006-beta-payment-of-income-tax-on-foreign-income.md)
-- [Section OE 7: BETA payment of income tax](sections/oe-0007-beta-payment-of-income-tax.md)
+- [Section OE 6: BETA payment of income tax on foreign income](sections/oe-0006-beta-payment-of-income-tax-on-foreign-income.md) *(repealed)*
+- [Section OE 7: BETA payment of income tax](sections/oe-0007-beta-payment-of-income-tax.md) *(repealed)*
 - [Section OE 8: BETA unused amount of debit balance](sections/oe-0008-beta-unused-amount-of-debit-balance.md) *(repealed)*
-- [Section OE 9: BETA refund of FDP](sections/oe-0009-beta-refund-of-fdp.md)
-- [Section OE 10: BETA credit for loss of shareholder continuity](sections/oe-0010-beta-credit-for-loss-of-shareholder-continuity.md)
-- [Section OE 11: BETA final balance](sections/oe-0011-beta-final-balance.md)
+- [Section OE 9: BETA refund of FDP](sections/oe-0009-beta-refund-of-fdp.md) *(repealed)*
+- [Section OE 10: BETA credit for loss of shareholder continuity](sections/oe-0010-beta-credit-for-loss-of-shareholder-continuity.md) *(repealed)*
+- [Section OE 11: BETA final balance](sections/oe-0011-beta-final-balance.md) *(repealed)*
 
 *Treatment of debits from conduit relief*
 
-- [Section OE 11B: Company with debit balance, including debits from conduit relief, in some income years](sections/oe-0011b-company-with-debit-balance-including-debits-from-conduit-relief-in-som.md)
+- [Section OE 11B: Company with debit balance, including debits from conduit relief, in some income years](sections/oe-0011b-company-with-debit-balance-including-debits-from-conduit-relief-in-som.md) *(repealed)*
 
 *Branch equivalent tax debits*
 
@@ -4652,15 +4656,19 @@
 
 > Table O24: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 115(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by section 109(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Heading: repealed, on 1 July 2012, by section 116(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed, on 1 July 2012, by section 116(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed, on 1 July 2012, by section 118(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 122(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 479(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 110 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Table O25 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 481(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O25 row 5: amended (with effect on 1 April 2008), on 7 December 2009, by section 100 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Table O25: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 124(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 > Table O26: repealed (with effect on 30 June 2009), on 6 October 2009, by section 482(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4840,21 +4848,21 @@
 
 *Introductory provisions*
 
-- [Section OP 97: Branch equivalent tax accounts of consolidated BETA groups](sections/op-0097-branch-equivalent-tax-accounts-of-consolidated-beta-groups.md)
-- [Section OP 98: Choosing to stop being consolidated BETA group](sections/op-0098-choosing-to-stop-being-consolidated-beta-group.md)
+- [Section OP 97: Branch equivalent tax accounts of consolidated BETA groups](sections/op-0097-branch-equivalent-tax-accounts-of-consolidated-beta-groups.md) *(repealed)*
+- [Section OP 98: Choosing to stop being consolidated BETA group](sections/op-0098-choosing-to-stop-being-consolidated-beta-group.md) *(repealed)*
 - [Section OP 99: When credits and debits arise only in branch equivalent tax group accounts](sections/op-0099-when-credits-and-debits-arise-only-in-branch-equivalent-tax-group-acco.md) *(repealed)*
 
 *Branch equivalent tax credits of consolidated BETA groups*
 
-- [Section OP 100: Consolidated BETA payment of income tax on foreign income](sections/op-0100-consolidated-beta-payment-of-income-tax-on-foreign-income.md)
-- [Section OP 101: Consolidated BETA payment of income tax](sections/op-0101-consolidated-beta-payment-of-income-tax.md)
+- [Section OP 100: Consolidated BETA payment of income tax on foreign income](sections/op-0100-consolidated-beta-payment-of-income-tax-on-foreign-income.md) *(repealed)*
+- [Section OP 101: Consolidated BETA payment of income tax](sections/op-0101-consolidated-beta-payment-of-income-tax.md) *(repealed)*
 - [Section OP 102: Consolidated BETA remaining debit balances](sections/op-0102-consolidated-beta-remaining-debit-balances.md) *(repealed)*
-- [Section OP 103: Consolidated BETA refund of FDP](sections/op-0103-consolidated-beta-refund-of-fdp.md)
-- [Section OP 104: Consolidated BETA credit for loss of shareholder continuity](sections/op-0104-consolidated-beta-credit-for-loss-of-shareholder-continuity.md)
+- [Section OP 103: Consolidated BETA refund of FDP](sections/op-0103-consolidated-beta-refund-of-fdp.md) *(repealed)*
+- [Section OP 104: Consolidated BETA credit for loss of shareholder continuity](sections/op-0104-consolidated-beta-credit-for-loss-of-shareholder-continuity.md) *(repealed)*
 
 *Treatment by consolidated BETA groups of BETA debits from conduit relief*
 
-- [Section OP 104B: Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years](sections/op-0104b-consolidated-beta-group-with-debit-balance-including-debits-from-condu.md)
+- [Section OP 104B: Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years](sections/op-0104b-consolidated-beta-group-with-debit-balance-including-debits-from-condu.md) *(repealed)*
 
 *Branch equivalent tax debits of consolidated BETA groups*
 
@@ -4917,7 +4925,7 @@
 - [Section OZ 13: Fully credited dividends: modifying actual ratio](sections/oz-0013-fully-credited-dividends-modifying-actual-ratio.md)
 - [Section OZ 14: Dividends from qualifying companies](sections/oz-0014-dividends-from-qualifying-companies.md)
 - [Section OZ 15: Attaching imputation credits and notional distributions: modifying amounts](sections/oz-0015-attaching-imputation-credits-and-notional-distributions-modifying-amou.md)
-- [Section OZ 16: BETA reductions](sections/oz-0016-beta-reductions.md)
+- [Section OZ 16: BETA reductions](sections/oz-0016-beta-reductions.md) *(repealed)*
 - [Section OZ 17: CTRA reductions](sections/oz-0017-ctra-reductions.md) *(repealed)*
 - [Section OZ 18: Credit-back of PCA balance](sections/oz-0018-credit-back-of-pca-balance.md)
 

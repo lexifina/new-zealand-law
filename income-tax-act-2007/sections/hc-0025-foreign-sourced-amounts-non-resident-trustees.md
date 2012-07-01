@@ -54,8 +54,12 @@
 
   - **(b)** section LJ 2 (Tax credits for foreign income tax):
 
-  - **(c)** section OE 1 (General rules for companies and other persons with branch equivalent tax accounts):
+  - **(c)** section OE 1 (General rules for persons with branch equivalent tax accounts):
 
   - **(d)** the international tax rules.
 
 *Defined in this Act: amount, assessable income, complying trust, foreign-sourced amount, income, income tax liability, income year, international tax rules, New Zealand, New Zealand resident, non-resident, resident in New Zealand, settlement, settlor, superannuation fund, taxable income, transitional resident, trust rules, trustee*
+
+## History
+
+- Section HC 25(6)(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 75(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

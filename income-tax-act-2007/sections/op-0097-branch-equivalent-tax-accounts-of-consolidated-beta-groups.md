@@ -1,19 +1,7 @@
 # Section OP 97: Branch equivalent tax accounts of consolidated BETA groups
 
-### Consolidated group accounts
+*[repealed]*
 
-- **(1)** A consolidated group is a consolidated branch equivalent tax account (BETA) group for a tax year if—
+## History
 
-  - **(a)** a group company is a BETA company at a time during the tax year; or
-
-  - **(b)** the group chooses to maintain a branch equivalent tax account.
-
-### Notifying Commissioner
-
-- **(2)** The nominated company of a consolidated BETA group must notify the Commissioner of an election under subsection (1)(b)—
-
-  - **(a)** no later than 21 days after the day of election; or
-
-  - **(b)** by a later date if the Commissioner allows.
-
-*Defined in this Act: BETA company, branch equivalent tax account, Commissioner, consolidated BETA group, consolidated group, nominated company, notify, tax year*
+- OP 97: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 116(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

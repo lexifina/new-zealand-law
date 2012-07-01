@@ -28,25 +28,11 @@
 
 ### Branch equivalent tax debits
 
-- **(5)** A debit is a **branch equivalent tax debit** if it is an amount,—
+- **(5)** A debit is a **branch equivalent tax debit** if it is an amount, for a BETA person,—
 
-  - **(a)** for a BETA company,—
+  - **(a)** set out in any of sections OA 7 and OE 20 to OE 22:
 
-    - **(i)** set out in any of sections OA 7 and OE 12 to OE 16:
-
-    - **(ii)** described in a row of table O8: branch equivalent tax debits:
-
-  - **(b)** for a BETA person,—
-
-    - **(i)** set out in any of sections OA 7 and OE 20 to OE 22:
-
-    - **(ii)** described in a row of table O10: person’s branch equivalent tax debits:
-
-  - **(c)** for a consolidated BETA group,—
-
-    - **(i)** set out in any of sections OA 7 and OP 105 to OP 108:
-
-    - **(ii)** described in a row of table O26: branch equivalent tax debits of consolidated BETA groups.
+  - **(b)** described in a row of table O10: person's branch equivalent tax debits.
 
 ### ASC debits
 
@@ -70,13 +56,16 @@
   - **(b)** described in a row of table O18:
     Maori authority debits.
 
-*Defined in this Act: amount, ASC debit, BETA company, BETA person, branch equivalent tax debit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person*
+*Defined in this Act: amount, ASC debit, BETA person, branch equivalent tax debit, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person*
 
 ## History
 
 - Section OA 6(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 83(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 83(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 83(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(7) heading: repealed, on 1 July 2010, pursuant to section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 6(7): repealed, on 1 July 2010, by section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 83(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6 list of defined terms *consolidated BETA group*: repealed, on 1 July 2012, by section 83(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms *CTR debit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 83(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms *policyholder debit*: repealed, on 1 July 2010, by section 374(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

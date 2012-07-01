@@ -29,7 +29,7 @@
 
   - **(g)** further income tax applied under section OB 69 to pay income tax or provisional tax; or
 
-  - **(h)** income tax paid under section OE 7 (BETA payment of income tax) by crediting a branch equivalent tax credit; or
+  - **(h)**
 
   - **(i)** income tax paid as a trustee, unless paid on category A income of the type described in paragraph (c) of the definition of **company** in section YA 1 (Definitions).
 
@@ -45,7 +45,7 @@
 
 - **(5)** No amount may give rise to more than 1 imputation credit.
 
-*Defined in this Act: amount, branch equivalent tax account, category A income, Commissioner, company, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee*
+*Defined in this Act: amount, category A income, Commissioner, company, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee*
 
 ## History
 
@@ -53,7 +53,9 @@
 - Section OB 4(3)(c): substituted, on 1 July 2010, by section 381(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4(3)(h): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 92(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 4(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 112(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OB 4 list of defined terms *branch equivalent tax account*: repealed, on 1 July 2012, by section 92(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 4 list of defined terms *policyholder base income tax liability*: repealed, on 1 July 2010, by section 381(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 381(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 381(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

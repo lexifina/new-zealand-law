@@ -30,6 +30,10 @@
 
 ### Avoidance provisions
 
-- **(6)** For the purposes of determining the credits and debits in the memorandum account of a consolidated group, sections GB 34, GB 40, and GB 41 (which relate to arrangements to defeat the application of certain provisions) apply, modified as necessary.
+- **(6)** For the purposes of determining the credits and debits in the memorandum account of a consolidated group, sections GB 34 and GB 41 (which relate to arrangements to defeat the application of certain provisions) apply, modified as necessary.
 
 *Defined in this Act: amalgamated company, company, consolidated group, consolidated imputation group, memorandum account, resident’s restricted amalgamation, shareholder, voting interest*
+
+## History
+
+- Section OA 14(6): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 88(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
