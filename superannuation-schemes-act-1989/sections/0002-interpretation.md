@@ -6,7 +6,11 @@
 
   **administration manager**, in relation to any superannuation scheme, means the person (if any) to whom the trustees have contracted some or all of the administration of the scheme
 
-  **auditor** means a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996)
+  **auditor** means—
+
+  - **(a)** a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
+
+  - **(b)** a licensed auditor (within the meaning of section 6 of the Auditor Regulation Act 2011)
 
   **beneficiary**, in relation to any superannuation scheme, means—
 
@@ -54,8 +58,7 @@
 
 ## History
 
-- Section 2(1) *auditor*: substituted, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 2(1) *auditor*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 2(1) *auditor*: replaced, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 2(1) *beneficiary*: substituted, on 1 August 1990, by section 2(1) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
 - Section 2(1) *complying fund rules*: inserted, on 18 December 2006, by section 235 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
