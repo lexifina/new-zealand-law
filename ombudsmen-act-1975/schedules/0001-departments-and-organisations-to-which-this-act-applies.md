@@ -8,15 +8,11 @@ Canterbury Earthquake Recovery Authority
 
 Crown Law Office
 
-Department of Building and Housing
-
 Department of Conservation
 
 Department of Corrections
 
 Department of Internal Affairs
-
-Department of Labour
 
 Department of the Prime Minister and Cabinet
 
@@ -34,9 +30,9 @@ Ministry for the Environment
 
 Ministry for Primary Industries
 
-Ministry of Defence
+Ministry of Business, Innovation, and Employment
 
-Ministry of Economic Development
+Ministry of Defence
 
 Ministry of Education
 
@@ -49,8 +45,6 @@ Ministry of Justice
 Ministry of Maori Development
 
 Ministry of Pacific Island Affairs
-
-Ministry of Science and Innovation
 
 Ministry of Social Development
 
@@ -86,7 +80,7 @@ Treasury
 
 > Schedule 1 Part 1 Department for Courts: repealed, on 1 October 2003, by section 12(2) of the State Sector Amendment Act 2003 (2003 No 41).
 
-> Schedule 1 Part 1 Department of Building and Housing: inserted, on 1 November 2004, by clause 3(2) of the Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
+> Schedule 1 Part 1 Department of Building and Housing: repealed, on 1 July 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
 > Schedule 1 Part 1 Department of Child, Youth and Family Services: repealed, on 1 July 2006, by clause 3 of the Ombudsmen Act (Schedule 1) Order (No 2) 2006 (SR 2006/129).
 
@@ -99,6 +93,8 @@ Treasury
 > Schedule 1 Part 1 Department of Health: repealed, on 1 July 1993, by section 30(2)(a) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 
 > Schedule 1 Part 1 Department of Justice: repealed, on 1 December 2004, by section 6(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+
+> Schedule 1 Part 1 Department of Labour: repealed, on 1 July 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
 > Schedule 1 Part 1 Department of Lands and Survey: repealed, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
@@ -160,13 +156,15 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
 
+> Schedule 1 Part 1 Ministry of Business, Innovation, and Employment: inserted, on 1 July 2012, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
+
 > Schedule 1 Part 1 Ministry of Civil Defence: repealed, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 
 > Schedule 1 Part 1 Ministry of Commerce: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 > Schedule 1 Part 1 Ministry of Cultural Affairs: repealed, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
-> Schedule 1 Part 1 Ministry of Economic Development: inserted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+> Schedule 1 Part 1 Ministry of Economic Development: repealed, on 1 July 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
 > Schedule 1 Part 1 Ministry of Education: inserted, on 1 October 1989, by section 142(2) of the Education Act 1989 (1989 No 80).
 
@@ -200,7 +198,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
-> Schedule 1 Part 1 Ministry of Science and Innovation: inserted, on 1 November 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010 (SR 2010/246).
+> Schedule 1 Part 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 
 > Schedule 1 Part 1 Ministry of Social Development: inserted, on 1 October 2001, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
 
@@ -258,8 +256,6 @@ Agricultural Pests Destruction Council
 
 Airways Corporation of New Zealand Limited
 
-Alcohol Advisory Council of New Zealand
-
 Animal Control Products Limited
 
 Animal Remedies Board
@@ -271,6 +267,8 @@ Arts Council of New Zealand Toi Aotearoa
 AsureQuality Limited
 
 Aviation Security Service
+
+Board established by section 8 of the Charities Act 2005
 
 Board of Maori Affairs
 
@@ -285,8 +283,6 @@ Broadcasting Standards Authority
 Building Practitioners Board
 
 Careers New Zealand
-
-Charities Commission
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
@@ -303,8 +299,6 @@ Crown Asset Management Limited
 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
 Crown Fibre Holdings Limited
-
-Crown Health Financing Agency
 
 Crown Research Institutes
 
@@ -354,11 +348,11 @@ Health and Disability Commissioner
 
 Health Benefits Limited
 
+Health Promotion Agency
+
 Health Quality and Safety Commission
 
 Health Research Council of New Zealand
-
-Health Sponsorship Council
 
 Housing New Zealand Corporation
 
@@ -391,8 +385,6 @@ Maritime New Zealand
 Medicines Classification Committee
 
 Medicines Review Committee
-
-Mental Health Commission
 
 Meridian Energy Limited
 
@@ -556,7 +548,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Airways Corporation of New Zealand Limited: inserted, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 
-> Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 2 Animal Control Products Limited: inserted, on 25 January 2005, by section 5 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
@@ -575,6 +567,8 @@ Te Waka Toi
 > Schedule 1 Part 2 Aviation Security Service: inserted, on 1 December 2006, by clause 3(2) of the Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
 
 > Schedule 1 Part 2 Blood transfusion trust established under section 92J of the Health Act 1956: repealed, on 4 July 1998, by section 10 of the Health Amendment Act 1998 (1998 No 86).
+
+> Schedule 1 Part 2 Board established by section 8 of the Charities Act 2005: inserted, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 > Schedule 1 Part 2 Board of Trustees constituted under Part 9 of the Education Act 1989: inserted, on 19 January 1994, by clause 2 of the Ombudsmen Act Schedule 1 Order 1993 (SR 1993/421).
 
@@ -608,7 +602,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Casino Control Authority: repealed, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 
-> Schedule 1 Part 2 Charities Commission: inserted, on 1 July 2005, by section 76 of the Charities Act 2005 (2005 No 39).
+> Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 > Schedule 1 Part 2 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council: inserted, on 1 July 2002, by section 69(1) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
@@ -640,7 +634,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 
-> Schedule 1 Part 2 Crown Health Financing Agency: inserted, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+> Schedule 1 Part 2 Crown Health Financing Agency: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 2 Crown Research Institutes: inserted, on 15 June 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 
@@ -732,13 +726,15 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Health Funding Authority: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
+> Schedule 1 Part 2 Health Promotion Agency: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
 > Schedule 1 Part 2 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 30(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 > Schedule 1 Part 2 Health Research Council of New Zealand: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Part 2 Health Service Personnel Commission: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Health Sponsorship Council: inserted, on 29 August 1990, by section 64 of the Smoke-free Environments Act 1990 (1990 No 108).
+> Schedule 1 Part 2 Health Sponsorship Council: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 2 Hillary Commission for Recreation and Sport: repealed, on 1 July 1992, pursuant to section 4(4) of the Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18).
 
@@ -804,7 +800,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Medicines Review Committee: inserted, on 1 August 1984, by section 113(a) of the Medicines Act 1981 (1981 No 118).
 
-> Schedule 1 Part 2 Mental Health Commission: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by section 7(2) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
 > Schedule 1 Part 2 Meridian Energy Limited: inserted, on 16 April 1999, by clause 3 of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 

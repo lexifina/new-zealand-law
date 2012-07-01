@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Ombudsmen Act 1975.
-The reprint incorporates all the amendments to the Act as at 30 April 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,14 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Charities Amendment Act (No 2) 2012 (2012 No 43): section 16(2)
+
+Mental Health Commission Amendment Act 2012 (2012 No 42): section 7(2)
+
+New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): sections 26, 34
+
+Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012
+
 Ombudsmen Act (Schedule 1—Southern Response Earthquake Services Limited) Order 2012
 
 Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012
@@ -117,8 +125,6 @@ New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): sect
 Electricity Industry Act 2010 (2010 No 116): section 166
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): section 121(1)
-
-Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010
 
 Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010
 
@@ -173,8 +179,6 @@ Ombudsmen Amendment Act 2005
 Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65): section 21
 
 New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63): section 5(2)
-
-Charities Act 2005 (2005 No 39): section 76
 
 Registered Architects Act 2005 (2005 No 38): section 82(1)
 
@@ -413,8 +417,6 @@ Local Government Amendment Act 1991 (1991 No 49): section 25
 Maori Language Amendment Act 1991 (1991 No 40): section 2(6)
 
 Ombudsmen Act Schedule 1 Order 1990
-
-Smoke-free Environments Act 1990 (1990 No 108): section 64
 
 Transport Accident Investigation Commission Act 1990 (1990 No 99): section 16
 
