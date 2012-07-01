@@ -1,4 +1,4 @@
-# Schedule 10: Special income exemption in respect of sick benefits from friendly or like society (New Zealand Superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)
+# Schedule 10: Special income exemption in respect of sick benefits from friendly or like society (New Zealand superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)
 
 *Made under s 66*
 

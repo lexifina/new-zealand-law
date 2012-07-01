@@ -14,7 +14,7 @@
 
   - **(b)** apply the procedure in section 60V.
 
-- **(3)** For the purposes of this section and sections 60V and 60W, a beneficiary has a good and sufficient reason for failing to demonstrate commitment to achieving the goals set out in an employment plan if—
+- **(3)** For the purposes of this section and sections 60V and 60W, a beneficiary has a *good and sufficient reason* for failing to demonstrate commitment to achieving the goals set out in an employment plan if—
 
   - **(a)** the undertaking by the beneficiary of any activities set out in the employment plan was dependent on the department taking any action or providing any assistance specified in the employment plan; and
 
@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 60U: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60U: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60U heading: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60U(1)(ab): inserted, on 24 September 2007, by section 32(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60U(1)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

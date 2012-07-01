@@ -20,7 +20,7 @@
 
   - **(a)** a benefit, or granted a benefit at a rate, that does not take into account any income-related insurance payment; or
 
-  - **(b)** a benefit of a kind referred to in any of sections 61EA, 61G, 69C, and 124(1)(d) or a special benefit that continues under section 23 of the Social Security (Working for Families) Amendment Act 2004, or granted such a benefit at a rate, that does not take into account any debt insurance payment or health or disability insurance payment—
+  - **(b)** a benefit of a kind referred to in any of sections 61EA, 61G, 69C, and 124(1)(d) or a special benefit that continues under section 23 of the Social Security (Working for Families) Amendment Act 2004, or granted such a benefit at a rate, that does not take into account any debt insurance payment or health or disability insurance payment,—
 
   being a payment made to the person or to some other person on behalf of or for the benefit of the person or a member of his or her family and that relates to a contingency that occurred before or during the period in which the benefit is payable, the chief executive may suspend, terminate, or vary the rate of the benefit from such date as the chief executive determines.
 
@@ -38,10 +38,15 @@
 
 ## History
 
-- Section 68A: inserted by section 6 of the Social Security Amendment Act 1994 (1994 No 86).
+- Section 68A: inserted, on 2 October 1994, by section 6 of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 68A(2): amended, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 68A(3): amended, on 17 September 1997, by section 17(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 68A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 68A(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(3): amended, on 17 September 1997, by section 17(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 68A(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(6)(b): amended, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 68A(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(8): replaced, on 17 September 1997, by section 17(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

@@ -1,6 +1,6 @@
 # Section 149: Obligation to advise change of circumstances and right to apply for review
 
-- **(1)** Every person listed in subsection (2) is obliged to advise the Department of any change in the financial or other circumstances of a person who has been means assessed, or of that person's spouse or partner, if the person—
+- **(1)** Every person listed in subsection (2) is obliged to advise the department of any change in the financial or other circumstances of a person who has been means assessed, or of that person's spouse or partner, if the person—
 
   - **(a)** knows or ought to know of the change of circumstances; and
 
@@ -31,4 +31,7 @@
 ## History
 
 - Section 149: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 149(1): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 149(1A): inserted, on 22 November 2006, by section 15 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 149(2)(b): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 149(2)(c): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).

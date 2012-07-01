@@ -26,28 +26,26 @@
 
 ## History
 
-- Section 77: replaced, on 1 August 1991, by section 19(1) of the Social Security Amendment (No 2) Act 1991 (1991 No 78).
+- Section 77: replaced, on 1 August 1991, by section 19(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 77(1): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 77(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 77(2): replaced, on 1 July 1993, by section 2(1) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
 - Section 77(2): amended, on 24 September 2007, by section 28(3) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(2): amended, on 1 April 1997, by section 33(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 77(2): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 77(2): amended, on 1 October 1998, by section 48(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(2): amended, on 1 February 1999, by section 75(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(2): amended, on 1 July 2001, by section 15(3)(d) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 77(2): amended, on 10 March 2003, by section 14 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 77(2): amended, on 1 July 2001, by section 15(3)(d) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 77(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(3): replaced, on 1 April 1997, by section 33(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 77(3): amended, on 24 September 2007, by section 28(3) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(3): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Section 77(3): amended, on 1 October 1998, by section 48(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(3): amended, on 1 February 1999, by section 75(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 77(3): amended, on 10 March 2003, by section 14 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 77(3): amended, on 1 July 2001, by section 15(3)(d) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 77(3): amended, on 10 March 2003, by section 14 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 77(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(3)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 77(3A): inserted, on 1 July 1996, by section 3 of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
-- Section 77(3A): amended, on 1 February 1999, by section 75(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 77(3A): inserted, on 1 July 1996, by section 3(1) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
 - Section 77(3A): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 77(3A): amended, on 1 February 1999, by section 75(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 77(3A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 77(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(4)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 77(4)(a): amended, on 1 July 1993, pursuant to section 38(3)(a) of the Health Amendment Act 1993 (1993 No 24).
 - Section 77(4)(b): replaced, on 24 September 2007, by section 35 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 77(4)(b)(i): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

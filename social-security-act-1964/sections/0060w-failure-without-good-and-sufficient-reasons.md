@@ -10,7 +10,7 @@
 
 - **(3)** If the beneficiary does not comply with a requirement under subsection (1)(b) within the required period, the chief executive may consider the beneficiary has failed to demonstrate commitment to the goals in the beneficiary's employment plan unless, within the period, the beneficiary develops a new employment plan.
 
-- **(4)** In this section, **specified activity** —
+- **(4)** In this section, **specified activity**—
 
   - **(a)** means—
 
@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 60W: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60W: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60W(1)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60W(3): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60W(4)(a)(i): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

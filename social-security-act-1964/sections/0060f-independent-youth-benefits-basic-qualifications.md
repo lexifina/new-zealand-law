@@ -44,4 +44,5 @@
 - Section 60F(3)(a): amended, on 1 July 2001, by section 16 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 60F(3)(c): repealed, on 24 September 2007, by section 28(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60F(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60F(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60F(6): replaced, on 1 October 1998, by section 26(2) of the Social Security Amendment Act 1998 (1998 No 19).

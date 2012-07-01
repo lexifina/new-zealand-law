@@ -1,4 +1,4 @@
-# Section 69A: Telephone-rental concessions
+# Section 69A: Telephone-service-rental allowance
 
 *[repealed]*
 

@@ -4,7 +4,7 @@ Where under section 60H or section 117 the payment of a benefit of a person who 
 
 - **(a)** the suspension or cancellation applies only to 50% of the applicable rate of the benefit before any abatement on account of income; and
 
-- **(b)** the person is entitled during the period of suspension or cancellation to receive 50% of that rate of benefit, and the appropriate Income Test applies to that rate but at half the abatement rate in that Income Test.
+- **(b)** the person is entitled during the period of suspension or cancellation to receive 50% of that rate of benefit, and the appropriate income test applies to that rate but at half the abatement rate in that income test.
 
 ## History
 

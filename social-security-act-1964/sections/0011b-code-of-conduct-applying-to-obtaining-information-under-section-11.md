@@ -1,6 +1,6 @@
 # Section 11B: Code of conduct applying to obtaining information under section 11
 
-- **(1)** The chief executive, in consultation with the Privacy Commissioner appointed under the Privacy Act 1993, must, within 3 months after the commencement of this section, issue a code of conduct that applies in respect of requirements to supply information or documents under section 11(1), and the chief executive, and every officer of the Department acting under the delegation of the chief executive must comply with that code of conduct in relation to making any such requirement.
+- **(1)** The chief executive, in consultation with the Privacy Commissioner appointed under the Privacy Act 1993, must, within 3 months after the commencement of this section, issue a code of conduct that applies in respect of requirements to supply information or documents under section 11(1), and the chief executive, and every officer of the department acting under the delegation of the chief executive must comply with that code of conduct in relation to making any such requirement.
 
 - **(2)** The code of conduct—
 

@@ -48,7 +48,7 @@
 - Section 12J(1)(a): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 12J(1)(a): amended, on 1 October 1998, by section 19(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(1)(c): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 12J(1)(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 12J(1)(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 12J(1)(ca): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 12J(1)(e): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 12J(1A): replaced, on 23 November 2000, by section 8(2) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).

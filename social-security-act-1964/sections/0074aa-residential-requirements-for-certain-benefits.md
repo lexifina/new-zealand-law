@@ -1,6 +1,6 @@
 # Section 74AA: Residential requirements for certain benefits
 
-- **(1)** A person who applies for a benefit of a kind stated in subsection (2) after 27 May 2007 is not eligible for it unless he or she—
+- **(1)** A person who applies for a benefit of a kind stated in subsection (2) after 27 May 2007 is not eligible for it unless he or she—
 
   - **(a)** is a New Zealand citizen, or is a person who holds a residence class visa under the Immigration Act 2009; and
 

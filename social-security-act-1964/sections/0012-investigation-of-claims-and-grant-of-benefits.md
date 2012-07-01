@@ -1,6 +1,6 @@
 # Section 12: Investigation of claims and grant of benefits
 
-- **(1)** Every claim for a benefit shall be investigated by the chief executive or by an officer of the Department acting with the authority of the chief executive, and all benefits shall (subject to any delegation of the chief executive's powers under this Act) be granted by the chief executive.
+- **(1)** Every claim for a benefit shall be investigated by the chief executive or by an officer of the department acting with the authority of the chief executive, and all benefits shall (subject to any delegation of the chief executive's powers under this Act) be granted by the chief executive.
 
 - **(1AA)** If he or she thinks an investigation into an application for a benefit of kind A is unlikely to be completed quickly (for example, because of the need to obtain further medical evidence), the chief executive may grant the applicant a benefit of kind B to which the applicant is entitled, on the basis that a benefit of kind A will be granted retroactively if it becomes apparent that the applicant is entitled to a benefit of kind A; and in that case, if (when the investigation has been completed) it becomes apparent that the applicant is in fact entitled to a benefit of kind A, the chief executive may—
 
@@ -8,9 +8,9 @@
 
   - **(b)** terminate the benefit of kind B on that date.
 
-- **(1A)** The chief executive or any officer of the Department acting with the authority of the chief executive may investigate the circumstances of any person who has been in receipt of a benefit as those circumstances existed immediately before the benefit was granted or during the period that the benefit was paid.
+- **(1A)** The chief executive or any officer of the department acting with the authority of the chief executive may investigate the circumstances of any person who has been in receipt of a benefit as those circumstances existed immediately before the benefit was granted or during the period that the benefit was paid.
 
-- **(2)** It shall be the duty of every person (including the applicant) to answer all questions put to him by the chief executive or by any officer of the Department concerning any applicant for a benefit or any person who is or has been in receipt of a benefit or concerning any statements contained in any application for a benefit, or concerning the means, earning capacity, and economic circumstances of any person, for the purposes of section 46 or section 91 of the Family Proceedings Act 1980, or of any person who is or may be liable to maintain any applicant for a benefit or any beneficiary, or any dependant of such an applicant or of a beneficiary.
+- **(2)** It shall be the duty of every person (including the applicant) to answer all questions put to him by the chief executive or by any officer of the department concerning any applicant for a benefit or any person who is or has been in receipt of a benefit or concerning any statements contained in any application for a benefit, or concerning the means, earning capacity, and economic circumstances of any person, for the purposes of section 46 or section 91 of the Family Proceedings Act 1980, or of any person who is or may be liable to maintain any applicant for a benefit or any beneficiary, or any dependant of such an applicant or of a beneficiary.
 
 - **(3)** Every person commits an offence who demands or accepts from any applicant or from any other person any fee or other consideration for procuring or endeavouring to procure the grant of a benefit.
 

@@ -12,11 +12,13 @@
 
 > Heading: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
 
+> Heading: substituted, on 9 February 1977, by section 4(1) of the Social Security Amendment Act 1976 (1976 No 40).
+
 > Heading : inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
 
-> Heading : inserted, on 1 April 1981, by section 7 of the Social Security Amendment Act 1980 (1980 No 157).
+> Heading: repealed, on 1 July 1992, pursuant to section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
-> Heading : repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+> Heading: repealed, on 1 April 1991, by section 7(1) of the Social Security Amendment Act 1991 (1991 No 1).
 
 > Heading: replaced, on 1 September 1998, by section 12(5) of the Social Security Amendment Act 1998 (1998 No 19).
 
@@ -26,17 +28,25 @@
 
 > Heading: inserted, on 1 October 1986, by section 13 of the Social Security Amendment Act 1986 (1986 No 39).
 
-> Heading: inserted, on 1 January 1998, by section 4 of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+> Heading: repealed, on 1 October 1998, pursuant to section 25(1) of the Social Security Amendment Act 1998 (1998 No 19).
+
+> Heading: repealed, on 1 October 1998, pursuant to section 25(1) of the Social Security Amendment Act 1998 (1998 No 19).
+
+> Heading: inserted, on 1 October 1989, by section 33(1) of the Finance Act 1989 (1989 No 13).
 
 > Heading: inserted, on 1 April 1997, by section 16 of the Social Security Amendment Act 1996 (1996 No 20).
 
 > Heading: inserted, on 19 December 2006, by section 5 of the Social Security Amendment Act 2006 (2006 No 90).
 
-> Heading: inserted, on 2 July 1975, by section 10(1) of the Social Security Amendment Act 1975 (1975 No 123).
+> Heading: substituted, on 28 September 1982, by section 9(1) of the Social Security Amendment Act 1982 (1982 No 16).
+
+> Heading: inserted, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 > Heading: replaced, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Heading: inserted, on 4 October 2004, by section 11(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+
+> Heading: inserted, on 16 December 1983, by section 10 of the Social Security Amendment Act 1983 (1983 No 138).
 
 > Heading: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 
@@ -86,8 +96,8 @@
 
 *National superannuation*
 
-- [Section 13: National Superannuation](sections/0013-national-superannuation.md) *(repealed)*
-- [Section 14: Residential qualifications for national superannuation](sections/0014-residential-qualifications-for-national-superannuation.md) *(repealed)*
+- [Section 13: National superannuation](sections/0013-national-superannuation.md) *(repealed)*
+- [Section 14: Residential qualification for national superannuation](sections/0014-residential-qualification-for-national-superannuation.md) *(repealed)*
 - [Section 15: Rates of national superannuation](sections/0015-rates-of-national-superannuation.md) *(repealed)*
 - [Section 16: Special provisions in respect of married couples where one spouse not entitled to national superannuation](sections/0016-special-provisions-in-respect-of-married-couples-where-one-spouse-not.md) *(repealed)*
 - [Section 17: Commencement and payment of national superannuation](sections/0017-commencement-and-payment-of-national-superannuation.md) *(repealed)*
@@ -103,7 +113,7 @@
 - [Section 24: Rates of widows' benefits](sections/0024-rates-of-widows-benefits.md)
 - [Section 25: Special provisions as to benefits to deserted wives](sections/0025-special-provisions-as-to-benefits-to-deserted-wives.md) *(repealed)*
 - [Section 26: Continuation of benefit to deserted wife after divorce](sections/0026-continuation-of-benefit-to-deserted-wife-after-divorce.md) *(repealed)*
-- [Section 27: Continuation of benefit when benefit ceases to be payable in respect of children](sections/0027-continuation-of-benefit-when-benefit-ceases-to-be-payable-in-respect-o.md) *(repealed)*
+- [Section 27: Continuation of widow's benefit when benefit ceases to be payable in respect of children](sections/0027-continuation-of-widow-s-benefit-when-benefit-ceases-to-be-payable-in-r.md) *(repealed)*
 
 *Domestic purposes benefits*
 
@@ -114,23 +124,23 @@
 - [Section 27D: Applicants for domestic purposes benefits for women alone to meet residential qualifications in section 74AA](sections/0027d-applicants-for-domestic-purposes-benefits-for-women-alone-to-meet-resi.md)
 - [Section 27E: Continuation of benefit when benefit ceases to be payable in respect of children](sections/0027e-continuation-of-benefit-when-benefit-ceases-to-be-payable-in-respect-o.md) *(repealed)*
 - [Section 27F: Special provisions as to maintenance](sections/0027f-special-provisions-as-to-maintenance.md) *(repealed)*
-- [Section 27G: Domestic purposes benefits for care at home of sick or infirm](sections/0027g-domestic-purposes-benefits-for-care-at-home-of-sick-or-infirm.md)
+- [Section 27G: Domestic purposes benefits for care at home of the sick or infirm](sections/0027g-domestic-purposes-benefits-for-care-at-home-of-the-sick-or-infirm.md)
 - [Section 27H: Rates of domestic purposes benefits](sections/0027h-rates-of-domestic-purposes-benefits.md)
 
 *Contribution towards cost of domestic purposes benefits for solo parents*
 
 - [Section 27I: Interpretation](sections/0027i-interpretation.md) *(repealed)*
 - [Section 27J: Maintenance order or agreement suspended while benefit is paid](sections/0027j-maintenance-order-or-agreement-suspended-while-benefit-is-paid.md) *(repealed)*
-- [Section 27K: Liable Parent to contribute towards cost of benefit and child supplement](sections/0027k-liable-parent-to-contribute-towards-cost-of-benefit-and-child-suppleme.md) *(repealed)*
+- [Section 27K: Liable parent to contribute towards cost of benefit and child supplement](sections/0027k-liable-parent-to-contribute-towards-cost-of-benefit-and-child-suppleme.md) *(repealed)*
 - [Section 27L: Director-General to give liable parent notice of grant of benefit](sections/0027l-director-general-to-give-liable-parent-notice-of-grant-of-benefit.md) *(repealed)*
 - [Section 27M: Liable parent to notify Director General of gross earnings, etc](sections/0027m-liable-parent-to-notify-director-general-of-gross-earnings-etc.md) *(repealed)*
 - [Section 27N: Director-General to assess contribution and notify liable parent](sections/0027n-director-general-to-assess-contribution-and-notify-liable-parent.md) *(repealed)*
 - [Section 27O: Notice of objection](sections/0027o-notice-of-objection.md) *(repealed)*
 - [Section 27P: Grounds on which objection may be made](sections/0027p-grounds-on-which-objection-may-be-made.md) *(repealed)*
 - [Section 27Q: Procedure to be followed where objection received](sections/0027q-procedure-to-be-followed-where-objection-received.md) *(repealed)*
-- [Section 27R: Hearing of objection by Court](sections/0027r-hearing-of-objection-by-court.md) *(repealed)*
-- [Section 27S: Findings of Court](sections/0027s-findings-of-court.md) *(repealed)*
-- [Section 27T: Appeal from decisions of Courts](sections/0027t-appeal-from-decisions-of-courts.md) *(repealed)*
+- [Section 27R: Hearing of objection by court](sections/0027r-hearing-of-objection-by-court.md) *(repealed)*
+- [Section 27S: Findings of court](sections/0027s-findings-of-court.md) *(repealed)*
+- [Section 27T: Appeal from decisions of courts](sections/0027t-appeal-from-decisions-of-courts.md) *(repealed)*
 - [Section 27U: Proceedings not open to public](sections/0027u-proceedings-not-open-to-public.md) *(repealed)*
 - [Section 27V: Restriction of publication of reports](sections/0027v-restriction-of-publication-of-reports.md) *(repealed)*
 - [Section 27W: Costs](sections/0027w-costs.md) *(repealed)*
@@ -207,7 +217,7 @@
 - [Section 54A: Sickness benefit: grounds of hardship](sections/0054a-sickness-benefit-grounds-of-hardship.md)
 - [Section 54B: Sickness benefit: medical examinations](sections/0054b-sickness-benefit-medical-examinations.md)
 - [Section 54C: Sickness benefit: payment](sections/0054c-sickness-benefit-payment.md) *(repealed)*
-- [Section 54D: Rates of sickness benefit](sections/0054d-rates-of-sickness-benefit.md)
+- [Section 54D: Rates of sickness benefits](sections/0054d-rates-of-sickness-benefits.md)
 - [Section 54DA: Sickness beneficiary may be required to comply with work test](sections/0054da-sickness-beneficiary-may-be-required-to-comply-with-work-test.md)
 - [Section 54E: Obligations of spouse or partner of sickness beneficiary](sections/0054e-obligations-of-spouse-or-partner-of-sickness-beneficiary.md)
 - [Section 54F: Transfer from community wage to sickness benefit on 1 July 2001](sections/0054f-transfer-from-community-wage-to-sickness-benefit-on-1-july-2001.md)
@@ -227,9 +237,6 @@
 - [Section 59C: Rates of young job seekers' allowances](sections/0059c-rates-of-young-job-seekers-allowances.md) *(repealed)*
 - [Section 59D: Spouse of young job seeker's allowance recipient](sections/0059d-spouse-of-young-job-seeker-s-allowance-recipient.md) *(repealed)*
 - [Section 59E: Period for which young job seeker's allowance payable](sections/0059e-period-for-which-young-job-seeker-s-allowance-payable.md) *(repealed)*
-
-*Young job seeker's allowances*
-
 - [Section 60: Commencement of unemployment benefit, etc](sections/0060-commencement-of-unemployment-benefit-etc.md) *(repealed)*
 
 *Training benefits*
@@ -246,7 +253,7 @@
 - [Section 60FC: Independent youth benefits: persons enrolled in full-time course of secondary instruction](sections/0060fc-independent-youth-benefits-persons-enrolled-in-full-time-course-of-sec.md)
 - [Section 60FD: Independent youth benefits: sickness, injury, or disability](sections/0060fd-independent-youth-benefits-sickness-injury-or-disability.md)
 - [Section 60G: Rates of independent youth benefit](sections/0060g-rates-of-independent-youth-benefit.md)
-- [Section 60GAA: Period for which independent youth benefit payable](sections/0060gaa-period-for-which-independent-youth-benefit-payable.md)
+- [Section 60GAA: Period for which independent youth benefit payable](sections/0060gaa-period-for-which-independent-youth-benefit-payable.md) *(repealed)*
 - [Section 60GAB: Independent youth benefits: obligations](sections/0060gab-independent-youth-benefits-obligations.md)
 - [Section 60GAC: Department to explain obligations to beneficiaries](sections/0060gac-department-to-explain-obligations-to-beneficiaries.md)
 
@@ -288,8 +295,8 @@
 
 - [Section 61: Chief executive may grant emergency benefit in cases of hardship](sections/0061-chief-executive-may-grant-emergency-benefit-in-cases-of-hardship.md)
 - [Section 61A: Obligations of spouse or partner of person granted emergency benefit](sections/0061a-obligations-of-spouse-or-partner-of-person-granted-emergency-benefit.md)
-- [Section 61B: Special provisions in respect of additional benefits for dependent children](sections/0061b-special-provisions-in-respect-of-additional-benefits-for-dependent-chi.md) *(repealed)*
-- [Section 61C: Special powers of Director-General in respect of maintenance](sections/0061c-special-powers-of-director-general-in-respect-of-maintenance.md)
+- [Section 61B: Special provisions in respect of child supplements](sections/0061b-special-provisions-in-respect-of-child-supplements.md) *(repealed)*
+- [Section 61C: Special provisions in respect of inadequate maintenance](sections/0061c-special-provisions-in-respect-of-inadequate-maintenance.md)
 - [Section 61CA: Maintenance payable to Crown](sections/0061ca-maintenance-payable-to-crown.md)
 
 *Epidemics*
@@ -299,6 +306,9 @@
 - [Section 61CD: During epidemic benefits may be granted without normal investigations](sections/0061cd-during-epidemic-benefits-may-be-granted-without-normal-investigations.md)
 - [Section 61CE: Overseas epidemics affecting visitors to New Zealand](sections/0061ce-overseas-epidemics-affecting-visitors-to-new-zealand.md)
 - [Section 61CF: Special assistance for visitors affected by overseas epidemics](sections/0061cf-special-assistance-for-visitors-affected-by-overseas-epidemics.md)
+
+*Lump sum payments after death*
+
 - [Section 61D: Interpretation](sections/0061d-interpretation.md)
 - [Section 61DA: Restrictions on payment of funeral grants](sections/0061da-restrictions-on-payment-of-funeral-grants.md)
 - [Section 61DB: Payment of funeral grants where there is a surviving spouse or partner or children](sections/0061db-payment-of-funeral-grants-where-there-is-a-surviving-spouse-or-partner.md)
@@ -346,10 +356,13 @@
 - [Section 66A: Special exemption for severe disablement](sections/0066a-special-exemption-for-severe-disablement.md)
 - [Section 66B: Redundancy and retirement payments not to be taken into account in determining rates of benefits](sections/0066b-redundancy-and-retirement-payments-not-to-be-taken-into-account-in-det.md)
 - [Section 67: Exemption of income from domestic or nursing service](sections/0067-exemption-of-income-from-domestic-or-nursing-service.md) *(repealed)*
+
+**
+
 - [Section 68: Exemption of income from former home property](sections/0068-exemption-of-income-from-former-home-property.md)
 - [Section 68A: Special provisions applying to insurance payments](sections/0068a-special-provisions-applying-to-insurance-payments.md)
 - [Section 69: Power to increase rates of benefits payable to parents of deceased members of the forces or mercantile marine](sections/0069-power-to-increase-rates-of-benefits-payable-to-parents-of-deceased-mem.md)
-- [Section 69A: Telephone-rental concessions](sections/0069a-telephone-rental-concessions.md) *(repealed)*
+- [Section 69A: Telephone-service-rental allowance](sections/0069a-telephone-service-rental-allowance.md) *(repealed)*
 - [Section 69B: Television-licence-fee concessions](sections/0069b-television-licence-fee-concessions.md) *(repealed)*
 - [Section 69C: Disability allowance](sections/0069c-disability-allowance.md)
 - [Section 69D: Transition to work allowance](sections/0069d-transition-to-work-allowance.md) *(repealed)*
@@ -387,7 +400,7 @@
 - [Section 80BC: Seasonal workers made redundant after benefit commences](sections/0080bc-seasonal-workers-made-redundant-after-benefit-commences.md)
 - [Section 80BD: Ending of benefits](sections/0080bd-ending-of-benefits.md)
 - [Section 80C: Effect of sections 60H to 60M and section 80BA on entitlement to supplementary benefits and on spouses or partners](sections/0080c-effect-of-sections-60h-to-60m-and-section-80ba-on-entitlement-to-suppl.md)
-- [Section 80D: Benefit applications by claimants under Injury Prevention, Rehabilitation, and Compensation Act 2001](sections/0080d-benefit-applications-by-claimants-under-injury-prevention-rehabilitati.md)
+- [Section 80D: Benefit applications by claimants under Accident Compensation Act 2001](sections/0080d-benefit-applications-by-claimants-under-accident-compensation-act-2001.md)
 - [Section 81: Review of benefits](sections/0081-review-of-benefits.md)
 - [Section 82: Payment of benefits](sections/0082-payment-of-benefits.md)
 - [Section 82A: Duty to supply tax file number and consequence of failure to do so](sections/0082a-duty-to-supply-tax-file-number-and-consequence-of-failure-to-do-so.md)
@@ -414,17 +427,6 @@
 
 > Part 1A: repealed, on 1 October 1986, by section 17(1)(a) of the Social Security Amendment Act 1986 (1986 No 39).
 
-- [Section 86A: Interpretation](sections/0086a-interpretation.md) *(repealed)*
-- [Section 86B: Family care grants](sections/0086b-family-care-grants.md) *(repealed)*
-- [Section 86C: Entitlement to family care grants](sections/0086c-entitlement-to-family-care-grants.md) *(repealed)*
-- [Section 86D: Rates of family care grants](sections/0086d-rates-of-family-care-grants.md) *(repealed)*
-- [Section 86E: Special family care grants](sections/0086e-special-family-care-grants.md) *(repealed)*
-- [Section 86F: Rates of grants may be altered by Order in Council](sections/0086f-rates-of-grants-may-be-altered-by-order-in-council.md) *(repealed)*
-- [Section 86G: Person to whom family care grant payable](sections/0086g-person-to-whom-family-care-grant-payable.md) *(repealed)*
-- [Section 86H: Commencement of family care grants](sections/0086h-commencement-of-family-care-grants.md) *(repealed)*
-- [Section 86I: Duration of family care grants](sections/0086i-duration-of-family-care-grants.md) *(repealed)*
-- [Section 86J: Review of grants](sections/0086j-review-of-grants.md) *(repealed)*
-- [Section 86K: Cessation of family care grants](sections/0086k-cessation-of-family-care-grants.md) *(repealed)*
 - [Section 86L: Renewal of family care grants](sections/0086l-renewal-of-family-care-grants.md) *(repealed)*
 - [Section 86M: Duty to advise change of circumstances, etc, affecting entitlement to grant](sections/0086m-duty-to-advise-change-of-circumstances-etc-affecting-entitlement-to-gr.md) *(repealed)*
 - [Section 86N: Method of ascertaining income](sections/0086n-method-of-ascertaining-income.md) *(repealed)*
@@ -437,13 +439,19 @@
 
 > Part 2 heading: replaced, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Heading : inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
+> Heading: inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
+
+> Heading: replaced, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 > Heading: repealed, on 27 September 2010, by section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 > Heading: repealed, on 1 July 2001, by section 34 of the Social Security Amendment Act 2001 (2001 No 1).
 
 > Heading: repealed, on 27 September 2010, by section 24 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+
+> Heading: inserted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+
+> Heading: inserted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 - [Section 87: Purposes of this Part](sections/0087-purposes-of-this-part.md) *(repealed)*
 - [Section 88: Overview of this Part](sections/0088-overview-of-this-part.md) *(repealed)*
@@ -514,6 +522,7 @@
 - [Section 118: Penalties for failure to participate in organised activity to satisfaction of chief executive](sections/0118-penalties-for-failure-to-participate-in-organised-activity-to-satisfac.md) *(repealed)*
 - [Section 119: Calculation of failure rate](sections/0119-calculation-of-failure-rate.md)
 - [Section 120: Modified effect in some cases of sanctions on rate of benefit for people married or in civil union or de facto relationship](sections/0120-modified-effect-in-some-cases-of-sanctions-on-rate-of-benefit-for-peop.md)
+- [Section 120A: Costs incurred by Authority](sections/0120a-costs-incurred-by-authority.md) *(repealed)*
 - [Section 121: Effect of sanctions on benefit of sole parent](sections/0121-effect-of-sanctions-on-benefit-of-sole-parent.md)
 
 *General provisions*
@@ -569,6 +578,14 @@
 
 > Part 4: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 
+> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+> Heading: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
 - [Section 136AA: Purpose of this Part](sections/0136aa-purpose-of-this-part.md)
 - [Section 136AB: Overview of this Part](sections/0136ab-overview-of-this-part.md)
 - [Section 136: Interpretation](sections/0136-interpretation.md)
@@ -607,8 +624,8 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/0001.md) *(repealed)*
-- [Schedule 2](schedules/0002.md) *(repealed)*
+- [Schedule 1: Rates of superannuation benefits](schedules/0001-rates-of-superannuation-benefits.md) *(repealed)*
+- [Schedule 2: Rates of age benefits](schedules/0002-rates-of-age-benefits.md) *(repealed)*
 - [Schedule 3: Rates of widows' benefits](schedules/0003-rates-of-widows-benefits.md)
 - [Schedule 4: Maximum rates of orphans' benefits and unsupported childs' benefits](schedules/0004-maximum-rates-of-orphans-benefits-and-unsupported-childs-benefits.md)
 - [Schedule 5: Rates of family benefits](schedules/0005-rates-of-family-benefits.md) *(repealed)*
@@ -616,17 +633,17 @@
 - [Schedule 7: Rates of miners' benefits and miners' widows' benefits](schedules/0007-rates-of-miners-benefits-and-miners-widows-benefits.md) *(repealed)*
 - [Schedule 8: Rates of benefit payable to person receiving a sickness benefit immediately before 1 July 1998](schedules/0008-rates-of-benefit-payable-to-person-receiving-a-sickness-benefit-immedi.md) *(repealed)*
 - [Schedule 9: Rates of unemployment benefits and sickness benefits](schedules/0009-rates-of-unemployment-benefits-and-sickness-benefits.md)
-- [Schedule 10: Special income exemption in respect of sick benefits from friendly or like society (New Zealand Superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)](schedules/0010-special-income-exemption-in-respect-of-sick-benefits-from-friendly-or.md)
+- [Schedule 10: Special income exemption in respect of sick benefits from friendly or like society (New Zealand superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)](schedules/0010-special-income-exemption-in-respect-of-sick-benefits-from-friendly-or.md)
 - [Schedule 11: Special income exemption in respect of earnings from domestic and nursing service](schedules/0011-special-income-exemption-in-respect-of-earnings-from-domestic-and-nurs.md) *(repealed)*
 - [Schedule 12: Maximum increase in rate of benefit payable to parent of deceased member of forces or mercantile marine](schedules/0012-maximum-increase-in-rate-of-benefit-payable-to-parent-of-deceased-memb.md)
 - [Schedule 13: Enactments repealed](schedules/0013-enactments-repealed.md)
 - [Schedule 14: Child supplements](schedules/0014-child-supplements.md) *(repealed)*
-- [Schedule 15: Maximum rate of rehabilitation allowances](schedules/0015-maximum-rate-of-rehabilitation-allowances.md) *(repealed)*
+- [Schedule 15: Maximum rate of rehabilitation allowance](schedules/0015-maximum-rate-of-rehabilitation-allowance.md) *(repealed)*
 - [Schedule 16: Rates of domestic purposes benefits](schedules/0016-rates-of-domestic-purposes-benefits.md)
 - [Schedule 17: Rates of domestic purposes benefits](schedules/0017-rates-of-domestic-purposes-benefits.md)
 - [Schedule 18: Accommodation supplement](schedules/0018-accommodation-supplement.md)
 - [Schedule 19: Rates of child disability allowance and disability allowance](schedules/0019-rates-of-child-disability-allowance-and-disability-allowance.md)
-- [Schedule 20: Rates of contribution by liable parents to cost of domestic purposes benefit](schedules/0020-rates-of-contribution-by-liable-parents-to-cost-of-domestic-purposes-b.md) *(repealed)*
+- [Schedule 20: Rates of contributions by liable parents to cost of domestic purposes benefit](schedules/0020-rates-of-contributions-by-liable-parents-to-cost-of-domestic-purposes.md) *(repealed)*
 - [Schedule 21: Rates of family care grants](schedules/0021-rates-of-family-care-grants.md) *(repealed)*
 - [Schedule 22: Rates of benefits payable to long-term hospital patients](schedules/0022-rates-of-benefits-payable-to-long-term-hospital-patients.md)
 - [Schedule 23: Transition to work allowance](schedules/0023-transition-to-work-allowance.md) *(repealed)*

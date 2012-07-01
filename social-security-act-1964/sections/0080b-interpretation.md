@@ -14,7 +14,7 @@ In this section and in sections 80BA to 80BC and in Schedule 28—
 
 - **(b)** in any other case, the period of 26 weeks immediately before the later of the dates referred to in subparagraphs (i) and (ii) of paragraph (a)
 
-**average wage** means the *average wage* (as defined in section 3(1)) at the later of—
+**average wage** means the average wage (as defined in section 3(1)) at the later of—
 
 - **(a)** the date the person became entitled to receive the benefit; or
 
@@ -50,7 +50,7 @@ In this section and in sections 80BA to 80BC and in Schedule 28—
 
   - **(xiii)**
 
-- **(b)** the amount of any tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007:
+- **(b)** the amount of any tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007
 
 **redundancy payment** means a payment (before the deduction of income tax) made in relation to the termination of a person's employment if—
 
@@ -76,11 +76,11 @@ but does not include—
 
   - **(i)** its articles of association, for a company registered under the Companies Act 1955; or
 
-  - **(ii)** Section 161 of the Companies Act 1993, for a company registered under that Act; or
+  - **(ii)** section 161 of the Companies Act 1993, for a company registered under that Act; or
 
 - **(h)** any retirement payment
 
-**retirement payment** means a payment (before the deduction of income tax) made because of the termination of a person's employment on his or her retirement paid in one or more lump sums or on a periodical basis; but does not include—
+**retirement payment** means a payment (before the deduction of income tax) made because of the termination of a person's employment on his or her retirement paid in 1 or more lump sums or on a periodical basis; but does not include—
 
 - **(a)** a payment solely because of a seasonal lay-off; or
 
@@ -98,7 +98,7 @@ but does not include—
 
   - **(i)** its articles of association, for a company registered under the Companies Act 1955; or
 
-  - **(ii)** Section 161 of the Companies Act 1993, for a company registered under that Act; or
+  - **(ii)** section 161 of the Companies Act 1993, for a company registered under that Act; or
 
 - **(f)** any payment from a superannuation fund or other similar payment
 
@@ -116,17 +116,15 @@ but does not include—
 
 - Section 80B: replaced, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80B *average income*: replaced, on 1 May 2005, by section 9(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B *average income calculation period*:replaced, on 1 May 2005, by section 9(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B *income* paragraph (a)(iv): replaced, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80B *income* paragraph (a)(v): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80B *income* paragraph (a)(vi): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80B *income* paragraph (a)(vii): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80B *average income calculation period*: replaced, on 1 May 2005, by section 9(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80B *income* paragraph (a)(iv): replaced, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80B *income* new paragraph (a)(v): inserted, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80B *income* new paragraph (a)(vI): inserted, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80B *income* paragraph (a)(v): replaced, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80B *income* paragraph (a)(vi): replaced, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80B *income* paragraph (a)(vii): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80B *income* paragraph (a)(x): repealed, on 15 April 2005, by section 9(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B *income*paragraph (a)(xii): repealed, on 17 May 2001, by section 7(3) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 80B *income* paragraph (a)(xiIi): repealed, on 17 May 2001, by section 7(3) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 80B *income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 80B *income* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80B *income* paragraph (a)(xii): repealed, on 17 May 2001, by section 7(3) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 80B *income* paragraph (a)(xiii): repealed, on 17 May 2001, by section 7(3) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 80B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 80B *redundancy payment* paragraph (f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80B *retirement payment* paragraph (d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80B *specified income*: inserted, on 1 May 2005, by section 9(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).

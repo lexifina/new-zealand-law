@@ -4,7 +4,7 @@
 
   - **(a)** prescribe or provide for the setting of eligibility criteria for receiving temporary additional support:
 
-  - **(b)** prescribe amounts allowed for standard living costs that ought to be met from chargeable income (**standard costs**), or 1 or more means of calculating amounts of standard. costs, which may differ depending on—
+  - **(b)** prescribe amounts allowed for standard living costs that ought to be met from chargeable income (**standard costs**), or 1 or more means of calculating amounts of standard costs, which may differ depending on—
 
     - **(i)** whether the applicant or the applicant's spouse or partner, or both of them, is or are receiving a benefit or tax credit:
 
@@ -45,7 +45,10 @@
 ## History
 
 - Section 132AB: inserted, on 4 June 2004, by section 17 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 132AB(1)(b): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132AB(1)(e): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132AB(1)(f): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(i): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(ii): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(iii): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(b)(iv): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(e)(i): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AB(1)(f)(i): amended, on 26 April 2005, by section 4(1) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 132AB(2): amended, on 26 April 2005, by section 4(2) of the Social Security Amendment Act 2005 (2005 No 21).

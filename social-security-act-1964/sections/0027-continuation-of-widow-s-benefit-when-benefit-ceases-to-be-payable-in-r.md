@@ -1,4 +1,4 @@
-# Section 27: Continuation of benefit when benefit ceases to be payable in respect of children
+# Section 27: Continuation of widow's benefit when benefit ceases to be payable in respect of children
 
 *[repealed]*
 

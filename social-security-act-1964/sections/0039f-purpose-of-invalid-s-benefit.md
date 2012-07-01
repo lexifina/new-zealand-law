@@ -10,5 +10,4 @@
 
 ## History
 
-- First section 39F: repealed, on 1 October 1986, by section 10(1) of the Social Security Amendment Act 1986 (1986 No 39).
-- Second section 39F: inserted, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39F: replaced, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).

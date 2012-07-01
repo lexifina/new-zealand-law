@@ -28,4 +28,8 @@
 
 ## History
 
-- Section 70B: inserted, on 1 October 1991, by section 18(1) of the Social Security Amendment (No 2) Act 1991 (1991 No 78).
+- Section 70B: inserted, on 1 October 1991, by section 18(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 70B(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70B(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70B(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 70B(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

@@ -2,11 +2,11 @@
 
 - **(1)** The chief executive may request a person to whom this section applies—
 
-  - **(a)** to participate in one mandatory interview each year until the person is required to comply with the work test; and
+  - **(a)** to participate in 1 mandatory interview each year until the person is required to comply with the work test; and
 
-  - **(b)** to participate in one activity under subsection (2)(b), but only in the year before the date that the person's youngest dependent child attains the particular age giving rise to an obligation on that person to comply with the work test.
+  - **(b)** to participate in 1 activity under subsection (2)(b), but only in the year before the date that the person's youngest dependent child attains the particular age giving rise to an obligation on that person to comply with the work test.
 
-- **(2)** A work preparation exercise is either or both of the following:
+- **(2)** A *work preparation exercise* is either or both of the following:
 
   - **(a)** a mandatory interview by or on behalf of the chief executive:
 

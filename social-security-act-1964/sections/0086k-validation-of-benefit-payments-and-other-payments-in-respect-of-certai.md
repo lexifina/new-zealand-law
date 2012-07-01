@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 86K: inserted, on 24 August 2010, by section 17 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 86K: replaced, on 24 August 2010, by section 17 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

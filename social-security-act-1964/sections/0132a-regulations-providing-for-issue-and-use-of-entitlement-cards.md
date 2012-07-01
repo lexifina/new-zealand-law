@@ -18,9 +18,9 @@
 
     - **(iv)** placing time limits on the validity of entitlement cards:
 
-    - **(v)** placing obligations on holders to return entitlement cards to the Department:
+    - **(v)** placing obligations on holders to return entitlement cards to the department:
 
-    - **(vi)** Any other conditions relating to their use.
+    - **(vi)** any other conditions relating to their use.
 
   - **(d)** prescribing offences relating to the improper use of entitlement cards (other than a use which constitutes an offence under section 127), or for their non-return after their expiry, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $1,000 and, where the offence is a continuing one, a further amount not exceeding $50 for every day or part of a day during which the offence has continued.
 
@@ -28,7 +28,7 @@
 
   - **(a)** the cardholder's name:
 
-  - **(b)** an identifying number assigned by the Department to the cardholder:
+  - **(b)** an identifying number assigned by the department to the cardholder:
 
   - **(c)** a number or code indicating the cardholder's class of eligibility for the card:
 
@@ -52,8 +52,8 @@
 
 - Section 132A: inserted, on 1 August 1991, by section 22 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 132A(1)(ba): inserted, on 22 May 2007, by section 5(1) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
-- Section 132A(1)(c)(ii) : amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132A(1)(c)(iii) : amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132A(1)(c)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132A(1)(c)(iii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 132A(2): inserted, on 30 June 1993, by section 32 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 132A(2): amended, on 22 May 2007, by section 5(2) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
 - Section 132A(3): inserted, on 22 May 2007, by section 5(3) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).

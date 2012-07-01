@@ -4,11 +4,11 @@ The payment of a benefit under this Act shall not operate—
 
 - **(a)** to take away or restrict any liability imposed by the Family Proceedings Act 1980, the Child Support Act 1991, or any other Act on any person for the maintenance or support of any other person; or
 
-- **(b)** to affect the power of a Court to make any maintenance order under the Family Proceedings Act 1980 or any other Act; or
+- **(b)** to affect the power of a court to make any maintenance order under the Family Proceedings Act 1980 or any other Act; or
 
 - **(c)** to affect the power of the Commissioner of Inland Revenue to make an assessment of child support or domestic maintenance, or accept a voluntary agreement, under the Child Support Act 1991; or
 
-- **(d)** to affect the power of a Court to make an order under the Child Support Act 1991.
+- **(d)** to affect the power of a court to make an order under the Child Support Act 1991.
 
 ## History
 

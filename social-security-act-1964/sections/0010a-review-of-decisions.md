@@ -16,15 +16,15 @@
 
 - **(1C)** For the purposes of subsection (1), a person in respect of whom a decision or determination is made under Part 4 or under regulations made under section 155 is to be treated as a beneficiary.
 
-- **(2)** The Minister shall establish at least 1 benefits review committee for every office of the Department where decisions or recommendations in relation to the matters to which this Act applies are made or were made.
+- **(2)** The Minister shall establish at least 1 benefits review committee for every office of the department where decisions or recommendations in relation to the matters to which this Act applies are made or were made.
 
 - **(3)** Every benefits review committee shall consist of—
 
-  - **(a)** a person resident in or closely connected with the office of the Department where decisions or recommendations in relation to the matters to which this Act applies are made or were made appointed by the Minister to represent the interests of the community on the committee:
+  - **(a)** a person resident in or closely connected with the office of the department where decisions or recommendations in relation to the matters to which this Act applies are made or were made appointed by the Minister to represent the interests of the community on the committee:
 
   - **(b)**
 
-  - **(c)** 2 officers of the Department appointed by the chief executive—
+  - **(c)** 2 officers of the department appointed by the chief executive—
 
     - **(i)** from time to time; or
 
@@ -38,11 +38,11 @@
 
   - **(c)** shall not be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of his or her membership of the benefits review committee.
 
-- **(5)** All secretarial and administrative services required for the purposes of the review committee shall be supplied by the Department.
+- **(5)** All secretarial and administrative services required for the purposes of the review committee shall be supplied by the department.
 
 - **(6)** At any meeting of the review committee the quorum shall be the total membership, and the decision of any 2 members of the review committee shall be the decision of the committee.
 
-- **(7)** No officer of the Department shall act as a member of the review committee if that officer was involved in the decision being reviewed.
+- **(7)** No officer of the department shall act as a member of the review committee if that officer was involved in the decision being reviewed.
 
 - **(8)** As soon as practicable after receiving an application for review the review committee shall review the decision and may, in accordance with this Act, confirm, vary, or revoke the decision.
 

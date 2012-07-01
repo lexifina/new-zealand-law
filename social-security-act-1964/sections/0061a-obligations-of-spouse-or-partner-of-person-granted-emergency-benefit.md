@@ -24,8 +24,7 @@
 
 ## History
 
-- First section 61A and the preceding heading: repealed, on 1 October 1986, by section 14(1)(a) of the Social Security Amendment Act 1986 (1986 No 39).
-- New section 61A: inserted, on 1 February 1999, by section 73 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61A: inserted, on 1 February 1999, by section 73 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61A heading: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61A(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61A(1)(b): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

@@ -1,4 +1,4 @@
-# Schedule 20: Rates of contribution by liable parents to cost of domestic purposes benefit
+# Schedule 20: Rates of contributions by liable parents to cost of domestic purposes benefit
 
 *[repealed]*
 

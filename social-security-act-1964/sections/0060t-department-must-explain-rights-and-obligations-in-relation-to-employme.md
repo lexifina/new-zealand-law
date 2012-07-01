@@ -14,7 +14,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 
 ## History
 
-- Section 60T: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60T: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60T heading: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60T: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60T(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

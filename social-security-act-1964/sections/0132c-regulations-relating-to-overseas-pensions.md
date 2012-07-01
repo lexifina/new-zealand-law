@@ -49,8 +49,13 @@
 ## History
 
 - Section 132C: inserted, on 2 September 1996, by section 5 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Section 132C(1)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 132C(1)(g): replaced, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Section 132C(h): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Section 132C(i): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
-- Section 132C(j): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 132C(1)(g)(i): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(g)(iv): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(g)(vi): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 132C(1)(h): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 132C(1)(i): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 132C(1)(j): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
 - Section 132C(2): inserted, on 28 March 1998, by section 3(2) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).

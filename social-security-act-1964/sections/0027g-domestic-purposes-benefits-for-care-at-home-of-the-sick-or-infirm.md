@@ -1,8 +1,8 @@
-# Section 27G: Domestic purposes benefits for care at home of sick or infirm
+# Section 27G: Domestic purposes benefits for care at home of the sick or infirm
 
-- **(1)** In this section, **patient** means any sick or infirm person receiving the full time care and attention of an applicant for a domestic purposes benefit.
+- **(1)** In this section, **patient** means any sick or infirm person receiving the full-time care and attention of an applicant for a domestic purposes benefit.
 
-- **(2)** Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
+- **(2)** Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full-time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
 
   - **(a)** hospital care, rest home care, or residential disability care, within the meaning of the Health and Disability Services (Safety) Act 2001; or
 
@@ -25,8 +25,9 @@
 - Section 27G: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 27G(2): replaced, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 27G(2A): inserted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27G(3): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27G(3): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27G(3): amended, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 27G(3): amended, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 27G(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 27G(3): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27G(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 27G(4A): inserted, on 1 April 1997, by section 8 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 27G(5): repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

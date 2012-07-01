@@ -44,7 +44,7 @@
 
 - **(7)** Where the chief executive fails to comply, in relation to any individual, with subsection (4) or with any of the provisions of the sections or rules applied by subsection (6), the failure shall, for the purposes of Part 8 of the Privacy Act 1993, be deemed to constitute a failure to comply with the provisions of Part 10 of that Act.
 
-- **(8)** In this section, **information matching programme** means the comparison of information obtained pursuant to subsection (1) with other personal information held by the Department for the purpose of producing or verifying information about an identifiable individual; and expressions otherwise defined in section 97 of the Privacy Act 1993 shall have the meanings so defined, with any necessary modifications.
+- **(8)** In this section, **information matching programme** means the comparison of information obtained pursuant to subsection (1) with other personal information held by the department for the purpose of producing or verifying information about an identifiable individual; and expressions otherwise defined in section 97 of the Privacy Act 1993 shall have the meanings so defined, with any necessary modifications.
 
 - **(9)** Nothing in this section shall limit or affect the provisions of section 103(1A) of the Privacy Act 1993.
 

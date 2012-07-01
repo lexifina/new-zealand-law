@@ -35,6 +35,6 @@
 ## History
 
 - Section 123B: replaced, on 1 July 2001, by section 41 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 123B(1)(b)(i): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 123B(1)(b)(i): replaced, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 123B(5)(a): amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 123B(7): amended, on 26 September 2002, by section 26 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 123B(7): amended, on 26 September 2002, by section 26 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

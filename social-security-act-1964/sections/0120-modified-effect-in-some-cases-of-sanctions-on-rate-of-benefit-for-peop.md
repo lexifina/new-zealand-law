@@ -4,7 +4,7 @@
 
   - **(a)** it applies to only half the applicable rate of the benefit before any abatement on account of income; and
 
-  - **(b)** the other spouse or partner is entitled to receive half of that rate (and the appropriate Income Test applies to that rate, but at half the abatement rate in that test).
+  - **(b)** the other spouse or partner is entitled to receive half of that rate (and the appropriate income test applies to that rate, but at half the abatement rate in that test).
 
 - **(1A)** If the reduction, suspension, or cancellation under section 117 of a benefit payable at a work-test married rate results from failures of both spouses or partners to comply with work test obligations, and they have no dependent children,—
 
@@ -12,11 +12,11 @@
 
   - **(b)** any amount of the benefit payable to the spouses or partners after that reduction, suspension, or cancellation is applied is subject to the appropriate income test but at half the abatement rate under that test.
 
-- **(2)** If the suspension or cancellation under section 60H or 117 of a benefit payable at a work-test married rate results from section 60H(3) applying to both work-tested spouses or partners or the failure of both work-tested spouses or partners in respect of whom the benefit is paid to comply with work-test obligations, and they have one or more dependent children,—
+- **(2)** If the suspension or cancellation under section 60H or 117 of a benefit payable at a work-test married rate results from section 60H(3) applying to both work-tested spouses or partners or the failure of both work-tested spouses or partners in respect of whom the benefit is paid to comply with work-test obligations, and they have 1 or more dependent children,—
 
   - **(a)** the suspension or cancellation applies to only half the applicable rate of the benefit before any abatement on account of income; and
 
-  - **(b)** the spouses or partners are entitled to receive half that rate (and the appropriate Income Test applies to that rate).
+  - **(b)** the spouses or partners are entitled to receive half that rate (and the appropriate income test applies to that rate).
 
 - **(3)** Section (2)(b) is subject to section 83.
 

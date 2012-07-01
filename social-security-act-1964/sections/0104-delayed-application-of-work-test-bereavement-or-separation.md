@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 104: repealed, on 10 March 2003, by section 25 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 104: repealed, on 10 March 2003, by section 25 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

@@ -10,13 +10,13 @@ In this Part, **date of means assessment** means,—
 
 - **(d)** in the case of a review under section 150(1)(c), the date, determined by the chief executive, on which the person's circumstances changed:
 
-- **(e)** in the case of a review under section 150(2), the date on which the chief executive initiated the review.
+- **(e)** in the case of a review under section 150(2), the date on which the chief executive initiated the review:
 
 - **(f)** in the case of a review under section 150(2A)—
 
   - **(i)** conducted by the chief executive in the event of a general adjustment of rates of benefits or allowances, the date of that general adjustment; or
 
-  - **(ii)** conducted as a result of advice received by the Department under section 149(1), the date on which that advice was received; or
+  - **(ii)** conducted as a result of advice received by the department under section 149(1), the date on which that advice was received; or
 
   - **(iii)** conducted by the chief executive in any other case, the date on which the chief executive initiated the review.
 

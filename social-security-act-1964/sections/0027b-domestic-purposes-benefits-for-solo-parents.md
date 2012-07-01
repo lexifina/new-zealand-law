@@ -2,7 +2,7 @@
 
 - **(1)** In this section the term **applicant** means—
 
-  - **(a)** a woman who is the mother of one or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, her spouse or partner:
+  - **(a)** a woman who is the mother of 1 or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, her spouse or partner:
 
   - **(b)** a single woman who is the mother of 1 or more dependent children:
 
@@ -61,7 +61,6 @@
 ## History
 
 - Section 27B: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27B(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(1)(a): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(1)(b): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(1)(c): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
@@ -72,9 +71,11 @@
 - Section 27B(1)(e)(iii): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 27B(1)(ea): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 27B(1)(f): replaced, on 23 June 1987, by section 11(1) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27B(2): replaced, on 23 June 1987 by section 11(2) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27B(2): replaced, on 23 June 1987, by section 11(2) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27B(2): amended, on 1 October 1998, b section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Subsection Section 27B(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 27B(2)(aa): inserted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27B(2)(a): replaced, on 1 August 1991, by section 4(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 27B(2)(a)(i): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(2)(c): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(2A): replaced, on 27 September 2010, by section 5 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

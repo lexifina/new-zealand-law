@@ -97,11 +97,12 @@
 ## History
 
 - Section 80: replaced, on 1 April 1997, by section 34 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 80(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 80(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 80(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 80(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 80(2): replaced, on 2 July 2007, by section 11(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(2)(a): amended, on 24 September 2007, by section 36 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(2)(a): amended, on 24 September 2007, by section 36(a) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(2)(a): amended, on 24 September 2007, by section 36(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(3): amended, on 2 July 2007, by section 11(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(4): replaced, on 26 September 2002, by section 15(2) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 80(5): amended, on 3 June 1998, by section 8(2) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
@@ -109,12 +110,10 @@
 - Section 80(5)(a): amended, on 1 July 2001, by section 43(2)(a) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(5)(b): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80(5)(b): amended, on 2 July 2007, by section 11(3) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(5)(c): amended, on 1 October 1998, by section 49(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(5)(c): amended, on 1 July 2001, by section 15(10)(a) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(5)(c)(ii): amended, on 1 October 1998, by section 49(1)(c) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(5)(ca): inserted, on 1 July 2004, by section 15 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 80(5)(d)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50) .
-- Section 80(5)(d)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 80(5)(d)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 80(6): repealed, on 1 July 2001, by section 43(2)(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(7): repealed, on 1 July 2001, by section 43(2)(b) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -122,8 +121,9 @@
 - Section 80(8)(b): amended, on 1 July 2001, by section 43(2)(c) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(8)(c): replaced, on 7 July 2010, by section 13 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 80(9): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(10): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80(11): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(12): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(14)(a): amended, on 1 October 1998, by section 49(1)(d) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(14)(a): amended, on 1 July 2001, by section 15(10)(b) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80(14)(a): amended, on 1 October 1998, by section 49(1)(d) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(14)(b): amended, on 15 April 2005, by section 8(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).

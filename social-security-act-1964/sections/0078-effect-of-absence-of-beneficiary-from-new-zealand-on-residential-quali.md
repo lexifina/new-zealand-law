@@ -7,3 +7,4 @@
 ## History
 
 - Section 78(2): replaced, on 9 February 1977, by section 26 of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 78(2): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).

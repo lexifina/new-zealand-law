@@ -1,8 +1,8 @@
-# Schedule 2
+# Schedule 2: Rates of age benefits
 
 *[repealed]*
 
-*Made under ss 18, 20*
+*Made under ss 18, 19, 20*
 
 ## History
 

@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 29: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Schedule 29: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

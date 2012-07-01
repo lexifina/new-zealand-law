@@ -14,7 +14,7 @@
 
   - **(a)** a lump sum payable under section 61DB or section 61DC or section 61DD:
 
-  - **(b)** any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d):
+  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)(d)
 
   **fine** means—
 
@@ -42,14 +42,13 @@
 
 - Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Section 126A heading: amended, on 23 July 2011, by section 4(1) of the Social Security Amendment Act 2011 (2011 No 48).
-- Section 126A: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(1) *benefit* paragraph (b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 126A(1) *chief executive*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(1) *fine*: replaced, on 13 February 2012, by section 4(2) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(2): amended, on 23 July 2011, by section 4(3) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(3): amended, on 23 July 2011, by section 4(4) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): amended, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 126A(3): replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(3A): inserted, on 23 July 2011, by section 4(5) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(4): replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(4): amended, on 23 July 2011, by section 4(6) of the Social Security Amendment Act 2011 (2011 No 48).

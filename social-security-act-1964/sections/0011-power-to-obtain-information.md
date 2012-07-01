@@ -2,11 +2,11 @@
 
 - **(1)** Subject to this section and to the code of conduct established under section 11B, the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court), in his or her official capacity,)—
 
-  - **(a)** to provide the Department or a specified employee of the Department with such information as the chief executive requires; or
+  - **(a)** to provide the department or a specified employee of the department with such information as the chief executive requires; or
 
-  - **(b)** to produce to the Department or to a specified employee of the Department any document in the custody of or under the control of that person, and to allow copies of or extracts from any such document to be made or taken; or
+  - **(b)** to produce to the department or to a specified employee of the department any document in the custody of or under the control of that person, and to allow copies of or extracts from any such document to be made or taken; or
 
-  - **(c)** to furnish to the Department or to a specified employee of the Department any copies or extracts from any document or record in the custody or under the control of that person—
+  - **(c)** to furnish to the department or to a specified employee of the department any copies or extracts from any document or record in the custody or under the control of that person—
 
   within a period (being not less than 5 working days after the notice is given) and in the manner specified in the notice, and without charge.
 
@@ -70,14 +70,14 @@
 - Section 11(1)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(2)(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 11(2)(a): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 11(2)(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 11(2)(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 11(2)(a): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 11(2)(d): replaced, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 11(2)(da): inserted, on 17 September 1997, by section 4(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(2)(e)(i): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 11(2)(f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 11(2)(f): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 11(2)(f): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 11(2)(f): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 11(2)(f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(3): amended, on 17 September 1997, by section 4(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(4): replaced, on 17 September 1997, by section 4(4) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

@@ -26,21 +26,30 @@
 
   - **((g))** the cost of the person's regular essential expenses (being expenses other than the cost of food, clothing, travel, running a motor vehicle, life insurance, house and contents insurance, hire purchase, entertainment, and personal savings), calculated on an annual basis.
 
-- **(2)** The chief executive must calculate the amount of the person's annual income and specified outgoings, and must deduct the amount of the specified outgoings from the annual income.
-
-- **(3)** If the result of the calculation specified in clause 2 is $0 or less than $0, the chief executive must assess the amount the person is required to contribute towards the cost of the home-based disability support services supplied to that person as $0.
-
-- **(4)** If the result of the calculation specified in clause 2 is greater than $0 but less than the total cost of the home-based disability support services supplied to the person, the chief executive must assess that result as the amount the person is required to contribute towards the cost of those services.
-
-- **(5)** If the result of the calculation specified in clause 2 is equal to or greater than the total cost of the home-based disability support services supplied to the person, the chief executive must assess the amount the person is required to contribute towards the cost of those services as the total cost of those services.
-
-- **(6)** The chief executive must convert an assessment made under clauses 3 to 5 to a weekly amount.
+> Schedule 30 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 30 clause 1(c)(i): replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 
-> Schedule 30 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- **(2)** The chief executive must calculate the amount of the person's annual income and specified outgoings, and must deduct the amount of the specified outgoings from the annual income.
+
+> Schedule 30 clause 2: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+- **(3)** If the result of the calculation specified in clause 2 is $0 or less than $0, the chief executive must assess the amount the person is required to contribute towards the cost of the home-based disability support services supplied to that person as $0.
+
+> Schedule 30 clause 3: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+- **(4)** If the result of the calculation specified in clause 2 is greater than $0 but less than the total cost of the home-based disability support services supplied to the person, the chief executive must assess that result as the amount the person is required to contribute towards the cost of those services.
+
+> Schedule 30 clause 4: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+- **(5)** If the result of the calculation specified in clause 2 is equal to or greater than the total cost of the home-based disability support services supplied to the person, the chief executive must assess the amount the person is required to contribute towards the cost of those services as the total cost of those services.
+
+> Schedule 30 clause 5: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+- **(6)** The chief executive must convert an assessment made under clauses 3 to 5 to a weekly amount.
+
+> Schedule 30 clause 6: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 ## History
 
-- Schedule 30: inserted, on 17 September 1997, by section 29 of the Social Security Amendment Act (No 4) 1997.
-- Schedule 30: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 30: inserted, on 17 September 1997, by section 29 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

@@ -14,17 +14,18 @@
 
 - **(5)** In the exercise of its powers under this section the Authority may receive as evidence any statement, document, information, or matter which in the opinion of the Authority may assist it to deal with the matters before it, whether or not the same would be admissible in a court of law.
 
-- **(6)** The Authority shall, within the scope of its jurisdiction, be deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908, and subject to the provisions of this Act, all the provisions of the Act, except sections 2, 10, 11, and 12, shall apply accordingly.
+- **(6)** The Authority shall, within the scope of its jurisdiction, be deemed to be a commission of inquiry under the Commissions of Inquiry Act 1908, and subject to the provisions of this Act, all the provisions of the Act, except sections 2, 10, 11, and 12, shall apply accordingly.
 
 - **(7)** Subject to subsection (2) of section 12I, in the determination of any appeal the Authority may confirm, modify, or reverse the decision or determination appealed against.
 
-- **(8)** Notwithstanding the provisions of subsection (7) , the Authority may refer to the chief executive for further consideration, the whole or any part of the matter to which an appeal relates, and where any matter is so referred the Authority shall advise the chief executive of its reasons for so doing and shall give such directions as it thinks just as to the rehearing or reconsideration or otherwise of the whole or any part of the matter that is so referred.
+- **(8)** Notwithstanding the provisions of subsection (7), the Authority may refer to the chief executive for further consideration, the whole or any part of the matter to which an appeal relates, and where any matter is so referred the Authority shall advise the chief executive of its reasons for so doing and shall give such directions as it thinks just as to the rehearing or reconsideration or otherwise of the whole or any part of the matter that is so referred.
 
 ## History
 
-- Section 12M: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12M(1)(a): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(1)(b): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(2): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(4): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12M(8): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12M(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(1)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(1)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12M(8): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

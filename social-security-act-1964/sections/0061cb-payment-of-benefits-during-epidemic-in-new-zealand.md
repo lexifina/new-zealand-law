@@ -28,7 +28,7 @@
 
   - **(d)** cause payments under benefits to be made to people at a rate—
 
-    - **(i)** higher than a lower rate to which they would otherwise be entitled (being a lower rate resulting from one or more of the following:
+    - **(i)** higher than a lower rate to which they would otherwise be entitled (being a lower rate resulting from 1 or more of the following:
 
       - **(A)** a reduction or variation of a rate of benefit:
 
@@ -46,7 +46,7 @@
 
 - **(3)** A benefit granted or reinstated under paragraph (b) or paragraph (c) of subsection (2) must be treated as having ended when the period concerned expires, unless its holder has or has again become entitled to be granted it.
 
-- **(4)** Subsection (2) overrides every provision of this Act to contrary.
+- **(4)** Subsection (2) overrides every provision of this Act to the contrary.
 
 ## History
 

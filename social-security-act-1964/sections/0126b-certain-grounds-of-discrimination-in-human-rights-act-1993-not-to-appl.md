@@ -23,7 +23,7 @@ to anything done, before 31 December 2001, which—
 ## History
 
 - Section 126B: inserted, on 17 September 1997, by section 25 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 126B: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126B: amended, on 1 October 1999, by section 7(a) of the Human Rights Amendment Act 1999 (1999 No 100).
+- Section 126B(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126B(c)(i): amended, on 1 October 1999, by section 7(b) of the Human Rights Amendment Act 1999 (1999 No 100).
 - Section 126B(c)(ii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

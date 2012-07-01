@@ -8,7 +8,7 @@
 
   - **(b)** when required by the chief executive, to be available for, and take reasonable steps to obtain, full-time employment, to the satisfaction of the chief executive.
 
-- **(3)** The obligations of a person granted an independent youth benefit on the grounds stated in section 60F(6) are to participate when required by the chief executive in at least one approved activity (being an educational, training, or developmental activity) for at least 3 hours a week.
+- **(3)** The obligations of a person granted an independent youth benefit on the grounds stated in section 60F(6) are to participate when required by the chief executive in at least 1 approved activity (being an educational, training, or developmental activity) for at least 3 hours a week.
 
 - **(4)** A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in section 115A.
 
@@ -26,7 +26,7 @@
 
   - **(e)** a combination of any of the activities described in paragraphs (a) to (d)
 
-  **work-focused activity** means any of the following
+  **work-focused activity** means any of the following:
 
   - **(a)** attending and participating in an employment-related seminar provided by the department, or by any other person approved by the chief executive for the purpose:
 

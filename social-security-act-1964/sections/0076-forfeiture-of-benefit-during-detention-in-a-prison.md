@@ -6,7 +6,7 @@
 
 - **(3)** The chief executive may, in the chief executive's discretion, pay all or any part of the benefit to the spouse or partner of a beneficiary who has been so imprisoned or detained, or who has escaped from such imprisonment or detention, or to any responsible person for the benefit of the spouse or partner or of any dependent child or children of such a beneficiary.
 
-- **(4)** If a beneficiary is remanded in custody by a Court pending a further appearance before a Court, his benefit shall not be payable in respect of any period during which he is so in custody, but the chief executive may in the chief executive's discretion pay all or any part of the benefit in respect of that period after having regard to the beneficiary's financial circumstances and commitments.
+- **(4)** If a beneficiary is remanded in custody by a court pending a further appearance before a court, his benefit shall not be payable in respect of any period during which he is so in custody, but the chief executive may in the chief executive's discretion pay all or any part of the benefit in respect of that period after having regard to the beneficiary's financial circumstances and commitments.
 
 - **(5)** For the purposes of this section, the chief executive may in the chief executive's discretion regard as a period of imprisonment or detention in a prison, or a period of remand in custody, any period during which a person is a patient in a hospital within the meaning of section 75(1) while serving a sentence of imprisonment, preventive detention, or corrective training, or while remanded in custody.
 
@@ -16,13 +16,18 @@
 
 - Section 76: replaced, on 28 September 1982, by section 13(1) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 76 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 76(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 76(2): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 76(2): amended, on 1 April 1990, by section 14(15) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 76(3): amended, on 30 June 1993, by section 19(2) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 76(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 76(3): amended, on 30 June 1993, by section 19(2) of the Social Security Amendment Act 1993 (1993 No 57).
+- Section 76(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 76(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 76(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 76(6): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
-- New Section 76(6): inserted, on 30 June 1993, by section 19(3) of the Social Security Amendment Act 1993 (1993 No 57).
+- Section 76(6): inserted, on 30 June 1993, by section 19(3) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 76(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Second section 76(6): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

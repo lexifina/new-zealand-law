@@ -1,4 +1,4 @@
-# Section 61B: Special provisions in respect of additional benefits for dependent children
+# Section 61B: Special provisions in respect of child supplements
 
 *[repealed]*
 

@@ -24,3 +24,4 @@
 
 - Section 60FC: inserted, on 1 January 1998, by section 13(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 60FC(3)(b): amended, on 1 July 2001, by section 18 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 60FC(3)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

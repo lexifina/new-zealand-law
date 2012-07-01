@@ -29,5 +29,6 @@
 ## History
 
 - Section 61D: replaced, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78)
-- Section 61D(1) *non-assessable assets*: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61D(1) *assessable estate* paragraph (a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61D(1) *child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 61D(1) *non-assessable assets*: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

@@ -24,6 +24,6 @@ The following payments or other sums are debts due to the Crown:
 
 ## History
 
-- Section 85A: inserted, on 26 September 2002, by section 21 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 85A(f): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 85A: inserted, on 26 September 2002, by section 21 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 85A(f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 85A(f): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

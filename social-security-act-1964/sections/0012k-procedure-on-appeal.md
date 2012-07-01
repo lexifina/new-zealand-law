@@ -24,7 +24,7 @@
 
 - **(3)** Either before or immediately after the lodging of the notice of appeal, a copy of it shall be left with or sent to the chief executive.
 
-- **(4)** As soon as possible after the receipt of the copy of the notice of appeal by the chief executive, he or she shall send to the Secretary of the Appeal Authority—
+- **(4)** As soon as possible after the receipt of the copy of the notice of appeal by the chief executive, the chief executive shall send to the Secretary of the Appeal Authority—
 
   - **(a)** any application, documents, written submissions, statements, reports, and other papers lodged with, received by, or prepared for, the chief executive and relating to the decision or determination appealed against;
 
@@ -42,7 +42,7 @@
 
 - **(7)** As soon as conveniently may be after the receipt of any appeal, the Appeal Authority shall, unless it considers that the appeal can be properly determined without a hearing, fix a time and place for the hearing of the appeal, and shall give not less than 10 clear days' notice thereof to the appellant and to the chief executive.
 
-- **(8)** At the hearing of any appeal the chief executive may be represented by counsel or by an officer of the Department and any other party may appear and act personally or by counsel or any duly authorised representative.
+- **(8)** At the hearing of any appeal the chief executive may be represented by counsel or by an officer of the department and any other party may appear and act personally or by counsel or any duly authorised representative.
 
 - **(9)** Proceedings before the Authority shall not be held bad for want of form.
 
@@ -62,4 +62,10 @@
 - Section 12K(1C)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(4)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(4)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(4)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(8): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(11): amended, on 17 September 1997, by section 7(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

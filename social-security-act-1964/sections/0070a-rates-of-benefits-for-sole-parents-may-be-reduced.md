@@ -72,16 +72,14 @@
 
 ## History
 
-- Section 70A: replaced, on 1 July 1992, by section 9(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 70A: replaced, on 1 July 1992, by section 9(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 - Section 70A(1)(b)(iiia): repealed, on 15 April 2005, by section 7(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(1)(b)(iv): replaced, on 1 July 2001, by section 15(8) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 70A(1)(b)(v): repealed, on 1 October 1998, by section 45 of the Social Security Amendment Act 1998 (1998 No 19).
-- New section 70A(1)(b)(v): inserted, on 1 July 2001, by section 15(8) of the Social Security Amendment Act 2001 (2001 No 1).
+- New section 70A(1)(b)(v): replaced, on 1 July 2001, by section 15(8) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 70A(1)(b)(va): repealed, on 1 October 1998, by section 45 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 70A(1)(c): replaced, on 15 April 2005, by section 7(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment (No 3) Act 1993 (1993 No 130).
-- Section 70A(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 70A(2): amended, on 10 April 1995, by section 55(a) of the Income Tax Act 1994 Amendment (No 2) Act 1995 (1995 No 21).
+- Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).
+- Section 70A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 70A(3)(ba): inserted, on 1 July 2005, by section 7(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(3)(bb): inserted, on 1 July 2005, by section 7(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(4): replaced, on 15 April 2005, by section 7(4) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).

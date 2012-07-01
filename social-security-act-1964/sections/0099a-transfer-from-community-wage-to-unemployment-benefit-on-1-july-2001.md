@@ -24,7 +24,7 @@
 
   - **(e)** a sanction applying under any of former sections 115 to 118.
 
-- **(4)** In this section, former section means a section of this Act as it was before 1 July 2001.
+- **(4)** In this section, *former section* means a section of this Act as it was before 1 July 2001.
 
 ## History
 

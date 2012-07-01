@@ -8,4 +8,4 @@ Any person who makes a deduction pursuant to a deduction notice shall be deemed 
 
 ## History
 
-- Section 86E: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86E: replaced, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

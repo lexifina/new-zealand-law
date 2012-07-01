@@ -18,7 +18,7 @@
 
 - **(3A)** For the purpose of subsection (1)(a), the chief executive must treat an unemployment benefit that expires under section 99AA, and an unemployment benefit re-granted to the beneficiary under section 99AB, as the same benefit.
 
-- **(4)** Nothing in subsection (1)(b)(ii) affects the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the the appropriate work test obligation or other obligation imposed by this Act.
+- **(4)** Nothing in subsection (1)(b)(ii) affects the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the appropriate work test obligation or other obligation imposed by this Act.
 
 - **(5)** In this section, **working day** means a day on which a person was required to work in the employment referred to in subsection (3).
 
@@ -29,9 +29,9 @@
 - Section 119(1)(a): replaced, on 1 July 2001, by section 37(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(1)(a): amended, on 27 September 2010, by section 26(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(1)(ab): inserted, on 27 September 2010, by section 26(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 119(2): amended, on 1 July 2001, by section 37(3) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(2): amended, on 24 September 2007, by section 42(3)(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(2): amended, on 24 September 2007, by section 42(3)(b) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 119(2): amended, on 1 July 2001, by section 37(3) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(3A): inserted, on 27 September 2010, by section 26(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(4): amended, on 24 September 2007, by section 42(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(5): amended, on 27 September 2010, by section 26(4) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

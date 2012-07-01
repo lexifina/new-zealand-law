@@ -1,6 +1,6 @@
 # Section 12G: Services for Appeal Authority
 
-The chief executive of the Department for Courts shall designate an officer of the Department for Courts to be secretary to the Appeal Authority, and shall provide such secretarial, recording, and clerical services as may be necessary to enable the Appeal Authority to discharge its functions.
+The chief executive of the Ministry of Justice shall designate an officer of the Ministry of Justice to be secretary to the Appeal Authority, and shall provide such secretarial, recording, and clerical services as may be necessary to enable the Appeal Authority to discharge its functions.
 
 ## History
 

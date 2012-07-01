@@ -1,4 +1,4 @@
-# Schedule 1
+# Schedule 1: Rates of superannuation benefits
 
 *[repealed]*
 

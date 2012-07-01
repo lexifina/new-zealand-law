@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 132AA: inserted, on 26 September 2002, by section 28 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 132AA: inserted, on 26 September 2002, by section 28 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

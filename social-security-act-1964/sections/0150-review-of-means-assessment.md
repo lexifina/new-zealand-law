@@ -39,7 +39,12 @@
 ## History
 
 - Section 150: inserted , on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 150(1)(c): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 150(1)(c)(i): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 150(1)(c)(ii): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 150(1)(c)(iii): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 150(2A): inserted, on 22 November 2006, by section 16(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(3): amended, on 22 November 2006, by section 16(2) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(4): replaced, on 22 November 2006, by section 16(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(4A): inserted, on 22 November 2006, by section 16(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 150(4B): inserted, on 22 November 2006, by section 16(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

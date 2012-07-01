@@ -2,101 +2,61 @@
 
 *Made under s 135(1)*
 
-### Finance Act (No 4) 1940 (1940 No 30)
+### Finance Act (No 4) 1940 (1940 No 30) (1957 Reprint, Vol 14, p 580)
 
-(1957 Reprint, Vol 14, p 580)
+*Amendment(s) incorporated in the Act(s)*.
 
-Part 2.
+### Finance Act 1941 (1941 No 4) (1957 Reprint, Vol 14, p 581)
 
-### Finance Act 1941 (1941 No 4)
+*Amendment(s) incorporated in the Act(s)*.
 
-(1957 Reprint, Vol 14, p 581)
+### Finance Act (No 3) 1944 (1944 No 31) (1957 Reprint, Vol 14, p 586)
 
-Part 2.
+*Amendment(s) incorporated in the Act(s)*.
 
-### Finance Act (No 3) 1944 (1944 No 31)
+### Finance Act (No 2) 1945 (1945 No 45) (1957 Reprint, Vol 14, p 590)
 
-(1957 Reprint, Vol 14, p 586)
+*Amendment(s) incorporated in the Act(s)*.
 
-Section 5.
+### Finance Act (No 2) 1948 (1948 No 78) (1957 Reprint, Vol 14, p 593)
 
-### Finance Act (No 2) 1945 (1945 No 45)
+*Amendment(s) incorporated in the Act(s)*.
 
-(1957 Reprint, Vol 14, p 590)
+### Finance Act (No 2) 1952 (1952 No 81) (1957 Reprint, Vol 14, p 602)
 
-Section 57.
-
-### Finance Act (No 2) 1948 (1948 No 78)
-
-(1957 Reprint, Vol 14, p 593)
-
-Part 3.
-
-### Finance Act (No 2) 1952 (1952 No 81)
-
-(1957 Reprint, Vol 14, p 602)
-
-Part 2.
+*Amendment(s) incorporated in the Act(s)*.
 
 ### Public Revenues Amendment Act 1963 (1963 No 46)
 
-Section 24.
+*Amendment(s) incorporated in the Act(s)*.
 
-### Social Security Act 1938 (1938 No 7)
+### Social Security Act 1938 (1938 No 7) (1957 Reprint, Vol 14, p 475)
 
-(1957 Reprint, Vol 14, p 475)
+### Social Security Amendment Act 1939 (1939 No 31) (1957 Reprint, Vol 14, p 578)
 
-### Social Security Amendment Act 1939 (1939 No 31)
+### Social Security Amendment Act 1940 (1940 No 5) (1957 Reprint, Vol 14, p 579)
 
-(1957 Reprint, Vol 14, p 578)
+### Social Security Amendment Act 1943 (1943 No 19) (1957 Reprint, Vol 14, p 583)
 
-### Social Security Amendment Act 1940 (1940 No 5)
+### Social Security Amendment Act 1945 (1945 No 11) (1957 Reprint, Vol 14, p 586)
 
-(1957 Reprint, Vol 14, p 579)
+### Social Security Amendment Act 1946 (1946 No 22) (1957 Reprint, Vol 14, p 590)
 
-### Social Security Amendment Act 1943 (1943 No 19)
+### Social Security Amendment Act 1947 (1947 No 28) (1957 Reprint, Vol 14, p 593)
 
-(1957 Reprint, Vol 14, p 583)
+### Social Security Amendment Act 1949 (1949 No 38) (1957 Reprint, Vol 14, p 594)
 
-### Social Security Amendment Act 1945 (1945 No 11)
+### Social Security Amendment Act 1950 (1950 No 49) (1957 Reprint, Vol 14, p 597)
 
-(1957 Reprint, Vol 14, p 586)
+### Social Security Amendment Act 1951 (1951 No 54) (1957 Reprint, Vol  14, p 600)
 
-### Social Security Amendment Act 1946 (1946 No 22)
+### Social Security Amendment Act 1954 (1954 No 69) (1957 Reprint, Vol 14, p 604)
 
-(1957 Reprint, Vol 14, p 590)
+### Social Security Amendment Act 1955 (1955 No 9) (1957 Reprint, Vol 14, p 606)
 
-### Social Security Amendment Act 1947 (1947 No 28)
+### Social Security Amendment Act (No 2) 1955 (1955 No 34) (1957 Reprint, Vol 14, p 608)
 
-(1957 Reprint, Vol 14, p 593)
-
-### Social Security Amendment Act 1949 (1949 No 38)
-
-(1957 Reprint, Vol 14, p 594)
-
-### Social Security Amendment Act 1950 (1950 No 49)
-
-(1957 Reprint, Vol 14, p 597)
-
-### Social Security Amendment Act 1951 (1951 No 54)
-
-(1957 Reprint, Vol 14, p 600)
-
-### Social Security Amendment Act 1954 (1954 No 69)
-
-(1957 Reprint, Vol 14, p 604)
-
-### Social Security Amendment Act 1955 (1955 No 9)
-
-(1957 Reprint, Vol 14, p 606)
-
-### Social Security Amendment Act (No 2) 1955 (1955 No 34)
-
-(1957 Reprint, Vol 14, p 608)
-
-### Social Security Amendment Act 1957 (1957 No 92)
-
-(1957 Reprint, Vol 14, p 609)
+### Social Security Amendment Act 1957 (1957 No 92) (1957 Reprint, Vol 14, p 609)
 
 ### Social Security Amendment Act 1958 (1958 No 46)
 

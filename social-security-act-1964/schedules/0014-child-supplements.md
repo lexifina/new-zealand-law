@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 14: repealed, on 6 August 1986, by section 14(1)(c) of the Social Security Amendment Act 1986 (1986 No 39).
+- Schedule 14: repealed, on 1 October 1986, by section 14(1)(c) of the Social Security Amendment Act 1986 (1986 No 39).

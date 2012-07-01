@@ -4,7 +4,7 @@
 
 - **(2)** If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in section 1A(a)(ii)) require him or her to do any or all of the following:
 
-  - **(a)** undertake one or more stated pre-benefit activities:
+  - **(a)** undertake 1 or more stated pre-benefit activities:
 
   - **(b)** at any time before an unemployment benefit commences, attend and participate in any interview for an opportunity of suitable employment to which the person is referred by the chief executive:
 

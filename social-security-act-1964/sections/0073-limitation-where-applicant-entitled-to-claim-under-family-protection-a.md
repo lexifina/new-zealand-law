@@ -10,8 +10,12 @@
 
 - Section 73 heading: amended, on 7 July 2010, by section 10(1) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 73(1): amended, on 7 July 2010, by section 10(2) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 73(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 73(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 73(1): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 73(1): amended, on 30 June 1993, by section 5(3)(e) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 73(1): amended, on 1 April 1990, by section 14(13) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 73(1): amended, on 1 April 1991, by section 27 of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 73(1): amended, on 30 June 1993, by section 5(3)(e) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 73(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 73(1): amended, on 9 February 1977, by section 23 of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 73(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 73(3): amended, on 7 July 2010, by section 10(3) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

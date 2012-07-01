@@ -1,6 +1,6 @@
 # Section 80C: Effect of sections 60H to 60M and section 80BA on entitlement to supplementary benefits and on spouses or partners
 
-- **(1)** A person is not entitled to receive an emergency benefit under section 61 of this Act, or an accommodation supplement under section 61EA of this Act, or temporary additional support under section 61G or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004, while—
+- **(1)** A person is not entitled to receive an emergency benefit under section 61, or an accommodation supplement under section 61EA, or temporary additional support under section 61G or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004, while—
 
   - **(a)** the person is subject to a non-entitlement period; or
 
@@ -16,10 +16,10 @@
 
 - Section 80C: inserted, on 1 August 1991, by section 21 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 80C heading: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 80C(1): replaced, on 1 July 1997, by section 36(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80C(1): replaced, on 1 April 1997, by section 36(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80C(1): amended, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 80C(1)(c): replaced, on 1 July 2001, by section 43(3) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80C(1A): inserted, on 1 July 1993, by section 22(2) of the Social Welfare (Transitional Provisions) Amendment Act (No 3) 1993 (1993 No 57).
-- Section 80C(2): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 80C(2): amended, on 1 July 1997, by section 36(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80C(1A): inserted, on 1 July 1993, by section 22(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 80C(2): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 80C(2): amended, on 1 April 1997, by section 36(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80C(2): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).

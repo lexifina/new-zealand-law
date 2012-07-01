@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 93A: repealed, on 1 July 1993, by section 24(1) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 93A: repealed, on 1 October 1986, by section 21(1) of the Social Security Amendment Act 1986 (1986 No 39).

@@ -8,7 +8,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   - **(i)** a pension or allowance granted to that person by reason of his own disablement; or
 
-  - **(ia)** a pension or payment granted under Part 6 of that Act; or.
+  - **(ia)** a pension or payment granted under Part 6 of that Act; or
 
   - **(ii)** a pension or a mother's allowance granted to that person as the widow of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine; or
 
@@ -18,7 +18,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   provided also that, if a mother's allowance is payable to a widow under the War Pensions Act 1954, the rate of benefit shall not exceed the benefit that could be paid to that widow if she had no dependent child or children:
 
-  provided further that any person may receive an invalid's benefit or a sickness benefit, or an independent youth benefit on the ground specified in section 60F(1)(c)(i), or a child disability allowance, in addition to a child's pension under section 36, section 62, or section 65 of the War Pensions Act 1954:
+  provided further that any person may receive an invalid's benefit or a sickness benefit, or an independent youth benefit on the ground specified in section 60F(6), or a child disability allowance, in addition to a child's pension under section 36, section 62, or section 65 of the War Pensions Act 1954:
 
 - **(c)** where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 
@@ -32,12 +32,13 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 72(b)(ia): inserted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 72(b)(ii): amended, on 20 October 1972, by section 24(2) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 72(b)(iii): amended, on 7 June 1967, by section 2(a) of the Social Security Amendment Act 1967 (1967 No 4).
-- Section 72(b) first proviso: repealed, on 1 April 1990, by section 14(11)(b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 72(b) first proviso: repealed, on 1 April 1990, by section 14(11)(b) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 72(b) second proviso: inserted, on 20 October 1972, by section 24(3) of the Social Security Amendment Act 1972 (1972 No 133).
-- Section 72(b) second proviso: amended, on 1 September 1998, by section 12(4)(c) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 72(b) second proviso: amended, on 1 October 1998, by section 47 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 72(b) second proviso: amended, on 1 July 2001, by section 15(1)(d) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 72(b) third proviso: inserted, on 20 October 1972, by section 24(3) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 72(b) third proviso: amended, on 1 July 2001, by section 15(1)(d) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 72(b) third proviso: amended, on 1 October 1998, by section 47 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 72(b) third proviso: amended, on 1 September 1998, by section 12(4)(c) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 72(b) third proviso: amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Section 72(b) third proviso: amended, on 11 October 1978, by section 21(2) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 72(c): replaced, on 1 April 1990, by section 14(11)(c) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 72(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

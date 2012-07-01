@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive may, from time to time, require a person to whom this section applies—
 
-  - **(a)** to attend and participate in one or more interviews with the chief executive for any or all of the following purposes:
+  - **(a)** to attend and participate in 1 or more interviews with the chief executive for any or all of the following purposes:
 
     - **(i)** identifying the matters referred to in subsection (2):
 
@@ -76,7 +76,7 @@
 
 ## History
 
-- Section 60Q: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Q: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60Q heading: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(a): replaced, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(ab): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -90,6 +90,8 @@
 - Section 60Q(1)(cb): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(d): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3)(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(3)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(3)(c): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3A): inserted, on 24 September 2007, by section 30(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(3A)(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3A)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

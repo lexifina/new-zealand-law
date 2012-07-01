@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 16: repealed, on 1 April 1989, by section 29 of the Finance Act 1989 (1989 No 13).
+- Section 16: repealed, on 1 April 1989, by section 29(1) of the Finance Act 1989 (1989 No 13).

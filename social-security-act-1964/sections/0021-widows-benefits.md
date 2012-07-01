@@ -8,9 +8,9 @@
 
     - **(i)** that she has had 1 or more children; and
 
-    - **(ii)** that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 15 years, or, in the alternative, that the aggregate of the periods of the duration of her marriage or marriages and any subsequent period during which she had the care and control of at least one of her children under 16 years of age was not less than 15 years; and
+    - **(ii)** that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 15 years, or, in the alternative, that the aggregate of the periods of the duration of her marriage or marriages and any subsequent period during which she had the care and control of at least 1 of her children under 16 years of age was not less than 15 years; and
 
-  - **(c)** every widow who, on the expiration of not less than 5 years after the date of her marriage, became a widow after she had attained the age of 50 years; and
+  - **(c)** every widow who, on the expiration of not less than 5 years after the date of her marriage, became a widow after she had attained the age of 50 years; and
 
   - **(d)** every widow (not being a widow to whom paragraph (c) applies) who satisfies all of the following conditions, namely:
 
@@ -71,14 +71,13 @@
 - Section 21(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 21(1)(a): amended, on 1 January 1984, by section 3(1) of the Social Security Amendment Act 1983 (1983 No 138).
 - Section 21(2): replaced, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(2A): replaced, on 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 21(2A): replaced, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2B): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2C): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2D): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 21(3): repealed, on 2 July 2007, by section 5 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 21(4): repealed, on 2 July 2007, by section 5 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(5): repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) 1990 (1990 No 26).
-- Section 21(6): amended by section 7(2) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 21(5): repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 21(6): replaced, on 2 July 2007, by section 5 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(7): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 21(8): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 21(7): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 21(8): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).

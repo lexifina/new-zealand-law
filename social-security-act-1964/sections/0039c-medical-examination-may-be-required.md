@@ -7,4 +7,8 @@
 ## History
 
 - Section 39C: inserted, on 18 October 1978, by section 9(1) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 39C: amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39C(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 39C(1): amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39C(1): amended, on 1 September 1998, by section 12(4)(b) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39C(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 39C(2): amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).

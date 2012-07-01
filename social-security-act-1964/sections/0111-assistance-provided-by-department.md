@@ -14,7 +14,7 @@
 
   - **(b)** there are no job seeker development activities or other activities specified in the agreement that would be more suitable for the beneficiary to undertake.
 
-- **(4)** If a beneficiary's job seeker agreement specifies other assistance that the Department will give the beneficiary, then the chief executive must provide that specified assistance, subject to any conditions set out in the job seeker agreement.
+- **(4)** If a beneficiary's job seeker agreement specifies other assistance that the department will give the beneficiary, then the chief executive must provide that specified assistance, subject to any conditions set out in the job seeker agreement.
 
 - **(5)** This section applies only in respect of a beneficiary to whom section 102A(1)(h) for the time being applies.
 

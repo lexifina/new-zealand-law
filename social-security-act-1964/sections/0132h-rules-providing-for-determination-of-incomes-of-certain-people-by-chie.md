@@ -73,4 +73,4 @@
 ## History
 
 - Section 132H: inserted, on 2 July 2007, by section 15 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 132H(2)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 132H(2)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -1,6 +1,6 @@
 # Section 12Q: Appeals to High Court on questions of law only
 
-- **(1)** Where any party to any proceedings before the Authority is dissatisfied with any determination of the Authority as being erroneous in point of law, he may appeal to the High Court by way of case stated for the opinion of the Court on a question of law only.
+- **(1)** Where any party to any proceedings before the Authority is dissatisfied with any determination of the Authority as being erroneous in point of law, he may appeal to the High Court by way of case stated for the opinion of the court on a question of law only.
 
 - **(2)**
 
@@ -18,14 +18,14 @@
 
 - **(8)** If within 14 days after the lodging of the notice of appeal, or within such time as may be allowed, the appellant does not lodge a case pursuant to subsection (4), the Chairman of the Authority may certify that the appeal has not been prosecuted.
 
-- **(9)** The Court or a Judge thereof may in its or his discretion, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the lodging of a notice of appeal or the stating of any case.
+- **(9)** The court or a Judge thereof may in its or his discretion, on the application of the appellant or intending appellant extend any time prescribed or allowed under this section for the lodging of a notice of appeal or the stating of any case.
 
-- **(10)** Subject to the provisions of this section, the case shall be dealt with in accordance with rules of Court.
+- **(10)** Subject to the provisions of this section, the case shall be dealt with in accordance with rules of court.
 
 ## History
 
-- Section 12Q: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12Q heading: amended, on 1 April 1980, by section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 12Q(1): amended, on 1 April 1980, by section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 12Q(2): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60)
-- Section 12Q(6): amended, on 1 April 1980, by section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12Q heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(2): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 12Q(6): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

@@ -2,7 +2,7 @@
 
 For the purpose of a person's means assessment as to income under section 147,—
 
-**income** means the following, and in every case is the income after deduction of income tax
+**income** means the following, and in every case is the income after deduction of income tax:
 
 - **(a)** the income of the person or his or her spouse or partner that is within the meaning given in section 3(1):
 
@@ -20,7 +20,7 @@ For the purpose of a person's means assessment as to income under section 147,�
 
 - **(e)**
 
-but does not include the following
+but does not include the following:
 
 - **(f)** the income of the person's spouse or partner that is earned by the personal effort of the spouse or partner:
 
@@ -34,23 +34,23 @@ but does not include the following
 
 - **(k)** any amount or type of income, or amount of a certain type of income, specified in regulations made under section 155
 
-**income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under section 155)
+**income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under section 155):
 
-- **(a)** $933, if the person is single; or
+- **(a)** $945, if the person is single; or
 
-- **(b)** $1,866, if the person's spouse or partner is a resident assessed as requiring care; or
+- **(b)** $1,890, if the person's spouse or partner is a resident assessed as requiring care; or
 
-- **(c)** $2,798 if the person's spouse or partner is not a resident assessed as requiring care
+- **(c)** $2,835 if the person's spouse or partner is not a resident assessed as requiring care
 
 ## History
 
-- Schedule 27 Part 3 *income* paragraph (a):amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income* paragraph (c): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income* paragraph (d): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income* paragraph (e): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income* paragraph (i): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5*income* paragraph (a): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5*income* paragraph (c): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5*income* paragraph (d): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5*income* paragraph (e): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5*income* paragraph (i): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 *income-from-assets exemption*: replaced, on 22 November 2006, by section 19(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2011, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
-- Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2011, by regulation 3(b) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
-- Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2011, by regulation 3(c) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
-- Schedule 27 Part 3 *personal allowance*: repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2012, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
+- Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2012, by regulation 3(b) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
+- Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2012, by regulation 3(c) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
+- Schedule 27 Part 3 clause 5*personal allowance*: repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

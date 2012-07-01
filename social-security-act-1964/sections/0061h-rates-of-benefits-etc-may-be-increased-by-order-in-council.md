@@ -6,15 +6,15 @@
 
   - **(aa)** amend section 69C(1)(c); and
 
-  - **(b)** amend the definitions, in section 3(1) of this Act, of the terms *Income Test 1*, *Income Test 2*, *Income Test 3*, and *Income Test 4*; and
+  - **(b)** amend the definitions, in section 3(1), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
 
-  - **(c)** amend Schedule 4 of the Social Welfare (Transitional Provisions) Act 1990; and.
+  - **(c)** amend Schedule 4 of the Social Welfare (Transitional Provisions) Act 1990; and
 
   - **(ca)** amend Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; and
 
   - **(d)** amend Schedules 3, 16, and 31, and Schedules 4, 6, 9, 17 to 19, 22, 23, 26, 27, and 28—
 
-  by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those Schedules, and by decreasing the amount of any average regional rental.
+  by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
 - **(1A)** An Order in Council made under subsection (1) may not increase the period of a benefit stand down for a given income.
 
@@ -34,21 +34,21 @@
 
 ## History
 
-- Section 61H: replaced, on 19 March 1990, by section 5 of the Social Security Amendment Act 1990 (1990 No 5).
+- Section 61H: replaced, on 19 March 1990, by section 3(1) of the Social Security Amendment Act 1990 (1990 No 5).
 - Section 61H(1): replaced, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61H(1): amended, on 1 July 1997, by section 3(1) of the Social Security Amendment Act 1997 (1997 No 21).
-- Section 61H(1): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61H(1): amended, on 4 June 2004, by section 12(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61H(1): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61H(1): amended, on 1 July 1997, by section 3(1) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61H(1)(aa): inserted, on 1 April 2001, by section 11 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 61H(1)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61H(1)(c): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 61H(1)(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 61H(1)(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 61H(1)(ca): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 61H(1)(d): replaced, on 1 February 1999, by section 74 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61H(1)(d): amended, on 4 June 2004, by section 12(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61H(1A): inserted, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61H(2): amended, on 1 July 1993, by section 12(3) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61H(2): amended, on 1 April 1997, by section 30(2) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61H(2): amended, on 1 July 1997, by section 3(2) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61H(2): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61H(2): amended, on 1 July 1997, by section 3(2) of the Social Security Amendment Act 1997 (1997 No 21).
+- Section 61H(2): amended, on 1 April 1997, by section 30(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 61H(2): amended, on 1 July 1993, by section 12(4) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 61H(7): inserted, on 1 July 1997, by section 3(3) of the Social Security Amendment Act 1997 (1997 No 21).
