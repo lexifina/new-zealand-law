@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 **registering authority** includes the following Commission and officers, and also includes any officer acting on behalf of the following Commission and officers:
 
-- **(a)** the Charities Commission under the Charities Act 2005:
+- **(a)** the chief executive under the Charities Act 2005:
 
 - **(b)** the Registrar of Incorporated Societies under the Incorporated Societies Act 1908:
 
@@ -75,3 +75,7 @@ In this Act, unless the context otherwise requires,—
 **Sports Minister** means the Minister responsible for the administration of the Sport and Recreation New Zealand Act 2002
 
 **ticket to a major event activity** means a ticket authorised by the major event organiser that permits entry to a major event activity.
+
+## History
+
+- Section 4 *registering authority* paragraph (a): amended, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
