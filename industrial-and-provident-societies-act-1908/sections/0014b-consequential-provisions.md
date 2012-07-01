@@ -2,11 +2,11 @@
 
 Where a society is registered as a company, or amalgamates with, or transfers all its engagements to a company,—
 
-- **(a)** The registry of the society under this Act shall cease and be cancelled by the Registrar; and
+- **(a)** the registry of the society under this Act shall cease and be cancelled by the Registrar; and
 
-- **(b)** All property (both real and personal), rights, interests, liabilities, contracts, engagements, and authorities of the society shall be the property (both real and personal), rights, interests, liabilities, contracts, engagements, and authorities of the company and shall be held or enforceable by, or in favour of the company, or against the company in priority against the property of the company over all other rights or claims against, or liabilities of, the company; and
+- **(b)** all property (both real and personal), rights, interests, liabilities, contracts, engagements, and authorities of the society shall be the property (both real and personal), rights, interests, liabilities, contracts, engagements, and authorities of the company and shall be held or enforceable by, or in favour of the company, or against the company in priority against the property of the company over all other rights or claims against, or liabilities of, the company; and
 
-- **(c)** Any action, arbitration, or proceeding pending or existing against the society may be prosecuted, continued, and enforced against the company.
+- **(c)** any action, arbitration, or proceeding pending or existing against the society may be prosecuted, continued, and enforced against the company.
 
 ## History
 

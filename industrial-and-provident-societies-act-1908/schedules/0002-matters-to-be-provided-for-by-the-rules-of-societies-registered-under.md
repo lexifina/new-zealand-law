@@ -1,6 +1,6 @@
 # Schedule 2: Matters to be provided for by the rules of societies registered under this Act
 
-*Made under Section 7*
+*Made under s 7*
 
 ## 1
 

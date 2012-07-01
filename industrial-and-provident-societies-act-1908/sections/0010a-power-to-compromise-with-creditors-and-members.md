@@ -5,19 +5,19 @@
 
 - **(2)** If a majority in number representing three-fourths in value of the creditors or class of creditors or members or class of members, as the case may be, voting in person or, where proxies are allowed, by proxy at the meeting agree to any compromise or arrangement, the compromise or arrangement shall, if sanctioned by the High Court, be binding on all the creditors or the class of creditors, or on the members or class of members, as the case may be, and also on the registered society, or, in the case of a registered society in liquidation, on the liquidator of the registered society.
 
-- **(3)** An order made under subsection (2) of this section shall have no effect until a sealed copy of the order has been delivered to the Registrar for registration, and a copy of every such order shall be annexed to every copy of the rules of the registered society issued after the order has been made.
+- **(3)** An order made under subsection (2) shall have no effect until a sealed copy of the order has been delivered to the Registrar for registration, and a copy of every such order shall be annexed to every copy of the rules of the registered society issued after the order has been made.
 
-- **(4)** If a registered society makes default in complying with subsection (3) of this section, the registered society and every officer of the registered society who is in default shall be liable on summary conviction to a fine not exceeding $2 for each copy in respect of which default is made.
+- **(4)** If a registered society makes default in complying with subsection (3), the registered society and every officer of the registered society who is in default shall be liable on summary conviction to a fine not exceeding $2 for each copy in respect of which default is made.
 
-- **(5)** In this section and in section 10B of this Act—
+- **(5)** In this section and in section 10B—
 
-  **Creditor** includes every person who has a claim that in the liquidation of a registered society would be admitted as a claim in accordance with Part 16 of the Companies Act 1993 (as applied by section 14 of the Industrial and Provident Societies Amendment Act 1952)
+  **creditor** includes every person who has a claim that in the liquidation of a registered society would be admitted as a claim in accordance with Part 16 of the Companies Act 1993 (as applied by section 14 of the Industrial and Provident Societies Amendment Act 1952)
 
-  **Officer of the registered society who is in default** means any officer of the registered society who—
+  **officer of the registered society who is in default** means any officer of the registered society who—
 
-  - **(a)** Knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in this section or in section 10B of this Act; or
+  - **(a)** knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in this section or in section 10B; or
 
-  - **(b)** Knew or ought to have known of the default, refusal, or contravention and did not take all reasonable steps to secure compliance by the registered society with the requirements specified or imposed by this section or section 10B of this Act.
+  - **(b)** knew or ought to have known of the default, refusal, or contravention and did not take all reasonable steps to secure compliance by the registered society with the requirements specified or imposed by this section or section 10B.
 
 ## History
 

@@ -1,10 +1,10 @@
 # Section 10B: Information as to compromises with creditors and members
 
-- **(1)** Where a meeting of creditors or any class of creditors or of members or any class of members is summoned under section 10A of this Act there shall—
+- **(1)** Where a meeting of creditors or any class of creditors or of members or any class of members is summoned under section 10A there shall—
 
-  - **(a)** With every notice summoning the meeting which is sent to a creditor or member, be sent also a statement explaining the effect of the compromise or arrangement and in particular stating any material interests of the officers of the registered society, whether as officers or as members or as creditors of the registered society or otherwise, and the effect thereon of the compromise or arrangement, in so far as it is different from the effect on the like interests of other persons; and
+  - **(a)** with every notice summoning the meeting which is sent to a creditor or member, be sent also a statement explaining the effect of the compromise or arrangement and in particular stating any material interests of the officers of the registered society, whether as officers or as members or as creditors of the registered society or otherwise, and the effect thereon of the compromise or arrangement, in so far as it is different from the effect on the like interests of other persons; and
 
-  - **(b)** In every notice summoning the meeting which is given by advertisement, be included either such a statement as aforesaid or a notification of the place at which and the manner in which creditors or members entitled to attend the meeting may obtain copies of such a statement as aforesaid.
+  - **(b)** in every notice summoning the meeting which is given by advertisement, be included either such a statement as aforesaid or a notification of the place at which and the manner in which creditors or members entitled to attend the meeting may obtain copies of such a statement as aforesaid.
 
 - **(2)** Where the compromise or arrangement affects the rights of debenture holders of the registered society, the said statement shall give the like explanation as respects the trustees of any deed for securing the debentures as it is required to give as respects the registered society's officers.
 
@@ -12,7 +12,7 @@
 
 - **(4)** Where a registered society makes default in complying with any requirement of this section, the registered society and every officer of the registered society who is in default shall be liable on summary conviction to a fine not exceeding $1,000, and for the purpose of this subsection any liquidator of the registered society and any trustee of a deed for securing any issue of debentures of the registered society shall be deemed to be an officer of the registered society:
 
-  Provided that a person shall not be liable under this subsection if that person shows that the default was due to the refusal of any other person, being an officer of the registered society or trustee for debenture holders, to supply the necessary particulars as to his interests.
+  provided that a person shall not be liable under this subsection if that person shows that the default was due to the refusal of any other person, being an officer of the registered society or trustee for debenture holders, to supply the necessary particulars as to his interests.
 
 - **(5)** It shall be the duty of any officer of the registered society and of any trustee for debenture holders of the registered society to give notice to the registered society of such matters relating to himself as may be necessary for the purposes of this section, and any person who makes default in complying with this subsection shall be liable on summary conviction to a fine not exceeding $100.
 

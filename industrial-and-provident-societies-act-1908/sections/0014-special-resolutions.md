@@ -2,11 +2,11 @@
 
 - **(1)** For the purposes of this Act, a special resolution is a resolution that is—
 
-  - **(a)** Passed by a majority of not less than 75 percent of such members of a society for the time being entitled under the rules to vote as are present in person or by proxy (where the rules allow proxies) at any general meeting of which notice, specifying the intention to propose such resolution, has been duly given according to the rules; and
+  - **(a)** passed by a majority of not less than 75% of such members of a society for the time being entitled under the rules to vote as are present in person or by proxy (where the rules allow proxies) at any general meeting of which notice, specifying the intention to propose such resolution, has been duly given according to the rules; and
 
-  - **(b)** Confirmed by a majority of such members for the time being entitled under the rules to vote as are present in person or by proxy at a subsequent general meeting, of which notice has been duly given, held not less than 14 days nor more than one month from the day of the meeting at which such resolution was first passed.
+  - **(b)** confirmed by a majority of such members for the time being entitled under the rules to vote as are present in person or by proxy at a subsequent general meeting, of which notice has been duly given, held not less than 14 days nor more than 1 month from the day of the meeting at which such resolution was first passed.
 
-- **(2)** For the purposes of subsection (1) of this section, a declaration by the chairperson of the meeting that the resolution has been carried shall be deemed conclusive evidence of that fact.
+- **(2)** For the purposes of subsection (1), a declaration by the chairperson of the meeting that the resolution has been carried shall be deemed conclusive evidence of that fact.
 
 ## History
 

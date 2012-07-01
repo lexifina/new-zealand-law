@@ -2,25 +2,25 @@
 
 With respect to the registry of societies the following provisions shall have effect:
 
-- **(a)** No society can be registered under this Act which does not consist of 7 persons at least:
+- **(a)** no society can be registered under this Act which does not consist of 7 persons at least:
 
-- **(b)** For the purpose of registry, an application to register the society, signed by 7 members and the secretary, and a written or printed copy of the rules, shall be sent to the Registrar:
+- **(b)** for the purpose of registry, an application to register the society, signed by 7 members and the secretary, and a written or printed copy of the rules, shall be sent to the Registrar:
 
-- **(c)** No society shall be registered under a name which is identical with that of any other society registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or so nearly resembles that name as to be calculated to deceive, except where that other society or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the society by the proposed name will not be contrary to the public interest:
+- **(c)** no society shall be registered under a name which is identical with that of any other society registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or so nearly resembles that name as to be calculated to deceive, except where that other society or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the society by the proposed name will not be contrary to the public interest:
 
-- **(ca)** Except with the consent of the High Court, no society shall be registered by a name which, in the opinion of the Registrar, is undesirable:
+- **(ca)** except with the consent of the High Court, no society shall be registered by a name which, in the opinion of the Registrar, is undesirable:
 
-- **(d)** The words Society Limited shall be the last words in the name of every society registered under this Act:
+- **(d)** the words Society Limited shall be the last words in the name of every society registered under this Act:
 
-- **(e)** The Registrar, on being satisfied that the requirements of this Act have been complied with, shall issue to the society an acknowledgment of registry in the form numbered (1) in Schedule 4 to this Act:
+- **(e)** the Registrar, on being satisfied that the requirements of this Act have been complied with, shall issue to the society an acknowledgment of registry in the form numbered (1) in Schedule 4:
 
 - **(f)**
 
 - **(g)**
 
-- **(h)** If the refusal of registry is overruled on appeal, an acknowledgment of registry shall thereupon be given to the society by the Registrar:
+- **(h)** if the refusal of registry is overruled on appeal, an acknowledgment of registry shall thereupon be given to the society by the Registrar:
 
-- **(i)** The acknowledgment of registry shall be conclusive evidence that the society therein mentioned is duly registered, unless it is proved that the registry of the society has been suspended or cancelled.
+- **(i)** the acknowledgment of registry shall be conclusive evidence that the society therein mentioned is duly registered, unless it is proved that the registry of the society has been suspended or cancelled.
 
 ## History
 
