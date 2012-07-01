@@ -8,8 +8,6 @@
 
   **board member**, in relation to a publicly-owned health and disability organisation, means a member of the board of that organisation
 
-  **CHFA** means the Crown Health Financing Agency continued by section 57
-
   **community and public health advisory committee** means a committee established under section 34
 
   **conflict of interest**, in relation to a person and a DHB, includes—
@@ -57,6 +55,8 @@
   **health services** means personal health services and public health services
 
   **hospital advisory committee** means a committee established under section 36
+
+  **HPA** means the Health Promotion Agency established by section 57
 
   **HQSC** means the Health Quality and Safety Commission established by section 59A(1)
 
@@ -110,7 +110,7 @@
 
   **publicly available**, in relation to a document, means that the document is promptly provided on request by any person on payment of a charge, if any, that is reasonable
 
-  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, CHFA, and HQSC
+  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, HPA, and HQSC
 
   **resident population**, in relation to a DHB, means the eligible people residing in the geographical area of the DHB (as specified in Schedule 1)
 
@@ -156,7 +156,7 @@
 
 - Section 6(1) *annual plan*: repealed, on 24 February 2011, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *board*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(1) *CHFA*: inserted, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) *CHFA*: repealed, on 1 July 2012, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *conflict of interest*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *conflict of interest* paragraph (a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *conflict of interest* paragraph (b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -168,8 +168,10 @@
 - Section 6(1) *good employer*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) *health professional body*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) *HPA*: inserted, on 1 July 2012, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *HQSC*: inserted, on 9 November 2010, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *RHMU*: repealed, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 6(1) *sitting day*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

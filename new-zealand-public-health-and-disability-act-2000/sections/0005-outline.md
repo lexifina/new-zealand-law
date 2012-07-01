@@ -37,7 +37,7 @@
 
 - **(6)** A statutory entity called the New Zealand Blood Service (*NZBS*) is established (Part 4—sections 54 to 56, and sections 61 to 69, and Schedule 6), and takes over functions relating to blood and controlled human substances from the company called New Zealand Blood Service Limited, which is dissolved (Part 7).
 
-- **(7)** A statutory entity called the Crown Health Financing Agency (*CHFA*) is continued (Part 4—sections 57 to 59, and sections 61 to 69, and Schedule 6), and continues to have functions (including the management of certain public health and disability sector assets and liabilities) given to it under any enactment or by the Minister of Health.
+- **(7)** A Crown entity called the Health Promotion Agency (*HPA*) is established (Part 4—sections 57 to 59).
 
 - **(7A)** A statutory entity called the Health Quality and Safety Commission (*HQSC*) is established (Part 4—sections 59A to 59E, 60, 61, 66, 67, and 69 and Schedule 6), and has functions that relate to the improvement of the quality and safety of health and disability support services.
 
@@ -55,6 +55,5 @@
 - Section 5(3)(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(7): amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-- Section 5(7): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(7): replaced, on 1 July 2012, by section 4 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 5(7A): inserted, on 9 November 2010, by section 4(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

@@ -56,6 +56,20 @@
 
 - **(4)** The Health Entitlement Card Regulations 1993 are deemed to have been made under subsection (3) and may be amended or revoked accordingly.
 
+- **(5)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+
+  - **(a)** providing for returns to be made by persons importing into or manufacturing in New Zealand any alcohol, or any class or kind of alcohol, for the purpose of ascertaining the amount of any levy payable under this Act, and providing for the verification of returns:
+
+  - **(b)** exempting any person or class of persons from paying any levy that would otherwise be payable under this Act in any case where the cost of assessing or collecting the levy exceeds the amount payable by way of the levy:
+
+  - **(c)** amending or replacing the table in Schedule 4B, and amending, omitting, or reinserting the description of the method for determining variable rates.
+
+- **(6)** Regulations under subsection (5)(c) may be made only—
+
+  - **(a)** for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996); and
+
+  - **(b)** after consultation with the Minister of Customs.
+
 ## History
 
 - Section 92(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -66,3 +80,5 @@
 - Section 92(1)(h): repealed, on 25 December 2002, by section 51(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 92(2): amended, on 24 February 2011, by section 23(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 92(3)(c)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 92(5): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Section 92(6): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).

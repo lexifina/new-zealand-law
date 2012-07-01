@@ -83,7 +83,9 @@
 
 ### Part 4: Other publicly-owned health and disability organisations
 
-> Heading: substituted, on 17 May 2005, by section 3 of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+> Heading: replaced, on 1 July 2012, by section 6 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+> Heading: inserted, on 1 July 2012, by section 6 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Heading: inserted, on 9 November 2010, by section 17 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
@@ -105,11 +107,15 @@
 - [Section 55: Functions of NZBS](sections/0055-functions-of-nzbs.md)
 - [Section 56: Membership of board](sections/0056-membership-of-board.md)
 
-*Crown Health Financing Agency*
+*Health Promotion Agency*
 
-- [Section 57: CHFA](sections/0057-chfa.md)
-- [Section 58: Functions of CHFA](sections/0058-functions-of-chfa.md)
-- [Section 59: Membership of board](sections/0059-membership-of-board.md)
+- [Section 57: Health Promotion Agency established](sections/0057-health-promotion-agency-established.md)
+- [Section 58: Functions, duties, and powers of HPA](sections/0058-functions-duties-and-powers-of-hpa.md)
+- [Section 59: Provisions relating to grants, sponsorship, and other matters](sections/0059-provisions-relating-to-grants-sponsorship-and-other-matters.md)
+
+*Levies*
+
+- [Section 59AA: Levies for alcohol-related purposes](sections/0059aa-levies-for-alcohol-related-purposes.md)
 
 *Health Quality and Safety Commission*
 
@@ -127,7 +133,7 @@
 - [Section 63: Shares in bodies corporate or interests in associations](sections/0063-shares-in-bodies-corporate-or-interests-in-associations.md) *(repealed)*
 - [Section 64: Annual plans](sections/0064-annual-plans.md) *(repealed)*
 - [Section 65: Restrictions on directions by Minister](sections/0065-restrictions-on-directions-by-minister.md)
-- [Section 66: Pharmac, NZBS, CHFA to operate in financially responsible manner](sections/0066-pharmac-nzbs-chfa-to-operate-in-financially-responsible-manner.md)
+- [Section 66: Pharmac, NZBS, and HPA to operate in financially responsible manner](sections/0066-pharmac-nzbs-and-hpa-to-operate-in-financially-responsible-manner.md)
 - [Section 67: Accountability documents under Crown Entities Act 2004](sections/0067-accountability-documents-under-crown-entities-act-2004.md)
 - [Section 68: Auditor](sections/0068-auditor.md) *(repealed)*
 - [Section 69: Provision of information](sections/0069-provision-of-information.md)
@@ -219,8 +225,10 @@
 - [Schedule 2: Membership of boards: Election and appointment of members, and effect of boundary changes on membership](schedules/0002-membership-of-boards-election-and-appointment-of-members-and-effect-of/index.md)
 - [Schedule 3: Provisions applying to DHBs and their boards](schedules/0003-provisions-applying-to-dhbs-and-their-boards/index.md)
 - [Schedule 4: Provisions applying to community and public health advisory committees, disability support advisory committees, and hospital advisory committees](schedules/0004-provisions-applying-to-community-and-public-health-advisory-committees/index.md)
+- [Schedule 4A: Provisions relating to imposition and payment of HPA levies](schedules/0004a-provisions-relating-to-imposition-and-payment-of-hpa-levies/index.md)
+- [Schedule 4B: Classes of alcohol and rates for each class](schedules/0004b-classes-of-alcohol-and-rates-for-each-class.md)
 - [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees/index.md)
-- [Schedule 6: Further provisions applying to Pharmac, NZBS, CHFA, and HQSC](schedules/0006-further-provisions-applying-to-pharmac-nzbs-chfa-and-hqsc/index.md)
+- [Schedule 6: Further provisions applying to Pharmac, NZBS, HPA, and HQSC](schedules/0006-further-provisions-applying-to-pharmac-nzbs-hpa-and-hqsc/index.md)
 - [Schedule 7: Vesting of assets and liabilities of hospital and health services in DHBs](schedules/0007-vesting-of-assets-and-liabilities-of-hospital-and-health-services-in-d.md)
 - [Schedule 8: Consequential revocations of instruments](schedules/0008-consequential-revocations-of-instruments.md)
 - [Schedule 9: Consequential amendments to Acts](schedules/0009-consequential-amendments-to-acts.md)
