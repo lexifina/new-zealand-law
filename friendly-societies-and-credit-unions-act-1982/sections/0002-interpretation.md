@@ -42,6 +42,8 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes any interest in land
 
+**licensed auditor** has the same meaning as in section 6 of the Auditor Regulation Act 2011
+
 **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
 **meeting** includes (where the rules of a society or branch so allow) a meeting of delegates appointed by members
@@ -55,6 +57,8 @@ In this Act, unless the context otherwise requires,—
 **property** means all property, whether real or personal (including accounting records and all documents)
 
 **registered** means received by the Registrar and sealed with his seal of office
+
+**registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
 
 **registered society or branch** means a society or branch registered or deemed to be registered under Part 2
 
@@ -80,4 +84,6 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *bank*: amended, on 8 April 1992, pursuant to section 20 of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 *bank*: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2 *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2 *licensed auditor*: inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 2 *licensed insurer*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2 *registered audit firm*: inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
