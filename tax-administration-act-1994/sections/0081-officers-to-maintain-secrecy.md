@@ -94,11 +94,11 @@
 
     - **(ii)** which is communicated to that person for the purposes of section 370 or section 371 of the Accident Insurance Act 1998:
 
-  - **(fb)** communicating to any person, being a member, an employee, or an agent of the Charities Commission, any information, being information—
+  - **(fb)** communicating to any person, being a member, an employee, or an agent of the Board established by section 8 of the Charities Act 2005 or the chief executive defined in section 4(1) of that Act, any information, being information—
 
-    - **(i)** that the person is authorised by the Charities Commission to receive; and
+    - **(i)** that the person is authorised by that Board or chief executive to receive; and
 
-    - **(ii)** that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the Charities Commission's powers or the performance of its functions and duties:
+    - **(ii)** that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the powers of that Board or chief executive or the performance of their functions and duties under that Act:
 
   - **(fc)** communicating to a person who is a member, employee, or agent, of the New Zealand Customs Service, information that—
 
@@ -235,7 +235,7 @@
 - Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(4)﻿(f)﻿(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)﻿(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(4)﻿(fb): inserted, on 1 November 2006, by section 71 of the Charities Act 2005 (2005 No 39).
+- Section 81(4)﻿(fb): replaced, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 81(4)﻿(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)﻿(g): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)﻿(gb): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

@@ -118,8 +118,6 @@
 
   **challenge notice** means a notice issued by the Commissioner in accordance with section 89P
 
-  **Charities Commission** means the Charities Commission established under Part 1 of the Charities Act 2005
-
   **civil penalty** means—
 
   - **(a)** a late filing penalty; or
@@ -913,7 +911,7 @@
 - Section 3(1) *challenge*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(6) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *challenge* paragraph (ab): inserted, on 29 August 2011, by section 142(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *challenge notice*: inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 142(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 3(1) *Charities Commission*: inserted, on 1 November 2006, by section 70 of the Charities Act 2005 (2005 No 39).
+- Section 3(1) *Charities Commission*: repealed, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 3(1) *civil penalty*: substituted (with effect on 1 April 1997), on 23 September 1997, by section 68(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

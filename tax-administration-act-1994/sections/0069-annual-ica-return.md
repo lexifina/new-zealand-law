@@ -10,11 +10,7 @@
 
   - **(d)** the amount of any imputation penalty tax payable for the tax year:
 
-  - **(e)** when the company is a branch equivalent tax account (BETA) company,—
-
-    - **(i)** the opening balance and closing balance of the company’s branch equivalent tax account for the tax year:
-
-    - **(ii)** the amount and source of all credits and debits to the company’s branch equivalent tax account for the tax year that have arisen as described in sections OA 5(5)﻿(a) and OA 6(5)﻿(a) of that Act:
+  - **(e)**
 
   - **(f)**
 
@@ -41,4 +37,5 @@
 ## History
 
 - Section 69: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 69(1)﻿(e): repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by section 145(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)﻿(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by section 145(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

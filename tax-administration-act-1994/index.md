@@ -297,7 +297,7 @@
 - [Section 74: Annual ICA return to be furnished in respect of consolidated imputation group](sections/0074-annual-ica-return-to-be-furnished-in-respect-of-consolidated-imputatio.md)
 - [Section 75: Notification of amalgamation to Commissioner](sections/0075-notification-of-amalgamation-to-commissioner.md)
 - [Section 76: Amalgamated company to assume rights and obligations of amalgamating company](sections/0076-amalgamated-company-to-assume-rights-and-obligations-of-amalgamating-c.md)
-- [Section 77: Company electing to maintain branch equivalent tax account to furnish amended annual ICA return](sections/0077-company-electing-to-maintain-branch-equivalent-tax-account-to-furnish.md)
+- [Section 77: Company electing to maintain branch equivalent tax account to furnish amended annual ICA return](sections/0077-company-electing-to-maintain-branch-equivalent-tax-account-to-furnish.md) *(repealed)*
 - [Section 78: Annual and other returns for BETA persons](sections/0078-annual-and-other-returns-for-beta-persons.md)
 - [Section 78B: Applications for tax credits](sections/0078b-applications-for-tax-credits.md)
 - [Section 78C: Disclosure when changes occur](sections/0078c-disclosure-when-changes-occur.md)

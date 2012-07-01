@@ -4,7 +4,7 @@ A natural person who derives income in an income year for providing personal ser
 
 - **(a)** a personal service rehabilitation payment is made for the claimant and for the personal services; and
 
-- **(b)** under section RD 10(3) of the Income Tax Act 2007, an amount of tax was withheld by the Corporation from each payment referred to in paragraph (a); and
+- **(b)** the taxable income of the person does not exceed $14,000 for the tax year; and
 
 - **(c)** tax is withheld at the rate of 10.5% from the personal service rehabilitation payment; and
 

@@ -19,10 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Charities Amendment Act (No 2) 2012 (2012 No 43): section 16(2)
+
 Taxation (Budget Measures) Act 2012 (2012 No 38):
 Part 2
 
-Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): sections 140–148
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34):
+Part 2
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): section 58
 
