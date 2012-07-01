@@ -8,4 +8,4 @@ Any 20 or more persons may establish a society under this Act by—
 
 ## History
 
-- Section 13(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 13(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

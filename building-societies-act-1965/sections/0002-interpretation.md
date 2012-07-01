@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **alteration**, in relation to the rules of a society, includes any addition to the rules, and also includes the rescission of all or any of the rules, with or without the substitution of one or more new rules for any rules rescinded
+  **alteration**, in relation to the rules of a society, includes any addition to the rules, and also includes the rescission of all or any of the rules, with or without the substitution of 1 or more new rules for any rules rescinded
 
   **annual return** means the annual return required to be made by a society pursuant to section 103
 
@@ -14,7 +14,7 @@
 
   **building society**, or **society**, means a building society incorporated under this Act or under the Building Societies Act 1908
 
-  **Court** means a District Court in any case where District Courts have jurisdiction under the District Courts Act 1947 in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
+  **court** means a District Court in any case where District Courts have jurisdiction under the District Courts Act 1947 in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
 
   **debt security** has the same meaning as in section 2 of the Securities Act 1978
 
@@ -44,6 +44,8 @@
 
   **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
+  **licensed auditor** has the same meaning as in section 6 of the Auditor Regulation Act 2011
+
   **member**, in relation to a society, includes—
 
   - **(a)** any person who for the time being holds a share (whether advanced or not) in the society:
@@ -56,7 +58,7 @@
 
   **participatory security** has the same meaning as in section 2 of the Securities Act 1978
 
-  **permanent society** has the meaning assigned to it by section 10
+  **permanent society** has the meaning assigned to it by section 10
 
   **prescribed** means prescribed by regulations made under this Act
 
@@ -70,6 +72,8 @@
 
   **purchase price**, in respect of any leasehold estate in land, means any sum payable as the consideration, or as part of the consideration, for the grant or assignment of the lease
 
+  **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
+
   **registered valuer** means a valuer for the time being registered under the Valuers Act 1948
 
   **Registrar** means the Registrar of Building Societies under this Act
@@ -80,11 +84,11 @@
 
   **share** includes stock
 
-  **special resolution** has the meaning assigned to it by section 81
+  **special resolution** has the meaning assigned to it by section 81
 
   **terminating society** has the meaning assigned to it by section 10; and, where a permanent society in existence at the commencement of this Act had, on 1 August 1965, shareholders in terminating groups, includes that part of the society's activities which relates to terminating groups.
 
-- **(2)** For the purposes of Part 7A , **conversion date** means the date shown on the certificate of incorporation of a society as a company under the Companies Act 1955 or the Companies Act 1993, as the case may be, issued pursuant to section 113D.
+- **(2)** For the purposes of Part 7A, **conversion date** means the date shown on the certificate of incorporation of a society as a company under the Companies Act 1955 or the Companies Act 1993, as the case may be, issued pursuant to section 113D.
 
 - **(3)** For the purposes of any enactment in this Act which provides that an officer of a society who is in default shall be liable to imprisonment or to a fine, the expression **officer who is in default** means any officer of the society who knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in the enactment.
 
@@ -94,11 +98,13 @@
 
 ## History
 
-- Section 2: substituted, on 1 September 1987, by section 2 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 2(1) *appropriate District Registrar of Companies*: repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 2: replaced, on 1 September 1987, by section 2 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 2(1) *appropriate District Registrar of Companies*: repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) *land*: substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 2(1) *security*: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 2(2): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2(4): repealed, on 20 November 1989, by section 2(1) of the Building Societies Amendment Act 1989 (1989 No 111).
+- Section 2(1) *land*: replaced, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 2(1) *licensed auditor*: inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) *registered audit firm*: inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2(1) *security*: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 2(2): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(4): repealed, on 20 November 1989, by section 2(1) of the Building Societies Amendment Act 1989 (1989 No 111).

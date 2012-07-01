@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 76(4): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 76(4): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 76(5): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

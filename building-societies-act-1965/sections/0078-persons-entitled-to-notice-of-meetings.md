@@ -4,7 +4,7 @@
 
 - **(2)** Subject to subsection (1), written notice of any meeting of a society shall be sent to every member of the society:
 
-  Provided that, subject as aforesaid and to the society's rules, notice of a meeting is not required by virtue of this subsection to be sent to a member—
+  provided that, subject as aforesaid and to the society's rules, notice of a meeting is not required by virtue of this subsection to be sent to a member—
 
   - **(a)** if at the relevant time the member did not, or, as the case may be, does not, hold shares in the society to a value of $200 or more; or
 
@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 78(2) proviso paragraph (a): amended, by section 15 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 78(2) proviso paragraph (b): amended, on 22 December 1980, by section 15(1) of the Building Societies Amendment Act 1980.
-- Section 78(2) proviso paragraph (c): added, on 22 December 1980, by section 15(2) of the Building Societies Amendment Act 1980.
+- Section 78(2) proviso paragraph (a): amended, on 1 September 1987, by section 15 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 78(2) proviso paragraph (b): amended, on 22 December 1980, by section 15(1) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 78(2) proviso paragraph (c): inserted, on 22 December 1980, by section 15(2) of the Building Societies Amendment Act 1980 (1980 No 92).

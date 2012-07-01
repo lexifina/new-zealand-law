@@ -8,7 +8,7 @@
 
   - **(a)** in the case of the revenue and appropriation account of the society's income and expenditure for the financial year; and
 
-  - **(b)** in the case of the balance sheet, of the state of the society's affairs as at the end of the financial year; and
+  - **(b)** in the case of the statement of financial position, of the state of the society's affairs as at the end of the financial year; and
 
   - **(c)** in the case of the statement of cash flows, of the society's cash flows for the financial year.
 
@@ -32,8 +32,9 @@
 
 ## History
 
-- Section 101(1): substituted, on 1 September 1987, by section 21 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 101(2): substituted, on 1 September 1987, by section 21 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 101(3): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
-- Section 101(4): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
-- Section 101(4A): inserted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 101(1): replaced, on 1 September 1987, by section 21 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 101(2): replaced, on 1 September 1987, by section 21 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 101(3): replaced, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 101(3)(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 101(4): replaced, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 101(4A): inserted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

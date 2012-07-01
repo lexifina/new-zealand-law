@@ -10,4 +10,4 @@ unless the person dealing with the society or with the person who has acquired a
 
 ## History
 
-- Section 9F: inserted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9F: inserted (with effect on 1 January 1966, but not applying to or affecting any proceedings instituted or commenced before 1 September 1987), on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).

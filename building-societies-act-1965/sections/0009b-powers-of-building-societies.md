@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 9B: inserted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9B: inserted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).

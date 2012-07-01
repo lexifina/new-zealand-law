@@ -1,12 +1,12 @@
 # Section 127: Provisions as to shares held jointly
 
-- **(1)** This section shall have effect where shares in a society are held by two or more persons jointly; and in this section seniority of joint holders shall be determined by the order in which the names stand in the register of members and the expression **first named joint holder**, in relation to any shares so held, means such one of the joint holders as is named first in the society's books.
+- **(1)** This section shall have effect where shares in a society are held by 2 or more persons jointly; and in this section seniority of joint holders shall be determined by the order in which the names stand in the register of members and the expression **first named joint holder**, in relation to any shares so held, means such one of the joint holders as is named first in the society's books.
 
 - **(2)** The joint holders of any shares shall be entitled to choose the order in which they are named in the society's books.
 
 - **(3)** Subject to subsection (4), except where the society's rules otherwise provide, any notice or other document may be given or sent by the society to the joint holders by being given or sent to the first named joint holder.
 
-- **(4)** Nothing in subsection (3) shall prevent any of the joint holders from exercising the right under this Act of a member of a society to obtain from it on demand a copy of the balance sheet.
+- **(4)** Nothing in subsection (3) shall prevent any of the joint holders from exercising the right under this Act of a member of a society to obtain from it on demand a copy of the statement of financial position.
 
 - **(5)** Except where the society's rules otherwise provide, the vote of the senior who tenders a vote at a meeting of the society whether in person or by proxy shall be accepted to the exclusion of the votes of the other joint holders.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- The original subsection (3) proviso was amended, as from 27 November 1970, by section 9 Building Societies Amendment Act 1970 (1970 No 117) by omitting the words or of the annual return.
-- Section 127 was substituted, as from 1 September 1987, by section 30 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 127: replaced, on 1 September 1987, by section 30 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 127(4): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

@@ -8,6 +8,6 @@
 
 ## History
 
-- Sections 118, 119, and 120 were substituted, as from 1 July 1994, by section 8 Building Societies Amendment Act 1993 (1993 No 111). *See* section 9 of that Act for the transitional provisions applying to the winding up of societies.
-- Section 120(1): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 120(2): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 120: replaced, on 1 July 1994, by section 8 of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 120(1): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 120(2): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

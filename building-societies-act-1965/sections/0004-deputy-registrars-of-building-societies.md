@@ -1,4 +1,4 @@
-# Section 4: Deputy Registrar of Building Societies
+# Section 4: Deputy Registrars of Building Societies
 
 - **(1)** There may also be 1 or more Deputy Registrars of Building Societies appointed under the State Sector Act 1988.
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 4: substituted, on 20 September 2007, by section 4 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 4: replaced, on 20 September 2007, by section 4 of the Building Societies Amendment Act 2007 (2007 No 43).

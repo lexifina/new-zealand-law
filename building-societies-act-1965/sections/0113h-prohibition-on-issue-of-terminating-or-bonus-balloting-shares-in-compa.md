@@ -14,5 +14,5 @@
 
 ## History
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section 26 Building Societies Amendment Act 1987 (1987 No 175).
-- Subsection (2) was substituted by section 5 Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113H: inserted, on 1 September 1987, by section 26 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113H(2): replaced, on 1 July 1994, by section 5 of the Building Societies Amendment Act 1993 (1993 No 111).

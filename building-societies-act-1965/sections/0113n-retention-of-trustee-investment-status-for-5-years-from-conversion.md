@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 113N was inserted, as from 1 September 1987, by section 26 Building Societies Amendment Act 1987 (1987 No 175), and repealed, as from 1 October 1988, by section 16(1) Trustees Amendment Act 1988 (1988 No 119).
+- Section 113N: repealed, on 1 October 1988, by section 16(1) of the Trustee Amendment Act 1988 (1988 No 119).

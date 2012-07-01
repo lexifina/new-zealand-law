@@ -42,7 +42,7 @@
 
   - **(o)** provision for the custody of the mortgage instruments and other securities belonging to the society:
 
-  - **(p)** whether disputes between the society and any of its members, or any person claiming by or through a member, or under the rules, are (subject to the provisions of this Act) to be settled by reference to the Court, or to arbitration:
+  - **(p)** whether disputes between the society and any of its members, or any person claiming by or through a member, or under the rules, are (subject to the provisions of this Act) to be settled by reference to the court, or to arbitration:
 
   - **(q)** the fines and forfeitures to be imposed on members of the society, and the manner of their disposal in the society's accounts:
 
@@ -68,21 +68,21 @@
 
 - **(4)** The rules of any society may describe in a schedule thereto the forms of mortgage, transfer, agreement, bond, security for deposit or loan, or other instrument necessary for carrying its purposes into execution.
 
-- **(5)** No society may in its rules provide, in respect of any shares issued by it on or after the 1st day of April 1981, a right to an advance by tender, auction, or ballot except by way of a bonus ballot.
+- **(5)** No society may in its rules provide, in respect of any shares issued by it on or after 1 April 1981, a right to an advance by tender, auction, or ballot except by way of a bonus ballot.
 
 - **(5A)** The rules of every society shall be deemed to authorise the society to issue any shares not inconsistent with the provisions of this Act:
 
-  Provided that any society that does issue shares not expressly authorised by its rules shall—
+  provided that any society that does issue shares not expressly authorised by its rules shall—
 
   - **(a)** before issuing the shares, give to the Registrar a statement in writing setting out the terms on which the shares are to be issued and on which they may be withdrawn:
 
-  - **(b)** before the 31st day of March 1982, amend its rules pursuant to section 19 to expressly authorise the issue of shares not inconsistent with the provisions of this Act.
+  - **(b)** before 31 March 1982, amend its rules pursuant to section 19 to expressly authorise the issue of shares not inconsistent with the provisions of this Act.
 
-- **(5B)** Notwithstanding anything to the contrary in a society's rules, no society shall, on or after the 1st day of April 1981, issue shares on terms which give the society any right—
+- **(5B)** Notwithstanding anything to the contrary in a society's rules, no society shall, on or after 1 April 1981, issue shares on terms which give the society any right—
 
   - **(a)** to regard any share subscription paid by a member as forfeit:
 
-  - **(b)** to impose any fine or arrears fee upon any member in respect of those shares:
+  - **(b)** to impose any fine or arrears fee upon any member in respect of those shares.
 
   - **(c)**
 
@@ -94,21 +94,21 @@
 
 ## History
 
-- Section 17(1)(f): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(g): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(h): amended, on 22 December 1980, by section 4(1) of the Building Societies Amendment Act 1980.
-- Section 17(1)(j): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(k): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(ka): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(kb): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(kc): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(kd): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(ke): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(p): amended, by section 8(2)(a) of the Building Societies Amendment Act 1970.
-- Section 17(1)(t): inserted, on 22 December 1980, by section 4(2) of the Building Societies Amendment Act 1980.
-- Section 17(5): substituted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980.
-- Section 17(5A): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980.
-- Section 17(5B): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980.
-- Section 17(5B)(c): repealed, by section 6(3) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(6): repealed, on 22 December 1980, by section 4(4) of the Building Societies Amendment Act 1980.
-- Section 17(7): repealed, on 22 December 1980, by section 4(4) of the Building Societies Amendment Act 1980.
+- Section 17(1)(f): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(g): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(h): amended, on 22 December 1980, by section 4(1) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(1)(j): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(k): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(ka): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(kb): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(kc): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(kd): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(ke): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(p): amended, on 27 November 1970, by section 8(2)(a) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 17(1)(t): inserted, on 22 December 1980, by section 4(2) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5): replaced, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5A): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5B): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5B)(c): repealed, on 1 September 1987, by section 6(3) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(6): repealed, on 22 December 1980, by section 4(4) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(7): repealed, on 22 December 1980, by section 4(4) of the Building Societies Amendment Act 1980 (1980 No 92).

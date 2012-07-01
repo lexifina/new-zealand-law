@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 109: substituted, on 27 November 1970, by section 7(1) of the Building Societies Amendment Act 1970 (1970 No 117).
-- Section 109(4): substituted, by section 25 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 109: replaced, on 27 November 1970, by section 7(1) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 109(4): replaced, on 1 September 1987, by section 25 of the Building Societies Amendment Act 1987 (1987 No 175).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 34A: inserted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 34A: inserted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).

@@ -1,6 +1,6 @@
 # Section 97B: Election to receive summary financial statements
 
-- **(1)** A member of a society may, by written notice to the society, elect to be sent each year, in place of the financial statements prepared under section 91, summary financial statements pre-pared under section 91A (if any) and a directors' report, and the society must cause those documents to be sent to the member in accordance with section 97A(1).
+- **(1)** A member of a society may, by written notice to the society, elect to be sent each year, in place of the financial statements prepared under section 91, summary financial statements prepared under section 91A (if any) and a directors' report, and the society must cause those documents to be sent to the member in accordance with section 97A(1).
 
 - **(2)** The society must cause to be sent to a member of the society financial statements prepared under section 91 and any reports required to be attached to those statements if the member—
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 97B: inserted, on 15 April 2004, by section 6 of the Building Societies Amendment Act 2004 (2004 No 22).
+- Section 97B: inserted, on 15 April 2004, by section 6 of the Building Societies Amendment Act 2004 (2004 No 22).

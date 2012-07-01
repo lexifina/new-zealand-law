@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 92: substituted, on 1 September 1987, by section 20 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 94: replaced, on 1 September 1987, by section 20 of the Building Societies Amendment Act 1987 (1987 No 175).

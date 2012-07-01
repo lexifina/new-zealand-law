@@ -8,7 +8,7 @@
 
 - **(2)** Sections 109 to 112 shall have effect in respect of disputes to which this section applies, but, except so far as a society's rules otherwise expressly provide, shall not have effect in respect of any other dispute.
 
-- **(3)** Where the provisions of those sections have effect, and in accordance therewith a dispute is to be determined by arbitration, no Court shall have jurisdiction to determine it except so far as those provisions confer jurisdiction in that behalf.
+- **(3)** Where the provisions of those sections have effect, and in accordance therewith a dispute is to be determined by arbitration, no court shall have jurisdiction to determine it except so far as those provisions confer jurisdiction in that behalf.
 
 - **(4)** Nothing in those sections shall prevent a society or any member thereof, or any person claiming through or under a member, from obtaining in the ordinary course of law any remedy in respect of any mortgage or in respect of any other contract, other than the society's rules, to which he or the society would otherwise be entitled by law.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 108(3): amended, on 27 November 1970, by section 8(2)(b) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 108(3): amended, on 27 November 1970, by section 8(2)(b) of the Building Societies Amendment Act 1970 (1970 No 117).

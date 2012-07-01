@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 17(7)*
+*Made under s 17(7)*
 
 ## History
 
-- Schedule 1 was repealed, as from 1 September 1987, pursuant to section 34 Building Socieites Act 1987 (1987 No 175).
+- Schedule 1: repealed, on 1 September 1987, by section 34 of the Building Societies Amendment Act 1987 (1987 No 175).

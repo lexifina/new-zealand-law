@@ -16,6 +16,5 @@
 
 ## History
 
-- Section 81(2): amended, on 1 September 1987, by section 16 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 81(2): amended, on 22 December 1980, by section 16(a) of the Building Societies Amendment Act 1980 (1980 No 92).
-- Section 81(2): amended, on 22 December 1980, by section 16(b) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 81(2): amended, on 1 September 1987, by section 16 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 81(2): amended, on 22 December 1980, by section 16(a) of the Building Societies Amendment Act 1980 (1980 No 92).

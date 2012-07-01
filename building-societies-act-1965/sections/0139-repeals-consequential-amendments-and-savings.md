@@ -1,12 +1,12 @@
 # Section 139: Repeals, consequential amendments, and savings
 
-- **(1)** The enactments specified in Schedule 6 to this Act are hereby repealed.
+- **(1)** The enactments specified in Schedule 6 are hereby repealed.
 
-- **(2)** The amendments specified in this subsection have been incorporated in the reprint of s 51A of the National Expenditure Adjustment Act 1932.
+- **(2)** *Amendment(s) incorporated in the Act(s).*
 
-- **(3)** The amendments specified in this subsection have been incorporated in the reprint of s 15 of the National Expenditure Adjustment Amendment Act 1932.
+- **(3)** *Amendment(s) incorporated in the Act(s).*
 
-- **(4)** The amendment specified in this subsection has been incorporated in the reprint of s 4(1) of the Trustee Act 1956.
+- **(4)** *Amendment(s) incorporated in the Act(s).*
 
 - **(5)** Every reference in any enactment or document to the Registrar of Building Societies under the Building Societies Act 1908, or to any District Registrar or Assistant Registrar of Building Societies under that Act shall hereafter, unless the context otherwise requires, be read as a reference to the Registrar of Building Societies under this Act.
 
@@ -20,5 +20,6 @@
 
 ## History
 
-- Section 139(6): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Subsections (8) and (9) were repealed, as from 1 September 1987, by section 33 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 139(6): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 139(8): repealed, on 1 September 1987, by section 33 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 139(9): repealed, on 1 September 1987, by section 33 of the Building Societies Amendment Act 1987 (1987 No 175).

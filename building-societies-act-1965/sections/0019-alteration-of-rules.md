@@ -20,8 +20,9 @@
 
 ## History
 
-- Section 19(2): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 19(3): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 19(3A): inserted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 19(4): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 19(5): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(2): replaced, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(3): replaced, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(3A): inserted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(4): replaced, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(5): replaced, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(6): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

@@ -12,7 +12,7 @@
 
   - **(d)** the intended appropriation or division of the funds and property of the society:
 
-  - **(e)** the names of one or more persons to be appointed as trustees for the purposes of the dissolution, and their remuneration.
+  - **(e)** the names of 1 or more persons to be appointed as trustees for the purposes of the dissolution, and their remuneration.
 
 - **(3)** Alterations in the instrument of dissolution may be made with the like consent, testified in the same manner.
 

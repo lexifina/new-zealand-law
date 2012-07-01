@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 97A: substituted, on 15 April 2004, by section 6 of the Building Societies Amendment Act 2004 (2004 No 22).
-- Section 97A(2): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 97A: replaced, on 15 April 2004, by section 6 of the Building Societies Amendment Act 2004 (2004 No 22).
+- Section 97A(2): replaced, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

@@ -1,4 +1,4 @@
-# Section 113A: Building society may approve scheme for conversion of society into company under Companies Act 1955
+# Section 113A: Building society may approve scheme for conversion of society into company under Companies Act 1993
 
 - **(1)** A society may, by special resolution, approve a scheme for conversion of the society into a company having limited liability under the Companies Act 1993.
 
@@ -32,7 +32,7 @@
 
   - **(d)** state whether any financial benefits are to be conferred as a consequence of the scheme on any director of the society or the proposed company:
 
-  - **(e)** sState whether it is intended that the proposed company will, within 6 months of the conversion date, issue any shares in the proposed company other than in accordance with the scheme for conversion:
+  - **(e)** state whether it is intended that the proposed company will, within 6 months of the conversion date, issue any shares in the proposed company other than in accordance with the scheme for conversion:
 
   - **(f)** state that a copy of the scheme for conversion is available for inspection by any member at every place of business of the society at any time during normal business hours.
 
@@ -52,5 +52,7 @@
 
 ## History
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section 26 Building Societies Amendment Act 1987 (1987 No 175).
-- Subsections (1) and (2) were substituted, as from 1 July 1994, by section 2 Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113A: inserted, on 1 September 1987, by section 26 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113A heading: amended, on 1 July 1994, by section 2 of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113A(1): replaced, on 1 July 1994, by section 2 of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113A(2): replaced, on 1 July 1994, by section 2 of the Building Societies Amendment Act 1993 (1993 No 111).

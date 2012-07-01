@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 57(1)*
+*Made under s 57(1)*
 
 ## History
 
-- Schedule 4 was repealed, as from 1 September 1987, by section 36 Building Societies Amendment Act 1987 (1987 No 175).
+- Schedule 4: repealed, on 1 September 1987, by section 36 of the Building Societies Amendment Act 1987 (1987 No 175).

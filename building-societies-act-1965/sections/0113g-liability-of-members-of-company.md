@@ -4,5 +4,5 @@ No shares in the capital of a company into which a society has become converted 
 
 ## History
 
-- Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section 26 Building Societies Amendment Act 1987 (1987 No 175).
-- Section 113G was amended, as from 1 July 1994, by section 4 Building Societies Amendment Act 1993 (1993 No 111) by substituting the words put into liquidation for the words wound up.
+- Section 113G: inserted, on 1 September 1987, by section 26 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113G: amended, on 1 July 1994, by section 4 of the Building Societies Amendment Act 1993 (1993 No 111).

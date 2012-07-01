@@ -28,8 +28,8 @@
 
   - **(c)** to develop, improve, manage, sell, lease, exchange, or otherwise deal in land or any interest in land.
 
-- **(2)** No society registered under this Act shall be required to carry on all of the functions referred to in subsection (1) if the society carries on one or more of those functions.
+- **(2)** No society registered under this Act shall be required to carry on all of the functions referred to in subsection (1) if the society carries on 1 or more of those functions.
 
 ## History
 
-- Section 9A: inserted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9A: inserted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).

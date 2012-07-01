@@ -4,7 +4,7 @@
 
   - **(a)** require a society or any officer of a society to produce for inspection any registers, records, accounts, books, or papers that are kept by the society; and
 
-  - **(b)** in any case where the Registrar or the person authorised by the Registrar considers that the aforesaid purpose cannot be achieved by inspecting only the documents specified in paragraph (a) of this subsection, or where such documents are not produced for inspection, require any person (including any officer employed in or in connection with any Government Department) to produce for inspection any registers, records, accounts, books, or papers that contain information relating to any money or other property that is or has been managed, supervised, controlled, or held in trust by or for the society; and
+  - **(b)** in any case where the Registrar or the person authorised by the Registrar considers that the aforesaid purpose cannot be achieved by inspecting only the documents specified in paragraph (a), or where such documents are not produced for inspection, require any person (including any officer employed in or in connection with any government department) to produce for inspection any registers, records, accounts, books, or papers that contain information relating to any money or other property that is or has been managed, supervised, controlled, or held in trust by or for the society; and
 
   - **(c)** inspect and make records of any such registers, records, accounts, books, or papers; and
 
@@ -40,8 +40,8 @@
 
 ## History
 
-- Sections 122A to 122D were inserted, as from 1 September 1987, by section 29 Building Societies Amendment Act 1987 (1987 No 175).
-- Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Tax Administration Act 1994 for the words Inland Revenue Department Act 1974.
-- Section 122A(4)(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Subsection (5)(b) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Subsection (6) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 122A: inserted, on 1 September 1987, by section 29 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 122A(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in the 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 122A(4)(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 122A(5)(b): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 122A(6): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

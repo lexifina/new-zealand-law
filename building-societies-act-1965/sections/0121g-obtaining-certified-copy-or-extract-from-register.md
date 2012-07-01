@@ -14,8 +14,8 @@
 
   - **(b)** evidence of the entry of particulars of a registered document in an electronic register—
 
-  must not issue from the Court without the leave of the Court and, if it does, it must have a statement attached to it that it is issued with the leave of the Court.
+  must not issue from the court without the leave of the court and, if it does, it must have a statement attached to it that it is issued with the leave of the court.
 
 ## History
 
-- Section 121G: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 121G: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).

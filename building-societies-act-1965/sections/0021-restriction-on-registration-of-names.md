@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 21(1)(b): repealed, by section 5(1) of the Building Societies Amendment Act 1980.
-- Section 21(1A): repealed, on 1 September 1987, by section 9 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 21(4): added, on 31 December 1981, by section 5(3) of the Building Societies Amendment Act 1980.
+- Section 21(1)(b): repealed, on 31 December 1981, by section 5(1) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 21(1A): repealed, on 1 September 1987, by section 9 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 21(4): inserted, on 31 December 1981, by section 5(3) of the Building Societies Amendment Act 1980 (1980 No 92).

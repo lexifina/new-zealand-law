@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 33: substituted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 33(3): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 33: replaced, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 33(3): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

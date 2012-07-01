@@ -10,7 +10,7 @@
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Registrar of Building Societies](sections/0003-registrar-of-building-societies.md)
-- [Section 4: Deputy Registrar of Building Societies](sections/0004-deputy-registrar-of-building-societies.md)
+- [Section 4: Deputy Registrars of Building Societies](sections/0004-deputy-registrars-of-building-societies.md)
 - [Section 5: Official seal](sections/0005-official-seal.md) *(repealed)*
 - [Section 6: Registers to be kept](sections/0006-registers-to-be-kept.md) *(repealed)*
 - [Section 7: Annual report by Registrar](sections/0007-annual-report-by-registrar.md) *(repealed)*
@@ -18,11 +18,13 @@
 
 ### Part 2: Constitution of building societies
 
-> Heading: substituted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+> Heading: replaced, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
 
-> Heading: inserted, on 1 April 1981, by section 9(1) of the Building Societies Amendment Act 1980.
+> Heading: repealed, on 1 April 1981, by section 7(1)(a) of the Building Societies Amendment Act 1980 (1980 No 92).
 
-> Heading: inserted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
+> Heading: inserted, on 1 April 1981, by section 9(1) of the Building Societies Amendment Act 1980 (1980 No 92).
+
+> Heading: inserted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 
 *Functions and general powers of building societies*
@@ -30,7 +32,7 @@
 - [Section 9: Purpose for which building society may be established](sections/0009-purpose-for-which-building-society-may-be-established.md) *(repealed)*
 - [Section 9A: Functions of building societies](sections/0009a-functions-of-building-societies.md)
 - [Section 9B: Powers of building societies](sections/0009b-powers-of-building-societies.md)
-- [Section 9C: *Ultra vires* transactions](sections/0009c-ultra-vires-transactions.md)
+- [Section 9C: Ultra vires transactions](sections/0009c-ultra-vires-transactions.md)
 - [Section 9D: Registration of documents not to constitute constructive notice](sections/0009d-registration-of-documents-not-to-constitute-constructive-notice.md)
 - [Section 9E: Dealings between society and other persons](sections/0009e-dealings-between-society-and-other-persons.md)
 - [Section 9F: Effect of fraud](sections/0009f-effect-of-fraud.md)
@@ -64,19 +66,22 @@
 - [Section 25: Members under age of 20](sections/0025-members-under-age-of-20.md)
 - [Section 26: Joint shareholders](sections/0026-joint-shareholders.md)
 - [Section 27: Liability of members](sections/0027-liability-of-members.md)
-- [Section 27A](sections/0027a.md) *(repealed)*
-- [Section 27B](sections/0027b.md) *(repealed)*
-- [Section 27C](sections/0027c.md) *(repealed)*
-- [Section 27D](sections/0027d.md) *(repealed)*
-- [Section 27E](sections/0027e.md) *(repealed)*
-- [Section 27F](sections/0027f.md) *(repealed)*
+
+*Purchase of shares in terminating societies*
+
+- [Section 27A: Interpretation](sections/0027a-interpretation.md) *(repealed)*
+- [Section 27B: Agreements to purchase shares](sections/0027b-agreements-to-purchase-shares.md) *(repealed)*
+- [Section 27C: Right of purchaser to cancel agreement](sections/0027c-right-of-purchaser-to-cancel-agreement.md) *(repealed)*
+- [Section 27D: Effect of cancellation of agreement](sections/0027d-effect-of-cancellation-of-agreement.md) *(repealed)*
+- [Section 27E: No contracting out](sections/0027e-no-contracting-out.md) *(repealed)*
+- [Section 27F: Schedule 7 may be amended](sections/0027f-schedule-7-may-be-amended.md) *(repealed)*
 
 *Commencement of business*
 
 - [Section 28: Business not to be commenced before incorporation](sections/0028-business-not-to-be-commenced-before-incorporation.md)
 - [Section 29: Minimum subscription by founding members](sections/0029-minimum-subscription-by-founding-members.md)
 - [Section 30: Commencement of advertising](sections/0030-commencement-of-advertising.md) *(repealed)*
-- [Section 31](sections/0031.md) *(repealed)*
+- [Section 31: Commencement of balloting for appropriations](sections/0031-commencement-of-balloting-for-appropriations.md) *(repealed)*
 
 *Bonus balloting shares and bonus ballots*
 
@@ -94,14 +99,25 @@
 
 ### Part 3: Advances
 
-> Part 3: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+> Part 3: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
-> Heading: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+> Heading: repealed, on 17 December 1982, by section 4(1) of the Building Societies Amendment Act 1982 (1982 No 169).
+
+> Heading: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+
+> Heading: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+
+> Heading: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+
+> Heading: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+
+
+*Special advances on mortgage*
 
 - [Section 35: Advances on security of mortgage of land for residential purposes](sections/0035-advances-on-security-of-mortgage-of-land-for-residential-purposes.md) *(repealed)*
-- [Section 36](sections/0036.md) *(repealed)*
-- [Section 37](sections/0037.md) *(repealed)*
-- [Section 38](sections/0038.md) *(repealed)*
+- [Section 36: Ordinary limitations on special advances](sections/0036-ordinary-limitations-on-special-advances.md) *(repealed)*
+- [Section 37: Permission to exceed limit for special advances](sections/0037-permission-to-exceed-limit-for-special-advances.md) *(repealed)*
+- [Section 38: Permission to make special advance to purchaser of mortgaged property](sections/0038-permission-to-make-special-advance-to-purchaser-of-mortgaged-property.md) *(repealed)*
 
 *General provisions as to advances on mortgage*
 
@@ -113,30 +129,39 @@
 - [Section 44: Arrangement for excess advance in connection with sale of property](sections/0044-arrangement-for-excess-advance-in-connection-with-sale-of-property.md) *(repealed)*
 - [Section 45: Implied warranty on advance to purchaser, unless notice given to the contrary](sections/0045-implied-warranty-on-advance-to-purchaser-unless-notice-given-to-the-co.md) *(repealed)*
 - [Section 46: Representation as to sufficiency of security](sections/0046-representation-as-to-sufficiency-of-security.md) *(repealed)*
-- [Section 47](sections/0047.md) *(repealed)*
+- [Section 47: Restrictions on second or subsequent mortgages](sections/0047-restrictions-on-second-or-subsequent-mortgages.md) *(repealed)*
 - [Section 48: Advance for single premium life policy](sections/0048-advance-for-single-premium-life-policy.md) *(repealed)*
 - [Section 49: Restriction on commissions for introduction of mortgage business](sections/0049-restriction-on-commissions-for-introduction-of-mortgage-business.md) *(repealed)*
 - [Section 50: Provisions as to sale of mortgaged property](sections/0050-provisions-as-to-sale-of-mortgaged-property.md) *(repealed)*
+
+*Advances on security of members' shares*
+
 - [Section 51: Limitation on advances on security of members' shares](sections/0051-limitation-on-advances-on-security-of-members-shares.md) *(repealed)*
+
+*Unsecured or other advances*
+
 - [Section 51A: Advances on security other than mortgage of land or members' shares, or without security](sections/0051a-advances-on-security-other-than-mortgage-of-land-or-members-shares-or.md) *(repealed)*
+
+*Supplementary provisions*
+
 - [Section 52: Power of Registrar to require actuary's certificate as to appropriations by ballot](sections/0052-power-of-registrar-to-require-actuary-s-certificate-as-to-appropriatio.md) *(repealed)*
 - [Section 53: Memorandum of discharge of mortgage](sections/0053-memorandum-of-discharge-of-mortgage.md) *(repealed)*
 
 ### Part 4: Investment and banking of surplus funds
 
-> Part 4: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+> Part 4: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 54: Interpretation](sections/0054-interpretation.md) *(repealed)*
 - [Section 55: Investment and banking of surplus funds](sections/0055-investment-and-banking-of-surplus-funds.md) *(repealed)*
-- [Section 55A](sections/0055a.md) *(repealed)*
+- [Section 55A: Societies to hold certain public securities](sections/0055a-societies-to-hold-certain-public-securities.md) *(repealed)*
 
-### Part 5: Borrowing powers, investors and depositors
+### Part 5: Borrowing powers. Investors and depositors
 
 > Part 5: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 56: Borrowing powers](sections/0056-borrowing-powers.md) *(repealed)*
 - [Section 57: Restrictions on savings bank deposits](sections/0057-restrictions-on-savings-bank-deposits.md) *(repealed)*
-- [Section 57A: Home ownership accounts and farm ownership accounts)](sections/0057a-home-ownership-accounts-and-farm-ownership-accounts.md) *(repealed)*
+- [Section 57A: Home ownership accounts and farm ownership accounts](sections/0057a-home-ownership-accounts-and-farm-ownership-accounts.md) *(repealed)*
 - [Section 58: Interest on deposits](sections/0058-interest-on-deposits.md) *(repealed)*
 - [Section 59: Liability for borrowing in excess of powers](sections/0059-liability-for-borrowing-in-excess-of-powers.md) *(repealed)*
 - [Section 60: Assistance to other building societies](sections/0060-assistance-to-other-building-societies.md) *(repealed)*
@@ -146,7 +171,7 @@
 
 ### Part 5A: Investment and borrowing
 
-> Part 5A: inserted, on 1 September 1987, by section 13 of the Building Societies Amendment Act 1987 (1987 No 175).
+> Part 5A: inserted, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 56A: Investment powers](sections/0056a-investment-powers.md)
 - [Section 56B: Borrowing powers](sections/0056b-borrowing-powers.md)
@@ -158,7 +183,7 @@
 
 ### Part 6: Powers of control of Registrar
 
-> Part 6: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+> Part 6: repealed, on 1 September 1987, by section 13 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 64: Power to order suspension of borrowing and subscriptions for shares](sections/0064-power-to-order-suspension-of-borrowing-and-subscriptions-for-shares.md) *(repealed)*
 - [Section 65: Procedure to be followed in making order](sections/0065-procedure-to-be-followed-in-making-order.md) *(repealed)*
@@ -214,7 +239,7 @@
 - [Section 93: Form and content of financial statements](sections/0093-form-and-content-of-financial-statements.md)
 - [Section 94: Offences under sections 90 to 93](sections/0094-offences-under-sections-90-to-93.md)
 - [Section 95: Signing of financial statements](sections/0095-signing-of-financial-statements.md)
-- [Section 96: Documents required to be annexed to balance sheets](sections/0096-documents-required-to-be-annexed-to-balance-sheets.md)
+- [Section 96: Documents required to be annexed to statements of financial position](sections/0096-documents-required-to-be-annexed-to-statements-of-financial-position.md)
 - [Section 97: Directors' report](sections/0097-directors-report.md)
 - [Section 97A: Distribution of copies of financial statements and reports](sections/0097a-distribution-of-copies-of-financial-statements-and-reports.md)
 - [Section 97B: Election to receive summary financial statements](sections/0097b-election-to-receive-summary-financial-statements.md)
@@ -239,16 +264,16 @@
 
 - [Section 108: General provisions as to disputes](sections/0108-general-provisions-as-to-disputes.md)
 - [Section 109: Determination of disputes by arbitration](sections/0109-determination-of-disputes-by-arbitration.md)
-- [Section 110](sections/0110.md) *(repealed)*
-- [Section 111: Determination of disputes by Court](sections/0111-determination-of-disputes-by-court.md)
+- [Section 110: Determination of disputes by Registrar](sections/0110-determination-of-disputes-by-registrar.md) *(repealed)*
+- [Section 111: Determination of disputes by court](sections/0111-determination-of-disputes-by-court.md)
 - [Section 112: Effect of determination](sections/0112-effect-of-determination.md)
 - [Section 113: Statement of case for High Court](sections/0113-statement-of-case-for-high-court.md)
 
 ### Part 7A: Conversion to company
 
-> Part 7A: inserted, on 1 September 1987, by section 26 of the Building Societies Amendment Act 1987 (1987 No 175).
+> Part 7A: inserted, on 1 September 1987, by section 26 of the Building Societies Amendment Act 1987 (1987 No 175).
 
-- [Section 113A: Building society may approve scheme for conversion of society into company under Companies Act 1955](sections/0113a-building-society-may-approve-scheme-for-conversion-of-society-into-com.md)
+- [Section 113A: Building society may approve scheme for conversion of society into company under Companies Act 1993](sections/0113a-building-society-may-approve-scheme-for-conversion-of-society-into-com.md)
 - [Section 113B: Cancellation of approval of scheme for conversion by High Court](sections/0113b-cancellation-of-approval-of-scheme-for-conversion-by-high-court.md)
 - [Section 113C: Special resolution approving scheme for conversion to be registered by Registrar of Building Societies](sections/0113c-special-resolution-approving-scheme-for-conversion-to-be-registered-by.md)
 - [Section 113D: Registrar of Companies to register society as company on receipt of certain documents](sections/0113d-registrar-of-companies-to-register-society-as-company-on-receipt-of-ce.md)
@@ -264,7 +289,7 @@
 - [Section 113N: Retention of trustee investment status for 5 years from conversion](sections/0113n-retention-of-trustee-investment-status-for-5-years-from-conversion.md) *(repealed)*
 - [Section 113O: Retention of approved status for accepting deposits in home ownership or farm ownership accounts](sections/0113o-retention-of-approved-status-for-accepting-deposits-in-home-ownership.md)
 - [Section 113P: Prohibition of bonus ballots after expiry of 3 years from conversion date](sections/0113p-prohibition-of-bonus-ballots-after-expiry-of-3-years-from-conversion-d.md)
-- [Section 113Q: Regulations for purposes of this Part of Act](sections/0113q-regulations-for-purposes-of-this-part-of-act.md)
+- [Section 113Q: Regulations for purposes of this Part](sections/0113q-regulations-for-purposes-of-this-part.md)
 - [Section 113R: Taxes and duties](sections/0113r-taxes-and-duties.md)
 - [Section 113S: Registers](sections/0113s-registers.md)
 
@@ -281,7 +306,7 @@
 
 ### Part 8A: Register of building societies
 
-> Part 8A: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).
+> Part 8A: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).
 
 - [Section 121A: Register of building societies](sections/0121a-register-of-building-societies.md)
 - [Section 121B: Registration of documents](sections/0121b-registration-of-documents.md)
@@ -307,8 +332,8 @@
 - [Section 128: Land acquired by exercise of powers as mortgagee to be sold](sections/0128-land-acquired-by-exercise-of-powers-as-mortgagee-to-be-sold.md) *(repealed)*
 - [Section 129: Evidence of rules](sections/0129-evidence-of-rules.md)
 - [Section 130: Form in which records may be kept](sections/0130-form-in-which-records-may-be-kept.md)
-- [Section 131](sections/0131.md) *(repealed)*
-- [Section 132: Offences in relation to property of Societies](sections/0132-offences-in-relation-to-property-of-societies.md)
+- [Section 131: Exemptions from stamp duties](sections/0131-exemptions-from-stamp-duties.md) *(repealed)*
+- [Section 132: Offences in relation to property of societies](sections/0132-offences-in-relation-to-property-of-societies.md)
 - [Section 133: False statements in documents](sections/0133-false-statements-in-documents.md)
 - [Section 134: Summary jurisdiction in respect of indictable offences](sections/0134-summary-jurisdiction-in-respect-of-indictable-offences.md)
 - [Section 135: Offences punishable on summary conviction](sections/0135-offences-punishable-on-summary-conviction.md)
@@ -323,6 +348,6 @@
 - [Schedule 2: Requirements relating to founders' and directors' shares](schedules/0002-requirements-relating-to-founders-and-directors-shares.md)
 - [Schedule 3: Requirements relating to advertising](schedules/0003-requirements-relating-to-advertising.md) *(repealed)*
 - [Schedule 4: Societies authorised to accept savings bank deposits](schedules/0004-societies-authorised-to-accept-savings-bank-deposits.md) *(repealed)*
-- [Schedule 5: Amendment to Part 2 of Schedule 1 to the Summary Proceedings Act 1957](schedules/0005-amendment-to-part-2-of-schedule-1-to-the-summary-proceedings-act-1957.md)
+- [Schedule 5: Amendment to Part 2 of Schedule 1 of the Summary Proceedings Act 1957](schedules/0005-amendment-to-part-2-of-schedule-1-of-the-summary-proceedings-act-1957.md)
 - [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)
 - [Schedule 7](schedules/0007.md) *(repealed)*

@@ -1,6 +1,6 @@
 # Section 34: Supplementary provisions as to union and transfer of engagements
 
-- **(1)** A society (in this section referred to as the relevant society) desiring to unite with one or more other societies, or to transfer all or part of its engagements to another society, shall send to each member referred to in subsection (2) a statement setting out—
+- **(1)** A society (in this section referred to as the relevant society) desiring to unite with 1 or more other societies, or to transfer all or part of its engagements to another society, shall send to each member referred to in subsection (2) a statement setting out—
 
   - **(a)** the financial position of the relevant society and that of the other society or societies concerned:
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 33: substituted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 34(3): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 34: replaced, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 34(3): replaced, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

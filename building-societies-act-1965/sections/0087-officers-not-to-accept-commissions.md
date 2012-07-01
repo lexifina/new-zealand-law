@@ -10,7 +10,7 @@
 
   - **(a)** that director or other officer commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both; and
 
-  - **(b)** if, having been convicted of an offence against subsection (1), that director or other officer fails to pay to the society the amount or value of the commission referred to in that subsection, as and when directed to do so by the convicting Court, that director or other officer commits a further offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
+  - **(b)** if, having been convicted of an offence against subsection (1), that director or other officer fails to pay to the society the amount or value of the commission referred to in that subsection, as and when directed to do so by the convicting court, that director or other officer commits a further offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
 
 - **(3)** If any person pays to any director or other officer any commission to which this section applies, that person commits an offence and shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100, or to both.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 87: substituted, on 1 September 1987, by section 19 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 87: replaced, on 1 September 1987, by section 19 of the Building Societies Amendment Act 1987 (1987 No 175).

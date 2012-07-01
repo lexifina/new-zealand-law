@@ -4,7 +4,7 @@ No person is affected by or is deemed to have notice or knowledge of the rules o
 
 - **(a)** pursuant to this Act—
 
-  - **(i)** registered by the Registrar, or
+  - **(i)** registered by the Registrar; or
 
   - **(ii)** filed or lodged with the Registrar; or
 
@@ -14,5 +14,5 @@ No person is affected by or is deemed to have notice or knowledge of the rules o
 
 ## History
 
-- Section 9D: inserted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 9D(a)(iii): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 9D: inserted (with effect on 1 January 1966, but not applying to or affecting any proceedings instituted or commenced before 1 September 1987), on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9D(a)(iii): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

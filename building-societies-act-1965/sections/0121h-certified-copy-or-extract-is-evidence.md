@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 121H: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 121H: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).

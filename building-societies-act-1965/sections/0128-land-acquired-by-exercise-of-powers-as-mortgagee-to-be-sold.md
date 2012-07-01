@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 128 was repealed, as from 1 September 1987, by section 31 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 128: repealed, on 1 September 1987, by section 31 of the Building Societies Amendment Act 1987 (1987 No 175).

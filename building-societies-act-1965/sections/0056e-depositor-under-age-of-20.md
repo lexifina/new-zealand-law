@@ -4,4 +4,4 @@ A receipt or acknowledgment given to a society by a person under the age of 20 y
 
 ## History
 
-- Section 56E: inserted, on 1 September 1987, by section 13 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 56E: inserted, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).

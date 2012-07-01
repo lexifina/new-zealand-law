@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 95: substituted, on 15 April 2004, by section 5 of the Building Societies Amendment Act 2004 (2004 No 22).
+- Section 95: replaced, on 15 April 2004, by section 5 of the Building Societies Amendment Act 2004 (2004 No 22).

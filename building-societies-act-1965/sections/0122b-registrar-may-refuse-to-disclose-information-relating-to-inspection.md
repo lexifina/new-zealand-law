@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 122A to 122D were inserted, as from 1 September 1987, by section 29 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 122B: inserted, on 1 September 1987, by section 29 of the Building Societies Amendment Act 1987 (1987 No 175).

@@ -10,7 +10,7 @@
 
 - **(2)** For the purposes of subsection (1), the requisite number of members is—
 
-  - **(a)** one hundred in the case of a society that has more than 1,000 members; and
+  - **(a)** 100 in the case of a society that has more than 1 000 members; and
 
   - **(b)** one-tenth of the whole number of members in the case of any other society.
 
@@ -18,7 +18,7 @@
 
   - **(a)** the application shall be supported by such evidence as the FMA may direct for the purpose of showing that the applicants have good reason for requiring an inspection or a special meeting, as the case may be, and that they are not actuated by malicious motives in making the application:
 
-  - **(b)** such notice of the application shall be given to the society by the applicants or one or more of them as the FMA may direct:
+  - **(b)** such notice of the application shall be given to the society by the applicants or 1 or more of them as the FMA may direct:
 
   - **(c)** the FMA shall require the applicants to give security for the costs of the proposed inspection or meeting before the inspector is appointed or the meeting is called:
 
@@ -51,6 +51,6 @@
 - Section 123(3)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 123(3)(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 123(3)(d): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 123(4): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 123(6): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 123(4): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 123(6): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 123(6A): inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

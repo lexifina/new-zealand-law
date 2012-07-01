@@ -1,6 +1,6 @@
 # Section 32: Union of societies
 
-- **(1)** Two or more building societies may unite and become one society, with or without a dissolution or division of the funds of any one or more of those societies, if the terms of the union are approved by a special resolution of each of the societies.
+- **(1)** Two or more building societies may unite and become 1 society, with or without a dissolution or division of the funds of any 1 or more of those societies, if the terms of the union are approved by a special resolution of each of the societies.
 
 - **(2)** Notice of every union of societies shall be sent to the Registrar for registration.
 
@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 32: substituted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 32(2): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 32: replaced, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 32(2): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

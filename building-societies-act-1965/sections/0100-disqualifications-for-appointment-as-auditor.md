@@ -1,10 +1,14 @@
 # Section 100: Disqualifications for appointment as auditor
 
-- **(1)** Subject to subsection (2), no person shall be qualified for appointment as auditor of a society unless he is—
+- **(1)** No person is qualified for appointment as auditor of a society unless he or she is,—
 
-  - **(a)** a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996):
+  - **(a)** in the case of a society that is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993), a licensed auditor:
 
-  - **(b)** a member, fellow, or associate of an association of accountants constituted outside New Zealand which is for the time being approved for the purposes of section 199 of the Companies Act 1993.
+  - **(b)** in any other case,—
+
+    - **(i)** a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
+
+    - **(ii)** a member, fellow, or associate of an association of accountants constituted outside New Zealand that is for the time being approved for the purposes of section 199 of the Companies Act 1993.
 
 - **(2)** Nothing in subsection (1) shall disqualify any person appointed as auditor of a society before the commencement of this Act from acting as auditor of that society, or from being at any time and from time to time reappointed as auditor thereof.
 
@@ -30,7 +34,5 @@
 
 ## History
 
-- Section 100(1)(a): substituted, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 100(1)(a): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 100(1)(b): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 100(1): replaced, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 100(7)(a): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

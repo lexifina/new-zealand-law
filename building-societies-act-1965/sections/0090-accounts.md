@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 90(2): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 90(2): replaced, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

@@ -4,13 +4,13 @@
 
   - **(a)** to any director or the manager or secretary of the society; or
 
-  - **(b)** to any person who, after the making of the advance became a director or the manager or secretary of the society; or
+  - **(b)** to any person who, after the making of the advance, became a director or the manager or secretary of the society; or
 
   - **(c)** to a company or other body corporate in which, when the advance was made, or at any later time in the relevant financial year, a director or manager or secretary of the society held (either directly or through a nominee),—
 
-    - **(i)** in the case of a company registered under the Companies Act 1955 or any other body corporate, shares whose nominal value exceeded two and a half percent of the total paid up share capital of the company or other body corporate; or
+    - **(i)** in the case of a company registered under the Companies Act 1955 or any other body corporate, shares whose nominal value exceeded 2.5% of the total paid up share capital of the company or other body corporate; or
 
-    - **(ii)** in the case of a company registered under the Companies Act 1993, shares on which the amount paid under the constitution of the company or under the terms of issue exceeded two and a half percent of the amount paid on the issued shares of the company under the constitution or under the terms of issue; or
+    - **(ii)** in the case of a company registered under the Companies Act 1993, shares on which the amount paid under the constitution of the company or under the terms of issue exceeded 2.5% of the amount paid on the issued shares of the company under the constitution or under the terms of issue; or
 
   - **(d)** to a company or other body corporate of which, when the advance was made, or at any later time in the relevant financial year, a director or the manager or secretary of the society was a director, general manager, secretary, or other similar officer.
 
@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 104(1)(c): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 104(2): repealed, on 1 September 1987, by section 23(1) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(5): amended, on 1 September 1987, by section 23(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 104(1)(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 104(2): repealed, on 1 September 1987, by section 23(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 104(5): amended, on 1 September 1987, by section 23(2) of the Building Societies Amendment Act 1987 (1987 No 175).

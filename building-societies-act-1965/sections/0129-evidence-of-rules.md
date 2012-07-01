@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 129 heading: amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 129(1): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 129(2): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 129 heading: amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 129(1): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 129(2): repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
