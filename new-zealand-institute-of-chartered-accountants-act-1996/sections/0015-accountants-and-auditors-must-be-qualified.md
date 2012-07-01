@@ -15,3 +15,9 @@
   - **(d)** any Minister of the Crown or officer charged with the administration of any law or the Controller and Auditor-General from appointing, or authorising or approving the appointment of, any person as auditor in respect of any undertaking.
 
 - **(4)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $5,000.
+
+- **(5)** Nothing in this section limits sections 8 and 9 of the Auditor Regulation Act 2011.
+
+## History
+
+- Section 15(5): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
