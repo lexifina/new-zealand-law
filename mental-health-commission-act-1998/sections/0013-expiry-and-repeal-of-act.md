@@ -1,6 +1,6 @@
 # Section 13: Expiry and repeal of Act
 
-- **(1)** This Act expires at 5 pm on 31 August 2015.
+- **(1)** This Act expires on the close of 30 June 2012.
 
 - **(2)**
 
@@ -16,6 +16,5 @@
 
 ## History
 
-- Section 13(1): substituted, on 1 January 2001, by section 109 of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 13(1): amended, on 30 August 2007, by section 8(1) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+- Section 13(1): replaced, on 1 July 2012, by section 4 of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Section 13(2): repealed, on 30 August 2007, by section 8(2) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
