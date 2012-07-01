@@ -13,15 +13,14 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Accident Compensation Corporation |  |  |  |  |  |  |  |
 | Careers New Zealand |  |  |  |  |  |  |  |
 | Civil Aviation Authority of New Zealand |  |  |  |  |  |  |  |
-| Crown Health Financing Agency |  |  |  |  |  |  |  |
 | District Health Boards |  |  |  |  |  |  |  |
 | Earthquake Commission |  |  |  |  |  |  |  |
 | Education New Zealand |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |  |  |
+| Health Promotion Agency |  |  |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
-| Health Sponsorship Council |  |  |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |  |  |
 | Maritime Safety Authority of New Zealand |  |  |  |  |  |  |  |
 | New Zealand Antarctic Institute |  |  |  |  |  |  |  |
@@ -42,7 +41,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Careers New Zealand: inserted, on 30 August 2011, by section 47(2) of the Education Amendment Act 2011 (2011 No 66).
 
-> Schedule 1 Part 1 Crown Health Financing Agency: inserted, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+> Schedule 1 Part 1 Crown Health Financing Agency: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 1 Education New Zealand: inserted, on 30 August 2011, by section 47(3) of the Education Amendment Act 2011 (2011 No 66).
 
@@ -52,7 +51,11 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
+> Schedule 1 Part 1 Health Promotion Agency: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
 > Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 28 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+> Schedule 1 Part 1 Health Sponsorship Council: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -73,14 +76,11 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | *Name* |  | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
-| Alcohol Advisory Council of New Zealand |  |  |  |  |  |  |  |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  |  |  |  |
 | Broadcasting Commission |  |  |  |  |  |  |  |
-| Charities Commission |  |  |  |  |  |  |  |
 | Families Commission |  |  |  |  |  |  |  |
 | Government Superannuation Fund Authority |  |  |  |  |  |  |  |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |  |  |
-| Mental Health Commission |  |  |  |  |  |  |  |
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |  |  |
 | New Zealand Artificial Limb Board |  |  |  |  |  |  |  |
 | New Zealand Film Commission |  |  |  |  |  |  |  |
@@ -95,9 +95,13 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Te Taura Whiri I Te Reo Māori (Māori Language Commission) |  |  |  |  |  |  |  |
 | Testing Laboratory Registration Council |  |  |  |  |  |  |  |
 
-> Schedule 1 Part 2 Charities Commission: inserted, on 1 July 2005, by section 76 of the Charities Act 2005 (2005 No 39).
+> Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+> Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 > Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+> Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by section 7(2) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
 ### Part 3: Independent Crown entities
 
