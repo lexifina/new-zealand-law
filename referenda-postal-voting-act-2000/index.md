@@ -22,8 +22,8 @@
 
 - [Section 8: Returning Officer](sections/0008-returning-officer.md)
 - [Section 9: Returning Officer may employ or engage persons](sections/0009-returning-officer-may-employ-or-engage-persons.md)
-- [Section 10: Chief Registrar of Electors](sections/0010-chief-registrar-of-electors.md)
-- [Section 11: Delegation by Returning Officer or Chief Registrar](sections/0011-delegation-by-returning-officer-or-chief-registrar.md)
+- [Section 10: Electoral Commission](sections/0010-electoral-commission.md)
+- [Section 11: Delegation by Returning Officer or Electoral Commission](sections/0011-delegation-by-returning-officer-or-electoral-commission.md)
 - [Section 12: Provisions applying to delegations](sections/0012-provisions-applying-to-delegations.md)
 
 ### Part 4: Rolls of electors

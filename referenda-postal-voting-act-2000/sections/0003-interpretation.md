@@ -6,14 +6,6 @@
 
   **application** means an application under section 52
 
-  **Chief Registrar**—
-
-  - **(a)** means the Chief Registrar of Electors referred to in section 10(1); and
-
-  - **(b)** includes the Chief Registrar's deputy; and
-
-  - **(c)** includes any person acting under a delegation under section 11(2)
-
   **citizens initiated referendum** means an indicative referendum—
 
   - **(a)** that a person promotes under the Citizens Initiated Referenda Act 1993; and
@@ -27,6 +19,8 @@
   **district** means a General electoral district or a Maori electoral district constituted under the Electoral Act 1993
 
   **elector** means a person whose name lawfully appears on the referendum roll or the supplementary referendum roll
+
+  **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
   **electoral roll**, in relation to any district, and subject to sections 101 and 103 of the Electoral Act 1993,—
 
@@ -106,7 +100,7 @@
 
   **Returning Officer's copy of the roll** means the copy of the referendum roll and the supplementary referendum roll supplied under section 24
 
-  **roll identifier number** means the randomly generated number assigned to each elector by the Chief Registrar
+  **roll identifier number** means the randomly generated number assigned to each elector by the Electoral Commission
 
   **supplementary referendum roll** means the list of electors described in section 22(1)
 
@@ -134,5 +128,8 @@
 
 ## History
 
+- Section 3(1) *Chief Registrar*: repealed, on 1 July 2012, by section 60(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 3(1) *Electoral Commission*: inserted, on 1 July 2012, by section 60(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) *electoral roll* paragraph (b): amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) *Registrar of Births and Deaths*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 3(1) *roll identifier number*: amended, on 1 July 2012, by section 60(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

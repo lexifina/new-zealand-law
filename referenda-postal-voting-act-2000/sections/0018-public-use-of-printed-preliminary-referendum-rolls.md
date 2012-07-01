@@ -10,7 +10,7 @@
 
 - **(2)** A person who wants to use a printed preliminary referendum roll for these purposes must—
 
-  - **(a)** complete a form, provided by the Chief Registrar, applying for a copy; and
+  - **(a)** complete a form, provided by the Electoral Commission, applying for a copy; and
 
   - **(b)** state in the form that—
 
@@ -18,8 +18,14 @@
 
     - **(ii)** the roll will not be used for any other purpose.
 
-- **(3)** If a person applies for a copy of a roll and completes the form, the Chief Registrar must supply that copy to that person without charge.
+- **(3)** If a person applies for a copy of a roll and completes the form, the Electoral Commission must supply that copy to that person without charge.
 
-- **(4)** Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection (2) must return it to the office of the Chief Registrar before 4 pm on the day before the first day of the voting period.
+- **(4)** Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection (2) must return it to the office of the Electoral Commission before 4 pm on the day before the first day of the voting period.
 
 - **(5)** The right to use a printed preliminary referendum roll conferred by subsection (1) does not include the right to copy the whole or any part of it.
+
+## History
+
+- Section 18(2)(a): amended, on 1 July 2012, by section 60(8)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 18(3): amended, on 1 July 2012, by section 60(8)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 18(4): amended, on 1 July 2012, by section 60(8)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

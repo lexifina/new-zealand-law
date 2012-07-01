@@ -14,4 +14,8 @@
 
   - **(b)** the applicant produces a receipt that relates to the application and that was issued by any New Zealand Post Limited outlet or agency before the commencement of the voting period.
 
-- **(3)** The Chief Registrar must compile the supplementary referendum roll as soon as practicable after the commencement of the voting period.
+- **(3)** The Electoral Commission must compile the supplementary referendum roll as soon as practicable after the commencement of the voting period.
+
+## History
+
+- Section 22(3): amended, on 1 July 2012, by section 60(8)(e) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

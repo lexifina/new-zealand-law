@@ -1,8 +1,8 @@
 # Section 28: Supply and protection of information used for any official publicity campaign
 
-- **(1)** At the request in writing of the panel, the Chief Registrar must supply to the panel in electronic form the information described in subsection (2).
+- **(1)** At the request in writing of the panel, the Electoral Commission must supply to the panel in electronic form the information described in subsection (2).
 
-- **(2)** The information is a list of every person whose name appears on the referendum roll or supplementary referendum roll, except any person whose details are not published or available under the Electoral Act 1993 as a result of a direction by the Chief Registrar under section 115 of that Act, that shows the following details for each person listed:
+- **(2)** The information is a list of every person whose name appears on the referendum roll or supplementary referendum roll, except any person whose details are not published or available under the Electoral Act 1993 as a result of a direction by the Electoral Commission under section 115 of that Act, that shows the following details for each person listed:
 
   - **(a)** full name:
 
@@ -16,10 +16,17 @@
 
   - **(a)** erase from any electronic storage medium held by the panel, and delete from any electronic system used by the panel, any information supplied under subsection (1); and
 
-  - **(b)** make a declaration to the Chief Registrar in the prescribed form that it has complied with paragraph (a).
+  - **(b)** make a declaration to the Electoral Commission in the prescribed form that it has complied with paragraph (a).
 
 - **(5)** As soon as practicable after completing every task for which information was supplied under subsection (3), the person must—
 
   - **(a)** erase from any electronic storage medium held by that person, and delete from any electronic system used by that person, any information supplied under subsection (3); and
 
-  - **(b)** make a declaration to the Chief Registrar in the prescribed form that the person has complied with paragraph (a).
+  - **(b)** make a declaration to the Electoral Commission in the prescribed form that the person has complied with paragraph (a).
+
+## History
+
+- Section 28(1): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(2): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(4)(b): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(5)(b): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

@@ -20,4 +20,8 @@
 
   - **(b)** make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the Returning Officer posted a replacement voting paper to the elector; and
 
-  - **(c)** provide the Chief Registrar with the name, date of birth, and current postal address of the elector, if the current postal address is different from the postal address shown on the Returning Officer's copy of the roll.
+  - **(c)** provide the Electoral Commission with the name, date of birth, and current postal address of the elector, if the current postal address is different from the postal address shown on the Returning Officer's copy of the roll.
+
+## History
+
+- Section 34(3)(c): amended, on 1 July 2012, by section 60(8)(i) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

@@ -1,6 +1,6 @@
 # Section 26: Persons who, at commencement of voting period, are dead or disqualified or removed from roll
 
-- **(1)** The Chief Registrar must supply the Returning Officer with the roll identifier number of every elector who is on the referendum roll or the supplementary referendum roll but who, at the commencement of the voting period, falls into a category described in subsections (2) to (4).
+- **(1)** The Electoral Commission must supply the Returning Officer with the roll identifier number of every elector who is on the referendum roll or the supplementary referendum roll but who, at the commencement of the voting period, falls into a category described in subsections (2) to (4).
 
 - **(2)** The first category is every elector—
 
@@ -22,14 +22,17 @@
 
   - **(b)** section 20(3).
 
-- **(5)** The Chief Registrar must supply the roll identifier number—
+- **(5)** The Electoral Commission must supply the roll identifier number—
 
   - **(a)** in electronic form; and
 
-  - **(b)** as soon as practicable after the Chief Registrar ascertains it, and before the end of the voting period.
+  - **(b)** as soon as practicable after the Electoral Commission ascertains it, and before the end of the voting period.
 
 - **(6)** The Returning Officer must make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the elector is dead, disqualified, or removed from a roll.
 
 ## History
 
+- Section 26(1): amended, on 1 July 2012, by section 60(9) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 26(2)(b)(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 26(5): amended, on 1 July 2012, by section 60(9) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 26(5)(b): amended, on 1 July 2012, by section 60(9) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
