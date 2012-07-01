@@ -40,8 +40,6 @@
 
   **company name** includes any corporate name, firm name, or business name, whether or not it is registered or registrable under the Companies Act 1955 or the Companies Act 1993 or any other enactment
 
-  **Council** means the Health Sponsorship Council established by section 43
-
   **craft** means—
 
   - **(a)** an aircraft:
@@ -353,6 +351,7 @@
 - Section 2(1) *coastal cargo*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *code of practice* or *code*: repealed, on 11 December 1998, by section 7(3)(a) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) *company name*: amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) *Council*: repealed, on 1 July 2012, by section 14(2) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *craft* paragraph (b): amended, on 1 February 1995, pursuant to section 202(1) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) *dedicated smoking room*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *Director*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -108,14 +108,16 @@
 
 ### Part 3: Health Sponsorship Council
 
-- [Section 42: Meaning of sponsorship](sections/0042-meaning-of-sponsorship.md)
-- [Section 43: Council established](sections/0043-council-established.md)
-- [Section 44: Principal functions of Council](sections/0044-principal-functions-of-council.md)
-- [Section 45: Membership of Council](sections/0045-membership-of-council.md)
+> Part 3: repealed, on 1 July 2012, by section 14(3) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+- [Section 42: Meaning of sponsorship](sections/0042-meaning-of-sponsorship.md) *(repealed)*
+- [Section 43: Council established](sections/0043-council-established.md) *(repealed)*
+- [Section 44: Principal functions of Council](sections/0044-principal-functions-of-council.md) *(repealed)*
+- [Section 45: Membership of Council](sections/0045-membership-of-council.md) *(repealed)*
 - [Section 46: Term of office of members of Council](sections/0046-term-of-office-of-members-of-council.md) *(repealed)*
 - [Section 47: Meetings of Council](sections/0047-meetings-of-council.md) *(repealed)*
 - [Section 48: Conflict of interest](sections/0048-conflict-of-interest.md) *(repealed)*
-- [Section 49: Council to appoint chief executive](sections/0049-council-to-appoint-chief-executive.md)
+- [Section 49: Council to appoint chief executive](sections/0049-council-to-appoint-chief-executive.md) *(repealed)*
 - [Section 50: Other staff](sections/0050-other-staff.md) *(repealed)*
 - [Section 51: Council may appoint advisory and technical committees](sections/0051-council-may-appoint-advisory-and-technical-committees.md) *(repealed)*
 - [Section 52: Council may co-opt specialist advice](sections/0052-council-may-co-opt-specialist-advice.md) *(repealed)*
@@ -126,8 +128,8 @@
 - [Section 57: Minister may give Council directions](sections/0057-minister-may-give-council-directions.md) *(repealed)*
 - [Section 58: Council to submit annual budget and plans for Minister's approval](sections/0058-council-to-submit-annual-budget-and-plans-for-minister-s-approval.md) *(repealed)*
 - [Section 59: Funds of Council](sections/0059-funds-of-council.md) *(repealed)*
-- [Section 60: Further provisions relating to funds](sections/0060-further-provisions-relating-to-funds.md)
-- [Section 61: Liability of Council and members](sections/0061-liability-of-council-and-members.md)
+- [Section 60: Further provisions relating to funds](sections/0060-further-provisions-relating-to-funds.md) *(repealed)*
+- [Section 61: Liability of Council and members](sections/0061-liability-of-council-and-members.md) *(repealed)*
 - [Section 62: Accounts](sections/0062-accounts.md) *(repealed)*
 - [Section 62A: Crown entity](sections/0062a-crown-entity.md) *(repealed)*
 - [Section 63: Annual reports](sections/0063-annual-reports.md) *(repealed)*

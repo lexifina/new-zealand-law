@@ -1,9 +1,7 @@
 # Section 61: Liability of Council and members
 
-- **(1)** The liability of the Council shall be limited to the aggregate value of its assets, including all money standing to its credit at a bank, and all money to which it is entitled by way of repayment of any loan.
-
-- **(2)**
+*[repealed]*
 
 ## History
 
-- Section 61(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 61: repealed, on 1 July 2012, by section 14(3) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
