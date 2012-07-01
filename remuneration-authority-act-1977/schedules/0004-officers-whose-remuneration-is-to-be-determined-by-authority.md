@@ -64,6 +64,8 @@ The members of the Transport Accident Investigation Commission
 
 The members of the Waitangi Tribunal
 
+The Mental Health Commissioner and the Deputy Health and Disability Commissioners
+
 The Ombudsmen (including the Chief Ombudsman)
 
 The Parliamentary Commissioner for the Environment
@@ -84,7 +86,9 @@ The Solicitor-General
 
 The State Services Commissioner and other Commissioners of the State Services Commission
 
-> Schedule 4: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+> Schedule 4: amended, on 1 July 2012, by section 7(1) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
+
+> Schedule 4: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 > Schedule 4: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
