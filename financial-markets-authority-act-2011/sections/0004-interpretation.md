@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **financial markets participant**—
 
-- **(a)** means a person who is, or is required to be, registered, licensed, appointed, or authorised under, or for the purposes of, any of the Acts listed in Part 1 of Schedule 1 or any of the enactments made under those Acts (or would be required to be so registered, licensed, appointed, or authorised but for an exemption granted or provided by or under any of those Acts); and
+- **(a)** means a person who is, or is required to be, registered, licensed, appointed, accredited, or authorised under, or for the purposes of, any of the Acts listed in Part 1 of Schedule 1 or any of the enactments made under those Acts (or would be required to be so registered, licensed, appointed, accredited, or authorised but for an exemption granted or provided by or under any of those Acts); and
 
 - **(b)** includes any of the following:
 
@@ -68,6 +68,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(h)** the Takeovers Panel
 
+- **(i)** an accredited body (within the meaning of section 6(1) of the Auditor Regulation Act 2011)
+
 **member**—
 
 - **(a)** means a member of the board of the FMA referred to in section 10; and
@@ -79,3 +81,8 @@ In this Act, unless the context otherwise requires,—
 **overseas regulator** means a body in another country that performs functions that correspond with, or are similar to, any of those conferred on the FMA
 
 **securities** has the same meaning as in section 2D of the Securities Act 1978.
+
+## History
+
+- Section 4 *financial markets participant* paragraph (a): amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 *law enforcement or regulatory agency* paragraph (i): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
