@@ -2,7 +2,7 @@
 
 *Made under s 7(1)*
 
-### Remuneration Authority Act 1977 (1977 No 110)
+### Remuneration Authority Act 1977 (1977 No 110)
 
 Schedule 4: insert in its appropriate alphabetical order:
 
