@@ -1,11 +1,7 @@
 # Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 30 November 1979
 
-To the extent only that the land held under a pastoral lease granted before 30 November 1979 is pastoral land, the yearly rent payable in respect of any of the period comprising the first 11 years of its first renewal must continue to be calculated as if the reference in Part 8 of the Land Act 1948 to the proportion of 4.5% were a reference to the proportion of 1.5%; but—
+*[repealed]*
 
-- **(a)** the rental value of that pastoral land continues not to include any potential value it may have—
+## History
 
-  - **(i)** for subdivision for building purposes; or
-
-  - **(ii)** for commercial or industrial use; and
-
-- **(b)** the holder continues not to be entitled to any rebate in respect of the payment of any amount of rent falling due during that period.
+- Section 6: repealed, on 6 July 2012, by section 5 of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).

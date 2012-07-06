@@ -1,9 +1,7 @@
 # Section 7: Special provisions relating to calculation of rent payable for first 11 years of pastoral lease granted after 29 November 1979
 
-To the extent only that the land held under a pastoral lease granted after 29 November 1979 is pastoral land, the yearly rent payable under it for the period between—
+*[repealed]*
 
-- **(a)** its commencement; and
+## History
 
-- **(b)** the expiration of 11 years from 1 January or 1 July (whichever is the sooner) next following its commencement,—
-
-continues to be 2.25% of the land's rental value, as determined by the former Land Settlement Board (or, as the case requires, the Commissioner) at the time the lease was granted.
+- Section 7: repealed, on 6 July 2012, by section 5 of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).

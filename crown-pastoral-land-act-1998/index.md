@@ -15,9 +15,9 @@
 
 - [Section 4: Tenure](sections/0004-tenure.md)
 - [Section 5: Term](sections/0005-term.md)
-- [Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 30 November 1979](sections/0006-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
-- [Section 7: Special provisions relating to calculation of rent payable for first 11 years of pastoral lease granted after 29 November 1979](sections/0007-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
-- [Section 8: Calculation of rent payable under pastoral leases after first 11 years](sections/0008-calculation-of-rent-payable-under-pastoral-leases-after-first-11-years.md)
+- [Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 30 November 1979](sections/0006-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md) *(repealed)*
+- [Section 7: Special provisions relating to calculation of rent payable for first 11 years of pastoral lease granted after 29 November 1979](sections/0007-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md) *(repealed)*
+- [Section 8: Calculation of rent payable under pastoral leases after first 11 years](sections/0008-calculation-of-rent-payable-under-pastoral-leases-after-first-11-years.md) *(repealed)*
 - [Section 9: Stock limitations](sections/0009-stock-limitations.md)
 - [Section 10: Renewal of lease after expiry](sections/0010-renewal-of-lease-after-expiry.md)
 - [Section 11: Belated exchange of pastoral leases for renewable leases](sections/0011-belated-exchange-of-pastoral-leases-for-renewable-leases.md)
@@ -42,6 +42,28 @@
 *Application of Land Act 1948*
 
 - [Section 23: Application of Land Act 1948](sections/0023-application-of-land-act-1948.md)
+
+### Part 1A: Setting rents for pastoral leases
+
+> Part 1A: inserted, on 6 July 2012, by section 6 of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+
+- [Section 23A: Purpose of this Part](sections/0023a-purpose-of-this-part.md)
+- [Section 23B: Formula for calculating annual rents for pastoral leases](sections/0023b-formula-for-calculating-annual-rents-for-pastoral-leases.md)
+- [Section 23C: Commissioner to appoint Crown assessors to determine carrying capacities of pastoral leases](sections/0023c-commissioner-to-appoint-crown-assessors-to-determine-carrying-capaciti.md)
+- [Section 23D: Initial assessment of carrying capacity by Crown assessors](sections/0023d-initial-assessment-of-carrying-capacity-by-crown-assessors.md)
+- [Section 23E: Process if lessee accepts, or fails to respond to, initial assessment](sections/0023e-process-if-lessee-accepts-or-fails-to-respond-to-initial-assessment.md)
+- [Section 23F: Framework for dispute resolution if lessee rejects initial assessment](sections/0023f-framework-for-dispute-resolution-if-lessee-rejects-initial-assessment.md)
+- [Section 23G: Duties of parties during dispute resolution before resolution hearing](sections/0023g-duties-of-parties-during-dispute-resolution-before-resolution-hearing.md)
+- [Section 23H: Resolution hearing](sections/0023h-resolution-hearing.md)
+- [Section 23I: Recording and noting carrying capacities](sections/0023i-recording-and-noting-carrying-capacities.md)
+- [Section 23J: Appeals on questions of law](sections/0023j-appeals-on-questions-of-law.md)
+- [Section 23K: Exclusion from liability](sections/0023k-exclusion-from-liability.md)
+- [Section 23L: Functions, duties, and powers of Valuer-General](sections/0023l-functions-duties-and-powers-of-valuer-general.md)
+- [Section 23M: Delegation of Valuer-General's functions, duties, and powers](sections/0023m-delegation-of-valuer-general-s-functions-duties-and-powers.md)
+- [Section 23N: Regulation-making power](sections/0023n-regulation-making-power.md)
+- [Section 23O: Rule-making power](sections/0023o-rule-making-power.md)
+- [Section 23P: Valuer-General may designate individuals eligible to be appointed as assessors and expert determiners](sections/0023p-valuer-general-may-designate-individuals-eligible-to-be-appointed-as-a.md)
+- [Section 23Q: Service of notices](sections/0023q-service-of-notices.md)
 
 ### Part 2: Tenure reviews
 

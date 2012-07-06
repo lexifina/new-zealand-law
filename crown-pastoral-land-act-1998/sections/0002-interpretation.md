@@ -4,6 +4,8 @@ Unless the context requires otherwise, in this Act,—
 
 **approved plan** means a plan returned to the Commissioner under section 63 (whether directly, or by virtue of its application by section 90)
 
+**base carrying capacity**, in relation to a pastoral lease, means the base carrying capacity of land as assessed or determined under Part 1A and under any regulations or rules made under Part 1A and that is expressed in stock units
+
 **Chief Surveyor**—
 
 - **(a)** means a person for the time being appointed under section 9 of the Survey Act 1986; and includes the deputy of a Chief Surveyor; and
@@ -15,6 +17,8 @@ Unless the context requires otherwise, in this Act,—
 - **(a)** means the day on which it was granted, if the land was not held under some other reviewable instrument on that day:
 
 - **(b)** means the day on which the other reviewable instrument was determined, if the land was held under some other reviewable instrument on the day on which it was granted
+
+**Commissioner** means the Commissioner of Crown Lands appointed under section 24AA of the Land Act 1948
 
 **concession** means—
 
@@ -32,13 +36,21 @@ Unless the context requires otherwise, in this Act,—
 
 **conservation area** has the meaning given to that term by section 2(1) of the Conservation Act 1987
 
+**Crown assessor** means an assessor appointed by the Commissioner under section 23C
+
 **Crown land** has the meaning given to that term by section 2 of the Land Act 1948
 
 **Crown ownership** includes Crown control and full Crown ownership and control
 
 **cultivation** includes drainage, felling bush, clearing land for cropping, and clearing and ploughing land for and laying it down for or with pasture
 
+**current carrying capacity**, in relation to a pastoral lease, means the current carrying capacity of land as assessed or determined under Part 1A and under any regulations or rules made under Part 1A and that is expressed in stock units
+
+**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
 **ecosystem** means a system of interacting living organisms and their environment
+
+**expert determiner** means a person appointed as an expert determiner under section 23F(1)(a)(i)
 
 **grazing permit** means permit under section 68A of the Land Act 1948
 
@@ -76,9 +88,15 @@ Unless the context requires otherwise, in this Act,—
 
 - **(b)** a cultural, historical, recreational, or scientific attribute or characteristic of a historic place on or forming part of the land
 
+**land** means land that is subject to a pastoral lease
+
 **the land**, in relation to a reviewable instrument, means all land held under it
 
+**lessee's assessor** means an assessor appointed by the lessee under section 23F(1)(b)
+
 **marginal strip** means any strip of land reserved or deemed to be reserved under section 24 or section 24E(3) or section 24G of the Conservation Act 1987 for the purposes specified in section 24C of that Act; and includes part of a marginal strip
+
+**Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
 **natural resources** means—
 
@@ -100,6 +118,8 @@ and **natural resource** has a corresponding meaning
 
 **pastoral land** means Crown land for the time being so classified under section 51 of the Land Act 1948
 
+**pastoral lease** means a pastoral lease granted under section 66 of the Land Act 1948, and includes any renewal of that lease
+
 **proposed activity**, in relation to a proposed concession, means activity proposed to be carried out under the concession
 
 **proposed facility**, in relation to a proposed concession, means structure or facility proposed for or in relation to the concession
@@ -120,7 +140,13 @@ and **natural resource** has a corresponding meaning
 
 - **(c)** the corresponding provisions of any Act relating to the disposal of Crown land repealed before 1 April 1949
 
-**rental value** means the value of Crown land on which the yearly rent payable under a renewable lease is calculated in accordance with the Land Act 1948
+**rent review date**, in relation to a pastoral lease, means—
+
+- **(a)** the day immediately after the first period of 11 years from the commencement date of the pastoral lease:
+
+- **(b)** the day immediately after the second period of 11 years from the commencement date of the pastoral lease:
+
+- **(c)** the day immediately before the expiry of the pastoral lease if the pastoral lease is to be renewed
 
 **reserve** means land vested in the Crown that is or is part of a reserve within the meaning of section 2(1) of the Reserves Act 1977
 
@@ -154,6 +180,8 @@ and **natural resource** has a corresponding meaning
 
 - **(b)** restriction under section 66(3) of the Land Act 1948 subject to which a pastoral lease was granted after 29 November 1979
 
+**stock unit** means the standard stock unit for the purposes of Part 1A defined by the Valuer-General under section 23O(1)(a)(iii)
+
 **sustainable management covenant** means a covenant reserved under section 97(1)
 
 **undertake** includes cause to be undertaken
@@ -168,8 +196,24 @@ and **natural resource** has a corresponding meaning
 
 **unused Crown land** means Crown land not held under a lease, licence, or permit
 
+**Valuer-General** has the same meaning as in section 2 of the Valuers Act 1948
+
 **working day** means day that is not a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, or a day during the period commencing on any Christmas Day and ending with the 15th day of the following January.
 
 ## History
 
+- Section 2 *base carrying capacity*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *Commissioner*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *Crown assessor*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *current carrying capacity*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *department*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *expert determiner*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *land*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *lessee's assessor*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *Minister*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *pastoral lease*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *protective mechanism* paragraph (a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 2 *rent review date*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *rental value*: repealed, on 6 July 2012, by section 4(2) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *stock unit*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 2 *Valuer-General*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
