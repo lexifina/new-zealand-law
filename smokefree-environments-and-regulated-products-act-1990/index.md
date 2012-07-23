@@ -47,11 +47,13 @@
 *Promotion and advertising*
 
 - [Section 22: Advertising of tobacco products](sections/0022-advertising-of-tobacco-products.md)
-- [Section 23: Exemptions for retailers and vending machines](sections/0023-exemptions-for-retailers-and-vending-machines.md)
-- [Section 23A: Compliant product display](sections/0023a-compliant-product-display.md)
-- [Section 23B: Exposure for sale](sections/0023b-exposure-for-sale.md)
+- [Section 22A: Exemptions from advertising prohibition for specified publications](sections/0022a-exemptions-from-advertising-prohibition-for-specified-publications.md)
+- [Section 23: Exemptions from advertising prohibition for retailers, vending machines, and Internet sellers](sections/0023-exemptions-from-advertising-prohibition-for-retailers-vending-machines.md)
+- [Section 23A: Display of tobacco products in or from sales outlets or vending machines generally prohibited](sections/0023a-display-of-tobacco-products-in-or-from-sales-outlets-or-vending-machin.md)
+- [Section 23B: Transitional exemption regulations expire 12 months after section 23A comes into force](sections/0023b-transitional-exemption-regulations-expire-12-months-after-section-23a.md)
 - [Section 24: Use of trade marks, etc, on goods other than tobacco products, or in relation to sponsored events](sections/0024-use-of-trade-marks-etc-on-goods-other-than-tobacco-products-or-in-rela.md)
-- [Section 25: Organising or promoting activity using trade mark, etc, of tobacco products](sections/0025-organising-or-promoting-activity-using-trade-mark-etc-of-tobacco-produ.md)
+- [Section 25: Sponsoring activity involving use of trade mark, etc, of tobacco products](sections/0025-sponsoring-activity-involving-use-of-trade-mark-etc-of-tobacco-product.md)
+- [Section 25A: Sponsoring activity involving exclusive supply arrangement](sections/0025a-sponsoring-activity-involving-exclusive-supply-arrangement.md)
 - [Section 26: Exemptions for participants in certain events](sections/0026-exemptions-for-participants-in-certain-events.md)
 - [Section 26A: Exemption for multinational sporting events](sections/0026a-exemption-for-multinational-sporting-events.md)
 - [Section 27: Exemption for craft in emergencies](sections/0027-exemption-for-craft-in-emergencies.md)
@@ -61,6 +63,8 @@
 
 *Sale and labelling*
 
+- [Section 29AA: Point-of-sale health information or warnings signs](sections/0029aa-point-of-sale-health-information-or-warnings-signs.md)
+- [Section 29AAB: Internet-sales health information or warnings](sections/0029aab-internet-sales-health-information-or-warnings.md)
 - [Section 29A: Sale of tobacco products with other products prohibited](sections/0029a-sale-of-tobacco-products-with-other-products-prohibited.md)
 - [Section 29B: Restriction on use of automatic vending machines](sections/0029b-restriction-on-use-of-automatic-vending-machines.md)
 - [Section 30: Sale, and sellers' arranging or effecting delivery, of tobacco products and herbal smoking products to people under 18 prohibited](sections/0030-sale-and-sellers-arranging-or-effecting-delivery-of-tobacco-products-a.md)

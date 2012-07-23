@@ -1,25 +1,25 @@
 # Section 22: Advertising of tobacco products
 
-- **(1)** Subject to the succeeding provisions of this section and to section 23, no person shall publish, or arrange for any other person to publish, any tobacco product advertisement in New Zealand.
+- **(1)** No person may, unless authorised by section 22A or 23, publish in New Zealand, or arrange for any other person to publish in New Zealand, a tobacco product advertisement (as defined in section 2(1)).
 
-- **(2)** Nothing in subsection (1) shall apply to any price list given to retailers of tobacco products if the price list includes the health messages required by or under this Part.
+- **(2)** A notice or sign must be treated as a tobacco product advertisement if the notice or sign—
 
-- **(3)** Nothing in subsection (1) shall apply to any advertisement included in any book, magazine, or newspaper printed outside New Zealand, or in any radio or television transmission originating outside New Zealand, or in any film or video recording made outside New Zealand, unless—
+  - **(a)** communicates information that is or includes tobacco product health information or warnings, tobacco product purchase age information or warnings, or both; and
 
-  - **(a)** the principal purpose of the book, magazine, newspaper, transmission, film, or video recording is the promotion of the use of tobacco products; or
+  - **(b)** is displayed inside or at the outside of the place of business of a person who offers tobacco products for sale (whether by retail or wholesale); and
 
-  - **(b)** the book, magazine, newspaper, film, or video recording is intended for sale, distribution, or exhibition primarily in New Zealand; or
+  - **(c)** is not required or permitted by this Act, regulations under this Act, or both.
 
-  - **(c)** in the case of an advertisement in any radio or television transmission, the advertisement is targeted primarily at a New Zealand audience.
+- **(3)** A message must be treated as a tobacco product advertisement if the message—
 
-- **(4)** Nothing in subsection (1) shall apply to the publication by a tobacco products manufacturer of a tobacco product advertisement in a magazine that is intended for distribution only to employees of the manufacturer.
+  - **(a)** communicates information that is or includes tobacco product health information or warnings, tobacco product purchase age information or warnings, or both; and
 
-- **(5)** Nothing in subsection (1) shall apply to—
+  - **(b)** is an Internet-sales message; and
 
-  - **(a)** the exhibition, in any museum or art gallery, of any work or artifact:
+  - **(c)** is not required or permitted by this Act, regulations under this Act, or both.
 
-  - **(b)** the dissemination, broadcasting, or exhibition of any film, video recording, or sound recording, where—
+- **(4)** Subsections (2) and (3) do not limit the generality of subsection (1) or of the definition in section 2(1) of the term tobacco product advertisement.
 
-    - **(i)** that film, video recording, or sound recording was made before 16 December 1990; and
+## History
 
-    - **(ii)** the tobacco product advertisement included in that film, video recording, or sound recording is in the form of a reference to, or a depiction of, a tobacco product trade mark that is only an incidental part of that film, video recording, or sound recording.
+- Section 22: replaced, on 23 July 2012, by section 9 of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).

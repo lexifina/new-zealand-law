@@ -6,7 +6,7 @@
 
   - **(b)** in any other case, to a fine not exceeding $10,000.
 
-- **(1A)** A retailer of tobacco products who, without reasonable excuse, exposes a tobacco product for sale inside the retailer's place of business otherwise than in compliance with section 23A commits an offence and is liable to a fine not exceeding $10,000.
+- **(1A)** A person who, without reasonable excuse, allows a tobacco product, tobacco package, or tobacco carton to be visible in contravention of section 23A(1) or (2) commits an offence and is liable to a fine not exceeding $10,000.
 
 - **(2)** Every person who, without reasonable excuse, uses any trade mark or company name in contravention of subsection (1) or subsection (2) of section 24, or who distributes, sells, or offers or exposes for sale any article in contravention of subsection (3) of that section commits an offence and is liable,—
 
@@ -14,7 +14,13 @@
 
   - **(b)** in any other case, to a fine not exceeding $10,000.
 
-- **(3)** Every manufacturer, importer, distributor, or retailer of tobacco products who, in contravention of section 25, organises or promotes any organised activity, or makes any financial contribution towards any organised activity, or makes any financial contribution to any other person in respect of the organisation or promotion, by that other person, of, or the participation, by that other person, in, any organised activity, commits an offence and is liable,—
+- **(3)** Every manufacturer, importer, distributor, or retailer of tobacco products who, in contravention of section 25(1), sponsors (within the meaning of section 25(2)) an organised activity commits an offence and is liable,—
+
+  - **(a)** in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $50,000; or
+
+  - **(b)** in any other case, to a fine not exceeding $10,000.
+
+- **(3A)** Every manufacturer, importer, distributor, or retailer of tobacco products who, in contravention of section 25A(1), sponsors (within the meaning of section 25(2)) any organised activity, commits an offence and is liable,—
 
   - **(a)** in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $50,000; or
 
@@ -29,6 +35,10 @@
   - **(a)** in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $10,000; or
 
   - **(b)** in any other case, to a fine not exceeding $5,000.
+
+- **(5AA)** Every person who offers a tobacco product for sale (by retail or wholesale) and who fails, without reasonable excuse, to display any point-of-sale health information or warnings sign or signs required by section 29AA commits an offence and is liable to a fine not exceeding $2,000.
+
+- **(5AAB)** Every person who offers a tobacco product for Internet sale (by retail or wholesale) and who fails, without reasonable excuse, to make visible in accordance with section 29AAB the health information or warnings required by section 29AAB commits an offence and is liable to a fine not exceeding $2,000.
 
 - **(5A)** Every person who, in contravention of section 29A(2), distributes a tobacco product to which section 29A(1) applies, or supplies a tobacco product to which section 29A(1) applies to another person for later distribution, or, in the case of a retailer, supplies a tobacco product to which section 29A(1) applies to another person for the purpose of that retailer's business commits an offence, and is liable,—
 
@@ -52,9 +62,9 @@
 
 - **(6B)** Every person who supplies a tobacco product or herbal smoking product in a public place in contravention of section 30AA(1) commits an offence and is liable to a fine not exceeding $2,000.
 
-- **(7)** Every person who offers a tobacco product or herbal smoking product for sale by retail and who fails, without reasonable excuse, to display in accordance with section 30(6) the point-of-sale purchase age information sign or signs required by section 30(6) commits an offence and is liable to a fine not exceeding $2,000.
+- **(7)** Every person who offers a tobacco product or herbal smoking product for sale by retail and who fails, without reasonable excuse, to display in accordance with section 30(6) the point-of-sale purchase age information sign or signs required by section 30(6) commits an offence and is liable to a fine not exceeding $2,000.
 
-- **(7AAA)** Every person who offers a tobacco product or herbal smoking product for Internet sale (by retail or wholesale) and who fails, without reasonable excuse, to make visible in accordance with section 30(6A) the purchase age information or warnings required by section 30(6A) commits an offence and is liable to a fine not exceeding $2,000.
+- **(7AAA)** Every person who offers a tobacco product or herbal smoking product for Internet sale (by retail or wholesale) and who fails, without reasonable excuse, to make visible in accordance with section 30(6A) the purchase age information or warnings required by section 30(6A) commits an offence and is liable to a fine not exceeding $2,000.
 
 - **(7AA)** Every person commits an offence who fails to comply with an order under section 30AB(2); and is liable,—
 
@@ -103,8 +113,12 @@
 ## History
 
 - Section 36 heading: amended, on 23 July 2011, by section 15(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
-- Section 36(1A): inserted, on 11 December 2003, by section 26(2) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 36(1A): replaced, on 23 July 2012, by section 15(2) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(3): amended, on 23 July 2012, by section 15(3) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(3A): inserted, on 23 July 2012, by section 15(4) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(4A): inserted, on 11 December 2003, by section 26(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 36(5AA): inserted, on 23 July 2012, by section 15(5) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(5AAB): inserted, on 23 July 2012, by section 15(5) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(5A): inserted, on 10 December 2004, by section 26(4) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(5B): inserted, on 10 December 2004, by section 26(4) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(6): substituted, on 23 July 2011, by section 15(6) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).

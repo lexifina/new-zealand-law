@@ -28,12 +28,6 @@
 
   **casino operator's licence** means a licence granted under section 130 of the Gambling Act 2003
 
-  **children's product**—
-
-  - **(a)** means a product (such as comics, games, and toys) marketed primarily for children; and
-
-  - **(b)** includes confectionery, ice-cream, soft drinks, and other similar products
-
   **class 4 gambling venue licence** means a class 4 venue licence within the meaning of section 4(1) of the Gambling Act 2003
 
   **coastal cargo** has the meaning given to it by section 198(6) of the Maritime Transport Act 1994
@@ -64,12 +58,6 @@
 
   **enforcement officer** means a person for the time being appointed under section 14 to enforce Parts 1 and 2, or provisions of Parts 1 and 2
 
-  **face**, in relation to a tobacco carton or tobacco package,—
-
-  - **(a)** means a more or less flat area of the surface of the carton or package that is bounded by edges of the package; and
-
-  - **(b)** in the case of a tobacco package that is a pouch pack, includes a curved area of the surface of the package that is between 2 faces
-
   **foreign ship** means a ship that is not a New Zealand ship
 
   **gambling** has the meaning set out in section 4(1) of the Gambling Act 2003
@@ -99,6 +87,16 @@
   - **(a)** between any 2 or more places in New Zealand; or
 
   - **(b)** that commences from any place in New Zealand and is intended to terminate at that same place
+
+  **Internet sale**, in relation to a tobacco product or herbal smoking product, means a sale (whether by retail or wholesale) of the product pursuant to a contract that—
+
+  - **(a)** has been entered into using the Internet between—
+
+    - **(i)** a seller whose business is or includes offering the product for sale (whether by retail or wholesale); and
+
+    - **(ii)** a person (whether the purchaser or a person acting on the purchaser's behalf) who is at a distance from the seller's place of business; and
+
+  - **(b)** contains a term providing for the product to be delivered by or on behalf of the seller to, or to a place or person chosen by, the purchaser
 
   **licensed premises** means any premises, or any part of any premises, on which liquor may be sold pursuant to a licence under the Sale of Liquor Act 1989
 
@@ -153,8 +151,6 @@
   - **(a)** means a checkout where tobacco products may be bought; and
 
   - **(b)** includes a till or cashbox, where tobacco products may be bought, even if it is not at or part of a checkout
-
-  **pouch pack** means a package made, from flexible material, in the form of a rectangular pocket with a flap covering the opening
 
   **prescribed petroleum operations** means petroleum operations prescribed for the purposes of the Health and Safety in Employment Act 1992 by regulations made under that Act
 
@@ -230,12 +226,6 @@
 
   - **(b)** does not contain other tobacco packages within it
 
-  **tobacco packages in a visible stack** means 2 or more tobacco packages so arranged that—
-
-  - **(a)** one is in front of, but does not completely obscure, the other or others; but
-
-  - **(b)** at least 88% of the total surface area of every package behind the front package is obscured
-
   **tobacco product** means any product manufactured from tobacco and intended for use by smoking, inhalation, or mastication; and includes nasal and oral snuff; but does not include any medicine (being a medicine in respect of which there is in force a consent or provisional consent given under section 20 or section 23 of the Medicines Act 1981) that is sold or supplied wholly or principally for use as an aid in giving up smoking
 
   **tobacco product advertisement** means any words, whether written, printed, or spoken, including on film, video recording, or other medium, broadcast or telecast, and any pictorial representation, design, or device, used to encourage the use or notify the availability or promote the sale of any tobacco product or to promote smoking behaviour; and includes—
@@ -247,16 +237,6 @@
   - **(c)** the use in any advertisement or promotion to the public of a tobacco products manufacturer's company name where that name or any part of that name is used as, or is included in, a tobacco product trade mark;—
 
   and **advertise** has a corresponding meaning
-
-  **tobacconist's shop**—
-
-  - **(a)** means a retail shop that—
-
-    - **(i)** is held out as a specialist retail seller of tobacco products (even if it is also held out as a specialist retail seller of other products such as newspapers and magazines, or it also provides services such as hairdressing, or both); and
-
-    - **(ii)** obtains from the retail sale of tobacco products at least 60% of the gross revenue it obtains from retail sales; but
-
-  - **(b)** does not include any retail shop within premises in which petroleum products are sold to motorists
 
   **toy tobacco product** means an object that—
 
@@ -346,7 +326,7 @@
 - Section 2(1) *automatic vending machine*: inserted, on 29 July 1997, by section 2(1) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) *casino*: substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) *casino operator's licence*: substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 2(1) *children's product*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *children's product*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *class 4 gambling venue licence*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *coastal cargo*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *code of practice* or *code*: repealed, on 11 December 1998, by section 7(3)(a) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
@@ -360,7 +340,7 @@
 - Section 2(1) *early childhood education and care centre*: inserted, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 2(1) *employer*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *enforcement officer*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *face*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *face*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *foreign ship*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *gambling*: inserted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) *gambling area*: inserted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
@@ -370,6 +350,7 @@
 - Section 2(1) *hospital*: repealed, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *hospital care institution*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *internal area*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *Internet sale*: inserted, on 23 July 2012, by section 7(2) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *licensed premises*: substituted, on 10 December 2004, by section 3(2) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *managers*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *manufacturer*: amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -384,7 +365,7 @@
 - Section 2(1) *passenger service vehicle* and *small passenger service vehicle*: amended, on 1 October 2007, by section 95(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *permitted smoking area*: repealed, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *point of sale*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *pouch pack*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *pouch pack*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *prescribed petroleum operations*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *prison*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *prison*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
@@ -400,8 +381,8 @@
 - Section 2(1) *to smoke*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *tobacco carton*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *tobacco package*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *tobacco packages in a visible stack*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *tobacconist's shop*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *tobacco packages in a visible stack*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 2(1) *tobacconist's shop*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *toy tobacco product*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *trade mark*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
 - Section 2(1) *variant*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
