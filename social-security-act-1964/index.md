@@ -536,9 +536,17 @@
 
 ### Part 3: General provisions
 
+- [Section 123E: Services to encourage young persons to move to education, training, and employment](sections/0123e-services-to-encourage-young-persons-to-move-to-education-training-and.md)
+- [Section 123F: Chief executive may enter into information-sharing agreement with chief executive of Ministry of Education](sections/0123f-chief-executive-may-enter-into-information-sharing-agreement-with-chie.md)
+- [Section 123G: Consultation on proposed agreement](sections/0123g-consultation-on-proposed-agreement.md)
+- [Section 123H: Agreements to be reviewed after 3 years](sections/0123h-agreements-to-be-reviewed-after-3-years.md)
 - [Section 124: Money payable out of Crown Bank Account](sections/0124-money-payable-out-of-crown-bank-account.md)
 - [Section 124A: Payment of supplementary assistance may be deemed an advance](sections/0124a-payment-of-supplementary-assistance-may-be-deemed-an-advance.md) *(repealed)*
 - [Section 125: Advances to beneficiaries and war pensioners for repair or maintenance of home, etc](sections/0125-advances-to-beneficiaries-and-war-pensioners-for-repair-or-maintenance.md) *(repealed)*
+- [Section 125A: Chief executive may contract with service providers](sections/0125a-chief-executive-may-contract-with-service-providers.md)
+- [Section 125B: Contracts with service providers: contents and form](sections/0125b-contracts-with-service-providers-contents-and-form.md)
+- [Section 125E: Chief executive may adopt existing contracts](sections/0125e-chief-executive-may-adopt-existing-contracts.md)
+- [Section 125I: Complaints to Privacy Commissioner](sections/0125i-complaints-to-privacy-commissioner.md)
 - [Section 126: Cost of repair and replacement of artificial limbs](sections/0126-cost-of-repair-and-replacement-of-artificial-limbs.md)
 - [Section 126A: Information on beneficiaries and former beneficiaries may be disclosed to Ministry of Justice for fines enforcement purposes](sections/0126a-information-on-beneficiaries-and-former-beneficiaries-may-be-disclosed.md)
 - [Section 126AB: Disclosure of personal information to Registrar-General for birth registration purposes](sections/0126ab-disclosure-of-personal-information-to-registrar-general-for-birth-regi.md)
