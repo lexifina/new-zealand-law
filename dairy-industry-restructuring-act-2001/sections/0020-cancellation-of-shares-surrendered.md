@@ -1,3 +1,7 @@
 # Section 20: Cancellation of shares surrendered
 
-Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surrendered under this subpart as if they had been surrendered under section 15I of the Dairy Board Act 1961.
+*[repealed]*
+
+## History
+
+- Section 20: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

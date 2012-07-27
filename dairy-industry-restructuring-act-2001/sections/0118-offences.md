@@ -2,6 +2,8 @@
 
 - **(1)** Every person commits an offence against this section who—
 
+  - **(aa)** fails, without reasonable excuse, to comply with a requirement to provide periodic returns or periodic forecasts specified in regulations made under section 115; or
+
   - **(a)** fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 116; or
 
   - **(b)** fails, without reasonable excuse, to comply with the requirements of section 117(1) and (3); or
@@ -16,5 +18,6 @@
 
 ## History
 
-- Section 118(1)(b): amended, on 18 May 2011, by section 4 of the Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011 (2011 No 20).
-- Section 118(1)(c): added, on 18 May 2011, by section 4 of the Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011 (2011 No 20).
+- Section 118(1)(aa): inserted, on 27 July 2012, by section 9 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 118(1)(b): amended, on 18 May 2011, by section 4 of the Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011 (2011 No 20).
+- Section 118(1)(c): added, on 18 May 2011, by section 4 of the Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011 (2011 No 20).

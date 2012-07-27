@@ -1,3 +1,7 @@
 # Section 59: Notification to prospective shareholders
 
-As soon as practicable after the Minister approves the restructuring plan, the LIC board must notify each prospective shareholder in writing of the number and type of shares for which LIC considers the prospective shareholder will be eligible on the approved restructuring day.
+*[repealed]*
+
+## History
+
+- Section 59: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

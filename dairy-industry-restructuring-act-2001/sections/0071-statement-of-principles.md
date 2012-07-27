@@ -10,6 +10,10 @@ The intention of this subpart is to promote the following principles:
 
 - **(d)** shareholding farmers who withdraw from new co-op, and cease or reduce supply, must receive their capital in new co-op without unreasonable delay:
 
-- **(e)** the amount per unit of milk production paid, at a time, to new co-op to become a shareholding farmer must be the same as the amount per unit of milk production received, at the same time, from new co-op by a shareholding farmer who withdraws from new co-op:
+- **(e)** the amount per unit of milk production paid, at a time, to new co-op to become a shareholding farmer must be the same as the amount per unit of milk production received, at the same time, from new co-op by a shareholding farmer who withdraws from new co-op.
 
-- **(f)** The Tatua Co-operative Dairy Company Limited or Westland Co-operative Dairy Co Limited must have a reasonable opportunity to establish its own marketing arrangements, if the company does not amalgamate with new co-op (or a wholly-owned subsidiary of new co-op).
+- **(f)**
+
+## History
+
+- Section 71(f): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

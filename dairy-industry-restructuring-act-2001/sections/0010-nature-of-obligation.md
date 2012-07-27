@@ -1,7 +1,7 @@
 # Section 10: Nature of obligation
 
-The obligation in section 9—
+*[repealed]*
 
-- **(a)** constitutes an undertaking that forms part of the authorisation granted by section 7(1)(a); and
+## History
 
-- **(b)** must be treated and enforced as if it were an undertaking given under section 69A of the Commerce Act 1986.
+- Section 10: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

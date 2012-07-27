@@ -1,11 +1,7 @@
 # Section 45: Contents of restructuring plan
 
-The restructuring plan must—
+*[repealed]*
 
-- **(a)** contain a share allocation plan for LIC; and
+## History
 
-- **(b)** contain a constitution for LIC that complies with the requirements of this Act; and
-
-- **(c)** be accompanied by the proposed application for registration of LIC under Part 2 of the Co-operative Companies Act 1996; and
-
-- **(d)** specify a restructuring day.
+- Section 45: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

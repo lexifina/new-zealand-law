@@ -1,5 +1,7 @@
 # Section 17: Notice to stop default procedure
 
-- **(1)** The Board and an exiting company may give the Minister a notice in writing requesting that the default procedure under Schedule 4 should stop.
+*[repealed]*
 
-- **(2)** The Minister must stop the default procedure under Schedule 4 if he or she receives notices from the Board and every exiting company.
+## History
+
+- Section 17: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

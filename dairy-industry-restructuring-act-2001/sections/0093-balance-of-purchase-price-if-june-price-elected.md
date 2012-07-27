@@ -2,8 +2,8 @@
 
 - **(1)** This section regulates the timing of payment of the balance of the purchase price by a new entrant or a shareholding farmer who elects under section 88(2)(a) to pay the June price.
 
-- **(2)** New co-op must not require a new entrant or a shareholding farmer to pay the following amounts, or part of those amounts, before 1 June in the first season for the supply of milk to which the application relates:
+- **(2)** New co-op must not require a new entrant or a shareholding farmer to pay the balance (or part of it) of the purchase price for the co-operative shares before 1 June in the first season for the supply of milk to which the application relates.
 
-  - **(a)** the balance of the purchase price for the co-operative shares:
+## History
 
-  - **(b)** the balance of the purchase price of any peak notes that new co-op requires the new entrant or shareholding farmer to purchase.
+- Section 93(2): replaced, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

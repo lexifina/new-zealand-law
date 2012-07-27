@@ -1,5 +1,7 @@
 # Section 166: Board must supply information about export permits
 
-- **(1)** The Board must, within 5 working days of the commencement of this section, notify the chief executive and the Comptroller of Customs of any person who, at that date, was entitled to export dairy produce in accordance with permission granted by the Board.
+*[repealed]*
 
-- **(2)** The notification must be in writing and must include the name and address (including the electronic address, if readily available) of the person entitled to export dairy produce.
+## History
+
+- Section 166: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

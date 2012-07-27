@@ -1,5 +1,7 @@
 # Section 44: Restructuring plan
 
-- **(1)** The LIC board must prepare a restructuring plan for LIC.
+*[repealed]*
 
-- **(2)** Before sending the restructuring plan to the Minister, LIC must consult with the Board.
+## History
+
+- Section 44: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

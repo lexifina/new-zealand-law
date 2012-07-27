@@ -10,7 +10,11 @@
 
 - **(5)** Sections 106 to 109 regulate the supply of milk to new co-op.
 
-- **(6)** Sections 110 to 114 provide transitional arrangements for certain exiting companies in relation to the marketing of their export produce.
+- **(5A)** Sections 109A to 109J provide for the disapplication of specified provisions in this subpart (being provisions that relate to the requirement for new co-op to issue and accept the surrender of co-operative shares) if there is in place a regime for trading co–operative shares on a registered market and there is established a fund (the new co-op fund) the securities of which are listed on a registered market.
+
+- **(5B)** Sections 109K to 109M regulate the conduct of new co-op in relation to the trading of co-operative shares and the functioning of the new co-op fund.
+
+- **(6)**
 
 - **(7)** Sections 115 to 119 are regulatory powers concerning the supply of dairy goods or services, and the publication and supply of information.
 
@@ -27,3 +31,9 @@
 - **(11)** Sections 147 to 149 describe the circumstances that must exist before the subpart expires, and how the subpart expires.
 
 - **(12)** Section 150 is a transitional provision.
+
+## History
+
+- Section 72(5A): inserted, on 27 July 2012, by section 5 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 72(5B): inserted, on 27 July 2012, by section 5 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 72(6): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

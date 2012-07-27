@@ -1,9 +1,7 @@
 # Section 55: Approval of restructuring plan
 
-- **(1)** The Minister must, as soon as practicable after receiving a restructuring plan, by notice in writing to the LIC board,—
+*[repealed]*
 
-  - **(a)** approve it; or
+## History
 
-  - **(b)** decline to approve it.
-
-- **(2)** The Minister may decline to approve the plan only if the Minister is not satisfied that it complies with the requirements of this Act.
+- Section 55: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

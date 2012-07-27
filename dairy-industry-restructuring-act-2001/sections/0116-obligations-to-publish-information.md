@@ -6,9 +6,9 @@
 
     - **(i)** the price of a co-operative share:
 
-    - **(ii)** the price of a peak note:
+    - **(ii)**
 
-    - **(iii)** the peak note standard:
+    - **(iii)**
 
     - **(iv)** the pay-outs to shareholding farmers for the supply of milk to new co-op:
 
@@ -27,3 +27,8 @@
   - **(c)** prescribe the form of statutory declaration and who must provide it under section 117(4).
 
 - **(2)** Disclosure of information required by regulations made under subsection (1) is not an offer nor an advertisement under the Securities Act 1978.
+
+## History
+
+- Section 116(1)(a)(ii): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 116(1)(a)(iii): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

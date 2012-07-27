@@ -1,3 +1,7 @@
 # Section 53: Application for registration of co-operative company
 
-The LIC board must ensure that the application for registration of LIC as a co-operative company under the Co-operative Companies Act 1996 that is part of the restructuring plan complies with section 6 of that Act.
+*[repealed]*
+
+## History
+
+- Section 53: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

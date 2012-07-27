@@ -12,11 +12,13 @@
 
     - **(i)** the cost of making determinations; and
 
-    - **(ii)** the cost of enforcing this subpart; and
+    - **(ii)** the cost of enforcing this subpart or subpart 5A; and
 
     - **(iii)** the cost of enforcing determinations in the High Court; and
 
     - **(iv)** over-recoveries or under-recoveries referred to in subsection (9); and
+
+    - **(v)** the cost of conducting reviews under subpart 5A; and
 
   - **(b)** must exclude—
 
@@ -41,3 +43,8 @@
   - **(b)** add under-recoveries in respect of a financial year to the levy payable in subsequent financial years.
 
 - **(10)** The amount of unpaid levy is recoverable in a court of competent jurisdiction as a debt due to the Crown.
+
+## History
+
+- Section 134(4)(a)(ii): amended, on 27 July 2012, by section 10(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 134(4)(a)(v): inserted, on 27 July 2012, by section 10(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

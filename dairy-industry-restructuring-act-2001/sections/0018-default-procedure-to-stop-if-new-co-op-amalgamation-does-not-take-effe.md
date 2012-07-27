@@ -1,3 +1,7 @@
 # Section 18: Default procedure to stop if new co-op amalgamation does not take effect
 
-The Minister must stop the default procedure under Schedule 4 if, at the expiry of the 20-working-day period granted under section 7(3) for the new co-op amalgamation, the new co-op amalgamation has not taken effect.
+*[repealed]*
+
+## History
+
+- Section 18: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

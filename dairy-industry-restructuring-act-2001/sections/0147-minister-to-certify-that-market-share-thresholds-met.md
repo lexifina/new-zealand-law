@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 147: substituted, on 18 May 2011, by section 5 of the Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011 (2011 No 20).
+- Section 147: substituted, on 18 May 2011, by section 5 of the Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011 (2011 No 20).

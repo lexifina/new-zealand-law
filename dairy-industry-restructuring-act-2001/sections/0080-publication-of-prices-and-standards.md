@@ -4,11 +4,11 @@
 
   - **(a)** the price of a co-operative share set at the beginning of the application period:
 
-  - **(b)** the peak note price:
+  - **(b)**
 
-  - **(c)** the co-operative share standard set at the beginning of the application period:
+  - **(c)** the co-operative share standard set at the beginning of the application period.
 
-  - **(d)** the peak note standard set at the beginning of the application period.
+  - **(d)**
 
 - **(2)** New co-op must ensure that the price of a co-operative share is published each time it is amended.
 
@@ -23,3 +23,8 @@
     - **(i)** for information required to be published by subsections (1) and (2), continuously throughout the application period:
 
     - **(ii)** for information required to be published by subsection (3), continuously throughout the season to which it applies.
+
+## History
+
+- Section 80(1)(b): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 80(1)(d): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

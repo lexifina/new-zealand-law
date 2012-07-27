@@ -1,3 +1,7 @@
 # Section 168: Annual report and statements for season ending 31 May 2001
 
-Despite section 13, section 67A of the Dairy Board Act 1961 continues in force on and after the amalgamation date in respect of the season ending on 31 May 2001.
+*[repealed]*
+
+## History
+
+- Section 168: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

@@ -19,38 +19,52 @@
 
 #### Subpart 1: Authorisations under Commerce Act 1986
 
-- [Section 7: Authorisations granted](sections/0007-authorisations-granted.md)
-- [Section 8: Assets and shares acquired after 15 August 2001](sections/0008-assets-and-shares-acquired-after-15-august-2001.md)
-- [Section 9: Undertaking to dispose of shares in New Zealand Dairy Foods Limited](sections/0009-undertaking-to-dispose-of-shares-in-new-zealand-dairy-foods-limited.md)
-- [Section 10: Nature of obligation](sections/0010-nature-of-obligation.md)
-- [Section 11: New co-op’s constitution](sections/0011-new-co-ops-constitution.md)
+> Subpart 1: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+- [Section 7: Authorisations granted](sections/0007-authorisations-granted.md) *(repealed)*
+- [Section 8: Assets and shares acquired after 15 August 2001](sections/0008-assets-and-shares-acquired-after-15-august-2001.md) *(repealed)*
+- [Section 9: Undertaking to dispose of shares in New Zealand Dairy Foods Limited](sections/0009-undertaking-to-dispose-of-shares-in-new-zealand-dairy-foods-limited.md) *(repealed)*
+- [Section 10: Nature of obligation](sections/0010-nature-of-obligation.md) *(repealed)*
+- [Section 11: New co-op’s constitution](sections/0011-new-co-ops-constitution.md) *(repealed)*
 
 #### Subpart 2: Matters relating to New Zealand Dairy Board
 
-- [Section 12: Purpose](sections/0012-purpose.md)
+> Subpart 2: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+- [Section 12: Purpose](sections/0012-purpose.md) *(repealed)*
 
 *Amendments to Dairy Board Act 1961 taking effect on amalgamation date*
 
-- [Section 13: Amendments to Dairy Board Act 1961](sections/0013-amendments-to-dairy-board-act-1961.md)
+- [Section 13: Amendments to Dairy Board Act 1961](sections/0013-amendments-to-dairy-board-act-1961.md) *(repealed)*
 
 *Conversion of Board into company after 1 year*
 
-- [Section 14: Conversion of Board into company](sections/0014-conversion-of-board-into-company.md)
+- [Section 14: Conversion of Board into company](sections/0014-conversion-of-board-into-company.md) *(repealed)*
 
 *Exiting company buy-out agreements*
 
-- [Section 15: Agreement for transfer or surrender](sections/0015-agreement-for-transfer-or-surrender.md)
+- [Section 15: Agreement for transfer or surrender](sections/0015-agreement-for-transfer-or-surrender.md) *(repealed)*
 
 *Default procedure for buy-out of exiting companies’ interests in Board*
 
-- [Section 16: Default procedure for buy-out of exiting companies’ interests in Board](sections/0016-default-procedure-for-buy-out-of-exiting-companies-interests-in-board.md)
-- [Section 17: Notice to stop default procedure](sections/0017-notice-to-stop-default-procedure.md)
-- [Section 18: Default procedure to stop if new co-op amalgamation does not take effect](sections/0018-default-procedure-to-stop-if-new-co-op-amalgamation-does-not-take-effe.md)
+- [Section 16: Default procedure for buy-out of exiting companies’ interests in Board](sections/0016-default-procedure-for-buy-out-of-exiting-companies-interests-in-board.md) *(repealed)*
+- [Section 17: Notice to stop default procedure](sections/0017-notice-to-stop-default-procedure.md) *(repealed)*
+- [Section 18: Default procedure to stop if new co-op amalgamation does not take effect](sections/0018-default-procedure-to-stop-if-new-co-op-amalgamation-does-not-take-effe.md) *(repealed)*
 
 *Miscellaneous provisions relating to exiting company buy-out*
 
-- [Section 19: Transfer of shares](sections/0019-transfer-of-shares.md)
-- [Section 20: Cancellation of shares surrendered](sections/0020-cancellation-of-shares-surrendered.md)
+- [Section 19: Transfer of shares](sections/0019-transfer-of-shares.md) *(repealed)*
+- [Section 20: Cancellation of shares surrendered](sections/0020-cancellation-of-shares-surrendered.md) *(repealed)*
 
 #### Subpart 3: International trade with designated markets
 
@@ -139,36 +153,40 @@
 
 #### Subpart 4: Livestock Improvement Corporation Limited and core database
 
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
 - [Section 43: Overview](sections/0043-overview.md)
 
 *Restructuring plan for LIC*
 
-- [Section 44: Restructuring plan](sections/0044-restructuring-plan.md)
-- [Section 45: Contents of restructuring plan](sections/0045-contents-of-restructuring-plan.md)
-- [Section 46: Share allocation plan](sections/0046-share-allocation-plan.md)
+- [Section 44: Restructuring plan](sections/0044-restructuring-plan.md) *(repealed)*
+- [Section 45: Contents of restructuring plan](sections/0045-contents-of-restructuring-plan.md) *(repealed)*
+- [Section 46: Share allocation plan](sections/0046-share-allocation-plan.md) *(repealed)*
 - [Section 47: Constitution must provide for retention of core database](sections/0047-constitution-must-provide-for-retention-of-core-database.md)
 - [Section 48: Constitution must restrict who may hold shares](sections/0048-constitution-must-restrict-who-may-hold-shares.md)
 - [Section 49: Constitution must impose maximum voting rights](sections/0049-constitution-must-impose-maximum-voting-rights.md)
 - [Section 50: Constitution must provide for postal voting](sections/0050-constitution-must-provide-for-postal-voting.md)
 - [Section 51: Minister’s consent needed to change certain provisions of constitution](sections/0051-ministers-consent-needed-to-change-certain-provisions-of-constitution.md)
 - [Section 52: Corporate form](sections/0052-corporate-form.md)
-- [Section 53: Application for registration of co-operative company](sections/0053-application-for-registration-of-co-operative-company.md)
+- [Section 53: Application for registration of co-operative company](sections/0053-application-for-registration-of-co-operative-company.md) *(repealed)*
 
 *Minister approves restructuring plan*
 
-- [Section 54: LIC board must give restructuring plan to Minister](sections/0054-lic-board-must-give-restructuring-plan-to-minister.md)
-- [Section 55: Approval of restructuring plan](sections/0055-approval-of-restructuring-plan.md)
-- [Section 56: Revision of restructuring plan](sections/0056-revision-of-restructuring-plan.md)
-- [Section 57: Approval of revised restructuring plan](sections/0057-approval-of-revised-restructuring-plan.md)
-- [Section 58: Failure to submit restructuring plan](sections/0058-failure-to-submit-restructuring-plan.md)
+- [Section 54: LIC board must give restructuring plan to Minister](sections/0054-lic-board-must-give-restructuring-plan-to-minister.md) *(repealed)*
+- [Section 55: Approval of restructuring plan](sections/0055-approval-of-restructuring-plan.md) *(repealed)*
+- [Section 56: Revision of restructuring plan](sections/0056-revision-of-restructuring-plan.md) *(repealed)*
+- [Section 57: Approval of revised restructuring plan](sections/0057-approval-of-revised-restructuring-plan.md) *(repealed)*
+- [Section 58: Failure to submit restructuring plan](sections/0058-failure-to-submit-restructuring-plan.md) *(repealed)*
 
 *Notification to prospective shareholders*
 
-- [Section 59: Notification to prospective shareholders](sections/0059-notification-to-prospective-shareholders.md)
+- [Section 59: Notification to prospective shareholders](sections/0059-notification-to-prospective-shareholders.md) *(repealed)*
 
 *Implementation of restructuring plan*
 
-- [Section 60: Implementation of restructuring plan](sections/0060-implementation-of-restructuring-plan.md)
+- [Section 60: Implementation of restructuring plan](sections/0060-implementation-of-restructuring-plan.md) *(repealed)*
 - [Section 61: Employees](sections/0061-employees.md)
 
 *Miscellaneous*
@@ -185,6 +203,12 @@
 
 #### Subpart 5: Regulation of dairy markets and obligations of new co-op
 
+> Heading: inserted, on 27 July 2012, by section 7 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: amended, on 27 July 2012, by section 11 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
 
 *Purpose and principles*
 
@@ -199,11 +223,13 @@
 - [Section 75: Application periods](sections/0075-application-periods.md)
 - [Section 76: Publication of application period](sections/0076-publication-of-application-period.md)
 - [Section 77: Price of co-operative share](sections/0077-price-of-co-operative-share.md)
-- [Section 78: Peak note price](sections/0078-peak-note-price.md)
-- [Section 79: Co-operative share standard and peak note standard](sections/0079-co-operative-share-standard-and-peak-note-standard.md)
+- [Section 77A: Price must be fair value](sections/0077a-price-must-be-fair-value.md)
+- [Section 77B: When section 77A first applies](sections/0077b-when-section-77a-first-applies.md)
+- [Section 78: Peak note price](sections/0078-peak-note-price.md) *(repealed)*
+- [Section 79: Co-operative share standard](sections/0079-co-operative-share-standard.md)
 - [Section 80: Publication of prices and standards](sections/0080-publication-of-prices-and-standards.md)
-- [Section 81: Requirements applying to co-operative shares and peak notes for applications in application period](sections/0081-requirements-applying-to-co-operative-shares-and-peak-notes-for-applic.md)
-- [Section 82: Requirements applying to co-operative shares and peak notes for applications outside application period](sections/0082-requirements-applying-to-co-operative-shares-and-peak-notes-for-applic.md)
+- [Section 81: Requirements applying to co-operative shares for applications in application period](sections/0081-requirements-applying-to-co-operative-shares-for-applications-in-appli.md)
+- [Section 82: Requirements applying to co-operative shares for applications outside application period](sections/0082-requirements-applying-to-co-operative-shares-for-applications-outside.md)
 - [Section 83: Restrictions on payments](sections/0083-restrictions-on-payments.md)
 - [Section 84: Deposit restriction](sections/0084-deposit-restriction.md)
 - [Section 85: Balance of purchase price](sections/0085-balance-of-purchase-price.md)
@@ -212,8 +238,8 @@
 
 - [Section 86: Publishing capacity constraint notices](sections/0086-publishing-capacity-constraint-notices.md)
 - [Section 87: Effect of capacity constraint notice on supply](sections/0087-effect-of-capacity-constraint-notice-on-supply.md)
-- [Section 88: Effect of capacity constraint notice on purchase of co-operative shares and peak notes](sections/0088-effect-of-capacity-constraint-notice-on-purchase-of-co-operative-share.md)
-- [Section 89: Effect of change in co-operative share standard or peak note standard before supply commences if default price applies](sections/0089-effect-of-change-in-co-operative-share-standard-or-peak-note-standard.md)
+- [Section 88: Effect of capacity constraint notice on purchase of co-operative shares](sections/0088-effect-of-capacity-constraint-notice-on-purchase-of-co-operative-share.md)
+- [Section 89: Effect of change in co-operative share standard before supply commences if default price applies](sections/0089-effect-of-change-in-co-operative-share-standard-before-supply-commence.md)
 - [Section 90: Deposit if default price applies](sections/0090-deposit-if-default-price-applies.md)
 - [Section 91: Balance of purchase price if default price applies](sections/0091-balance-of-purchase-price-if-default-price-applies.md)
 - [Section 92: Deposit if June price elected](sections/0092-deposit-if-june-price-elected.md)
@@ -228,9 +254,9 @@
 *New co-op must allow withdrawal*
 
 - [Section 97: Right to withdraw](sections/0097-right-to-withdraw.md)
-- [Section 98: Surrender value of co-operative shares and peak notes for withdrawal notified in application period](sections/0098-surrender-value-of-co-operative-shares-and-peak-notes-for-withdrawal-n.md)
-- [Section 99: Surrender value of co-operative shares and peak notes for withdrawal notified outside application period](sections/0099-surrender-value-of-co-operative-shares-and-peak-notes-for-withdrawal-n.md)
-- [Section 100: Effect of change in co-operative share standard or peak note standard before withdrawal](sections/0100-effect-of-change-in-co-operative-share-standard-or-peak-note-standard.md)
+- [Section 98: Surrender value of co-operative shares for withdrawal notified in application period](sections/0098-surrender-value-of-co-operative-shares-for-withdrawal-notified-in-appl.md)
+- [Section 99: Surrender value of co-operative shares for withdrawal notified outside application period](sections/0099-surrender-value-of-co-operative-shares-for-withdrawal-notified-outside.md)
+- [Section 100: Effect of change in co-operative share standard before withdrawal](sections/0100-effect-of-change-in-co-operative-share-standard-before-withdrawal.md)
 - [Section 101: Payment on withdrawal](sections/0101-payment-on-withdrawal.md)
 - [Section 102: Capital notes](sections/0102-capital-notes.md)
 - [Section 103: Repurchase of capital notes by new co-op](sections/0103-repurchase-of-capital-notes-by-new-co-op.md)
@@ -244,17 +270,34 @@
 - [Section 108: Right to supply independent processors](sections/0108-right-to-supply-independent-processors.md)
 - [Section 109: Sale of milk vats](sections/0109-sale-of-milk-vats.md)
 
+*Trading among farmers*
+
+- [Section 109A: Subpart 5 of Part 2 provisions do not apply](sections/0109a-subpart-5-of-part-2-provisions-do-not-apply.md)
+- [Section 109B: Order in Council specifying date on and from which specified subpart 5 provisions do not apply](sections/0109b-order-in-council-specifying-date-on-and-from-which-specified-subpart-5.md)
+- [Section 109C: When Minister must recommend that Order in Council be made](sections/0109c-when-minister-must-recommend-that-order-in-council-be-made.md)
+- [Section 109D: Preconditions for making Order in Council](sections/0109d-preconditions-for-making-order-in-council.md)
+- [Section 109E: Requirements for notice given by new co-op to chief executive](sections/0109e-requirements-for-notice-given-by-new-co-op-to-chief-executive.md)
+- [Section 109F: Notice by new co-op to chief executive triggering repeal of section 109A](sections/0109f-notice-by-new-co-op-to-chief-executive-triggering-repeal-of-section-10.md)
+- [Section 109G: Repeal of section 109A](sections/0109g-repeal-of-section-109a.md)
+- [Section 109H: Revocation of order made under section 109G](sections/0109h-revocation-of-order-made-under-section-109g.md)
+- [Section 109I: Conditions of making order under section 109G(2)](sections/0109i-conditions-of-making-order-under-section-109g-2.md)
+- [Section 109J: Chief executive may give new co-op notice requiring verification](sections/0109j-chief-executive-may-give-new-co-op-notice-requiring-verification.md)
+- [Section 109K: When sections 109L to 109N apply](sections/0109k-when-sections-109l-to-109n-apply.md)
+- [Section 109L: New co-op's obligations in relation to market in co-operative shares and to new co-op fund](sections/0109l-new-co-op-s-obligations-in-relation-to-market-in-co-operative-shares-a.md)
+- [Section 109M: Restrictions on new co-op](sections/0109m-restrictions-on-new-co-op.md)
+- [Section 109N: Expiry of sections 109A to 109M](sections/0109n-expiry-of-sections-109a-to-109m.md)
+
 *Transitional provisions for Tatua and Westland*
 
-- [Section 110: Purpose](sections/0110-purpose.md)
-- [Section 111: Application](sections/0111-application.md)
-- [Section 112: New co-op must supply information](sections/0112-new-co-op-must-supply-information.md)
-- [Section 113: New co-op must purchase produce if required](sections/0113-new-co-op-must-purchase-produce-if-required.md)
-- [Section 114: Terms of purchase of exiting company’s produce](sections/0114-terms-of-purchase-of-exiting-companys-produce.md)
+- [Section 110: Purpose](sections/0110-purpose.md) *(repealed)*
+- [Section 111: Application](sections/0111-application.md) *(repealed)*
+- [Section 112: New co-op must supply information](sections/0112-new-co-op-must-supply-information.md) *(repealed)*
+- [Section 113: New co-op must purchase produce if required](sections/0113-new-co-op-must-purchase-produce-if-required.md) *(repealed)*
+- [Section 114: Terms of purchase of exiting company’s produce](sections/0114-terms-of-purchase-of-exiting-companys-produce.md) *(repealed)*
 
 *Regulatory powers*
 
-- [Section 115: Obligations concerning milk](sections/0115-obligations-concerning-milk.md)
+- [Section 115: Regulations relating to milk](sections/0115-regulations-relating-to-milk.md)
 - [Section 116: Obligations to publish information](sections/0116-obligations-to-publish-information.md)
 - [Section 117: Information to be supplied to Commission](sections/0117-information-to-be-supplied-to-commission.md)
 - [Section 118: Offences](sections/0118-offences.md)
@@ -300,14 +343,81 @@
 - [Section 145: Application of Commerce Act 1986 provisions](sections/0145-application-of-commerce-act-1986-provisions.md)
 - [Section 146: Additional proceedings](sections/0146-additional-proceedings.md)
 
-*Expiry of this subpart*
+*Expiry of this subpart and subpart 5A*
 
 - [Section 147: Minister to certify that market share thresholds met](sections/0147-minister-to-certify-that-market-share-thresholds-met.md)
-- [Section 148: Subpart ceases to apply to island that meets its market share threshold](sections/0148-subpart-ceases-to-apply-to-island-that-meets-its-market-share-threshol.md)
+- [Section 148: Subparts 5 and 5A cease to apply to island that meets its market share threshold](sections/0148-subparts-5-and-5a-cease-to-apply-to-island-that-meets-its-market-share.md)
 - [Section 148A: Report required if not requested before 1 June 2015](sections/0148a-report-required-if-not-requested-before-1-june-2015.md)
 - [Section 148B: Procedure where market share threshold is met after report requested under section 148A](sections/0148b-procedure-where-market-share-threshold-is-met-after-report-requested-u.md)
-- [Section 149: Subpart expires if both islands meet their market share thresholds](sections/0149-subpart-expires-if-both-islands-meet-their-market-share-thresholds.md)
+- [Section 149: Subparts 5 and 5A expire if both islands meet their market share thresholds](sections/0149-subparts-5-and-5a-expire-if-both-islands-meet-their-market-share-thres.md)
 - [Section 150: Transition](sections/0150-transition.md)
+
+#### Subpart 5A: Base milk price
+
+> Subpart 5A: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+> Heading: inserted, on 27 July 2012, by section 14 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+
+
+*Purpose of subpart*
+
+- [Section 150A: Purpose of this subpart](sections/0150a-purpose-of-this-subpart.md)
+- [Section 150B: Certain assumptions do not detract from purpose of subpart](sections/0150b-certain-assumptions-do-not-detract-from-purpose-of-subpart.md)
+- [Section 150C: Setting of base milk price in way that is consistent with certain principles](sections/0150c-setting-of-base-milk-price-in-way-that-is-consistent-with-certain-prin.md)
+
+*Milk Price Panel*
+
+- [Section 150D: Milk Price Panel](sections/0150d-milk-price-panel.md)
+- [Section 150E: Appointment of members of panel](sections/0150e-appointment-of-members-of-panel.md)
+
+*Milk price manual*
+
+- [Section 150F: New co-op must maintain milk price manual](sections/0150f-new-co-op-must-maintain-milk-price-manual.md)
+- [Section 150G: Steps new co-op must take if panel recommendation not followed or implemented](sections/0150g-steps-new-co-op-must-take-if-panel-recommendation-not-followed-or-impl.md)
+
+*Review of milk price manual by Commission*
+
+- [Section 150H: Commission must review milk price manual](sections/0150h-commission-must-review-milk-price-manual.md)
+- [Section 150I: Commission's report](sections/0150i-commission-s-report.md)
+- [Section 150J: Commission must make final report publicly available](sections/0150j-commission-must-make-final-report-publicly-available.md)
+
+*Procedure for Commission's review of milk price manual*
+
+- [Section 150K: Procedure for review of milk price manual](sections/0150k-procedure-for-review-of-milk-price-manual.md)
+- [Section 150L: New co-op must provide Commission with milk price manual and other information](sections/0150l-new-co-op-must-provide-commission-with-milk-price-manual-and-other-inf.md)
+- [Section 150M: Draft Commission report](sections/0150m-draft-commission-report.md)
+
+*Base milk price calculation*
+
+- [Section 150N: Steps new co-op must take if panel recommendation not followed or implemented](sections/0150n-steps-new-co-op-must-take-if-panel-recommendation-not-followed-or-impl.md)
+- [Section 150O: Commission must review calculation of base milk price](sections/0150o-commission-must-review-calculation-of-base-milk-price.md)
+- [Section 150P: Commission's report](sections/0150p-commission-s-report.md)
+- [Section 150Q: Commission must make final report publicly available](sections/0150q-commission-must-make-final-report-publicly-available.md)
+- [Section 150R: Steps new co-op must take if base milk price changed after Commission report](sections/0150r-steps-new-co-op-must-take-if-base-milk-price-changed-after-commission.md)
+
+*Procedure for Commission's review of base milk price calculation*
+
+- [Section 150S: Procedure for review of base milk price calculation](sections/0150s-procedure-for-review-of-base-milk-price-calculation.md)
+- [Section 150T: New co-op must provide Commission with certain information](sections/0150t-new-co-op-must-provide-commission-with-certain-information.md)
+- [Section 150U: Draft Commission report](sections/0150u-draft-commission-report.md)
+
+*Application of Commerce Act 1986*
+
+- [Section 150V: Application of Commerce Act 1986 to review by Commission under this subpart](sections/0150v-application-of-commerce-act-1986-to-review-by-commission-under-this-su.md)
 
 #### Subpart 6: Taxation
 
@@ -320,6 +430,8 @@
 - [Section 157: Taxation of The New Zealand Dairy Research Institute](sections/0157-taxation-of-the-new-zealand-dairy-research-institute.md)
 
 #### Subpart 7: The New Zealand Dairy Research Institute, sharemilkers, and miscellaneous provisions
+
+> Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
 
 *The New Zealand Dairy Research Institute*
@@ -334,6 +446,11 @@
 *Miscellaneous provisions*
 
 - [Section 161: Application of Co-operative Companies Act 1996 to new co-op shares](sections/0161-application-of-co-operative-companies-act-1996-to-new-co-op-shares.md)
+- [Section 161A: Voting rights in respect of new co-op fund securities held by new co-op or nominee](sections/0161a-voting-rights-in-respect-of-new-co-op-fund-securities-held-by-new-co-o.md)
+- [Section 161B: New co-op may acquire new co-op fund securities](sections/0161b-new-co-op-may-acquire-new-co-op-fund-securities.md)
+- [Section 161C: New co-op may exchange new co-op fund securities for co-operative shares](sections/0161c-new-co-op-may-exchange-new-co-op-fund-securities-for-co-operative-shar.md)
+- [Section 161D: Financial assistance by new co-op for purchase of co-operative shares](sections/0161d-financial-assistance-by-new-co-op-for-purchase-of-co-operative-shares.md)
+- [Section 161E: Application of Companies Act 1993](sections/0161e-application-of-companies-act-1993.md)
 - [Section 162: Shareholders’ Council of new co-op](sections/0162-shareholders-council-of-new-co-op.md)
 - [Section 163: General regulations](sections/0163-general-regulations.md)
 - [Section 164: Validation of issue of certain shares](sections/0164-validation-of-issue-of-certain-shares.md)
@@ -344,20 +461,20 @@
 
 *Transitional provisions*
 
-- [Section 166: Board must supply information about export permits](sections/0166-board-must-supply-information-about-export-permits.md)
+- [Section 166: Board must supply information about export permits](sections/0166-board-must-supply-information-about-export-permits.md) *(repealed)*
 
 *Savings provisions*
 
-- [Section 167: Saving relating to export produce](sections/0167-saving-relating-to-export-produce.md)
-- [Section 168: Annual report and statements for season ending 31 May 2001](sections/0168-annual-report-and-statements-for-season-ending-31-may-2001.md)
+- [Section 167: Saving relating to export produce](sections/0167-saving-relating-to-export-produce.md) *(repealed)*
+- [Section 168: Annual report and statements for season ending 31 May 2001](sections/0168-annual-report-and-statements-for-season-ending-31-may-2001.md) *(repealed)*
 - [Section 169: Saving relating to superannuation schemes](sections/0169-saving-relating-to-superannuation-schemes.md)
 
 ### Schedules
 
-- [Schedule 1: Specified provisions of new co-op constitution](schedules/0001-specified-provisions-of-new-co-op-constitution.md)
-- [Schedule 2: Amendments to Dairy Board Act 1961 taking effect on amalgamation date](schedules/0002-amendments-to-dairy-board-act-1961-taking-effect-on-amalgamation-date.md)
-- [Schedule 3: Provisions applying in relation to conversion of Board](schedules/0003-provisions-applying-in-relation-to-conversion-of-board/index.md)
-- [Schedule 4: Default procedure for compulsory buy-out of exiting companies before conversion of Board into company](schedules/0004-default-procedure-for-compulsory-buy-out-of-exiting-companies-before-c/index.md)
+- [Schedule 1: Specified provisions of new co-op constitution](schedules/0001-specified-provisions-of-new-co-op-constitution.md) *(repealed)*
+- [Schedule 2: Amendments to Dairy Board Act 1961 taking effect on amalgamation date](schedules/0002-amendments-to-dairy-board-act-1961-taking-effect-on-amalgamation-date.md) *(repealed)*
+- [Schedule 3: Provisions applying in relation to conversion of Board](schedules/0003-provisions-applying-in-relation-to-conversion-of-board.md) *(repealed)*
+- [Schedule 4: Default procedure for compulsory buy-out of exiting companies before conversion of Board into company](schedules/0004-default-procedure-for-compulsory-buy-out-of-exiting-companies-before-c.md) *(repealed)*
 - [Schedule 5: Designated markets for initial and interim licences](schedules/0005-designated-markets-for-initial-and-interim-licences.md)
 - [Schedule 5A: Designated markets following expiry of initial and interim licences](schedules/0005a-designated-markets-following-expiry-of-initial-and-interim-licences.md)
 - [Schedule 5B: Rules for allocation of export licences to multiple participants for designated markets in Schedule 5A](schedules/0005b-rules-for-allocation-of-export-licences-to-multiple-participants-for-d.md)

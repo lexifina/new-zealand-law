@@ -1,9 +1,7 @@
 # Section 15: Agreement for transfer or surrender
 
-- **(1)** After the amalgamation date, an exiting company may—
+*[repealed]*
 
-  - **(a)** transfer the shares it holds in the Board to any qualifying company by agreement with the qualifying company; or
+## History
 
-  - **(b)** surrender those shares by agreement with the Board.
-
-- **(2)** This section does not apply after an exiting company has given a binding notice under clause 12.15 of the Board’s constitution.
+- Section 15: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
