@@ -1,0 +1,21 @@
+# Section 26: Fisheries protocol
+
+- **(1)** The chief executive within the meaning of the Fisheries Act 1996 must note a summary of the terms of the fisheries protocol in fisheries plans affecting the fisheries protocol area.
+
+- **(2)** The noting of the summary of the fisheries protocol is—
+
+  - **(a)** for the purpose of public notice only; and
+
+  - **(b)** not an amendment to fisheries plans for the purposes of section 11A of the Fisheries Act 1996.
+
+- **(3)** The fisheries protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, assets or other property rights (including in respect of fish, aquatic life, and seaweed) held, managed, or administered under any of the following enactments:
+
+  - **(a)** the Fisheries Act 1996:
+
+  - **(b)** the Maori Commercial Aquaculture Claims Settlement Act 2004:
+
+  - **(c)** the Maori Fisheries Act 2004:
+
+  - **(d)** the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
+
+- **(4)** In this section, **fisheries plan** means a plan approved or amended under section 11A of the Fisheries Act 1996.
