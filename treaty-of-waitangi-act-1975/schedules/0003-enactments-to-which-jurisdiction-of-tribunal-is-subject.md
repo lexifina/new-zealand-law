@@ -6,6 +6,8 @@ Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, section 13(3) and (4
 
 Central North Island Forests Land Collective Settlement Act 2008, section 7
 
+Maraeroa A and B Blocks Claims Settlement Act 2012, section 14(4) and (5)
+
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
@@ -45,6 +47,8 @@ Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4)
 Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
+
+> Schedule 3: amended, on 31 July 2012, by section 15(2) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 
 > Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 
