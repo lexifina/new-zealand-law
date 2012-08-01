@@ -19,3 +19,4 @@
 ## History
 
 - Section 2(2): sections 4, 6, 10–16, 18–26, 27 (but only to the extent that it relates to section 88A of the Summary Proceedings Act 1957), 28–30, 31 (except as it relates to section 92I of the Summary Proceedings Act 1957), 32–40, 41(2), 42–44, 46, 47, and Schedules 1, 2, and 3 brought into force, on 13 February 2012, by the Summary Proceedings Amendment Act 2011 Commencement Order 2011 (SR 2011/394).
+- Section 2(2): sections 5, 7–9, and 41(1) brought into force, on 1 August 2012, by the Summary Proceedings Amendment Act 2011 Commencement Order 2012 (SR 2012/133).

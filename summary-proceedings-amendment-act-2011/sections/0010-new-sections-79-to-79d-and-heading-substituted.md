@@ -112,7 +112,7 @@ Section 79 is repealed and the following sections and heading are substituted:
 
   **traffic offence** means—
 
-  - **(a)** any offence against the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Land Transport Act 1998, or the Land Transport Management Act 2003 or against any regulation, rule, or bylaw made under any of those Acts:
+  - **(a)** any offence against the Transport Act 1962, the Road User Charges Act 2012, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Land Transport Act 1998, or the Land Transport Management Act 2003 or against any regulation, rule, or bylaw made under any of those Acts:
 
   - **(b)** any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
@@ -255,3 +255,7 @@ Section 79 is repealed and the following sections and heading are substituted:
 - **(5)** If a document is served by sending it in electronic form, then, unless the contrary is shown, the document is served at the time the electronic communication first enters an information system outside the control of its originator, and in proving service it is sufficient to prove that the document concerned was properly addressed and sent.
 
 - **(6)** In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+
+## History
+
+- Section 10: amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).

@@ -572,7 +572,7 @@ Consistent with the purposes stated in section 97, a motor vehicle may be seized
 
   - **(h)** in payment of any fees and accident insurance levies prescribed under section 242(2)(b) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
 
-  - **(i)** in payment of any road user charges under section 9 of the Road User Charges Act 1977 that are outstanding in respect of the vehicle:
+  - **(i)** in payment of any road user charges under Road User Charges Act 2012 that are outstanding in respect of the vehicle:
 
   - **(j)** to the defendant or, as the case requires, to the substitute for the defendant.
 
@@ -622,3 +622,7 @@ Consistent with the purposes stated in section 97, a motor vehicle may be seized
 - **(2)** If this section applies, a Judge may, on the application of that person, order the defendant to pay to the person compensation in respect of the loss.
 
 - **(3)** Subsection (2) does not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
+
+## History
+
+- Section 32: amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
