@@ -24,7 +24,7 @@ In this section and in sections 91C to 91H, unless the context otherwise require
 
 **traffic offence** means—
 
-- **(a)** any offence against this Act, the Transport Act 1962, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Road User Charges Act 1977, or the Land Transport Management Act 2003, or against any regulation, rule, or bylaw made under any of those Acts:
+- **(a)** any offence against this Act, the Transport Act 1962, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Road User Charges Act 2012, or the Land Transport Management Act 2003, or against any regulation, rule, or bylaw made under any of those Acts:
 
 - **(b)** any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
@@ -155,3 +155,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - **(4)** When the Agency receives notice of the termination, the Agency must, if the defendant's driver licence was surrendered and forwarded to the Agency and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under section 199.
 
 - **(5)** The chief executive of the Ministry of Justice must pay the Agency the prescribed fee for replacing the photographic driver licence in accordance with subsection (4).
+
+## History
+
+- Section 7: amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
