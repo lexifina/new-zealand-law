@@ -8,4 +8,5 @@
 
 ## History
 
-- Section 2(2): section 87 brought into force, on 15 June 2012, by the Road User Charges Act Commencement Order 2012 (SR 2012/137).
+- Section 2(2): section 87 brought into force, on 15 June 2012, by clause 2(1) of the Road User Charges Act Commencement Order 2012 (SR 2012/137).
+- Section 2(2): the rest of this Act brought into force, on 1 August 2012, by clause 2(2) of the Road User Charges Act Commencement Order 2012 (SR 2012/137).
