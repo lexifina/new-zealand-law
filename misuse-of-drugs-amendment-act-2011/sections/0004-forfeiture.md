@@ -8,7 +8,7 @@ Section 32 is amended by repealing subsection (5) and substituting the following
 
   - **(a)** sections 132 to 136:
 
-  - **(b)** section 137, except that section 137(3)(c) and (g) do not apply and, instead, any proceeds of sale remaining after payment in accordance with section 137(3)(a), (b), and (d) to (fb) must be paid into a Crown Bank Account:
+  - **(b)** section 137, except that section 137(3)﻿(c) and (g) do not apply and, instead, any proceeds of sale remaining after payment in accordance with section 137(3)﻿(a), (b), and (d) to (fb) must be paid into a Crown Bank Account:
 
   - **(c)** sections 138, 138A, and 140:
 
