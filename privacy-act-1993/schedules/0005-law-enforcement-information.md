@@ -30,7 +30,7 @@
 | *New Zealand Transport Agency records* |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | *Subject* |  | *Description* |  | *Access available to* |
-| Driver licence register (except photographic images on driver licences) |  | A national register of all driver licences |  | Department of CorrectionsMinistry of JusticePoliceLocal authorities authorised under section 112Serious Fraud OfficeMinistry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be—abholders of licences issued under the Road User Charges Act 1977Registrar of Motor Vehicles (access is limited to obtaining information for the purposes of—averifying the identity of people who are or apply to be registered in respect of motor vehicles on the register of motor vehicles; orbcorrecting or updating information held on the register of motor vehicles about such people) |
+| Driver licence register (except photographic images on driver licences) |  | A national register of all driver licences |  | Department of CorrectionsMinistry of JusticePoliceLocal authorities authorised under section 112Serious Fraud OfficeMinistry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be—abholders of licences issued under the Road User Charges Act 2012Registrar of Motor Vehicles (access is limited to obtaining information for the purposes of—averifying the identity of people who are or apply to be registered in respect of motor vehicles on the register of motor vehicles; orbcorrecting or updating information held on the register of motor vehicles about such people) |
 | Transport services licensing register |  | A national register of all transport service licences |  | Police |
 | Demerit points |  | The recording of demerit points in relation to traffic offences |  | Police |
 | Rail licensing register |  | A national register of all licences under the Railways Act 2005 |  | Police |
@@ -50,6 +50,8 @@
 | *Subject* |  | *Description* |  | *Access available to* |
 | Community-based sentences, sentences of home detention, and conditions of release |  | Particulars of persons—areleased on probation or parole, or released on conditions under Part 6 of the Criminal Justice Act 1985, or sentenced to community service, periodic detention, supervision, or a community programme; or breleased on parole, home detention, or compassionate release under subpart 2 of Part 1 of the Parole Act 2002 or sentenced to supervision, intensive supervision, community work, community detention, or home detention. |  | Police (access is limited to—athe person's area of reporting:bin the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer)Ministry of Justice |
 | Records of prisoners |  | Particulars of prisoners in a prison, including the date of release from the prison |  | Police (access is limited to the location and the date of release of the prisoner)Ministry of Justice |
+
+> Schedule 5: amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 
 > Schedule 5: amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
