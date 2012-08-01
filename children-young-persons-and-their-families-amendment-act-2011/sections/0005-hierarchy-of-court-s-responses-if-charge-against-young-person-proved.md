@@ -7,5 +7,3 @@ Section 283 is amended by repealing paragraph (j) and substituting the following
   - **(i)** section 128 or 129 (as the case may be):
 
   - **(ii)** sections 129EA, 130, 131 to 136, 137, and 138 to 142:
-
-.
