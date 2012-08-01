@@ -40,14 +40,14 @@
 
 ## History
 
-- Section 124(1): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
-- Section 124(3): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 124(3): amended, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
-- Section 124(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
-- Section 124(3A): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 124(3B): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 124(3C): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 124(3D): inserted, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
+- Section 124(1): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 124(3): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 124(3): amended, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 124(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 124(3A): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3B): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3C): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3D): inserted, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
 - Section 124(5): replaced, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 124(6): inserted, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 124(7): inserted, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

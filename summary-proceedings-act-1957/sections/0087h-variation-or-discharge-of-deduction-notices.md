@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 87H: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87H: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 87H(4): amended, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

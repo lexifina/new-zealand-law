@@ -4,7 +4,7 @@
 
   - **(a)** a determination of the High Court on a case stated for its opinion under section 107; or
 
-  - **(b)** a determination of the High Court (other than a determination made on an interlocutory application (within the meaning of the Supreme Court Act 2003) made in a general appeal; or
+  - **(b)** a determination of the High Court (other than a determination made on an interlocutory application (within the meaning of the Supreme Court Act 2003)) made in a general appeal; or
 
   - **(c)** a decision of the Court of Appeal on an appeal under section 144(1).
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 144A: inserted, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 144A: inserted, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).

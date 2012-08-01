@@ -6,9 +6,9 @@
 
 - **(3)** In any case to which subsection (2) applies, the decision of the High Court or the decision of the District Court as amended or varied by the High Court, as the case may be, shall take effect as if it were the decision of the District Court:
 
-  Provided that, where the High Court imposes a sentence of detention, the warrant to be issued under section 91 of the Sentencing Act 2002 shall be issued out of the High Court and signed by a Judge:
+  provided that, where the High Court imposes a sentence of detention, the warrant to be issued under section 91 of the Sentencing Act 2002 shall be issued out of the High Court and signed by a Judge:
 
-  Provided also that, where the High Court varies a sentence of detention imposed by the District Court, it shall not be necessary to issue a warrant of commitment in respect of the sentence as so varied:
+  provided also that, where the High Court varies a sentence of detention imposed by the District Court, it shall not be necessary to issue a warrant of commitment in respect of the sentence as so varied:
 
 - **(3A)**
 
@@ -27,10 +27,9 @@
 
 ## History
 
-- Section 135 *modified*: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9.
-- Section 135(2): amended, by section 71(5) of this Act.
-- Section 135(3): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 135(3) third proviso: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Section 135(3A): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Section 135(3B): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Section 135(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 135(2): amended, on 17 December 1976, pursuant to section 71(5).
+- Section 135(3) first proviso: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 135(3) third proviso: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 135(3A): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 135(3B): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 135(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

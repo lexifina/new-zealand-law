@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 9C: inserted, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 9C(2): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 9C(2)(ia): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 9C(2)(ib): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 9C(3): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 9C: inserted, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9C(2): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 9C(2)(ia): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 9C(2)(ib): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 9C(3): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

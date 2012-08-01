@@ -15,5 +15,5 @@ In any case where a summons has been served on the defendant a reasonable time b
 
 ## History
 
-- Section 61(a): amended, on 1 April 1996, by section 10(2) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
-- Section 61(c): inserted, on 1 September 1993, by section 10 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 61(a): amended, on 1 April 1996, by section 10(2) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 61(c): inserted, on 1 September 1993, by section 10 of the Summary Proceedings Amendment Act 1993 (1993 No 47).

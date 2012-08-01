@@ -4,4 +4,4 @@ Where the defendant is remanded in custody under section 46, the Court or Justic
 
 ## History
 
-- Section 47: substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 47: replaced, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

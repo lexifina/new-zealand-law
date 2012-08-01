@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 9D: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 9D: replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

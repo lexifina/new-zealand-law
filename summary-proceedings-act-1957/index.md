@@ -151,12 +151,13 @@
 - [Section 78: Court may state case for opinion of High Court](sections/0078-court-may-state-case-for-opinion-of-high-court.md)
 - [Section 78A: Conviction not to be recorded for infringement offences](sections/0078a-conviction-not-to-be-recorded-for-infringement-offences.md)
 - [Section 78B: Power to correct irregularities in proceedings for infringement offences](sections/0078b-power-to-correct-irregularities-in-proceedings-for-infringement-offenc.md)
+- [Section 78C: Certain defendants ineligible to rely on non-receipt of reminder notice](sections/0078c-certain-defendants-ineligible-to-rely-on-non-receipt-of-reminder-notic.md)
 
 ### Part 3: Enforcement of fines
 
-> Part 3: substituted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+> Part 3: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
-> Part 3 header: substituted, pursuant to 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+> Part 3 header: replaced, pursuant to 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
 > Heading: inserted, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
@@ -166,7 +167,7 @@
 
 > Heading: inserted, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
-> Heading: repealed, on 13 February 2012, pursuant to section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+> Heading: repealed, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 - [Section 79: Interpretation](sections/0079-interpretation.md)
 
@@ -361,45 +362,45 @@
 
 ### Part 5: Committal proceedings for indictable offences
 
-> Part 5: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Part 5: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Heading: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 - [Section 145: Purpose and overview](sections/0145-purpose-and-overview.md)
 - [Section 146: Interpretation](sections/0146-interpretation.md)
@@ -478,7 +479,6 @@
 *Oral evidence orders*
 
 - [Section 178: Application for oral evidence order](sections/0178-application-for-oral-evidence-order.md)
-- [Section 178A: Persons who may sign statements by assumed name](sections/0178a-persons-who-may-sign-statements-by-assumed-name.md) *(repealed)*
 - [Section 179: Application for leave to question undercover police officer's identity must be removed into High Court](sections/0179-application-for-leave-to-question-undercover-police-officer-s-identity.md)
 - [Section 180: Determination of application for oral evidence order](sections/0180-determination-of-application-for-oral-evidence-order.md)
 - [Section 181: Judge may make oral evidence order of own motion](sections/0181-judge-may-make-oral-evidence-order-of-own-motion.md)
@@ -538,7 +538,7 @@
 
 ### Part 5A: Special provisions relating to standard committal process and committal hearings in cases of sexual nature
 
-> Part 5A: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Part 5A: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 - [Section 185A: Application](sections/0185a-application.md)
 - [Section 185B: Certain hearings to be conducted by Judge](sections/0185b-certain-hearings-to-be-conducted-by-judge.md)
@@ -566,9 +566,7 @@
 
 ### Part 7: Protection of Justices and Community Magistrates
 
-> This heading was substituted for the heading PROTECTION OF DISTRICT COURT JUDGES AND JUSTICES, as from 30 June 1998, by section 44 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-
-> Heading: substituted, on 20 May 2004, by section 3 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+> Heading: replaced, on 20 May 2004, by section 3 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 
 - [Section 193: No action against Justice unless act in excess of jurisdiction or without jurisdiction](sections/0193-no-action-against-justice-unless-act-in-excess-of-jurisdiction-or-with.md)
 - [Section 194: No action against Justice or Community Magistrate to be brought in District Court](sections/0194-no-action-against-justice-or-community-magistrate-to-be-brought-in-dis.md)
@@ -579,7 +577,7 @@
 
 ### Part 8: General provisions
 
-> Section 200 heading: repealed, on 18 April 2012, by section 337(4) of the Search and Surveillance Act 2012 (2012 No 24).
+> Heading: repealed, on 18 April 2012, by section 337(4) of the Search and Surveillance Act 2012 (2012 No 24).
 
 
 *Search*

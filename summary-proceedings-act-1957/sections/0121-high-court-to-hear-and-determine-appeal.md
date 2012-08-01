@@ -42,6 +42,6 @@
 
 ## History
 
-- Section 121(2A): inserted, by section 3 of the Criminal Justice Amendment Act 1969 (1969 No 17).
-- Section 121(2A): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 121(2A): amended, by section 150(1) of the Summary Proceedings Amendment Act 1985 (1985 No 120).
+- Section 121(2A): inserted, by section 3 of the Criminal Justice Amendment Act 1969 (1969 No 17).
+- Section 121(2A): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 121(2A): amended, by section 150(1) of the Summary Proceedings Amendment Act 1985 (1985 No 120).

@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 117(2)(a): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
-- Section 117(2)(c): substituted, on 17 December 1976, pursuant to section 71(5) of this Act.
-- Section 117(2)(d): amended, on 1 September 1993, by section 21 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 117(2)(g): amended, on 1 September 1993, by section 21 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 117(3): inserted, on 1 September 1993, by section 21 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(a): replaced, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
+- Section 117(2)(c): replaced, on 17 December 1976, pursuant to section 71(5) of this Act.
+- Section 117(2)(d): amended, on 1 September 1993, by section 21 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(g): amended, on 1 September 1993, by section 21 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(3): inserted, on 1 September 1993, by section 21 of the Summary Proceedings Amendment Act 1993 (1993 No 47).

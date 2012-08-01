@@ -31,7 +31,7 @@
 
 - **(6)** A defendant who has elected under this section to be tried by a jury may, by leave of the Court at any time before he is committed for trial or for sentence, withdraw his election, and thereupon the Court may, notwithstanding anything in section 160, 161, 184I, 184J, or 184M, deal summarily with the case in all respects as if no such election had been made, and the foregoing provisions of this section shall no longer apply:
 
-  Provided that where the Court is presided over by 2 or more Justices or 1 or more Community Magistrates or a Registrar and the defendant has pleaded guilty to an offence which the Court does not have jurisdiction to deal with summarily by reason of its constitution, the Court shall record the plea and shall adjourn the proceedings for the defendant to be sentenced or otherwise dealt with by a Court presided over by a District Court Judge.
+  provided that where the Court is presided over by 2 or more Justices or 1 or more Community Magistrates or a Registrar and the defendant has pleaded guilty to an offence which the Court does not have jurisdiction to deal with summarily by reason of its constitution, the Court shall record the plea and shall adjourn the proceedings for the defendant to be sentenced or otherwise dealt with by a Court presided over by a District Court Judge.
 
 - **(6A)** Where a defendant who has elected under this section to be tried by a jury has pleaded guilty under sections 184I and 184J and he is not represented by a barrister or solicitor, the Court, unless it considers that leave should not be granted to the defendant to withdraw his election, shall draw to his attention the provisions of subsection (6).
 
@@ -41,17 +41,17 @@
 
 ## History
 
-- Section 66(1A): inserted, on 1 November 1998, by section 10(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 66(2): substituted, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 66(2): substituted, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 66(2): amended, on 1 November 1998, by section 10(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 66(5A): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 66(5B): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 66(6): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 66(6): amended, on 20 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 66(6): amended, by section 20(1) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
-- Section 66(6) proviso: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 66(6) proviso: amended, on 30 June 1998, by section 17 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 66(6) proviso: inserted, on 16 October 1964, by section 5(1) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
-- Section 66(6A): inserted, on 16 October 1964, by section 5(2) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
-- Section 66(6A): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 66(1A): inserted, on 1 November 1998, by section 10(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 66(2): replaced, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 of the Judicature Amendment Act 1979) were omitted by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): replaced, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 of the Judicature Amendment Act 1979) were omitted by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): amended, on 1 November 1998, by section 10(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 66(5A): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 66(5B): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 66(6): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 66(6): amended, on 20 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(6): amended, by section 20(1) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 66(6) proviso: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 66(6) proviso: amended, on 30 June 1998, by section 17 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 66(6) proviso: inserted, on 16 October 1964, by section 5(1) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6A): inserted, on 16 October 1964, by section 5(2) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6A): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

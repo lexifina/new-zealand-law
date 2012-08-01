@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 184T: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184T: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 184T(3): amended, on 7 July 2010, by section 8(1) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
-- Section 184T(4): substituted, on 7 July 2010, by section 8(2) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
-- Section 184T(5): added, on 7 July 2010, by section 8(2) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
+- Section 184T(4): replaced, on 7 July 2010, by section 8(2) of the Summary Proceedings Amendment Act 2010 (2010 No 87).
+- Section 184T(5): inserted, on 7 July 2010, by section 8(2) of the Summary Proceedings Amendment Act 2010 (2010 No 87).

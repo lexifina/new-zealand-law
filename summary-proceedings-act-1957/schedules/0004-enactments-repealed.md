@@ -128,4 +128,4 @@
 
 > Schedule 4: amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 
-> Offenders Legal Aid Act 1954: omitted, as from 1 February 1992, section 159(2) Legal Services Act 1991 (1991 No 71).
+> Offenders Legal Aid Act 1954: omitted, on 1 February 1992, section 159(2) of the Legal Services Act 1991 (1991 No 71).

@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 196(1): amended, on 20 May 2004, by section 7 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
-- Section 196(1): amended, on 30 June 1998, by section 48 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 196(1): amended, by section 22 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 196(1): amended, on 20 May 2004, by section 7 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 196(1): amended, on 30 June 1998, by section 48 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 196(1): amended, by section 22 of the Summary Proceedings Amendment Act 1980 (1980 No 84).

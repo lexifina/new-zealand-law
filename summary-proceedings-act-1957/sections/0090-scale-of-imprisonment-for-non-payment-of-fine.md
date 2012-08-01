@@ -8,6 +8,6 @@ The period of imprisonment imposed under this Act in respect of the non-payment 
 
 ## History
 
-- Section 90: substituted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 90: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 90: amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 90(a): amended, on 13 February 2012, by section 28 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

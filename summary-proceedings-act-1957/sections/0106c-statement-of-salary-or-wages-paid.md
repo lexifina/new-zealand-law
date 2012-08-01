@@ -4,4 +4,4 @@ For the purpose of determining the means of any defendant for the purposes of th
 
 ## History
 
-- Section 106C: substituted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106C: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).

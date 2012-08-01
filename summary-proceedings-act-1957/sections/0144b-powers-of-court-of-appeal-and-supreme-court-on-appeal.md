@@ -8,4 +8,4 @@ On an appeal under section 144 or section 144A to the Court of Appeal or the Sup
 
 ## History
 
-- Section 144B: inserted, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 144B: inserted, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).

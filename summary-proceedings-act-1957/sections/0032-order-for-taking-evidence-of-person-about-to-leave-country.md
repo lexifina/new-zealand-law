@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 32(1): amended, on 1 September 1993, by section 8 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 32(2): amended, on 30 June 1998, by section 10 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 32(1): amended, on 1 September 1993, by section 8 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 32(2): amended, on 30 June 1998, by section 10 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

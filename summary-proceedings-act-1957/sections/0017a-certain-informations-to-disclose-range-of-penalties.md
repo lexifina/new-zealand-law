@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 17A: inserted, on 1 April 1999, by section 2(1) of the Summary Proceedings Amendment Act 1999 (1999 No 7).
+- Section 17A: inserted, on 1 April 1999, by section 2(1) of the Summary Proceedings Amendment Act 1999 (1999 No 7).

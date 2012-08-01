@@ -18,4 +18,4 @@ Every Court that hears the oral evidence of a complainant at a committal hearing
 
 ## History
 
-- Section 185B: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 185B: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 7: substituted, on 2 September 1996, by section 2 of the Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).
+- Section 7: replaced, on 2 September 1996, by section 2 of the Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).

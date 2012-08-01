@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 45A: inserted, by section 3 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
-- Section 45A(2): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 45A(4): inserted, on 1 April 1996, by section 6(1) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
-- Section 45A(4)(a): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 45A: inserted, by section 3 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
+- Section 45A(2): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 45A(4): inserted, on 1 April 1996, by section 6(1) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 45A(4)(a): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

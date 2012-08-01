@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 5: substituted, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 5: replaced, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

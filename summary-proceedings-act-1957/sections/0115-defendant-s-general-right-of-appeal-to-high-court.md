@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 115(1): substituted, on 3 June 1998, by section 2(1) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
-- Section 115(2A): inserted, on 26 June 2008, by section 9 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 115(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
-- Section 115(4): substituted, on 3 June 1998, by section 2(2) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115(1): replaced, on 3 June 1998, by section 2(1) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115(2A): inserted, on 26 June 2008, by section 9 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 115(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115(4): replaced, on 3 June 1998, by section 2(2) of the Summary Proceedings Amendment Act 1998 (1998 No 61).

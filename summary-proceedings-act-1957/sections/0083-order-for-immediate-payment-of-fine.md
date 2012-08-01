@@ -55,9 +55,9 @@
 - Section 83(1B): inserted, on 13 February 2012, by section 15(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(2): amended, on 13 February 2012, by section 15(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(2)(a): amended, on 13 February 2012, by section 15(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 83(2)(b): amended, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 83(2)(b): amended, on 1 September 1993, by section 13(2) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 83(2)(c): inserted, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(2)(b): amended, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(2)(b): amended, on 1 September 1993, by section 13(2) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 83(2)(c): inserted, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 83(2A): inserted, on 13 February 2012, by section 15(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 83(3A): inserted, on 1 September 1993, by section 13(3) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 83(3A)(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 83(3A): inserted, on 1 September 1993, by section 13(3) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 83(3A)(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

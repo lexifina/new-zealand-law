@@ -6,8 +6,8 @@
 
 ## History
 
-- Section 103: substituted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 103: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 103(1): amended, on 13 February 2012, by section 34(a) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 103(1): amended, on 13 February 2012, by section 34(b) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 103(1): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 103(2): repealed, on 1 April 1996, by section 15 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 103(2): repealed, on 1 April 1996, by section 15 of the Summary Proceedings Amendment Act 1995 (1995 No 64).

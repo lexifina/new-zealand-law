@@ -2,7 +2,7 @@
 
 - **(1)** A constable executing a search warrant may require a specified person to provide information or assistance that is reasonable and necessary to allow the constable to access data held in, or accessible from, a computer that is on premises named in the warrant.
 
-- **(2)** A specified person is a person who—
+- **(2)** A **specified person** is a person who—
 
   - **(a)** is the owner or lessee of the computer, or is in possession or control of the computer, or is an employee of any of the above; and
 
@@ -30,8 +30,8 @@
 
   - **(b)** contains or may contain information tending to incriminate the person.
 
-- **(6)** Every person commits an offence and is liable on summary conviction to a term of imprisonment not exceeding 3 months or a fine not exceeding $2,000 who fails to assist a constable when requested to do so under subsection (1).
+- **(6)** Every person commits an offence and is liable on summary conviction to a term of imprisonment not exceeding 3 months or a fine not exceeding $2,000 who fails to assist a constable when requested to do so under subsection (1).
 
 ## History
 
-- Section 198B: inserted, on 31 October 2003, by section 3 of the Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 198B: inserted, on 31 October 2003, by section 3 of the Summary Proceedings Amendment Act 2003 (2003 No 110).

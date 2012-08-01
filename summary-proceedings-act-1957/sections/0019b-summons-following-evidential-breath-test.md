@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 19B: inserted, on 7 January 1989, by section 18(1) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
-- Section 19B(1): substituted, on 29 December 2001, by section 14(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 19B(6): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 19B: inserted, on 7 January 1989, by section 18(1) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
+- Section 19B(1): replaced, on 29 December 2001, by section 14(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 19B(6): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

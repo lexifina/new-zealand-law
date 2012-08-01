@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 87C: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87C: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 87C(1): amended, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87C(3): repealed, on 9 October 2006, by section 16 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 87C(4): repealed, on 9 October 2006, by section 16 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87C(3): repealed, on 9 October 2006, by section 16 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87C(4): repealed, on 9 October 2006, by section 16 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

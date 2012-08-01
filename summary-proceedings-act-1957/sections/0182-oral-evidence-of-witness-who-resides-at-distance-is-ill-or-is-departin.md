@@ -4,7 +4,7 @@
 
 - **(2)** The provisions of this Part as to the taking of the evidence of witnesses at a committal hearing, as far as they are applicable and with the necessary modifications, apply with respect to any evidence taken under this section.
 
-- **(3)** The oral evidence of any witness taken under this section —
+- **(3)** The oral evidence of any witness taken under this section—
 
   - **(a)** must be forwarded to the Registrar of the Court in which the committal hearing is to take place; and
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 182: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 182: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

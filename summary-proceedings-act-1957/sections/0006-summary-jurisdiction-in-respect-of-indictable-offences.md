@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 6(2): substituted, by section 3(1) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
-- Section 6(2)(aa): inserted, respectively by section 4(1) and (2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 6(2)(bb): inserted, respectively by section 4(1) and (2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 6(3): added, on 1 June 2010, by section 13 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 6(2): replaced, by section 3(1) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 6(2)(aa): inserted, respectively by section 4(1) and (2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 6(2)(bb): inserted, respectively by section 4(1) and (2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 6(3): inserted, on 1 June 2010, by section 13 of the Sentencing and Parole Reform Act 2010 (2010 No 33).

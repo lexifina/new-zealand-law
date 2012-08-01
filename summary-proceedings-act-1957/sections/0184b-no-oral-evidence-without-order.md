@@ -4,4 +4,4 @@ The Court must not hear the oral evidence of the defendant or of any witness at 
 
 ## History
 
-- Section 184B: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184B: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

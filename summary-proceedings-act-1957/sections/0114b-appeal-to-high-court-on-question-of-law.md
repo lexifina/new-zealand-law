@@ -2,7 +2,7 @@
 
 - **(1)** Either party to any proceedings to which an appeal under section 114A(1) applies may, with the leave of the District Court, appeal to the High Court against any determination of the District Court on a question of law arising in the appeal to which section 114A(1) applies:
 
-  Provided that, if the District Court refuses to grant leave to appeal to the High Court, the High Court may grant special leave to appeal.
+  provided that, if the District Court refuses to grant leave to appeal to the High Court, the High Court may grant special leave to appeal.
 
 - **(2)** A party desiring to appeal to the High Court under this section must, within 21 days after the determination of the District Court, or within such further time as that Court may allow, give notice of his or her application for leave to appeal in such manner as may be directed by the rules of that Court, and the District Court may grant leave accordingly if, in the opinion of that Court, the question of law involved in the appeal is one which, by reason of its general or public importance or for any other reason, ought to be submitted to the High Court for decision.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 114B: inserted, on 30 June 1998, by section 25 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 114B: inserted, on 30 June 1998, by section 25 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

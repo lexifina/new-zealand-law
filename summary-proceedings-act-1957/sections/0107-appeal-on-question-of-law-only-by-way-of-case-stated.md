@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 107(3): amended, by section 6(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
-- Section 107(8): amended, by section 6(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 107(3): amended, by section 6(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 107(8): amended, by section 6(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

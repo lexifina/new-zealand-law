@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 87F: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87F: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

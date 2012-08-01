@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 61A: inserted, on 1 April 1996, by section 10(1) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
-- Section 61A(3): substituted, on 1 November 1998, by section 9 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 61A(4): inserted, on 1 November 1998, by section 9 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 61A: inserted, on 1 April 1996, by section 10(1) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 61A(3): replaced, on 1 November 1998, by section 9 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 61A(4): inserted, on 1 November 1998, by section 9 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

@@ -8,7 +8,9 @@
 
   - **(c)** by being sent to him by registered letter addressed to him at his last known or usual place of residence or at his place of business; or
 
-  - **(d)** in the case of a notice relating to an infringement offence or a minor offence as defined in section 20A(12), by being sent by letter by ordinary post addressed to the defendant at the defendant's last known place of residence or business or, in the case of an infringement offence against the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Land Transport Act 1998, or any regulations or bylaws made under those Acts, by being posted to any address given by or on behalf of the defendant under section 7, section 10, section 15, or section 20 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or Part 17 of the Land Transport Act 1998.
+  - **(d)** in the case of a notice relating to an infringement offence or a minor offence as defined in section 20A(12), by being sent by letter by ordinary post addressed to the defendant at the defendant's last known place of residence or business; or
+
+  - **(e)** in the case of a notice relating to an infringement offence required to be served on a defendant who does not have a known place of residence in New Zealand but has a known electronic address, by being sent to the defendant at that address in electronic form:
 
   provided that a District Court Judge or Justice or Community Magistrate or the Registrar may if he thinks fit direct that the summons or other document shall be served in accordance with the provisions of paragraph (a).
 
@@ -26,14 +28,12 @@
 
 ## History
 
-- Section 24(1)(c): amended, by section 3(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
-- Section 24(1)(d): substituted, on1 November 1987, by section 6 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 24(1)(d): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 24(1)(d): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 24(1)(d): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 24(1) proviso: amended, on 30 June 1998, by section 8 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 24(1A): inserted, on 18 October 2002, by section 30 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 24(2): amended, on 1 January 2002, by section 69 of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 24(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 24(3): substituted, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
-- Section 24(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 24(1)(c): amended, by section 3(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 24(1)(d): replaced, on 1 August 2012, by section 7 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 24(1)(e): inserted, on 1 August 2012, by section 7 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 24(1) proviso: amended, on 30 June 1998, by section 8 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 24(1A): inserted, on 18 October 2002, by section 30 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 24(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 24(2): amended, on 1 January 2002, by section 69 of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 24(3): replaced, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
+- Section 24(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).

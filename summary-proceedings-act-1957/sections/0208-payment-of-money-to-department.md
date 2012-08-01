@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 208: substituted, on 9 October 2006, by section 29 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 208: replaced, on 9 October 2006, by section 29 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

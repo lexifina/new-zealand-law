@@ -4,4 +4,4 @@ No objection on any ground whatever may be taken to any information to which the
 
 ## History
 
-- Section 184K: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184K: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

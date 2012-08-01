@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 88B: substituted, on 23 July 2011, by section 27 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88B: replaced, on 23 July 2011, by section 27 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 184Q: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184Q: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 184Q(6): amended, on 7 July 2010, by section 7 of the Summary Proceedings Amendment Act 2010 (2010 No 87).
-- Section 184Q(7): added, on 1 June 2010, by section 13 of the Sentencing and Parole Reform Act 2010 (2010 No 33).
+- Section 184Q(7): inserted, on 1 June 2010, by section 13 of the Sentencing and Parole Reform Act 2010 (2010 No 33).

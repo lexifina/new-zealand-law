@@ -4,4 +4,4 @@ An informant may appeal to the High Court against an order for the payment of co
 
 ## History
 
-- Section 115DA: inserted, on 3 June 1998, by section 3 of the Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115DA: inserted, on 3 June 1998, by section 3 of the Summary Proceedings Amendment Act 1998 (1998 No 61).

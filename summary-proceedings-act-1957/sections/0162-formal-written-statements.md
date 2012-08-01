@@ -14,7 +14,7 @@
 
   - **(b)** a written statement that does not meet the requirements set out in paragraph (a) if all parties agree to that written statement being admitted as evidence.
 
-- **(3)** If a formal written statement under subsection (2)(a) is made by a person aged under 18 years, the statement must specify the age of that person.
+- **(3)** If a formal written statement under subsection (2)(a) is made by a person aged under 18 years, the statement must specify the age of that person.
 
 - **(4)** If a formal written statement under subsection (2)(a) is made by a person who cannot read it,—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 162: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 162: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

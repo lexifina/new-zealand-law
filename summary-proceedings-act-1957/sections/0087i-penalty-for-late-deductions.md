@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 87I: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87I: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 87I(1): amended, on 13 February 2012, by section 24(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87I(5): amended, on 13 February 2012, by section 24(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

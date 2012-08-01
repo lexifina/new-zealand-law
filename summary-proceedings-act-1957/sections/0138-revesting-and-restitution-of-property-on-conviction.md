@@ -13,5 +13,5 @@
 
 ## History
 
-- Section 138(1): amended, by section 4(1)(f) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
-- Section 138(2): amended, by section 4(1)(f) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 138(1): amended, by section 4(1)(f) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 138(2): amended, by section 4(1)(f) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

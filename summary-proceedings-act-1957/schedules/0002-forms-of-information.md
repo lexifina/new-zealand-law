@@ -19,7 +19,7 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 | *Delete if inapplicable. |
 | --- |
 
-> Schedule 2 form 1: amended, on 30 June 1998, by section 54 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+> Schedule 2 form 1: amended, on 30 June 1998, by section 54 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 ## 2: Information where defendant is to be proceeded against by indictment
 
@@ -40,8 +40,8 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 | *Delete if inapplicable. |
 | --- |
 
-> Schedule 2 form 2: amended, on 30 June 1998, by section 54 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+> Schedule 2 form 2: amended, on 30 June 1998, by section 54 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
 ## History
 
-- Schedule 2: inserted, on 15 December 1994, by section 9 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Schedule 2: inserted, on 15 December 1994, by section 9 of the Summary Proceedings Amendment Act 1994 (1994 No 161).

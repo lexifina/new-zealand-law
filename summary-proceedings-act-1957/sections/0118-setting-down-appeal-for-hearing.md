@@ -4,5 +4,5 @@ When the Registrar of the High Court receives the documents referred to in secti
 
 ## History
 
-- Section 118: amended, by section 13 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
-- Section 118: amended, by section 14 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 118: amended, by section 13 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
+- Section 118: amended, by section 14 of the Summary Proceedings Amendment Act 1973 (1973 No 117).

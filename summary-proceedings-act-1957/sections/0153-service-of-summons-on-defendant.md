@@ -8,4 +8,4 @@ Every summons to a defendant must be served on him or her by a member of the pol
 
 ## History
 
-- Section 153: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 153: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

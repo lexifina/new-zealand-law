@@ -30,9 +30,9 @@
 
 ## History
 
-- Section 87A: inserted, on 1 April 1996, by section 12 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 87A: inserted, on 1 April 1996, by section 12 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 - Section 87A heading: amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(1)(c): amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(1)(d): amended, on 13 February 2012, by section 21 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(2): amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87A(2): amended, on 9 October 2006, by section 14 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87A(2): amended, on 9 October 2006, by section 14 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

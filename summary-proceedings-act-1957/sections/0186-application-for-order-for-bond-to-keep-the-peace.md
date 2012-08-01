@@ -44,14 +44,14 @@ Any person may apply, by complaint, to a Court presided over by a District Court
 
 ## History
 
-- Section 186 paragraph (a)(i): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 186 paragraph (a)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 186 paragraph (c): substituted, by section 24(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 186 paragraph (c)(iv): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 186 paragraph (c)(v): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 186 paragraph (c)(vi): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 186 paragraph (c)(vii): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 186 paragraph (c)(viii): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 186 paragraph (c)(ix): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 186 paragraph (c)(x): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 186 paragraph (c)(xi): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(a)(i): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 186(a)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 186(c): replaced, by section 24(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 186(c)(iv): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(c)(v): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(c)(vi): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(c)(vii): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(c)(viii): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(c)(ix): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(c)(x): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 186(c)(xi): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).

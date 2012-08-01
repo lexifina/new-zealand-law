@@ -4,4 +4,4 @@ When all the evidence has been given at a committal hearing, if the Court is of 
 
 ## History
 
-- Section 184G: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 184G: inserted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

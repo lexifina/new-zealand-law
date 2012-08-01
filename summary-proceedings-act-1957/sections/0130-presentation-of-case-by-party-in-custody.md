@@ -13,9 +13,9 @@
 
 ## History
 
-- Section 130(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 130(2): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
-- Section 130(3): amended, on 1 September 1993, by section 22 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 130(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
-- Section 130(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 130(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 130(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 130(2): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 130(3): amended, on 1 September 1993, by section 22 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 130(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 130(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 130(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

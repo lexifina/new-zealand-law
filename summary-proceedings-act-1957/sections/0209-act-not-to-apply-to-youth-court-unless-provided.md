@@ -4,4 +4,4 @@ Except as expressly provided in the Children, Young Persons, and Their Families 
 
 ## History
 
-- Section 209: substituted, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 209: replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).

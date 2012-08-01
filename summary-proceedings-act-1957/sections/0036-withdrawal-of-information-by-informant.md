@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 36(1A): inserted, on 1 April 1996, by section 3 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
-- Section 36(1B): repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 36(2): repealed, by section 14(2) of the Costs in Criminal Cases Act 1967 (1967 No 129).
+- Section 36(1A): inserted, on 1 April 1996, by section 3 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 36(1B): repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36(2): repealed, by section 14(2) of the Costs in Criminal Cases Act 1967 (1967 No 129).

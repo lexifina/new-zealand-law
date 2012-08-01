@@ -277,18 +277,10 @@ By omitting from subsection (2) the words The High Court, and substituting the w
 
 By omitting this section.
 
-> Schedule 2A: inserted, on 30 June 1998, by section 55 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+> Schedule 2A: inserted, on 30 June 1998, by section 55 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
-> Schedule 2 item section 115D: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+> Schedule 2A: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
-> Schedule 2 item section 115E: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+> Schedule 2A: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 
-> Schedule 2 item section 125: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-
-> Schedule 2 item section 128: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-
-> Schedule 2 item section 135: amended, by omitting the second proviso to subs (3), and subs (3A), as from 1 January 2001, by s 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
-
-> Schedule 2 item relating to the modified section 135, amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-
-> Schedule 2 item section 136: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+> Schedule 2A: amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

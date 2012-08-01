@@ -1,6 +1,6 @@
 # Section 106F: Review of Registrar's decision
 
-- **(1)** Any defendant or other person affected by any order or decision made by a Registrar under this Part may apply to a District Court Judge for a review of the order or decision.
+- **(1)** Any defendant or other person affected by any order or decision made by a Registrar under section 78B or 78C or under this Part may apply to a District Court Judge for a review of the order or decision.
 
 - **(2)** On any such review the Judge may confirm, rescind, or vary the Registrar's order or decision and the order or decision shall have effect, or cease to have effect, accordingly.
 
@@ -26,7 +26,8 @@
 
 ## History
 
-- Section 106F: substituted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106F: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106F(1): amended, on 1 August 2012, by section 41(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 106F(3): inserted, on 13 February 2012, by section 41(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 106F(4): inserted, on 13 February 2012, by section 41(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 106F(5): inserted, on 13 February 2012, by section 41(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

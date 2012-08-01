@@ -11,4 +11,4 @@
 
 ## History
 
-- Section 44(2)(a): amended, on 1 April 1996, by section 2(2) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 44(2)(a): amended, on 1 April 1996, by section 2(2) of the Summary Proceedings Amendment Act 1995 (1995 No 64).

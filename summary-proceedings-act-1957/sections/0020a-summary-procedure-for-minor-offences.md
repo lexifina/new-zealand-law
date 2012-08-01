@@ -74,18 +74,18 @@
 
 ## History
 
-- Section 20A: substituted, by section 7(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 20A(1): amended, on 30 June 1998, by section 6(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 20A(3)(c)(ii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 20A(3)(d): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 20A(6)(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 20A(6)(c): amended, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
-- Section 20A(7): amended, on 30 June 1998, by section 6(2) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 20A(7): amended, by section 2 of the Summary Proceedings Amendment Act 1975 (1975 No 105).
-- Section 20A(8): substituted, on 30 June 1998, by section 6(3) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 20A(9): amended, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
-- Section 20A(10)(b): substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 20A(12): substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 20A: replaced, by section 7(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 20A(1): amended, on 30 June 1998, by section 6(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(3)(c)(ii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 20A(3)(d): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 20A(6)(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 20A(6)(c): amended, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 20A(7): amended, on 30 June 1998, by section 6(2) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(7): amended, by section 2 of the Summary Proceedings Amendment Act 1975 (1975 No 105).
+- Section 20A(8): replaced, on 30 June 1998, by section 6(3) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(9): amended, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
+- Section 20A(10)(b): replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 20A(12): replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 20A(12)(a): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 20A(13): substituted, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989.
-- Section 20A(14): amended, by section 71(5) of this Act.
+- Section 20A(13): replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989.
+- Section 20A(14): amended, on 17 December 1976, pursuant to section 71(5).

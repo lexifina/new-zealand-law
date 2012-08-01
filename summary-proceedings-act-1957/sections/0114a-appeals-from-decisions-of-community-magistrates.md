@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 114A: inserted, on 30 June 1998, by section 24 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 114A(1): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 114A: inserted, on 30 June 1998, by section 24 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 114A(1): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

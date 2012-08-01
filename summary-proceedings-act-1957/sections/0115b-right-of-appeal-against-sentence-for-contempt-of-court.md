@@ -4,4 +4,4 @@ Any person against whom an order (other than an order to the effect only that a 
 
 ## History
 
-- Section 115B: inserted, by section 12(1) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 115B: inserted, by section 12(1) of the Summary Proceedings Amendment Act 1976 (1976 No 169).

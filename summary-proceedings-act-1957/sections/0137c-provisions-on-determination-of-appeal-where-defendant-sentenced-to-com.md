@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 137C: repealed, on 1 September 1993, by section 23 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137C: repealed, on 1 September 1993, by section 23 of the Summary Proceedings Amendment Act 1993 (1993 No 47).

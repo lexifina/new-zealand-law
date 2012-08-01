@@ -14,4 +14,4 @@ The following provisions of Part 2, as far as they are applicable and with the n
 
 ## History
 
-- Section 154: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 154: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

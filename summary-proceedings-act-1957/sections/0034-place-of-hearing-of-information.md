@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 34: substituted, on 15 August 1991, by section 2 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
-- Section 34(2): amended, on 30 June 1998, by section 11 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 34: replaced, on 15 August 1991, by section 2 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
+- Section 34(2): amended, on 30 June 1998, by section 11 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

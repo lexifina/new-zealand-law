@@ -54,11 +54,11 @@
 
 ## History
 
-- Section 87B: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87B: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 87B(1): replaced, on 13 February 2012, by section 22 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(1A): inserted, on 13 February 2012, by section 22 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87B(2)(b): substituted, on 9 October 2006, by section 15(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Secton 87B(2)(ba): inserted, on 9 October 2006, by section 15(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 87B(2A): inserted,on 9 October 2006, by section 15(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(2)(b): replaced, on 9 October 2006, by section 15(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Secton 87B(2)(ba): inserted, on 9 October 2006, by section 15(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(2A): inserted,on 9 October 2006, by section 15(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87B(3): replaced, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(4): amended, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

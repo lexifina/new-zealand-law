@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 77(1): amended, on 30 June 1998, by section 20 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 77(1): amended, by section 7 of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 77(1): amended, on 30 June 1998, by section 20 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 77(1): amended, by section 7 of the Summary Proceedings Amendment Act 1961 (1961 No 44).

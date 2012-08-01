@@ -24,15 +24,15 @@
 
 ## History
 
-- Section 75(1): amended, on 30 June 1998, by section 19(a) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 75(1) proviso: amended, on 30 June 1998, by section 19(b) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 75(1A): substituted, on 1 November 1981, by section 17(3) of the Transport Amendment Act 1980 (1980 No 96).
-- Section 75(1A): amended, on 1 November 1987, by section 9 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 75(1A): amended, by section 4(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
-- Section 75(1AA): inserted, on 1 November 1998, by section 13(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 75(3): amended, on 1 November 1998, by section 13(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 75(3): amended, on 30 June 1998, by section 19(a) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 75(4): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Section 75(4): amended, by section 10 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
-- Section 75(4): amended, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
-- Section 75(4): amended, by section 4(1)(e) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 75(1): amended, on 30 June 1998, by section 19(a) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 75(1) proviso: amended, on 30 June 1998, by section 19(b) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 75(1A): replaced, on 1 November 1981, by section 17(3) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 75(1A): amended, on 1 November 1987, by section 9 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 75(1A): amended, by section 4(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 75(1AA): inserted, on 1 November 1998, by section 13(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 75(3): amended, on 1 November 1998, by section 13(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 75(3): amended, on 30 June 1998, by section 19(a) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 75(4): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 75(4): amended, by section 10 of the Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
+- Section 75(4): amended, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 75(4): amended, by section 4(1)(e) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

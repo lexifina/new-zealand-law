@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 38(2): inserted, by section 6(2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 38(2): inserted, by section 6(2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).

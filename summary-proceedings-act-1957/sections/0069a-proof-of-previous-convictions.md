@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 69A: inserted, by section 4(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 69A: inserted, by section 4(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 23(1): amended, on 30 June 1998, by section 7 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 23(2): replaced, on 5 March 2012, by section 4 of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 23(1): amended, on 30 June 1998, by section 7 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 23(2): replaced, on 5 March 2012, by section 4 of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

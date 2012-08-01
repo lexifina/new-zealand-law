@@ -4,4 +4,4 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 
 ## History
 
-- Section 106D: substituted, on 1 November 1998, by section 29 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 106D: replaced, on 1 November 1998, by section 29 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

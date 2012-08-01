@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 185D: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 185D: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 185D(2): amended, on 7 July 2010, by section 9 of the Summary Proceedings Amendment Act 2010 (2010 No 87).

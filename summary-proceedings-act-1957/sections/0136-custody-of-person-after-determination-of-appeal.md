@@ -11,9 +11,9 @@
 
 ## History
 
-- Section 136(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 136(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 136(2): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
-- Section 136(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 136(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 136(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 136(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 136(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 136(2): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 136(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 136(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 136(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

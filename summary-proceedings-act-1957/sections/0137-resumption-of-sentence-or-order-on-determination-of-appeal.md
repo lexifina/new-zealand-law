@@ -46,13 +46,13 @@
 
 ## History
 
-- Section 137: substituted, on 1 September 1993, by section 23 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 137(1)(a): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 137(1)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 137(2)(a): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 137(2)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 137(3)(a): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 137(3)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 137(4): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 137(5): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 137(5)(b): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137: replaced, on 1 September 1993, by section 23 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137(1)(a): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137(1)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 137(2)(a): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137(2)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 137(3)(a): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137(3)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 137(4): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137(5): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137(5)(b): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 197: amended, on 30 June 1998, by section 49 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 197(1): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
-- Section 197(2): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
-- Section 197(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
-- Section 197(4): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
+- Section 197: amended, on 30 June 1998, by section 49 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 197(1): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
+- Section 197(2): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
+- Section 197(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).
+- Section 197(4): amended, by section 3(2) of the Summary Proceedings Amendment Act 1979 (1979 No 126).

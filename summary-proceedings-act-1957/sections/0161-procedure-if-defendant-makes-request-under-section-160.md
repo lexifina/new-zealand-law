@@ -22,7 +22,7 @@
 
     - **(ii)** the offence is an indictable offence under any enactment (other than an offence referred to in Part 2 of Schedule 1A of the District Courts Act 1947); or
 
-    - **(iii)** the offence is an offence to which section 28A(1)(d), (e), or (f) of the District Courts Act 1947 applies—
+    - **(iii)** the offence is an offence to which section 28A(1)(d), (e), or (f)of the District Courts Act 1947 applies—
 
     the Court must either proceed immediately to sentence the defendant, or adjourn the proceedings for the sentencing of the defendant in accordance with section 28F of the District Courts Act 1947:
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 161: substituted, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 161: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

@@ -23,8 +23,8 @@
 
 ## History
 
-- Section 115A: inserted, by section 5(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
-- Section 115A(1A): inserted, on 26 June 2008, by section 10 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 115A(2) proviso: inserted, by section 13 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 115A(2A): inserted, on 18 October 2002, by section 32 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 115A(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 115A: inserted, by section 5(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115A(1A): inserted, on 26 June 2008, by section 10 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 115A(2) proviso: inserted, by section 13 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 115A(2A): inserted, on 18 October 2002, by section 32 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 115A(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

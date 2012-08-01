@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 102A: inserted, on 1 November 1998, by section 26 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 102A: inserted, on 1 November 1998, by section 26 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 102A(1): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
