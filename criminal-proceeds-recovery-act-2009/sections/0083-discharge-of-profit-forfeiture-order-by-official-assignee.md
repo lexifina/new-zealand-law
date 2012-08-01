@@ -6,7 +6,13 @@
 
   - **(b)** secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 
-  - **(c)** thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
+  - **(c)** thirdly, by paying, in the order of priority set out in section 86E of the Summary Proceedings Act 1957, any of the following amounts imposed on the former interest holder:
+
+    - **(i)** any amount of reparation (as defined in section 79 of the Summary Proceedings Act 1957):
+
+    - **(ii)** any offender levy (as defined in section 79 of the Summary Proceedings Act 1957):
+
+    - **(iii)** any other type of fine (as defined in section 79 of the Summary Proceedings Act 1957):
 
   - **(d)** fourthly, by paying to the Crown the following amount, less the sum of the payments made under paragraphs (a) to (c),—
 
@@ -35,3 +41,4 @@
 ## History
 
 - Section 83(1)(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 83(1)(c): replaced, on 1 August 2012, by section 5 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
