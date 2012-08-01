@@ -12,9 +12,13 @@ Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
 
+Ngai Tāmanuhiri Claims Settlement Act 2012, section 13(4) and (5)
+
 Ngāti Apa (North Island) Claims Settlement Act 2010, section 13(3) and (4)
 
 Ngāti Awa Claims Settlement Act 2005, section 15(3) and (4)
+
+Ngāti Mākino Claims Settlement Act 2012, section 11(4) and (5)
 
 Ngāti Manawa Claims Settlement Act 2012, section 13(3) to (6)
 
@@ -38,6 +42,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 
 Pouakani Claims Settlement Act 2000, section 12(3) and (4)
 
+Rongowhakaata Claims Settlement Act 2012, section 15(4) and (5)
+
 Te Arawa Lakes Settlement Act 2006, section 15(4) and (5)
 
 Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
@@ -47,6 +53,12 @@ Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4)
 Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
+
+> Schedule 3: amended, on 1 August 2012, by section 14(2) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
+
+> Schedule 3: amended, on 1 August 2012, by section 16(2) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
+
+> Schedule 3: amended, on 1 August 2012, by section 12(2) of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
 
 > Schedule 3: amended, on 31 July 2012, by section 15(2) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 
