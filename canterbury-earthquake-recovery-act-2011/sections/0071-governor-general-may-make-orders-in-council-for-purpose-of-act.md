@@ -42,7 +42,7 @@
 
   - **(r)** the Resource Management Act 1991:
 
-  - **(s)** the Road User Charges Act 1977:
+  - **(s)** the Road User Charges Act 2012:
 
   - **(t)** the Social Security Act 1964:
 
@@ -87,3 +87,7 @@
   - **(d)** contain any provision having the effect of amending this section or section 3, 6, 72 to 76, or 93.
 
 - **(7)** Subsections (2) to (5) do not limit subsection (1).
+
+## History
+
+- Section 71(3)(s): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
