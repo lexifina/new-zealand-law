@@ -14,7 +14,7 @@
 
   - **(fa)** in payment of any fees and accident insurance levies prescribed under section 242(2)(b) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
 
-  - **(fb)** in payment of any road user charges under section 9 of the Road User Charges Act 1977 that are outstanding in respect of the vehicle:
+  - **(fb)** in payment of any road user charges under the Road User Charges Act 2012 that are outstanding in respect of the vehicle:
 
   .
 
@@ -37,3 +37,7 @@
   - **(6)** If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold under this section, apply, under the Land Transport Act 1998, to have the registration of the motor vehicle cancelled as if the Registrar were the person who, under that Act, is entitled to apply for that cancellation.
 
   - **(7)** The person to whom a motor vehicle is sold under this section obtains, by virtue of this section, good title to the motor vehicle free of all ownership interests and other proprietary interests held in the motor vehicle before that sale.
+
+## History
+
+- Section 27(4): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
