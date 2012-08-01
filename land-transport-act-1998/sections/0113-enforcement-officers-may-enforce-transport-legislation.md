@@ -2,7 +2,7 @@
 
 - **(1)** An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
 
-  - **(a)** the Local Government Act 1974, the Local Government Act 2002, the Road User Charges Act 1977, the Public Transport Management Act 2008, the Government Roading Powers Act 1989, the Railways Act 2005, the Land Transport Management Act 2003, and this Act:
+  - **(a)** the Local Government Act 1974, the Local Government Act 2002, the Road User Charges Act 2012, the Public Transport Management Act 2008, the Government Roading Powers Act 1989, the Railways Act 2005, the Land Transport Management Act 2003, and this Act:
 
   - **(b)** regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
 
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section 113(1)(a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 113(1)(a): amended, on 10 May 2011, by section 67 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 113(1)(a): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 113(1)(a): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

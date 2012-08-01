@@ -500,7 +500,7 @@
 - [Section 138: Infringement offences](sections/0138-infringement-offences.md)
 - [Section 139: Issue of infringement notice](sections/0139-issue-of-infringement-notice.md)
 - [Section 139A: Towage fees if parking offences prosecuted](sections/0139a-towage-fees-if-parking-offences-prosecuted.md)
-- [Section 140: Reminder notices](sections/0140-reminder-notices.md)
+- [Section 140: Contents of infringement and reminder notices](sections/0140-contents-of-infringement-and-reminder-notices.md)
 - [Section 141: Provisions relating to infringement fees](sections/0141-provisions-relating-to-infringement-fees.md)
 
 *Evidence*

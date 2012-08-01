@@ -240,11 +240,11 @@
 
   **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-  **land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, or this Act
+  **land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 2012, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, or this Act
 
   **land transport register** includes—
 
-  - **(a)** registers kept under this Act, the Railways Act 2005; and
+  - **(a)** registers kept under this Act, the Railways Act 2005, or the Road User Charges Act 2012; and
 
   - **(b)** other information and records relating to vehicle and operator licensing kept by the Agency
 
@@ -917,8 +917,10 @@
 - Section 2(1) *infringement offence* paragraph (c): amended, on 10 May 2011, by section 4(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (ca): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *invalid carriage*: repealed, on 22 June 2005, by section 4(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *land transport documents*: amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) *land transport documents*: amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *land transport documents*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *land transport register* paragraph (a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) *land transport register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *land transport register* paragraph (a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *land transport register* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

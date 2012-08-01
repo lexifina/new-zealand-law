@@ -20,7 +20,7 @@
 
     - **(ii)** in the case of a body corporate, may not exceed $10,000; or
 
-    - **(iii)** in the case of an infringement offence involving road user charges, may not exceed $15,000; or
+    - **(iii)**
 
     - **(iv)** in the case of an overloading offence, may not exceed $10,000:
 
@@ -100,7 +100,7 @@
 
 ## History
 
-- Section 167(1)(e)(iii): amended, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)(e)(iii): repealed, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 167(1)(e)(iv): added, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

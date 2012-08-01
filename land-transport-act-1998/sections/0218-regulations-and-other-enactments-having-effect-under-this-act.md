@@ -40,7 +40,7 @@
 
 - **(3)** The enactments specified in subsection (1) or subsection (2), which were made under the Transport Act 1962 or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding empowering provision in this Act) as if this section contained the relevant empowering provision (as it read immediately before the commencement of section 214).
 
-- **(4)** Every regulation prescribing or providing for the fixing of fees and charges (other than rates of road user charges), which regulation is made under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transport Services Licensing Act 1989, or the Government Roading Powers Act 1989, and is in force immediately before the commencement of this section, continues to have effect and may be amended, revoked, or replaced under section 167.
+- **(4)** Every regulation prescribing or providing for the fixing of fees and charges under the Transport Act 1962, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transport Services Licensing Act 1989, or the Government Roading Powers Act 1989, and is in force immediately before the commencement of this section, continues to have effect and may be amended, revoked, or replaced under section 167.
 
 ## History
 
@@ -54,4 +54,5 @@
 - Section 218(2)(c): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(2)(d): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(2)(f): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(4): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 218(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -6,9 +6,9 @@
 
   - **(b)** may, in relation to enforcing the provisions of any stationary vehicle offence or special vehicle lane offence, direct any person on any road, and apparently in charge of or in any vehicle, to—
 
-    - **(i)** provide the person's name and address and give any other particulars required as to the person's identity:
+    - **(i)** provide the person’s full name and full address and give any other identifying particulars required as to the person’s identity (for example, the person’s date of birth, occupation, and telephone number):
 
-    - **(ii)** give any information that is within the person's knowledge and that may lead to the identification of the driver or person in charge of any vehicle:
+    - **(ii)** give any information that is within the person’s knowledge and that may lead to the identification of the driver or person in charge of any vehicle (for example, the other person’s full name, full address, date of birth, occupation, and telephone number):
 
   - **(c)** may direct the driver or person in charge of any vehicle on any road to remove the vehicle from the road or any specified part of any road, if the parking warden believes on reasonable grounds that—
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 128E: inserted, on 10 May 2011, by section 71 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 128E(1)(b): replaced, on 1 August 2012, by section 12 of the Land Transport Amendment Act 2011 (2011 No 31).

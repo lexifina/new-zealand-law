@@ -6,7 +6,7 @@
 
   - **(b)** measure, or require to be measured, the weight of the vehicle or the weight on any of its axles:
 
-  - **(c)** direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the Road User Charges Act 1977 or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
+  - **(c)** direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the Road User Charges Act 2012 or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
 
 - **(2)** The power conferred by subsection (1)(c) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
 
@@ -17,3 +17,7 @@
   - **(b)** more than 20 km, if the officer has good cause to suspect that the driver has detoured from the normal route for the purpose of avoiding being required to have the weight of the vehicle or on any axle of the vehicle measured.
 
 - **(4)** The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words ALL TRUCKS STOP or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
+
+## History
+
+- Section 125(1)(c): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).

@@ -30,10 +30,19 @@
 
   - **(b)** as soon as practicable after becoming aware of the alleged offence, he or she advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person unlawfully had charge of the vehicle, as the case may be; and
 
-  - **(c)** he or she has done everything reasonably possible on his or her part to comply with all requests of the enforcement authority to supply to the enforcement authority information regarding the person lawfully entitled to possession, or the person who was in charge, of the vehicle at the time of the alleged offence.
+  - **(c)** he or she has given the enforcement authority a statutory declaration that—
+
+    - **(i)** identifies another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge, of the vehicle by providing—
+
+      - **(A)** the full name and full address of the other person; and
+
+      - **(B)** any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, and telephone number); or
+
+    - **(ii)** establishes that the person making the declaration was unable to identify the other person after taking all reasonable steps to do so.
 
 - **(5)** In the case of any stationary vehicle offence, any defence available under subsection (3) or (4) is in addition to and not in substitution for any defences available under the enactment creating the offence.
 
 ## History
 
 - Section 133A: inserted, on 10 May 2011, by section 73 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133A(4)(c): replaced, on 1 August 2012, by section 14 of the Land Transport Amendment Act 2011 (2011 No 31).
