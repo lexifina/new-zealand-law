@@ -2100,7 +2100,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** in receipt of payments under a Government-assisted scheme that the chief executive of the administering department considers analogous to a benefit payable under Part 1 of the Social Security Act 1964; or
 
-- **(d)** in receipt of a benefit, as defined in section 3 of the Social Security Act 1964, payable under Part 1 of the Act
+- **(d)** in receipt of a benefit, as defined in section 3 of the Social Security Act 1964
 
 **first business day**, in relation to provisional tax, means—
 
@@ -2762,7 +2762,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** emergency benefit:
 
-- **(c)** independent youth benefit:
+- **(c)**
 
 - **(d)** invalids’ benefit:
 
@@ -2770,7 +2770,11 @@ GST) the sum of the following amounts, as applicable:
 
 - **(f)** unemployment benefit:
 
-- **(g)** widows’ benefit
+- **(g)** widows’ benefit:
+
+- **(h)** young parent payment:
+
+- **(i)** youth payment
 
 **increase in savings** is defined in section LZ 12 (Meaning of increase in savings) for the purposes of sections LZ 9 to LZ 11 (which relate to credits for savings in special accounts)
 
@@ -6652,6 +6656,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *financial institution special purpose vehicle*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 117(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *financial institution special purpose vehicle* paragraph (c): substituted, on 21 December 2010, by section 132(17)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *financial institution special purpose vehicle* paragraph (d)(ii): amended, on 21 December 2010, by section 132(17)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *financially independent* paragraph (d): amended, on 20 August 2012, by section 26(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section YA 1 *financial risk*: inserted, on 1 July 2010, by section 557(72) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *financial statements*: substituted, on 1 April 2010, by section 557(73) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *first tracking date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(74) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6711,6 +6716,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *income from employment* paragraph (d): added (with effect on 1 April 2008), on 6 October 2009, by section 557(95) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *income interest* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(96) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *income tax liability* paragraph (a)(ii): substituted, on 1 April 2010, by section 557(97) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *income-tested benefit* paragraph (c): repealed, on 20 August 2012, by section 26(3)(a) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 *income-tested benefit* paragraph (g): amended, on 20 August 2012, by section 26(3)(b) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 *income-tested benefit* paragraph (h): inserted, on 20 August 2012, by section 26(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 *income-tested benefit* paragraph (i): inserted, on 20 August 2012, by section 26(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section YA 1 *independent living*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(21) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *industry research co-operative*: repealed, on 1 October 2009, by section 20(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *initial provisional tax liability* paragraph (b)(ii): amended, on 1 April 2009, by section 22(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
