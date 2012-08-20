@@ -16,7 +16,7 @@
 
     - **(ii)** any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or
 
-  - **(ab)** in the case of a benefit debt, by deduction from any allowance; or
+  - **(ab)** in the case of a debt described in section 85A of the Social Security Act 1964, by deduction from any allowance; or
 
   - **(b)** at the suit of the Secretary; or
 
@@ -31,3 +31,4 @@
 - Section 307B(2)﻿(a): substituted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)﻿(aa): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)﻿(ab): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)﻿(ab): amended, on 20 August 2012, by section 28(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

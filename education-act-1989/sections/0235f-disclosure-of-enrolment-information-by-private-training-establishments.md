@@ -4,7 +4,7 @@
 
   **allowance** means an allowance established by regulations made under section 303, or identified by *Gazette* notice under section 307AB
 
-  **benefit** means an unemployment benefit or a sickness benefit under the Social Security Act 1964, or an independent youth benefit under section 60F of that Act
+  **benefit** means an unemployment benefit or a sickness benefit under the Social Security Act 1964
 
   **chief executive** means the chief executive of the department
 
@@ -69,5 +69,6 @@
 ## History
 
 - Section 235F: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 235F(1) *benefit*: amended, on 20 August 2012, by section 28(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 235F(1) *student loan*: replaced, on 1 April 2012, pursuant to section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 235F(1) *student loan scheme*: replaced, on 1 April 2012, pursuant to section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

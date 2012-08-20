@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 28(2)
+
 Education (Freedom of Association) Amendment Act 2011
 
 Education Amendment Act 2011
