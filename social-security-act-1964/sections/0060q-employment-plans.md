@@ -86,7 +86,7 @@
 - Section 60Q(1)(c): replaced, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(c): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(ca): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(ca): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(1)(ca): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(cb): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(d): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3)(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

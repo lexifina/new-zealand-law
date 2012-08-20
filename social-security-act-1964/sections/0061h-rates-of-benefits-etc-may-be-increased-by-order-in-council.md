@@ -14,7 +14,7 @@
 
   - **(d)** amend Schedules 3, 16, and 31, and Schedules 4, 6, 9, 17 to 19, 22, 23, 26, 27, and 28—
 
-  by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
+  by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
 - **(1A)** An Order in Council made under subsection (1) may not increase the period of a benefit stand down for a given income.
 
@@ -36,6 +36,7 @@
 
 - Section 61H: replaced, on 19 March 1990, by section 3(1) of the Social Security Amendment Act 1990 (1990 No 5).
 - Section 61H(1): replaced, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 61H(1): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61H(1): amended, on 4 June 2004, by section 12(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61H(1): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61H(1): amended, on 1 July 1997, by section 3(1) of the Social Security Amendment Act 1997 (1997 No 21).

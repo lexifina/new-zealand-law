@@ -2,7 +2,7 @@
 
 Notwithstanding anything to the contrary in this Act,—
 
-- **(a)** no person is entitled to receive more than 1 benefit in his or her own right, except as provided in sections 39D, 61EA,, 61G, 61GA, and 69C, and section 23 of the Social Security (Working for Families) Amendment Act 2004:
+- **(a)** no person is entitled to receive more than 1 benefit in his or her own right, except as provided in sections 39D, 61EA, 61G, 61GA, and 69C, and section 23 of the Social Security (Working for Families) Amendment Act 2004:
 
 - **(b)** no person who is granted a pension or allowance under the War Pensions Act 1954 or in respect of whom such a pension or allowance is payable, other than—
 
@@ -18,7 +18,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   provided also that, if a mother's allowance is payable to a widow under the War Pensions Act 1954, the rate of benefit shall not exceed the benefit that could be paid to that widow if she had no dependent child or children:
 
-  provided further that any person may receive an invalid's benefit or a sickness benefit, or an independent youth benefit on the ground specified in section 60F(6), or a child disability allowance, in addition to a child's pension under section 36, section 62, or section 65 of the War Pensions Act 1954:
+  provided further that any person may receive an invalid's benefit or a sickness benefit, or a youth payment or young parent payment granted pursuant to section 158(2)(c)(ii) or 164(2)(c)(ii) to a person who qualifies for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)(a) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a child's pension under section 36, section 62, or section 65 of the War Pensions Act 1954:
 
 - **(c)** where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 
@@ -34,6 +34,7 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 72(b)(iii): amended, on 7 June 1967, by section 2(a) of the Social Security Amendment Act 1967 (1967 No 4).
 - Section 72(b) first proviso: repealed, on 1 April 1990, by section 14(11)(b) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 72(b) second proviso: inserted, on 20 October 1972, by section 24(3) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 72(b) second proviso: amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 72(b) third proviso: inserted, on 20 October 1972, by section 24(3) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 72(b) third proviso: amended, on 1 July 2001, by section 15(1)(d) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 72(b) third proviso: amended, on 1 October 1998, by section 47 of the Social Security Amendment Act 1998 (1998 No 19).

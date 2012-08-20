@@ -12,7 +12,7 @@ Funeral grants shall not be payable under section 61DB or section 61DC or sectio
 
 ## History
 
-- Section 61DA: replaced, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78)
+- Section 61DA: replaced, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DA(a): replaced, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 61DA(a): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 61DA(b): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

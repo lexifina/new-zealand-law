@@ -4,7 +4,7 @@
 
 > p = c − (b − a)
 
-  - **(where)** —
+  where—
 
   - **(p)** is the amount the funder must pay
 

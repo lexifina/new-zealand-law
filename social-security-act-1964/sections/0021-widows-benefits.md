@@ -2,7 +2,7 @@
 
 - **(1)** Subject to the provisions of this Act,—
 
-  - **(a)** every widow who is the mother of 1 or more dependent children; and
+  - **(a)** every widow who is aged 19 years or over and is the mother of 1 or more dependent children; and
 
   - **(b)** every widow (not being a widow to whom paragraph (a) applies) who satisfies the following conditions, namely:
 
@@ -69,11 +69,12 @@
 ## History
 
 - Section 21(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 21(1)(a): amended, on 20 August 2012, by section 8 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 21(1)(a): amended, on 1 January 1984, by section 3(1) of the Social Security Amendment Act 1983 (1983 No 138).
 - Section 21(2): replaced, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(2A): replaced, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 21(2B): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 21(2C): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 21(2A): replaced, on 10 March 2003, by section 6 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 21(2B): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 21(2C): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2D): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 21(3): repealed, on 2 July 2007, by section 5 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 21(4): repealed, on 2 July 2007, by section 5 of the Social Security Amendment Act 2007 (2007 No 20).

@@ -32,6 +32,8 @@
 
     - **(ii)** a living alone payment payable under the New Zealand Superannuation and Retirement Income Act 2001 and a living alone payment payable under Part 6 of the War Pensions Act 1954:
 
+    - **(iia)** an incentive payment, a youth payment, and a young parent payment:
+
     - **(iii)** an accommodation supplement payable under section 61EA:
 
     - **(iv)** a child disability allowance under section 39A:
@@ -84,6 +86,8 @@
 
   **contract of insurance** includes a contract or an arrangement that, in the opinion of the chief executive, is similar to or analogous with a contract of insurance
 
+  **contracted service provider** has the meaning given by section 125A(1)
+
   **date of first contact**, in relation to a person's application for a benefit, means the date on which the department first received from the person (or some other person acting on the person's behalf) the oral or written request for financial assistance that led to the making of the application
 
   **debt insurance payment**, in relation to a person, means a payment made, or the value of any credit provided, on the occurrence of a contingency—
@@ -118,7 +122,9 @@
 
     - **(iii)** who, under section 362 of that Act, is placed in the charge of the person:
 
-  - **(d)** for the purposes only of Schedules 3, 6, 9, 16, 17, and 18, does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid
+  - **(d)** for the purposes only of Schedules 3, 6, 9, 16, 17, 18, and 26, does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
+
+  - **(e)** does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
 
   **disability services** has the same meaning as disability support services in section 6(1) of the New Zealand Public Health and Disability Act 2000
 
@@ -148,7 +154,7 @@
 
   - **(b)** for any other work-tested beneficiary, full-time employment
 
-  **existing debt**, in relation to a person, means a debt or liability of the person in existence on the date on which a contingency occurs that gives rise to a right or eligibility of the person to receive a payment under a contract of insurance or by reason of the person's membership of any society, organisation, or body whether corporate or unincorporate whether or not the debt or liability is due for payment on that date; but does not include a liability in connection with the future supply of goods or services or transport or accommodation to the person or a member of his or her family
+  **existing debt**, in relation to a person, means a debt or liability of the person in existence on the date on which a contingency occurs that gives rise to a right or eligibility of the person to receive a payment under a contract of insurance or by reason of the person's membership of any society, organisation, or body whether corporate or unincorporate, whether or not the debt or liability is due for payment on that date; but does not include a liability in connection with the future supply of goods or services or transport or accommodation to the person or a member of his or her family
 
   **financially independent**, in relation to a person, means—
 
@@ -180,7 +186,7 @@
 
     - **(i)** a period of employment, direct or indirect, by that Government of that person or that person's deceased spouse or partner or that person's deceased parent; or
 
-    - **(ii)** a period of service to that Government (including, without limitation, service in the armed forces, service in the police, and service as a judicial officer or other person acting judicially) by that person or that person's deceased spouse or partner or that person's deceased parent; but
+    - **(ii)** a period of service to that Government (including, without limitation, service in the armed forces, service in the Police, and service as a judicial officer or other person acting judicially) by that person or that person's deceased spouse or partner or that person's deceased parent; but
 
   - **(b)** does not include any part of that benefit, pension, or periodical allowance that is paid by the Government of that country by reason of anything other than that period of employment or service; and
 
@@ -199,6 +205,8 @@
   **health practitioner** means a person who is, or is deemed to be, registered with an authority as a practitioner of a particular health profession under the Health Practitioners Competence Assurance Act 2003
 
   **hospital** means a hospital care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001
+
+  **incentive payment** means a payment referred to in any of clauses 7 to 9 of Schedule 26
 
   **income**, in relation to any person,—
 
@@ -232,7 +240,7 @@
 
   - **(f)** does not include—
 
-    - **(i)** any benefit, grant, allowance, or concession received under this Act or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, including the value of any benefit under Part 2:
+    - **(i)** any benefit, grant, allowance, or concession received under this Act or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, including the value of any benefit under Part 2 of this Act:
 
     - **(ii)** any pension or allowance under the War Pensions Act 1954 received by any person by reason of his or her own disablement:
 
@@ -258,7 +266,7 @@
 
     - **(xi)** any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person:
 
-    - **(xii)** any debt insurance payment or any health or disability insurance payment.
+    - **(xii)** any debt insurance payment or any health or disability insurance payment:
 
     - **(xiii)** any money received under the Children, Young Persons, and Their Families Act 1989 in respect of the care of a child or young person (as those terms are defined in that Act):
 
@@ -276,9 +284,9 @@
 
       - **(B)** to pay any essential costs arising as a consequence of the applicant's health or disability (being costs arising from the contingency in respect of which the payment was made) to the extent that assistance towards those costs is not available under this Act or any other Act:
 
-    - **(xvi)** any income-related rent within the meaning of section 42(1) of the Housing Restructuring and Tenancy Matters Act 1992 :
+    - **(xvi)** any income-related rent within the meaning of section 42(1) of the Housing Restructuring and Tenancy Matters Act 1992:
 
-    - **(xvii)** any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under section 132
+    - **(xvii)** any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under section 132:
 
     - **(xviii)** any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
 
@@ -332,7 +340,7 @@
 
   - **(c)** an emergency benefit:
 
-  - **(d)** an independent youth benefit:
+  - **(d)**
 
   - **(e)** an invalid's benefit:
 
@@ -348,7 +356,11 @@
 
   - **(i)** an unsupported child's benefit:
 
-  - **(j)** a widow's benefit
+  - **(j)** a widow's benefit:
+
+  - **(k)** a youth payment:
+
+  - **(l)** a young parent payment
 
   **living with a parent**, in relation to a person,—
 
@@ -384,7 +396,7 @@
 
   - **(d)** failed to comply with the work test:
 
-  - **(e)** failed to comply with an obligation under section 60GAB
+  - **(e)** failed to comply with an obligation under section 170 or 171
 
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
@@ -408,8 +420,6 @@
 
   **parent**, for the purposes of the definition of the term living with a parent, means a parent, or a guardian, or a person acting as a parent
 
-  **participation allowance** means a participation allowance under regulations made under section 132F
-
   **part-time work** means work that averages not less than 15 hours a week when calculated over a period of the preceding 3 months—
 
   - **(a)** under a contract of service, whether on time or piece rates; or
@@ -425,6 +435,8 @@
     - **(ii)** a work-tested domestic purposes beneficiary; or
 
   - **(b)** a person who is a work-tested sickness beneficiary
+
+  **participation allowance** means a participation allowance under regulations made under section 132F
 
   **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner or de facto partner
 
@@ -496,7 +508,7 @@
 
   **student allowance** means an allowance established by regulations made under section 303 of the Education Act 1989
 
-  **suitable employment**, in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for a number of hours a week that is at least the employment required to satisfy the work test for that person (or, as the case may be, the person's obligations under section 60GAB)
+  **suitable employment**, in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for a number of hours a week that is at least the employment required to satisfy the work test for that person
 
   **temporary employment** means full employment for a period of less than 26 weeks
 
@@ -570,17 +582,33 @@
 
   **work-tested sickness beneficiary** means a person granted a sickness benefit who is required under section 54DA(1) to comply with the work test
 
-  **work-tested spouse or partner** means a person who—
+  **work-tested spouse or partner** means a person—
 
-  - **(a)** has no dependent children, or whose youngest dependent child is aged 6 years or more; and
+  - **(a)** who—
 
-  - **(b)** has not been granted an exemption from the work test; and is—
+    - **(i)** has no dependent child under 6 years (or has no dependent child at all); and
 
-  - **(c)** the spouse or partner of a person granted an unemployment benefit, a sickness benefit, or an invalid's benefit, where the benefit is granted at a work-test married rate; or
+    - **(ii)** is not subject to obligations under section 171; and
 
-  - **(ca)** the spouse or partner of a person granted an emergency benefit at a work-tested married rate if the chief executive has, under section 61A(1A), required that spouse or partner to comply with the work test; or
+    - **(iii)** has not been granted an exemption from the work test; and
 
-  - **(d)** is the spouse or partner of a person who is receiving long-term residential care in a hospital or rest home, is aged under 60 years, and is in receipt of an invalid's benefit under section 42(2) or an emergency benefit under regulations made under section 155
+  - **(b)** who—
+
+    - **(i)** is the spouse or partner of a person granted an unemployment benefit, a sickness benefit, or an invalid's benefit, (being, in each case, a benefit granted at a work-test married rate); or
+
+    - **(ii)** both—
+
+      - **(A)** is the spouse or partner of a person granted an emergency benefit at a work-tested married rate; and
+
+      - **(B)** has under section 61A(1A) been required by the chief executive to comply with the work test; or
+
+    - **(iii)** is—
+
+      - **(A)** the spouse or partner of a person who is receiving long-term residential care in a hospital or rest home; and
+
+      - **(B)** aged under 60 years; and
+
+      - **(C)** in receipt of an invalid's benefit under section 42(2) or an emergency benefit under regulations under section 155
 
   **working day** means any day of the week other than—
 
@@ -588,7 +616,13 @@
 
   - **(aa)** the day observed as the anniversary of the appropriate province; and
 
-  - **(b)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
+  - **(b)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year
+
+  **young parent payment** means a young parent payment payable under Part 5
+
+  **youth payment** means a youth payment payable under Part 5
+
+  **youth support payment** means a young parent payment or youth payment.
 
 - **(2)** For the purposes of this Act, a person shall be deemed not to have attained a given age until the commencement of the relevant anniversary of the day of his birth.
 
@@ -651,6 +685,7 @@
 - Section 3(1) *benefit* paragraph (b)(ia): repealed, on 15 April 2005, by section 3(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) *benefit* paragraph (b)(ii): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) *benefit* paragraph (b)(ii): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 3(1) *benefit* paragraph (b)(iia): inserted, on 20 August 2012, by section 5(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *benefit* paragraph (b)(iii): replaced, on 1 July 1993, by section 2(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *benefit* paragraph (b)(iv): replaced, on 1 September 1998, by section 11(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *benefit* paragraph (b)(iva): inserted, on 4 October 2004, by section 11(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -672,6 +707,7 @@
 - Section 3(1) *community task force project*: repealed, on 1 October 1998, by section 18(5) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *community wage*: repealed, on 1 July 2001, by section 13(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *community wage earner*: repealed, on 1 July 2001, by section 13(9) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 3(1) *contracted service provider*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *contract of insurance*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *contract of insurance*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *date of first contact*: inserted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -679,6 +715,8 @@
 - Section 3(1) *dentist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *department*: replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *dependent child*: replaced, on 24 August 2010, by section 4(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *dependent child* paragraph (d): amended, on 20 August 2012, by section 5(3) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *dependent child* paragraph (e): inserted, on 20 August 2012, by section 5(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *Director-General*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *disability services*: replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 3(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -692,50 +730,54 @@
 - Section 3(1) *financially independent*: inserted, on 1 April 1991, by section 2(2) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *financially independent* paragraph (b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowance Regulations 1998 (SR 1998/277).
 - Section 3(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 3(1) *financially independent*: paragraph (d): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 3(1) *financially independent* paragraph (d): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *friendly society*: amended, on 1 April 1983, pursuant to section 161(2) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 - Section 3(1) *full employment* or *full-time employment*: inserted, on 1 October 1986, by section 2(3) of the Social Security Amendment Act 1986 (1986 No 39).
 - Section 3(1) *full employment* or *full-time employment*: amended, on 1 October 1998, by section 18(6) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *full-time student*: inserted, on 1 October 1998, by section 18(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *full-time student*: amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
-- section 3(1) *funder*: inserted, on 15 November 2000, by section 3(1) of the Social Security Amendment Act 2000 (2000 No 81).
+- Section 3(1) *funder*: inserted, on 15 November 2000, by section 3(1) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 3(1) *Government occupational pension*: inserted, on 2 October 1996, by section 2 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 - Section 3(1) *Government occupational pension* paragraph (a)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *Government occupational pension* paragraph (a)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *Government occupational pension* paragraph (c): amended, on 27 April 2002, by section 10 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 - Section 3(1) *Government occupational pension* paragraph (d): inserted, on 27 April 2002, by section 10 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 - Section 3(1) *guaranteed retirement income*: repealed, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 3(1) *health or disability insurance payment*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86)
+- Section 3(1) *health or disability insurance payment*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *health practitioner*: inserted, on 27 September 2010, by section 4(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *hospital*: inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 3(1) *income*: replaced, on 2 October 1994, by section 3(2) of the Social Security Amendment Act 1994 (1994 No 86)
+- Section 3(1) *incentive payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *income*: replaced, on 2 October 1994, by section 3(2) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *income* paragraph (c): replaced, on 17 September 1997, by section 2(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (c): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 3(1) *income* paragraph (c): amended, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
-- Section 3(1) *income* paragraph (d)(iva): inserted, on 1 July 2002, by section 6 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 3(1) *income* paragraph (f)(i): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
-- Section 3(1) *income* paragraph (f)(i): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 3(1) *income* paragraph (c)(iii): inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 3(1) *income* paragraph (c)(iii): amended, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
+- Section 3(1) *income* paragraph (d)(iva): inserted, on 1 July 2002, by section 6 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 3(1) *income* paragraph (d)(iv): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income* paragraph (f)(i): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 3(1) *income* paragraph (f)(i): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 3(1) *income* paragraph (f)(i): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(1) *income* paragraph (f)(iii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(1) *income* paragraph (f)(iv): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income* paragraph (f)(iva): inserted, on 1 September 1998, by section 11(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *income* paragraph (f)(va): inserted, on 1 October 1998, by section 18(7) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *income* paragraph (f)(ix): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 3(1) *income* paragraph (f)(ix): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 3(1) *income* paragraph (f)(ix): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 3(1) *income* paragraph (f)(ix): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) *income* paragraph (f)(xiii): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (f)(xiv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 3(1) *income* paragraph (f)(xiv)(A): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *income* paragraph (f)(xiv)(A): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(1) *income* paragraph (f)(xiv)(A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income* paragraph (f)(xv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (f)(xvi): inserted, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *income* paragraph (f)(xvi): amended, on 1 July 2006, by section 5(2)(h) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 3(1) *income* paragraph (f)(xvii): inserted, on 26 September 2002, by section 4(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 3(1) *income* paragraph (f)(xviii) : inserted, on 4 June 2004, by section 4 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 3(1) *income* paragraph (f)(xvii): inserted, on 26 September 2002, by section 4(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *income* paragraph (f)(xviii): inserted, on 4 June 2004, by section 4 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 3(1) *income* paragraph (f)(xviii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *income-related insurance payment*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *income-related insurance payment*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income-related purpose*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
-- Section 3(1) *income tax*: inserted, on 1 April 1969, by section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
+- Section 3(1) *income tax*: inserted, on 1 April 1969, pursuant to section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
 - Section 3(1) *income tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *Income Test 1*: inserted, on 1 July 1996, by section 2(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *Income Test 1* paragraph (a): amended, on 27 September 2010, by section 4(3)(a) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -754,15 +796,18 @@
 - Section 3(1) *income-tested benefit*: inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) *income-tested benefit* paragraph (a): replaced, on 1 July 2001, by section 13(3) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *income-tested benefit* paragraph (aa): inserted, on 1 July 2001, by section 13(3) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 3(1) *income-tested benefit* paragraph (d): repealed, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *income-tested benefit* paragraph (f): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) *income-tested benefit* paragraph (f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) *income-tested benefit* paragraph (h): repealed, on 15 April 2005, by section 3(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 3(1) *income-tested benefit* paragraph (k): inserted, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *income-tested benefit* paragraph (l): inserted, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *job seeker contract*: repealed, on 1 July 2001, by section 13(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *living with a parent*: inserted, on 1 July 1998, by section 2(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *married rate*: replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 3(1) *Minister*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Section 3(1) *Minister*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *national superannuation*: repealed, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 3(1) *net average wage*: repealed, on 1 April 1997, by section 2(3) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *New Zealand superannuation*: replaced, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
@@ -770,6 +815,7 @@
 - Section 3(1) *non-entitlement period*: replaced, on 1 October 1998, by section 18(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *non-entitlement period* paragraph (c): repealed, on 24 September 2007, by section 32(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *non-entitlement period* paragraph (e): inserted, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *non-entitlement period* paragraph (e): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *occupational therapist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *open employment*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -802,20 +848,21 @@
 - Section 3(1) *resident*: inserted, on 1 March 1991, by section 2(3) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *residential care disability services*: repealed, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(1) *residential care services*: inserted, on 17 September 1997, by section 2(4) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 3(1) *residential care services*: amended, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 3(1) *residential care services*: amended, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(1) *residential care services* paragraph (f): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 3(1) *rest home*: inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(1) *salary or wages*: inserted, on 1 March 1991, by section 2(3) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *sheltered employment*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *sickness*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *single*: replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *social security income tax*: repealed, on 1 April 1969, by section 3(2) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
+- Section 3(1) *social security income tax*: repealed, on 1 April 1969, pursuant to section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
 - Section 3(1) *sole parent*: replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *sole parent* paragraph (b): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *spouse*: inserted, on 11 October 1978, by section 2(2) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 3(1) *strike*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) *student allowance*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *suitable employment*: replaced, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *suitable employment*: amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *temporary employment*: inserted, on 1 March 1991, by section 2(3) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *temporary employment*: amended, on 9 December 1994, by section 2 of the Social Security Amendment Act (No 2) 1994 (1994 No 142).
 - Section 3(1) *transitional retirement benefit*: repealed, on 15 April 2005, by section 3(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -839,16 +886,16 @@
 - Section 3(1) *work-tested beneficiary*: replaced, on 1 October 1998, by section 18(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *work-tested beneficiary* paragraph (a): replaced, on 1 July 2001, by section 13(5) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *work-tested beneficiary* paragraph (b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-tested beneficiary* paragraph (c): repealed, on 10 March 2003, by section 4(4) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 3(1) *work-tested beneficiary* paragraph (d): repealed, on 10 March 2003, by section 4(4) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *work-tested beneficiary* paragraph (c): repealed, on 10 March 2003, by section 4(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *work-tested beneficiary* paragraph (d): repealed, on 10 March 2003, by section 4(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *work-tested beneficiary* paragraph (e): repealed, on 24 September 2007, by section 22(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *work-tested beneficiary* paragraph (f): inserted, on 27 September 2010, by section 4(9) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested beneficiary* paragraph (f): amended, on 2 May 2011, by section 4(16) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested beneficiary* paragraph (g): inserted, on 2 May 2011, by section 4(16) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested benefit*: replaced, on 1 October 1998, by section 18(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *work-tested benefit* paragraph (a): replaced, on 1 July 2001, by section 13(6) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 3(1) *work-tested benefit* paragraph (b): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 3(1) *work-tested benefit* paragraph (c): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *work-tested benefit* paragraph (b): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *work-tested benefit* paragraph (c): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *work-tested benefit* paragraph (d): repealed, on 24 September 2007, by section 22(2)(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *work-tested benefit* paragraph (e): replaced, on 27 September 2010, by section 4(10) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested benefit* paragraph (f): inserted, on 27 September 2010, by section 4(10) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -857,14 +904,13 @@
 - Section 3(1) *work-tested domestic purposes beneficiary*: replaced, on 27 September 2010, by section 4(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested sickness beneficiary*: inserted, on 2 May 2011, by section 4(14) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested spouse*: repealed, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-tested spouse or partner*: inserted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-tested spouse or partner* paragraph (b): amended, on 27 September 2010, by section 4(11) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested spouse or partner* paragraph (c): amended, on 27 September 2010, by section 4(12) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested spouse or partner* paragraph (ca): inserted, on 27 September 2010, by section 4(13) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested spouse or partner* paragraph (d): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 3(1) *work-tested widow's beneficiary*: repealed, on 10 March 2003, by section 4(6) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *work-tested spouse or partner*: replaced, on 20 August 2012, by section 5(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *work-tested widow's beneficiary*: repealed, on 10 March 2003, by section 4(6) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *working day*: inserted, on 30 June 1993, by section 2(6) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *working day* paragraph (aa): inserted, on 1 October 1998, by section 2(4) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 3(1) *young parent payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *youth payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *youth support payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(2A): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(3): inserted, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).

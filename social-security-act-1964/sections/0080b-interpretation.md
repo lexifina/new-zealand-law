@@ -38,7 +38,7 @@ In this section and in sections 80BA to 80BC and in Schedule 28—
 
   - **(vii)**
 
-  - **(viii)** an independent youth benefit;
+  - **(viii)**
 
   - **(ix)** an emergency benefit;
 
@@ -49,6 +49,8 @@ In this section and in sections 80BA to 80BC and in Schedule 28—
   - **(xii)**
 
   - **(xiii)**
+
+- **(ab)** the amount of any youth payment or young parent payment received by the person:
 
 - **(b)** the amount of any tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007
 
@@ -121,9 +123,11 @@ but does not include—
 - Section 80B *income* paragraph (a)(v): replaced, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80B *income* paragraph (a)(vi): replaced, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80B *income* paragraph (a)(vii): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80B *income* paragraph (a)(viii): repealed, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 80B *income* paragraph (a)(x): repealed, on 15 April 2005, by section 9(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80B *income* paragraph (a)(xii): repealed, on 17 May 2001, by section 7(3) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 80B *income* paragraph (a)(xiii): repealed, on 17 May 2001, by section 7(3) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 80B *income* paragraph (ab): inserted, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 80B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 80B *redundancy payment* paragraph (f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80B *retirement payment* paragraph (d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

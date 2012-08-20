@@ -1,4 +1,4 @@
-# Section 54D: Rates of sickness benefits
+# Section 54D: Rates of sickness benefit
 
 - **(1)** A sickness benefit must be paid to a sickness beneficiary at the appropriate rate in Schedule 9.
 

@@ -6,7 +6,7 @@ For the purpose of a means assessment as to assets conducted under section 146,�
 
 - **(a)** the value of any right, under a contract or arrangement with any person, to be paid or repaid money on termination of a licence to occupy part of any property, building, or premises, adjusted to take into account any conditions or restrictions on that right:
 
-- **(b)** the value of assets that have been gifted by the person, the person's spouse or partner, or both during the prescribed gifting period immediately before the date of means assessment; but does not include any allowable gifts, or the value of any allowable gifts, prescribed by regulations made under section 155:
+- **(b)** the value of assets that have been gifted by the person, the person's spouse or partner, or both during the prescribed gifting period immediately before the date of means assessment; but does not include any allowable gifts, or the value of any allowable gifts, prescribed by regulations made under section 155
 
 - **(c)**
 
@@ -32,10 +32,9 @@ For the purpose of a means assessment as to assets conducted under section 146,�
 
 - **(f)** any assets, or amount of assets, of the person or his or her spouse or partner declared by regulations made under section 155 to be exempt assets.
 
-> Schedule 27 Part 2 clause 4 *assets*: amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+## History
 
-> Schedule 27 Part 2 clause 4 *assets* paragraph (c): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-
-> Schedule 27 Part 2 clause 4 *exempt assets* paragraph (e): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-
-> Schedule 27 Part 2 clause 4 *exempt assets* paragraph (ea): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Schedule 27 Part 2 clause 4 *assets*: amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 2 clause 4 *assets* paragraph (c): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (e): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (ea): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

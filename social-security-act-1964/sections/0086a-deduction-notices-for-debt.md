@@ -1,4 +1,4 @@
-# Section 86A: Deduction of benefit debts
+# Section 86A: Deduction notices for debt
 
 - **(1)** Where any amount of money may be recovered from any person as a debt due to the Crown under this Act (including, subject to section 86(2B), any penalty under section 86(2)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
 

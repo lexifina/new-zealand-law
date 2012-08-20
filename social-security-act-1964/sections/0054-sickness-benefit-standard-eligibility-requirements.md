@@ -6,11 +6,11 @@
 
   - **(b)** is in employment, but is losing earnings because, through sickness or injury, he or she is not actually working, or is working only at a reduced level.
 
-- **(2)** An applicant for a sickness benefit must be—
+- **(2)** An applicant for a sickness benefit—
 
-  - **(a)** aged 18 years or over; or
+  - **(a)** must be aged at least 18 years, in the case of an applicant without a dependent child:
 
-  - **(b)** aged 16 years or over, be married or in a civil union or in a de facto relationship, and have 1 or more dependent children.
+  - **(b)** must be aged at least 19 years, in any other case.
 
 - **(3)** An applicant for a sickness benefit must meet the residential requirements in section 74AA.
 
@@ -32,9 +32,8 @@
 
 ## History
 
-- A Section 54: substituted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 54(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 54(2)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 54: replaced, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54(2): replaced, on 20 August 2012, by section 11 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 54(3): replaced, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 54(7): inserted, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 54(7): amended, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

@@ -2,53 +2,65 @@
 
 *Made under s 69FA*
 
-- **(1)** In this schedule, **specified outgoings**, in relation to any person, means the annual total of—
+## 1
 
-  - **((a))** the maximum rate for the time being of an invalid's benefit that would be payable to the person if he or she was qualified to receive such a benefit:
+In this schedule, **specified outgoings**, in relation to any person, means the annual total of—
 
-  - **((b))** an amount of $10 per week (for the purpose of paying costs incidental to the provision of home help):
+- **((a))** the maximum rate for the time being of an invalid's benefit that would be payable to the person if he or she was qualified to receive such a benefit:
 
-  - **((c))** the following employment-related expenses of the person and his or her spouse or partner, calculated on an annual basis:
+- **((b))** an amount of $10 per week (for the purpose of paying costs incidental to the provision of home help):
 
-    - **((i))** fees or subscriptions payable on an annual or regular basis to any union:
+- **((c))** the following employment-related expenses of the person and his or her spouse or partner, calculated on an annual basis:
 
-    - **((ii))** contributions to any superannuation scheme:
+  - **((i))** fees or subscriptions payable on an annual or regular basis to any union:
 
-    - **((iii))** contributions to any employee welfare fund:
+  - **((ii))** contributions to any superannuation scheme:
 
-    - **((iv))** any other essential costs of that employment (not including travel to and from work) to the extent that they are not reimbursed by the employer:
+  - **((iii))** contributions to any employee welfare fund:
 
-  - **((d))** the person's accommodation costs (within the meaning of section 61E):
+  - **((iv))** any other essential costs of that employment (not including travel to and from work) to the extent that they are not reimbursed by the employer:
 
-  - **((e))** the person's accommodation costs (within the meaning of section 61E):
+- **((d))** the person's accommodation costs (within the meaning of section 61E):
 
-  - **((f))** the cost of the person's ongoing and regular medical and pharmaceutical expenses, calculated on an annual basis:
+- **((e))** the person's telephone rental (being the standard line charge and base user charge including hire of a basic telephone applicable to a person living in the place where the person lives), calculated on an annual basis:
 
-  - **((g))** the cost of the person's regular essential expenses (being expenses other than the cost of food, clothing, travel, running a motor vehicle, life insurance, house and contents insurance, hire purchase, entertainment, and personal savings), calculated on an annual basis.
+- **((f))** the cost of the person's ongoing and regular medical and pharmaceutical expenses, calculated on an annual basis:
+
+- **((g))** the cost of the person's regular essential expenses (being expenses other than the cost of food, clothing, travel, running a motor vehicle, life insurance, house and contents insurance, hire purchase, entertainment, and personal savings), calculated on an annual basis.
 
 > Schedule 30 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 30 clause 1(c)(i): replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 
-- **(2)** The chief executive must calculate the amount of the person's annual income and specified outgoings, and must deduct the amount of the specified outgoings from the annual income.
+## 2
 
-> Schedule 30 clause 2: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+The chief executive must calculate the amount of the person's annual income and specified outgoings, and must deduct the amount of the specified outgoings from the annual income.
 
-- **(3)** If the result of the calculation specified in clause 2 is $0 or less than $0, the chief executive must assess the amount the person is required to contribute towards the cost of the home-based disability support services supplied to that person as $0.
+> Schedule 30 clause 2: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
-> Schedule 30 clause 3: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+## 3
 
-- **(4)** If the result of the calculation specified in clause 2 is greater than $0 but less than the total cost of the home-based disability support services supplied to the person, the chief executive must assess that result as the amount the person is required to contribute towards the cost of those services.
+If the result of the calculation specified in clause 2 is $0 or less than $0, the chief executive must assess the amount the person is required to contribute towards the cost of the home-based disability support services supplied to that person as $0.
 
-> Schedule 30 clause 4: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+> Schedule 30 clause 3: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
-- **(5)** If the result of the calculation specified in clause 2 is equal to or greater than the total cost of the home-based disability support services supplied to the person, the chief executive must assess the amount the person is required to contribute towards the cost of those services as the total cost of those services.
+## 4
 
-> Schedule 30 clause 5: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+If the result of the calculation specified in clause 2 is greater than $0 but less than the total cost of the home-based disability support services supplied to the person, the chief executive must assess that result as the amount the person is required to contribute towards the cost of those services.
 
-- **(6)** The chief executive must convert an assessment made under clauses 3 to 5 to a weekly amount.
+> Schedule 30 clause 4: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
-> Schedule 30 clause 6: amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+## 5
+
+If the result of the calculation specified in clause 2 is equal to or greater than the total cost of the home-based disability support services supplied to the person, the chief executive must assess the amount the person is required to contribute towards the cost of those services as the total cost of those services.
+
+> Schedule 30 clause 5: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+## 6
+
+The chief executive must convert an assessment made under clauses 3 to 5 to a weekly amount.
+
+> Schedule 30 clause 6: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 ## History
 

@@ -83,4 +83,4 @@
 - Section 124(2): replaced, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2A): inserted, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(3): repealed, on 1 November 1976, by section 34(3) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 124(4): repealed, on 5 November 1976, by section 29(3)(a) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).
+- Section 124(4): repealed, on 5 November 1976, by section 28(3)(a) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).

@@ -2,7 +2,7 @@
 
 *Made under s 69*
 
-| Maximum rate | $1 a week. |
+| Maximum rate | $1 a week |
 | --- | --- |
 
 ## History

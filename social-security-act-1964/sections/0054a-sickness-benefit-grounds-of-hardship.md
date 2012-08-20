@@ -8,14 +8,10 @@
 
   - **(c)** the person is unable to earn sufficient income to support the person and his or her spouse or partner and any dependent children.
 
-- **(2)** The chief executive may grant a sickness benefit under section 54 to a person who, if the person met the criteria in section 54(2), would be eligible under subsection (1) of this section to be granted a sickness benefit, but only if the person—
-
-  - **(a)** is single and aged 16 or 17; and
-
-  - **(b)** is either pregnant or undergoing treatment in a rehabilitation programme recognised by the chief executive.
+- **(2)**
 
 ## History
 
-- Section 54A: substituted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54A: replaced, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 54A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 54A(2)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 54A(2): repealed, on 20 August 2012, by section 12 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

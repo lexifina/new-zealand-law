@@ -20,7 +20,7 @@
 
     - **(v)** placing obligations on holders to return entitlement cards to the department:
 
-    - **(vi)** any other conditions relating to their use.
+    - **(vi)** any other conditions relating to their use:
 
   - **(d)** prescribing offences relating to the improper use of entitlement cards (other than a use which constitutes an offence under section 127), or for their non-return after their expiry, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $1,000 and, where the offence is a continuing one, a further amount not exceeding $50 for every day or part of a day during which the offence has continued.
 

@@ -40,17 +40,17 @@ but does not include the following:
 
 - **(b)** $1,890, if the person's spouse or partner is a resident assessed as requiring care; or
 
-- **(c)** $2,835 if the person's spouse or partner is not a resident assessed as requiring care
+- **(c)** $2,835 if the person's spouse or partner is not a resident assessed as requiring care.
 
 ## History
 
-- Schedule 27 Part 3 clause 5*income* paragraph (a): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5*income* paragraph (c): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5*income* paragraph (d): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5*income* paragraph (e): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5*income* paragraph (i): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income-from-assets exemption*: replaced, on 22 November 2006, by section 19(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *income* paragraph (a): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *income* paragraph (c): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *income* paragraph (d): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *income* paragraph (e): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *income* paragraph (i): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *income-from-assets exemption*: replaced, on 22 November 2006, by section 19(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2012, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
 - Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2012, by regulation 3(b) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
 - Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2012, by regulation 3(c) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2012 (SR 2012/88).
-- Schedule 27 Part 3 clause 5*personal allowance*: repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 clause 5 *personal allowance*: repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

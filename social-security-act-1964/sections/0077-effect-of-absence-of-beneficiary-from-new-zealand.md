@@ -2,9 +2,9 @@
 
 - **(1)** Except as provided in this section or in any agreement or convention adopted under section 19 of the Social Welfare (Transitional Provisions) Act 1990 or in sections 21 to 35 of the New Zealand Superannuation and Retirement Income Act 2001 or in sections 74E to 74T of the War Pensions Act 1954, a benefit is not payable while a beneficiary is absent from New Zealand.
 
-- **(2)** A benefit (other than an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit) that would otherwise be payable to a beneficiary shall be payable in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied that the absence does not affect the beneficiary's eligibility for the benefit.
+- **(2)** A benefit (other than an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or a youth payment or young parent payment) that would otherwise be payable to a beneficiary shall be payable in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied that the absence does not affect the beneficiary's eligibility for the benefit.
 
-- **(3)** The chief executive may, in the chief executive's discretion, pay an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit that would otherwise be payable to a beneficiary in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied—
+- **(3)** The chief executive may, in the chief executive's discretion, pay an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or a youth payment or young parent payment that would otherwise be payable to a beneficiary in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied—
 
   - **(a)** that the requirements set out in subsection (2) have been met; or
 
@@ -29,16 +29,18 @@
 - Section 77: replaced, on 1 August 1991, by section 19(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 77(1): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 77(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 77(2): replaced, on 1 July 1993, by section 2(1) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
+- Section 77(2): replaced (with effect on 1 July 1993), on 24 June 1996, by section 2(1) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
+- Section 77(2): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 77(2): amended, on 24 September 2007, by section 28(3) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(2): amended, on 10 March 2003, by section 14 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 77(2): amended, on 1 July 2001, by section 15(3)(d) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 77(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 77(2): amended, on 1 October 1998, by section 48(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 77(3): replaced, on 1 April 1997, by section 33(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 77(3): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 77(3): amended, on 24 September 2007, by section 28(3) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(3): amended, on 10 March 2003, by section 14 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 77(3): amended, on 1 July 2001, by section 15(3)(d) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 77(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 77(3): amended, on 1 October 1998, by section 48(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 77(3)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(3A): inserted, on 1 July 1996, by section 3(1) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
 - Section 77(3A): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

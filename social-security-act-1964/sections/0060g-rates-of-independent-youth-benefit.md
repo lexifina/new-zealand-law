@@ -1,7 +1,7 @@
 # Section 60G: Rates of independent youth benefit
 
-The rate of independent youth benefit payable to any beneficiary shall be the appropriate rate specified in Schedule 26.
+*[repealed]*
 
 ## History
 
-- Section 60G: inserted, on 1 December 1990, by section 17(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 60G: repealed, on 20 August 2012, by section 13 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

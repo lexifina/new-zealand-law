@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person who—
 
-  - **(a)** is subject to a 13-week period of non-entitlement under section 60H or section 117; and
+  - **(a)** is subject to a 13-week period of non-entitlement under section 60H or section 117 or section 173 or 174; and
 
   - **(b)** is participating in 1 or more **approved activities**, which are any of the following approved by the chief executive for the purpose:
 
@@ -24,9 +24,9 @@
 
 - **(5)** No obligation to repay under subsection (4) arises if the reason for the person's failure is that he or she—
 
-  - **(a)** ceases to be a work-tested beneficiary or a beneficiary required to comply with a request under section 60HA or obligations under section 60GAB; or
+  - **(a)** ceases to be a work-tested beneficiary or a beneficiary required to comply with a request under section 60HA or obligations under section 170 or 171; or
 
-  - **(b)** obtains, under section 105, an exemption from the work test or an exemption from complying with section 60HA.
+  - **(b)** obtains, under section 105, an exemption from the work test or an exemption from complying with section 60HA or section 170 or 171.
 
 - **(6)** If the person is still entitled to the benefit at the end of the period of satisfactory participation or non-entitlement (as the case may be), payment of the benefit is no longer subject to the condition in subsection (4).
 
@@ -35,6 +35,9 @@
 ## History
 
 - Section 123B: replaced, on 1 July 2001, by section 41 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 123B(1)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123B(1)(b)(i): replaced, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 123B(5)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123B(5)(a): amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 123B(5)(b): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123B(7): amended, on 26 September 2002, by section 26 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

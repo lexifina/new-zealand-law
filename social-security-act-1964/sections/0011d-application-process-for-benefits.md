@@ -10,6 +10,10 @@
 
 - **(3)** The form referred to in subsection (2)(a) does not have to refer to a benefit of any particular kind.
 
+- **(3A)** If the chief executive considers that the appropriate benefit for an applicant is a youth support payment, he or she may require as supporting evidence under subsection (2)(b) evidence of the applicant's accommodation costs and service costs (within the meaning of section 157), debts, and other liabilities.
+
+- **(3B)** Subsection (3A) does not limit the generality of subsection (2)(b).
+
 - **(4)** The receipt by the department of a completed application form relating to a benefit of one kind is sufficient compliance with subsection (2)(a) to enable the granting of a benefit of another kind.
 
 - **(5)** The chief executive—
@@ -39,3 +43,5 @@
 ## History
 
 - Section 11D: inserted, on 24 September 2007, by section 24 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 11D(3A): inserted, on 20 August 2012, by section 6 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 11D(3B): inserted, on 20 August 2012, by section 6 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

@@ -16,11 +16,11 @@
 
   - **(c)**
 
-- **(2)** An applicant for an unemployment benefit must be—
+- **(2)** An applicant for an unemployment benefit—
 
-  - **(a)** aged 18 years or over; or
+  - **(a)** must be aged at least 18 years, in the case of an applicant without a dependent child:
 
-  - **(b)** aged 16 years or over, be married or in a civil union or in a de facto relationship, and have 1 or more dependent children.
+  - **(b)** must be aged at least 19 years, in any other case.
 
 - **(3)** An applicant for an unemployment benefit must meet the residential requirements in section 74AA.
 
@@ -41,14 +41,12 @@
 - Section 89(1): amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(1)(b): repealed, on 1 July 2001, by section 20(1) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(1)(c): repealed, on 1 July 2001, by section 20(1) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(2): amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 89(2)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 89(2): replaced, on 20 August 2012, by section 16 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 89(3): amended, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 89(4): amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(3): amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(4): amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(4)(b): amended, on 1 July 2001, by section 20(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(5): amended, on 1 July 2001, by section 20(3)(a) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(5): amended, on 1 July 2001, by section 20(3)(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 89(5): amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(6): repealed, on 1 July 2001, by section 20(6) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(6): repealed, on 1 July 2001, by section 20(4) of the Social Security Amendment Act 2001 (2001 No 1).

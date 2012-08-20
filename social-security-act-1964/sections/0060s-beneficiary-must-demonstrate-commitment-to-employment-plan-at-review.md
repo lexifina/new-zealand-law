@@ -18,7 +18,7 @@
 
   - **(b)** if the beneficiary has failed to undertake any or all of the activities set out in the employment plan, whether those activities were realistically achieveable during the period under consideration.
 
-- **(5A)** When considering whether a beneficiary has demonstrated commitment to the goals in their employment plan, the chief executive must not have any regard to whether the beneficiary has failed or refused to undertake activity in the community
+- **(5A)** When considering whether a beneficiary has demonstrated commitment to the goals in their employment plan, the chief executive must not have any regard to whether the beneficiary has failed or refused to undertake activity in the community.
 
 - **(6)**
 

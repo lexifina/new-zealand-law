@@ -42,9 +42,8 @@
 
 ## History
 
-- Section 74A: inserted, on 1 March 1991, by section 29 of the Social Security Amendment Act 1991 (1991 No 1)
+- Section 74A: inserted, on 1 March 1991, by section 29 of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 74A(1): replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 74A(1A): inserted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 74A(1A): replaced, on 25 February 2012, by section 4 of the Social Security Amendment Act 2012 (2012 No 18).
 - Section 74A(1B): inserted, on 25 February 2012, by section 4 of the Social Security Amendment Act 2012 (2012 No 18).
 - Section 74A(2): replaced, on 8 August 2001, by section 3 of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
@@ -55,7 +54,6 @@
 - Section 74A(3)(a): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 74A(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3)(b)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 74A(4): inserted, on 8 August 2001, by section 3 of the Social Security Amendment Act (No 2) 2001 (2001 No 44).

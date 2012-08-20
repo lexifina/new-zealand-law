@@ -45,7 +45,7 @@
 - Section 61EA(4)(b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
 - Section 61EA(4)(c): replaced, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61EA(4)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EA(4)(d): amended, on 1 July 1995, by section 14(1)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 61EA(4)(e): inserted, on 1 July 1995, by section 14(1)(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 61EA(4)(d): amended (with effect on 1 July 1995), on 17 September 1997, by section 14(1)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 61EA(4)(e): inserted (with effect on 1 July 1995), on 17 September 1997, by section 14(1)(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 61EA(4)(e)(i): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 61EA(4)(e)(ii): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

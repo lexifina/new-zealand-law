@@ -10,7 +10,7 @@ The chief executive must take reasonable and appropriate steps to make every wor
 
 - **(d)**
 
-- **(e)** the beneficiary's rights under sections 10A and 12J to review and appeal decisions relating to his or her work test obligatiions.
+- **(e)** the beneficiary's rights under sections 10A and 12J to review and appeal decisions relating to his or her work test obligations.
 
 ## History
 

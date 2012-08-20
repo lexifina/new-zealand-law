@@ -1,8 +1,8 @@
-# Section 12J: Right of appeal
+# Section 12J: Rights of appeal
 
 - **(1)** Any applicant or beneficiary affected may appeal to the Appeal Authority against any decision or determination of the chief executive under—
 
-  - **(a)** any of the provisions of Part 1, Part 2, or Part 4; or
+  - **(a)** any of the provisions of Part 1, Part 2, Part 4, or Part 5; or
 
   - **(b)** section 124(1)(d); or
 
@@ -42,9 +42,11 @@
 
 ## History
 
-- Section 12J: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12J: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12J heading: amended, on 20 August 2012, by section 7(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 12J(1): replaced, on 17 September 1997, by section 6(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12J(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12J(1)(a): amended, on 20 August 2012, by section 7(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 12J(1)(a): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 12J(1)(a): amended, on 1 October 1998, by section 19(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(1)(c): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

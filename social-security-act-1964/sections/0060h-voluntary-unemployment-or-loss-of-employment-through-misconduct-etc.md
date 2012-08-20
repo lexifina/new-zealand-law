@@ -78,5 +78,5 @@
 - Section 60H(6)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b)(ii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 60H(7): amended, on 26 September 2002, by section 10 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60H(7): amended, on 26 September 2002, by section 10 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 60H(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

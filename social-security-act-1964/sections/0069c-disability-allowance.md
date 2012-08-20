@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsections (2) to (4), the chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in Schedule 19, to or on account of—
 
-  - **(a)** any person who is in receipt of an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, or an independent youth benefit, or a related emergency benefit payable under section 61; or
+  - **(a)** any person who is in receipt of an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, a youth payment, or a young parent payment, or a related emergency benefit payable under section 61; or
 
   - **(b)**
 
@@ -40,7 +40,7 @@
 
 - **(3)** Before a disability allowance is granted under this section, the chief executive may require the applicant, or the spouse or partner or child of the applicant, as the case may require, to be examined by a medical practitioner nominated by the chief executive for the purpose.
 
-- **(4)** Despite anything to the contrary in this section, the chief executive may, in the chief executive's discretion, refuse to grant a disability allowance or may terminate a disability allowance already granted or may grant a disability allowance at a reduced rate, if the applicant is in receipt of a war disablement pension under the War Pensions Act 1954, or an entitlement under the Compensation Act 2001, or an overseas pension or periodical allowance which the chief executive deems to be analogous to such war disablement pension or entitlement, in respect of a disability which gives rise to an application for a disability allowance under this section.
+- **(4)** Despite anything to the contrary in this section, the chief executive may, in the chief executive's discretion, refuse to grant a disability allowance or may terminate a disability allowance already granted or may grant a disability allowance at a reduced rate, if the applicant is in receipt of a war disablement pension under the War Pensions Act 1954, or an entitlement under the Accident Compensation Act 2001, or an overseas pension or periodical allowance which the chief executive deems to be analogous to such war disablement pension or entitlement, in respect of a disability which gives rise to an application for a disability allowance under this section.
 
 - **(5)** Notwithstanding anything in this section but subject to section 68A, if—
 
@@ -89,18 +89,20 @@
 - Section 69C: inserted, on 10 October 1975, by section 12(1) of the Social Security Amendment Act 1975 (1975 No 123).
 - Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 69C(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69C(1): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 69C(1)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 69C(1)(a): amended, on 15 April 2005, by section 6(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 69C(1)(a): amended, on 1 July 2001, by section 15(3)(c) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 69C(1)(a): amended, on 1 October 1998, by section 44(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69C(1)(b): repealed, on 1 April 1990, by section 14(9) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 69C(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(1)(c): amended, on 1 April 2005, by section 14 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 69C(1)(c): amended, on 1 July 1995, by section 18(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(1)(c): amended (with effect on 1 July 1995), on 17 September 1997, by section 18(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(1)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 69C(2): replaced, on 1 July 1995, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(2): replaced (with effect on 1 July 1995), on 17 September 1997, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(2)(b)(ii): replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 69C(2A): inserted, on 1 July 1995, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(2A): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2B): replaced, on 22 November 2006, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(2C): inserted, on 22 November 2006, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
@@ -121,10 +123,10 @@
 - Section 69C(5)(a): amended, on 1 October 1998, by section 44(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69C(5)(b): replaced, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 69C(5)(c): repealed, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Section 69C(6): inserted, on 1 July 1995, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(6): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 69C(7): inserted, on 1 July 1995, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(7): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 69C(8): inserted, on 1 July 1995, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(8): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(8) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69C(8) *registered health professional*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

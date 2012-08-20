@@ -47,10 +47,9 @@
 - Section 53A(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 53A(1): amended, on 1 September 1998, by section 16(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A(1): amended, on 17 September 1997, by section 10(1)(d) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 53A: amended, on 23 June 1987, by section 2(3)(b) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 53A(1)(a): amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A(1)(a): amended, on 1 September 1998, by section 12(4)(b) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A (1)(ba): replaced, on 1 October 1998, by section 23 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 53A(1)(ba): replaced, on 1 October 1998, by section 23 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A(1)(ba): amended, on 1 July 2001, by section 15(1)(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 53A(1)(ba): amended, on 1 July 2001, by section 15(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 53A(1)(bab): inserted, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

@@ -14,10 +14,11 @@
 
   - **(b)** he or she is ordinarily resident in that country.
 
-- **(2)** The benefits referred to in subsection (1) are a domestic purposes benefit, an independent youth benefit, an invalid's benefit, a sickness benefit, an unemployment benefit, and a widow's benefit.
+- **(2)** The benefits referred to in subsection (1) are a domestic purposes benefit, a youth payment, a young parent payment, an invalid's benefit, a sickness benefit, an unemployment benefit, and a widow's benefit.
 
 ## History
 
 - Section 74AA: inserted, on 2 July 2007, by section 10(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 74AA(1): replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 74AA(1A): inserted, on 7 July 2010, by section 11 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 74AA(2): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

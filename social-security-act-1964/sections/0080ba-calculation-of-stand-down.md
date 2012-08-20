@@ -22,7 +22,7 @@
 
   - **(b)** a benefit—
 
-    - **(i)** that is a widow's benefit, a domestic purposes benefit, an invalid's benefit, or a sickness benefit; and
+    - **(i)** that is a widow's benefit, a domestic purposes benefit, an invalid's benefit, a youth payment, a young parent payment or a sickness benefit; and
 
     - **(ii)** for which the application is received within 28 days after the date on which the person becomes entitled to the benefit—
 
@@ -35,10 +35,11 @@
 - Section 80BA: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80BA(1A): inserted, on 1 May 2005, by section 10(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80BA(3)(b): amended, on 3 June 1998, by section 9(1) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80BA(4): replaced, on 1 April 1997, by section 20(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 80BA(4): replaced (with effect on 1 April 1997), on 17 September 1997, by section 20(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 80BA(4)(a)(i): amended, on 3 June 1998, by section 9(2)(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(a)(ii): amended, on 3 June 1998, by section 9(2)(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(b): amended, on 3 June 1998, by section 9(2)(b) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 80BA(4)(b)(i): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 80BA(4)(b)(i): amended, on 15 April 2005, by section 10(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80BA(4)(b)(i): amended, on 1 July 2001, by section 15(10)(c) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80BA(4)(b)(i): amended, on 1 October 1998, by section 51 of the Social Security Amendment Act 1998 (1998 No 19).

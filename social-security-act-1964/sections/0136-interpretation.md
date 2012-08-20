@@ -58,7 +58,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** has been needs assessed as requiring long-term residential care in a hospital or rest home indefinitely; and
 
-- **(b)** is receiving contracted care services from a provider irrespective of whether a funder has any liability to pay for any of the cost of his or her care.
+- **(b)** is receiving contracted care services from a provider irrespective of whether a funder has any liability to pay for any of the cost of his or her care
 
 **section 88 notice** means a notice given under section 88 of the New Zealand Public Health and Disability Act 2000 in respect of the provision of long-term residential care to eligible persons
 

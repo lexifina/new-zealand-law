@@ -2,7 +2,7 @@
 
 - **(1)** In this section, **patient** means any sick or infirm person receiving the full-time care and attention of an applicant for a domestic purposes benefit.
 
-- **(2)** Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full-time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
+- **(2)** Subject to the provisions of this Act, an applicant who meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full-time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
 
   - **(a)** hospital care, rest home care, or residential disability care, within the meaning of the Health and Disability Services (Safety) Act 2001; or
 
@@ -10,7 +10,11 @@
 
   - **(c)** care of a kind equivalent to any of those kinds of care.
 
-- **(2A)** An applicant aged 16 or 17 years must not be granted a domestic purposes benefit under this section unless the chief executive is satisfied, having regard to the circumstances of the applicant, the person he or she is giving care and attention to, and their families, that no other caregiver is reasonably available to care for the other person.
+- **(2A)** An applicant must not be granted a domestic purposes benefit under this section unless,—
+
+  - **(a)** in the case of an applicant without a dependent child, he or she is aged at least 18 years:
+
+  - **(b)** in any other case, he or she is aged at least 19 years.
 
 - **(3)** Every application for a domestic purposes benefit under this section shall be supported by the certificate of a medical practitioner certifying that the patient requires the full-time care and attention of the applicant and that but for that care and attention the patient would have to receive such services; and the chief executive may, in the chief executive's discretion, require that the patient be examined by a medical practitioner to be nominated by the chief executive for the purpose, who shall determine whether the patient would, but for the full-time care and attention of the applicant, have to receive such services.
 
@@ -24,7 +28,8 @@
 
 - Section 27G: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 27G(2): replaced, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27G(2A): inserted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27G(2): amended, on 20 August 2012, by section 10(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 27G(2A): replaced, on 20 August 2012, by section 10(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 27G(3): amended, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 27G(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 27G(3): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).

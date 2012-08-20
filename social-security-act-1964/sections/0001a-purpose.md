@@ -18,8 +18,12 @@ The purpose of this Act is—
 
   - **(ii)** any financial support that they are eligible for or already receive, otherwise than under this Act, from publicly funded sources:
 
-- **(d)** to impose administrative and, where appropriate, work-related requirements on people seeking or receiving financial support under this Act.
+- **(ca)** to provide services to encourage and help young persons to move to education, training, and employment rather than to receiving financial support under this Act:
+
+- **(d)** to impose administrative and, where appropriate, work-related requirements on people seeking or receiving financial support under this Act, and, in the case of young persons, seeking or receiving financial support under this Act, educational, budget management, and (where appropriate) parenting requirements.
 
 ## History
 
 - Section 1A: inserted, on 24 September 2007, by section 23 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 1A(ca): inserted, on 20 August 2012, by section 4(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 1A(d): amended, on 20 August 2012, by section 4(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

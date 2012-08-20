@@ -1,6 +1,6 @@
 # Section 84: Benefits to be inalienable
 
-- **(1)** Subject to the provisions of the Family Benefits (Home Ownership) Act 1964, or the Child Support Act 1991 or the Student Loan Scheme Act 2011 and of section 82 of this Act, no benefit shall be capable of being assigned or charged or of passing to any other person by operation of law.
+- **(1)** Subject to the provisions of the Family Benefits (Home Ownership) Act 1964 or the Child Support Act 1991 or the Student Loan Scheme Act 2011 and of section 82 or 179(5) of this Act, no benefit shall be capable of being assigned or charged or of passing to any other person by operation of law.
 
 - **(2)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding $100, who demands or accepts from any beneficiary any benefit order or any acknowledgment or undertaking where that demand, acceptance, acknowledgment, or undertaking would constitute a legal or an equitable assignment of or a charge upon any benefit if the benefit were capable of being legally assigned or charged.
 
@@ -8,6 +8,7 @@
 
 ## History
 
+- Section 84(1): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 84(1): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 84(1): amended, on 1 July 1992, by section 11 of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 - Section 84(1): amended, on 1 April 1992, by section 89 of the Student Loan Scheme Act 1992 (1992 No 141).

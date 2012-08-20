@@ -1,4 +1,4 @@
-# Section 27M: Liable parent to notify Director General of gross earnings, etc
+# Section 27M: Liable parent to notify Director General of total income, etc
 
 *[repealed]*
 

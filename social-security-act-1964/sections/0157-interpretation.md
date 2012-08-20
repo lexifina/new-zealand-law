@@ -1,0 +1,53 @@
+# Section 157: Interpretation
+
+In this Part and in Schedule 26,—
+
+**accommodation costs**, in relation to any young person, has the same meaning as in section 61E(1) except that, in relation to a person who is a boarder or lodger in any premises, it means 100% of the amount paid for board or lodging
+
+**approved training** means an employment-related training course approved by the chief executive
+
+**full-time course** has the same meaning as in regulation 2(1) of the Student Allowances Regulations 1998
+
+**in-hand allowance** means the component of a youth support payment set out in clause 6 of Schedule 26 under that name
+
+**NCEA level 2** means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989
+
+**parents**, in relation to a young person,—
+
+- **(a)** means the parents or guardians or other person who had the care of the young person most recently before the young person turned 16 years; and
+
+- **(b)** includes any other parent, or guardian or former guardian, willing to have financial responsibility for the young person; but
+
+- **(c)** does not include—
+
+  - **(i)** the chief executive of the department responsible for administering the Children, Young Persons, and Their Families Act 1989 in his or her official capacity; or
+
+  - **(ii)** any body or organisation approved under section 396 of that Act
+
+**service costs** has the same meaning as in section 61E(1)
+
+**specified beneficiary** means a person who is married, in a civil union, or in a de facto relationship and receives in his or her own right—
+
+- **(a)** a domestic purposes benefit under section 27G; or
+
+- **(b)** an emergency benefit, invalid's benefit, sickness benefit, or unemployment benefit; or
+
+- **(c)** New Zealand superannuation paid at a rate specified in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
+
+- **(d)** a veteran’s pension paid at a rate specified in clause 2 of Schedule 11 of the War Pensions Act 1954
+
+**teen parent unit** means an educational facility for teenage parents attached to a State school (within the meaning of the Education Act 1989)
+
+**WFF tax credit** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+**work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken) in the course of or by virtue of his or her employment that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship)
+
+**young person**,—
+
+- **(a)** except in section 123E, means a person aged at least 16 years but under the age of 20 years; and
+
+- **(b)** in section 123E, means a person aged at least 15 years but under the age of 18 years.
+
+## History
+
+- Section 157: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

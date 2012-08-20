@@ -1,4 +1,4 @@
-# Section 36: Advance payments of family benefit
+# Section 36: Advance payment of family benefit
 
 *[repealed]*
 

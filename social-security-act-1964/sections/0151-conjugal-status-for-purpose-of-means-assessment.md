@@ -11,6 +11,3 @@
 ## History
 
 - Section 151: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 151(1): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 151(2): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 151(2)(b): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
