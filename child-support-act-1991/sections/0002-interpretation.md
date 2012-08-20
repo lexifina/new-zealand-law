@@ -150,7 +150,7 @@
 
     - **(iv)** a sickness benefit:
 
-    - **(v)**
+    - **(v)** young parent payment:
 
   - **(d)** where the person is a sole parent within the meaning of the Social Security Act 1964 and the application for the benefit was made on or after 1 August 1991, an emergency benefit granted under section 61 of that Act,—
 
@@ -224,7 +224,7 @@
 - Section 2(1) *proceeding*: amended (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 2(1) *social security benefit* paragraph (c)(iii): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 2(1) *social security benefit* paragraph (c)(iv): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 2(1) *social security benefit* paragraph (c)(v): repealed, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) *social security benefit* paragraph (c)(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)(b) of the Child Support Amendment Act 2001 (2001 No 90).
