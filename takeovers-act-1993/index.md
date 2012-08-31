@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Meaning of code company](sections/0002a-meaning-of-code-company.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Object of this Act](sections/0004-object-of-this-act.md)
 

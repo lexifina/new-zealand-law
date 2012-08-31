@@ -2,13 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **code company** means a company that—
-
-  - **(a)** is a party to a listing agreement with a registered exchange and that has securities that confer voting rights quoted on the registered exchange's securities market; or
-
-  - **(b)** was within paragraph (a) at any time during a period specified in the takeovers code (being a period not exceeding 12 months before any date or the occurrence of any event referred to in the code); or
-
-  - **(c)** has 50 or more shareholders
+  **code company** has the meaning given to it in section 2A
 
   **company** has the same meaning as in section 2(1) of the Companies Act 1993
 
@@ -86,7 +80,7 @@
 
 ## History
 
-- Section 2(1) *code company*: inserted, on 7 July 2010, by section 4(1) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 2(1) *code company*: replaced, on 31 August 2012, by section 4 of the Takeovers Amendment Act 2012 (2012 No 68).
 - Section 2(1) *company*: substituted, on 25 October 2006, by section 4(1) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) *court*: substituted, on 1 December 2002, by section 4(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *document*: substituted, on 1 December 2002, by section 4(2) of the Takeovers Amendment Act 2002 (2002 No 45).
