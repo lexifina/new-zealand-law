@@ -508,6 +508,8 @@ State Services Commission
 
 Takeovers Panel
 
+Tāmaki Redevelopment Company Limited
+
 Te Taura Whiri I Te Reo Māori (Māori Language Commission)
 
 Television New Zealand Limited
@@ -1021,6 +1023,8 @@ Te Waka Toi
 > Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by section 21(2)(b) of the State Insurance Act 1990 (1990 No 36).
 
 > Schedule 1 Part 2 Takeovers Panel: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by clause 3 of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
 
 > Schedule 1 Part 2 Te Taura Whiri I Te Reo Māori: inserted, on 20 June 1991, by section 2(6)(a) of the Maori Language Amendment Act 1991 (1991 No 40).
 
