@@ -1,6 +1,6 @@
 # Section 19: After purchase of railway, half rates remitted
 
-On completion of the contract for the purchase of any railway under this Act, one-half of all rates payable for the period prior to the thirty-first day of March, one thousand eight hundred and eighty-five, under any authority given by the Minister for Public Works for the levying of such rates, shall be remitted.
+On completion of the contract for the purchase of any railway under this Act, one-half of all rates payable for the period prior to 31 March 1885, under any authority given by the Minister for Public Works for the levying of such rates, shall be remitted.
 
 If any ratepayer has paid more than such one-half the company shall repay such excess to the ratepayer.
 

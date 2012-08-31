@@ -2,11 +2,11 @@
 
 Every such debenture bond—
 
-- **(1)** Shall be for a sum of not less than two hundred dollars, and shall bear interest at a rate not exceeding eight dollars per centum per annum;
+- **(1)** Shall be for a sum of not less than $200, and shall bear interest at a rate not exceeding $8 per centum per annum;
 
-- **(2)** Shall be payable at a date of not more than twenty years from the date of the issue thereof;
+- **(2)** Shall be payable at a date of not more than 20 years from the date of the issue thereof;
 
-- **(3)** Shall be numbered consecutively, so that no two bonds shall at any time bear the same number;
+- **(3)** Shall be numbered consecutively, so that no 2 bonds shall at any time bear the same number;
 
 - **(4)** Shall be payable, both as to principal and interest, at a place, within or without the dominion, named in the bond;
 

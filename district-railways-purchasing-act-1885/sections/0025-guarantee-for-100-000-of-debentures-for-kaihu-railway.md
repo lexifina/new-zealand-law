@@ -1,10 +1,10 @@
 # Section 25: Guarantee for $100,000 of debentures for Kaihu Railway
 
-On receiving from the company owner of the Kaihu Valley Railway such security as he shall think sufficient to insure repayment, the Governor by Order in Council may authorize the said company to issue debentures for any amount not exceeding one hundred thousand dollars, to be applied towards the continuation and completion of the said railway.
+On receiving from the company owner of the Kaihu Valley Railway such security as he shall think sufficient to insure repayment, the Governor by Order in Council may authorize the said company to issue debentures for any amount not exceeding $100,000, to be applied towards the continuation and completion of the said railway.
 
-The said debentures shall be secured by first mortgage on the railway and other works to cost between one hundred and seventy and one hundred and eighty thousand dollars, with such other security, if any, as the Governor in Council may consider necessary.
+The said debentures shall be secured by first mortgage on the railway and other works to cost between $170,000 and $180,000, with such other security, if any, as the Governor in Council may consider necessary.
 
-All such debentures shall be issued in such form, and be subject to such conditions and other provisions as the Governor in Council shall prescribe, but the currency of the debentures shall not exceed fifteen years, and shall, to any amount not exceeding the aforesaid sum of one hundred thousand dollars, be deemed to be guaranteed under this Act, together with interest thereon, until paid, at any rate not exceeding ten dollars per centum per annum.
+All such debentures shall be issued in such form, and be subject to such conditions and other provisions as the Governor in Council shall prescribe, but the currency of the debentures shall not exceed 15 years, and shall, to any amount not exceeding the aforesaid sum of $100,000, be deemed to be guaranteed under this Act, together with interest thereon, until paid, at any rate not exceeding $10 per centum per annum.
 
 All such debentures shall, both as to principal and interest, be made payable in New Zealand.
 
