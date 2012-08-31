@@ -170,6 +170,12 @@
 
   **Ministry** means the Ministry of Agriculture and Forestry or such other Ministry as has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
 
+  **notice of recognition** means, as applicable,—
+
+  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 112(1)(b); or
+
+  - **(b)** a notification given to a recognised class in accordance with section 112(1)(c)(i)
+
   **official assessor** means a person appointed as an official assessor under section 79
 
   **official assurance** has the meaning given by section 61(2)
@@ -177,6 +183,14 @@
   **operator**, in relation to an animal product business, means the owner or other person in control of the business
 
   **parenterally** means administering a substance to a human or animal by a route other than orally or topically
+
+  **permissible functions and activities** means verification functions and activities and other specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
+
+  - **(a)** verification functions and activities in relation to risk management programmes:
+
+  - **(b)** other verification functions and activities in relation to regulated control schemes and export requirements:
+
+  - **(c)** the provision of independent evaluations of the validity of risk management programmes for the purposes of section 20(2)(b)
 
   **place** includes any building, conveyance, craft, fishing vessel, or structure; and includes any land, water, or other area where animals or animal material are produced or may be present
 
@@ -228,13 +242,29 @@
 
   - **(b)** where used in reference to animal product produced under a risk management programme or a regulated control scheme, refers to animal product that results from the application of any process or processes covered by the programme or scheme
 
-  **recognised agency**, in relation to any function or activity, means a person or body recognised under section 103 for the purpose of performing that function or activity
+  **public register** means the public register of recognised agencies, recognised persons, and recognised classes maintained by the Director-General in accordance with section 112S
 
-  **recognised person**, in relation to any verification or other specialised function or activity, means a person recognised or accredited under section 103 to perform that function or activity
+  **recognised agency** means—
 
-  **recognised risk management programme verifier** means a person currently recognised or accredited under section 103 as a risk management programme verifier
+  - **(a)** a person who is recognised by the Director-General under section 101 or 102; and
 
-  **recognised risk management programme verifying agency** means a person or body currently recognised under section 103 as a risk management programme verifying agency
+  - **(b)** a group of persons who are recognised by the Director-General under section 102
+
+  **recognised class** means a class of natural persons that is recognised by the Director-General under section 105
+
+  **recognised person** means a natural person who—
+
+  - **(a)** is recognised by the Director-General under section 103 or 104; or
+
+  - **(b)** is a member of a recognised class, but only—
+
+    - **(i)** to the extent that the person carries out the specified functions and activities for which the class is recognised; and
+
+    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 112(1)(a)
+
+  **recognised risk management programme verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities in relation to risk management programmes
+
+  **recognised risk management programme verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities in relation to risk management programmes
 
   **recreational catch** means a wild animal that—
 
@@ -271,6 +301,14 @@
   **sell** has the same meaning as trade; and **sale** has a corresponding meaning
 
   **shellfish** has the same meaning as in the Fisheries Act 1996
+
+  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 112(2)(a) as functions and activities that—
+
+  - **(a)** a recognised agency is responsible for managing and carrying out; or
+
+  - **(b)** a recognised person may carry out; or
+
+  - **(c)** persons who are members of a recognised class may carry out
 
   **topically** means applying a substance externally to a part of the body of a human or animal
 
@@ -331,16 +369,22 @@
 - Section 4(1) *Food Standards Code*: inserted, on 1 June 2005, by section 5(4) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *game estate*: inserted, on 26 September 2002, by section 5(2) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *milk*: inserted, on 1 June 2005, by section 5(5) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *permissible functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *primary processor* paragraph (b): substituted, on 26 September 2002, by section 5(3) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *primary processor* paragraph (ca): inserted, on 1 June 2005, by section 5(6) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *primary processor* paragraph (d): substituted, on 26 September 2002, by section 5(4) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 4(1) *recognised person*: inserted, on 1 June 2005, by section 5(7) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) *recognised risk management programme verifier*: inserted, on 1 June 2005, by section 5(7) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) *recognised risk management programme verifying agency*: inserted, on 26 September 2002, by section 5(5) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *public register*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *recognised agency*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *recognised class*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *recognised person*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *recognised risk management programme verifier*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *recognised risk management programme verifying agency*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised verifying agency*: repealed, on 26 September 2002, by section 5(5) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *recreational catch* paragraph (a): amended, on 26 September 2002, by section 5(6) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *rendering*: inserted, on 26 September 2002, by section 5(7) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *risk factors*: amended, on 26 September 2002, by section 5(8) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *verification*: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *verification*: amended, on 26 September 2002, by section 5(9) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *verification* paragraph (a): amended, on 7 July 2010, by section 4 of the Animal Products Amendment Act 2010 (2010 No 47).

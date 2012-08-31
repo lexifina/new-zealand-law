@@ -6,6 +6,8 @@
 
   - **(b)** is a person or body who is not a Ministry employee or officer or group of Ministry employees or officers.
 
+- **(1A)** However, section 112W overrides this section if the relevant person is a member of a recognised class.
+
 - **(2)** Where the Director-General wishes to issue a notification to a relevant person, the Director-General may issue that notification—
 
   - **(a)** to the relevant person directly; or
@@ -38,3 +40,4 @@
 
 - Section 165A: inserted, on 26 September 2002, by section 46 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 165A(1)(a): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 165A(1A): inserted, on 31 August 2012, by section 15 of the Animal Products Amendment Act 2012 (2012 No 59).

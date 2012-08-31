@@ -12,7 +12,7 @@
 
   - **(e)** falsifies, alters, or misapplies any certificate or declaration or other statutory form attached or relating to any animal material or animal product that is required or authorised to be used under this Act, or any official assurance, or tampers with any animal material or animal product that is subject to such a certificate, declaration, form, or assurance; or
 
-  - **(f)** falsifies, removes, suppresses, or tampers with any samples, test procedures, test results, or evidence taken or seized by an animal product officer, official assessor, or other recognised or authorised person or body in the exercise of their functions or powers under this Act; or
+  - **(f)** falsifies, removes, suppresses, or tampers with any samples, test procedures, test results, or evidence taken or seized by an animal product officer, official assessor, recognised agency, or other recognised or authorised person in the exercise of their functions or powers under this Act; or
 
   - **(g)** falsifies, removes, suppresses, or tampers with any samples, test procedures, or test results taken by or for an operator of a registered risk management programme for the purposes of that programme or this Act, or by or for a person subject to the requirements of a regulated control scheme for the purposes of that scheme or this Act; or
 
@@ -28,4 +28,6 @@
 
 ## History
 
+- Section 127(1)(f): amended, on 31 August 2012, by section 11(a) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 127(1)(f): amended, on 31 August 2012, by section 11(b) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 127(1)(f): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

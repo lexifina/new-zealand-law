@@ -36,7 +36,7 @@
 
     - **(ii)** the person has delegated the exercise of the power or function specified in the certificate to persons of a kind or description specified in the certificate, and that a named person specified in the certificate is a person of that kind or description:
 
-  - **(c)** a certificate purporting to be signed by an analyst or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
+  - **(c)** a certificate purporting to be signed by an analyst, a recognised agency, or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
 
   - **(d)** a document purporting to be a copy of any material incorporated by reference into any regulation or notice or order under section 167:
 
@@ -48,7 +48,7 @@
 
 - **(2)** The production of a certificate or document purporting to be a certificate or document to which subsection (1) applies is prima facie evidence that it is such a certificate or document, without proof of the signature of the person purporting to have signed it or of its nature.
 
-- **(3)** No certificate of an analyst or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
+- **(3)** No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
 
 - **(4)** A certificate or document to which subsection (1) applies is not admissible in evidence unless—
 
@@ -63,5 +63,7 @@
 - Section 140(1)(a)(i): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)(a)(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 140(1)(a)(iia): inserted, on 1 June 2005, by section 23 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)(c): amended, on 31 August 2012, by section 13(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(1)(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(3): amended, on 31 August 2012, by section 13(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(3): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

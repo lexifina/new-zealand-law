@@ -10,7 +10,21 @@
 
   - **(d)** prescribing exemptions for any class of consignment, animal material or product, or person for the purposes of section 50, including prescribing conditions in respect of any such exemption and authorising the Director-General to exempt or impose conditions in relation to any consignment, animal material or product, or person of a prescribed class:
 
-  - **(e)** prescribing procedures and requirements relating to the recognition of agencies and persons:
+  - **(e)** prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under Part 8:
+
+  - **(ea)** prescribing competencies, qualifications, experience, or other requirements that must be met—
+
+    - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under Part 8:
+
+    - **(ii)** in order for a class of persons to be recognised as a recognised class under Part 8:
+
+    - **(iii)** by a recognised agency, recognised person, or recognised class:
+
+    - **(iv)** by an official assessor:
+
+  - **(eb)** prescribing performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person, a recognised class, or an official assessor when it is carrying out, its specified functions and activities:
+
+  - **(ec)** prescribing any particulars that must be contained in the public register:
 
   - **(f)** prescribing procedures and requirements relating to the registration of exporters:
 
@@ -18,11 +32,15 @@
 
   - **(h)** prescribing procedures and requirements relating to the use by persons of identification, differentiation, and security systems and devices approved or specified under section 158, including prohibitions, restrictions, and conditions on the use of such systems and devices:
 
-  - **(i)** imposing and prescribing fees, charges, levies, and other cost recovery mechanisms for the purposes of Part 9, and generally for the purposes of this Act:
+  - **(i)** prescribing fees, charges, or levies for the purposes of this Act in accordance with the requirements for regulations made under section 117 or 118, including—
+
+    - **(i)** fees or charges for applications, renewals, or related matters under this Act (for example, for applications for registration under Part 2 or 5 or for applications for recognition under Part 8):
+
+    - **(ii)** fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing registration under Part 2 or 5, for ongoing listing under Part 6, or for ongoing recognition under Part 8):
 
   - **(j)** prescribing records, returns, or information in relation to animal material or animal products or associated things which any person or class of persons may be required to keep or provide to the Director-General or any animal product officer or official assessor:
 
-  - **(k)** prescribing performance standards, criteria, and specifications for recognised persons, recognised agencies, and official assessors, including requirements as to competencies, experience, and qualifications:
+  - **(k)**
 
   - **(ka)** prescribing procedures and requirements for the listing of game estates:
 
@@ -46,6 +64,10 @@
 
 ## History
 
-- Section 166(1)(e): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 166(1)(k): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 166(1)(e): replaced, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(ea): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(eb): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(ec): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(i): replaced, on 31 August 2012, by section 16(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(k): repealed, on 31 August 2012, by section 16(3) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)(ka): inserted, on 26 September 2002, by section 47 of the Animal Products Amendment Act 2002 (2002 No 29).

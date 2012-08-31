@@ -1,20 +1,34 @@
 # Section 162: Right of review of certain decisions made under delegated authority
 
-- **(1)** This section applies to any of the following decisions made under this Act by a person acting under the delegated authority of the Director-General, or by a person or organisation acting pursuant to an arrangement or contract with the Director-General:
+- **(1)** This section applies to any of the following decisions made under this Act by a person acting under the delegated authority of the Director-General:
 
   - **(a)** a decision to refuse to register a risk management programme under section 23 or an amendment to a programme under section 25:
 
   - **(b)** a decision to suspend all or any operations under a risk management programme under section 27, or to deregister a programme under section 28, or to remove an animal product business or part-business from coverage of a programme under section 28A:
 
-  - **(c)** a decision to refuse to recognise a person or body under section 104:
+  - **(c)**
 
-  - **(d)** a decision to suspend or withdraw recognition of a person or agency under section 108A or section 109:
+  - **(d)**
 
   - **(e)** a decision to refuse to register a person as an exporter under section 56:
 
   - **(f)** a decision to deregister an exporter or to suspend export operations under section 58:
 
-  - **(g)** a decision to refuse to list an operation as a game estate under section 65I, or to delist a game estate under section 65J.
+  - **(g)** a decision to refuse to list an operation as a game estate under section 65I, or to delist a game estate under section 65J:
+
+  - **(h)** a decision to refuse an application to recognise an agency under section 101:
+
+  - **(i)** a decision to refuse an application to recognise a person under section 103:
+
+  - **(j)** a decision to refuse an application to recognise a class under section 105:
+
+  - **(k)** a decision to exclude any members, or categories of members, from the recognition of a class under section 105(5):
+
+  - **(l)** a decision to vary a condition of recognition under section 111, unless the variation is made on the application of the recognised agency, the recognised person, or a member of the recognised class in accordance with the terms of that application:
+
+  - **(m)** a decision to suspend, or to extend the suspension of, recognition of an agency, a person, or a class under section 112J or 112K:
+
+  - **(n)** a decision to withdraw recognition of an agency, a person, or a class under section 112N or 112O.
 
 - **(2)** A person who is dissatisfied with any such decision may seek a review of the decision by the Director-General or by a person designated by the Director-General who was not involved in making the original decision.
 
@@ -39,7 +53,15 @@
 
 ## History
 
+- Section 162(1): amended, on 31 August 2012, by section 14(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(b): substituted, on 26 September 2002, by section 45(1) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 162(1)(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 162(1)(d): substituted, on 1 June 2005, by section 25 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 162(1)(c): repealed, on 31 August 2012, by section 14(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(d): repealed, on 31 August 2012, by section 14(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(g): added, on 26 September 2002, by section 45(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 162(1)(h): inserted, on 31 August 2012, by section 14(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(i): inserted, on 31 August 2012, by section 14(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(j): inserted, on 31 August 2012, by section 14(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(k): inserted, on 31 August 2012, by section 14(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(l): inserted, on 31 August 2012, by section 14(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(m): inserted, on 31 August 2012, by section 14(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(n): inserted, on 31 August 2012, by section 14(3) of the Animal Products Amendment Act 2012 (2012 No 59).

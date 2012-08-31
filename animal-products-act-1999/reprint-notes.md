@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Animal Products Act 1999.
-The reprint incorporates all the amendments to the Act as at 21 February 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -79,6 +79,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Animal Products Amendment Act 2012
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): section 75
 

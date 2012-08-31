@@ -23,7 +23,7 @@
 
 ### Part 2: Risk management programmes
 
-> Heading: substituted, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+> Heading: replaced, on 31 August 2012, by section 6 of the Animal Products Amendment Act 2012 (2012 No 59).
 
 - [Section 11: Object of this Part](sections/0011-object-of-this-part.md)
 - [Section 12: What is a risk management programme?](sections/0012-what-is-a-risk-management-programme.md)
@@ -58,10 +58,10 @@
 - [Section 33: Implications of failure to elect in case of animal product which is food whose export requires an official assurance](sections/0033-implications-of-failure-to-elect-in-case-of-animal-product-which-is-fo.md)
 - [Section 34: Alternate or intermittent use of risk management programmes and food safety programmes](sections/0034-alternate-or-intermittent-use-of-risk-management-programmes-and-food-s.md)
 
-*Recognised agencies and risk management programme verifiers*
+*References to recognised risk management programme verifying agency*
 
-- [Section 35: Director-General to recognise agencies and persons to perform verification functions in respect of risk management programmes](sections/0035-director-general-to-recognise-agencies-and-persons-to-perform-verifica.md)
-- [Section 36: Director-General may require notification by recognised agency of termination of contracts](sections/0036-director-general-may-require-notification-by-recognised-agency-of-term.md)
+- [Section 35: References to recognised risk management programme verifying agency](sections/0035-references-to-recognised-risk-management-programme-verifying-agency.md)
+- [Section 36: Director-General may require notification by recognised agency of termination of contracts](sections/0036-director-general-may-require-notification-by-recognised-agency-of-term.md) *(repealed)*
 
 ### Part 3: Regulated control schemes
 
@@ -192,25 +192,90 @@
 
 - [Section 98: Protection of persons acting under authority of Act, etc](sections/0098-protection-of-persons-acting-under-authority-of-act-etc.md)
 
-### Part 8: Recognised agencies and persons
+### Part 8: Recognised agencies, persons, and classes of persons
 
-> Part 8 heading: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+> Part 8: replaced, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
 
-- [Section 99: Object of this Part](sections/0099-object-of-this-part.md)
-- [Section 100: Director-General may recognise agencies that may be responsible for verification and other specialist functions](sections/0100-director-general-may-recognise-agencies-that-may-be-responsible-for-ve.md)
-- [Section 101: Director-General may recognise persons to carry out verification or other specialist functions](sections/0101-director-general-may-recognise-persons-to-carry-out-verification-or-ot.md)
-- [Section 102: Applications for recognition](sections/0102-applications-for-recognition.md)
-- [Section 103: Grant of recognition](sections/0103-grant-of-recognition.md)
-- [Section 104: Refusal to grant recognition](sections/0104-refusal-to-grant-recognition.md)
-- [Section 105: Conditions of recognition](sections/0105-conditions-of-recognition.md)
-- [Section 106: Duties of recognised agencies](sections/0106-duties-of-recognised-agencies.md)
-- [Section 107: Duties of recognised persons](sections/0107-duties-of-recognised-persons.md)
-- [Section 108: Recognition fees](sections/0108-recognition-fees.md)
-- [Section 108A: Suspension of recognition](sections/0108a-suspension-of-recognition.md)
-- [Section 109: Withdrawal of recognition](sections/0109-withdrawal-of-recognition.md)
-- [Section 110: Surrender of recognition](sections/0110-surrender-of-recognition.md)
-- [Section 111: Substituted notice of recognition](sections/0111-substituted-notice-of-recognition.md)
-- [Section 112: Director-General to keep list of recognised agencies and persons](sections/0112-director-general-to-keep-list-of-recognised-agencies-and-persons.md)
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Heading: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+- [Section 99: Outline of this Part](sections/0099-outline-of-this-part.md)
+- [Section 100: Interpretation](sections/0100-interpretation.md)
+
+*Recognition of agencies, persons, and classes of persons*
+
+- [Section 101: Recognition of agencies](sections/0101-recognition-of-agencies.md)
+- [Section 102: Recognition of certain agencies without application](sections/0102-recognition-of-certain-agencies-without-application.md)
+- [Section 103: Recognition of persons](sections/0103-recognition-of-persons.md)
+- [Section 104: Recognition of certain persons without application](sections/0104-recognition-of-certain-persons-without-application.md)
+- [Section 105: Recognition of classes of persons](sections/0105-recognition-of-classes-of-persons.md)
+- [Section 106: Interrelationship between sections 101 to 105](sections/0106-interrelationship-between-sections-101-to-105.md)
+
+*Recognition process*
+
+- [Section 107: Application for recognition](sections/0107-application-for-recognition.md)
+- [Section 108: Director-General may require further information](sections/0108-director-general-may-require-further-information.md)
+- [Section 109: Proposal to refuse application to recognise agency, person, or class of persons](sections/0109-proposal-to-refuse-application-to-recognise-agency-person-or-class-of.md)
+- [Section 110: Proposal to exclude members, or categories of members, from recognition of class](sections/0110-proposal-to-exclude-members-or-categories-of-members-from-recognition.md)
+- [Section 111: Director-General may impose or vary conditions of recognition](sections/0111-director-general-may-impose-or-vary-conditions-of-recognition.md)
+- [Section 112: Grant of recognition](sections/0112-grant-of-recognition.md)
+- [Section 112A: Scope, effect, and transfer of recognition](sections/0112a-scope-effect-and-transfer-of-recognition.md)
+- [Section 112B: Duration of recognition](sections/0112b-duration-of-recognition.md)
+- [Section 112C: Renewal of recognition before expiry](sections/0112c-renewal-of-recognition-before-expiry.md)
+- [Section 112D: Application for renewal of recognition](sections/0112d-application-for-renewal-of-recognition.md)
+- [Section 112E: Substituted notice of recognition](sections/0112e-substituted-notice-of-recognition.md)
+- [Section 112F: Ongoing recognition fees, charges, or levies](sections/0112f-ongoing-recognition-fees-charges-or-levies.md)
+
+*Performance of specified functions and activities*
+
+- [Section 112G: Duties of recognised agencies](sections/0112g-duties-of-recognised-agencies.md)
+- [Section 112H: Duties of recognised persons](sections/0112h-duties-of-recognised-persons.md)
+- [Section 112I: Recognised agency or person may act in other capacities](sections/0112i-recognised-agency-or-person-may-act-in-other-capacities.md)
+
+*Suspension of recognition*
+
+- [Section 112J: Suspension of recognition of recognised agency, recognised person, or recognised class](sections/0112j-suspension-of-recognition-of-recognised-agency-recognised-person-or-re.md)
+- [Section 112K: Director-General may extend suspension of recognition](sections/0112k-director-general-may-extend-suspension-of-recognition.md)
+- [Section 112L: Method of suspension of recognition](sections/0112l-method-of-suspension-of-recognition.md)
+- [Section 112M: Suspension does not limit other actions](sections/0112m-suspension-does-not-limit-other-actions.md)
+
+*Withdrawal of recognition*
+
+- [Section 112N: Withdrawal of recognition of recognised agency or recognised person](sections/0112n-withdrawal-of-recognition-of-recognised-agency-or-recognised-person.md)
+- [Section 112O: Withdrawal of recognition of recognised class](sections/0112o-withdrawal-of-recognition-of-recognised-class.md)
+- [Section 112P: Method of withdrawal of recognition](sections/0112p-method-of-withdrawal-of-recognition.md)
+
+*Surrender of recognition*
+
+- [Section 112Q: Surrender of recognition](sections/0112q-surrender-of-recognition.md)
+- [Section 112R: Effective date of surrender of recognition](sections/0112r-effective-date-of-surrender-of-recognition.md)
+
+*Public register of recognised agencies, recognised persons, and recognised classes*
+
+- [Section 112S: Public register of recognised agencies, recognised persons, and recognised classes to be kept](sections/0112s-public-register-of-recognised-agencies-recognised-persons-and-recognis.md)
+- [Section 112T: Contents of public register](sections/0112t-contents-of-public-register.md)
+- [Section 112U: Inspection of public register](sections/0112u-inspection-of-public-register.md)
+- [Section 112V: Removal from public register](sections/0112v-removal-from-public-register.md)
+
+*Miscellaneous matters*
+
+- [Section 112W: Notification to category or class of persons](sections/0112w-notification-to-category-or-class-of-persons.md)
+- [Section 112X: Means of consultation](sections/0112x-means-of-consultation.md)
+- [Section 112Y: Director-General may require notification of termination of contracts](sections/0112y-director-general-may-require-notification-of-termination-of-contracts.md)
+- [Section 112Z: Director-General must consider exemption, waiver, or refund of fees](sections/0112z-director-general-must-consider-exemption-waiver-or-refund-of-fees.md)
 
 ### Part 9: Cost recovery
 
