@@ -1,4 +1,4 @@
-# Section 37F: Power of statistician to release information to New Zealand Meat Producers Board
+# Section 37F: Power of Statistician to release information to New Zealand Meat Producers Board
 
 - **(1)** For the purposes of this section,—
 
@@ -8,7 +8,7 @@
 
   **wool grower**, at any time, means a grower (within the meaning of section 2 of the Wool Board Act 1997) who or that then owns (in New Zealand) 250 or more sheep.
 
-- **(2)** Notwithstanding section 37, but subject to subsection (3), the statistician is authorised—
+- **(2)** Notwithstanding section 37, but subject to subsection (3), the Statistician is authorised—
 
   - **(a)** to supply, from time to time, to the Meat Board an index or list of the names and addresses of farmers.
 
@@ -18,7 +18,7 @@
 
   - **(a)** the schedule completed by that farmer or wool grower—
 
-    - **(i)** states that the statistician is authorised in accordance with this section to disclose the name and address of any person as a farmer or wool grower unless that person objects in the manner prescribed by the schedule or in writing to such disclosure; and
+    - **(i)** states that the Statistician is authorised in accordance with this section to disclose the name and address of any person as a farmer or wool grower unless that person objects in the manner prescribed by the schedule or in writing to such disclosure; and
 
     - **(ii)** states the purposes for which any information disclosed under this section may be used; and
 

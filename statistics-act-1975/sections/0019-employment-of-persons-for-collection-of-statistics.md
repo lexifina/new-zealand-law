@@ -1,12 +1,12 @@
 # Section 19: Employment of persons for collection of statistics
 
-- **(1)** The statistician may employ from time to time—
+- **(1)** The Statistician may employ from time to time—
 
   - **(a)** such interviewers, agents, and other persons as may be necessary for the collection of such statistics and information as are authorised by this Act; and
 
   - **(b)** such census regional managers, census area managers, census district supervisors, census collectors, and other persons as may be necessary for the purposes of Part 3.
 
-- **(2)** The duties of the persons appointed under subsection (1) shall be such as the statistician determines.
+- **(2)** The duties of the persons appointed under subsection (1) shall be such as the Statistician determines.
 
 - **(3)** No person shall be deemed by reason only of his employment under this section to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
 

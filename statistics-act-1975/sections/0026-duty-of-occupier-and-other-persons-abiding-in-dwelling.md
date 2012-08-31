@@ -22,7 +22,7 @@
 
   - **(a)** ask the occupier or person in charge of the dwelling to supply a paper schedule; or
 
-  - **(b)** obtain a paper schedule in accordance with the details published by the statistician of how to obtain a schedule.
+  - **(b)** obtain a paper schedule in accordance with the details published by the Statistician of how to obtain a schedule.
 
 - **(2C)** An occupier or a person in charge of a dwelling who is asked under subsection (2B)(a) to supply a paper schedule to a person must make reasonable endeavours to do so.
 
@@ -36,7 +36,7 @@
 
   - **(a)** in the case of a paper schedule,—
 
-    - **(i)** return the schedule in accordance with any instructions received from the statistician when the schedule was obtained; or
+    - **(i)** return the schedule in accordance with any instructions received from the Statistician when the schedule was obtained; or
 
     - **(ii)** hand the schedule to the occupier or person in charge of the dwelling:
 

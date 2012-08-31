@@ -1,6 +1,6 @@
 # Section 37D: Disclosure of historical documents
 
-Despite section 37, the statistician may authorise the disclosure, after 100 years, of individual schedules (whether provided under Part 3 or otherwise) that the statistician has classified as historical documents, after having regard to the advice of the Chief Archivist.
+Despite section 37, the Statistician may authorise the disclosure, after 100 years, of individual schedules (whether provided under Part 3 or otherwise) that the Statistician has classified as historical documents, after having regard to the advice of the Chief Archivist.
 
 ## History
 

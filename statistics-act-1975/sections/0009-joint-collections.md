@@ -1,12 +1,12 @@
 # Section 9: Joint collections
 
-- **(1)** The statistician, after consultation with an appropriate officer of the other government department, local authority, or statutory body (whether corporate or unincorporated) concerned, may recommend to the Minister that an agreement be made by the statistician with any other government department, local authority, or statutory body (whether corporate or unincorporated) for information that they have authority to collect to be collected jointly by the department and the other government department, local authority, or statutory body (whether corporate or unincorporated), and that this information be exchanged as between the agreeing parties to the agreement:
+- **(1)** The Statistician, after consultation with an appropriate officer of the other government department, local authority, or statutory body (whether corporate or unincorporated) concerned, may recommend to the Minister that an agreement be made by the Statistician with any other government department, local authority, or statutory body (whether corporate or unincorporated) for information that they have authority to collect to be collected jointly by the department and the other government department, local authority, or statutory body (whether corporate or unincorporated), and that this information be exchanged as between the agreeing parties to the agreement:
 
   provided that:
 
   - **(a)** the respondent shall, by notice in writing, be informed that the information is being collected jointly by the department with or on behalf of a government department, local authority, or statutory body (whether corporate or unincorporated), which notice shall state the purposes to which the information will be put; and
 
-  - **(b)** the authorisation shall be of no effect in relation to any respondent who gives notice in writing to the statistician that he objects to the sharing of information by the parties to the joint collection.
+  - **(b)** the authorisation shall be of no effect in relation to any respondent who gives notice in writing to the Statistician that he objects to the sharing of information by the parties to the joint collection.
 
 - **(2)** Any employee of any government department, local authority, or statutory body shall, if engaged in the joint collection of information or the processing of information collected in a joint collection, make a declaration of secrecy similar to the declaration of secrecy prescribed by section 21.
 

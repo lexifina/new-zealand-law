@@ -4,7 +4,7 @@
 
 - **(2)** The day on which the census of population shall be taken and the time with reference to which the particulars shall relate shall be appointed by the Governor-General by Proclamation.
 
-- **(3)** At a suitable time after the Proclamation made under subsection (2), the statistician must publish, in whichever newspapers and by whichever other means the statistician considers sufficient for notifying the public of New Zealand, the following information about the census:
+- **(3)** At a suitable time after the Proclamation made under subsection (2), the Statistician must publish, in whichever newspapers and by whichever other means the Statistician considers sufficient for notifying the public of New Zealand, the following information about the census:
 
   - **(a)** the date of the census:
 
@@ -12,7 +12,7 @@
 
   - **(c)** details of how to obtain a schedule if one has not been received.
 
-- **(4)** Despite subsection (2), in the case of the 2013 census of population and dwellings, the statistician must, by notice given in the *Gazette* as soon as practicable after the commencement of this subsection, appoint the day on which the census must be taken and the time with reference to which the particulars must relate.
+- **(4)** Despite subsection (2), in the case of the 2013 census of population and dwellings, the Statistician must, by notice given in the *Gazette* as soon as practicable after the commencement of this subsection, appoint the day on which the census must be taken and the time with reference to which the particulars must relate.
 
 - **(5)** The notice given under subsection (4) must be treated for all purposes as a Proclamation made under subsection (2), and subsection (3) applies with the necessary modifications.
 

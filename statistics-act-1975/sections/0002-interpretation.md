@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires,—
 
 **statistical survey** means a survey of undertakings, or of the public of New Zealand, whereby information is collected from all persons in a field of inquiry or from a sample thereof, by a government department pursuant to the authority of this Act or any other Act, or without specific provision in any Act, wholly or primarily for the purpose of processing and summarising by appropriate statistical procedures and publishing the results of the survey in some statistical form
 
-**statistician** means the Government Statistician; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Government Statistician
+**Statistician** means the Government Statistician; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Government Statistician
 
 **undertaking** includes a government department, local authority, and any other form of organisation or body of persons or any part thereof.
 

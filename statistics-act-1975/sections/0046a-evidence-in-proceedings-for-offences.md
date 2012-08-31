@@ -1,6 +1,6 @@
 # Section 46A: Evidence in proceedings for offences
 
-In any proceedings for an offence against any of the provisions of this Act, a certificate in writing signed by the statistician certifying—
+In any proceedings for an offence against any of the provisions of this Act, a certificate in writing signed by the Statistician certifying—
 
 - **(a)** that, pursuant to section 6, the Minister has approved the commencement or commissioning of any statistical survey, or the making of a substantial alteration to an already existing survey, or has waived or relaxed the duty under section 6(1) in respect of a government department, as the case may be; or
 
