@@ -1,6 +1,30 @@
-# Section 77A: Right of review of registration decisions made under delegated authority
+# Section 77A: Right of review of decisions made under delegated authority
 
-- **(1)** This section applies to any decision made under any of sections 8C, 21, 27, and 30A by a person acting under the delegated authority of the Director-General.
+- **(1)** This section applies to any of the following decisions made by a person acting under the delegated authority of the Director-General:
+
+  - **(a)** any decision made under section 8C:
+
+  - **(b)** any decision made under section 21:
+
+  - **(c)** any decision made under section 27:
+
+  - **(d)** any decision made under section 30A:
+
+  - **(e)** a decision to cancel any registration under section 32A:
+
+  - **(f)** a decision to refuse an application to recognise an agency under section 44C:
+
+  - **(g)** a decision to refuse an application to recognise a person under section 44E:
+
+  - **(h)** a decision to refuse an application to recognise a class under section 44G:
+
+  - **(i)** a decision to exclude any members, or categories of members, from the recognition of a class under section 44G(5):
+
+  - **(j)** a decision to vary a condition of recognition under section 44M, unless the variation is made on the application of the recognised agency, the recognised person, or a member of the recognised class in accordance with the terms of that application:
+
+  - **(k)** a decision to suspend, or to extend the suspension of, recognition of an agency, a person, or a class under section 44Y or 44Z:
+
+  - **(l)** a decision to withdraw recognition of an agency, a person, or a class under section 44ZC or 44ZD.
 
 - **(2)** A person dissatisfied with any such decision may seek a review of the decision by the Director-General or by a person designated by the Director-General who was not involved in making the original decision.
 
@@ -26,3 +50,5 @@
 ## History
 
 - Section 77A: inserted, on 18 October 2007, by section 47 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 77A heading: amended, on 31 August 2012, by section 18(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 77A(1): replaced, on 31 August 2012, by section 18(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

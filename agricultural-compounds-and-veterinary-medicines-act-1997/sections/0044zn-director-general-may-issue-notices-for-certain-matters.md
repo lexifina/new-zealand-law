@@ -1,0 +1,23 @@
+# Section 44ZN: Director-General may issue notices for certain matters
+
+- **(1)** The Director-General may issue notices specifying—
+
+  - **(a)** requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under this Part:
+
+  - **(b)** competencies, qualifications, experience, or other requirements that must be met—
+
+    - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under this Part:
+
+    - **(ii)** in order for a class of persons to be recognised as a recognised class under this Part:
+
+    - **(iii)** by a recognised agency, recognised person, or recognised class:
+
+  - **(c)** performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person or recognised class when it is carrying out, its specified functions and activities.
+
+- **(2)** Notices must be issued in accordance with the process set out in section 76A(2) to (7) (applied with all necessary modifications).
+
+- **(3)** Notices that are issued under this section are not regulations for the purposes of the Acts and Regulations Publication Act 1989 or the Regulations (Disallowance) Act 1989.
+
+## History
+
+- Section 44ZN: inserted, on 31 August 2012, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

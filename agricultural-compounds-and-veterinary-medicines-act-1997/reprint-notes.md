@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Agricultural Compounds and Veterinary Medicines Act 1997.
-The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Agricultural Compounds and Veterinary Medicines Amendment Act 2012
+
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2010
 
@@ -99,5 +101,3 @@ Agricultural Compounds and Veterinary Medicines Amendment Act 2000
 Animal Welfare Act 1999 (1999 No 142): section 194
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): section 8(1)
-
-Agricultural Compounds and Veterinary Medicines Amendment Act 1999

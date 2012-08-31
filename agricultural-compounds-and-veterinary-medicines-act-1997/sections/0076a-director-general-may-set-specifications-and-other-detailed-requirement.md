@@ -6,7 +6,7 @@
 
   - **(b)** are necessary or desirable to amplify the manner in which the requirements of any such regulation may or must be achieved.
 
-- **(2)** Before issuing a notice under this section, the Director-General must do everything reasonably practicable to consult with the organisations for the time being recognised by the Director-General as representing the interests of persons who will or may be affected by the specifications or other detailed requirements contained in the notice.
+- **(2)** Before issuing a notice under this section, the Director-General must do everything reasonably practicable to consult with the organisations for the time being considered by the Director-General to represent the interests of persons who will or may be affected by the specifications or other detailed requirements contained in the notice.
 
 - **(3)** Subsection (2) does not apply where the Director-General considers it desirable in the public interest that the notice be issued urgently.
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 76A: inserted, on 18 October 2007, by section 45 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 76A(2): amended, on 31 August 2012, by section 17 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

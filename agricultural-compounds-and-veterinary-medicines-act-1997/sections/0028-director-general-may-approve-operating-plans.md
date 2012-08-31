@@ -8,7 +8,7 @@
 
     - **(ii)** exemption under section 8A from the requirement to be registered under section 21 or 27; or
 
-    - **(iii)** recognition of a person under section 62 in relation to the performance of certain functions:
+    - **(iii)** recognition of an agency, a person, or a class of persons under Part 3A in relation to the carrying out of certain specified functions and activities:
 
   - **(b)** an operating plan is submitted to the Director-General for approval.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 28: substituted, on 18 October 2007, by section 21(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 28(1)(a)(iii): replaced, on 31 August 2012, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

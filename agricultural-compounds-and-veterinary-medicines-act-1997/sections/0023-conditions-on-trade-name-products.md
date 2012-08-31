@@ -22,7 +22,7 @@
 
   - **(j)** a condition requiring systems to be approved to ensure that the trade name product meets specified standards of quality, purity, and potency, and procedures for auditing those systems:
 
-  - **(ja)** a condition requiring that persons who import, manufacture, sell, or use a trade name product must do so under the authority of, and in compliance with any requirements of, a recognised person or any class or description of recognised persons:
+  - **(ja)** a condition requiring that persons who import, manufacture, sell, or use a trade name product must do so under the authority of, and in compliance with any requirements of, a recognised agency or a recognised person:
 
   - **(jb)** a condition requiring that persons who authorise the use of a trade name product must do so in compliance with any requirements specified by the Director-General:
 
@@ -44,6 +44,7 @@
 
 - Section 23(1)(f): substituted, on 18 October 2007, by section 16(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 23(1)(ja): inserted, on 18 October 2007, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(1)(ja): amended, on 31 August 2012, by section 6 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 23(1)(jb): inserted, on 18 October 2007, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 23(1)(k): amended, on 18 October 2007, by section 16(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 23(1)(l): amended, on 18 October 2007, by section 16(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

@@ -48,9 +48,9 @@
 
   - **(b)**
 
-  - **(c)** personates or falsely represents himself or herself to be an ACVM officer or recognised person; or
+  - **(c)** personates or falsely represents himself or herself to be an ACVM officer, a recognised agency, or a recognised person; or
 
-  - **(d)** without reasonable excuse obstructs or hinders an ACVM officer or recognised person in the execution of any powers conferred on that person by or under this Act; or
+  - **(d)** without reasonable excuse obstructs or hinders an ACVM officer, a recognised agency, or a recognised person in the exercise or performance of any functions, powers, or duties conferred or imposed by or under this Act; or
 
   - **(e)** interferes with any samples taken or tests carried out for the purposes of this Act.
 
@@ -80,7 +80,10 @@
 - Section 55(1A): inserted, on 18 October 2007, by section 30(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(2)(a): repealed, on 18 October 2007, by section 30(5)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(2)(b): repealed, on 18 October 2007, by section 30(5)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(2)(c): amended, on 31 August 2012, by section 12(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)(c): amended, on 18 October 2007, by section 30(5)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(2)(d): amended, on 31 August 2012, by section 12(2)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 55(2)(d): amended, on 31 August 2012, by section 12(2)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)(d): amended, on 18 October 2007, by section 30(5)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(3): amended, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 55(5): amended, on 18 October 2007, by section 30(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

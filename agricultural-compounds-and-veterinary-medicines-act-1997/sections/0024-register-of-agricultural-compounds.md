@@ -26,7 +26,7 @@
 
   - **(i)** the expiry date, if any, of a registration; and
 
-  - **(j)** the name and contact details of the persons who are or will be manufacturing the trade name product; and
+  - **(j)**
 
   - **(k)** such other matters as the Director-General thinks fit.
 
@@ -36,7 +36,7 @@
 
 - **(5)** Every person has the right to inspect the register during the ordinary office hours of the office where the register is held.
 
-- **(6)** The registrant must notify the Director-General of any change to the matters in subsections (2)(b) and (j) within 20 working days of the change taking place.
+- **(6)** The registrant must notify the Director-General of any change to the matters in subsection (2)(b) within 20 working days of the change taking place.
 
 ## History
 
@@ -46,7 +46,7 @@
 - Section 24(2)(e): repealed, on 18 October 2007, by section 17(3)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(2)(f): amended, on 18 October 2007, by section 17(3)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(2)(fa): inserted, on 18 October 2007, by section 17(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 24(2)(j): substituted, on 18 October 2007, by section 17(5) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 24(2)(j): repealed, on 31 August 2012, by section 7(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 24(3): repealed, on 18 October 2007, by section 17(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(4): amended, on 18 October 2007, by section 17(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 24(6): amended, on 7 May 1999, by section 2 of the Agricultural Compounds and Veterinary Medicines Amendment Act 1999 (1999 No 26).
+- Section 24(6): amended, on 31 August 2012, by section 7(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

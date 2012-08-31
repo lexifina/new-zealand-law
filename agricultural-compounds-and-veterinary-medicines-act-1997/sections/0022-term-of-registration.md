@@ -4,7 +4,7 @@
 
   - **(a)** the registration expires in accordance with section 21(2) or section 27(3); or
 
-  - **(b)** the registration is cancelled in accordance with section 27(6); or
+  - **(b)** the registration is cancelled in accordance with section 27(6) or 32A; or
 
   - **(c)** the trade name product is reassessed in accordance with section 29 or section 30, and declined; or
 
@@ -36,5 +36,6 @@
 
 ## History
 
+- Section 22(1)(b): amended, on 31 August 2012, by section 5 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 22(2)(b): amended, on 18 October 2007, by section 15(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 22(3): substituted, on 18 October 2007, by section 15(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

@@ -22,7 +22,7 @@
 
     - **(iii)** authorising the use of, selling, or supplying agricultural compounds:
 
-    - **(iv)** the activities or behaviour of persons recognised to carry out certain functions in relation to agricultural compounds:
+    - **(iv)** the activities or behaviour of recognised agencies to manage or carry out, or recognised persons to carry out, specified functions and activities in relation to agricultural compounds:
 
     - **(v)** identification and labelling:
 
@@ -39,6 +39,26 @@
   - **(g)** prescribing standards of quality, purity, and potency for any agricultural compound, systems to ensure the quality, purity, and potency of agricultural compounds, and requirements for testing agricultural compounds to ensure that they comply with prescribed standards and requirements:
 
   - **(h)** prescribing countries for the purposes of section 23 and subsection (3):
+
+  - **(ha)** prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under Part 3A:
+
+  - **(hb)** prescribing competencies, qualifications, experience, or other requirements that must be met—
+
+    - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under Part 3A:
+
+    - **(ii)** in order for a class of persons to be recognised as a recognised class under Part 3A:
+
+    - **(iii)** by a recognised agency, recognised person, or recognised class:
+
+  - **(hc)** prescribing performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person or recognised class when it is carrying out, its specified functions and activities:
+
+  - **(hd)** prescribing any particulars that must be contained in the public register:
+
+  - **(he)** prescribing fees, charges, or levies for the purposes of this Act in accordance with the requirements for regulations made under section 81D or 81E, including—
+
+    - **(i)** fees or charges for applications, renewals, or related matters under this Act (for example, for applications for registration or certificates of compliance under Part 2 or for applications for recognition under Part 3A):
+
+    - **(ii)** fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing recognition under Part 3A):
 
   - **(i)** prescribing persons, organisations, or classes of persons or organisations for the purposes of section 74(1)(c):
 
@@ -70,5 +90,11 @@
 - Section 75(1)(cb): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(1)(cc): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(1)(cd): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(1)(cd)(iv): replaced, on 31 August 2012, by section 16(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)(ha): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)(hb): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)(hc): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)(hd): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)(he): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 75(1A): inserted, on 18 October 2007, by section 44(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(3A): inserted, on 18 October 2007, by section 44(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

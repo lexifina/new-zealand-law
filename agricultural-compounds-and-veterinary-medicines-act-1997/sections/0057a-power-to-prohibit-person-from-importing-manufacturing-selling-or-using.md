@@ -8,7 +8,7 @@
 
     - **(ii)** the court is of the opinion that by reason of the serious nature of the offence the person’s activities relating to agricultural compounds should be restricted; or
 
-  - **(b)** a person is convicted of breaching a restriction order issued under this section.
+  - **(b)** a person is convicted of breaching a prohibition order issued under this section.
 
 - **(2)** The court may, in addition to or substitution for any other penalty imposed on a person convicted of an offence to which this section applies, issue an order prohibiting the person from importing, manufacturing, selling, or using any trade name product or agricultural compound.
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 57A: inserted, on 18 October 2007, by section 33 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 57A(1)(b): amended, on 31 August 2012, by section 13 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

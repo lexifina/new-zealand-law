@@ -76,9 +76,15 @@
 
   **new organism** has the same meaning as in the Hazardous Substances and New Organisms Act 1996
 
+  **notice of recognition** means, as applicable,—
+
+  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 44N(1)(b); or
+
+  - **(b)** a notification given to a recognised class in accordance with section 44N(1)(c)(i)
+
   **operating plan** means a plan approved under section 28(2), and includes a code of practice deemed by section 21(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 to be an operating plan approved under section 28(2)
 
-  **person** includes the Crown, a corporation, and a body of persons (whether corporate or unincorporated)
+  **permissible functions and activities** means functions and activities that may be carried out by a recognised agency, recognised person, or recognised class for the purposes of this Act
 
   **pest**—
 
@@ -106,7 +112,25 @@
 
   - **(b)** a community or section of such people
 
-  **recognised person** means a person for the time being appointed as a recognised person under section 62
+  **public register** means the public register of recognised agencies, recognised persons, and recognised classes maintained by the Director-General in accordance with section 44ZH
+
+  **recognised agency** means—
+
+  - **(a)** a person who is recognised by the Director-General under section 44C or 44D; and
+
+  - **(b)** a group of persons who are recognised by the Director-General under section 44D
+
+  **recognised class** means a class of natural persons that is recognised by the Director-General under section 44G
+
+  **recognised person** means a natural person who—
+
+  - **(a)** is recognised by the Director-General under section 44E or 44F; or
+
+  - **(b)** is a member of a recognised class, but only—
+
+    - **(i)** to the extent that the person carries out the specified functions and activities for which the class is recognised; and
+
+    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 44N(1)(a)
 
   **registered** means registered under section 21 or section 27
 
@@ -121,6 +145,14 @@
   - **(a)** delivering or disposing of by way of gift, loan, or otherwise; and
 
   - **(b)** giving or distributing, in the course of business, as a sample or otherwise, without charge
+
+  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 44N(2)(a) as functions and activities that—
+
+  - **(a)** a recognised agency is responsible for managing or carrying out; or
+
+  - **(b)** a recognised person may carry out; or
+
+  - **(c)** persons who are members of a recognised class may carry out
 
   **trade name product** means an agricultural compound identified and packaged under a trade name for a specified use or uses
 
@@ -159,7 +191,14 @@
 - Section 2(1) *Director-General*: amended, on 18 October 2007, by section 4(4)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *inspector*: repealed, on 18 October 2007, by section 4(4)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *Ministry*: inserted, on 18 October 2007, by section 4(5) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) *operating plan*: inserted, on 18 October 2007, by section 4(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *permissible functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 2(1) *person*: repealed, on 31 August 2012, by section 4(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) *public health*: inserted, on 18 October 2007, by section 4(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *recognised person*: inserted, on 18 October 2007, by section 4(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *public register*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 2(1) *recognised agency*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 2(1) *recognised class*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 2(1) *recognised person*: replaced, on 31 August 2012, by section 4(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 2(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
