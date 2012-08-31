@@ -79,11 +79,13 @@
 
 #### Subpart 5: Transitional provisions for current camping-related local authority bylaws
 
-- [Section 46: Purpose of this subpart](sections/0046-purpose-of-this-subpart.md)
-- [Section 47: Infringement offences for camping-related local authority bylaw provisions specified in Schedule 3](sections/0047-infringement-offences-for-camping-related-local-authority-bylaw-provis.md)
-- [Section 48: Infringement offences for camping-related local authority bylaw provisions specified in Schedule 4](sections/0048-infringement-offences-for-camping-related-local-authority-bylaw-provis.md)
-- [Section 49: Empowering legislation otherwise applies to bylaw provisions](sections/0049-empowering-legislation-otherwise-applies-to-bylaw-provisions.md)
-- [Section 50: Descriptions of offences in Schedules 3 and 4](sections/0050-descriptions-of-offences-in-schedules-3-and-4.md)
+> Subpart 5: repealed, on 31 August 2012, pursuant to section 9.
+
+- [Section 46: Purpose of this subpart](sections/0046-purpose-of-this-subpart.md) *(repealed)*
+- [Section 47: Infringement offences for camping-related local authority bylaw provisions specified in Schedule 3](sections/0047-infringement-offences-for-camping-related-local-authority-bylaw-provis.md) *(repealed)*
+- [Section 48: Infringement offences for camping-related local authority bylaw provisions specified in Schedule 4](sections/0048-infringement-offences-for-camping-related-local-authority-bylaw-provis.md) *(repealed)*
+- [Section 49: Empowering legislation otherwise applies to bylaw provisions](sections/0049-empowering-legislation-otherwise-applies-to-bylaw-provisions.md) *(repealed)*
+- [Section 50: Descriptions of offences in Schedules 3 and 4](sections/0050-descriptions-of-offences-in-schedules-3-and-4.md) *(repealed)*
 
 ### Schedules
 
