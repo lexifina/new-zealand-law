@@ -70,19 +70,51 @@
 
   **New Zealand food standard** means a food standard issued under Part 2A of the Food Act 1981
 
+  **notice of recognition** means, as applicable,—
+
+  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 82(1)(b); or
+
+  - **(b)** a notification given to a recognised class in accordance with section 82(1)(c)(i)
+
   **official assurance** has the meaning given by section 42
 
   **operator**, in relation to a wine business, means the owner or other person in control of the business
 
+  **permissible functions and activities** means verification functions and activities and other specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
+
+  - **(a)** verification functions and activities in relation to wine standards management plans:
+
+  - **(b)** other verification functions and activities in relation to export requirements:
+
+  - **(c)** the provision of independent evaluations of the validity of wine standards management plans for the purposes of section 18(1)(b):
+
+  - **(d)** functions and activities in relation to export eligibility requirements
+
   **place** includes any building, conveyance, moveable facility, or structure; and includes any land where wine or commodities are produced
 
-  **recognised agency**, in relation to any function or activity, means a person or body recognised under section 69 for the purpose of performing that function or activity
+  **public register** means the public register of recognised agencies, recognised persons, and recognised classes maintained by the Director-General in accordance with section 82S
 
-  **recognised management plan verifier** means a person currently recognised under section 70 as a wine standards management plan verifier
+  **recognised agency** means—
 
-  **recognised person**, in relation to any verification or other specialised function or activity, means a person recognised under section 70 for the purpose of performing that function or activity
+  - **(a)** a person who is recognised by the Director-General under section 71 or 72; and
 
-  **recognised verifying agency** means a person or body currently recognised under section 69 as a wine standards management plan verifying agency
+  - **(b)** a group of persons who are recognised by the Director-General under section 72
+
+  **recognised class** means a class of natural persons that is recognised by the Director-General under section 75
+
+  **recognised management plan verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities in relation to wine standards management plans
+
+  **recognised person** means a natural person who—
+
+  - **(a)** is recognised by the Director-General under section 73 or 74; or
+
+  - **(b)** is a member of a recognised class, but only—
+
+    - **(i)** to the extent that the person carries out the specified functions and activities for which the class is recognised; and
+
+    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 82(1)(a)
+
+  **recognised verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities in relation to wine standards management plans
 
   **registered exporter** means an exporter currently registered under section 49
 
@@ -95,6 +127,14 @@
   - **(b)** risks from hazards to human health
 
   **sell** has the same meaning as trade
+
+  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 82(2)(a) as functions and activities that—
+
+  - **(a)** a recognised agency is responsible for managing and carrying out; or
+
+  - **(b)** a recognised person may carry out; or
+
+  - **(c)** persons who are members of a recognised class may carry out
 
   **trade** means sell for consumption or use; and includes—
 
@@ -151,3 +191,15 @@
 - **(3)** The Governor-General may, by Order in Council, amend or substitute the definitions of fruit wine or vegetable wine, grape wine, label, mead, and wine product to ensure consistency with New Zealand food standards.
 
 - **(4)** Nothing in the definitions of fruit wine or vegetable wine, grape wine, mead, or wine product prevents the addition of any foods, food additives, or processing aids to such products if that addition to the particular product is permitted under the Food Act 1981.
+
+## History
+
+- Section 4(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *permissible functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *public register*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *recognised agency*: replaced, on 31 August 2012, by section 4(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *recognised class*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *recognised management plan verifier*: replaced, on 31 August 2012, by section 4(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *recognised person*: replaced, on 31 August 2012, by section 4(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *recognised verifying agency*: replaced, on 31 August 2012, by section 4(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).

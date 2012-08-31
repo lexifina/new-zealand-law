@@ -49,7 +49,7 @@
 
 *Miscellaneous matters*
 
-- [Section 28: Director-General to recognise agencies and persons to perform verification functions in respect of wine standards management plans](sections/0028-director-general-to-recognise-agencies-and-persons-to-perform-verifica.md)
+- [Section 28: References to recognised verifying agency](sections/0028-references-to-recognised-verifying-agency.md)
 - [Section 29: Wine standards management plan in conflict with regulations or notices](sections/0029-wine-standards-management-plan-in-conflict-with-regulations-or-notices.md)
 
 #### Subpart 2: Wine standards and specifications
@@ -94,6 +94,24 @@
 
 #### Subpart 1: Officers, powers, and persons with specialist functions
 
+> Heading: replaced, on 31 August 2012, by section 8 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Heading: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+
 
 *Appointment of officers*
 
@@ -118,22 +136,72 @@
 - [Section 67: Requirements when executing warrant](sections/0067-requirements-when-executing-warrant.md)
 - [Section 68: Disposal of property seized under search warrant](sections/0068-disposal-of-property-seized-under-search-warrant.md)
 
-*Recognised agencies and persons*
+*Recognised agencies, persons, and classes of persons*
 
-- [Section 69: Director-General may recognise agencies that may be responsible for verification and other specialist functions](sections/0069-director-general-may-recognise-agencies-that-may-be-responsible-for-ve.md)
-- [Section 70: Director-General may recognise persons to carry out verification or other specialist functions](sections/0070-director-general-may-recognise-persons-to-carry-out-verification-or-ot.md)
-- [Section 71: Duties of recognised agencies](sections/0071-duties-of-recognised-agencies.md)
-- [Section 72: Duties of recognised persons](sections/0072-duties-of-recognised-persons.md)
-- [Section 73: Register of recognised bodies and persons](sections/0073-register-of-recognised-bodies-and-persons.md)
-- [Section 74: Applications for recognition](sections/0074-applications-for-recognition.md)
-- [Section 75: Grant of recognition](sections/0075-grant-of-recognition.md)
-- [Section 76: Conditions of recognition](sections/0076-conditions-of-recognition.md)
-- [Section 77: Recognition fee payable](sections/0077-recognition-fee-payable.md)
-- [Section 78: Refusal to grant recognition](sections/0078-refusal-to-grant-recognition.md)
-- [Section 79: Withdrawal of recognition](sections/0079-withdrawal-of-recognition.md)
-- [Section 80: Surrender of recognition](sections/0080-surrender-of-recognition.md)
-- [Section 81: Substituted notice of recognition](sections/0081-substituted-notice-of-recognition.md)
-- [Section 82: Decisions may be reviewed in certain cases](sections/0082-decisions-may-be-reviewed-in-certain-cases.md)
+- [Section 69: Outline of sections 70 to 82Z](sections/0069-outline-of-sections-70-to-82z.md)
+- [Section 70: Interpretation](sections/0070-interpretation.md)
+
+*Recognition of agencies, persons, and classes of persons*
+
+- [Section 71: Recognition of agencies](sections/0071-recognition-of-agencies.md)
+- [Section 72: Recognition of certain agencies without application](sections/0072-recognition-of-certain-agencies-without-application.md)
+- [Section 73: Recognition of persons](sections/0073-recognition-of-persons.md)
+- [Section 74: Recognition of certain persons without application](sections/0074-recognition-of-certain-persons-without-application.md)
+- [Section 75: Recognition of classes of persons](sections/0075-recognition-of-classes-of-persons.md)
+- [Section 76: Interrelationship between sections 71 to 75](sections/0076-interrelationship-between-sections-71-to-75.md)
+
+*Recognition process*
+
+- [Section 77: Application for recognition](sections/0077-application-for-recognition.md)
+- [Section 78: Director-General may require further information](sections/0078-director-general-may-require-further-information.md)
+- [Section 79: Proposal to refuse application to recognise agency, person, or class of persons](sections/0079-proposal-to-refuse-application-to-recognise-agency-person-or-class-of.md)
+- [Section 80: Proposal to exclude members, or categories of members, from recognition of class](sections/0080-proposal-to-exclude-members-or-categories-of-members-from-recognition.md)
+- [Section 81: Director-General may impose or vary conditions of recognition](sections/0081-director-general-may-impose-or-vary-conditions-of-recognition.md)
+- [Section 82: Grant of recognition](sections/0082-grant-of-recognition.md)
+- [Section 82A: Scope, effect, and transfer of recognition](sections/0082a-scope-effect-and-transfer-of-recognition.md)
+- [Section 82B: Duration of recognition](sections/0082b-duration-of-recognition.md)
+- [Section 82C: Renewal of recognition before expiry](sections/0082c-renewal-of-recognition-before-expiry.md)
+- [Section 82D: Application for renewal of recognition](sections/0082d-application-for-renewal-of-recognition.md)
+- [Section 82E: Substituted notice of recognition](sections/0082e-substituted-notice-of-recognition.md)
+- [Section 82F: Ongoing recognition fees, charges, or levies](sections/0082f-ongoing-recognition-fees-charges-or-levies.md)
+
+*Performance of specified functions and activities*
+
+- [Section 82G: Duties of recognised agencies](sections/0082g-duties-of-recognised-agencies.md)
+- [Section 82H: Duties of recognised persons](sections/0082h-duties-of-recognised-persons.md)
+- [Section 82I: Recognised agency or person may act in other capacities](sections/0082i-recognised-agency-or-person-may-act-in-other-capacities.md)
+
+*Suspension of recognition*
+
+- [Section 82J: Suspension of recognition of recognised agency, recognised person, or recognised class](sections/0082j-suspension-of-recognition-of-recognised-agency-recognised-person-or-re.md)
+- [Section 82K: Director-General may extend suspension of recognition](sections/0082k-director-general-may-extend-suspension-of-recognition.md)
+- [Section 82L: Method of suspension of recognition](sections/0082l-method-of-suspension-of-recognition.md)
+- [Section 82M: Suspension does not limit other actions](sections/0082m-suspension-does-not-limit-other-actions.md)
+
+*Withdrawal of recognition*
+
+- [Section 82N: Withdrawal of recognition of recognised agency or recognised person](sections/0082n-withdrawal-of-recognition-of-recognised-agency-or-recognised-person.md)
+- [Section 82O: Withdrawal of recognition of recognised class](sections/0082o-withdrawal-of-recognition-of-recognised-class.md)
+- [Section 82P: Method of withdrawal of recognition](sections/0082p-method-of-withdrawal-of-recognition.md)
+
+*Surrender of recognition*
+
+- [Section 82Q: Surrender of recognition](sections/0082q-surrender-of-recognition.md)
+- [Section 82R: Effective date of surrender of recognition](sections/0082r-effective-date-of-surrender-of-recognition.md)
+
+*Public register of recognised agencies, recognised persons, and recognised classes*
+
+- [Section 82S: Public register of recognised agencies, recognised persons, and recognised classes to be kept](sections/0082s-public-register-of-recognised-agencies-recognised-persons-and-recognis.md)
+- [Section 82T: Contents of public register](sections/0082t-contents-of-public-register.md)
+- [Section 82U: Inspection of public register](sections/0082u-inspection-of-public-register.md)
+- [Section 82V: Removal from public register](sections/0082v-removal-from-public-register.md)
+
+*Miscellaneous matters relating to recognition*
+
+- [Section 82W: Notification to category or class of persons](sections/0082w-notification-to-category-or-class-of-persons.md)
+- [Section 82X: Means of consultation](sections/0082x-means-of-consultation.md)
+- [Section 82Y: Director-General may require notification of termination of contracts](sections/0082y-director-general-may-require-notification-of-termination-of-contracts.md)
+- [Section 82Z: Director-General must consider exemption, waiver, or refund of fees](sections/0082z-director-general-must-consider-exemption-waiver-or-refund-of-fees.md)
 
 *Protection of persons acting under Act*
 

@@ -1,6 +1,6 @@
 # Section 114: Right of review of certain decisions made under delegated authority
 
-- **(1)** This section applies to any of the following decisions made under this Act by a person acting under the delegated authority of the Director-General, or by a person or organisation acting pursuant to an arrangement or contract with the Director-General:
+- **(1)** This section applies to any of the following decisions made under this Act by a person acting under the delegated authority of the Director-General:
 
   - **(a)** a decision to refuse to register a wine standards management plan or an amendment to a plan under subpart 1 of Part 2:
 
@@ -14,9 +14,19 @@
 
   - **(f)** a decision to deregister an exporter or to suspend export operations under subpart 3 of Part 2:
 
-  - **(g)** a decision to refuse to recognise a person or agency under subpart 1 of Part 3:
+  - **(g)** a decision to refuse an application to recognise an agency under section 71:
 
-  - **(h)** a decision to vary any condition of recognition, or to withdraw recognition of a person or agency under subpart 1 of Part 3:
+  - **(h)** a decision to refuse an application to recognise a person under section 73:
+
+  - **(ha)** a decision to refuse an application to recognise a class under section 75:
+
+  - **(hb)** a decision to exclude any members, or categories of members, from the recognition of a class under section 75(5):
+
+  - **(hc)** a decision to vary a condition of recognition under section 81, unless the variation is made on the application of the recognised agency, the recognised person, or a member of the recognised class in accordance with the terms of that application:
+
+  - **(hd)** a decision to suspend, or to extend the suspension of, recognition of an agency, a person, or a class under section 82J or 82K:
+
+  - **(he)** a decision to withdraw recognition of an agency, a person, or a class under section 82N or 82O:
 
   - **(i)** any decision specified by regulations made under this Act as a decision to which this section applies.
 
@@ -40,3 +50,14 @@
 - **(7)** The Director-General or designated person must, as soon as practicable, notify the applicant for review of his or her decision on the review in writing, giving reasons for the decision.
 
 - **(8)** A decision by the Director-General under this section is final, unless determined otherwise by a court of law of competent jurisdiction.
+
+## History
+
+- Section 114(1): amended, on 31 August 2012, by section 12(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)(g): replaced, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)(h): replaced, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)(ha): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)(hb): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)(hc): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)(hd): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)(he): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).

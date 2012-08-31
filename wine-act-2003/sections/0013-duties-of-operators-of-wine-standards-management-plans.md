@@ -10,6 +10,10 @@ An operator of a wine standards management plan has the following duties:
 
 - **(d)** to ensure that all operations under the plan are commensurate with the capability and the capacity of the premises or place, facilities, equipment, and staff to make wine that is fit for its intended purpose and, if applicable, complies with any export requirements under subpart 3 of Part 2:
 
-- **(e)** to give relevant recognised persons such freedom and access as will allow them to carry out their functions and activities under the Act, including verification functions and activities:
+- **(e)** to give relevant recognised agencies and recognised persons such freedom and access as will allow them to carry out their functions and activities under the Act, including verification functions and activities:
 
 - **(f)** to notify the Director-General, in advance where practicable, and otherwise as soon as possible, of any change in the operator's recognised verifying agency.
+
+## History
+
+- Section 13(e): amended, on 31 August 2012, by section 5 of the Wine Amendment Act 2012 (2012 No 70).

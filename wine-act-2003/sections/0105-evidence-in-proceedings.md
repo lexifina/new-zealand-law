@@ -30,7 +30,7 @@
 
     - **(ii)** the person has delegated the exercise of the power or function specified in the certificate to persons of a kind or description specified in the certificate, and that a named person specified in the certificate is a person of that kind or description:
 
-  - **(c)** a certificate purporting to be signed by an analyst or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
+  - **(c)** a certificate purporting to be signed by an analyst, a recognised agency, or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
 
   - **(d)** a document purporting to be a copy of any material incorporated by reference into any regulation or notice or order under section 121:
 
@@ -42,7 +42,7 @@
 
 - **(2)** The production of a certificate or document purporting to be a certificate or document to which subsection (1) applies is prima facie evidence that it is such a certificate or document, without proof of the signature of the person purporting to have signed it or of its nature.
 
-- **(3)** No certificate of an analyst or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
+- **(3)** No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
 
 - **(4)** A certificate or document to which subsection (1) applies is not admissible in evidence unless—
 
@@ -51,3 +51,8 @@
   - **(b)** the court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the court in the special circumstances of the case thinks fit), that the certificate or document should not be admissible as evidence in the proceedings.
 
 - **(5)** The court may not make an order under subsection (4)(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity or identity of a certificate or document.
+
+## History
+
+- Section 105(1)(c): amended, on 31 August 2012, by section 11(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 105(3): amended, on 31 August 2012, by section 11(2) of the Wine Amendment Act 2012 (2012 No 70).

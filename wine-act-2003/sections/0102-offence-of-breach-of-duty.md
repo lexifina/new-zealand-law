@@ -6,12 +6,17 @@
 
   - **(b)** being an exporter, breaches or fails to carry out any of the duties specified in section 40; or
 
-  - **(c)** being a recognised agency, breaches or fails to carry out any of the duties specified in section 71; or
+  - **(c)** being a recognised agency, breaches or fails to carry out any of the duties specified in section 82G; or
 
-  - **(d)** being a recognised person, breaches or fails to carry out any of the duties specified in section 72.
+  - **(d)** being a recognised person, breaches or fails to carry out any of the duties specified in section 82H.
 
 - **(2)** A person who commits an offence under subsection (1) is liable on summary conviction to a fine not exceeding—
 
   - **(a)** $100,000, in the case of a body corporate; or
 
   - **(b)** $20,000, in the case of an individual.
+
+## History
+
+- Section 102(1)(c): amended, on 31 August 2012, by section 10(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 102(1)(d): amended, on 31 August 2012, by section 10(2) of the Wine Amendment Act 2012 (2012 No 70).

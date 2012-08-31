@@ -6,6 +6,8 @@
 
   - **(b)** is a person or body who is not a Ministry employee or officer or group of Ministry employees or officers.
 
+- **(1A)** However, section 82W overrides this section if the relevant person is a member of a recognised class.
+
 - **(2)** Where the Director-General wishes to issue a notification to a relevant person, the Director-General may issue that notification—
 
   - **(a)** to the relevant person directly; or
@@ -33,3 +35,7 @@
   - **(a)** a director, partner, secretary, or other officer or official of a company or other body of which the relevant person is an employee:
 
   - **(b)** a company or other body to whom the relevant person is contracted in relation to the person's functions for the purposes of this Act.
+
+## History
+
+- Section 118(1A): inserted, on 31 August 2012, by section 13 of the Wine Amendment Act 2012 (2012 No 70).
