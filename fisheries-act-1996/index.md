@@ -858,6 +858,7 @@
 - [Section 300: Dockside monitoring](sections/0300-dockside-monitoring.md)
 - [Section 301: Regulations relating to freshwater fish farming](sections/0301-regulations-relating-to-freshwater-fish-farming.md)
 - [Section 302: General provisions as to regulations](sections/0302-general-provisions-as-to-regulations.md)
+- [Section 302A: *Gazette* notices may be consolidated](sections/0302a-gazette-notices-may-be-consolidated.md)
 - [Section 303: Certain notices to have status of regulations](sections/0303-certain-notices-to-have-status-of-regulations.md)
 - [Section 304: Circulars](sections/0304-circulars.md)
 - [Section 305: Application of Commodity Levies Act 1990](sections/0305-application-of-commodity-levies-act-1990.md)
