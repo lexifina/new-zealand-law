@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Unit Trusts Act 1960.
-The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Unit Trusts Amendment Act 2012
+
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): sections 78–84
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
@@ -96,40 +98,40 @@ Insolvency Act 2006 (2006 No 55): section 445
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 
-Unit Trusts Amendment Act 2004
+Unit Trusts Amendment Act 2004
 
-Securities Amendment Act 2002 (2002 No 43): section 28
+Securities Amendment Act 2002 (2002 No 43): section 28
 
-Public Trust Act 2001 (2001 No 100): section 170(1)
+Public Trust Act 2001 (2001 No 100): section 170(1)
 
-Unit Trusts Amendment Act 2001
+Unit Trusts Amendment Act 2001
 
-Unit Trusts Amendment Act 1998
+Unit Trusts Amendment Act 1998
 
-Unit Trusts Amendment Act 1996
+Unit Trusts Amendment Act 1996
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
 
-Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
+Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
-Financial Reporting Act 1993 (1993 No 106): section 49
+Financial Reporting Act 1993 (1993 No 106): section 49
 
-National Provident Fund Restructuring Act 1990 (1990 No 126): section 77
+National Provident Fund Restructuring Act 1990 (1990 No 126): section 77
 
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
-Superannuation Schemes Act 1989 (1989 No 10): sections 31(1), 32(3)
+Superannuation Schemes Act 1989 (1989 No 10): sections 31(1), 32(3)
 
-Unit Trusts Amendment Act 1987 (1987 No 158)
+Unit Trusts Amendment Act 1987 (1987 No 158)
 
-Friendly Societies and Credit Unions Act 1982 (1982 No 118): section 161(1)
+Friendly Societies and Credit Unions Act 1982 (1982 No 118): section 161(1)
 
-Judicature Amendment Act 1979 (1979 No 124): section 12
+Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Syndicates Act 1973 (1973 No 17): section 56(1)
+Syndicates Act 1973 (1973 No 17): section 56(1)
 
-Trustee Companies Act 1967 (1967 No 35): section 48
+Trustee Companies Act 1967 (1967 No 35): section 48
 
 Crimes Act 1961 (1961 No 43): section 412(2)

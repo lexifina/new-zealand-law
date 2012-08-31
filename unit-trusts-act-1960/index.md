@@ -17,7 +17,9 @@
 - [Section 8: Appointment of trustee](sections/0008-appointment-of-trustee.md)
 - [Section 9: Copy of deed to be lodged with District Registrar](sections/0009-copy-of-deed-to-be-lodged-with-district-registrar.md)
 - [Section 10: Removal of trustees](sections/0010-removal-of-trustees.md)
-- [Section 11: Manager to send audited accounts annually](sections/0011-manager-to-send-audited-accounts-annually.md)
+- [Section 11: Obligation to make specified information available to unit holders](sections/0011-obligation-to-make-specified-information-available-to-unit-holders.md)
+- [Section 11A: Manager must send copy of specified information on request](sections/0011a-manager-must-send-copy-of-specified-information-on-request.md)
+- [Section 11B: Specified information made available by electronic means](sections/0011b-specified-information-made-available-by-electronic-means.md)
 - [Section 12: Implied provisions in trust deed](sections/0012-implied-provisions-in-trust-deed.md)
 - [Section 12A: Implied provision in trust deed of portfolio investment entity](sections/0012a-implied-provision-in-trust-deed-of-portfolio-investment-entity.md)
 - [Section 13: Certificate of interest to be issued](sections/0013-certificate-of-interest-to-be-issued.md) *(repealed)*
