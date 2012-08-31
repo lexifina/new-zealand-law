@@ -10,5 +10,5 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactment Amended](schedules/0001-enactment-amended.md)
-- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 1: Enactment amended](schedules/0001-enactment-amended.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
