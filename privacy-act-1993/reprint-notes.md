@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Privacy Act 1993.
-The reprint incorporates all the amendments to the Act as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,11 +80,17 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Wine Amendment Act 2012 (2012 No 70): section 17
+
+Animal Products Amendment Act 2012 (2012 No 59): section 19
+
+Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58): section 21
+
 Road User Charges Act 2012 (2012 No 1): section 94
 
 Student Loan Scheme Act 2011 (2011 No 62): section 223
 
-Electoral (Administration) Amendment Act 2011 (2011 No 57): section 59
+Electoral (Administration) Amendment Act 2011 (2011 No 57): section 59(2)
 
 Privacy Amendment Act 2011
 
@@ -168,7 +174,7 @@ Privacy Amendment Act 2005
 
 Land Transport Amendment Act 2005 (2005 No 77): section 95(6)
 
-Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): section 74
+Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): sections 74, 75
 
 Citizenship Amendment Act 2005 (2005 No 43): section 16
 
@@ -212,7 +218,7 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Land Transfer Regulations 2002 (SR 2002/213): regulation 44
 
-Privacy Amendment Act 2002 (2002 No 73)
+Privacy Amendment Act 2002
 
 Citizenship Amendment Act 2002 (2002 No 62): section 4
 
@@ -288,7 +294,7 @@ Electoral Amendment Act (No 2) 1995 (1995 No 61): section 96
 
 Radio New Zealand Act (No 2) 1995 (1995 No 53): section 2
 
-Births, Deaths and Marriages Registration Act 1995 (1995 No 16): section 95
+Births, Deaths, and Marriages Registration Act 1995 (1995 No 16): section 95
 
 Health and Disability Commissioner Act 1994 (1994 No 88): section 81(1)–(3)
 

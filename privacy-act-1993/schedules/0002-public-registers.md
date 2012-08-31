@@ -6,8 +6,9 @@
 
 | *Enactment* |  | *Public register provision* |
 | --- | --- | --- |
-| Animal Products Act 1999 |  | Sections 18, 52, 73, and 112 |
-| Auditor Regulation Act 2011 |  | section 38 |
+| Agricultural Compounds and Veterinary Medicines Act 1997 |  | Section 44ZH |
+| Animal Products Act 1999 |  | Sections 18, 52, 73, and 112S |
+| Auditor Regulation Act 2011 |  | Section 38 |
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 5, 7(2), 8, 21B, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62A, and 62C |
 | Building Act 2004 |  | Sections 216, 273, and 298 |
 | Building Societies Act 1965 |  | Section 121A |
@@ -44,7 +45,7 @@
 | Personal Property Securities Act 1999 |  | Sections 139 and 171 to 174 |
 | Plumbers, Gasfitters, and Drainlayers Act 2006 |  | Section 70 |
 | Private Security Personnel and Private Investigators Act 2010 |  | Section 97 |
-| Radiocommunications Act 1989 |  | Section 5, 6, and 28 |
+| Radiocommunications Act 1989 |  | Sections 5, 6, and 28 |
 | Rating Valuations Act 1998 |  | Section 7 |
 | Real Estate Agents Act 2008 |  | Sections 63 to 70 |
 | Registered Architects Act 2005 |  | Sections 18 to 23 |
@@ -55,9 +56,14 @@
 | Social Workers Registration Act 2003 |  | Part 7 |
 | Te Ture Whenua Maori Act 1993 |  | Section 263 |
 | Trade Marks Act 2002 |  | Section 181 |
-|  |  |  |
 | Veterinarians Act 2005 |  | Section 22 |
-| Wine Act 2003 |  | Sections 17, 47, and 73 |
+| Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 31 August 2012, by section 17 of the Wine Amendment Act 2012 (2012 No 70).
+
+> Schedule 2 Part 1: amended, on 31 August 2012, by section 19 of the Animal Products Amendment Act 2012 (2012 No 59).
+
+> Schedule 2 Part 1: amended, on 31 August 2012, by section 21 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 
 > Schedule 2 Part 1: amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 
