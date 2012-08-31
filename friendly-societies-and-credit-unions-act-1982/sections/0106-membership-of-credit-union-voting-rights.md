@@ -8,7 +8,7 @@
 
 - **(2)** Members need have no more than $10 in fully paid-up shares, although a credit union's rules may allow for a deposit of more or less than $10 in fully paid-up shares.
 
-- **(3)** A member of a credit union shall not have or claim any interest in the shares of the credit union exceeding $250,000 or such other amount as the Governor-General may, from time to time, by Order in Council declare.
+- **(3)**
 
 - **(4)** A member of a credit union who ceases to fulfil the qualifications for admission to membership shall be entitled, subject to subsection (5), to retain his membership unless the rules of the credit union provide otherwise; and in this Act, the term **non-qualifying member**, in relation to a credit union, means a person who remains a member of the credit union by virtue of this subsection:
 
@@ -18,7 +18,7 @@
 
 - **(6)** Non-qualifying members of a credit union shall be left out of account in determining for any purpose whether a common bond exists between the members of the credit union.
 
-- **(7)** A non-qualifying member of a credit union shall be entitled, except so far as the rules of the credit union may otherwise provide, to purchase shares and, subject to section 110(6), to receive loans.
+- **(7)** A non-qualifying member of a credit union shall be entitled, except so far as the rules of the credit union may otherwise provide, to purchase shares and to receive loans.
 
 - **(8)** Subject to any provision in the rules of a credit union as to voting by a chairman who has a casting vote or to voting by delegates at any conference or meeting relating to credit unions, on every matter which is determined by a vote of members of a credit union every member shall be entitled to vote and shall have 1 vote only.
 
@@ -26,4 +26,5 @@
 
 - Section 106(1): substituted, on 22 November 2006, by section 8 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 106(2): substituted, on 22 November 2006, by section 8 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 106(3): amended, on 24 August 2000, by section 3 of the Friendly Societies and Credit Unions (Limit on Shareholdings) Order 2000 (SR 2000/135).
+- Section 106(3): repealed, on 31 August 2012, by section 4(1) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 106(7): amended, on 31 August 2012, by section 4(2) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).

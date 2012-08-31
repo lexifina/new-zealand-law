@@ -150,6 +150,8 @@
 
 ### Part 3: Credit unions
 
+> Heading: inserted, on 31 August 2012, by section 13 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+
 > Heading: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 
@@ -168,17 +170,25 @@
 *Operation of credit union*
 
 - [Section 107: Credit union to have shares](sections/0107-credit-union-to-have-shares.md)
-- [Section 108: General prohibition on taking deposits](sections/0108-general-prohibition-on-taking-deposits.md)
+- [Section 107A: Credit union may offer credit union securities](sections/0107a-credit-union-may-offer-credit-union-securities.md)
+- [Section 108: General prohibition on taking deposits](sections/0108-general-prohibition-on-taking-deposits.md) *(repealed)*
 - [Section 109: Power of credit union to borrow money](sections/0109-power-of-credit-union-to-borrow-money.md)
 - [Section 109A: Power of credit union to appoint trustee for debt securities](sections/0109a-power-of-credit-union-to-appoint-trustee-for-debt-securities.md)
 - [Section 110: Credit union may make loans to members](sections/0110-credit-union-may-make-loans-to-members.md)
-- [Section 111: Minister may fix maximum amount of loans to members](sections/0111-minister-may-fix-maximum-amount-of-loans-to-members.md)
+- [Section 111: Minister may fix maximum amount of loans to members](sections/0111-minister-may-fix-maximum-amount-of-loans-to-members.md) *(repealed)*
 - [Section 112: Credit union property to vest in trustees](sections/0112-credit-union-property-to-vest-in-trustees.md)
-- [Section 113: Credit union may hold land for limited purposes](sections/0113-credit-union-may-hold-land-for-limited-purposes.md)
+- [Section 113: Credit union may hold land](sections/0113-credit-union-may-hold-land.md)
 - [Section 114: Officers of credit union to give security](sections/0114-officers-of-credit-union-to-give-security.md)
 - [Section 115: Duty of officers of credit union to account](sections/0115-duty-of-officers-of-credit-union-to-account.md)
 - [Section 116: Priority on death, bankruptcy, etc, of officer](sections/0116-priority-on-death-bankruptcy-etc-of-officer.md)
 - [Section 117: Investment of surplus funds](sections/0117-investment-of-surplus-funds.md)
+
+*Distribution to members*
+
+- [Section 117A: Meaning of distribution](sections/0117a-meaning-of-distribution.md)
+- [Section 117B: Distribution must be authorised](sections/0117b-distribution-must-be-authorised.md)
+- [Section 117C: Distribution must not be authorised unless credit union solvent](sections/0117c-distribution-must-not-be-authorised-unless-credit-union-solvent.md)
+- [Section 117D: Solvency test](sections/0117d-solvency-test.md)
 
 *Disputes*
 
@@ -186,7 +196,7 @@
 
 *Accounts, audit, and auditors*
 
-- [Section 119: Credit union to maintain general reserves](sections/0119-credit-union-to-maintain-general-reserves.md)
+- [Section 119: Credit union to maintain general reserves](sections/0119-credit-union-to-maintain-general-reserves.md) *(repealed)*
 - [Section 120: Financial year of credit union](sections/0120-financial-year-of-credit-union.md)
 - [Section 121: Accounting records and statement of financial position](sections/0121-accounting-records-and-statement-of-financial-position.md)
 - [Section 122: Credit union to be audited](sections/0122-credit-union-to-be-audited.md)

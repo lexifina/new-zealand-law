@@ -2,7 +2,7 @@
 
 - **(1)** In this section **surplus funds**, in relation to a credit union, means funds not immediately required for its purposes.
 
-- **(2)** The trustees of a credit union may invest its surplus funds in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
+- **(2)** The trustees of a credit union may invest its surplus funds if the investment is authorised by, and in accordance with, its rules and trust deed.
 
 - **(3)** The trustees of a credit union may also invest its surplus funds by depositing them with any association of credit unions of which it is a component member pursuant to section 143.
 
@@ -16,7 +16,7 @@
 
 - **(5)** Nothing in this section shall prevent a credit union from making a temporary loan to another credit union pursuant to section 109:
 
-  provided that no association of credit unions shall lend money to another association without the prior approval of the Registrar.
+  provided that no association of credit unions shall lend money to another association unless authorised by the rules of the credit union.
 
 - **(6)** The provisions of section 49 (which relate to the duties of trustees in relation to investments) shall, as far as they are applicable and with any necessary modification, apply in respect of the trustees of a credit union as if they were the trustees of a society registered under Part 2.
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section 117(2): substituted, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 117(2): amended, on 31 August 2012, by section 12(1) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 117(5) proviso: amended, on 31 August 2012, by section 12(2) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).

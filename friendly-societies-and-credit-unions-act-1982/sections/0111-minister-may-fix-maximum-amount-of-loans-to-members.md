@@ -1,5 +1,7 @@
 # Section 111: Minister may fix maximum amount of loans to members
 
-- **(1)** Notwithstanding section 110, the Minister may from time to time, by notice in the *Gazette*, fix in relation to credit unions generally, or in relation to a particular credit union, or credit unions of a particular class, the maximum amount of any loan, secured or unsecured, made by the credit union to a member, or the total amount that may be outstanding on loans to members.
+*[repealed]*
 
-- **(2)** Every credit union that makes a loan in contravention of the terms of any notice given under subsection (1) commits an offence against this Act.
+## History
+
+- Section 111: repealed, on 31 August 2012, by section 9 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Friendly Societies and Credit Unions Act 1982.
-The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this eprint(most recent first)
 
+Friendly Societies and Credit Unions Amendment Act 2012
+
 Auditor Regulation Act 2011 (2011 No 21): section 82
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
@@ -109,8 +111,6 @@ Friendly Societies and Credit Unions Amendment Act 2004
 Crimes Amendment Act 2003 (2003 No 39): section 34
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
-
-Friendly Societies and Credit Unions (Limit on Shareholdings) Order 2000
 
 Financial Reporting Amendment Act 1997 (1997 No 17): section 6(1)
 
