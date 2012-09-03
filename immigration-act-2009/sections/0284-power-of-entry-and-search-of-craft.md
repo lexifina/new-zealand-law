@@ -19,7 +19,3 @@
   - **(a)** by an immigration officer who is exercising or has exercised powers referred to in subsection (2); or
 
   - **(b)** on board a craft permitted or required to enter New Zealand by an immigration officer who is exercising or has exercised powers referred to in subsection (2).
-
-## History
-
-- Section 284: not yet in force.

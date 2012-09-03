@@ -21,7 +21,3 @@
   - **(c)** any land or premises in a port, including a containerbase, immigration control area, wharf, or transit building:
 
   - **(d)** a pier or other structure attached to and extending from any shore or bank described in paragraph (b).
-
-## History
-
-- Section 285: not yet in force.

@@ -11,7 +11,3 @@ A person liable to arrest and detention under this Part may be detained by an im
 - **(d)** the purpose of the detention being achieved; or
 
 - **(e)** the elapsing of 4 hours since the detention commenced.
-
-## History
-
-- Section 312: not yet in force.
