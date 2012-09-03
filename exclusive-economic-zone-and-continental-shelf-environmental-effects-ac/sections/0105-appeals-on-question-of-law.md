@@ -1,0 +1,23 @@
+# Section 105: Appeals on question of law
+
+- **(1)** The applicant for a consent or any submitter on an application for a consent may appeal to the High Court against the whole or a part of a decision of the Environmental Protection Authority to—
+
+  - **(a)** grant an application for a consent; or
+
+  - **(b)** decline an application; or
+
+  - **(c)** impose any conditions on a consent.
+
+- **(2)** The holder of a consent or any submitter on the review of a consent may appeal to the High Court against the whole or a part of a decision of the Environmental Protection Authority to—
+
+  - **(a)** change a condition of a consent under section 81(1); or
+
+  - **(b)** shorten, extend, or refuse to extend the duration of a consent under section 82; or
+
+  - **(c)** cancel a consent under section 81(2).
+
+- **(3)** The holder of a consent or any submitter may appeal to the High Court against the whole or a part of a decision of the EPA to refuse to change or cancel a condition as requested by the consent holder under section 87.
+
+- **(4)** An appeal lodged under this section may be only on a question of law.
+
+- **(5)** This section is in addition to the rights provided for in section 101.

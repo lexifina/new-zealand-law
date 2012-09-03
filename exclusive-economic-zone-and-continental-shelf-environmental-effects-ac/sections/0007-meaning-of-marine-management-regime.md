@@ -1,0 +1,39 @@
+# Section 7: Meaning of marine management regime
+
+- **(1)** In this Act, unless the context otherwise requires, **marine management regime** includes the regulations, rules, and policies made and the functions, duties, and powers conferred under an Act that applies to any 1 or more of the following:
+
+  - **(a)** territorial sea:
+
+  - **(b)** exclusive economic zone:
+
+  - **(c)** continental shelf.
+
+- **(2)** The marine management regimes referred to in this section include those established under the following Acts:
+
+  - **(a)** Biosecurity Act 1993:
+
+  - **(b)** Continental Shelf Act 1964:
+
+  - **(c)** Crown Minerals Act 1991:
+
+  - **(d)** Defence Act 1990:
+
+  - **(e)** Fiordland (Te Moana o Atawhenua) Marine Management Act 2005:
+
+  - **(f)** Fisheries Act 1996:
+
+  - **(g)** Hauraki Gulf Marine Park Act 2000:
+
+  - **(h)** Marine and Coastal Area (Takutai Moana) Act 2011:
+
+  - **(i)** Marine Mammals Protection Act 1978:
+
+  - **(j)** Marine Reserves Act 1971:
+
+  - **(k)** Maritime Transport Act 1994:
+
+  - **(l)** Resource Management Act 1991:
+
+  - **(m)** Submarine Cables and Pipelines Protection Act 1996:
+
+  - **(n)** Wildlife Act 1953.

@@ -1,0 +1,27 @@
+# Section 27: Regulations prescribing standards, methods, or requirements
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe technical standards, methods, or requirements for—
+
+  - **(a)** activities that are carried out in the exclusive economic zone or in or on the continental shelf:
+
+  - **(b)** the effects of activities carried out in the exclusive economic zone or in or on the continental shelf, including effects that occur in the territorial sea or in the waters above and beyond the continental shelf:
+
+  - **(c)** assessing the state of the environment of the exclusive economic zone and the continental shelf.
+
+- **(2)** The regulations may include—
+
+  - **(a)** qualitative or quantitative standards:
+
+  - **(b)** methods for classifying a natural resource:
+
+  - **(c)** requirements in relation to methods, processes, or technology to implement standards:
+
+  - **(d)** transitional provisions, including provisions that—
+
+    - **(i)** prescribe a period in relation to an activity for the purposes of section 21, 22, or 23:
+
+    - **(ii)** specify when and to what extent regulations apply to an application for a marine consent made before the regulations come into force:
+
+    - **(iii)** provide for any other matters necessary for facilitating or ensuring an orderly transition when applicable regulations are amended or replaced.
+
+- **(3)** However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of sections 32 to 34 have been met.
