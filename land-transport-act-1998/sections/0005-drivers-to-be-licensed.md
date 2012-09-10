@@ -6,7 +6,7 @@
 
   - **(b)** in contravention of the conditions of the person's driver licence; or
 
-  - **(c)** if the person is disqualified from holding or obtaining a driver licence, or the person's driver licence is suspended or has been revoked, or the driving is contrary to a limited licence.
+  - **(c)** if the person is disqualified from holding or obtaining a driver licence, or the person's driver licence is suspended or has been revoked, or the driving is contrary to an alcohol interlock licence, a zero alcohol licence, or a limited licence.
 
 - **(2)** A person may not hold or apply for a driver licence while he or she is disqualified under this Act or any other Act from holding or obtaining a driver licence.
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section 5(1)(c): amended, on 10 September 2012, by section 5 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 5(5)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

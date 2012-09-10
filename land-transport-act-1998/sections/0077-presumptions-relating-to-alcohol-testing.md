@@ -10,7 +10,7 @@
 
     - **(i)** in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, the test could of itself be conclusive evidence to lead to that person's conviction for an offence against this Act; or
 
-    - **(ii)** in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 150 but does not exceed 400 micrograms of alcohol per litre of breath, the test could of itself, unless the person is 20 or older, be conclusive evidence to lead to that person's conviction for an offence against this Act; or
+    - **(ii)** in the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 150 but does not exceed 400 micrograms of alcohol per litre of breath, the test could of itself, unless the person is 20 or older, or holds an alcohol interlock licence or a zero alcohol licence, be conclusive evidence to lead to that person's conviction for an offence against this Act; or
 
   - **(b)** the person who underwent the test—
 
@@ -28,5 +28,6 @@
 
 - Section 77(3)(a): amended, on 29 December 2001, by section 9(1)(a) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 77(3)(a)(i): amended, on 29 December 2001, by section 9(1)(b) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 77(3)(a)(ii): amended, on 10 September 2012, by section 38 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 77(3)(a)(ii): amended, on 29 December 2001, by section 9(1)(b) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 77(5): repealed, on 29 December 2001, by section 9(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

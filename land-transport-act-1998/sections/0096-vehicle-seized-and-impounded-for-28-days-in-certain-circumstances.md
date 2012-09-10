@@ -6,6 +6,8 @@
 
   - **(b)** the person's driver licence is for the time being suspended or was revoked; or
 
+  - **(ba)** in the case of a person who is the holder of an alcohol interlock licence, the person operated that vehicle contrary to the conditions of that licence; or
+
   - **(c)** in the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
 
   - **(d)** the person—
@@ -145,6 +147,7 @@
 ## History
 
 - Section 96 heading: amended, on 2 May 2003, by section 8(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(1)(ba): inserted, on 10 September 2012, by section 59(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 96(1)(c): amended, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)(d): added, on 16 January 2006, by section 50(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)(d)(ii): substituted, on 10 May 2011, by section 59(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

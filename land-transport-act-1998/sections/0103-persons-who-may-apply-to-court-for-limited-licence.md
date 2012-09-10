@@ -24,10 +24,17 @@
 
     - **(iv)** for an offence against a provision of the Transport Act 1962 that corresponds to an offence specified in any of subparagraphs (i) to (iii)—
 
-    committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences).
+    committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences):
+
+  - **(e)** a person who—
+
+    - **(i)** is subject to the requirements of an alcohol interlock licence; or
+
+    - **(ii)** is subject to an order under section 65A but is yet to obtain an alcohol interlock licence.
 
 ## History
 
 - Section 103(2)(d)(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 103(2)(d)(iii): amended, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(d)(iv): added, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 103(2)(e): inserted, on 10 September 2012, by section 64 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

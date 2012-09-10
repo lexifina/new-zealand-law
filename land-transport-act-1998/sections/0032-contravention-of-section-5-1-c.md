@@ -4,13 +4,13 @@
 
   - **(a)** while disqualified from holding or obtaining a driver licence; or
 
-  - **(b)** contrary to a limited licence; or
+  - **(b)** contrary to an alcohol interlock licence, a zero alcohol licence, or a limited licence; or
 
   - **(c)** while his or her driver licence is suspended or revoked.
 
 - **(2)** Nothing in subsection (1) applies to any person—
 
-  - **(a)** who has been ordered by a court to attend an approved driving improvement course under section 92(1) or a programme approved by the Agency under section 99A or to undergo any test or examination prescribed for a driver licence or endorsement; and
+  - **(a)** who has been ordered by a court to attend an approved driving improvement course under section 92(1) or a programme approved by the Agency under section 99A or to undergo any test or examination approved by the Agency; and
 
   - **(b)** who, in the course of his or her attendance at that course or programme or while undergoing such a test or examination,—
 
@@ -36,6 +36,8 @@
 
 ## History
 
+- Section 32(1)(b): amended, on 10 September 2012, by section 18(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 32(2)(a): amended, on 10 September 2012, by section 18(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 32(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(2)(a): amended, on 16 January 2006, by section 21(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b): amended, on 16 January 2006, by section 21(2) of the Land Transport Amendment Act 2005 (2005 No 77).

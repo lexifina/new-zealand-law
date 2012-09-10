@@ -227,6 +227,7 @@
 - [Section 53: Obstruction of enforcement officer or dangerous goods enforcement officer](sections/0053-obstruction-of-enforcement-officer-or-dangerous-goods-enforcement-offi.md)
 - [Section 54: Personation of enforcement officer](sections/0054-personation-of-enforcement-officer.md)
 - [Section 55: Tampering with vehicle surveillance equipment](sections/0055-tampering-with-vehicle-surveillance-equipment.md)
+- [Section 55A: Offences concerning alcohol interlock devices](sections/0055a-offences-concerning-alcohol-interlock-devices.md)
 
 ### Part 6: Driving offences involving drink or drugs, and penalties and procedures
 
@@ -239,6 +240,7 @@
 
 - [Section 56: Contravention of specified breath or blood-alcohol limit](sections/0056-contravention-of-specified-breath-or-blood-alcohol-limit.md)
 - [Section 57: Contravention of specified breath or blood-alcohol limit by person younger than 20](sections/0057-contravention-of-specified-breath-or-blood-alcohol-limit-by-person-you.md)
+- [Section 57AA: Contravention of specified breath or blood alcohol limit by holder of alcohol interlock licence or zero alcohol licence](sections/0057aa-contravention-of-specified-breath-or-blood-alcohol-limit-by-holder-of.md)
 - [Section 57A: Driving while impaired and with blood that contains evidence of use of qualifying drug](sections/0057a-driving-while-impaired-and-with-blood-that-contains-evidence-of-use-of.md)
 - [Section 58: Contravention of section 12](sections/0058-contravention-of-section-12.md)
 - [Section 59: Failure or refusal to remain at specified place or to accompany enforcement officer](sections/0059-failure-or-refusal-to-remain-at-specified-place-or-to-accompany-enforc.md)
@@ -254,6 +256,8 @@
 *Repeat offences and certain first time offences*
 
 - [Section 65: Mandatory penalties for repeat offences involving use of alcohol or drugs](sections/0065-mandatory-penalties-for-repeat-offences-involving-use-of-alcohol-or-dr.md)
+- [Section 65A: Alcohol interlock requirements for repeat offences or certain first time offences involving use of alcohol](sections/0065a-alcohol-interlock-requirements-for-repeat-offences-or-certain-first-ti.md)
+- [Section 65B: Mandatory zero alcohol requirements for repeat offences involving use of alcohol](sections/0065b-mandatory-zero-alcohol-requirements-for-repeat-offences-involving-use.md)
 
 *Name suppression*
 
@@ -351,11 +355,12 @@
 - [Section 82: Effect of disqualification](sections/0082-effect-of-disqualification.md)
 - [Section 82A: Application for reinstatement if suspended for any period (other than under section 95), or disqualified for period not exceeding 12 months](sections/0082a-application-for-reinstatement-if-suspended-for-any-period-other-than-u.md)
 - [Section 82B: Transitional provision concerning application of section 82A](sections/0082b-transitional-provision-concerning-application-of-section-82a.md)
+- [Section 82C: Application for reinstatement following expiry of alcohol interlock licence or zero alcohol licence](sections/0082c-application-for-reinstatement-following-expiry-of-alcohol-interlock-li.md)
 - [Section 83: Holder to undergo approved tests or courses if disqualified for more than 1 year](sections/0083-holder-to-undergo-approved-tests-or-courses-if-disqualified-for-more-t.md)
 - [Section 84: New licence to be issued if disqualified driver qualifies for specified vehicle classes](sections/0084-new-licence-to-be-issued-if-disqualified-driver-qualifies-for-specifie.md)
 - [Section 85: When disqualification starts](sections/0085-when-disqualification-starts.md)
 - [Section 86: Term of disqualification if person already disqualified](sections/0086-term-of-disqualification-if-person-already-disqualified.md)
-- [Section 87: Particulars of court orders relating to disqualification to be sent to Agency and offender](sections/0087-particulars-of-court-orders-relating-to-disqualification-to-be-sent-to.md)
+- [Section 87: Particulars of certain court orders to be sent to Agency and offender](sections/0087-particulars-of-certain-court-orders-to-be-sent-to-agency-and-offender.md)
 
 *Disqualification of transport service driver and other persons*
 
@@ -411,6 +416,7 @@
 - [Section 99: Court may reduce disqualification](sections/0099-court-may-reduce-disqualification.md)
 - [Section 99A: Agency may approve programmes](sections/0099a-agency-may-approve-programmes.md)
 - [Section 100: Agency to remove certain disqualifications](sections/0100-agency-to-remove-certain-disqualifications.md)
+- [Section 100A: Agency to remove alcohol interlock requirements](sections/0100a-agency-to-remove-alcohol-interlock-requirements.md)
 
 *Removal of licence suspension and return of impounded vehicles*
 
