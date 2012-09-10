@@ -9,3 +9,7 @@
 - **(4)** Sections 5, 6(2), 18, 23, 24, 26, 30, 38, 48(2), 50, 53(2), 54, 55, 59(1), 63, 64, and 100(2) come into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
 
 - **(5)** The rest of this Act comes into force on the day after the date of Royal assent.
+
+## History
+
+- Section 2(4): sections 5, 6(2), 18, 23, 24, 26, 30, 38, 48(2), 50, 55, 59(1), 63, 64, and 100(2) and Schedule 2 brought into force, on 10 September 2012, by the Land Transport (Road Safety and Other Matters) Amendment Act 2011 Commencement Order 2012 (SR 2012/203).

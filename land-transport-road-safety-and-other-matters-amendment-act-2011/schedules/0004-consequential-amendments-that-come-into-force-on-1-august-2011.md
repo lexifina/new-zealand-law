@@ -90,7 +90,7 @@ Clause 67A(2)(g)(ii): omit clause 48(3), (4), (5), or (5A) and substitute clause
 
 Clause 89A: insert after subclause (2):
 
-- **(2A)** However, a driver licence may not be issued to a person who applies for a driver licence under clause 89 for a class of vehicle if the effect of doing so would allow the person to obtain the driver licence at an age earlier than the minimum age for a person who complies with the requirements set out in clauses 15, 17, and 19 for that class of vehicle.
+- **(2A)** However, a driver licence may not be issued to a person who applies for a driver licence under clause 89 for a class of vehicle if the effect of doing so would allow the person to obtain the driver licence at an age earlier than the minimum age for a person who complies with the requirements set out in clauses 15, 17, and 19 for that class of vehicle.legis
 
 Schedule 6: revoke.
 
