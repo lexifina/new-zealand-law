@@ -4,7 +4,7 @@
 
 - **(2)** Where a claim against a Justice or Community Magistrate is settled by the payment by him of, or an agreement by him to pay, an agreed amount for damages or costs before action is commenced against him or before or during trial of the action, he shall be indemnified by the Crown to the full amount paid or agreed to be paid by him, on production of a certificate as aforesaid stating that in the opinion of the Judge the amount paid or agreed to be paid was fair and reasonable:
 
-  Provided that, if he is not so satisfied, the Judge may issue the certificate in respect of such less sum as in his opinion would have been or would be adequate to settle the plaintiff's claim, and in that case the Justice or Community Magistrate shall be indemnified by the Crown to the amount specified in the certificate.
+  provided that, if he is not so satisfied, the Judge may issue the certificate in respect of such less sum as in his opinion would have been or would be adequate to settle the plaintiff's claim, and in that case the Justice or Community Magistrate shall be indemnified by the Crown to the amount specified in the certificate.
 
 - **(3)** Application for such a certificate may be made by the Justice or Community Magistrate at any time to a Judge in Chambers, and the Judge shall have power to grant the certificate after considering such evidence as may be given before him either orally or in the form of affidavits.
 

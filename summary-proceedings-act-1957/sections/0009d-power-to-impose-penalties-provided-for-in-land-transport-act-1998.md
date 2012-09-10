@@ -4,7 +4,7 @@
 
   - **(a)** may, if that offence is an offence to which section 80 of the Land Transport Act 1998 applies, make, under that section, an order disqualifying the person from holding or obtaining a driver licence for such period as the Court thinks fit, whether or not the Court imposes any other penalty for the offence:
 
-  - **(b)** must, if that offence is a first or second offence to which section 32 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act an order under section 32 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
+  - **(b)** must, if that offence is a first or second offence to which section 32 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 32 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
 
   - **(c)** must, if that offence is an offence to which section 35 or section 38 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 35 or section 38 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:
 

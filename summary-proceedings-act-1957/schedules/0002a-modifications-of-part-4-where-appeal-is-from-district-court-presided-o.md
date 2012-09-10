@@ -10,7 +10,7 @@ By omitting subsection (1), and substituting the following subsection:
 
 By omitting from subsections (3) and (4) the words District Court Judge or Justice or Justices wherever they appear, and substituting in each case the words Community Magistrate or Community Magistrates.
 
-By omitting from subsection (5) the words the District Court Judge or any Justice and substituting the words any Community Magistrate.
+By omitting from subsection (5) the words the District Court Judge or any Justice, and substituting the words any Community Magistrate.
 
 By omitting subsections (6) and (7), and substituting the following subsections:
 
@@ -92,7 +92,7 @@ By omitting this section, and substituting the following section:
 
 ## 115C: Rights of appeal against decisions relating to publication of reports of proceedings or identifying particulars
 
-- **(1)** Where a District Court presided over by 1 or more Community Magistrates makes a decision on an application for an order under paragraph (a) or paragraph (b) of section 138(2), or under section 140, of the Criminal Justice Act 1985 forbidding publication of any report of the proceedings or of any identifying particulars, the applicant for the order or the informant may appeal to a District Court presided over by a District Court Judge against the decision.
+- **(1)** Where a District Court presided over by 1 or more Community Magistrates makes a decision on an application for an order under section 200, 202, or 205 of the Criminal Procedure Act 2011 forbidding publication of any report of the proceedings or of any identifying particulars, the applicant for the order or the informant may appeal to a District Court presided over by a District Court Judge against the decision.
 
 - **(2)** Where the decision of the District Court presided over by 1 or more Community Magistrates is to refuse to make the order sought, that District Court must, on being satisfied that an appeal against that decision is to be brought under this section, make an interim order to the effect sought by the applicant; and that interim order continues in force—
 
@@ -261,7 +261,7 @@ By inserting in subsection (1), after the words a District Court, the words pres
 
 By omitting from subsection (1) the words High Court, and substituting the words Court that determines the appeal.
 
-By omitting from subsection (2); the words the District Court has, and substituting the words a District Court presided over by a Community Magistrate or Community Magistrates has.
+By omitting from subsection (2) the words the District Court has, and substituting the words a District Court presided over by a Community Magistrate or Community Magistrates has.
 
 By inserting in subsection (2), after the word Justices, the words or Community Magistrate or Community Magistrates.
 
@@ -277,10 +277,14 @@ By omitting from subsection (2) the words The High Court, and substituting the w
 
 By omitting this section.
 
-> Schedule 2A: inserted, on 30 June 1998, by section 55 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+> Schedule 2A: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), pursuant to section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 
 > Schedule 2A: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 > Schedule 2A: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 
 > Schedule 2A: amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+
+## History
+
+- Schedule 2A: inserted, on 30 June 1998, by section 55 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

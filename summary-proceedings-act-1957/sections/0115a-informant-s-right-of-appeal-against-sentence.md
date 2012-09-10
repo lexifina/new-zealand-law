@@ -6,7 +6,7 @@
 
 - **(2)** No appeal shall be brought under this section unless the consent of the Solicitor-General has first been obtained and is lodged with the notice of appeal:
 
-  Provided that any document evidencing the Solicitor-General's consent may be signed on his behalf by a person purporting to be a Crown Counsel.
+  provided that any document evidencing the Solicitor-General's consent may be signed on his behalf by a person purporting to be a Crown Counsel.
 
 - **(2A)** If the defendant is the Crown Law Office,—
 

@@ -34,6 +34,5 @@
 - Section 24(1) proviso: amended, on 30 June 1998, by section 8 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 24(1A): inserted, on 18 October 2002, by section 30 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 24(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 24(2): amended, on 1 January 2002, by section 69 of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 24(3): replaced, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
 - Section 24(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).

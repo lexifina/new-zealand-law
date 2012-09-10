@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 43A: inserted, on 15 December 1994, by section 3(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 43A: inserted, on 15 December 1994 (applying in respect of any information, whether laid before or after that date), by section 3(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).

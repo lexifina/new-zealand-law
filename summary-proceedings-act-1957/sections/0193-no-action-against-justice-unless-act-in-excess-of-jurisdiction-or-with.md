@@ -13,5 +13,7 @@
 - Section 193(2): amended, on 9 October 2006, by section 27 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 193(2): amended, on 20 May 2004, by section 4(3)(a) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 - Section 193(2): amended, on 20 May 2004, by section 4(3)(b) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
-- Section 193(2): amended, on 30 June 1998, by section 45(b)–(d) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 193(2): amended, by section 21 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 193(2): amended, on 30 June 1998, by section 45(b) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, on 30 June 1998, by section 45(c) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, on 30 June 1998, by section 45(d) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 193(2): amended, on 1 May 1981, by section 21 of the Summary Proceedings Amendment Act 1980 (1980 No 84).

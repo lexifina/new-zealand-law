@@ -24,8 +24,7 @@
 
 ## History
 
-- Section 8(1)(a): amended, by section 4(1)(a) ofthe of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 8(1)(a): amended, by section 4(1)(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 - Section 8(1)(c): replaced, on 1 May 1981, by section 6 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 8(1)(e): amended, on 1 April 1975, by section 110(3) of the Children and Young Persons Act 1974 (1974 No 72).
 - Section 8(1)(e): replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Section 8(2): amended, by section 4(1)(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

@@ -6,13 +6,13 @@
 
 | *Section of Act* |  | *Offence* |
 | --- | --- | --- |
-| *Part 5—Crimes Against Public Order* |  |  |
+| *Part 5—Crimes against public order* |  |  |
 | 78A |  | Wrongful communication, retention, or copying of official information |
 | 86 |  | Unlawful assembly |
 | 87 |  | Riot |
 | 91 |  | Forcible entry and detainer |
 | 98A |  | Participation in organised criminal group |
-| *Part 6—Crimes Affecting the Administration of Law and Justice* |  |  |
+| *Part 6—Crimes affecting the administration of law and justice* |  |  |
 | 107 |  | Contravention of statute |
 | 110, 111 |  | Making false oath or statement or declaration |
 | 114 |  | Use of purported affidavit or declaration |
@@ -20,8 +20,8 @@
 | 119 |  | Breaking prison |
 | 120 |  | Escape from lawful custody |
 | 121 |  | Assisting escape from lawful custody |
-| 122 |  | Assisting escape of mentally disordered person under detention for offence |
-| *Part 7—Crimes Against Religion, Morality, and Public Welfare* |  |  |
+| 122 |  | Assisting escape of mentally defective person under detention for offence |
+| *Part 7—Crimes against religion, morality, and public welfare* |  |  |
 | 124 |  | Distribution or exhibition of indecent matter |
 | 125, 126 |  | Indecent acts |
 | 129A(2) |  | Inducing indecent act by threat |
@@ -41,7 +41,7 @@
 | 145 |  | Criminal nuisance |
 | 146 |  | Keeping place of resort for homosexual acts |
 | 150 |  | Misconduct in respect of human remains |
-| *Part 8—Crimes Against the Person* |  |  |
+| *Part 8—Crimes against the person* |  |  |
 | 153 |  | Duty of employers to provide necessaries |
 | 154 |  | Abandoning child under 6 |
 | 181 |  | Concealing dead body of child |
@@ -56,21 +56,21 @@
 | 195A |  | Failure to protect child or vulnerable adult |
 | 196 |  | Common assault |
 | 198A(2) |  | Using any firearm to resist arrest |
-| 198B |  | Commission of Crime with firearm |
+| 198B |  | Commission of crime with firearm |
 | 200(2) |  | Poisoning with intent to cause inconvenience or annoyance |
 | 202 |  | Setting traps, etc |
 | 202A |  | Possession of offensive weapons or disabling substances |
-| 202C |  | Assault with weapon. |
-| 203(2) |  | Endangering transport without intent to inure |
+| 202C |  | Assault with weapon |
+| 203(2) |  | Endangering transport without intent to injure |
 | 204A |  | Female genital mutilation |
 | 204B |  | Further offences relating to female genital mutilation |
 | 206 |  | Bigamy |
 | 207 |  | Feigned marriage |
 | 210 |  | Abduction |
-| *Part 9A—Crimes Against Personal Privacy* |  |  |
+| *Part 9A—Crimes against personal privacy* |  |  |
 | 216B |  | Prohibition on use of listening devices |
 | 216C |  | Prohibition on disclosure of private communications unlawfully intercepted |
-| 216D |  | Prohibition on dealing with listening device |
+| 216D |  | Prohibition on dealing with listening devices |
 | 216F |  | Unlawful disclosure |
 | 216H |  | Prohibition on making intimate visual recording |
 | 216I |  | Prohibition on possessing intimate visual recording in certain circumstances |
@@ -114,11 +114,13 @@
 | 269(2) and (3) |  | Intentional damage |
 | 271 |  | Waste or diversion of electricity, gas, or water |
 | 272 |  | Providing explosive to commit crime |
-| *Part 11—Threatening, Conspiring, and Attempting to Commit Offences* |  |  |
+| *Part 11—Threatening, conspiring, and attempting to commit offences* |  |  |
 | 306 |  | Threatening to kill or do grievous bodily harm |
 | 307 |  | Threatening to destroy property |
 | 308 |  | Threatening acts |
 | 309 |  | Conspiring to prevent collection of rates or taxes |
+
+> Schedule 1 Part 1: replaced, on 1 January 1962, by section 4(1)(h) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
 
 > Schedule 1 Part 1: amended, on 19 March 2012, by section 11(2) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 
@@ -168,6 +170,18 @@
 
 > Schedule 1 Part 1: amended, on 28 June 2003, by section 50(1) of the Prostitution Reform Act 2003 (2003 No 28).
 
+> Schedule 1 Part 1: amended, on 1 September 1995, by section 10(3) of the Crimes Amendment Act 1995 (1995 No 49).
+
+> Schedule 1 Part 1: amended, on 15 December 1994, by section 8 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+
+> Schedule 1 Part 1: amended, on 28 October 1986, by section 2 of the Summary Proceedings Amendment Act 1986 (1986 No 73).
+
+> Schedule 1 Part 1: amended, on 1 July 1983, by section 5 of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+
+> Schedule 1 Part 1: amended, on 1 February 1982, by section 48(2) of the Summary Offences Act 1981 (1981 No 113).
+
+> Schedule 1 Part 1: amended, on 6 August 1979, by section 6 of the Crimes Amendment Act 1979 (1979 No 5).
+
 ### Part 2: Indictable offences under other enactments
 
 | *Title of Act* |  | *Section of Act* |  | *Offence* |
@@ -175,7 +189,12 @@
 | Adoption Act 1955 |  | 27A |  | Inducing consent to an adoption |
 | Animal Welfare Act 1999 |  | 28 |  | Wilful ill-treatment of animals |
 |  |  | 28A |  | Reckless ill-treatment of animals |
+| Animals Act 1967 |  | 21 |  | Introduction into New Zealand of any organism causing disease |
+|  |  | 38 |  | Wilfully communicating disease |
+|  |  | 88 |  | Wrongful alteration of brand or approved mark |
+|  |  | 102 |  | Making knowingly false declaration |
 | Antarctica (Environmental Protection) Act 1994 |  | Part 2 |  | Mineral resource activities in Antarctica |
+| Area Health Boards Act 1983 |  | 51 |  | Offences in relation to health computer systems |
 | Arms Act 1983 |  | 44(1) |  | Selling or supplying pistol or restricted weapon to person who does not hold permit to import or to procure |
 |  |  | 45(1) |  | Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose |
 |  |  | 46(1) |  | Carrying of imitation firearm, except for lawful, proper, and sufficient purpose |
@@ -217,13 +236,17 @@
 |  |  | 461D |  | Fraudulently carrying on business, obtaining credit, or transferring property |
 | Companies Act 1993 |  | 304(6) |  | Claims by unsecured creditors |
 |  |  | 305(11) |  | Rights and duties of secured creditors |
+|  |  | 377 |  | False statements |
+|  |  | 378 |  | Fraudulent use or destruction of property |
+|  |  | 379 |  | Falsification of records |
 |  |  | 380 |  | Carrying on business fraudulently |
 |  |  | 382(4) |  | Persons prohibited from managing companies |
 |  |  | 383(6) |  | Court may disqualify directors |
-|  |  | 385(9) |  | Registrar or Financial Markets Authority may prohibit persons from managing companies. |
+|  |  | 385(9) |  | Registrar or Financial Markets Authority may prohibit persons from managing companies |
 | Companies Special Investigations Act 1958 |  | 28 |  | Destroying or altering records |
 | Compulsory Retirement Savings Scheme Referendum Act 1997 |  | 54 |  | Voting papers |
 | Copyright Act 1994 |  | 131 |  | Offences relating to making or dealing with infringing objects |
+| Cornish Companies Management Act 1974 |  | 22 |  | Destroying or altering records |
 | Corporations (Investigation and Management) Act 1989 |  | 9 |  | Information offences |
 |  |  | 17 |  | Hindering inspection |
 |  |  | 20(1) |  | Hindering investigation |
@@ -248,7 +271,9 @@
 |  |  | 209(1A) |  | Offences relating to importation or exportation of objectionable publications |
 | Designs Act 1953 |  | 42 |  | Offences in respect of designs required to be kept secret |
 |  |  | 43 |  | Falsification of register of designs, etc |
-| Distillation Act 1971 |  | 86 |  | Stealing spirits from distillery, etc |
+| Distillation Act 1908 |  | 126 |  | Stealing spirits from distillery, etc |
+|  |  | 127 |  | Obstructing officer |
+|  |  | 128 |  | Assaulting or resisting officer |
 | District Courts Act 1947 |  | 116A |  | False statement of service of documents |
 | Domestic Violence Act 1995 |  | 49(2) |  | Contravening protection order |
 | Electoral Act 1993 |  | 204F |  | Election advertisement to include promoter statement |
@@ -266,10 +291,12 @@
 | Films, Videos, and Publications Classification Act 1993 |  | 124(1) |  | Offences involving knowledge in relation to objectionable publications |
 |  |  | 127(4) |  | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
 |  |  | 131A(1) |  | Offences relating to possession of objectionable publications and involving knowledge |
-| Finance Act 1915 |  | 65 |  | Bribing officer of Customs, Officer accepting bribe or conniving at offence |
+| Finance Act 1915 |  | 65 |  | Bribing officer of Customs. Officer accepting bribe or conniving at offence |
 | Financial Advisers Act 2008 |  | 137E |  | Contravening banning order |
 |  |  | 137J |  | Breaching orders |
-| Financial Reporting Act 1993 |  | 41 |  | False statements. |
+| Financial Reporting Act 1993 |  | 41 |  | False statements |
+| Fire Services Act 1949 |  | 79(4) |  | Giving false information as to insurance on premises where fire occurs |
+| Fisheries Act 1908 |  | 63 |  | Removing boundary marks of oyster bed |
 | Fisheries Act 1996 |  | 231(1) and (2) |  | Knowingly making a false or misleading statement or using a false document to obtain a benefit |
 |  |  | 233(1) |  | Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
 |  |  | 296B(5) |  | Approved service delivery organisation knowingly falsifying information |
@@ -277,6 +304,7 @@
 | Food Act 1981 |  | 11AA |  | Contravention of Act, etc, knowing that will create risk to human health |
 | Friendly Societies Act 1909 |  | 75 |  | Wrongful supply of rules of society or branch |
 | Gambling Act 2003 |  | 353 |  | Offences involving counterfeit chips |
+| Harbours Act 1950 |  | 247 |  | Wilful damage to works |
 | Health Act 1956 |  | 69ZZR(1) |  | Offences against sections in Part 2A |
 |  |  | 69ZZT |  | Offences involving deception |
 | Human Assisted Reproductive Technology Act 2004 |  | 8(1) |  | Taking an action described in Schedule 1 |
@@ -302,13 +330,15 @@
 | Land Transfer Act 1952 |  | 225 |  | Fraudulently procuring certificate of title, etc |
 |  |  | 226 |  | Forging seal of Registrar, etc |
 |  |  | 228A |  | Fraudulent removal of records |
-| Land Transport Act 1998 |  | 32(4) |  | Driving while disqualified or contrary to limited licence or while licence suspended or revoked |
+| Land Transport Act 1998 |  | 32(4) |  | Driving while disqualified or contrary to alcohol interlock licence, zero alcohol licence, or limited licence or while licence suspended or revoked |
 |  |  | 36(1) |  | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed |
 |  |  | 36AA |  | Causing death of another person |
 |  |  | 36A(1) (a) and (2) |  | Operating a motor vehicle in a race or unnecessary exhibition of speed or acceleration in contravention of section 22A(1), and by that act or omission causing an injury to or the death of another person |
 |  |  | 36A(1)(c) and (2) |  | Without reasonable excuse, operating a motor vehicle in a manner that causes it to undergo sustained loss of traction in contravention of section 22A(3), and by that act or omission causing an injury to or the death of another person |
 |  |  | 39(1) |  | Causing injury or death while carelessly using vehicle |
 |  |  | 56(4) |  | Contravening specified breath or blood-alcohol limit |
+|  |  | 57AA(4) |  | Driving or attempting to drive a motor vehicle on a road while the proportion of alcohol exceeds specified micrograms of alcohol per litre of breath |
+|  |  | 57AA(5) |  | Driving or attempting to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood exceeds specified milligrams of alcohol per 100 millilitres of blood |
 |  |  | 58(3) |  | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
 |  |  | 60(3) |  | Failing or refusing to allow blood specimen to be taken |
 |  |  | 61(1) |  | Causing bodily injury or death while in charge of a motor vehicle and having breath alcohol exceeding 400 micrograms of alcohol per litre of breath or blood alcohol exceeding 80 milligrams of alcohol per 100 millilitres of blood |
@@ -319,21 +349,22 @@
 | Local Electoral Act 2001 |  | 123 and 124 |  | Offences in respect of official documents and voting offences |
 | Local Government Act 2002 |  | 232(2) |  | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
 | Marriage Act 1955 |  | 58 |  | Unlawful solemnisation of marriage |
-|  |  | 59 |  | Falsely pretending to be marriage celebrant |
+|  |  | 59 |  | Falsely pretending to be officiating minister |
 |  |  | 60 |  | False statements, etc |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 |  | 114 |  | Neglect or ill-treatment of proposed patients and patients |
 | Merchandise Marks Act 1954 |  | 18 |  | Contravention of Act |
 | Misuse of Drugs Act 1975 |  | 6 |  | Dealing with controlled drugs, but only where the charge relates to a Class C controlled drug |
 |  |  | 9 |  | Cultivation of prohibited plants |
-|  |  | 10 |  | Aiding offences against corresponding law of another country, but only in a case to which subsection (2)(b) applies |
+|  |  | 10 |  | Aiding offences against corresponding law of another country, but only in a case to which subsection(2)(b) applies |
 |  |  | 11 |  | Theft, etc, of controlled drugs |
 |  |  | 12 |  | Use of premises or vehicle |
 |  |  | 12A |  | Equipment, material, and substances used in production or cultivation of controlled drugs |
 |  |  | 12AB |  | Offence to knowingly import or export precursor substances for unlawful use |
 |  |  | 12B |  | Laundering proceeds of drug offences |
+| Motor-Vehicle Dealers Act 1958 |  | 24 |  | Offences in respect of money received as agent |
 | Naval and Victualling Stores Act 1908 |  | 4 |  | Destroying marks with intent to steal stores |
 |  |  | 5(1) |  | Knowingly receiving or selling marked stores |
-| New Zealand Security Intelligence Service Act 1969 |  | 12A |  | Unauthorised disclosure of Information |
+| New Zealand Security Intelligence Service Act 1969 |  | 12A |  | Unauthorised disclosure of information |
 | Passports Act 1992 |  | 29A |  | Forged and false New Zealand travel documents |
 |  |  | 30 |  | Offences relating to passport information and material |
 |  |  | 30A |  | Improper issue of New Zealand travel document |
@@ -343,6 +374,8 @@
 | Patents Act 1953 |  | 25(6) |  | Breach of secrecy as to certain inventions |
 |  |  | 26(8) |  | Unlawful publication of information as to inventions relating to atomic energy |
 |  |  | 105 |  | Falsification of register of patents |
+| Police Offences Act 1927 |  | 32 |  | Conversion or attempted conversion of motor car, etc |
+|  |  | 53A |  | Unlawfully carrying offensive weapon in a public place |
 | Prostitution Reform Act 2003 |  | 23 |  | Offence to breach prohibitions on use in prostitution of persons under 18 years |
 | Protection of Personal and Property Rights Act 1988 |  | 45(3) |  | False statement |
 | Public Service Investment Society Management Act (No 2) 1979 |  | 22 |  | Destroying or altering records |
@@ -350,6 +383,7 @@
 | Reserve Bank of New Zealand Act 1989 |  | 29 |  | Making or issuing of other bank notes or coins |
 |  |  | 176 |  | Offence against Act |
 | Residential Tenancies Act 1986 |  | 106 |  | Giving false evidence |
+| Sales Tax Act 1932–33 |  | 46 |  | Making false declaration |
 | Secret Commissions Act 1910 |  | 3 |  | Gifts to agent without consent of principal an offence |
 |  |  | 4 |  | Acceptance of such gifts by agent an offence |
 |  |  | 5 |  | Duty of agent to disclose pecuniary interest in contract |
@@ -372,6 +406,23 @@
 |  |  | 43T |  | Offence of contravening order to preserve assets |
 | Serious Fraud Office Act 1990 |  | 45 |  | Offences as to obstructing investigation, etc |
 |  |  | 46 |  | Offence to destroy, alter, or conceal records, etc |
+| Shipping and Seamen Act 1952 |  | 63 |  | Offences as to discharge of seamen |
+|  |  | 115 |  | Fraudulently obtaining property of deceased seamen or seamen left abroad |
+|  |  | 118 |  | Forcing seamen ashore |
+|  |  | 119(3) |  | Contravention of provisions as to leaving seamen behind abroad |
+|  |  | 163 |  | Misconduct endangering ship or life |
+|  |  | 177(9) |  | Offences as to official log books |
+|  |  | 181(10) |  | Offences as to engine room log books |
+|  |  | 287(3) |  | Failure to observe collision regulations |
+|  |  | 289(2) |  | Failure to render assistance after collision |
+|  |  | 297(7) |  | Failure to assist craft or persons in distress at sea |
+|  |  | 298(12) |  | Misrepresenting the nature of dangerous goods |
+|  |  | 302(1), (2) |  | Sending unseaworthy ship on a voyage |
+|  |  | 354(1) |  | Offences in respect of wreck |
+|  |  | 368(7) |  | Forgery in salvage claims |
+|  |  | 494(4) |  | Offences as to documents produced in evidence |
+|  |  | 498(2) |  | Obstructing service of documents |
+|  |  | 503(1) |  | Forging and misusing documents, etc |
 | Soil Conservation and Rivers Control Act 1941 |  | 154 |  | Wilful damage to watercourse or works |
 | Summary Proceedings Act 1957 |  | 29(2) |  | False statement of service |
 |  |  | 181(5) |  | False statement of service |
@@ -388,6 +439,8 @@
 | Trade Unions Act 1908 |  | 29 |  | Circulating false copies of rules, etc |
 | Trustee Companies Management Act 1975 |  | 20 |  | Destroying or altering records |
 | Veterinary Surgeons Act 1956 |  | 22 |  | Offences as to registration |
+
+> Schedule 1 Part 2: amended, on 10 September 2012, by section 100(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 > Schedule 1 Part 2: amended, on 17 August 2011, by section 7(2) of the Adoption Amendment Act 2011 (2011 No 60).
 
@@ -515,19 +568,25 @@
 
 > Schedule 1 Part 2: amended, on 12 May 1998, by section 13 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 
+> Schedule 1 Part 2: amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+
 > Schedule 1 Part 2: amended, on 23 January 1998, by section 56(2) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
 
 > Schedule 1 Part 2: amended, on 26 November 1997, by section 127(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
-> Schedule 1 Part 2: amended, on 29 May 1997, by section 64 of the Compulsory Retirement Savings Scheme Referendum Act 1997.
+> Schedule 1 Part 2: amended, on 29 May 1997, by section 64 of the Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13).
 
-> Schedule 1 Part 2: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27) for a reference to the Customs Act 1966.
+> Schedule 1 Part 2: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
-> Schedule 1 Part 2: amended, on 12 August 1996, by section 82 of the Criminal Investigations (Blood Samples) Act 1995 (1995 No 55).
+> Schedule 1 Part 2: amended, on 12 August 1996, by section 82 of the Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55).
 
-> Schedule 1 Part 2: amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 2(c) of the Summary Proceedings Amendment Act 1996 (1996 No 66).
+> Schedule 1 Part 2: amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 2(1)(b) of the Summary Proceedings Amendment Act 1996 (1996 No 66).
 
-> Schedule 1 Part 2: amended, on 2 July 1996, by section 20(4) of that Act.
+> Schedule 1 Part 2: amended, on 26 July 1996 (applying with respect to the 1997–98 income year and subsequent years), by section 2(1)(c) of the Summary Proceedings Amendment Act 1996 (1996 No 66).
+
+> Schedule 1 Part 2: amended, on 2 July 1996, by section 28(6) of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+
+> Schedule 1 Part 2: amended, on 2 July 1996, by section 20(4) of the Intelligence and Security Committee Act 1996 (1996 No 46).
 
 > Schedule 1 Part 2: amended, on 1 July 1996, by section 28 of the Food Amendment Act 1996 (1996 No 41).
 
@@ -535,118 +594,78 @@
 
 > Schedule 1 Part 2: amended, on 1 July 1996, by section 6 of the Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87).
 
-> Schedule 1 Part 2: amended, on 24 March 1995, by section 14 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-
 > Schedule 1 Part 2: amended, on 1 January 1995, by section 236(2) of the Copyright Act 1994 (1994 No 143).
 
 > Schedule 1 Part 2: amended, on 1 July 1994, by section 64 of the Companies Amendment Act 1993 (1993 No 108).
 
 > Schedule 1 Part 2: amended, on 1 July 1994, by section 46 of the Financial Reporting Act 1993 (1993 No 106).
 
-> Schedule 1 Part 2: amended, on 1 July 1994, by section 396 of the Companies Act 1993.
+> Schedule 1 Part 2: amended, on 1 July 1994, by section 396 of the Companies Act 1993 (1993 No 105).
 
 > Schedule 1 Part 2: amended, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
 
+> Schedule 1 Part 2: amended, on 1 July 1993, by section 32 of the Hospitals Amendment Act 1993 (1993 No 26).
+
+> Schedule 1 Part 2: amended, on 29 October 1992, by section 88(3) of the Ship Registration Act 1992 (1992 No 89).
+
 > Schedule 1 Part 2: amended, on 12 August 1991, by section 13 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+
+> Schedule 1 Part 2: amended, on 3 July 1990, by section 54 of the Serious Fraud Office Act 1990 (1990 No 51).
+
+> Schedule 1 Part 2: amended, on 16 June 1988, by section 37(8) of the Plant Variety Rights Act 1987 (1987 No 5).
+
+> Schedule 1 Part 2: amended, on 1 September 1987, by section 41(3) of the Building Societies Amendment Act 1987 (1987 No 175).
 
 > Schedule 1 Part 2: amended, on 1 August 1987, by section 7 of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 
+> Schedule 1 Part 2: amended, on 1 August 1987, by section 29(2) of the Shipping and Seamen Amendment Act 1987 (1987 No 184).
+
+> Schedule 1 Part 2: amended, on 1 February 1987, by section 144(3) of the Residential Tenancies Act 1986 (1986 No 120).
+
+> Schedule 1 Part 2: amended, on 6 June 1986, by section 5(2) of the Area Health Boards Amendment Act 1986 (1986 No 16).
+
+> Schedule 1 Part 2: amended, on 1 June 1984, by section 75 of the Arms Act 1983 (1983 No 44).
+
+> Schedule 1 Part 2: amended, on 1 September 1983, by section 75(3) of the Securities Act 1978 (1978 No 103).
+
+> Schedule 1 Part 2: amended, on 1 June 1982, by section 48(1)(i) of the Credit Contracts Act 1981 (1981 No 27).
+
+> Schedule 1 Part 2: amended, on 1 May 1981, by section 25(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+
+> Schedule 1 Part 2: amended, on 1 April 1980, by section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
+
+> Schedule 1 Part 2: amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
+
+> Schedule 1 Part 2: amended, at 9 pm on 28 June 1979, by section 22(3) of the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9).
+
+> Schedule 1 Part 2: amended, on 16 November 1977, by section 7(2) of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
+
+> Schedule 1 Part 2: amended, at 7:30 pm on 8 June 1977, by section 19(3) of the Chateau Companies Act 1977 (1977 No 4).
+
+> Schedule 1 Part 2: amended, on 7 December 1976, by section 23(2) of the Commerce Amendment Act 1976 (1976 No 67).
+
 > Schedule 1 Part 2: amended, at 7:30 pm on 14 August 1975, by section 20(3) of the Trustee Companies Management Act 1975 (1975 No 25).
 
-> Schedule 1 Part 2: amended, on 1 April 1974, by section 62 of the Accident Compensation Amendment Act (No 2) 1973.
+> Schedule 1 Part 2: amended, at 7:30 pm on 2 July 1974, by section 22(3) of the Cornish Companies Management Act 1974 (1974 No 27)
 
-> Schedule 1 Part 2: amended, on 1 April 1970, by section 129(3) of the Mental Health Act 1969 (1969 No 16).
+> Schedule 1 Part 2: amended, on 16 November 1967, by section 108(2)(a) of the Animals Act 1967 (1967 No 50).
 
-> Schedule 1 Part 2: amended, on 1 April 1969, for a reference to section 27 of the repealed Medical Practitioners Act 1950.
+> Schedule 1 Part 2: amended, on 16 November 1967, by section 108(2)(b) of the Animals Act 1967 (1967 No 50).
 
-> Schedule 1 Part 2: amended, on 1 December 1961,by section 73(1) of the Counties Amendment Act 1961.
+> Schedule 1 Part 2: amended, on 1 January 1966, by section 134 of the Building Societies Act 1965 (1965 No 44).
 
-> Schedule 1 Part 2: amended by section 108(2)(b) of that Act. This reference was impliedly repealed by section 167(1) of the Biosecurity Act 1993 (1993 No 95).
+> Schedule 1 Part 2: amended, on 1 April 1965, by section 56(4) of the Burial and Cremation Act 1964 (1964 No 75).
 
-> Schedule 1 Part 2: amended by section 5(2) of the Area Health Boards Amendment Act 1986 (1986 No 16). This reference was impliedly repealed by section 23(1) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+> Schedule 1 Part 2: amended, on 1 June 1963, by section 301(1) of the Sale of Liquor Act 1962 (1962 No 139).
 
-> Schedule 1 Part 2: amended, by a reference to the Arms Act 1983 (1983 No 44) by section 75 of that Act.
+> Schedule 1 Part 2: amended, on 1 December 1961, by section 73(1) of the Counties Amendment Act 1961 (1961 No 131).
 
-> Schedule 1 Part 2: amended, by section 170(1) of the Insolvency Act 1967 (1967 No 54).
+> Schedule 1 Part 2: amended, on 1 December 1961, by section 14(15) of the Reserves and Other Lands Disposal Act 1961 (1961 No 128).
 
-> Schedule 1 Part 2: amended by section 134 of that Act, and amended section 41(3) of the Building Societies Amendment Act 1987 (1987 No 175).
+> Schedule 1 Part 2: amended, on 1 January 1959, by section 24(2) of the Motor-Vehicle Dealers Act 1958 (1958 No 112).
 
-> The reference to the Burial and Cremation Act 1964 (1964 No 75): inserted by section 56(4) of that Act.
+> Schedule 1 Part 2: amended, on 18 September 1958, by section 28(3) of the Companies Special Investigations Act 1958 (1958 No 23).
 
-> The reference to the Casino Control Act 1990 (1990 No 62): inserted by section 119 of that Act.
+## History
 
-> The reference to the Chateau Companies Act 1977 (1977 No 4): inserted by section 19(3) of that Act.
-
-> Schedule 1 Part 2: amended by section 133(1) of that Act) by section 23(2) of the Commerce Amendment Act 1976.
-
-> The reference to the Companies Special Investigations Act 1958: inserted by section 28(3) of that Act.
-
-> The reference to the Cornish Companies Management Act 1974 (1974 No 27): inserted by section 22(3) of that Act. This reference was impliedly repealed by section 2(1)(a) of the Cornish Companies Management Repeal Act 1994 (1994 No 25).
-
-> A reference to sections 238 and 246 of the Customs Act 1966,: replaced for a reference to sections 212 and 217 of the repealed Customs Act 1913.
-
-> Schedule 1 Part 2: amended by section 6(2) of the Dangerous Drugs Amendment Act 1960. This reference: repealed by section 5(7) of the Narcotics Act 1965.
-
-> The reference to section 86 Distillation Act 1971: replaced for a reference to section 126 of the repealed Distillation Act 1908. A reference to sections 127 and 128 of the Distillation Act 1908 has been omitted as there are no corresponding provisions in the 1971 Act.
-
-> Schedule 1 Part 2: amended, on [date]by section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
-
-> Schedule 1 Part 2: amended, by section 2(1)(b) of the Summary Proceedings Amendment Act 1996 (1996 No 66) with application on the 1997-98 income year.
-
-> Schedule 1 Part 2: amended by section 100(1) of the Fire Services Act 1972 (1972 No 42).
-
-> The reference to the Fisheries Act 1908 was impliedly repealed by section 7 of the Fisheries Amendment Act 1967.
-
-> The reference to the Harbours Act 1950 was impliedly repealed by section 10 of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-
-> Schedule 1 Part 2: amended, on [date], by section 14(15) of the Reserves and Other Lands Disposal Act 1961 (1961 No 128).
-
-> Schedule 1 Part 2: amended, by section 32 of the Hospitals Amendment Act 1993 (1993 No 26).
-
-> The reference to the Land Agents Act 1953 was impliedly repealed by section 84(1) of the Real Estate Agents Act 1976 (1976 No 9).
-
-> Schedule 1 Part 2: amended by section 301(1) of the Sale of Liquor Act 1962.
-
-> The reference to section 56(2) and (4) Local Elections and Polls Act 1966: replaced for a reference to section 53(1) and (2) of the repealed Local Elections and Polls Act 1953.
-
-> Schedule 1 Part 2: amended by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
-
-> The reference to the Magistrates' Courts Act 1947 (now the District Courts Act 1947) has been omitted, the amended entry being inserted in the appropriate alphabetical order.
-
-> Schedule 1 Part 2: amended by section 2(1) of the Marriage Amendment Act 1976 (1976 No 8).
-
-> Schedule 1 Part 2: amended by section 25(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
-
-> Schedule 1 Part 2: amended by section 48(1)(i) of the Credit Contracts Act 1981 (1981 No 27).
-
-> Schedule 1 Part 2: amended by section 149 of the Motor Vehicle Dealers Act 1975 (1975 No 127).
-
-> Schedule 1 Part 2: amended by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
-
-> Schedule 1 Part 2: amended by section 28(3) of the Misuse of Drugs Act 1975 (1975 No 116).
-
-> Schedule 1 Part 2: amended by section 7(2) of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
-
-> Schedule 1 Part 2: amended, by section 18(2) of of the Overseas Investment Act 1973 (1973 No 14).
-
-> Schedule 1 Part 2: amended by section 39 of the Passports Act 1992 (1992 No 92).
-
-> Schedule 1 Part 2: amended by section 35(6) of that Act, and repealed by section 37(8) of the Plant Variety Rights Act 1987 (1987 No 5).
-
-> The reference to section 32 Police Offences Act 1927 was impliedly repealed by section 51(2) of the Summary Offences Act 1981 (1981 No 113).
-
-> Schedule 1 Part 2: amended, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-
-> Schedule 1 Part 2: amended by section 92 of the Proceeds of Crime Act 1991 (1991 No 120).
-
-> The reference to the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9): replaced for the previous reference (as inserted by section 16(3) of the Public Service Investment Society Management Act 1979) by section 22(3) of the first-mentioned Act.
-
-> Schedule 1 Part 2: amended, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 1968.
-
-> The reference to the Residential Tenancies Act 1986 (1986 No 120: inserted by section 144(3) of that Act.
-
-> Schedule 1 Part 2: amended for section 46 of the Sales Tax Act 1932-33.
-
-> The reference to the Serious Fraud Office Act 1990 (1990 No 51): inserted by section 54 of that Act.
-
-> Schedule 1 Part 2: amended by section 29(2) of the Shipping and Seamen Amendment Act 1987 (1987 No 184), and parts omitted by (on 29 October 1992) section 88(3) of the Ship Registration Act 1992 (1992 No 89).
+- Schedule 1 heading: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

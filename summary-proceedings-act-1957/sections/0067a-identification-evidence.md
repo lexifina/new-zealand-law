@@ -4,4 +4,4 @@ Where any evidence of identity is given against the defendant and the defendant 
 
 ## History
 
-- Section 67A: inserted, by section 2 of the Summary Proceedings Amendment Act 1982 (1982 No 47).
+- Section 67A: inserted, on 11 December 1982, by section 2 of the Summary Proceedings Amendment Act 1982 (1982 No 47).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 68(4): amended, by section 71(5) of this Act.
+- Section 68(4): amended, on 17 December 1976, pursuant to section 71(5).

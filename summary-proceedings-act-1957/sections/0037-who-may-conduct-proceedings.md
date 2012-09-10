@@ -6,12 +6,12 @@
 
 - **(3)** Where an information has been laid by a constable, any other constable may appear and conduct the proceedings on the informant's behalf.
 
-- **(4)** Where an information has been laid by an officer or employee of a Department of State or of a local body, any other officer or employee of that Department or of that local body, as the case may be, may appear and conduct the proceedings on the informant's behalf.
+- **(4)** Where an information has been laid by an officer or employee of a department of State or of a local body, any other officer or employee of that department or of that local body, as the case may be, may appear and conduct the proceedings on the informant's behalf.
 
-- **(5)** Where proceedings have been commenced by the filing of a notice of hearing pursuant to section 21, any officer or employee of the Department, local body, or other authority that is the informant may appear and conduct the proceedings on the informant's behalf.
+- **(5)** Where proceedings have been commenced by the filing of a notice of hearing pursuant to section 21, any officer or employee of the department, local body, or other authority that is the informant may appear and conduct the proceedings on the informant's behalf.
 
 ## History
 
-- Section 37(4): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 37(4): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 37(5): inserted, on 1 November 1987, by section 8 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 37(5): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 37(5): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).

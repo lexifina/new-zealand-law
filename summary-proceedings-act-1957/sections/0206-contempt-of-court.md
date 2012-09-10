@@ -13,5 +13,6 @@ any constable or officer of the Court, with or without the assistance of any oth
 ## History
 
 - Section 206: amended, on 30 June 1998, by section 52 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 206: amended, by section 3(a) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
-- Section 206: amended, by section 3(b) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206: amended, on 13 January 1983, by section 3(a) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206: amended, on 13 January 1983, by section 3(b) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206(a): amended, on 30 June 1998, by section 52 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

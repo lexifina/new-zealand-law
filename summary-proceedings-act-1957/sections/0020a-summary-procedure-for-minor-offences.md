@@ -87,5 +87,5 @@
 - Section 20A(10)(b): replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 20A(12): replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 20A(12)(a): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 20A(13): replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989.
+- Section 20A(13): replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Section 20A(14): amended, on 17 December 1976, pursuant to section 71(5).

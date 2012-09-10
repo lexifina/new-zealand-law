@@ -11,10 +11,10 @@
 
 ## History
 
-- Section 116(1): amended, by section 2(3) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(1): amended, on 17 December 1985, by section 2(3) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
+- Section 116(1A) inserted, on 17 December 1985, by section 2(4) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
 - Section 116(1A): amended, on 29 June 2009, by section 40(1) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Section 116(1A): amended, by section 12 of the Summary Proceedings Amendment Act 1991 (1991 No 105).
-- Section 116(1A): inserted, by section 2(4) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
-- Section 116(3): amended, by section 2(5)of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(3) amended, on 17 December 1985, by section 2(5) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
 - Section 116(3): amended, by section 13(b) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 116(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

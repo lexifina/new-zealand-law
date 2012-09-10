@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-The eprint incorporates all the amendments to the Act as at 1 August 2012.
+The eprint incorporates all the amendments to the Act as at 10 September 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -37,7 +37,7 @@ Adoption Amendment Act 2011 (2011 No 60): section 7(2)
 
 Summary Proceedings Amendment Act 2011
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(2), (3)
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
@@ -113,6 +113,8 @@ Securities Markets Amendment Act 2006 (2006 No 47): section 14
 
 Securities Amendment Act 2006 (2006 No 46): section 25
 
+Summary Proceedings Amendment Act 2006
+
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
 Overseas Investment Act 2005 (2005 No 82): section 75
@@ -166,3 +168,203 @@ Crown Organisations (Criminal Liability) Act 2002 (2002 No 37): sections 29–3
 Passports Amendment Act 2002 (2002 No 24): section 12(1)
 
 Sentencing Act 2002 (2002 No 9): section 186
+
+Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104): section 14(1)
+
+Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 40
+
+Local Electoral Act 2001 (2001 No 35): section 151
+
+Summary Proceedings Amendment Act 2000 (2000 No 82): section 4(1)
+
+Referenda (Postal Voting) Act 2000 (2000 No 48): section 81
+
+Legal Services Act 2000 (2000 No 42): section 128
+
+Bail Act 2000 (2000 No 38): section 74(2)
+
+Animal Welfare Act 1999 (1999 No 142): section 194
+
+Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140): section 77
+
+Personal Property Securities Act 1999 (1999 No 126): section 191(1)
+
+Fisheries Act 1996 Amendment Act 1999 (1999 No 101):  section 87(2)
+
+Extradition Act 1999 (1999 No 55): section 111
+
+Biosecurity Amendment Act 1999 (1999 No 29): section 6
+
+Summary Proceedings Amendment Act 1999
+
+Accident Insurance Act 1998 (1998 No 114): section 415(1)
+
+Land Transport Act 1998 (1998 No 110): section 215(1)
+
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
+
+Summary Proceedings Amendment Act (No 3) 1998
+
+Summary Proceedings Amendment Act (No 2) 1998
+
+Summary Proceedings Amendment Act 1998
+
+Misuse of Drugs Amendment Act 1998 (1998 No 14): section 13
+
+Postal Services Act 1998 (1998 No 2): section 62(1)
+
+Harassment Act 1997 (1997 No 92): section 44
+
+Biosecurity Amendment Act 1997 (1997 No 89): section 127(2)
+
+Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13): section 64
+
+Summary Proceedings Amendment Act (No 2) 1996
+
+Fisheries Act 1996 (1996 No 88): section 316(1)
+
+Summary Proceedings Amendment Act 1996 (1996 No 66)
+
+Inspector-General of Intelligence and Security Act 1996 (1996 No 47): section 28(6)
+
+Intelligence and Security Committee Act 1996 (1996 No 46): section 20(4)
+
+Food Amendment Act 1996 (1996 No 41): section 28
+
+Customs and Excise Act 1996 (1996 No 27): section 289(1)
+
+Dog Control Act 1996 (1996 No 13): section 79
+
+Medical Practitioners Act 1995 (1995 No 95): section 143(1)
+
+Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87)
+
+Summary Proceedings Amendment Act 1995
+
+Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55): section 82
+
+Crimes Amendment Act 1995 (1995 No 49): section 10(3)
+
+Government Superannuation Fund Amendment Act 1995 (1995 No 28): section 31
+
+Summary Proceedings Amendment Act 1994 (1994 No 161)
+
+Copyright Act 1994 (1994 No 143): section 236(2)
+
+Antarctica (Environmental Protection) Act 1994 (1994 No 119): section 56(2)
+
+Companies Amendment Act 1993 (1993 No 108): section 64
+
+Financial Reporting Act 1993 (1993 No 106): section 46
+
+Companies Act 1993 (1993 No 105): section 396
+
+Summary Proceedings Amendment Act 1993
+
+Privacy Act 1993 (1993 No 28): section 129(1)
+
+Hospitals Amendment Act 1993 (1993 No 26): section 32
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
+
+Ship Registration Act 1992 (1992 No 89): section 88(3)
+
+Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105)
+
+Trade in Endangered Species Amendment Act 1991 (1991 No 100): section 13
+
+Legal Services Act 1991 (1991 No 71): section 159(2)
+
+Summary Proceedings Amendment Act 1991 (1991 No 62)
+
+Weights and Measures Amendment Act 1991 (1991 No 9): section 21
+
+Serious Fraud Office Act 1990 (1990 No 51): section 54
+
+Regulations (Disallowance) Act 1989 (1989 No 143): section 11
+
+Children, Young Persons, and Their Families Act 1989 (1989 No 24): section 449
+
+Summary Proceedings Amendment Act 1989 (1989 No 21)
+
+Transport Amendment Act (No 2) 1988 (1988 No 170): section 18
+
+Shipping and Seamen Amendment Act 1987 (1987 No 184): section 29(1), (2)
+
+Building Societies Amendment Act 1987 (1987 No 175): section 41(3)
+
+Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172)
+
+Summary Proceedings Amendment Act 1987
+
+Plant Variety Rights Act 1987 (1987 No 5): section 37(8)
+
+Residential Tenancies Act 1986 (1986 No 120): section 144(3)
+
+Summary Proceedings Amendment Act 1986 (1986 No 73)
+
+Area Health Boards Amendment Act 1986 (1986 No 16): section 5(2)
+
+Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191)
+
+Criminal Justice Act 1985 (1985 No 120): section 150(1)
+
+Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55)
+
+Summary Proceedings Amendment Act 1985 (1985 No 51)
+
+Arms Act 1983 (1983 No 44): section 75
+
+Crimes Amendment Act (No 2) 1982 (1982 No 157): section 5
+
+Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131)
+
+Summary Proceedings Amendment Act 1982 (1982 No 47)
+
+Summary Offences Act 1981 (1981 No 113): section 48(2)
+
+Credit Contracts Act 1981 (1981 No 27): section 48(1)(i)
+
+Transport Amendment Act 1980 (1980 No 96): sections 15(1), 17(1), (3)
+
+Summary Proceedings Amendment Act 1980 (1980 No 84)
+
+District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
+
+Local Government Amendment Act 1979 (1979 No 59): section 8(3)
+
+Public Service Investment Society Management Act (No 2) 1979 (1979 No 9): section 22(3)
+
+Crimes Amendment Act 1979 (1979 No 5): section 6
+
+Securities Act 1978 (1978 No 103): section 75(3)
+
+New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50): section 7(2)
+
+Chateau Companies Act 1977 (1977 No 4): section 19(3)
+
+Commerce Amendment Act 1976 (1976 No 67): section 23(2)
+
+Trustee Companies Management Act 1975 (1975 No 25): section 20(3)
+
+Cornish Companies Management Act 1974 (1974 No 27): section 22(3)
+
+Animals Act 1967 (1967 No 50): section 108(2)
+
+Customs Act 1966 (1966 No 19): section 311(1)
+
+Building Societies Act 1965 (1965 No 44): section 134
+
+Burial and Cremation Act 1964 (1964 No 75): section 56(4)
+
+Sale of Liquor Act 1962 (1962 No 139): section 301(1)
+
+Counties Amendment Act 1961 (1961 No 131): section 73(1)
+
+Reserves and Other Lands Disposal Act 1961 (1961 No 128): section 14(15)
+
+Summary Proceedings Amendment Act 1961 (1961 No 44)
+
+Motor-Vehicle Dealers Act 1958 (1958 No 112): section 24(2)
+
+Companies Special Investigations Act 1958 (1958 No 23): section 28(3)

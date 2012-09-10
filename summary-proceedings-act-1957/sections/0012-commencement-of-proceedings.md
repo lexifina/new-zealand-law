@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 12(1): amended, by section 7(2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 12(1): amended, on 1 November 1981, by section 17(1) of the Transport Amendment Act 1980 (1980 No 96).

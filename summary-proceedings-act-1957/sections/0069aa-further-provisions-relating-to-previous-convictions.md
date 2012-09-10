@@ -14,7 +14,7 @@
 
   - **(a)** be sufficient evidence of the conviction without proof of the signature or official character of the person appearing to have signed the certificate; and
 
-  - **(b)** in the absence of evidence to the contrary, if the name of the offender stated in the certificate is the name of the defendant, constitute *prima facie* evidence that the offender so stated is the defendant.
+  - **(b)** in the absence of evidence to the contrary, if the name of the offender stated in the certificate is the name of the defendant, constitute prima facie evidence that the offender so stated is the defendant.
 
 - **(4)** The mode of proving a previous conviction authorised by this section shall be in addition to, and not in exclusion of, any other mode authorised by law.
 

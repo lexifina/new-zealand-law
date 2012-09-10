@@ -43,7 +43,7 @@
 - Section 203(2)(h): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 203(2)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 203(2)(j): inserted, by section 18 of the Summary Proceedings Amendment Act 1976 (1976 No 169).
-- Section 203(2)(k): inserted, on 10 December 1988, by section 18(2) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
+- Section 203(2)(k): replaced, on 11 December 1988, by section 18(2) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
 - Section 203(2)(l): inserted, on 9 October 2006, by section 28(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 203(2)(m): inserted, on 9 October 2006, by section 28(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 203(2)(n): inserted, on 9 October 2006, by section 28(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

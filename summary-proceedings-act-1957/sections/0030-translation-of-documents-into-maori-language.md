@@ -1,3 +1,7 @@
 # Section 30: Translation of documents into Maori language
 
-Where a document is served on any person who is a Maori within the meaning of the Maori Affairs Act 1953, the provisions of the rules for the time being in force under the District Courts Act 1947 relating to translations of documents served on Maoris in civil proceedings shall apply.
+Where a document is served on any person who is a Maori within the meaning of Te Ture Whenua Maori Act 1993, the provisions of the rules for the time being in force under the District Courts Act 1947 relating to translations of documents served on Maoris in civil proceedings shall apply.
+
+## History
+
+- Section 30: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

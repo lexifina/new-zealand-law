@@ -21,5 +21,6 @@
 ## History
 
 - Section 106B: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 106B *employing department*: amended, on 2 October 2001, by section 40 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 106B *employing department* paragraph (b): replaced, on 1 October 1995, by section 31 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 106B(1) *employing department* paragraph (b)(i): amended, on 2 October 2001, by section 40 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 106B(3): replaced, on 13 February 2012, by section 39 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

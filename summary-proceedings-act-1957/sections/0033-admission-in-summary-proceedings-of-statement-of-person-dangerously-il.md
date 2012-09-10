@@ -11,3 +11,4 @@ Any statement taken under section 164 (which relates to statements of persons da
 - Section 33: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 33: amended on 1 January 2001, by section 4(1) of the Summary Proceedings Amendment Act 2000 (2000 No 82).
 - Section 33(b): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 33(b): amended on 1 January 2001, by section 4(1) of the Summary Proceedings Amendment Act 2000 (2000 No 82).

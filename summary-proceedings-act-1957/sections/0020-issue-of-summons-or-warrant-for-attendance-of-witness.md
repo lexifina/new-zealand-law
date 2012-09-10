@@ -36,7 +36,7 @@
 
 - Section 20(1): amended, on 30 June 1998, by section 5 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 20(1A): inserted, on 29 June 2009, by section 40(1) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Section 20(3): amended, on 20 May 1981, by section 7 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 20(3): amended, on 1 May 1981, by section 7 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 20(4): amended, on 1 September 1993, by section 3 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Section 20(4A): replaced, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
 - Section 20(4B): replaced, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).

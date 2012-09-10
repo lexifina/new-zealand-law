@@ -2,19 +2,19 @@
 
 ## 1: Information or complaint where defendant is to be proceeded against summarily
 
-*Made under S 15*
+*Made under s 15*
 
 I, [*full name*], of [*address, occupation*], say on oath that (*I have just cause to suspect, and do suspect, that) (*within the previous (6) months, namely) on [*date*], at [*place*], [*full name*], of [*address, occupation*], *who was born on [*date*], [*here set out the substance of the offence or matter of complaint*] (*being an offence punishable summarily). [*Here add section and statute applicable.*]
 
 Signature:
 
-(Informant/Complainant*)
+(Informant or complainant)
 
 Sworn before me at [*place*] this [*date*]
 
 Signature:
 
-District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not being a constable)*)
+District Court Judge, Justice of the Peace, Community Magistrate, Registrar (not being a constable).
 
 | *Delete if inapplicable. |
 | --- |
@@ -25,7 +25,7 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 
 *Made under s 145(2)*
 
-I, [*full name*], of [*address, occupation*], say on oath that (*I have just cause to suspect, and do suspect, that at [*place*] on [*full name*], of [*address, occupation*], *who was born on [*date*], [*here set out the nature of the offence*], being an indictable. [*Here add section and statute applicable.*]
+I, [*full name*], of [*address, occupation*], say on oath that I have just cause to suspect, and do suspect, that at [*place*] on [*date*] [*full name*], of [*address, occupation*], *who was born on [*date*], [*here set out the nature of the offence*], being an indictable offence. [*Here add section and statute applicable.*]
 
 Signature:
 
@@ -35,7 +35,7 @@ Sworn before me at [*place*] this [*date*]
 
 Signature:
 
-District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not being a constable)*)
+District Court Judge, Justice of the Peace, Community Magistrate, Registrar (not being a constable).
 
 | *Delete if inapplicable. |
 | --- |
@@ -44,4 +44,4 @@ District Court Judge/Justice of the Peace/Community Magistrate/ Registrar (not b
 
 ## History
 
-- Schedule 2: inserted, on 15 December 1994, by section 9 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Schedule 2: replaced, on 15 December 1994, by section 9 of the Summary Proceedings Amendment Act 1994 (1994 No 161).

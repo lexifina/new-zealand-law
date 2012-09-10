@@ -16,7 +16,7 @@
 
     - **(ii)** the informant has not received at that address a notice requesting a hearing in respect of the offence,—
 
-  the informant may serve on the person or one of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
+  the informant may serve on the person or 1 of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
 
 - **(2AA)** The reminder notice referred to in subsection (2) and subsection (3C) must,—
 
@@ -102,7 +102,7 @@
 
 - **(6)** A notice requesting a hearing in respect of an infringement offence must—
 
-  - **(a)** be in writing signed by the person or one of the persons served with the infringement notice in respect of the offence, or a copy of the infringement notice; and
+  - **(a)** be in writing signed by the person or 1 of the persons served with the infringement notice in respect of the offence, or a copy of the infringement notice; and
 
   - **(b)** be delivered to the informant at the address specified in the infringement notice before or within 28 days after service of a reminder notice in respect of the offence, or within such further time as the informant may allow.
 
@@ -150,7 +150,7 @@
 
 ## History
 
-- Section 21: inserted, on 1 November 1981, by section 16 of the Transport Amendment Act 1980 (1980 No 84).
+- Section 21: replaced, on 1 November 1987, by section 5 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 21(1)(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2): replaced, on 1 April 1985, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 21(2): amended, on 9 October 2006, by section 5(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

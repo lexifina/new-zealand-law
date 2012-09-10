@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 69: replaced, inserted, on 15 December 1994, by section 4(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 69: replaced, on 15 December 1994, by section 4(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).

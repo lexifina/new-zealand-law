@@ -47,7 +47,7 @@
 - Section 124(3A): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 124(3B): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 124(3C): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 124(3D): inserted, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
+- Section 124(3D): inserted, on 5 June 1989, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
 - Section 124(5): replaced, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 124(6): inserted, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 124(7): inserted, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

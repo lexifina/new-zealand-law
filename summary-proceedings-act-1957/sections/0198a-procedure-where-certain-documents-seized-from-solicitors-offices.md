@@ -46,5 +46,5 @@
 
 ## History
 
-- Section 198A: inserted, by section 2 of the Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
+- Section 198A: inserted, on 13 March 1985, by section 2 of the Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
 - Section 198A(1): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

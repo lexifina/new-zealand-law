@@ -64,7 +64,7 @@
 
   - **(b)** a person who files a notice of prosecution pursuant to section 20A(2); and
 
-  - **(c)** in relation to an infringement offence for which an infringement notice has been issued, the Department, local body, or other authority in or by which the officer or employee who issued the notice was employed
+  - **(c)** in relation to an infringement offence for which an infringement notice has been issued, the department, local body, or other authority in or by which the officer or employee who issued the notice was employed
 
   **infringement fee**, in relation to an infringement offence, means the amount fixed as the infringement fee for the offence by or under the Act under which the offence is created
 
@@ -123,17 +123,17 @@
 - Section 2(1) *bank*: inserted, on 1 November 1998, by section 2 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 2(1) *benefit*: inserted, on 1 November 1998, by section 2 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 2(1) *benefit* paragraph (b)(iv): replaced, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 2(1) *committal for trial*: inserted, on 1 May 1981, by section 3 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 2(1) *committal for trial*: inserted, on 1 May 1981, by section 3(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) *committal for trial*: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) *constable*: replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *Court nearest to the committing Court*: inserted, on 1 May 1981, by section 3(1) and (2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 2(1) *Court nearest to the committing Court*: inserted, on 1 May 1981, by section 3(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 2(1) *Crown organisation*: inserted, on 18 October 2002, by section 29(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2(1) *defendant*: replaced, on 1 November 1980, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 2(1) *defendant*: replaced, on 1 November 1981, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
 - Section 2(1) *defendant* paragraph (c): replaced, on 1 November 1987, by section 2(1) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *defendant* paragraph (c): amended, on 18 October 2002, by section 29(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) *defendant* paragraph (d): inserted, on 18 October 2002, by section 29(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2(1) *informant*: replaced, on 1 November 1980, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
-- Section 2(1) *informant* paragraph (c): replaced, on 1 November 1987, by section 2(1) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 2(1) *informant*: replaced, on 1 November 1981, by section 15(1) of the Transport Amendment Act 1980 (1980 No 96).
+- Section 2(1) *informant* paragraph (c): replaced, on 1 November 1987, by section 2(2) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *informant* paragraph (c): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2(1) *infringement fee*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *infringement notice*: replaced, on 1 July 1996, by section 79 of the Dog Control Act 1996 (1996 No 13).

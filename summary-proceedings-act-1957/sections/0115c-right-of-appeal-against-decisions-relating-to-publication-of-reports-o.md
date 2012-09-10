@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 115C: inserted, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 115C: inserted, on 17 December 1985, by section 2(1) of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
 - Section 115C(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).

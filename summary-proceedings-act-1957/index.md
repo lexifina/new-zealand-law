@@ -157,8 +157,6 @@
 
 > Part 3: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
-> Part 3 header: replaced, pursuant to 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-
 > Heading: inserted, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 > Heading: inserted, on 13 February 2012, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
@@ -457,9 +455,9 @@
 
 - [Section 167: Place of committal](sections/0167-place-of-committal.md)
 - [Section 168: Obligations of prosecutor to file formal written statements within certain period](sections/0168-obligations-of-prosecutor-to-file-formal-written-statements-within-cer.md)
-- [Section 168A: Court to which defendant to be committed](sections/0168a-court-to-which-defendant-to-be-committed.md) *(repealed)*
 - [Section 168AA: High Court Judge to determine Court of trial in certain cases](sections/0168aa-high-court-judge-to-determine-court-of-trial-in-certain-cases.md) *(repealed)*
 - [Section 168AB: Notice of transfer of case to District Court](sections/0168ab-notice-of-transfer-of-case-to-district-court.md) *(repealed)*
+- [Section 168A: Court to which defendant to be committed](sections/0168a-court-to-which-defendant-to-be-committed.md) *(repealed)*
 - [Section 168B: Defendant to be warned as to law relating to notice of alibi](sections/0168b-defendant-to-be-warned-as-to-law-relating-to-notice-of-alibi.md) *(repealed)*
 - [Section 168C: Defendant to be advised of his right to apply for trial before a Judge without a jury](sections/0168c-defendant-to-be-advised-of-his-right-to-apply-for-trial-before-a-judge.md) *(repealed)*
 - [Section 169: Standard committal is not hearing and does not involve prosecutor's or defendant's presence](sections/0169-standard-committal-is-not-hearing-and-does-not-involve-prosecutor-s-or.md)
@@ -566,7 +564,7 @@
 
 ### Part 7: Protection of Justices and Community Magistrates
 
-> Heading: replaced, on 20 May 2004, by section 3 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+> Part 7 heading: replaced, on 20 May 2004, by section 3 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 
 - [Section 193: No action against Justice unless act in excess of jurisdiction or without jurisdiction](sections/0193-no-action-against-justice-unless-act-in-excess-of-jurisdiction-or-with.md)
 - [Section 194: No action against Justice or Community Magistrate to be brought in District Court](sections/0194-no-action-against-justice-or-community-magistrate-to-be-brought-in-dis.md)

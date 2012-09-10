@@ -7,7 +7,8 @@
 
 - **(2)** Except in any case in which subsection (7) or section 66A(1) applies, the Court shall, before the charge is gone into in respect of an offence to which this section applies, inform the defendant of the right conferred on him by subsection (1) by causing him to be addressed to the following effect:
 
-  This case is one where you have a choice of being tried here in this Court or of being tried by a Judge and jury Do you wish to be tried by a jury or by this Court?
+  This case is one where you have a choice of being tried here in this Court or of being tried by a Judge and jury.
+  Do you wish to be tried by a jury or by this Court?
 
   .
 
@@ -42,13 +43,13 @@
 ## History
 
 - Section 66(1A): inserted, on 1 November 1998, by section 10(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 66(2): replaced, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 of the Judicature Amendment Act 1979) were omitted by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 66(2): replaced, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 of the Judicature Amendment Act 1979) were omitted by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): replaced, on 23 November 1973, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117)
 - Section 66(2): amended, on 1 November 1998, by section 10(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 66(2): amended, on 1 May 1981, by section 8(1) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 66(5A): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(5B): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(6): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 66(6): amended, on 20 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(6): amended, on 1 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 - Section 66(6): amended, by section 20(1) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 66(6) proviso: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(6) proviso: amended, on 30 June 1998, by section 17 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
