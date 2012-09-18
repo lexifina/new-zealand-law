@@ -372,6 +372,8 @@ Learning Media Limited
 
 Learning State Limited
 
+Management agencies under the Biosecurity Act 1993, if they are corporate bodies, in their role under pest management plans or pathway management plans
+
 Maori Heritage Council
 
 Maori Purposes Fund Board
@@ -779,6 +781,8 @@ Te Waka Toi
 > Schedule 1 Part 2 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
 > Schedule 1 Part 2 Legal Services Board: repealed, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
+
+> Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by section 89 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 > Schedule 1 Part 2 Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
