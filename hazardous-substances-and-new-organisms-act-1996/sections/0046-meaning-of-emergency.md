@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of section 30(c) and sections 47 to 49, **emergency** means—
 
-  - **(a)** an event involving the release of a new organism for which a national pest management strategy has been approved under section 68 of the Biosecurity Act 1993; or
+  - **(a)** an event involving the release of a new organism for which a national pest management plan has been approved under section 66 of the Biosecurity Act 1993; or
 
   - **(b)** a state of emergency declared under the Civil Defence Emergency Management Act 2002; or
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 46(1)(a): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 46(1)(b): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
