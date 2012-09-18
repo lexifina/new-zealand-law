@@ -1,6 +1,6 @@
 # Section 44A: Delegation of powers by Director-General
 
-- **(1)** The Director-General may from time to time, either generally or particularly, delegate to such officer or officers or employee or employees of the Department as he thinks fit all or any of the powers exercisable by him under this Act, including the power of delegation conferred by this section, but, except as provided in section 44 of this Act, not including any powers delegated to him under any other provision of this Act.
+- **(1)** The Director-General may from time to time, either generally or particularly, delegate to such officer or officers or employee or employees of the Department as he thinks fit all or any of the powers exercisable by him under this Act, including the power of delegation conferred by this section, but, except as provided in section 44, not including any powers delegated to him under any other provision of this Act.
 
 - **(2)** Subject to any general or special directions given or conditions attached by the Director-General, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
 
@@ -14,5 +14,9 @@
 
 ## History
 
-- Section 44A and the heading Powers of Secretary were inserted by section 2 of the Wildlife Amendment Act 1968.
-- In subsections (1), (2), (5) and (6) the word Director-General was substituted, as from 1 April 1987, for the word Secretary pursuant to section 65(1) Conservation Act 1987 (1987 No 65).
+- Section 44A: inserted, on 13 December 1968, by section 2 of the Wildlife Amendment Act 1968 (1968 No 120).
+- Section 44A heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 44A(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 44A(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 44A(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 44A(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

@@ -4,4 +4,4 @@ Notwithstanding anything to the contrary in section 14 of the Summary Proceeding
 
 ## History
 
-- Sections 68A and 68B were inserted, as from 1 October 1996, by section 316(1) Fisheries Act 1996 (1996 No 88). *See* clause 2 Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
+- Section 68A: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).

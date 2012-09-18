@@ -4,4 +4,4 @@ Every person who, without lawful authority, breaches or fails to comply with any
 
 ## History
 
-- Section 64 was substituted, as from 15 October 2000, by section 8 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 64: replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 24 and the preceding heading were repealed, as from 31 May 1990, pursuant to section 74(2) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24: repealed, on 10 April 1990, by section 73(2) of the Conservation Law Reform Act 1990 (1990 No 31).

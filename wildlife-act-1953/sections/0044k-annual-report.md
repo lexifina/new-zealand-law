@@ -6,5 +6,5 @@
 
 ## History
 
-- Sections 44B to 44L and preceding heading were inserted, as from 17 May 1993, by section 4 Wildlife Amendment Act 1993 (1993 No 39).
-- Subsection (2) was substituted, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 44K: inserted, on 17 May 1993, by section 4 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 44K(2): replaced, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

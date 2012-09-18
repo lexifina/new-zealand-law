@@ -1,31 +1,21 @@
 # Schedule 2: Partially protected wildlife
 
-*Made under Section 5*
+*Made under s 5*
 
 Brown skua (*Catharacta antarctica lonnbergi*): on Chatham Islands only
 
-Little owl (*Athene noctua*).
+Little owl (*Athene noctua*)
 
 Silvereye (*Zosterops lateralis*)
 
 > Schedule 2: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
-> Schedule 2—
+> Schedule 2: amended, on 27 November 1986, by regulation 2 of the Wildlife Order (No 2) 1986 (SR 1986/330).
 
-> Insert:
+> Schedule 2: amended, on 13 February 1986, by regulation 4of the Wildlife Order 1986 (SR 1986/7).
 
-> Black shag (Phalacrocorax carbo): R 4 of 1986/7.
+> Schedule 2: amended, on 25 June 1970, by regulation 3 of the Wildlife Order 1970 (SR 1970/124).
 
-> Harrier hawk (Circus approximans): R 4 of Regulations 1986/7.
+> Schedule 2: amended, on 25 June 1970, by regulation 4 of the Wildlife Order 1970 (SR 1970/124).
 
-> Omit:
-
-> Kea (Nestor notabilis): R 2 of 1986/330.
-
-> Black-backed gull (Larus dominianus): This bird was omitted from this schedule and included in Schedule 5 by regulation 5 of SR 1970/124. *See* regulation 2 of SR 1970/124.
-
-> Hawk—
-
-> Bush hawk (Falco novae-seelandia): This bird was omitted from this Schedule by regulation 3 of SR 1970/124. *See* regulation 2 of SR 1970/124.
-
-> Kea (Nestor notabilis), little owl (Athene notua): These birds were omitted from Schedule 5 and inserted in this Schedule by regulation 4 of SR 1970/124. *See* regulation 2 of SR 1970/124.
+> Schedule 2: amended, on 25 June 1970, by regulation 5 of the Wildlife Order 1970 (SR 1970/124).

@@ -12,11 +12,11 @@
 
 - **(2)** For the purposes of this section—
 
-  - **(a)** A bird shall be deemed to be not in flight at any time when it is alighting on or rising from any water or land or any vegetation or structure in or on any water or on any land and any part of the bird is in contact with the water or land or vegetation or structure:
+  - **(a)** a bird shall be deemed to be *not in flight* at any time when it is alighting on or rising from any water or land or any vegetation or structure in or on any water or on any land and any part of the bird is in contact with the water or land or vegetation or structure:
 
-  - **(b)** Subject to paragraph (a) of this subsection, a bird shall be deemed to be in flight at all times when it is airborne, including times when it is soaring or banking or swooping, and whether its wings are in motion or not.
+  - **(b)** subject to paragraph (a), a bird shall be deemed to be *in flight* at all times when it is airborne, including times when it is soaring or banking or swooping, and whether its wings are in motion or not.
 
 ## History
 
-- Subsection (1) was substituted, and subsection (1A) was inserted, as from 15 October 2000, by section 8 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Subsection (1) was amended by section 7 Wildlife Amendment Act 1983 (1983 No 48), by inserting after the words this Act the words or except in such circumstances and at such times, areas, and places and subject to such conditions as may from time to time be authorised pursuant to a notification given by the Minister.
+- Section 22(1): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 22(1A): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

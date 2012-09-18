@@ -6,11 +6,11 @@
 
 - **(3)** Any person who, in accordance with any concession or other consent of the Minister,—
 
-  - **(a)** Has erected any structure or facility in any sanctuary, refuge, or reserve; or
+  - **(a)** has erected any structure or facility in any sanctuary, refuge, or reserve; or
 
-  - **(b)** Uses for camping sites or for parking places for vehicles any part of any sanctuary, refuge, or reserve; or
+  - **(b)** uses for camping sites or for parking places for vehicles any part of any sanctuary, refuge, or reserve; or
 
-  - **(c)** Carries on any activity in any sanctuary, refuge, or reserve—
+  - **(c)** carries on any activity in any sanctuary, refuge, or reserve—
 
   may, subject to the relevant conservation management strategy or conservation management plan (if any) and the terms and conditions (if any) of the concession document or other consent concerned, impose a reasonable charge in respect of the carrying on or products of the activity.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 14AA was inserted, as from 1 July 1996, by section 3(1) Wildlife Amendment Act 1996 (1996 No 2). *See* also section 3(2) to (4) of that Act as to the granting of concessions.
+- Section 14AA: inserted, on 1 July 1996, by section 3(1) of the Wildlife Amendment Act 1996 (1996 No 2).

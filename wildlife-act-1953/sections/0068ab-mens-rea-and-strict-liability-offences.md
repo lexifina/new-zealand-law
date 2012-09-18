@@ -30,10 +30,10 @@
 
   - **(f)** section 65(2) (which relates to receiving wildlife):
 
-  - **(g)** section 66(2) (which relates to failing to give a name and address, or giving a false name and address).
+  - **(g)** 6section 6(2) (which relates to failing to give a name and address, or giving a false name and address).
 
 - **(6)** Sections 63A and 63B continue to apply as if this section had not been enacted.
 
 ## History
 
-- Section 68AB was inserted, as from 15 October 2000, by section 7 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 68AB: inserted, on 15 October 2000, by section 7 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

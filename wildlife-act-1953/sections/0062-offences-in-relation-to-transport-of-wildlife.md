@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 15 October 2000, by section 8 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 62(2): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

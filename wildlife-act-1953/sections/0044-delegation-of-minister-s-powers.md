@@ -16,6 +16,6 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 19 September 1980, by section 8 of the Wildlife Amendment Act 1980 (1980 No 17).
-- In subsection (1) the word Director-General was substituted, as from 1 April 1987, for the word Secretary pursuant to section 65(1) Conservation Act 1987 (1987 No 65).
-- Subsection (1A) was amended by section 79 Conservation Law Reform Act 1990 (1990 No 31) by substituting the words any body or person for the words any society, or body, or person.
+- Section 44(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 44(1A): inserted, on 19 September 1980, by section 8 of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 44(1A): amended, on 10 April 1990, by section 79 of the Conservation Law Reform Act 1990 (1990 No 31).

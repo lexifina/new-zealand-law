@@ -16,10 +16,10 @@
 
   - **(c)** in respect of an offence committed in relation to game, is liable on conviction to the penalty set out in section 67E(3).
 
-- **(2)** Nothing in subsection (1) of this section applies in respect of any marine wildlife.
+- **(2)** Nothing in subsection (1) applies in respect of any marine wildlife.
 
 ## History
 
-- Subsection (1) was substituted and subsection (1A) inserted, as from 15 October 2000, by section 8 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Subsection (1)(b) was amended by section 9 of the Wildlife Amendment Act 1964 by inserting the words Buys or.
-- Subsection (2) was inserted, as from 1 October 1996, by section 316(1) Fisheries Act 1996 (1996 No 88). *See* clause 2 Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
+- Section 63(1): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 63(1A): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 63(2): inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).

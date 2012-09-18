@@ -4,7 +4,7 @@ A person convicted of an offence under section 56(4) (which relates to liberatin
 
 - **(a)** in the case of an individual,—
 
-  - **(i)** to imprisonment for a term not exceeding 6 months; or
+  - **(i)** to imprisonment for a term not exceeding 6 months; or
 
   - **(ii)** to a fine not exceeding $100,000 plus a further fine not exceeding $5,000 for each head of wildlife in respect of which the offence is committed:
 
@@ -12,4 +12,4 @@ A person convicted of an offence under section 56(4) (which relates to liberatin
 
 ## History
 
-- Sections 67A to 67H were inserted, as from 15 October 2000, by section 6 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67B: inserted, on 15 October 2000, by section 6 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

@@ -1,6 +1,6 @@
 # Schedule 8: Wildlife not protected but may be kept, bred, or farmed in captivity pursuant to regulations made under principal Act or by Minister's direction
 
-*Made under Sections 7C, 41(2), 72(2B)*
+*Made under ss 7C, 41(2), 72(2B)*
 
 Ferret (family Mustelidae)
 
@@ -14,4 +14,4 @@ Weasel (family Mustelidae)
 
 ## History
 
-- New Schedule 8 was inserted by section 2(3) of 1983 No 48.
+- Schedule 8: inserted, on 6 December 1983, by section 2(3) of the Wildlife Amendment Act 1983 (1983 No 48).

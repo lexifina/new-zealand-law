@@ -4,5 +4,4 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 10 May 1956, by section 4 Wildlife Amendment Act 1956 (1956 No 5).
-- Sections 25 to 36 were repealed, as from 31 May 1990, pursuant to section 74(2) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 28: repealed, on 31 May 1990, by section 74(2) of the Conservation Law Reform Act 1990 (1990 No 31).

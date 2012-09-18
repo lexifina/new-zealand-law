@@ -1,6 +1,6 @@
 # Schedule 7A: Marine species declared to be animals
 
-### CNIDARIA
+### Cnidaria
 
 Anthozoa (corals and sea anemones)—
 
@@ -22,7 +22,7 @@ Hydrocorals—
 
 all species in the family Stylasteridae
 
-### CHORDATA
+### Chordata
 
 Chondrichthyes (cartilaginous fishes)—
 
@@ -58,4 +58,4 @@ Spotted black grouper (*Epinephelus daemelii*)
 
 ## History
 
-- Schedule 7A was inserted, as from 1 October 1996, by section 316(1) Fisheries Act 1996 (1996 No 88). *See* clause 2 Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
+- Schedule 7A: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).

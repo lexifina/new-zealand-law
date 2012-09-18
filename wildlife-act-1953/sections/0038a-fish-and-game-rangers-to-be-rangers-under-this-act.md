@@ -4,4 +4,4 @@ Every fish and game ranger shall, by virtue of his or her office, be deemed to b
 
 ## History
 
-- Section 38A was inserted, as from 25 November 1994, by section 4 Wildlife Amendment Act 1994 (1994 No 109).
+- Section 38A: inserted, on 25 November 1994, by section 4 of the Wildlife Amendment Act 1994 (1994 No 109).

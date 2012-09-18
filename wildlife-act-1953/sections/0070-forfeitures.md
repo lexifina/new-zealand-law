@@ -8,14 +8,18 @@
   If no such person can be traced within 6 months after the seizure or taking into possession, the property shall be deemed to be forfeited to the Crown, and shall be disposed of as the Director-General or the Director, as the case may be, directs.
   Where proceedings are taken against any person in respect of the offence, the property seized or taken into possession shall, when the proceedings are completed, be returned to the person last in possession of the property, unless the Court, where it enters a conviction, directs that the property or any part of it be forfeited to the Crown, in which case the property or part thereof, as the case may be, shall be deemed to be forfeited to the Crown accordingly, and shall be disposed of as the Director-General or the Director, as the case may be, directs.
 
-- **(4)** Notwithstanding anything in the Public Finance Act 1977, the power conferred on the Director-General or the Director by subsection (3) of this section to direct the disposal of any property forfeited to the Crown under that subsection shall, in any case where the prosecution was commenced on the information of an officer of a Fish and Game Council, include power to dispose of the property to that Council, without consideration, for the purposes of sale; and the property shall be sold by the Council and the proceeds of the sale shall be paid into its funds and applied for the purposes of the Council.
+- **(4)** Notwithstanding anything in the Public Finance Act 1977, the power conferred on the Director-General or the Director by subsection (3) to direct the disposal of any property forfeited to the Crown under that subsection shall, in any case where the prosecution was commenced on the information of an officer of a Fish and Game Council, include power to dispose of the property to that Council, without consideration, for the purposes of sale; and the property shall be sold by the Council and the proceeds of the sale shall be paid into its funds and applied for the purposes of the Council.
 
 ## History
 
-- In subsections (2) and (3) the expression 6 months was substituted for the expression 12 months by section 12 of the Wildlife Amendment Act 1959.
-- In subsections (2) to (4) the word Director-General was substituted, as from 1 April 1987, for the word Secretary pursuant to section 65(1) Conservation Act 1987 (1987 No 65).
-- Subsection (2) was amended, as from 25 November 1994, by section 8(a) Wildlife Amendment Act 1994 (1994 No 109) by inserting the words (or, in the case of any such animal or part of any animal or egg or nest seized by a fish and game ranger, to the Director).
-- Subsection (3) was amended, as from 25 November 1994, by section 8(b) Wildlife Amendment Act 1994 (1994 No 109) by inserting the words or the Director, as the case may be,.
-- Subsection (4) was inserted by section 3 of the Wildlife Amendment Act 1971, and the Public Finance Act 1977, being the corresponding enactment in force at this time, has been substituted for the repealed Public Revenues Act 1953.
-- Subsection (4) was amended, as from 10 April 1990, by section 85(a) Conservation Law Reform Act 1990 (1990 No 31) by substituting the words a Fish and Game Council for the words an acclimatisation society other than a department of State. It was further amended, as from 10 April 1990, by section 85(b) of that Act by substituting the word Council for the word society where it secondly, thirdly and fourthly occurs.
-- Subsection (4) was amended, as from 25 November 1994, by section 8(c) Wildlife Amendment Act 1994 (1994 No 109) by inserting the words or the Director.
+- Section 70(2): amended, on 25 November 1994, by section 8(a) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 70(2): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 70(2): amended, on 21 October 1959, by section 12 of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 70(3): amended, on 25 November 1994, by section 8(b) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 70(3): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 70(3): amended, on 21 October 1959, by section 12 of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 70(4): amended, on 25 November 1994, by section 8(c) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 70(4): amended, on 10 April 1990, by section 85(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 70(4): amended, on 10 April 1990, by section 85(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 70(4): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 70(4): inserted, on 8 December 1971, by section 3 of the Wildlife Amendment Act 1971 (1971 No 140).

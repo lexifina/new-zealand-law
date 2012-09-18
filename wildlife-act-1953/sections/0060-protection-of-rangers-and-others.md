@@ -4,4 +4,4 @@ A person who does any act in pursuance or intended pursuance of any of the funct
 
 ## History
 
-- Section 60 was substituted, as from 6 December 1983, by section 12 Wildlife Amendment Act 1983 (1983 No 48).
+- Section 60: replaced, on 6 December 1983, by section 12 of the Wildlife Amendment Act 1983 (1983 No 48).

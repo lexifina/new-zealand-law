@@ -4,15 +4,18 @@
 
 - **(1A)** Where any authority is given under this section to the occupier of any land, that authority may be exercised on his behalf by any person in the employ of or acting with the written authority of the occupier.
 
-- **(2)** The Director-General may give to any Fish and Game Council any written authority that may be given under subsection (1) of this section in respect of game.
+- **(2)** The Director-General may give to any Fish and Game Council any written authority that may be given under subsection (1) in respect of game.
 
-- **(3)** The provisions of subsections (4), (6), and (7) of section 53 of this Act shall apply with respect to any authority granted under this section.
+- **(3)** The provisions of subsections (4), (6), and (7) of section 53 shall apply with respect to any authority granted under this section.
 
 ## History
 
-- The word Director-General was substituted, as from 1 April 1987, for the word Secretary pursuant to section 65(1) Conservation Act 1987 (1987 No 65).
-- Subsection (1) was amended by section 81(1) Conservation Law Reform Act 1990 (1990 No 31) by omitting the words or the society for the district in which the land is situated,.
-- In subsection (1) the words any animals were substituted for the words any wildlife, and the words such animals were substituted in two places for the words such wildlife, by section 2(4)(a) and (b) of the Wildlife Amendment Act 1956. The words or any person in the employ of or acting with the written authority of the occupier were omitted by section 8(2)(a) of the Wildlife Amendment Act 1964.
-- Subsection (1A) was inserted by section 8(1) of the Wildlife Amendment Act 1964.
-- In subsection (2) was amended by section 8(2)(b) of the Wildlife Amendment Act 1964 and was substituted by section 81(2) Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (3) was inserted by section 81(2) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 54 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 54(1): amended, on 10 April 1990, by section 81(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 54(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 54(1): amended, on 17 November 1964, by section 8(2)(a) of the Wildlife Amendment Act 1964 (1964 No 63).
+- Section 54(1): amended, on 10 May 1956, by section 2(4)(a) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 54(1): amended, on 10 May 1956, by section 2(4)(b) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 54(1A): inserted, on 17 November 1964, by section 8(1) of the Wildlife Amendment Act 1964 (1964 No 63).
+- Section 54(2): replaced, on 10 April 1990, by section 81(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 54(3): inserted, on 10 April 1990, by section 81(2) of the Conservation Law Reform Act 1990 (1990 No 31).

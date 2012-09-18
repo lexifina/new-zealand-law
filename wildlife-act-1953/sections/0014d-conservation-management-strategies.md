@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 14B and 14C and Heading was substituted (by new sections 14B to 14E and Heading) by section 68 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 14D: inserted, on 10 April 1990, by section 68 of the Conservation Law Reform Act 1990 (1990 No 31).

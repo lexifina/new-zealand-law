@@ -1,45 +1,49 @@
 # Schedule 5: Wildlife not protected
 
-*Made under Section 7(3)*
+*Made under s 7(3)*
 
 Mammals—
 
-Cat (*Felis*).
+Cat (*Felis*)
 
-Cattle (*Bos*).
+Cattle (*Bos*)
 
-Dog (*Canis*).
+Dog (*Canis*)
 
 Ferret (family Mustelidae).
 
-Hedgehog (*Erinaceus europaeus*).
+Hedgehog (*Erinaceus europaeus*)
 
-Horse (*Equus*).
+Horse (*Equus*)
 
-Mouse (family Muridae).
+Mouse (family Muridae)
 
-Polecat (family Mustelidae).
+Polecat (family Mustelidae)
 
-Rat (family Muridae).
+Possum (family Phalangeridae)
 
-Sheep (*Ovis*).
+Rat (family Muridae)
 
-Stoat (family Mustelidae).
+Sheep (*Ovis*)
 
-Weasel (family Mustelidae).
+Stoat (family Mustelidae)
+
+Wallaby (family Macropodidae)
+
+Weasel (family Mustelidae)
 
 Birds—
 
-Blackbird (*Turdus merula*).
+Blackbird (*Turdus merula*)
 
 Bulbul:
-Red-vented bulbul (*Pycononotus cafer*).
+Red-vented bulbul (*Pycononotus cafer*)
 
 Bunting—
 
-Cirl bunting (*Emberiza cirlus*).
+Cirl bunting (*Emberiza cirlus*)
 
-Cape Barren goose (*Cereopsis novaehollandiae*).
+Cape Barren goose (*Cereopsis novaehollandiae*)
 
 Chicken (junglefowl)—
 
@@ -51,9 +55,9 @@ all species of the genus *Streptopelia*
 
 Finch—
 
-Chaffinch (*Fringilla coelebs*).
+Chaffinch (*Fringilla coelebs*)
 
-Goldfinch (*Carduelis carduelis*).
+Goldfinch (*Carduelis carduelis*)
 
 Greenfinch (*Carduelis chloris*)
 
@@ -69,7 +73,7 @@ Guineafowl (*Numida meleagris*)
 
 Gull—
 
-Black-backed gull (*Larus dominicanus*).
+Black-backed gull (*Larus dominicanus*)
 
 Hawk—
 
@@ -79,17 +83,17 @@ any bird of the genus *Dacelo*
 
 Magpie (Australian)—
 
-Black backed magpie (*Gymnorhina tibecen*).
+Black backed magpie (*Gymnorhina tibecen*)
 
-White backed magpie (*Gymnorhina leuconota*).
+White backed magpie (*Gymnorhina leuconota*)
 
 Muscovy duck (*Cairina moschata*)
 
-Mynah (*Acridotheres tristis*).
+Mynah (*Acridotheres tristis*)
 
 Parrot—
 
-Budgerigar (*Melopsittacus undulatus*).
+Budgerigar (*Melopsittacus undulatus*)
 
 Crimson rosella (*Platycercus elegans*)
 
@@ -107,23 +111,23 @@ Peafowl (*Pavo cristatus*)
 
 Pigeon—
 
-Rock pigeon (*Columba livia*).
+Rock pigeon (*Columba livia*)
 
-Rook (*Corvus frugilegus*).
+Rook (*Corvus frugilegus*)
 
-Skylark (*Alauda arvensis*).
+Skylark (*Alauda arvensis*)
 
 Song thrush (*Turdus philomelos*)
 
 Sparrow—
 
-Hedge sparrow (*Prunella modularis*).
+Hedge sparrow (*Prunella modularis*)
 
-House sparrow (*Passer domesticus*).
+House sparrow (*Passer domesticus*)
 
 Spur-winged plover (*Vanellus miles*)
 
-Starling (*Sturnus vulgaris*).
+Starling (*Sturnus vulgaris*)
 
 Turkey—
 
@@ -147,46 +151,36 @@ Rainbow skink (*Lampropholis delicata*)
 
 Red-eared slider turtle (*Trachemys scripta elegans*)
 
+> Schedule 5: amended, on 18 September 2012, by section 91(4)(a) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+> Schedule 5: amended, on 18 September 2012, by section 91(4)(b) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
 > Schedule 5: amended, on 9 June 2011, by clause 4 of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 
 > Schedule 5: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
-> Schedule 2—
+> Schedule 5: amended, on 1 October 2001, by clause 3 of the Wildlife (Rainbow Lorikeet) Order 2001 (SR 2001/213).
 
-> Add (in item relating to Birds):
+> Schedule 5: amended, on 17 October 1996, by clause 2(1) of the Wildlife Order (No 2) 1996 (SR 1996/258).
 
-> Feral goose (Anser): R 3 of Regulations 1986/7.
+> Schedule 5: amended, on 10 May 1996, by clause 2(2) of the Wildlife Order 1996 (SR 1996/95).
 
-> Omit (from item relating to Mammals):
+> Schedule 5: amended, on 13 February 1986, by regulation 3 of the Wildlife Order 1986 (SR 1986/7).
 
-> Horse (Equus): (as from 17/9/81) R 2(1) of Regulations 1981/239.
+> Schedule 5: amended, on 13 February 1986, by regulation 4 of the Wildlife Order 1986 (SR 1986/7).
 
-> Insert (from item relating to Mammals):
+> Schedule 5: amended, on 17 September 1981, by regulation 2(1) of the Wildlife Order (No 2) 1981 (SR 1981/239).
 
-> Horse (Equus): (as from 10 May 1996) by clause 2(2) Wildlife Order 1996 (SR 1996/95).
+> Schedule 5: amended, on 26 March 1981, by regulation 2 of the Wildlife Order 1981 (SR 1981/48).
 
-> Omit (from item relating to Birds) and transfer to Schedule 2:
+> Schedule 5: amended, on 24 August 1973, by regulation 3 of the Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210).
 
-> Harrier hawk (Circus approximans): R 4 of Regulations 1986/7.
+> Schedule 5: amended, on 5 November 1970 by regulation 3 of the Wildlife Order (No 2) 1970 (SR 1970/208).
 
-> Black shag (Phalacrocorax carbo): R 4 of Regulations 1986/7.
+> Schedule 5: amended, on 25 June 1970, by regulation 4 of the Wildlife Order 1970 (SR 1970/124).
 
-> Bulbul: Red-vented bulbul (Pycononotus cafer): This bird was inserted by Order in Council dated 15 March 1955 (*Gazette*, 1955, Vol I, p 431)
+> Schedule 5: amended, on 25 June 1970, by regulation 5 of the Wildlife Order 1970 (SR 1970/124).
 
-> Cape Barren goose (Cereopsis novaehollandiae): This bird was included in this Schedule by regulation 3 of SR 1973/210
+> Schedule 5: amended, on 21 December 1960, by regulation 2 of the Wildlife (Peafowl) Order 1960 (SR 1960/199).
 
-> Guinea Fowl (Numida): This bird was omitted from Schedule 1 and included in this Schedule by regulation 3 of SR 1970/208
-
-> Gull—
-
-> Black-backed gull (Larus dominicanus): This bird was omitted from Schedule 2 and included in this Schedule by regulation 5 of SR 1970/124.
-
-> Kea (Nestor notabilis), Little owl (Athene noctua): These birds were omitted from this Schedule and included in Schedule 2 by regulation 4 of SR 1970/124.
-
-> Peafowl (Pavo cristatus): This bird was omitted from this Schedule and included in Schedule 3 by regulation 2 of SR. 1960/199
-
-> Rainbow lorikeet (*Trichoglossus haematodus*): this item was inserted, as from 1 October 2001, by clause 3 Wildlife (Rainbow Lorikeet) Order 2001 (SR 2001/213).
-
-> Reptiles: The items in square brackets were substituted for items relating to Skink and Gecko by regulation 2 of SR. 1981/48.
-
-> This Schedule was further amended, as from 17 October 1996, by clause 2(1) Wildlife Order (No 2) 1996 (SR 1996/258) by omitting items relating to Skinks and Geckos.
+> Schedule 5: amended, on 15 March 1955, by (*Gazette*, 1955, Vol I, p 431).

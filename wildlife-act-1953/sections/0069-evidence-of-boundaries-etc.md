@@ -6,7 +6,7 @@
 
 ## History
 
-- In subsection (1) the words or wildlife management reserve were inserted by section 10 Wildlife Amendment Act 1980.
-- Subsection (1) was further amended by section 11 Wildlife Amendment Act 1959 by inserting the words or acclimatisation district or wildlife district. The words or acclimatisation district were substituted for the words or acclimatisation district or wildlife district by section 84 Conservation Law Reform Act 1990 (1990 No 31).
-- Subsection (1) was further amended, as from 25 November 1994, by section 7(a) Wildlife Amendment Act 1994 (1994 No 109) by inserting the words , or of the Director or of any person to whom the Director has delegated powers vested in him or her under this section,. It was further amended by section 7(b) of that Act by inserting the words , or the Director or other person,.
-- Director-General was substituted, as from 1 April 1987, for the word Secretary pursuant to section 65(1) Conservation Act 1987 (1987 No 65).
+- Section 69(1): amended, on 25 November 1994, by section 7(a) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 69(1): amended, on 25 November 1994, by section 7(b) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 69(1): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 69(1): amended, on 19 September 1980, by section 10 of the Wildlife Amendment Act 1980 (1980 No 17).

@@ -1,10 +1,10 @@
 # Schedule 7: Terrestrial and freshwater invertebrates declared to be animals
 
-*Made under Sections 2, 7B*
+*Made under ss 2, 7B*
 
-### ARTHROPODA
+### Arthropoda
 
-INSECTA (INSECTS)
+### Insecta (insects)
 
 Orthoptera:
 
@@ -80,7 +80,7 @@ Scarabaeidae (scarab beetles)—
 
 *Prodontria lewisii* Broun 1904 (Cromwell chafer beetle)
 
-ARACHNIDA
+### Arachnida
 
 Araneae (spiders)—
 
@@ -94,7 +94,7 @@ Theridiidae—
 
 *Latrodectus katipo* Powell 1871 (red katipo spider)
 
-### MOLLUSCA
+### Mollusca
 
 Gastropoda (snails)—
 
@@ -118,4 +118,4 @@ all species
 
 > Schedule 7: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
-> Schedule 7 MOLLUSCA REFER: R 6 of Regulations 1986/7. This part of this Schedule has been amended by adding a new item Paryphanta busbyi busbyi (commonly known as the Kauri snail).
+> Schedule 7: amended, on 13 February 1986, by regulation 6 of the Wildlife Order 1986 (SR 1986/7).

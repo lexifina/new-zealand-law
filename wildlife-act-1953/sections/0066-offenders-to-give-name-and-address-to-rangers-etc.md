@@ -1,6 +1,6 @@
 # Section 66: Offenders to give name and address to rangers, etc
 
-- **(1)** Where any person is found offending against this Act or against any regulations or notification under or pursuant to this Act, it shall be lawful for any authorised person as defined in subsection (3) of section 61 of this Act to require the offender forthwith to desist from the offence and also to tell his real Christian name, surname, and place of abode.
+- **(1)** Where any person is found offending against this Act or against any regulations or notification under or pursuant to this Act, it shall be lawful for any authorised person as defined in subsection (3) of section 61 to require the offender forthwith to desist from the offence and also to tell his real Christian name, surname, and place of abode.
 
 - **(2)** Every person who, after being required to desist from offending under subsection (1), wilfully continues the offence commits a further offence against this Act and is liable on conviction to the penalty set out in section 67F(1).
 
@@ -12,4 +12,5 @@
 
 ## History
 
-- Subsection (2) was substituted, and subsection (3) was inserted, as from 15 October 2000, by section 8 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 66(2): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 66(3): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

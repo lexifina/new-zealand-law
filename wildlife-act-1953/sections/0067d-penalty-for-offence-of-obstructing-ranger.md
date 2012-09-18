@@ -8,4 +8,4 @@ A person convicted of an offence under section 40(1) (which relates to obstructi
 
 ## History
 
-- Sections 67A to 67H were inserted, as from 15 October 2000, by section 6 Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67D: inserted, on 15 October 2000, by section 6 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

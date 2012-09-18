@@ -11,6 +11,10 @@
 
 ### Part 1: Protection of wildlife
 
+> Heading: inserted, on 19 September 1980, by section 6(1) of the Wildlife Amendment Act 1980 (1980 No 17).
+
+> Heading: replaced, on 10 April 1990, by section 68 of the Conservation Law Reform Act 1990 (1990 No 31).
+
 - [Section 3: Wildlife to be protected](sections/0003-wildlife-to-be-protected.md)
 - [Section 4: Certain wildlife declared to be game](sections/0004-certain-wildlife-declared-to-be-game.md)
 - [Section 5: Certain wildlife partially protected](sections/0005-certain-wildlife-partially-protected.md)
@@ -18,9 +22,9 @@
 - [Section 7: Certain wildlife not protected](sections/0007-certain-wildlife-not-protected.md)
 - [Section 7A: Noxious animals](sections/0007a-noxious-animals.md)
 - [Section 7B: Terrestrial and freshwater invertebrates](sections/0007b-terrestrial-and-freshwater-invertebrates.md)
-- [Section 7BA: Marine Species](sections/0007ba-marine-species.md)
+- [Section 7BA: Marine species](sections/0007ba-marine-species.md)
 - [Section 7C: Farming certain unprotected animals](sections/0007c-farming-certain-unprotected-animals.md)
-- [Section 8: Alteration of Schedules](sections/0008-alteration-of-schedules.md)
+- [Section 8: Alteration of schedules](sections/0008-alteration-of-schedules.md)
 
 *Wildlife sanctuaries*
 
@@ -61,12 +65,20 @@
 - [Section 20: Limitation of licence](sections/0020-limitation-of-licence.md) *(repealed)*
 - [Section 21: Holder of licence not to enter on land without consent](sections/0021-holder-of-licence-not-to-enter-on-land-without-consent.md)
 - [Section 22: Shooting of game not in flight prohibited](sections/0022-shooting-of-game-not-in-flight-prohibited.md)
-- [Section 22A: Game hunting guides to be licensed](sections/0022a-game-hunting-guides-to-be-licensed.md) *(repealed)*
 - [Section 23: Sale of game and sale of shooting rights prohibited](sections/0023-sale-of-game-and-sale-of-shooting-rights-prohibited.md)
 
 ### Part 3: Administration
 
-> The word Director-General was substituted, as from 1 April 1987, for the word Secretary pursuant to section 65(1) Conservation Act 1987 (1987 No 65).
+> Heading: repealed, on 10 April 1990, by section 73(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 13 December 1968, by section 2 of the Wildlife Amendment Act 1968 (1968 No 120).
+
+> Heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+
+> Heading: inserted, on 17 May 1993, by section 4 of the Wildlife Amendment Act 1993 (1993 No 39).
+
+
+*Acclimatisation districts and societies*
 
 - [Section 24: Acclimatisation districts](sections/0024-acclimatisation-districts.md) *(repealed)*
 - [Section 25: Acclimatisation societies](sections/0025-acclimatisation-societies.md) *(repealed)*
@@ -77,7 +89,7 @@
 - [Section 30: Functions of societies](sections/0030-functions-of-societies.md) *(repealed)*
 - [Section 31: Appointment of officers and servants](sections/0031-appointment-of-officers-and-servants.md) *(repealed)*
 - [Section 32: Societies may undertake research](sections/0032-societies-may-undertake-research.md) *(repealed)*
-- [Section 33: Expenditure](sections/0033-expenditure.md) *(repealed)*
+- [Section 33: Expenditure by societies](sections/0033-expenditure-by-societies.md) *(repealed)*
 - [Section 34: Annual reports and balance sheets of societies to be forwarded to the Minister](sections/0034-annual-reports-and-balance-sheets-of-societies-to-be-forwarded-to-the.md) *(repealed)*
 - [Section 35: Failure of society to act](sections/0035-failure-of-society-to-act.md) *(repealed)*
 - [Section 36: Dissolution of societies](sections/0036-dissolution-of-societies.md) *(repealed)*
@@ -91,7 +103,7 @@
 - [Section 38: Rangers](sections/0038-rangers.md)
 - [Section 38A: Fish and game rangers to be rangers under this Act](sections/0038a-fish-and-game-rangers-to-be-rangers-under-this-act.md)
 - [Section 39: Powers of rangers](sections/0039-powers-of-rangers.md)
-- [Section 40: Assaulting, obstructing, etc, rangers](sections/0040-assaulting-obstructing-etc-rangers.md)
+- [Section 40: Obstructing rangers](sections/0040-obstructing-rangers.md)
 
 *Powers of Minister*
 
@@ -120,14 +132,16 @@
 
 ### Part 4: Injurious birds
 
-- [Section 45: Interpretation](sections/0045-interpretation.md)
-- [Section 46: Local authority may apply or raise funds for destruction of injurious birds](sections/0046-local-authority-may-apply-or-raise-funds-for-destruction-of-injurious.md)
-- [Section 47: Local authorities to submit plans for destruction for approval of Director-General](sections/0047-local-authorities-to-submit-plans-for-destruction-for-approval-of-dire.md)
-- [Section 48: Appointment of Inspectors, and bylaws](sections/0048-appointment-of-inspectors-and-bylaws.md)
-- [Section 49: Provisions to secure concerted action](sections/0049-provisions-to-secure-concerted-action.md)
-- [Section 50: Minister may appoint Inspectors to carry out this Part if local authority fails to do so](sections/0050-minister-may-appoint-inspectors-to-carry-out-this-part-if-local-author.md)
-- [Section 51: Obstructing Inspector](sections/0051-obstructing-inspector.md)
-- [Section 52: Expenses of carrying out this Part](sections/0052-expenses-of-carrying-out-this-part.md)
+> Part 4: repealed, on 18 September 2012, by section 91(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+- [Section 45: Interpretation](sections/0045-interpretation.md) *(repealed)*
+- [Section 46: Local authority may apply or raise funds for destruction of injurious birds](sections/0046-local-authority-may-apply-or-raise-funds-for-destruction-of-injurious.md) *(repealed)*
+- [Section 47: Local authorities to submit plans for destruction for approval of Director-General](sections/0047-local-authorities-to-submit-plans-for-destruction-for-approval-of-dire.md) *(repealed)*
+- [Section 48: Appointment of Inspectors, and bylaws](sections/0048-appointment-of-inspectors-and-bylaws.md) *(repealed)*
+- [Section 49: Provisions to secure concerted action](sections/0049-provisions-to-secure-concerted-action.md) *(repealed)*
+- [Section 50: Minister may appoint Inspectors to carry out this Part if local authority fails to do so](sections/0050-minister-may-appoint-inspectors-to-carry-out-this-part-if-local-author.md) *(repealed)*
+- [Section 51: Obstructing Inspector](sections/0051-obstructing-inspector.md) *(repealed)*
+- [Section 52: Expenses of carrying out this Part](sections/0052-expenses-of-carrying-out-this-part.md) *(repealed)*
 
 ### Part 5: General provisions
 
@@ -180,7 +194,7 @@
 - [Schedule 1: Wildlife declared to be game](schedules/0001-wildlife-declared-to-be-game.md)
 - [Schedule 2: Partially protected wildlife](schedules/0002-partially-protected-wildlife.md)
 - [Schedule 3: Wildlife that may be hunted or killed subject to Minister's notification](schedules/0003-wildlife-that-may-be-hunted-or-killed-subject-to-minister-s-notificati.md)
-- [Schedule 4: Wildlife not protected, except in areas and during periods specified in Minister's notification](schedules/0004-wildlife-not-protected-except-in-areas-and-during-periods-specified-in.md) *(repealed)*
+- [Schedule 4: Wildlife not protected, except in areas and during periods specified in Minister's notification](schedules/0004-wildlife-not-protected-except-in-areas-and-during-periods-specified-in.md)
 - [Schedule 5: Wildlife not protected](schedules/0005-wildlife-not-protected.md)
 - [Schedule 6: Animals declared to be noxious animals subject to the Noxious Animals Act 1956](schedules/0006-animals-declared-to-be-noxious-animals-subject-to-the-noxious-animals.md)
 - [Schedule 7: Terrestrial and freshwater invertebrates declared to be animals](schedules/0007-terrestrial-and-freshwater-invertebrates-declared-to-be-animals.md)
