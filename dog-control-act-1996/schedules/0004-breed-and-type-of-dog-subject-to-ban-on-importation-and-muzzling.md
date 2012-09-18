@@ -16,7 +16,7 @@ Perro de Presa Canario
 
 American Pit Bull Terrier
 
-> Schedule 4 Part 1: amended, on 18 August 2011, by clause 3 of the Dog Control (Perro de Presa Canario) Order 2010 (SR 2010/369).
+> Schedule 4 Part 1: amended, on 18 August 2011, by clause 3 of the Dog Control (Perro de Presa Canario) Order 2010 (SR 2010/369).
 
 ## History
 

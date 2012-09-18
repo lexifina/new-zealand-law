@@ -122,7 +122,7 @@ but does not include any person who has seized or taken custody of the dog under
 
   - **(iii)** kept by the Department of Conservation or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
 
-  - **(iv)** kept solely or principally for the purposes of destroying pests or pest agents under any pest management strategy under the Biosecurity Act 1993; or
+  - **(iv)** kept solely or principally for the purposes of destroying pests or pest agents under any pest management plan under the Biosecurity Act 1993; or
 
   - **(iva)** kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
 
@@ -151,6 +151,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *working dog* paragraph (a): substituted, on 28 June 2006, by section 4(3) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *working dog* paragraph (b)(i): amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 2 *working dog* paragraph (b)(i): amended, on 1 October 1996, pursuant to section 294(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *working dog* paragraph (b)(iv): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2 *working dog* paragraph (b)(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
