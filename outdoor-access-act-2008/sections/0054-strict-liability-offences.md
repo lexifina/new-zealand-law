@@ -32,7 +32,7 @@
 
   **dog** does not include a disability assist dog within the meaning of section 2 of the Dog Control Act 1996
 
-  **noxious weed** means any plant specified as a pest in a pest management strategy made under Part 5 of the Biosecurity Act 1993
+  **noxious weed** means any plant specified as a pest in a pest management plan made under Part 5 of the Biosecurity Act 1993
 
   **plant**—
 
@@ -45,3 +45,7 @@
   - **(a)** by any means; and
 
   - **(b)** whether or not the plant or part of it is removed from, or subsequently returned alive or dead to, the land on which it grew.
+
+## History
+
+- Section 54(4) *noxious weed*: amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
