@@ -10,7 +10,7 @@ The Director-General must not take any action under sections 37, 37A, or 37B wit
 
 - **(d)** the Ministry of Transport; and
 
-- **(e)** every other department of State whose operations May, in the Director-General's opinion, be affected by the action.
+- **(e)** every other department of State whose operations may, in the Director-General's opinion, be affected by the action.
 
 ## History
 

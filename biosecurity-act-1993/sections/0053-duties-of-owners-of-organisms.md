@@ -8,7 +8,7 @@
 
   - **(c)** propagate, breed, or multiply the pest or unwanted organism or otherwise act in such a manner as is likely to encourage or cause the propagation, breeding, or multiplication of the pest or unwanted organism.
 
-- **(2)** A chief technical officer May permit an owner or person in charge of an organism to carry out an act otherwise prohibited by this section.
+- **(2)** A chief technical officer may permit an owner or person in charge of an organism to carry out an act otherwise prohibited by this section.
 
 - **(3)** Permission given under this section must be given either by notice in the *Gazette* or in writing to the owner or person in charge of an organism.
 

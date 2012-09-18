@@ -4,6 +4,6 @@
 
   - **(a)** may search for, and if it is found seize, any thing that is, or is a thing of a kind or description, specified in the warrant concerned; and
 
-  - **(b)** while at the place specified in the warrant, May seize any other thing that the person believes on reasonable grounds to be a thing in respect of which the person could have obtained a warrant under that section.
+  - **(b)** while at the place specified in the warrant, may seize any other thing that the person believes on reasonable grounds to be a thing in respect of which the person could have obtained a warrant under that section.
 
 - **(2)** Section 199 of the Summary Proceedings Act 1957 shall, with any necessary modifications, apply to any thing seized under subsection (1).

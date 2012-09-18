@@ -1,33 +1,55 @@
 # Section 162A: Compensation
 
-- **(1)** Where—
+- **(1)** This section applies when—
 
-  - **(a)** powers under this Act are exercised for the purpose of the management or eradication of any organism; and
+  - **(a)** powers under this Act are exercised for the purpose of eradicating or managing an organism; and
 
-  - **(b)** the exercise of those powers causes verifiable loss as a result of—
+  - **(b)** the powers are not exercised to implement a pest management plan or pathway management plan; and
 
-    - **(i)** the damage to or destruction of a person's property; or
+  - **(c)** the exercise of the powers causes loss to a person as a result of—
 
-    - **(ii)** restrictions, imposed in accordance with Part 6 or Part 7, on the movement or disposal of a person's goods,—
+    - **(i)** damage to or destruction of the person's property; or
 
-  that person is entitled to compensation for that loss.
+    - **(ii)** restrictions imposed under Part 6 or 7 on the movement or disposal of the person's goods; and
 
-- **(2)** The compensation payable under this section must be of such an amount that the person to whom it is paid will be in no better or worse position than any person whose property or goods are not directly affected by the exercise of the powers.
+  - **(d)** there is no agreement under Part 5A that applies to the loss and whose provisions on compensation are expressed to take priority over this section.
 
-- **(3)** Compensation payable by a Minister or by a chief executive is payable from money appropriated by Parliament for the purpose.
+- **(2)** The person is entitled to compensation under this section for loss that—
 
-- **(4)** Compensation must not be paid under this section to any person—
+  - **(a)** is verifiable; and
 
-  - **(a)** in respect of a loss in relation to unauthorised goods or uncleared goods; or
+  - **(b)** is loss that the person has been unable to mitigate by taking every step that is reasonable in the circumstances.
 
-  - **(b)** in respect of a loss suffered before the time when the exercise of the powers commenced; or
+- **(3)** Compensation must not be paid if—
 
-  - **(c)** who has failed to comply with this Act or regulations made under this Act and whose failure has been serious or significant or has contributed to the presence of the organism or to the spread of the organism being managed or eradicated.
+  - **(a)** the person's loss relates to unauthorised goods or uncleared goods; or
 
-- **(5)** Any dispute concerning the eligibility for, or amount of, compensation must be submitted to arbitration and the provisions of the Arbitration Act 1996 apply.
+  - **(b)** the person suffered the loss before the time at which the exercise of the powers began; or
 
-- **(6)** Nothing in this section applies to any loss suffered by any person as a result of the exercise of powers under this Act to implement a pest management strategy.
+  - **(c)** the person failed to comply with biosecurity law—
+
+    - **(i)** in a serious or significant way; or
+
+    - **(ii)** in a way that contributed to the presence of the organism; or
+
+    - **(iii)** in a way that contributed to the spread of the organism.
+
+- **(4)** The amount of compensation paid must put the person to whom it is paid in no better or worse position than a person whose property or goods are not directly affected by the exercise of the powers.
+
+- **(5)** The period for making a claim for compensation after the date on which the loss suffered by the person ought reasonably to have been verifiable is—
+
+  - **(a)** within 1 year from the date; or
+
+  - **(b)** after 1 year from the date, if the person was unable to make a claim within 1 year because of circumstances beyond the person's control.
+
+- **(6)** If there is a dispute about eligibility for, or the amount of, compensation,—
+
+  - **(a)** the dispute must be submitted to arbitration; and
+
+  - **(b)** the arbitration must be conducted under the Arbitration Act 1996.
+
+- **(7)** Compensation payable by a Minister or a chief executive is payable from money appropriated by Parliament for the purpose.
 
 ## History
 
-- Section 162A: inserted, on 1 October 1998, by section 106(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 162A: replaced, on 18 September 2012, by section 74 of the Biosecurity Law Reform Act 2012 (2012 No 73).

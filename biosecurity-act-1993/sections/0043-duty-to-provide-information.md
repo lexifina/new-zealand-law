@@ -1,6 +1,6 @@
 # Section 43: Duty to provide information
 
-- **(1)** For the purposes of this Part, an inspector or authorised person May require any person referred to in subsection (2)—
+- **(1)** For the purposes of this Part, an inspector or authorised person may require any person referred to in subsection (2)—
 
   - **(a)** to provide any information held by the person concerning pests, pest agents, unwanted organisms, or risk goods that the inspector or authorised person believes on reasonable grounds is necessary to ascertain the presence or distribution in New Zealand of pests, pest agents, or unwanted organisms (or pests or unwanted organisms of a particular kind or description); and
 
@@ -8,9 +8,9 @@
 
 - **(2)** The persons referred to for the purposes of subsection (1) are—
 
-  - **(a)** every person who owns, manages, or otherwise controls the means by which and the sources from which information required under subsection (1) May be generated; and
+  - **(a)** every person who owns, manages, or otherwise controls the means by which and the sources from which information required under subsection (1) may be generated; and
 
-  - **(b)** every person who owns, manages, or otherwise controls any organism, organic material, or risk goods that May be monitored for the purposes of this Part.
+  - **(b)** every person who owns, manages, or otherwise controls any organism, organic material, or risk goods that may be monitored for the purposes of this Part.
 
 ## History
 

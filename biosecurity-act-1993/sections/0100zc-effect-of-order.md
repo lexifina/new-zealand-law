@@ -1,0 +1,19 @@
+# Section 100ZC: Effect of order
+
+- **(1)** This section applies to a levy imposed by a readiness or response levy order.
+
+- **(2)** The levy may be payable to—
+
+  - **(a)** the Director-General; or
+
+  - **(b)** the industry organisation.
+
+- **(3)** If the levy is payable to the industry organisation, it is payable to enable the organisation to meet its commitments under the agreement.
+
+- **(4)** A person responsible for paying the levy must pay it.
+
+- **(5)** The payee may recover a levy from a person responsible for paying it as a debt due in a court of competent jurisdiction.
+
+## History
+
+- Section 100ZC: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).

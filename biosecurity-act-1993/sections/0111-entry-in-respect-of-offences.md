@@ -2,9 +2,9 @@
 
 - **(1)** Subject to subsection (2), a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable), who, on the written application (made on oath) of an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
 
-  - **(a)** in respect of which an offence against this Act punishable by imprisonment has been or May have been committed; or
+  - **(a)** in respect of which an offence against this Act punishable by imprisonment has been or may have been committed; or
 
-  - **(b)** that is or May be evidence of the commission of an offence against this Act punishable by imprisonment; or
+  - **(b)** that is or may be evidence of the commission of an offence against this Act punishable by imprisonment; or
 
   - **(c)** that is intended to be used for the commission of an offence against this Act punishable by imprisonment,—
 
@@ -36,7 +36,7 @@
 
   - **(b)** shall in all other respects comply with the conditions.
 
-- **(5)** Subject to subsection (4), a person exercising a warrant under subsection (1) May use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
+- **(5)** Subject to subsection (4), a person exercising a warrant under subsection (1) may use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 
 ## History
 

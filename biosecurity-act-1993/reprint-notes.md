@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Biosecurity Act 1993.
-The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -27,7 +27,7 @@ For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 Under section 16D of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment.
 This presumption applies even though editorial changes authorised by section 17C of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-This presumption May be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
 ### 3: How reprints are prepared
 
@@ -79,6 +79,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Biosecurity Law Reform Act 2012 (2012 No 73):
+Part 1
 
 Biosecurity Amendment Act 2012
 

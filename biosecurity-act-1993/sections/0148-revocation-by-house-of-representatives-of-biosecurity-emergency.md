@@ -1,5 +1,7 @@
 # Section 148: Revocation by House of Representatives of biosecurity emergency
 
-- **(1)** The House of Representatives May by resolution revoke a declaration of biosecurity emergency at any time.
+*[repealed]*
 
-- **(2)** A resolution revoking a declaration of biosecurity emergency has effect from the time of the resolution or any later time specified in the resolution.
+## History
+
+- Section 148: repealed, on 18 September 2012, by section 64 of the Biosecurity Law Reform Act 2012 (2012 No 73).

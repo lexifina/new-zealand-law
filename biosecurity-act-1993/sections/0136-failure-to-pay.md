@@ -8,6 +8,6 @@
 
   - **(b)** for every complete period of 6 months after the expiration of that period during which the debt or any part of it (including any deemed increase under this section) has remained unpaid, 10% of that debt or that part.
 
-- **(3)** If a recovering authority is satisfied that the failure or refusal of any person to pay all or any part of a debt was a result of a genuine dispute between the person and department as to the person's liability to pay the debt, the amount of the debt, or both, the recovering authority May waive the payment of all or any part by which the debt has increased under this section.
+- **(3)** If a recovering authority is satisfied that the failure or refusal of any person to pay all or any part of a debt was a result of a genuine dispute between the person and department as to the person's liability to pay the debt, the amount of the debt, or both, the recovering authority may waive the payment of all or any part by which the debt has increased under this section.
 
-- **(4)** In an action for recovery of the debt, the court May exercise the power of waiver contained in subsection (3) if the court is satisfied in the terms set out in that subsection.
+- **(4)** In an action for recovery of the debt, the court may exercise the power of waiver contained in subsection (3) if the court is satisfied in the terms set out in that subsection.

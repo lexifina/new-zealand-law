@@ -48,7 +48,7 @@ In this section and sections 41B to 41I, unless the context otherwise requires,â
 
 - **(c)** also includes data or information that is derived from, or related to, any information referred to in paragraphs (a) and (b) or any analysis of that information
 
-**border protection purpose** means any lawful purpose relating to, or connected with, the performance or exercise of either or both of the following, as the caseÂ May be:
+**border protection purpose** means any lawful purpose relating to, or connected with, the performance or exercise of either or both of the following, as the case may be:
 
 - **(a)** a biosecurity-related border management function:
 

@@ -1,89 +1,257 @@
 # Section 165: Regulations
 
-- **(1)** The Governor-General May from time to time, by Order in Council, make regulations for all or any of the following purposes:
+### Part 3 matters
 
-  - **(a)** prescribing the manner and content of applications for permits, registrations, and approvals under this Act:
+- **(1)** The Governor-General may from time to time, by Order in Council, make regulations for the purposes of section 17(11).
 
-  - **(b)** prescribing procedures for the assessment, consideration, approval, and refusal of applications for permits, registrations, and approvals under this Act, and for the issue of such, permits, registrations, and approvals:
+- **(2)** The Governor-General may from time to time, by Order in Council, make regulations on any or all of the following matters relating to the giving of notice of goods' intended arrival in New Zealand:
 
-  - **(c)** providing for and regulating the transfer, amendment, suspension, revocation, cancellation, or withdrawal of permits, registrations, and approvals issued under this Act:
+  - **(a)** requiring that the notice be given to the Director-General:
 
-  - **(d)** providing for and prescribing conditions that shall or May be attached to permits, registrations, approvals, and exemptions issued under this Act:
+  - **(b)** specifying the class or description of importer who must give the notice:
 
-  - **(e)** requiring persons to whom or which section 43(2) applies (or any of them) to make returns of information to the Director-General:
+  - **(c)** specifying the class or description of goods of which notice must be given:
 
-  - **(f)** prescribing standards for places that are required to be designated, registered, or approved under this Act or the regulations:
+  - **(d)** requiring that the notice contain any or all of the following information about the goods:
 
-  - **(g)** providing for the registration of places that are particularly liable to harbour pests or unwanted organisms or are difficult to monitor, or that May serve as an active source of pests or unwanted organisms:
+    - **(i)** when and where, approximately, they will arrive in New Zealand:
 
-  - **(ga)** prescribing technical standards for the construction, equipping, maintenance, and operation of places referred to in paragraph (g) whether required to be registered or not:
+    - **(ii)** their nature:
 
-  - **(h)** prescribing standards relating to the operators of any of the places referred to in paragraphs (f) and (g):
+    - **(iii)** details of their journey, including their place of origin:
 
-  - **(i)** prescribing technical standards to be met by persons involved in the handling of diseased or pestiferous organic material:
+    - **(iv)** the craft they are on:
 
-  - **(j)** prohibiting or controlling the disposal of garbage and other waste organic material, and providing for controls to prevent access to it by animals:
+    - **(v)** the basis on which the importer believes that they are eligible to receive a biosecurity clearance under section 26:
 
-  - **(k)** requiring the identification of, and prohibiting, regulating, or controlling the use of organic material including the prohibition or regulation of organic material as food for organisms:
+  - **(e)** specifying the length of time before the goods arrive in New Zealand at which the notice must be given:
 
-  - **(l)** prescribing standards of technical competence, experience, and qualifications relating to the appointment of inspectors and authorised persons:
+  - **(f)** requiring importers giving notices—
 
-  - **(m)** prescribing procedures and standards, including requirements as to technical competence, experience, and qualifications, relating to the accreditation and appointment of accredited persons:
+    - **(i)** to give different information about the matters depending on the class or description of the goods:
 
-  - **(n)** prescribing procedures to be followed and standards to be met by inspectors, authorised persons, and other persons engaged in the exercise of powers and the performance of duties under this Act:
+    - **(ii)** to give the information at different times depending on the class or description of the goods:
 
-  - **(o)** prescribing procedures to be followed in the preparation and public notification of proposals for pest management strategies and in consultations with interested and other persons concerning those proposals:
+  - **(g)** providing for the Director-General to require the giving of the notice earlier than the times specified in the regulations if—
 
-  - **(p)** prescribing procedures to be followed and standards to be met by management agencies and persons acting on behalf of management agencies in the implementation of pest management strategies:
+    - **(i)** an emergency or an urgent situation has arisen; and
 
-  - **(q)** prescribing methods of implementing and enforcing standards prescribed under this Act:
+    - **(ii)** the emergency or the urgent situation creates a risk of significant harm to human health, the environment, or the economy; and
 
-  - **(r)** regulating and controlling the holding, disposal, and treatment of risk goods:
+    - **(iii)** the earlier giving of the notice is necessary to avoid or mitigate the risk:
 
-  - **(ra)** prescribing articles or substances which May be left on any place for the purpose of ascertaining the presence or absence of any pest or unwanted organism:
+  - **(h)** specifying the form and manner in which the notice must be given.
 
-  - **(s)** prescribing matters in respect of which costs are recoverable under this Act and the regulations and any pest management strategy, the amounts of those costs or the method by which they are to be assessed, the persons liable for payment of the costs, and the circumstances in which the recovery of costs May be remitted or waived (in whole or in part):
+- **(3)** The Governor-General may from time to time, by Order in Council, make regulations on any or all of the following for the purpose of managing risks associated with goods after the goods have received a biosecurity clearance:
 
-  - **(t)** requiring the holders of permits, registrations, and approvals under this Act and persons engaged in prescribed activities to keep records and to provide copies of those records and other information (wherever held) to the Director-General or any other chief executive:
+  - **(a)** the class or description of goods to which the regulations apply:
 
-  - **(u)**
+  - **(b)** the class or description of persons to whom the regulations apply:
 
-  - **(v)** prescribing offences in respect of the contravention of any regulation made under this Act or any lawful direction or requirement made under any such regulation:
+  - **(c)** the places or areas in New Zealand in which the regulations apply:
 
-  - **(va)** prescribing any offences against or under this Act as infringement offences:
+  - **(d)** the use to which the goods must be put:
 
-  - **(vb)** specifying that an infringement offence is a border infringement offence if it is committed—
+  - **(e)** the restrictions or conditions on the use of the goods:
 
-    - **(i)** in a biosecurity control area at a port approved as a place of first arrival under section 37; or
+  - **(f)** requirements when ownership or possession of the goods is transferred:
 
-    - **(ii)** at a port approved for the arrival of a craft under section 37A:
+  - **(g)** requirements to label the goods:
 
-  - **(vc)** prescribing the infringement fee payable for each infringement offence, which May not exceed $1,000:
+  - **(h)** requirements to report on or monitor the goods:
 
-  - **(vd)** prescribing the form of, and any additional particulars required in, an infringement notice for a border infringement offence or an infringement offence:
+  - **(i)** requirements to keep records:
 
-  - **(w)** prescribing transitional and savings provisions relating to the coming into force of this Act, which May be in addition to or in place of any of the provisions of Part 10; and, without limiting the generality of the preceding power, any such regulations May provide that, subject to such conditions as are specified in the regulations, specified provisions of this Act shall not apply, or specified provisions of Acts repealed or amended by this Act, or of regulations, Orders in Council, notices, licences, permits, approvals, authorisations, or consents made or given shall continue to apply during a specified transitional period:
+  - **(j)** requirements to notify the Director-General of matters:
 
-  - **(x)** providing for such matters as May be contemplated by or necessary for giving full effect to this Act and for its administration.
+  - **(k)** the duration of requirements in the regulations:
 
-- **(2)** Before making any recommendation for the purposes of subsection (1), the responsible Minister must consult to the extent that is reasonably practicable, having regard to the circumstances of the particular case, such persons as the responsible Minister has reason to believe are representative of interests likely to be substantially affected by the regulations.
+  - **(l)** a system for auditing and verifying compliance with the requirements in the regulations:
+
+  - **(m)** any other matters reasonably necessary for the effective implementation of the requirements in the regulations.
+
+- **(4)** The Governor-General may from time to time, by Order in Council, make regulations for the purposes of section 38.
+
+### Part 5 matters
+
+- **(5)** The Governor-General may from time to time, by Order in Council, make regulations setting out the process for assigning responsibility under section 55, which must cover at least the following:
+
+  - **(a)** what criteria the Minister must apply in assigning responsibility:
+
+  - **(b)** what kind of consultation the Minister must undertake:
+
+  - **(c)** how the Minister must communicate the Minister's decision to the decision-maker and the public.
+
+- **(6)** The Governor-General may from time to time, by Order in Council, make regulations about proposals for pest management plans or pathway management plans, prescribing procedures on—
+
+  - **(a)** preparation:
+
+  - **(b)** notification:
+
+  - **(c)** consultation:
+
+  - **(d)** submissions:
+
+  - **(e)** hearings:
+
+  - **(f)** the protection of sensitive information.
+
+- **(7)** The Governor-General may from time to time, by Order in Council, make regulations—
+
+  - **(a)** prescribing procedures to be followed and standards to be met by management agencies and persons acting on behalf of management agencies in implementing pest management plans or pathway management plans:
+
+  - **(b)** requiring reporting on the achievement of objectives in pest management plans or pathway management plans and on other aspects of performance relating to pest management plans or pathway management plans.
+
+### Part 6 matters
+
+- **(8)** The Governor-General may from time to time, by Order in Council, make regulations—
+
+  - **(a)** prescribing standards of technical competence, experience, and qualifications relating to—
+
+    - **(i)** the appointment of inspectors and authorised persons:
+
+    - **(ii)** the accreditation of accredited persons:
+
+  - **(b)** prescribing procedures relating to—
+
+    - **(i)** the appointment of inspectors and authorised persons:
+
+    - **(ii)** the accreditation of accredited persons.
+
+- **(9)** The Governor-General may from time to time, by Order in Council, make regulations prescribing procedures to be followed and standards to be met by—
+
+  - **(a)** inspectors:
+
+  - **(b)** authorised persons:
+
+  - **(c)** persons involved in the handling of diseased or pestiferous organic material:
+
+  - **(d)** other persons involved in the exercise of a power or the carrying out of a function or duty under this Act.
+
+- **(10)** The Governor-General may from time to time, by Order in Council, make regulations specifying audits for the purposes of section 105C(3).
+
+- **(11)** The Governor-General may from time to time, by Order in Council, make regulations for the purposes of section 121A prescribing articles or substances that may be left on any place.
+
+- **(12)** The Governor-General may from time to time, by Order in Council, make regulations prescribing the following matters relating to costs:
+
+  - **(a)** the matters for which they are recoverable under—
+
+    - **(i)** this Act:
+
+    - **(ii)** regulations:
+
+    - **(iii)** pest management plans:
+
+    - **(iv)** pathway management plans:
+
+  - **(b)** their amounts:
+
+  - **(c)** the method by which they must be assessed:
+
+  - **(d)** the persons liable for their payment:
+
+  - **(e)** the circumstances in which their recovery may be wholly or partly waived or remitted.
+
+### Part 8 matters
+
+- **(13)** The Governor-General may from time to time, by Order in Council, make regulations prescribing methods of implementing and enforcing standards prescribed under this Act.
+
+- **(14)** The Governor-General may from time to time, by Order in Council, make regulations on the following matters relating to offences:
+
+  - **(a)** prescribing offences committed by contravening a regulation made under this Act:
+
+  - **(b)** prescribing offences committed by contravening a lawful direction or requirement under a regulation made under this Act:
+
+  - **(c)** prescribing the offences against or under this Act that are infringement offences:
+
+  - **(d)** prescribing the form of an infringement notice for an infringement offence:
+
+  - **(e)** prescribing any additional particulars required in an infringement notice for an infringement offence:
+
+  - **(f)** prescribing an infringement fee no greater than $1,000 payable for each infringement offence:
+
+  - **(g)** specifying that an infringement offence is a border infringement offence if it is committed—
+
+    - **(i)** in a biosecurity control area at a port approved under section 37; or
+
+    - **(ii)** at a port approved under section 37A:
+
+  - **(h)** prescribing the form of an infringement notice for a border infringement offence:
+
+  - **(i)** prescribing any additional particulars required in an infringement notice for a border infringement offence.
+
+- **(15)** The Governor-General may from time to time, by Order in Council, make regulations specifying requirements in regulations or rules whose contravention gives rise to liability for the purposes of section 154H(2)(r).
+
+### Risk goods, waste, organic material, and pest-ridden places
+
+- **(16)** The Governor-General may from time to time, by Order in Council, make regulations regulating or controlling the holding, disposal, and treatment of risk goods.
+
+- **(17)** The Governor-General may from time to time, by Order in Council, make regulations about garbage and other waste organic material,—
+
+  - **(a)** prohibiting or controlling its disposal:
+
+  - **(b)** providing for controls to prevent access to it by animals.
+
+- **(18)** The Governor-General may from time to time, by Order in Council, make regulations about organic material,—
+
+  - **(a)** requiring its identification:
+
+  - **(b)** prohibiting, regulating, or controlling its use:
+
+  - **(c)** prohibiting or regulating organic material as food for organisms.
+
+- **(19)** The Governor-General may from time to time, by Order in Council, make regulations about places that are particularly liable to harbour pests or unwanted organisms, or are difficult to monitor, or may serve as an active source of pests or unwanted organisms,—
+
+  - **(a)** providing for their registration:
+
+  - **(b)** prescribing technical standards for their construction, equipping, maintenance, and operation:
+
+  - **(c)** prescribing standards for their operators.
+
+### Standards, permits, registrations, approvals, and exemptions
+
+- **(20)** The Governor-General may from time to time, by Order in Council, make regulations prescribing standards for places that are required to be designated, registered, or approved—
+
+  - **(a)** under this Act; or
+
+  - **(b)** under regulations.
+
+- **(21)** The Governor-General may from time to time, by Order in Council, make regulations about permits, registrations, approvals, and exemptions under this Act,—
+
+  - **(a)** prescribing the manner and content of applications for them:
+
+  - **(b)** prescribing procedures for the assessment, consideration, approval, and refusal of applications for them:
+
+  - **(c)** prescribing conditions that must or may be attached to them:
+
+  - **(d)** regulating their issue, transfer, amendment, suspension, revocation, cancellation, or withdrawal:
+
+  - **(e)** requiring their holders to—
+
+    - **(i)** keep records; and
+
+    - **(ii)** provide copies of the records to the Director-General or any other chief executive, whenever the holders are asked and wherever the records are held; and
+
+    - **(iii)** provide copies of any other information to the Director-General or any other chief executive, whenever the holders are asked and wherever the information is held.
+
+### Record-keeping
+
+- **(22)** The Governor-General may from time to time, by Order in Council, make regulations requiring persons engaged in prescribed activities to—
+
+  - **(a)** keep records; and
+
+  - **(b)** provide copies of the records to the Director-General or any other chief executive, whenever the holders are asked and wherever the records are held; and
+
+  - **(c)** provide copies of any other information to the Director-General or any other chief executive, whenever the holders are asked and wherever the information is held.
+
+### Manner in which information to be provided
+
+- **(23)** The Governor-General may from time to time, by Order in Council, make regulations specifying the manner in which information that must be provided under this Act must be provided.
+
+### Contemplated or necessary matters
+
+- **(24)** The Governor-General may from time to time, by Order in Council, make regulations providing for matters that are contemplated by this Act or necessary to give it full effect or necessary for its administration.
 
 ## History
 
-- Section 165(1): amended, on 26 November 1997, by section 109(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 165(1)(b): amended, on 26 November 1997, by section 109(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 165(1)(f): amended, on 1 January 2005, by section 4(1) of the Biosecurity Amendment Act 2004 (2004 No 106).
-- Section 165(1)(g): amended, on 1 January 2005, by section 4(2)(a) of the Biosecurity Amendment Act 2004 (2004 No 106).
-- Section 165(1)(g): amended, on 1 January 2005, by section 4(2)(b) of the Biosecurity Amendment Act 2004 (2004 No 106).
-- Section 165(1)(ga): inserted, on 1 January 2005, by section 4(3) of the Biosecurity Amendment Act 2004 (2004 No 106).
-- Section 165(1)(h): amended, on 1 January 2005, by section 4(4) of the Biosecurity Amendment Act 2004 (2004 No 106).
-- Section 165(1)(k): substituted, on 26 November 1997, by section 109(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 165(1)(ra): inserted, on 26 November 1997, by section 109(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 165(1)(s): amended, on 26 November 1997, by section 109(5)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 165(1)(t): amended, on 1 January 2005, by section 4(5) of the Biosecurity Amendment Act 2004 (2004 No 106).
-- Section 165(1)(u): repealed, on 26 November 1997, by section 109(5)(b) of the Biosecurity Amendment Act 1997 (1997 No 89)
-- Section 165(1)(va): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 165(1)(vb): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 165(1)(vc): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 165(1)(vd): inserted, on 22 April 2010, by section 8 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 165(2): added, on 26 November 1997, by section 109(4) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 165: replaced, on 18 September 2012, by section 78 of the Biosecurity Law Reform Act 2012 (2012 No 73).

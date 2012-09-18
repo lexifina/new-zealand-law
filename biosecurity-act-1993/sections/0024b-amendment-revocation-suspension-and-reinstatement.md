@@ -1,0 +1,31 @@
+# Section 24B: Amendment, revocation, suspension, and reinstatement
+
+### Amendment and revocation
+
+- **(1)** Sections 23 to 24A apply, to the extent to which they are relevant and reading in any necessary modifications, to—
+
+  - **(a)** proposed amendments to an import health standard:
+
+  - **(b)** a proposal to revoke an import health standard.
+
+- **(2)** However, if a chief technical officer considers that the standard needs to be amended or revoked urgently or that a proposed amendment is minor, the officer is not required to comply with section 23(3).
+
+### Suspension
+
+- **(3)** Subsections (4) and (5) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in an import health standard to no longer enable the purposes of this Part to be achieved.
+
+- **(4)** The officer may recommend to the Director-General the suspension of the standard.
+
+- **(5)** After receiving the officer's recommendation, the Director-General may suspend the standard.
+
+### Reinstatement
+
+- **(6)** Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in a suspended import health standard to again enable the purposes of this Part to be achieved.
+
+- **(7)** The officer may recommend to the Director-General the reinstatement of the standard.
+
+- **(8)** After receiving the officer's recommendation, the Director-General may reinstate the standard.
+
+## History
+
+- Section 24B: inserted, on 18 September 2012, by section 20 of the Biosecurity Law Reform Act 2012 (2012 No 73).

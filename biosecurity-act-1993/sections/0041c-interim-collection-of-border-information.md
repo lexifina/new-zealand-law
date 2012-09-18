@@ -1,6 +1,6 @@
 # Section 41C: Interim collection of border information
 
-- **(1)** The Ministry May—
+- **(1)** The Ministry may—
 
   - **(a)** collect any border information:
 
@@ -8,7 +8,7 @@
 
 - **(2)** If the border information is personal information, subsection (1) applies despite anything in information privacy principle 2 or 3 of the Privacy Act 1993.
 
-- **(3)** The Minister May appoint any agency (in addition to, or instead of, the Customs) to exercise any of the powers conferred on the Ministry by subsection (1).
+- **(3)** The Minister may appoint any agency (in addition to, or instead of, the Customs) to exercise any of the powers conferred on the Ministry by subsection (1).
 
 ## History
 

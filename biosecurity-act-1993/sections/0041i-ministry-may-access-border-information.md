@@ -1,6 +1,6 @@
-# Section 41I: Ministry May access border information
+# Section 41I: Ministry may access border information
 
-- **(1)** The Ministry May access any border information stored in the JBMS that is needed for, or relevant to, a biosecurity-related border management function.
+- **(1)** The Ministry may access any border information stored in the JBMS that is needed for, or relevant to, a biosecurity-related border management function.
 
 - **(2)** If the border information is personal information, subsection (1) applies despite anything in information privacy principle 10 of the Privacy Act 1993.
 

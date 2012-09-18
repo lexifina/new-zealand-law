@@ -4,19 +4,19 @@ Every territorial authority has power to—
 
 - **(a)** take any action any natural person could take under Part 5:
 
-- **(b)** act as a management agency under a pest management strategy:
+- **(b)** act as a management agency under a pest management plan or a pathway management plan:
 
-- **(c)** take any action provided for or required by any pest management strategy:
+- **(c)** take any action provided for or required by a pest management plan or a pathway management plan:
 
 - **(d)** if, and only if,—
 
-  - **(i)** a pest management strategy provides for certain actions to be taken; but does not expressly provide for them to be taken by territorial authorities, territorial authorities of a class or description to which the authority belongs, or the authority; and
+  - **(i)** a pest management plan or a pathway management plan provides for certain actions to be taken; but does not expressly provide for them to be taken by territorial authorities, territorial authorities of a class or description to which the authority belongs, or the authority; and
 
-  - **(ii)** the management agency for the strategy agrees with the authority that the authority will take those actions and the agency will meet the authority's costs in doing so,—
+  - **(ii)** the management agency for the plan agrees with the authority that the authority will take those actions and the agency will meet the authority's costs in doing so,—
 
   to take those actions:
 
-- **(da)** to the extent only that any national pest management strategy provides for—
+- **(da)** to the extent only that a national pest management plan or a national pathway management plan provides for—
 
   - **(i)** territorial authorities; or
 
@@ -24,7 +24,7 @@ Every territorial authority has power to—
 
   - **(iii)** the authority,—
 
-  to make contributions towards the costs of the implementation of that strategy, to make such contributions (from the authority's general funds or from any fund dedicated for the purpose):
+  to make contributions towards the costs of the implementation of the plan, to make such contributions (from the authority's general funds or from any fund dedicated for the purpose):
 
 - **(db)** to set and assess rates under the Local Government (Rating) Act 2002 for the purpose of making any contributions that the authority is empowered by paragraph (da) to make:
 
@@ -36,6 +36,12 @@ Every territorial authority has power to—
 
 ## History
 
+- Section 14(b): amended, on 18 September 2012, by section 15(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 14(c): amended, on 18 September 2012, by section 15(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(d): substituted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(d)(i): amended, on 18 September 2012, by section 15(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 14(d)(ii): amended, on 18 September 2012, by section 15(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(da): inserted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(da): amended, on 18 September 2012, by section 15(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 14(da): amended, on 18 September 2012, by section 15(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(db): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

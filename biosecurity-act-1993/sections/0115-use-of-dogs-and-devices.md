@@ -1,6 +1,6 @@
 # Section 115: Use of dogs and devices
 
-Any person lawfully exercising a power under any of sections 109, 111, 113, 114, or 120 May—
+Any person lawfully exercising a power under any of sections 109, 111, 113, 114, or 120 may—
 
 - **(a)** be accompanied by a dog; or
 

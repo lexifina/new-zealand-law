@@ -12,15 +12,15 @@
 
   - **(e)** monitor risks associated with the movement of organisms from parts of New Zealand the pest status of which is unknown.
 
-- **(2)** A chief technical officer or a management agency May, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, declare any specified area (which May be the whole or any specified part or parts of New Zealand) to be an area that is controlled for the purposes of this section.
+- **(2)** A chief technical officer or a management agency may, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, declare any specified area (which may be the whole or any specified part or parts of New Zealand) to be an area that is controlled for the purposes of this section.
 
-- **(3)** At any time while the declaration of a controlled area is in force, the chief technical officer or management agency, as the case May require, May, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, give notice of either or both of the following matters:
+- **(3)** At any time while the declaration of a controlled area is in force, the chief technical officer or management agency, as the case may require, may, by public notice in a newspaper, or by radio or television announcement, or otherwise as the chief technical officer or management agency considers effective and appropriate, give notice of either or both of the following matters:
 
   - **(a)** the movement into, within, or from the controlled area of such organisms, organic material, risk goods or other goods as are specified in the notice is restricted, regulated, or prohibited in the manner, to the extent and subject to the conditions specified in the notice:
 
   - **(b)** the organisms, organic material, risk goods, or other goods within the controlled area that are specified in the notice, must be subject to such treatment and procedures as are specified in the notice.
 
-- **(4)** A notice given under subsection (3) May be revoked or May from time to time be replaced or amended.
+- **(4)** A notice given under subsection (3) may be revoked or may from time to time be replaced or amended.
 
 ## History
 

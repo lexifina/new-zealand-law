@@ -1,16 +1,16 @@
 # Section 141B: Compliance audits for Director-General's levy
 
-- **(1)** While an order under section 137 is in force, the Minister May, at the request of the Director-General, appoint 1 or more auditors to conduct an audit of the affairs of all or any of the following:
+- **(1)** While an order under section 137 is in force, the Minister may, at the request of the Director-General, appoint 1 or more auditors to conduct an audit of the affairs of all or any of the following:
 
   - **(a)** some or all of the persons responsible for collecting the levy:
 
   - **(b)** some or all of the persons responsible for paying the levy.
 
-- **(2)** While an order under section 137 is in force, the Minister May, if an arbitrator has been appointed to resolve a dispute, appoint an auditor to conduct an audit of all or any of the persons involved in the dispute.
+- **(2)** While an order under section 137 is in force, the Minister may, if an arbitrator has been appointed to resolve a dispute, appoint an auditor to conduct an audit of all or any of the persons involved in the dispute.
 
 - **(3)** No person is qualified for appointment as an auditor unless the person is a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand, and for the time being approved for the purpose of the audit of company financial statements by the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Companies Act 1993, by notice published in the *Gazette*.
 
-- **(4)** No officer or employee of any of the following persons or organisations May be appointed an auditor:
+- **(4)** No officer or employee of any of the following persons or organisations may be appointed an auditor:
 
   - **(a)** the Director-General:
 

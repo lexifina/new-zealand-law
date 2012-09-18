@@ -42,7 +42,7 @@
 
 - **(6)** The following provisions apply to a designation or an approval to which this section applies:
 
-  - **(a)** after consulting under section 37D, the Director-General May suspend or revoke the designation or approval under section 37B; and
+  - **(a)** after consulting under section 37D, the Director-General may suspend or revoke the designation or approval under section 37B; and
 
   - **(b)** the designation or approval ceases to have effect in the manner and at the time stated in the suspension or revocation.
 

@@ -1,6 +1,6 @@
 # Section 41E: Interim access to border information
 
-- **(1)** The Director-General May, in accordance with a written agreement entered into by the Director-General and the chief executive, allow the Customs to access any border information that was or is collected or stored before, on, or after the commencement of this section.
+- **(1)** The Director-General may, in accordance with a written agreement entered into by the Director-General and the chief executive, allow the Customs to access any border information that was or is collected or stored before, on, or after the commencement of this section.
 
 - **(2)** If the border information is personal information, subsection (1) applies despite anything in information privacy principle 10 or 11 of the Privacy Act 1993.
 
@@ -16,7 +16,7 @@
 
   - **(e)** the method and form of access.
 
-- **(4)** An agreement May be varied by the Director-General and the chief executive in writing.
+- **(4)** An agreement may be varied by the Director-General and the chief executive in writing.
 
 - **(5)** The Director-General and the chief executive must consult the Privacy Commissioner before entering into or varying an agreement.
 

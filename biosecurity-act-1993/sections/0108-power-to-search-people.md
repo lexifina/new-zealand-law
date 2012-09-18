@@ -2,11 +2,11 @@
 
 - **(1)** Subject to subsections (2) and (3), a constable who—
 
-  - **(a)** suspects on reasonable grounds that a person to whom section 107(1) applies May be in possession of any uncleared risk goods; or
+  - **(a)** suspects on reasonable grounds that a person to whom section 107 applies may be in possession of any uncleared risk goods; or
 
   - **(b)** has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that a person—
 
-    - **(i)** is a person to whom section 107(1) applies; and
+    - **(i)** is a person to whom section 107 applies; and
 
     - **(ii)** may be in possession of any uncleared risk goods; or
 
@@ -34,6 +34,8 @@
 
 - Section 108(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 108(1): amended, on 8 July 2003, by section 15 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 108(1)(a): amended, on 18 September 2012, by section 43 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 108(1)(b)(i): amended, on 18 September 2012, by section 43 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 108(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 108(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 108(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

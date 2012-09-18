@@ -10,9 +10,9 @@
 
   - **(a)** a certificate purporting to be signed by the principal officer of a regional council stating that a document attached to the certificate is—
 
-    - **(i)** a regional pest management strategy made by the council; or
+    - **(i)** a regional pest management plan or a regional pathway management plan made by the council; or
 
-    - **(ii)** an amendment to such a strategy:
+    - **(ii)** an amendment to such a plan:
 
   - **(b)** a certificate purporting to be signed by the Director-General stating that a person specified in the certificate is—
 
@@ -30,15 +30,15 @@
 
     - **(i)** an inspector or authorised person appointed by that chief technical officer under section 103(1)(a); or
 
-    - **(ii)** an authorised person appointed by that chief technical officer under section 103(1)(b) in relation to the national pest management strategy described in, or attached to, the certificate:
+    - **(ii)** an authorised person appointed by that chief technical officer under section 103(1)(b) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate:
 
   - **(e)** a certificate purporting to be signed by a chief technical officer appointed under section 101(2) stating that the person specified in the certificate is—
 
     - **(i)** an inspector or authorised person appointed by that chief technical officer under section 103(2)(a); or
 
-    - **(ii)** an authorised person appointed by that chief technical officer under section 103(2)(b) in relation to the national pest management strategy described in, or attached to, the certificate:
+    - **(ii)** an authorised person appointed by that chief technical officer under section 103(2)(b) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate:
 
-  - **(f)** a certificate purporting to be signed by the principal officer of a regional council stating that a person specified in the certificate is an authorised person appointed by that principal officer under section 103(3) in relation to a regional pest management strategy or small-scale management programme specified or described in, or attached to, the certificate:
+  - **(f)** a certificate purporting to be signed by the principal officer of a regional council stating that a person specified in the certificate is an authorised person appointed by that principal officer under section 103(3) in relation to a regional pest management plan or a regional pathway management plan or small-scale management programme specified or described in, or attached to, the certificate:
 
   - **(g)** a certificate purporting to be signed by any person authorised by this Act, the State Sector Act 1988, or the Local Government Act 2002 to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
 
@@ -60,7 +60,9 @@
 
     - **(ii)** the movement into, within, or from the controlled area of the organisms, organic material, risk goods, or other goods specified in the certificate is restricted, regulated, or prohibited, in the manner, to the extent, and subject to the conditions specified in the certificate; and
 
-    - **(iii)** the organisms, organic material, risk goods, or other goods specified in the certificate are subject to the treatment and procedures specified in the certificate.
+    - **(iii)** the organisms, organic material, risk goods, or other goods specified in the certificate are subject to the treatment and procedures specified in the certificate:
+
+  - **(j)** a certificate purporting to be signed by the Director-General stating that an action was done by an automated electronic system.
 
 - **(3)** The production of a document purporting to be a certificate to which subsection (2) applies is prima facie evidence that it is such a certificate, without proof of the signature of the person purporting to have signed it.
 
@@ -75,4 +77,10 @@
 ## History
 
 - Section 161: substituted, on 26 November 1997, by section 105 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 161(2)(a)(i): amended, on 18 September 2012, by section 72(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)(a)(ii): amended, on 18 September 2012, by section 72(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)(d)(ii): amended, on 18 September 2012, by section 72(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)(e)(ii): amended, on 18 September 2012, by section 72(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)(f): amended, on 18 September 2012, by section 72(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 161(2)(j): inserted, on 18 September 2012, by section 72(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).

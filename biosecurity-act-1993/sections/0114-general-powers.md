@@ -1,7 +1,13 @@
 # Section 114: General powers
 
-An inspector or authorised person who has lawfully entered a place under section 109 or section 111 May do on or in respect of that place all such acts and things as appear to the inspector or authorised person to be necessary or expedient for eradicating or managing a pest or unwanted organism on the place or preventing the spread of a pest or unwanted organism from or to the place.
+An inspector or authorised person who has lawfully entered a place under section 109 or 111 may do anything in, on, or in relation to the place that the inspector or authorised person considers necessary or expedient to—
+
+- **(a)** eradicate or manage a pest or unwanted organism on the place:
+
+- **(b)** prevent the spread of a pest or unwanted organism from or to the place:
+
+- **(c)** avoid, remedy, or mitigate any effect on the place of non-compliance with a pathway management plan.
 
 ## History
 
-- Section 114: substituted, on 26 November 1997, by section 77 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 114: replaced, on 18 September 2012, by section 45 of the Biosecurity Law Reform Act 2012 (2012 No 73).

@@ -1,10 +1,10 @@
 # Section 150: Biosecurity emergency regulations
 
-- **(1)** On the recommendation of the Minister, the Governor-General May, at any time while a declaration of biosecurity emergency is in force, by Order in Council make regulations for the management, or eradication of the organism in respect of which the emergency has been declared or otherwise for dealing effectively with the emergency.
+- **(1)** On the recommendation of the Minister, the Governor-General may, at any time while a declaration of biosecurity emergency is in force, by Order in Council make regulations for the eradication or management of the organism in respect of which the emergency has been declared or otherwise for dealing effectively with the emergency.
 
-- **(2)** The Minister shall, to the extent that is practical in the circumstances, consult such persons as the Minister believes on reasonable grounds are representative of interests affected by the proposed regulations before recommending that the Governor-General make regulations under this section; and shall not recommend that the Governor-General make them unless satisfied, on reasonable grounds, that they are necessary or desirable for the management, or eradication of the organism concerned.
+- **(2)** The Minister shall, to the extent that is practical in the circumstances, consult such persons as the Minister believes on reasonable grounds are representative of interests affected by the proposed regulations before recommending that the Governor-General make regulations under this section; and shall not recommend that the Governor-General make them unless satisfied, on reasonable grounds, that they are necessary or desirable for the eradication or management of the organism concerned.
 
-- **(3)** Without prejudice to the generality of subsection (1), biosecurity emergency regulations May do all or any of the following things:
+- **(3)** Without prejudice to the generality of subsection (1), biosecurity emergency regulations may do all or any of the following things:
 
   - **(a)** create offences in respect of the breach of a biosecurity emergency regulation or non-compliance with a direction given or requirement made under the authority of such a regulation:
 
@@ -28,7 +28,9 @@
 
 ## History
 
+- Section 150(1): amended, on 18 September 2012, by section 65 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 150(1): amended, on 26 November 1997, by section 99 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 150(2): amended, on 18 September 2012, by section 65 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 150(2): amended, on 26 November 1997, by section 99 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)(c): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 150(3)(d): repealed, on 1 October 1998, by section 106(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

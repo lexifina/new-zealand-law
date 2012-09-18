@@ -12,7 +12,7 @@
 
   - **(c)** the organism is able to go to that facility,—
 
-  any inspector May authorise that organism to go to that containment facility.
+  any inspector may authorise that organism to go to that containment facility.
 
 ## History
 

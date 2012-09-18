@@ -20,7 +20,7 @@
 
   - **(b)** an unwanted organism—
 
-  that May be transmitted by any animal to which the Wild Animal Control Act 1977 applies.
+  that may be transmitted by any animal to which the Wild Animal Control Act 1977 applies.
 
 - **(6)** The provisions of the Wildlife Act 1953 (including any regulations made under that Act)—
 

@@ -1,15 +1,53 @@
 # Section 25: Goods to be cleared for entry into New Zealand
 
-- **(1)** No person May cause or permit any uncleared goods imported on any craft to leave that craft, except to proceed to a transitional facility or a biosecurity control area.
+- **(1)** No person may cause or permit any uncleared goods imported on any craft to leave that craft, except to proceed to a transitional facility or a biosecurity control area.
 
-- **(2)** No person May cause or permit any uncleared goods that are in a transitional facility or biosecurity control area to leave that facility or area, except—
+- **(2)** A person may cause or permit uncleared goods that are in a transitional facility or biosecurity control area to leave the facility or area only if subsection (3) or (4) applies.
 
-  - **(a)** to proceed, in accordance with the authority of an inspector, to another transitional facility, containment facility, or biosecurity control area; or
+- **(3)** Uncleared goods that are in a transitional facility or biosecurity control area may leave the facility or area to be exported from New Zealand, if an inspector authorises their export.
 
-  - **(b)** in accordance with the authority of an inspector, to be exported from New Zealand.
+- **(4)** Uncleared goods that are in a transitional facility or biosecurity control area may leave the facility or area if an inspector authorises their movement to another transitional facility or biosecurity control area or a containment facility.
 
-- **(3)** Authority to move uncleared goods given by an inspector in accordance with this section, May be given subject to conditions.
+- **(5)** An authorisation may—
+
+  - **(a)** specify how the goods must be moved:
+
+  - **(b)** specify a time period within which the goods must be moved:
+
+  - **(c)** specify how the goods must be dealt with at their destination.
+
+- **(6)** An authorisation may impose conditions.
+
+- **(7)** An authorisation may be given to—
+
+  - **(a)** a facility operator:
+
+  - **(b)** a person in charge of the goods in any capacity at a particular time:
+
+  - **(c)** another person in charge of the goods in any capacity at the same or a later time:
+
+  - **(d)** a person in possession of the goods at a particular time:
+
+  - **(e)** another person in possession of the goods at the same or a later time.
+
+- **(8)** A person to whom an inspector gives an authorisation must—
+
+  - **(a)** act within its terms; and
+
+  - **(b)** take all reasonable steps to communicate its terms to all other persons who come into possession or control of the goods before they are given a biosecurity clearance; and
+
+  - **(c)** take all other reasonable steps to ensure that other persons act within its terms.
+
+- **(9)** A person who comes into possession or control of the goods before they are given a biosecurity clearance and has had the terms of the authorisation communicated under subsection (8)(b) must act within the terms.
 
 ## History
 
 - Section 25: substituted, on 26 November 1997, by section 14 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 25(2): replaced, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(3): replaced, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(4): inserted, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(5): inserted, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(6): inserted, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(7): inserted, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(8): inserted, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(9): inserted, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).

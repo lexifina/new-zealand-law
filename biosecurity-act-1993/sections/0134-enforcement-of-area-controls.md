@@ -8,9 +8,9 @@
 
 - **(1A)** Every owner or person in control of an organism, organic material, risk goods, or other goods in respect of which treatment and procedures are specified by a notice under section 131(3) must carry out the treatment and procedures specified in the notice.
 
-- **(2)** All organisms, organic material, risk goods, or other goods that are removed or moved in contravention of subsection (1) May be seized by an inspector or authorised person and destroyed, treated, or otherwise dealt with, if it is reasonable in the circumstances to do so.
+- **(2)** All organisms, organic material, risk goods, or other goods that are removed or moved in contravention of subsection (1) may be seized by an inspector or authorised person and destroyed, treated, or otherwise dealt with, if it is reasonable in the circumstances to do so.
 
-- **(3)** A Minister May direct that organisms, organic material, risk goods, or other goods that were removed or moved in contravention of subsection (1) and have been seized shall be forfeited to a management agency and destroyed, sold, or otherwise disposed of as that agency May direct.
+- **(3)** A Minister may direct that organisms, organic material, risk goods, or other goods that were removed or moved in contravention of subsection (1) and have been seized shall be forfeited to a management agency and destroyed, sold, or otherwise disposed of as that agency may direct.
 
 ## History
 

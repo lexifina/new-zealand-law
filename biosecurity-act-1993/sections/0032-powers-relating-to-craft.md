@@ -1,6 +1,6 @@
 # Section 32: Powers relating to craft
 
-- **(1)** Subject to subsection (2), any person who has the power under any provision in this Act to enter any craft and who has reasonable grounds to suspect that a craft in New Zealand territory contains any unwanted organism May direct the master or other person in charge of the craft to—
+- **(1)** Subject to subsection (2), any person who has the power under any provision in this Act to enter any craft and who has reasonable grounds to suspect that a craft in New Zealand territory contains any unwanted organism may direct the master or other person in charge of the craft to—
 
   - **(a)** move it to and stop it at any place within New Zealand territory; or
 

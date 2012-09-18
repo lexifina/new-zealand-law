@@ -2,13 +2,13 @@
 
 - **(1)** The Director-General shall appoint chief technical officers for the purposes of this Act, being in each case a person with appropriate experience, technical competence, and qualifications relevant to the area of responsibilities allocated by the Director-General to that person.
 
-- **(2)** The chief executive of a department recognised by the responsible Minister as having responsibilities for natural and physical resources or human health that could be adversely affected by an organism May appoint chief technical officers for the purposes of this Act, being in each case a person with appropriate experience, technical competence, and qualifications relevant to the area of responsibilities allocated by the chief executive to that person.
+- **(2)** The chief executive of a department recognised by the responsible Minister as having responsibilities for natural and physical resources or human health that could be adversely affected by an organism may appoint chief technical officers for the purposes of this Act, being in each case a person with appropriate experience, technical competence, and qualifications relevant to the area of responsibilities allocated by the chief executive to that person.
 
 - **(2A)** A person appointed as a chief technical officer must be employed under the State Sector Act 1988.
 
-- **(3)** A chief technical officer appointed under subsection (2) May exercise all the powers and perform all the functions and duties conferred on a chief technical officer by this Act except those powers conferred under sections 103(1), 116, 126, and 127.
+- **(3)** A chief technical officer appointed under subsection (2) may exercise all the powers and perform all the functions and duties conferred on a chief technical officer by this Act except those powers conferred under sections 103(1), 116, 126, and 127.
 
-- **(4)** The chief executive (including the Director-General) May not delegate to any person the power to appoint chief technical officers.
+- **(4)** The chief executive (including the Director-General) may not delegate to any person the power to appoint chief technical officers.
 
 ## History
 

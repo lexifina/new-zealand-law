@@ -1,6 +1,6 @@
 # Section 135: Options for cost recovery
 
-- **(1)** The Director-General, every other chief executive, and every management agency, (hereafter in this section and in section 136 referred to as a recovering authority) shall take all reasonable steps to ensure that so much of the costs of administering this Act, including costs incurred as the management agency of a pest management strategy, as are not provided for by money appropriated by Parliament for the purpose are recovered in accordance with the principles of equity and efficiency in accordance with this section and the regulations.
+- **(1)** The Director-General, every other chief executive, and every management agency, (hereafter in this section and in section 136 referred to as a recovering authority) shall take all reasonable steps to ensure that so much of the costs of administering this Act, including costs incurred as the management agency of a pest management plan or pathway management plan, as are not provided for by money appropriated by Parliament for the purpose are recovered in accordance with the principles of equity and efficiency in accordance with this section and the regulations.
 
 - **(2)** In determining appropriate mechanisms for the recovery of costs of a particular function or service, a recovering authority shall ensure that there is recovered any amount by which—
 
@@ -12,7 +12,7 @@
 
   - **(b)** any over-recovery of costs in respect of the preceding year.
 
-- **(3)** A recovering authority May recover costs of administering this Act and performing the functions, powers, and duties provided for in this Act by such methods as he or she or it believes on reasonable grounds to be the most suitable and equitable in the circumstances, including any 1 or more of the following methods:
+- **(3)** A recovering authority may recover costs of administering this Act and performing the functions, powers, and duties provided for in this Act by such methods as he or she or it believes on reasonable grounds to be the most suitable and equitable in the circumstances, including any 1 or more of the following methods:
 
   - **(a)** fixed charges:
 
@@ -27,3 +27,7 @@
   - **(f)** charges imposed on users of services or third parties:
 
   - **(g)** in the case only of the Director-General or some other chief executive, liens on property in the possession of the Crown.
+
+## History
+
+- Section 135(1): amended, on 18 September 2012, by section 56 of the Biosecurity Law Reform Act 2012 (2012 No 73).
