@@ -66,7 +66,7 @@
 
   - **(e)** any other person or body having an involvement in 1 or more risk management programmes or food safety programmes whose proper performance of their functions or duties depends on the supply of the relevant information:
 
-  - **(f)** any management agency that is charged with the administration of pest management strategies under the Biosecurity Act 1993.
+  - **(f)** any management agency that is charged with the administration of pest management plans or pathway management plans under the Biosecurity Act 1993.
 
 ## History
 
@@ -79,3 +79,4 @@
 - Section 161(5)(a)(xib): inserted, on 1 June 2005, by section 24(d) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 161(5)(f): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
