@@ -40,7 +40,7 @@
 
   - **(a)** any action taken by the person in respect of the post-1989 forest land since 1 January 2008 (including, but not limited to, removal of any existing vegetation before planting of a forest species on the land) complied with the Resource Management Act 1991, including any plan under that Act, or the Forests Act 1949 that was in force at the time the action was taken; and
 
-  - **(b)** if the post-1989 forest land is subject to a pest management strategy under the Biosecurity Act 1993 that imposes requirements in respect of any forest species on the land, the person—
+  - **(b)** if the post-1989 forest land is subject to a pest management plan under the Biosecurity Act 1993 that imposes requirements in respect of any forest species on the land, the person—
 
     - **(i)** has complied with the requirements; or
 
@@ -52,3 +52,4 @@
 - Section 187(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 187(3): amended, on 8 December 2009, by section 63(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4): added, on 8 December 2009, by section 63(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 187(4)(b): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).

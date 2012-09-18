@@ -4,7 +4,7 @@
 
 - **(2)** In all other respects, section 73 of the Crown Entities Act 2004 applies, except that subsection (1) of that section applies as if paragraph (d) were repealed and the following paragraph substituted:
 
-  - **(d)** a person, or an office holder in a department of the Public Service, approved by the entity's responsible Minister:
+  - **(d)** a person, or an office holder in a department of the Public Service, approved by the entity's responsible Minister:ob
 
   .
 

@@ -78,7 +78,7 @@
 
 - **(9)** For the purposes of this section, **tree weed** means a tree that is defined or designated as—
 
-  - **(a)** a pest in a pest management strategy under the Biosecurity Act 1993; or
+  - **(a)** a pest in a pest management plan under the Biosecurity Act 1993; or
 
   - **(b)** a tree weed in regulations made under this Act.
 
@@ -103,3 +103,4 @@
 - Section 184(6): substituted, on 8 December 2009, by section 62(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 184(8)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 184(9): substituted, on 8 December 2009, by section 62(10) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(9)(a): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
