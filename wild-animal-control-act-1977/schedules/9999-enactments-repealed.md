@@ -1,4 +1,4 @@
-# Schedule: Enactments repealed
+# Schedule : Enactments repealed
 
 *Made under s 44*
 

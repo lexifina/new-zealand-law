@@ -36,7 +36,7 @@
 
 - **(5)** Except as authorised by a permit or licence that is effective for the purposes of subsection (1), no person may, without a permit issued by the Director-General,—
 
-  - **(a)** capture or convey or keep in captivity any tahr, chamois, possum, or wallaby; or
+  - **(a)** capture or convey or keep in captivity any tahr or chamois; or
 
   - **(b)** except for the purposes of farming or operating a safari park, capture or convey or keep in captivity any deer.
 
@@ -80,6 +80,7 @@
 - Section 12(4): substituted, on 1 October 1997, by section 6(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(4A): inserted, on 1 October 1997, by section 6(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(5): substituted, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 12(5)(a): amended, on 18 September 2012, by section 90(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 12(5)(a): amended, on 25 February 2012, by section 5 of the Wild Animal Control Amendment Act 2012 (2012 No 21).
 - Section 12(5A): inserted, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 12(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
