@@ -406,6 +406,8 @@ National Animal Welfare Advisory Committee
 
 National Pacific Radio Trust
 
+The Network for Learning Limited
+
 New Zealand 1990 Commission
 
 New Zealand Antarctic Institute
@@ -841,6 +843,8 @@ Te Waka Toi
 > Schedule 1 Part 2 National Roads Board: repealed, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
 
 > Schedule 1 Part 2 National Water and Soil Conservation Authority: repealed, on 1 April 1988, by section 2(b) of the Ombudsmen Amendment Act 1988 (1988 No 77).
+
+> Schedule 1 Part 2 The Network for Learning Limited: amended, on 27 September 2012, by clause 3 of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
 
 > Schedule 1 Part 2 New Zealand 1990 Commission: inserted, on 10 December 1988, by section 15 of the New Zealand 1990 Commission Act 1988 (1988 No 168).
 
