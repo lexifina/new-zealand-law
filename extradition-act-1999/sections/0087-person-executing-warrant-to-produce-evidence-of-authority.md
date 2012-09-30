@@ -1,13 +1,7 @@
 # Section 87: Person executing warrant to produce evidence of authority
 
-Every constable executing any warrant issued under section 83—
-
-- **(a)** must have that warrant with him or her; and
-
-- **(b)** must produce it on initial entry and, if requested, at any subsequent time; and
-
-- **(c)** must, if requested at the time of the execution of the warrant or at any subsequent time, provide a copy of the warrant within 7 days after the request is made.
+*[repealed]*
 
 ## History
 
-- Section 87: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 87: repealed, on 1 October 2012, by section 240(5) of the Search and Surveillance Act 2012 (2012 No 24).

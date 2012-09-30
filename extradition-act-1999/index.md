@@ -177,11 +177,11 @@
 
 - [Section 82: Search and seizure on arrest](sections/0082-search-and-seizure-on-arrest.md)
 - [Section 83: Search warrants](sections/0083-search-warrants.md)
-- [Section 84: Form and content of search warrant](sections/0084-form-and-content-of-search-warrant.md)
-- [Section 85: Powers conferred by warrant](sections/0085-powers-conferred-by-warrant.md)
-- [Section 86: Power to stop vehicles](sections/0086-power-to-stop-vehicles.md)
-- [Section 87: Person executing warrant to produce evidence of authority](sections/0087-person-executing-warrant-to-produce-evidence-of-authority.md)
-- [Section 88: Notice of execution of warrant](sections/0088-notice-of-execution-of-warrant.md)
+- [Section 84: Form and content of search warrant](sections/0084-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 85: Powers conferred by warrant](sections/0085-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 86: Power to stop vehicles](sections/0086-power-to-stop-vehicles.md) *(repealed)*
+- [Section 87: Person executing warrant to produce evidence of authority](sections/0087-person-executing-warrant-to-produce-evidence-of-authority.md) *(repealed)*
+- [Section 88: Notice of execution of warrant](sections/0088-notice-of-execution-of-warrant.md) *(repealed)*
 
 *Return of property*
 

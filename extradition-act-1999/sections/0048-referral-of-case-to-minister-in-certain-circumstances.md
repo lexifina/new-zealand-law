@@ -28,7 +28,7 @@
 
 - **(4)** If—
 
-  - **(a)** it appear to the court in any proceedings under section 45 that—
+  - **(a)** it appears to the court in any proceedings under section 45 that—
 
     - **(i)** any of the restrictions on the surrender of the person under section 7 or section 8 apply or may apply; or
 

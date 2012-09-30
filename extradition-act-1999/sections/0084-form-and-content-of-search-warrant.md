@@ -1,13 +1,7 @@
 # Section 84: Form and content of search warrant
 
-A warrant issued under section 83 must—
-
-- **(a)** be in the prescribed form; and
-
-- **(b)** be directed to any constable by name, or to any class of constables specified in the warrant, or generally to every constable; and
-
-- **(c)** be subject to such special conditions (if any) as the District Court Judge may specify in the warrant.
+*[repealed]*
 
 ## History
 
-- Section 84(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 84: repealed, on 1 October 2012, by section 240(5) of the Search and Surveillance Act 2012 (2012 No 24).
