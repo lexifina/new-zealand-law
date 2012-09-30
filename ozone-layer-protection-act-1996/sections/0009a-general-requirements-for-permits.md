@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 9A: inserted, on 1 July 2011, by section 8 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 9A: inserted, on 1 July 2011, by section 8 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).

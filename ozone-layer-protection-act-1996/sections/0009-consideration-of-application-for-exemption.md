@@ -16,4 +16,4 @@ The Environmental Protection Authority must, in considering any application for 
 
 ## History
 
-- Section 9: amended, on 1 July 2011, by section 7 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 9: amended, on 1 July 2011, by section 7 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).

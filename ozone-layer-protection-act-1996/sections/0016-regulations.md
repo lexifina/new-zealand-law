@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 16(1): amended, on 1 July 2011, by section 12(a) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
-- Section 16(1)(da): inserted, on 1 July 2011, by section 12(b) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 16(1): amended, on 1 July 2011, by section 12(a) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 16(1)(da): inserted, on 1 July 2011, by section 12(b) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).

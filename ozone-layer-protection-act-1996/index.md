@@ -15,11 +15,11 @@
 
 ### Part 2: Controls in respect of ozone depleting substances
 
-> Heading: inserted, on 1 July 2011, by section 8 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+> Heading: inserted, on 1 July 2011, by section 8 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 
-> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 
-> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 
 
 *Prohibitions*
@@ -80,7 +80,7 @@
 - [Section 23: Search warrants](sections/0023-search-warrants.md)
 - [Section 24: Seizure by Customs officers](sections/0024-seizure-by-customs-officers.md)
 - [Section 25: Retention of property seized](sections/0025-retention-of-property-seized.md)
-- [Section 26: Return or forfeiture of property seized](sections/0026-return-or-forfeiture-of-property-seized.md)
+- [Section 26: Forfeiture of property seized](sections/0026-forfeiture-of-property-seized.md)
 
 ### Part 5: Miscellaneous provisions
 

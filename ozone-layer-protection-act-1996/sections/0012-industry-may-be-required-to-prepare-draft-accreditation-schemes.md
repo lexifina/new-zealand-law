@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 12(1): amended, on 1 July 2011, by section 10 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 12(1): amended, on 1 July 2011, by section 10 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
