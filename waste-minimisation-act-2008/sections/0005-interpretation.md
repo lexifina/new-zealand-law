@@ -24,7 +24,7 @@
 
   **infringement offence** means an offence prescribed as an infringement offence under section 59(a)
 
-  **judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a member of the police)
+  **judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable)
 
   **levy** means the levy imposed by section 26
 
@@ -125,3 +125,7 @@
   - **(a)** *benefits* expected from implementing regulations, or from reduction, reuse, recycling, recovery, or treatment of a product, include both monetary and non-monetary benefits:
 
   - **(b)** *costs* expected from implementing regulations include both monetary and non-monetary costs.
+
+## History
+
+- Section 5(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

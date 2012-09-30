@@ -1,3 +1,7 @@
 # Section 78: Power to require certain information
 
-An enforcement officer may require a person to give his or her full name and residential address, if the officer believes on reasonable grounds that the person is committing or has committed an offence against this Act or a bylaw made under section 56.
+*[repealed]*
+
+## History
+
+- Section 78: repealed, on 1 October 2012, by section 306(2) of the Search and Surveillance Act 2012 (2012 No 24).

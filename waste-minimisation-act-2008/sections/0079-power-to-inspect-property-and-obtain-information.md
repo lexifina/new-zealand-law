@@ -10,4 +10,10 @@
 
 - **(2)** Before exercising the power in subsection (1)(a), the officer must, if practicable, give reasonable notice to the occupier of the land, building, or place of the intention to exercise the power, unless the giving of notice would defeat the purpose of the entry.
 
+- **(2A)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3 and sections 118 and 119) apply.
+
 - **(3)** This section is subject to section 80.
+
+## History
+
+- Section 79(2A): inserted, on 1 October 2012, by section 306(3) of the Search and Surveillance Act 2012 (2012 No 24).

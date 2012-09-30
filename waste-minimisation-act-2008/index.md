@@ -173,15 +173,15 @@
 
 *Enforcement officer powers*
 
-- [Section 77: Exercise of powers](sections/0077-exercise-of-powers.md)
-- [Section 78: Power to require certain information](sections/0078-power-to-require-certain-information.md)
+- [Section 77: Exercise of powers](sections/0077-exercise-of-powers.md) *(repealed)*
+- [Section 78: Power to require certain information](sections/0078-power-to-require-certain-information.md) *(repealed)*
 - [Section 79: Power to inspect property and obtain information](sections/0079-power-to-inspect-property-and-obtain-information.md)
 - [Section 80: Consent or warrant required to inspect dwellinghouse or marae](sections/0080-consent-or-warrant-required-to-inspect-dwellinghouse-or-marae.md)
 - [Section 81: Seizure of property not on private land](sections/0081-seizure-of-property-not-on-private-land.md)
 - [Section 82: Seizure of property from private land](sections/0082-seizure-of-property-from-private-land.md)
-- [Section 83: Conditions for exercise of warrant to seize property on private land](sections/0083-conditions-for-exercise-of-warrant-to-seize-property-on-private-land.md)
+- [Section 83: Conditions for exercise of warrant to seize property on private land](sections/0083-conditions-for-exercise-of-warrant-to-seize-property-on-private-land.md) *(repealed)*
 - [Section 84: Return of property seized and impounded](sections/0084-return-of-property-seized-and-impounded.md)
-- [Section 85: Power to dispose of property seized and impounded](sections/0085-power-to-dispose-of-property-seized-and-impounded.md)
+- [Section 85: Power to dispose of property seized and impounded under section 81](sections/0085-power-to-dispose-of-property-seized-and-impounded-under-section-81.md)
 
 ### Part 6: Reporting and audits
 

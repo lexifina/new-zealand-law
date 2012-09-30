@@ -1,6 +1,6 @@
-# Section 85: Power to dispose of property seized and impounded
+# Section 85: Power to dispose of property seized and impounded under section 81
 
-- **(1)** The Secretary or a territorial authority, as the case may be, may dispose of property that has not been returned within 6 months after it was seized and impounded.
+- **(1)** The Secretary or a territorial authority, as the case may be, may dispose of property seized or impounded under section 81 that has not been returned within 6 months after it was seized and impounded.
 
 - **(2)** The Secretary or the territorial authority must not dispose of property before giving the owner of the property and the person it was seized from not less than 14 working days' notice of his, her, or its intention to do so.
 
@@ -13,3 +13,8 @@
   - **(b)** secondly, the costs of disposing of the property:
 
   - **(c)** thirdly, any surplus to the owner of the property or the person from whom it was seized.
+
+## History
+
+- Section 85 heading: amended, on 1 October 2012, by section 307(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 85(1): amended, on 1 October 2012, by section 307(8) of the Search and Surveillance Act 2012 (2012 No 24).

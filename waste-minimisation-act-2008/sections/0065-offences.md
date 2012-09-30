@@ -26,12 +26,17 @@
 
   - **(b)** a person who—
 
-    - **(i)** refuses to give information when required to do so by an enforcement officer acting under section 78 or an enforcement officer or auditor acting under section 79; or
+    - **(i)** refuses to give information when required to do so by an enforcement officer or auditor acting under section 79; or
 
-    - **(ii)** intentionally supplies false or misleading information to an enforcement officer acting under section 78 or an enforcement officer or an auditor acting under section 79; or
+    - **(ii)** intentionally supplies false or misleading information to an enforcement officer or an auditor acting under section 79; or
 
   - **(c)** a person who incites any other person to do an act referred to in paragraph (a) or (b).
 
 - **(4)** A territorial authority convicted of an offence under subsection (2) is liable, in addition to the penalty for the offence, for any reasonable costs incurred by the Medical Officer of Health in collecting and disposing of the waste to which the offence relates.
 
 - **(5)** Costs under subsection (4) must be assessed by the court.
+
+## History
+
+- Section 65(3)(b)(i): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 65(3)(b)(ii): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).

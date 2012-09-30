@@ -1,6 +1,6 @@
 # Section 84: Return of property seized and impounded
 
-- **(1)** The owner of property that has been seized and impounded under section 81 or 82, or the person from whom the property was seized, may request the Secretary or the territorial authority concerned, as the case may be, to return the property.
+- **(1)** The owner of property that has been seized and impounded under section 81, or the person from whom the property was seized, may request the Secretary or the territorial authority concerned, as the case may be, to return the property.
 
 - **(2)** The Secretary or the territorial authority must return the property if—
 
@@ -15,3 +15,7 @@
   - **(a)** confirm the Secretary's or the territorial authority's decision; or
 
   - **(b)** order that the property be returned.
+
+## History
+
+- Section 84(1): amended, on 1 October 2012, by section 307(6) of the Search and Surveillance Act 2012 (2012 No 24).
