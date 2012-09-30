@@ -17,8 +17,12 @@
 
 - **(4)** The production by any officer of his warrant, instrument of appointment, or other written evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by this section.
 
-- **(5)** For the purposes of this section the expression **officer** means any ranger, constable, or officer or employee of the administering body.
+- **(5)** In this section, **officer** means—
+
+  - **(a)** any ranger or constable; and
+
+  - **(b)** any officer or employee of an administering body who is authorised by that body to exercise the powers of an officer under this Part.
 
 ## History
 
-- Section 93(5): amended, on 27 December 1983, by section 10(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 93(5): replaced, on 1 October 2012, by section 299(2) of the Search and Surveillance Act 2012 (2012 No 24).
