@@ -24,4 +24,8 @@
 
   - **(b)** shall in all other respects comply with the conditions.
 
-- **(5)** Subject to subsection (4), a duly authorised person exercising the powers of inspection conferred by subsection (1) or subsection (2) may use such force in going on, into, or under, the place concerned (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
+- **(5)** Subject to subsection (4), a duly authorised person exercising the powers of inspection conferred by subsection (1) may use such force in going on, into, or under, the place concerned (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
+
+## History
+
+- Section 453(5): amended, on 1 October 2012, by section 279(1) of the Search and Surveillance Act 2012 (2012 No 24).

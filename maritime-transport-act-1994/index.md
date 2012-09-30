@@ -898,7 +898,7 @@
 - [Section 453: General power of entry](sections/0453-general-power-of-entry.md)
 - [Section 454: Warrant to inspect dwellinghouse, marae, etc](sections/0454-warrant-to-inspect-dwellinghouse-marae-etc.md)
 - [Section 455: Entry in respect of offences](sections/0455-entry-in-respect-of-offences.md)
-- [Section 456: Duties on exercising power of entry](sections/0456-duties-on-exercising-power-of-entry.md)
+- [Section 456: Duties on exercising power of entry](sections/0456-duties-on-exercising-power-of-entry.md) *(repealed)*
 - [Section 457: Additional powers](sections/0457-additional-powers.md)
 
 *Service of documents*
