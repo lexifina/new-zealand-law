@@ -556,18 +556,18 @@
 - [Section 334: Power of gambling inspector to enter and demand information](sections/0334-power-of-gambling-inspector-to-enter-and-demand-information.md)
 - [Section 335: Power of gambling inspector to seize equipment in casino venue](sections/0335-power-of-gambling-inspector-to-seize-equipment-in-casino-venue.md)
 - [Section 336: Power of gambling inspector to seize equipment in public place](sections/0336-power-of-gambling-inspector-to-seize-equipment-in-public-place.md)
-- [Section 337: Return of equipment seized under section 335 or section 336](sections/0337-return-of-equipment-seized-under-section-335-or-section-336.md)
+- [Section 337: Return of equipment seized under section 335 or section 336](sections/0337-return-of-equipment-seized-under-section-335-or-section-336.md) *(repealed)*
 - [Section 338: Other powers of gambling inspectors](sections/0338-other-powers-of-gambling-inspectors.md)
 - [Section 339: Functions and powers of Police](sections/0339-functions-and-powers-of-police.md)
 
 *Search warrants*
 
 - [Section 340: Search warrants](sections/0340-search-warrants.md)
-- [Section 341: Form and content of search warrant](sections/0341-form-and-content-of-search-warrant.md)
-- [Section 342: Powers conferred by search warrant](sections/0342-powers-conferred-by-search-warrant.md)
-- [Section 343: Requirements when executing search warrant](sections/0343-requirements-when-executing-search-warrant.md)
+- [Section 341: Form and content of search warrant](sections/0341-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 342: Powers conferred by search warrant](sections/0342-powers-conferred-by-search-warrant.md) *(repealed)*
+- [Section 343: Requirements when executing search warrant](sections/0343-requirements-when-executing-search-warrant.md) *(repealed)*
 - [Section 344: Police may arrest persons found at place](sections/0344-police-may-arrest-persons-found-at-place.md)
-- [Section 345: Disposal of things seized under search warrant](sections/0345-disposal-of-things-seized-under-search-warrant.md)
+- [Section 345: Disposal of things seized under search warrant](sections/0345-disposal-of-things-seized-under-search-warrant.md) *(repealed)*
 
 *Other matters*
 

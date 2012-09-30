@@ -4,8 +4,13 @@
 
 - **(2)** A gambling inspector may exercise the power set out in subsection (1) only after he or she has given the person from whom the gambling equipment, device, or thing is proposed to be seized the opportunity to surrender the item to the inspector.
 
-- **(3)** When exercising the power of seizure set out in subsection (1), a gambling inspector may use such force as is reasonable in the circumstances.
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply.
 
 - **(4)** To avoid doubt, subsection (1) does not authorise a gambling inspector to search any person.
 
-- **(5)** A gambling inspector who exercises powers under this section must show his or her warrant of appointment to any person at the casino who may be interested in, or affected by, the exercise of those powers.
+- **(5)**
+
+## History
+
+- Section 335(3): replaced, on 1 October 2012, by section 254(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 335(5): repealed, on 1 October 2012, by section 254(3) of the Search and Surveillance Act 2012 (2012 No 24).
