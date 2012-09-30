@@ -1,6 +1,6 @@
 # Section 111: Entry in respect of offences
 
-- **(1)** Subject to subsection (2), a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a constable), who, on the written application (made on oath) of an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
+- **(1)** Subject to subsection (2), an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application (made in the manner provided by subpart 3 of Part 4 of that Act) by an inspector or authorised person, is satisfied that there is reasonable ground for believing that there is on or in any place specified in the application any thing—
 
   - **(a)** in respect of which an offence against this Act punishable by imprisonment has been or may have been committed; or
 
@@ -38,12 +38,12 @@
 
 - **(5)** Subject to subsection (4), a person exercising a warrant under subsection (1) may use such force in entering the place specified in it (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 
+- **(6)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except for sections 118 and 119) apply.
+
 ## History
 
-- Section 111(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 111(1): amended, on 1 October 2012, by section 203(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 111(1): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(1): amended, on 26 November 1997, by section 75(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(2): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(3)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 111(3)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
@@ -51,3 +51,4 @@
 - Section 111(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 111(3)(d): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 111(3)(d): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(6): inserted, on 1 October 2012, by section 203(6) of the Search and Surveillance Act 2012 (2012 No 24).

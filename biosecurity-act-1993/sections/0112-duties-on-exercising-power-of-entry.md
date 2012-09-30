@@ -6,7 +6,7 @@
 
     - **(i)** evidence of his or her identity and appointment as an inspector, authorised person, or constable; and
 
-    - **(ii)** in the case of entry under section 109 to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant under section 110 or in the case of entry under section 111, the warrant authorising the entry; and
+    - **(ii)** in the case of entry under section 109 to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant or copy of the warrant under section 110 or in the case of entry under section 111, the warrant or copy of the warrant authorising the entry; and
 
   - **(b)** must produce them to any person appearing to be in charge of the place entered—
 
@@ -33,5 +33,6 @@
 - Section 112: substituted, on 26 November 1997, by section 76 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 112(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 112(1)(a)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 112(1)(a)(ii): amended, on 1 October 2012, by section 203(7) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 112(1)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 112(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
