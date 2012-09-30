@@ -1,9 +1,7 @@
 # Section 63: Duties of persons executing warrants
 
-A person executing a warrant issued under section 62, or under section 42, in respect of any place—
+*[repealed]*
 
-- **(a)** must produce the warrant on initial entry and, if asked by an occupier, at any time afterwards; and
+## History
 
-- **(b)** if an occupier is present on initial entry, must identify himself or herself to that occupier; and
-
-- **(c)** if asked by an occupier to do so, must produce evidence of identity.
+- Section 63: repealed, on 1 October 2012, by section 283(4) of the Search and Surveillance Act 2012 (2012 No 24).

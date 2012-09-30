@@ -96,8 +96,8 @@
 - [Section 60: Authorised persons](sections/0060-authorised-persons.md)
 - [Section 61: Powers of inspection](sections/0061-powers-of-inspection.md)
 - [Section 62: Warrant to inspect place other than place of business](sections/0062-warrant-to-inspect-place-other-than-place-of-business.md)
-- [Section 63: Duties of persons executing warrants](sections/0063-duties-of-persons-executing-warrants.md)
-- [Section 64: Other duties of persons carrying out inspections](sections/0064-other-duties-of-persons-carrying-out-inspections.md)
+- [Section 63: Duties of persons executing warrants](sections/0063-duties-of-persons-executing-warrants.md) *(repealed)*
+- [Section 64: Other duties of persons carrying out inspections](sections/0064-other-duties-of-persons-carrying-out-inspections.md) *(repealed)*
 - [Section 65: Requirement for certain persons to provide certain information to Board](sections/0065-requirement-for-certain-persons-to-provide-certain-information-to-boar.md)
 - [Section 66: Protection of persons acting under authority of Act](sections/0066-protection-of-persons-acting-under-authority-of-act.md)
 
