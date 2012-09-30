@@ -137,7 +137,7 @@
 - [Section 66G: Confidentiality of information or documents](sections/0066g-confidentiality-of-information-or-documents.md)
 - [Section 66H: Limits on further disclosure of information or documents published or disclosed under section 66G](sections/0066h-limits-on-further-disclosure-of-information-or-documents-published-or.md)
 - [Section 66I: Procedure for obtaining warrants](sections/0066i-procedure-for-obtaining-warrants.md)
-- [Section 66J: Effect of warrant](sections/0066j-effect-of-warrant.md)
+- [Section 66J: Effect of warrant](sections/0066j-effect-of-warrant.md) *(repealed)*
 - [Section 66K: Effect of proceedings](sections/0066k-effect-of-proceedings.md)
 - [Section 66L: Effect of final decision that exercise of powers under section 66E unlawful](sections/0066l-effect-of-final-decision-that-exercise-of-powers-under-section-66e-unl.md)
 
@@ -668,4 +668,4 @@
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: General provisions relating to material incorporated by reference](schedules/0003-general-provisions-relating-to-material-incorporated-by-reference/index.md)
-- [Schedule 4: General provisions relating to search warrants issued under Part 5D](schedules/0004-general-provisions-relating-to-search-warrants-issued-under-part-5d/index.md)
+- [Schedule 4: General provisions relating to search warrants issued under Part 5D](schedules/0004-general-provisions-relating-to-search-warrants-issued-under-part-5d.md) *(repealed)*

@@ -4,9 +4,9 @@
 
   - **(a)** a request to supply access to accounting and other records of the deposit taker or provide information relating to those records under section 157ZI(2); and
 
-  - **(b)** a notice under section 157ZJ(2)(a); and
+  - **(b)** a notice under section 157ZJ(2)(a).
 
-  - **(c)** a search warrant issued under section 157ZM.
+  - **(c)**
 
 - **(2)** Subsection (3) applies to documents that are books of account or accounting records referred to in section 55(1) of the Evidence Act 2006.
 
@@ -14,9 +14,9 @@
 
   - **(a)** the issue of, or the obligation to comply with, a notice under section 157ZJ(2)(a) in respect of a document to which this subsection applies; or
 
-  - **(b)** the issue or execution of a search warrant under section 157ZM in respect of a document to which this subsection applies; or
+  - **(b)**
 
-  - **(c)** the admissibility, in a criminal proceeding under this Part, of any evidence that relates to the contents of a document obtained as a result of a notice under section 157ZJ(2)(a) or a search warrant issued under section 157ZM.
+  - **(c)** the admissibility, in a criminal proceeding under this Part, of any evidence that relates to the contents of a document obtained as a result of a notice under section 157ZJ(2)(a).
 
 - **(4)** A person who has a privilege under this section has the right—
 
@@ -37,3 +37,7 @@
 ## History
 
 - Section 157ZN: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZN(1)(b): amended, on 1 October 2012, by section 298(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 157ZN(1)(c): repealed, on 1 October 2012, by section 298(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 157ZN(3)(b): repealed, on 1 October 2012, by section 298(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 157ZN(3)(c): amended, on 1 October 2012, by section 298(6) of the Search and Surveillance Act 2012 (2012 No 24).
