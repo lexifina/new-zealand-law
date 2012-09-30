@@ -1,6 +1,6 @@
 # Section 13: Powers of warranted officers
 
-- **(1)** Every warranted officer holding a warrant for the purposes of this Act may, on production of his warrant of appointment if so required, in the exercise of his duty,—
+- **(1)** Every warranted officer holding a warrant for the purposes of this Act may in the exercise of his duty,—
 
   - **(a)** at all times without let or hindrance,—
 
@@ -45,19 +45,24 @@
 
 - **(5)** Notwithstanding the foregoing provisions of this section, the Director-General may, if he thinks fit, at any time restore any animal or thing removed or seized by a warranted officer under this section to the person who owned or was in possession of the animal or thing at the time when it was removed or seized, either unconditionally or upon compliance with such conditions (including payment to the Crown) as the Director-General thinks fit.
 
-- **(6)** Any warranted officer shall have power, on production of his warrant of appointment if so required, to enter at all reasonable times on the land or premises of the holder of any permit or licence or other authority to which any of the provisions of this Act apply, or any other land or premises where he has good reason to believe that an offence against this Act is about to be or is being or has been committed, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence or other authority are being complied with or, as the case may be, whether any offence against this Act has been committed; and where he has good reason to believe that any offence has been committed against this Act, search any land, or any hut, tent, caravan, bach, or other erection, or any barn, storehouse, or other premises of any description, or any trailer, vehicle, vessel, or aircraft to which paragraph (e) of subsection (1) applies, or any riding or pack animal, or any other device for transportation or carriage found on any premises or on any water:
+- **(5A)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subparts 2 and 3, and sections 118 and 119) apply in respect of the powers in subsection (1).
 
-  provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant under the hand of a District Court Judge or Justice of the Peace or Community Magistrate, who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+- **(6)** Any warranted officer shall have power to enter at all reasonable times on the land or premises of the holder of any permit or licence or other authority to which any of the provisions of this Act apply, or any other land or premises where he has good reason to believe that an offence against this Act is about to be or is being or has been committed, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence or other authority are being complied with or, as the case may be, whether any offence against this Act has been committed; and where he has good reason to believe that any offence has been committed against this Act, search any land, or any hut, tent, caravan, bach, or other erection, or any barn, storehouse, or other premises of any description, or any trailer, vehicle, vessel, or aircraft to which paragraph (e) of subsection (1) applies, or any riding or pack animal, or any other device for transportation or carriage found on any premises or on any water:
 
-- **(7)** Any District Court Judge or Justice of the Peace or Community Magistrate who is satisfied on oath that there is probable cause to suspect that any offence against this Act has been or is being committed within any dwellinghouse, garden, or curtilage may, by warrant under his hand, empower a warranted officer to enter therein for the purpose of detecting that offence at such time or times of the day as are mentioned in the warrant, but no such warrant shall continue in force for more than 14 days from the date thereof.
+  provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant issued by an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012), who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+
+- **(7)** Any issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who is satisfied that there are reasonable grounds to believe that any offence against this Act has been or is being committed within any dwellinghouse, garden, or curtilage may, by warrant under his hand, empower a warranted officer to enter therein for the purpose of detecting that offence.
 
 - **(8)** The Director-General shall supply to every person to be appointed as a warranted officer (except a constable) a written warrant signed by himself or on his behalf evidencing the warranted officer's appointment, and the production of that warrant shall be sufficient proof of the appointment.
 
 - **(9)** The production by any person of evidence that that person is a constable shall, until the contrary is proved, be sufficient authority for that person to have and exercise all the powers of a warranted officer otherwise appointed under this Act.
 
+- **(10)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply.
+
 ## History
 
 - Section 13 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(1): amended, on 1 October 2012, by section 308(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(1)(c): amended, on 12 October 1982, by section 5(1)(a) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(1)(g): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
@@ -70,19 +75,18 @@
 - Section 13(3A): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(3A): amended, on 12 October 1982, by section 5(1)(c) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 13(6): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 13(5A): inserted, on 1 October 2012, by section 308(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 13(6): amended, on 1 October 2012, by section 308(7)(a) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 13(6) proviso: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 13(6) proviso: amended, on 1 October 2012, by section 308(7)(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(6) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 13(6) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 13(6) proviso: amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 13(7): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 13(7): amended, on 1 October 2012, by section 308(8)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 13(7): amended, on 1 October 2012, by section 308(8)(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 13(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 13(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 13(7): amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(7): amended, on 19 October 1978, by section 3(2) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
 - Section 13(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 13(8): amended, on 12 October 1982, by section 5(1)(d) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(8): amended, on 14 December 1979, by section 7(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(9): added, on 14 December 1979, by section 7(3) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 13(9): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 13(10): inserted, on 1 October 2012, by section 308(9) of the Search and Surveillance Act 2012 (2012 No 24).

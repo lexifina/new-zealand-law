@@ -56,15 +56,17 @@
 
   provided that the revocation of any such permit or licence shall not release the holder of the permit or licence from liability for any antecedent breach of the conditions of the permit or licence or for any offence committed against this Act.
 
-- **(10)** Any warranted officer shall have power, on production of his warrant of appointment if so required, to enter at all reasonable times on the land or premises of the holder of any permit or licence to which any of the foregoing provisions of this section applies, or any other land or premises where he has reasonable cause to suspect that any animal is being kept in breach of this section, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence are being complied with or, as the case may be, whether any animal is being kept in contravention of this section:
+- **(10)** Any warranted officer shall have power to enter at all reasonable times on the land or premises of the holder of any permit or licence to which any of the foregoing provisions of this section applies, or any other land or premises where he has reasonable cause to suspect that any animal is being kept in breach of this section, and inspect any part of the land or premises for the purpose of ascertaining whether the conditions of the permit or licence are being complied with or, as the case may be, whether any animal is being kept in contravention of this section:
 
-  provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant under the hand of a District Court Judge, who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+  provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012 by an issuing officer (within the meaning of section 3 of that Act), who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
 
-- **(11)** Any District Court Judge or Justice of the Peace or Community Magistrate who is satisfied on oath that there is probable cause to suspect that any breach of this section has been or is being committed may, by warrant under his hand, empower a warranted officer to enter any dwellinghouse, garden, or curtilage for the purpose of detecting that offence at such time or times of the day as are mentioned in the warrant, but no such warrant shall continue in force for more than 14 days from the date thereof.
+- **(11)** Any issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who is satisfied that there are reasonable grounds to believe that any breach of this section has been or is being committed may, by warrant under his hand, empower a warranted officer to enter any dwellinghouse, garden, or curtilage for the purpose of detecting that offence.
 
 - **(11A)**
 
 - **(12)** Where any wild animal lawfully held under a permit issued under this Act escapes from its enclosure and strays from the property of the lawful owner, it shall be deemed to be a wild animal and may be hunted or killed as provided for in section 8.
+
+- **(13)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply.
 
 ## History
 
@@ -87,12 +89,13 @@
 - Section 12(6): amended, on 14 December 1979, by section 4(5) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 12(9): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 12(10): amended, on 1 October 2012, by section 308(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(10): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 12(10) proviso: amended, on 1 October 2012, by section 308(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(10) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 12(10) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 12(11): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 12(11): amended, on 1 October 2012, by section 308(3)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(11): amended, on 1 October 2012, by section 308(3)(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(11): amended, on 25 November 1994, by section 4(2)(a) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12(11): amended, on 25 November 1994, by section 4(2)(b) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
-- Section 12(11): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 12(11): amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(11A): repealed, on 25 November 1994, by section 4(3) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 12(13): inserted, on 1 October 2012, by section 308(4) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -8,14 +8,15 @@
 
 - **(2)** Nothing in subsection (1) shall prevent a warranted officer, on production of his warrant of appointment if so required, from entering onto any Crown-owned land at any time where he has good reason to believe that an offence against this Act or any regulations made under this Act is about to be, or is being, or has been, committed:
 
-  provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant under the hand of a District Court Judge or Justice of the Peace or Community Magistrate, who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+  provided that a warranted officer shall not enter any dwellinghouse or the enclosed garden or curtilage of any dwellinghouse, unless he is authorised by a warrant issued by an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012), who shall not grant such a warrant unless he is satisfied that the warranted officer has reasonable grounds for requiring entry into the dwellinghouse, garden, or curtilage.
+
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply.
 
 ## History
 
 - Section 14 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14(2) proviso: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 14(2) proviso: amended, on 1 October 2012, by section 308(10) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 14(2) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14(2) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(2) proviso: amended, on 14 December 1979, by section 6 of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 14(3): inserted, on 1 October 2012, by section 308(11) of the Search and Surveillance Act 2012 (2012 No 24).
