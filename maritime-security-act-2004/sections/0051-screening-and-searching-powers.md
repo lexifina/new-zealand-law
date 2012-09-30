@@ -48,7 +48,7 @@
 
     - **(ii)** the authorised person has a search warrant.
 
-- **(4)** A judicial officer who, on written application made on oath, is satisfied that there are reasonable grounds to believe that an offence against this Act has been, is being, or is likely to be committed, may issue to an authorised person (named in the warrant) a warrant to search—
+- **(4)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided in subpart 3 of Part 4 of that Act, is satisfied that there are reasonable grounds to believe that an offence against this Act has been, is being, or is likely to be committed, may issue to an authorised person (named in the warrant) a warrant to search—
 
   - **(a)** a person specified in subsection (1)(b)(i); or
 
@@ -63,6 +63,10 @@
   - **(a)** that person may not be required to remove any article of clothing (other than a coat or similar article) for the purposes of being searched; and
 
   - **(b)** if the search is not made by means of a mechanical or electronic device or similar mechanism, that person must be searched by an authorised person of the same gender.
+
+- **(6A)** Subject to subsections (5), (6), and (6B), the provisions of Part 4 of the Search and Surveillance Act 2012 apply in respect of a warrant issued under subsection (4).
+
+- **(6B)** Despite subsection (6A), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
 - **(7)** Screening and searching may only be undertaken in a port security area in areas that are designated for that purpose by signage that—
 
@@ -84,9 +88,12 @@
 
 - **(11)** Subsection (10) does not apply if the chief executive has specified that security level 3 applies to the port facility or ship where the screening or searching is to be done.
 
-- **(12)** For the purposes of subsection (4), **judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a court Registrar (other than a constable).
+- **(12)**
 
 ## History
 
+- Section 51(4): amended, on 1 October 2012, by section 277(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 51(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 51(12): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 51(6A): inserted, on 1 October 2012, by section 277(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 51(6B): inserted, on 1 October 2012, by section 277(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 51(12): repealed, on 1 October 2012, by section 277(4) of the Search and Surveillance Act 2012 (2012 No 24).

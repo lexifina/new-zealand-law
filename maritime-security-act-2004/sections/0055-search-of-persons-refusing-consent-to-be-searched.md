@@ -6,9 +6,9 @@
 
   - **(b)** the constable has reasonable grounds to suspect that—
 
-    - **(i)** an offence against this Act has been, is being, or is likely to be, committed, whether by that person or by any other person; or
+    - **(i)** an offence against this Act has been, is being, or will be committed, whether by that person or any other person; and
 
-    - **(ii)** a search of the person refusing to consent is likely to disclose evidence that an offence against this Act has been, is being, or is likely to be, committed, whether by that person or another person.
+    - **(ii)** a search of the person refusing to consent will disclose evidential material relating to that offence.
 
 - **(2)** The refusal of a person to consent to the searching of his or her person or personal effects or vehicle does not of itself constitute reasonable grounds for suspecting that an offence against this Act has been, is being, or is likely to be, committed.
 
@@ -25,7 +25,7 @@
 ## History
 
 - Section 55(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 55(1)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 55(1)(b): replaced, on 1 October 2012, by section 277(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 55(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 55(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 55(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
