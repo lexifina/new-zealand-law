@@ -16,17 +16,9 @@
 
 - **(2)** Notwithstanding subsection (1), no officer shall enter any dwellinghouse or a marae or a building associated with a marae or, in the case of the exercise of the power under subsection 1(d), any other land or premises unless the officer is authorised in that behalf by a search warrant obtained under section 38(2).
 
-- **(3)** Every officer exercising a power to enter under subsection (1) shall identify himself or herself and have with him or her due evidence of his or her appointment and shall produce that evidence to the owner or occupier or, as the case may be, person in charge of the vehicle, land, or premises—
+- **(3)**
 
-  - **(a)** if practicable, on first entering the vehicle or on the land or premises; and
-
-  - **(b)** whenever subsequently reasonably required to do so by that owner or occupier or person in charge.
-
-- **(4)** If an officer exercises a power to enter under subsection (1), written advice of the entry and the purpose of the entry shall be given to the owner or occupier or, as the case may be, person in charge of the vehicle, land, or premises as soon as practicable after that entry where—
-
-  - **(a)** no prior notice or agreement of the entry was given or made; and
-
-  - **(b)** that owner or occupier or person in charge was not present at the time of entry.
+- **(4)**
 
 - **(5)** No person shall be required to answer any question by an officer if the answer would or could tend to incriminate that person.
 
@@ -38,8 +30,13 @@
 
   - **(b)** must make every effort to avoid unnecessary disturbance of the animal, including, with respect to an animal which is secured within an enclosure, exercising his or her powers only during the hours of daylight except where the officer judges that there will be less disturbance to the animal if the powers are exercised outside those hours.
 
+- **(8)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply.
+
 ## History
 
 - Section 37(1)(d): added, on 14 May 1998, by section 9(a) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 37(2): amended, on 14 May 1998, by section 9(b) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(3): repealed, on 1 October 2012, by section 303(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 37(4): repealed, on 1 October 2012, by section 303(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 37(7): added, on 14 May 1998, by section 9(c) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(8): inserted, on 1 October 2012, by section 303(3) of the Search and Surveillance Act 2012 (2012 No 24).
