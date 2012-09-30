@@ -1,6 +1,6 @@
 # Section 44: Obligations of inspectors
 
-Every inspector exercising any power under any of sections 41 to 43—
+Every inspector exercising any power under section 41—
 
 - **(a)** shall have with him or her evidence of his or her identity and warrant of appointment as an inspector; and
 
@@ -25,3 +25,7 @@ Every inspector exercising any power under any of sections 41 to 43—
 - **(e)** where any thing is seized, shall give an occupier or person in charge of the area a written inventory of all things so seized; and
 
 - **(f)** shall report any offence or suspected offence to the Police as soon as practicable.
+
+## History
+
+- Section 44: amended, on 1 October 2012, by section 200(5) of the Search and Surveillance Act 2012 (2012 No 24).
