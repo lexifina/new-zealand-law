@@ -1,7 +1,7 @@
 # Section 117: When search warrant is executed
 
-A search warrant is executed when the person executing the warrant—
+*[repealed]*
 
-- **(a)** has seized all the items specified in the warrant; or
+## History
 
-- **(b)** leaves the place or thing being searched and does not return within 4 hours.
+- Section 117: repealed, on 1 October 2012, by section 217 of the Search and Surveillance Act 2012 (2012 No 24).

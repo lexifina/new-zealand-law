@@ -297,15 +297,15 @@
 
 *General rules about search warrants*
 
-- [Section 114: Application of sections 115 to 122](sections/0114-application-of-sections-115-to-122.md)
-- [Section 115: Application for search warrant](sections/0115-application-for-search-warrant.md)
-- [Section 116: Form and content of search warrant](sections/0116-form-and-content-of-search-warrant.md)
-- [Section 117: When search warrant is executed](sections/0117-when-search-warrant-is-executed.md)
-- [Section 118: Powers conferred by search warrant](sections/0118-powers-conferred-by-search-warrant.md)
-- [Section 119: Powers of persons called to assist](sections/0119-powers-of-persons-called-to-assist.md)
-- [Section 120: Person executing warrant to produce evidence of authority](sections/0120-person-executing-warrant-to-produce-evidence-of-authority.md)
-- [Section 121: Inventory of items seized](sections/0121-inventory-of-items-seized.md)
-- [Section 122: Compliance with certain provisions unnecessary in some circumstances](sections/0122-compliance-with-certain-provisions-unnecessary-in-some-circumstances.md)
+- [Section 114: Application of Part 4 of Search and Surveillance Act 2012](sections/0114-application-of-part-4-of-search-and-surveillance-act-2012.md)
+- [Section 115: Application for search warrant](sections/0115-application-for-search-warrant.md) *(repealed)*
+- [Section 116: Form and content of search warrant](sections/0116-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 117: When search warrant is executed](sections/0117-when-search-warrant-is-executed.md) *(repealed)*
+- [Section 118: Powers conferred by search warrant](sections/0118-powers-conferred-by-search-warrant.md) *(repealed)*
+- [Section 119: Powers of persons called to assist](sections/0119-powers-of-persons-called-to-assist.md) *(repealed)*
+- [Section 120: Person executing warrant to produce evidence of authority](sections/0120-person-executing-warrant-to-produce-evidence-of-authority.md) *(repealed)*
+- [Section 121: Inventory of items seized](sections/0121-inventory-of-items-seized.md) *(repealed)*
+- [Section 122: Compliance with certain provisions unnecessary in some circumstances](sections/0122-compliance-with-certain-provisions-unnecessary-in-some-circumstances.md) *(repealed)*
 
 *Orders*
 

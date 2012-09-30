@@ -1,11 +1,7 @@
 # Section 121: Inventory of items seized
 
-- **(1)** The person who executed the search warrant must, not later than 7 days after the seizure of any property or evidence, provide to the occupier, and to every other person who the person who executed the search warrant has reason to believe may have an interest in what was seized,—
+*[repealed]*
 
-  - **(a)** written notice specifying what was seized; and
+## History
 
-  - **(b)** a copy of the warrant and the written notice required by section 120(4).
-
-- **(2)** A person who executes a search warrant must make reasonable enquiries for the purposes of complying with subsection (1).
-
-- **(3)** This section is subject to section 122.
+- Section 121: repealed, on 1 October 2012, by section 217 of the Search and Surveillance Act 2012 (2012 No 24).

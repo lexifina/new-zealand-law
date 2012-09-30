@@ -8,4 +8,8 @@
 
 - **(2)** Without limiting the generality of subsection (1)(b), if a court makes an instrument forfeiture order against any property the title to which is passed by registration on a register maintained under any New Zealand enactment, the court may direct an officer of the court to do anything reasonably necessary to obtain possession of any document required to effect the transfer of the property and for that purpose may, by warrant, authorise an officer to enter and search any place or thing and seize any document.
 
-- **(3)** Sections 115 to 122, so far as applicable and with all necessary modifications, apply in relation to a warrant issued under subsection (2) as if it were a warrant issued under section 101 to a member of the police.
+- **(3)** Part 4 of the Search and Surveillance Act 2012 (except subpart 6), so far as applicable and with all necessary modifications, applies in relation to a warrant issued under subsection (2) as if it were a warrant issued under section 101 to a member of the police.
+
+## History
+
+- Section 71(3): amended, on 1 October 2012, by section 214(2) of the Search and Surveillance Act 2012 (2012 No 24).

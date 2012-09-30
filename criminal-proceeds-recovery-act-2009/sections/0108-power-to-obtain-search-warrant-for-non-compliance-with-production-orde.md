@@ -1,8 +1,8 @@
 # Section 108: Power to obtain search warrant for non-compliance with production order or examination order
 
-- **(1)** The Commissioner may, on application in writing made on oath, apply to any Judge for a warrant to search any thing or place specified in the application.
+- **(1)** The Commissioner may, on an application made in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012, apply to any Judge for a warrant to search any thing or place specified in the application.
 
-- **(2)** Any Judge may issue a warrant in the prescribed form if the Judge is satisfied—
+- **(2)** Any Judge may issue a warrant if the Judge is satisfied—
 
   - **(a)** that there are reasonable grounds for believing that—
 
@@ -19,3 +19,8 @@
     - **(i)** any document or information required to be produced or supplied under section 105 or 107; or
 
     - **(ii)** if paragraph (a)(iv) applies, any document or information that could have been sought under section 105 or 107.
+
+## History
+
+- Section 108(1): amended, on 1 October 2012, by section 215(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 108(2): amended, on 1 October 2012, by section 215(8) of the Search and Surveillance Act 2012 (2012 No 24).
