@@ -73,9 +73,9 @@
 *Powers of entry*
 
 - [Section 30: Warrant for Police to enter](sections/0030-warrant-for-police-to-enter.md)
-- [Section 31: Form and content of warrant](sections/0031-form-and-content-of-warrant.md)
-- [Section 32: Powers conferred by warrant](sections/0032-powers-conferred-by-warrant.md)
-- [Section 33: Requirements when executing warrant](sections/0033-requirements-when-executing-warrant.md)
+- [Section 31: Form and content of warrant](sections/0031-form-and-content-of-warrant.md) *(repealed)*
+- [Section 32: Powers conferred by warrant](sections/0032-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 33: Requirements when executing warrant](sections/0033-requirements-when-executing-warrant.md) *(repealed)*
 
 ### Part 3: Operator certificates
 
