@@ -22,6 +22,8 @@
 
     - **(ii)** require a person to reproduce, or assist the authorised person to reproduce, in usable form any information recorded or stored on a document electronically or by other means.
 
+- **(2A)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 2, sections 118 and 119, and subpart 8) apply.
+
 - **(3)** An authorised person must not under subsection (1) or subsection (2) enter any place that is not a place of business except with—
 
   - **(a)** the consent of an occupier; or
@@ -29,3 +31,7 @@
   - **(b)** a warrant under section 45.
 
 - **(4)** In this section and section 45, **authorised person** means a person who is for the time being an employee or agent of the Board authorised by the Board to exercise the powers conferred by subsections (1) and (2).
+
+## History
+
+- Section 44(2A): inserted, on 1 October 2012, by section 292(2) of the Search and Surveillance Act 2012 (2012 No 24).

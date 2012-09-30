@@ -73,8 +73,8 @@
 - [Section 43: Levy to constitute debt due to Board](sections/0043-levy-to-constitute-debt-due-to-board.md)
 - [Section 44: Power of inspection in relation to levy](sections/0044-power-of-inspection-in-relation-to-levy.md)
 - [Section 45: Warrant to inspect place other than place of business](sections/0045-warrant-to-inspect-place-other-than-place-of-business.md)
-- [Section 46: Duties of persons executing warrants](sections/0046-duties-of-persons-executing-warrants.md)
-- [Section 47: Other duties of persons carrying out inspections](sections/0047-other-duties-of-persons-carrying-out-inspections.md)
+- [Section 46: Duties of persons executing warrants](sections/0046-duties-of-persons-executing-warrants.md) *(repealed)*
+- [Section 47: Other duties of persons carrying out inspections](sections/0047-other-duties-of-persons-carrying-out-inspections.md) *(repealed)*
 
 ### Part 5: Miscellaneous provisions
 

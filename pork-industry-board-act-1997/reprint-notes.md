@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Pork Industry Board Act 1997.
-The reprint incorporates all the amendments to the Act as at 20 April 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,9 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19): section 7
+Search and Surveillance Act 2012 (2012 No 24): section 292
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19): section 7
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
