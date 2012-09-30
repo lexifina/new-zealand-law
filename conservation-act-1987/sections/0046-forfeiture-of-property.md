@@ -1,12 +1,12 @@
 # Section 46: Forfeiture of property
 
-- **(1)** Subject to subsection (2), where any warranted officer has seized any thing under this Act, it shall be retained by the Director-General pending the trial of that person in respect of the offence in respect of which it was seized.
+- **(1)**
 
-- **(2)** Where any constable has seized any thing under this Act, it shall be retained by the Commissioner of Police pending the trial of the person in respect of the offence in respect of which it was received.
+- **(2)**
 
-- **(3)** If satisfied that any thing seized under this Act may perish, rot, or spoil, the Director-General may arrange for its sale (at a price that is reasonable in the circumstances) in any manner, the Director-General thinks fit.
+- **(3)**
 
-- **(4)** Subject to subsections (2) and (8), if no proceedings are taken in respect of the offence concerned within 12 months of the seizure of any thing under this Act, or if the information concerned is dismissed, the thing or, as the case may be, the proceeds from its sale, shall be released from the custody of the Crown.
+- **(4)**
 
 - **(5)** Subject to subsection (7), on the conviction of any person for any offence against this Act,—
 
@@ -36,7 +36,10 @@
 
 ## History
 
-- Section 46(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 46(1): repealed, on 1 October 2012, by section 212(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 46(2): repealed, on 1 October 2012, by section 212(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 46(3): repealed, on 1 October 2012, by section 212(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 46(4): repealed, on 1 October 2012, by section 212(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 46(5)(a): amended, on 10 April 1990, by section 26(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(5)(b): amended, on 10 April 1990, by section 26(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(6)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

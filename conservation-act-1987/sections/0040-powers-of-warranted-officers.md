@@ -26,21 +26,24 @@
 
 - **(4)** Any person who, when required to desist from an offence against this Act, continues the offence, commits a further offence against this Act.
 
-- **(4A)** A power of entry under this section shall be exercised only at times that are reasonable in the circumstances.
+- **(4A)**
 
-- **(4B)** When exercising a power of entry under this section, a warranted officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+- **(4B)**
 
 - **(5)** Any constable or warranted officer who has reason to believe that an offence against this Act has been committed in respect of any animal, animal product, freshwater fish, freshwater fish product, natural or historic resource, or plant may seize it.
 
 - **(6)** In the case of every warranted officer, the provisions of this section are subject to any restrictions or limitations specified in the warrant issued to that person under section 59.
+
+- **(7)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except for subpart 3) apply.
 
 ## History
 
 - Section 40(1)(a): amended, on 10 April 1990, by section 23(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(1)(b): amended, on 10 April 1990, by section 23(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(1)(c): amended, on 10 April 1990, by section 23(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(4A): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(4B): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(4A): repealed, on 1 October 2012, by section 212(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 40(4B): repealed, on 1 October 2012, by section 212(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 40(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 40(5): amended, on 10 April 1990, by section 23(3) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(6): added, on 10 April 1990, by section 23(4) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(7): inserted, on 1 October 2012, by section 212(3) of the Search and Surveillance Act 2012 (2012 No 24).
