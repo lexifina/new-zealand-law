@@ -486,6 +486,7 @@
 
 - [Section 292: Immigration officer may have assistance](sections/0292-immigration-officer-may-have-assistance.md)
 - [Section 293: Police to have powers of immigration officers](sections/0293-police-to-have-powers-of-immigration-officers.md)
+- [Section 293A: Immigration officer may apply for search warrant](sections/0293a-immigration-officer-may-apply-for-search-warrant.md)
 
 *Disclosure of information to or by other agencies, bodies, or persons*
 
