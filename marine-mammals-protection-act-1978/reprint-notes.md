@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Marine Mammals Protection Act 1978.
-The reprint incorporates all the amendments to the Act as at 22 December 2005, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,13 +80,13 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Search and Surveillance Act 2012 (2012 No 24): sections 274, 275
+
 Veterinarians Act 2005 (2005 No 126): section 95
 
 Local Government Act 2002 (2002 No 84): section 262
 
 Animal Welfare Act 1999 (1999 No 142): section 194
-
-District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67): section 36
 

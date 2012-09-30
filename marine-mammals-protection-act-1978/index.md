@@ -25,7 +25,7 @@
 - [Section 11: Marine Mammals Officers](sections/0011-marine-mammals-officers.md)
 - [Section 12: Officers to be provided with subsistence and accommodation](sections/0012-officers-to-be-provided-with-subsistence-and-accommodation.md)
 - [Section 13: Powers of search](sections/0013-powers-of-search.md)
-- [Section 14: Officer may obtain search warrant](sections/0014-officer-may-obtain-search-warrant.md)
+- [Section 14: Officer may obtain warrant](sections/0014-officer-may-obtain-warrant.md)
 - [Section 15: Officers, etc, protected from proceedings](sections/0015-officers-etc-protected-from-proceedings.md)
 - [Section 16: Reporting of accidental death or injury](sections/0016-reporting-of-accidental-death-or-injury.md)
 - [Section 17: Purse seining](sections/0017-purse-seining.md)
