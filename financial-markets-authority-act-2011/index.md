@@ -201,6 +201,6 @@
 ### Schedules
 
 - [Schedule 1: Financial markets legislation](schedules/0001-financial-markets-legislation.md)
-- [Schedule 2: Provisions relating to search power](schedules/0002-provisions-relating-to-search-power/index.md)
+- [Schedule 2: Provisions relating to search power](schedules/0002-provisions-relating-to-search-power.md) *(repealed)*
 - [Schedule 3: Amendments to other enactments](schedules/0003-amendments-to-other-enactments.md)
 - [Schedule 4: Amendments to replace references to Securities Commission or Government Actuary](schedules/0004-amendments-to-replace-references-to-securities-commission-or-governmen.md)

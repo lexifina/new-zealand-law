@@ -16,4 +16,8 @@
 
 - **(5)** This section contains an exception to section 121 of the Crown Entities Act 2004.
 
-- **(6)** This section is subject to clauses 39 and 40 of Schedule 2 (which provide for immunities in respect of entry or search powers).
+- **(6)** This section is subject to sections 165 to 168 of the Search and Surveillance Act 2012 (which provide for immunities in relation to orders and warrants, and entry, search, and surveillance powers).
+
+## History
+
+- Section 22(6): amended, on 1 October 2012, by section 245(2) of the Search and Surveillance Act 2012 (2012 No 24).
