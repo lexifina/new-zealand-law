@@ -51,8 +51,8 @@
 *Enforcement*
 
 - [Section 23: Search warrants](sections/0023-search-warrants.md)
-- [Section 24: Use of force](sections/0024-use-of-force.md)
-- [Section 25: Obligations of persons accompanying international inspectors](sections/0025-obligations-of-persons-accompanying-international-inspectors.md)
+- [Section 24: Use of force](sections/0024-use-of-force.md) *(repealed)*
+- [Section 25: Obligations of persons accompanying international inspectors](sections/0025-obligations-of-persons-accompanying-international-inspectors.md) *(repealed)*
 - [Section 26: Obstruction of international inspectors](sections/0026-obstruction-of-international-inspectors.md)
 
 ### Part 5: Miscellaneous provisions
