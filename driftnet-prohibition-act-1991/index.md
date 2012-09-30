@@ -25,15 +25,15 @@
 - [Section 13: Powers of search](sections/0013-powers-of-search.md)
 - [Section 14: Powers of arrest](sections/0014-powers-of-arrest.md)
 - [Section 15: Powers of seizure](sections/0015-powers-of-seizure.md)
-- [Section 16: Custody of property seized](sections/0016-custody-of-property-seized.md)
-- [Section 17: Release of property by Director-General](sections/0017-release-of-property-by-director-general.md)
+- [Section 16: Custody of property seized](sections/0016-custody-of-property-seized.md) *(repealed)*
+- [Section 17: Release of property by Director-General](sections/0017-release-of-property-by-director-general.md) *(repealed)*
 - [Section 18: Spoilage or deterioration of fish, etc, seized](sections/0018-spoilage-or-deterioration-of-fish-etc-seized.md)
-- [Section 19: Disposal of property where ownership cannot be ascertained](sections/0019-disposal-of-property-where-ownership-cannot-be-ascertained.md)
-- [Section 20: Release of property by court](sections/0020-release-of-property-by-court.md)
-- [Section 21: Final release of seized property](sections/0021-final-release-of-seized-property.md)
-- [Section 22: Persons assisting enforcement officer](sections/0022-persons-assisting-enforcement-officer.md)
+- [Section 19: Disposal of property where ownership cannot be ascertained](sections/0019-disposal-of-property-where-ownership-cannot-be-ascertained.md) *(repealed)*
+- [Section 20: Release of property by court](sections/0020-release-of-property-by-court.md) *(repealed)*
+- [Section 21: Final release of seized property](sections/0021-final-release-of-seized-property.md) *(repealed)*
+- [Section 22: Persons assisting enforcement officer](sections/0022-persons-assisting-enforcement-officer.md) *(repealed)*
 - [Section 23: Protection of enforcement officers and assistants from liability](sections/0023-protection-of-enforcement-officers-and-assistants-from-liability.md)
-- [Section 24: Enforcement officer to produce evidence of authority to act](sections/0024-enforcement-officer-to-produce-evidence-of-authority-to-act.md)
+- [Section 24: Enforcement officer to produce evidence of authority to act](sections/0024-enforcement-officer-to-produce-evidence-of-authority-to-act.md) *(repealed)*
 
 *Proceedings for offences, etc*
 

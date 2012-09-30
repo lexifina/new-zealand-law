@@ -1,9 +1,7 @@
 # Section 20: Release of property by court
 
-Where any information or charge has been laid in respect of the alleged offence for which property was seized pursuant to section 15, and that property remains in the custody of the Crown, the court may at any time, on application by—
+*[repealed]*
 
-- **(a)** the person from whom the property was seized; or
+## History
 
-- **(b)** the owner or person entitled to the possession of the property seized,—
-
-release the property to any such person, and any such release may be subject to such sureties and conditions as the court may specify.
+- Section 20: repealed, on 1 October 2012, by section 237 of the Search and Surveillance Act 2012 (2012 No 24).

@@ -1,7 +1,7 @@
 # Section 24: Enforcement officer to produce evidence of authority to act
 
-Every enforcement officer exercising any power conferred by section 13 or section 14 or section 15 shall, at the time of exercising that power, and thereafter on reasonable request, produce—
+*[repealed]*
 
-- **(a)** evidence that that person is an enforcement officer; and
+## History
 
-- **(b)** evidence of that person's identity.
+- Section 24: repealed, on 1 October 2012, by section 238 of the Search and Surveillance Act 2012 (2012 No 24).

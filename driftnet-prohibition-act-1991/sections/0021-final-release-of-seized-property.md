@@ -1,9 +1,7 @@
 # Section 21: Final release of seized property
 
-Any property that has been seized under section 15 (including the proceeds from the sale of any property pursuant to section 18) shall,—
+*[repealed]*
 
-- **(a)** on a decision being made not to lay an information or charge; or
+## History
 
-- **(b)** on the acquittal of the person charged with the offence for which the property is subject to forfeiture,—
-
-forthwith be released from the custody of the Crown.
+- Section 21: repealed, on 1 October 2012, by section 237 of the Search and Surveillance Act 2012 (2012 No 24).

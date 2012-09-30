@@ -1,3 +1,7 @@
 # Section 22: Persons assisting enforcement officer
 
-An enforcement officer exercising any of the powers conferred on the officer by this Act may call upon any constable or upon any person in the vicinity for assistance, and every person so called upon is authorised to render such assistance.
+*[repealed]*
+
+## History
+
+- Section 22: repealed, on 1 October 2012, by section 237 of the Search and Surveillance Act 2012 (2012 No 24).

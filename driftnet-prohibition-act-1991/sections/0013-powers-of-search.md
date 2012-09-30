@@ -30,4 +30,10 @@
 
 - **(3)** Nothing in subsection (1)(b)(iv) or subsection (2)(b) requires a person to answer any question where to do so would tend to incriminate that person.
 
+- **(3A)** The provisions of subparts 1, 4, 5, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
+
 - **(4)** An enforcement officer may, for the purpose of exercising any power under this section to take copies of any record or document, take possession of and remove from the place where it is kept, for such period of time as is reasonable in the circumstances, any such record or document.
+
+## History
+
+- Section 13(3A): inserted, on 1 October 2012, by section 235 of the Search and Surveillance Act 2012 (2012 No 24).
