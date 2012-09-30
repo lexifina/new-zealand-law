@@ -250,13 +250,13 @@
 *Powers to obtain evidence*
 
 - [Section 120: Powers to obtain evidence](sections/0120-powers-to-obtain-evidence.md)
-- [Section 121: Powers conferred by warrant](sections/0121-powers-conferred-by-warrant.md)
-- [Section 122: Person executing warrant to produce evidence of authority and identity](sections/0122-person-executing-warrant-to-produce-evidence-of-authority-and-identity.md)
-- [Section 123: Schedule of evidence taken to be prepared](sections/0123-schedule-of-evidence-taken-to-be-prepared.md)
-- [Section 124: Duty to provide all reasonable facilities and assistance](sections/0124-duty-to-provide-all-reasonable-facilities-and-assistance.md)
-- [Section 125: Power to inspect and take copies of documents, etc](sections/0125-power-to-inspect-and-take-copies-of-documents-etc.md)
-- [Section 126: Offence](sections/0126-offence.md)
-- [Section 127: Proceedings privileged](sections/0127-proceedings-privileged.md)
+- [Section 121: Powers conferred by warrant](sections/0121-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 122: Person executing warrant to produce evidence of authority and identity](sections/0122-person-executing-warrant-to-produce-evidence-of-authority-and-identity.md) *(repealed)*
+- [Section 123: Schedule of evidence taken to be prepared](sections/0123-schedule-of-evidence-taken-to-be-prepared.md) *(repealed)*
+- [Section 124: Duty to provide all reasonable facilities and assistance](sections/0124-duty-to-provide-all-reasonable-facilities-and-assistance.md) *(repealed)*
+- [Section 125: Power to inspect and take copies of documents, etc](sections/0125-power-to-inspect-and-take-copies-of-documents-etc.md) *(repealed)*
+- [Section 126: Offence](sections/0126-offence.md) *(repealed)*
+- [Section 127: Proceedings privileged](sections/0127-proceedings-privileged.md) *(repealed)*
 
 *Penalties*
 

@@ -1,7 +1,7 @@
 # Section 125: Power to inspect and take copies of documents, etc
 
-The Secretary, or any person authorised in writing by the Secretary for the purpose, or any constable, may—
+*[repealed]*
 
-- **(a)** inspect and take copies of any documents or extracts therefrom obtained pursuant to a warrant issued under section 120; or
+## History
 
-- **(b)** inspect any radio apparatus or interfering equipment obtained under any such warrant.
+- Section 125: repealed, on 1 October 2012, by section 295(4) of the Search and Surveillance Act 2012 (2012 No 24).

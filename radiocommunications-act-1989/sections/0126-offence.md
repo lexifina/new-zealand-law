@@ -1,3 +1,7 @@
 # Section 126: Offence
 
-Every person commits an offence against this Act who obstructs any authorised person acting pursuant to a warrant issued under section 120.
+*[repealed]*
+
+## History
+
+- Section 126: repealed, on 1 October 2012, by section 295(4) of the Search and Surveillance Act 2012 (2012 No 24).

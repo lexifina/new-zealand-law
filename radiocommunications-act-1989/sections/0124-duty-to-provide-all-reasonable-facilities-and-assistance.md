@@ -1,3 +1,7 @@
 # Section 124: Duty to provide all reasonable facilities and assistance
 
-The occupier or person in charge of any premises, building, aircraft, ship, carriage, vehicle, box, receptacle, or place that an authorised person enters pursuant to a warrant issued under section 120 shall provide the authorised person with all reasonable facilities and assistance for the effective exercise of the authorised person's powers.
+*[repealed]*
+
+## History
+
+- Section 124: repealed, on 1 October 2012, by section 295(4) of the Search and Surveillance Act 2012 (2012 No 24).

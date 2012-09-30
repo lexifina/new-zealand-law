@@ -1,5 +1,7 @@
 # Section 127: Proceedings privileged
 
-- **(1)** This section applies to every person authorised to enter and search any premises pursuant to a warrant issued under section 120.
+*[repealed]*
 
-- **(2)** No proceedings, civil or criminal, shall lie against any person to whom this section applies for anything that person may do or fail to do in the course of the exercise or intended exercise of the person's functions under section 120 or section 121, unless it is shown that the person acted in bad faith.
+## History
+
+- Section 127: repealed, on 1 October 2012, by section 295(4) of the Search and Surveillance Act 2012 (2012 No 24).
