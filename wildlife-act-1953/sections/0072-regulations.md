@@ -14,11 +14,11 @@
 
   - **(e)** providing for the issue and regulating the use of marks of identification to be affixed to any preserved specimens of wildlife or any part thereof taken pursuant to a licence or other authority under this Act and retained for any purpose:
 
-  - **(f)** regulating, restricting, or imposing conditions on the freezing or canning or otherwise preserving of any game and the keeping in any freezing chamber or cool store or the possession thereof when frozen, canned, or otherwise preserved; and providing for the inspection of any freezing chamber, refrigerating works, canneries, or public or privately owned canning plants, and any premises (not being a dwelling-house) where any game is frozen, canned or otherwise preserved, treated, dressed, or stored:
+  - **(f)** regulating, restricting, or imposing conditions on the freezing or canning or otherwise preserving of any game and the keeping in any freezing chamber or cool store or the possession thereof when frozen, canned, or otherwise preserved; and providing for the inspection of any freezing chamber, refrigerating works, canneries, or public or privately owned canning plants, and any premises (not being a dwellinghouse) where any game is frozen, canned or otherwise preserved, treated, dressed, or stored:
 
-  - **(g)** regulating or prohibiting the sale of wildlife (other than game) or the eggs of any such wildlife, and prescribing the purposes for which money arising from any such sale may be used:
+  - **(g)** regulating or prohibiting the sale of wildlife (other than game) or the eggs of any such wildlife, and prescribing the purposes for which moneys arising from any such sale may be used:
 
-  - **(h)** providing for the licensing of taxidermists, which thereby authorises them to possess absolutely protected wildlife and prescribing books, registers, or forms to be kept, the particulars to be entered therein, and returns to be furnished by licensed taxidermists:
+  - **(h)** providing for the licensing of taxidermists which thereby authorises them to possess absolutely protected wildlife, and prescribing books, registers, or forms to be kept, the particulars to be entered therein, and returns to be furnished by licensed taxidermists:
 
   - **(i)** providing for the inspection of shops and other premises of bird dealers, and the inspection of any aviaries, pens, runs, cages, or other premises where animals are held or are being transported within New Zealand:
 
@@ -96,9 +96,9 @@
 
 ## History
 
-- Section 72(2)(a): amended, on 13 March 1996, by section 10 of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 72(2)(b): amended, on 13 March 1996, by section 10 of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 72(2)(c): amended, on 13 March 1996, by section 10 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(a): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(b): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(c): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 72(2)(h): amended, on 6 December 1983, by section 14(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(2)(m): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
 - Section 72(2)(n): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
@@ -107,18 +107,19 @@
 - Section 72(2)(q): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(2)(r): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(2)(s): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 72(2)(v): repealed, on 10 April 1990, by section 2(5) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 72(2)(u): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 72(2)(v): repealed (with effect on 1 April 1956), on 10 May 1956, by section 2(5) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Section 72(2)(wa): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wb): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wc): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wd): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(we): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(x): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116). *See* section 3(2) of that Act.
+- Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116).
 - Section 72(2A)(b)(i): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 72(2A)(b)(ii): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 72(3A): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151). *See* section 3 of that Act as to the validation of fees.
-- Section 72(3B): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151). *See* section 3 of that Act as to the validation of fees.
+- Section 72(3A): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
+- Section 72(3B): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
 - Section 72(4): repealed, on 10 April 1990, by section 86(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(5): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

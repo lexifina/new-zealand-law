@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may from time to time delegate in writing to the Director-General or to any other officer of the Department any of his powers under this Act, including the power of delegation conferred by this section.
 
-- **(1A)** The Minister may from time to time delegate in writing to any body or person such powers as he may have under or pursuant to this or any other Act relating to the day to day control and management of any wildlife sanctuary, or wildlife refuge, or wildlife management reserve.
+- **(1A)** The Minister may from time to time delegate in writing to any body or person such powers as he may have under or pursuant to this or any other Act relating to the day-to-day control and management of any wildlife sanctuary, or wildlife refuge, or wildlife management reserve.
 
 - **(2)** Subject to any general or special directions given or conditions attached by the Minister, the person to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
 

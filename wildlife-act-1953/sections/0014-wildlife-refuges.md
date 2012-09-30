@@ -18,7 +18,7 @@
 
   - **(f)** any Proclamation issued under this subsection may prohibit or restrict the pollution of any wildlife refuge by means of rubbish, sewage, industrial waste, mining debris, sawmill refuse, or any other means.
 
-- **(1A)** Where a wildlife refuge has been declared under subsection (1), the Governor-General may, by the Proclamation or notice declaring the wildlife refuge, or by a subsequent Proclamation or notice, prohibit or restrict the use of boats (including any launch, boat, canoe, or other similar craft, whether propelled by mechanical power or not) in the wildlife refuge or in any portion thereof, and by any person or classes of persons, as may be specified in the Proclamation or notice:
+- **(1A)** Where a wildlife refuge has been declared under subsection (1), the Governor-General may, by the Proclamation or notice declaring the wildlife refuge, or by a subsequent Proclamation or notice, prohibit or restrict the use of boats (including any launch, boat, canoe, or other similar craft, whether propelled by mechanical power or not) in the wildlife refuge or in any portion thereof, and by any person or classes of persons, as may be specified in the Proclamation or notice:
 
   provided that nothing in any such prohibition or restriction shall derogate from any provision of the Harbours Act 1950 or the Shipping and Seamen Act 1952.
 
@@ -26,7 +26,7 @@
 
 - **(1C)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(3) who does any act that is for the time being prohibited by a Proclamation or notice under subsection (1A) or fails to comply in any respect with any condition imposed in any such Proclamation or notice.
 
-- **(2)** Where a wildlife refuge has been declared under subsection (1), the Minister may authorise in writing the occupier of any land included in the wildlife refuge or any other person having the authority of the occupier—
+- **(2)** Where a wildlife refuge has been declared under subsection (1), the Minister may authorise in writing the occupier of any land included in the wildlife refuge or any other person having the authority of the occupier—
 
   - **(a)** to keep or bring domestic animals on or onto the land:
 
@@ -38,13 +38,13 @@
 
   - **(e)** to do any other acts necessary for the carrying on of the normal use of the land, subject to such conditions as may be prescribed in the Proclamation.
 
-- **(2A)** Any officer of the Department of Conservation appointed as a ranger under subsection (1) of section 38 or any ranger appointed under paragraph (c) of subsection (2) of that section or any other person authorised in writing in that behalf by the Director-General, either generally or in any particular case, may bring firearms or explosives on to any wildlife refuge for the purpose of destroying any animal specified in Schedule 2 or Schedule 5 or Schedule 6 or any rabbit or hare, where that animal or rabbit or hare is a nuisance or is causing damage to that wildlife refuge or to any wildlife in that wildlife refuge:
+- **(2A)** Any officer of the Department of Conservation appointed as a ranger under subsection (1) of section 38 or any ranger appointed under paragraph (c) of subsection (2) of that section or any other person authorised in writing in that behalf by the Director-General, either generally or in any particular case, may bring firearms or explosives on to any wildlife refuge for the purpose of destroying any animal specified in Schedule 2 or Schedule 5 or Schedule 6 or any rabbit or hare, where that animal or rabbit or hare is a nuisance or is causing damage to that wildlife refuge or to any wildlife in that wildlife refuge.
 
 - **(3)** While any Proclamation or notice under subsection (1) remains in force, it shall not be lawful for any person, except as provided in subsection (2) or subsection (2A) or in subsection (2) of section 5 or pursuant to an authority granted under section 53 or section 54, to hunt or kill for any purpose, or molest, capture, disturb, harry, or worry any wildlife in the wildlife refuge, or to take, destroy, or disturb the nests, eggs, or spawn of any such wildlife, or for any person to bring onto the wildlife refuge or have in his possession or discharge in the wildlife refuge any firearm or explosive, or have in his possession or control in the wildlife refuge any dog or cat, or to do anything likely to cause any wildlife to leave the wildlife refuge.
 
 - **(3A)** Every person who contravenes subsection (3) commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(1).
 
-- **(4)** Notwithstanding anything in this Act or in any regulations under this Act, the performance in any wildlife refuge by any person of any act authorised by the Minister under subsection (2) shall not be deemed a breach of this Act.
+- **(4)** Notwithstanding anything in this Act or in any regulations under this Act, the performance in any wildlife refuge by any person of any act authorised by the Minister under subsection (2) shall not be deemed a breach of this Act.
 
 - **(5)** Every sanctuary constituted at the commencement of this Act by a warrant under section 6 of the Animals Protection and Game Act 1921–22 shall be deemed to be a wildlife refuge for the purposes of this Act.
 
@@ -54,7 +54,7 @@
 - Section 14(1) proviso paragraph (a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1) proviso paragraph (aa): inserted, on 21 October 1959, by section 4(1) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 14(1) proviso paragraph (aa): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14(1) proviso paragraph (aa): amended, on 1 September 1972, by section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 14(1) proviso paragraph (aa): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 14(1) proviso paragraph (b): amended, on 6 December 1983, by section 3(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(1) proviso paragraph (c): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1) proviso paragraph (d): inserted, on 19 September 1980, by section 5 of the Wildlife Amendment Act 1980 (1980 No 17).

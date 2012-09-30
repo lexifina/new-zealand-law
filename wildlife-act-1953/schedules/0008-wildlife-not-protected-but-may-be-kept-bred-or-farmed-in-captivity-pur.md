@@ -10,8 +10,6 @@ Stoat (family Mustelidae)
 
 Weasel (family Mustelidae)
 
-> SCHEDULES 8 AND 9 REFER: section 2(2)(a) and (b) of 1983 No 48. These Schedules formally renumbered as Schedules 9 and 10 respectively.
-
 ## History
 
 - Schedule 8: inserted, on 6 December 1983, by section 2(3) of the Wildlife Amendment Act 1983 (1983 No 48).

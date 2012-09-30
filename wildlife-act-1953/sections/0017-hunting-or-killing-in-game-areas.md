@@ -10,7 +10,7 @@
 
   **waters** includes any river, stream, lake, lagoon, pond, estuary, swamp, or other waters, whether natural or wholly or partly of artificial formation.
 
-- **(2)** Every person who, without the consent of the Minister, hunts or kills waterfowl in any designated area where, during an open season for game or within the period of 30 days immediately preceding the open season, any food has been cast, thrown, placed, or planted commits an offence against this Act and is liable on conviction to the penalty set out in section 67E(3).
+- **(2)** Every person who, without the consent of the Minister, hunts or kills waterfowl in any designated area where, during an open season for game or within the period of 30 days immediately preceding the open season, any food has been cast, thrown, placed, or planted commits an offence against this Act and is liable on conviction to the penalty set out in section 67E(3).
 
 - **(3)** Every person who hunts or kills waterfowl in a designated area within which the waters were artificially formed during an open season for game or within the period of 30 days immediately preceding that open season commits an offence against this Act and is liable on conviction to the penalty set out in section 67E(3).
 
@@ -29,7 +29,7 @@
 
   - **(c)** in which he otherwise knows that food has been cast, thrown, placed, or planted, or that the waters have been artificially formed, during that open season or within the period of 30 days immediately preceding that open season.
 
-- **(7)** Every person commits an offence against this Act and is liable to the penalty set out in section 67F(1) who destroys, defaces, or tampers with any notice erected or affixed under subsection (5).
+- **(7)** Every person commits an offence against this Act and is liable to the penalty set out in section 67F(1) who destroys, defaces, or tampers with any notice erected or affixed under subsection (5).
 
 - **(8)** Every occupier of land commits an offence against this Act and is liable to the penalty set out in section 67E(1) who, having been served with a written notice under subsection (5), fails to comply with the terms of that notice.
 

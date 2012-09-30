@@ -8,6 +8,6 @@
 ## History
 
 - Section 40 heading: amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 40(1): amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 40(1): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 40(1): amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 40(2): repealed, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

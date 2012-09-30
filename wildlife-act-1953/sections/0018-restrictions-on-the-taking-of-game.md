@@ -14,7 +14,7 @@
 
     - **(ii)** any rifle; or
 
-    - **(iii)** any shotgun having a magazine of any type, unless the magazine is so adjusted in accordance with regulations made under this Act that the magazine is incapable of holding more than 1 shell; or
+    - **(iii)** any shotgun having a magazine of any type, unless the magazine is so adjusted in accordance with regulations made under this Act that the magazine is incapable of holding more than 1 shell; or
 
     - **(iv)** any shotgun other than a shoulder gun; or
 
@@ -36,7 +36,7 @@
 
     - **(iv)** any aircraft, motor vehicle, or other vehicle propelled by mechanical power:
 
-    provided that nothing in this subparagraph shall be deemed to prevent any person from using any aircraft or vehicle for the purpose of travelling generally or to any place where he intends to hunt or kill game or of returning from any such place; or
+      provided that nothing in this subparagraph shall be deemed to prevent any person from using any aircraft or vehicle for the purpose of travelling generally or to any place where he intends to hunt or kill game or of returning from any such place; or
 
     - **(v)** on any lake, lagoon, pond, river, estuary, or other water (whether natural or artificially constructed), any vessel (other than a row boat) in driving, chasing, unduly disturbing, putting to flight, or stalking any game, whether by himself or by any other person:
 

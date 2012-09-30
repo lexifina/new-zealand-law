@@ -1,10 +1,10 @@
-# Section 68AB: *Mens rea* and strict liability offences
+# Section 68AB: Mens rea and strict liability offences
 
 - **(1)** In any prosecution for an offence under any of the provisions listed in subsection (5), the prosecution must prove that the defendant intended to commit the offence.
 
 - **(2)** In any prosecution for an offence under a provision that is not listed in subsection (5), it is not necessary for the prosecution to prove that the defendant intended to commit an offence.
 
-- **(3)** It is a defence in any prosecution for an offence not listed in subsection (5) if the defendant proves—
+- **(3)** It is a defence in any prosecution for an offence not listed in subsection (5) if the defendant proves—
 
   - **(a)** that the defendant did not intend to commit the offence; and
 
@@ -30,7 +30,7 @@
 
   - **(f)** section 65(2) (which relates to receiving wildlife):
 
-  - **(g)** 6section 6(2) (which relates to failing to give a name and address, or giving a false name and address).
+  - **(g)** section 66(2) (which relates to failing to give a name and address, or giving a false name and address).
 
 - **(6)** Sections 63A and 63B continue to apply as if this section had not been enacted.
 

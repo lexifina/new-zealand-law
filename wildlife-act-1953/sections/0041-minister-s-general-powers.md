@@ -20,7 +20,7 @@
 
   - **(g)** make provision generally for the administration of this Act.
 
-- **(2)** In the exercise of the powers conferred on him by subsection (1), the Minister may from time to time—
+- **(2)** In the exercise of the powers conferred on him by subsection (1), the Minister may from time to time—
 
   - **(a)** erect dwellings for occupation by officers and servants of the Department engaged in the administration of this Act, and erect other buildings, and provide all necessary services, conveniences, and amenities:
 

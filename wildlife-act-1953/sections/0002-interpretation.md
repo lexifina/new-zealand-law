@@ -134,7 +134,7 @@
 
     - **(iii)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under this Act before the commencement of the said section 2;—
 
-    and **licensee** has a corresponding meaning
+  and **licensee** has a corresponding meaning
 
   **licence** means any licence to hunt or kill game issued by a Fish and Game Council under regulations made under this Act
 
@@ -184,7 +184,7 @@
 
   **wildlife management reserve** means a wildlife management reserve declared under section 14A; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife management reserve
 
-  **wildlife refuge** means a wildlife refuge declared under section 14; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife refuge
+  **wildlife refuge** means a wildlife refuge declared under section 14; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife refuge
 
   **wildlife sanctuary** or **sanctuary** means a wildlife sanctuary declared under section 9; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife sanctuary.
 
@@ -217,8 +217,8 @@
 - Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *human-induced mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *lease*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) *licence*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) *licence*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) *licence* first definition: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 2(1) *licence* second definition: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *marine species*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *marine wildlife*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

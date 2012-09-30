@@ -12,7 +12,7 @@
 
   - **(e)** while in lawful execution of his duty, call upon any male person, not being under the age of 18 years, to aid or assist him when reasonable necessity exists for calling that assistance, and every person aiding or assisting any ranger pursuant to any such call shall while doing so be deemed to be and shall have all the powers of a ranger duly appointed under this Act:
 
-  - **(f)** at all times, without let or hindrance,—
+  - **(f)** at all times, without let or hindrance—
 
     - **(i)** by any means whatever, enter upon, pass through, or remain on any land (other than a dwellinghouse or the enclosed garden or curtilage of any dwellinghouse) or any hut, tent, caravan, bach, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond store, office, or any other premises of any description, or into or upon any lake, river, pond, lagoon, or other water (whether natural or artificially constructed):
 
@@ -20,10 +20,14 @@
 
     - **(iii)** search any land or any hut, tent, caravan, bach, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond store, office, or other premises of any description, or any vehicle, boat, launch, other vessel, or aircraft referred to in subparagraph (ii), or any riding or pack animal, or other device for transportation or carriage found on the said land or on any such premises or on any such lake, river, pond, lagoon, or other water:
 
-    provided that any Justice or Community Magistrate who is satisfied on oath that there is probable cause to suspect that any breach of this Act or of any regulations under this Act has been or is being committed, or that preparation has been made to commit such a breach, within any of the hereinbefore excepted premises, may, by warrant under his hand, empower a ranger to enter those premises for the purpose of detecting that offence at such time or times in the day or night as are mentioned in the warrant, but no such warrant shall continue in force for more than 14 days from the date thereof.
+  provided that any issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who is satisfied on reasonable grounds that any breach of this Act or of any regulations under this Act has been or is being committed, or that preparation has been made to commit such a breach, within any of the hereinbefore excepted premises, may, by warrant under his hand, empower a ranger to enter those premises for the purpose of detecting that offence.
 
 - **(2)** The production by a ranger of his warrant of appointment shall be sufficient evidence of that appointment.
 
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply.
+
 ## History
 
-- Section 39(1)(f) proviso: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 39(1)(f) proviso: amended, on 1 October 2012, by section 309(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(1)(f) proviso: amended, on 1 October 2012, by section 309(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(3): inserted, on 1 October 2012, by section 309(3) of the Search and Surveillance Act 2012 (2012 No 24).

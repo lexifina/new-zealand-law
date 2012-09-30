@@ -9,7 +9,7 @@
 
 - **(4)** All unbranded cattle, sheep, horses, mules, asses, pigs, or goats found in any wildlife sanctuary (not being animals belonging to the occupier of any land included in the sanctuary) may be seized by a ranger, and shall thereupon be deemed to be forfeited to the Crown, and any ranger may cause any such animals to be destroyed, sold, or otherwise disposed of if so authorised by the Director-General.
 
-- **(5)** All branded cattle, sheep, horses, mules, asses, pigs, or goats found in any wildlife sanctuary (not being animals belonging to the occupier of any land included in the sanctuary) may be seized by a ranger authorised in writing by the Director-General to do so, either generally or in any specified case, and, on conviction of any person for causing or allowing the said animals to be in the sanctuary in breach of the provisions of this Act, may be adjudged by the Court to be forfeited to the Crown.
+- **(5)** All branded cattle, sheep, horses, mules, asses, pigs, or goats found in any wildlife sanctuary (not being animals belonging to the occupier of any land included in the sanctuary) may be seized by a ranger authorised in writing by the Director-General to do so, either generally or in any specified case, and, on conviction of any person for causing or allowing the said animals to be in the sanctuary in breach of the provisions of this Act, may be adjudged by the court to be forfeited to the Crown.
 
 ## History
 

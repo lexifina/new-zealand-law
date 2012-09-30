@@ -26,8 +26,9 @@
 
 - Section 14A: inserted, on 19 September 1980, by section 6(1) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 14A(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14A(1) proviso paragraph (a): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 14A(1) proviso paragraph (b): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(1) proviso paragraph (a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(1) proviso paragraph (b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(1) proviso paragraph (b): amended, on 6 December 1983, by section 3(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14A(1) proviso paragraph (c): replaced, on 10 April 1990, by section 67 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 14A(1) proviso paragraph (d): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 14A(1) proviso paragraph (e): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

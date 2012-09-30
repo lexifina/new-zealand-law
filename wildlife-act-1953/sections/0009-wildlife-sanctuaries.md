@@ -10,7 +10,7 @@
 
   - **(b)** a conservation area within the meaning of the Conservation Act 1987 and any foreshore adjacent to any such area and required for a wildlife sanctuary shall be reserved as such pursuant to section 18 of that Act, and thereupon shall be subject to the provisions of this Act relating to sanctuaries, but otherwise shall be subject to that Act:
 
-  - **(c)** land held for a public work other than a wildlife sanctuary that is required for a sanctuary may be declared to be a wildlife sanctuary only pursuant to section 37 of the Public Works Amendment Act 1948:
+  - **(c)** land held for a public work other than a wildlife sanctuary that is required for a sanctuary may be declared to be a wildlife sanctuary only pursuant to section 37 of the Public Works Amendment Act 1948.
 
   - **(d)**
 
@@ -58,12 +58,12 @@
 ## History
 
 - Section 9(1): amended, on 21 October 1959, by section 3(1) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 9(1)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 9(1)(aa): inserted, on 21 October 1959, by section 3(2) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 9(1)(aa): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 9(1)(aa): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
-- Section 9(1)(b): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 9(1)(d): repealed, on 1 April 1987, by section 65 (1) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (aa): inserted, on 21 October 1959, by section 3(2) of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 9(1) proviso paragraph (aa): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (aa): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 9(1) proviso paragraph (b): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 9(1) proviso paragraph (d): repealed, on 1 April 1987, by section 65 (1) of the Conservation Act 1987 (1987 No 65).
 - Section 9(2)(n): replaced, on 19 September 1980, by section 4 of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 9(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 9(4): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

@@ -8,5 +8,6 @@
 
 - Section 69(1): amended, on 25 November 1994, by section 7(a) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 69(1): amended, on 25 November 1994, by section 7(b) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 69(1): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 69(1): amended, on 10 April 1990, by section 84 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 69(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 69(1): amended, on 19 September 1980, by section 10 of the Wildlife Amendment Act 1980 (1980 No 17).

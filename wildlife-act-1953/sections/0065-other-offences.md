@@ -28,7 +28,7 @@
 
   - **(b)** in respect of an offence committed in relation to partially protected wildlife, is liable on conviction to the penalty set out in section 67C(1):
 
-  - **(c)** in respect of an offence committed in relation to game, is liable on conviction to the penalty set out in section 67E(1).
+  - **(c)** in respect of an offence committed in relation to game, is liable on conviction to the penalty set out in section 67E(1).
 
 - **(3)** Every person who counsels, aids, or assists in any breach of any of the provisions of this Act, or shares in any of the proceeds of that breach, commits an offence against this Act and,—
 
@@ -36,7 +36,7 @@
 
   - **(b)** in respect of an offence committed in relation to partially protected wildlife, is liable on conviction to the penalty set out in section 67C(1):
 
-  - **(c)** in respect of an offence committed in relation to game, is liable on conviction to the penalty set out in section 67E(3):
+  - **(c)** in respect of an offence committed in relation to game, is liable on conviction to the penalty set out in section 67E(3):
 
   - **(d)** in any other case, is liable on conviction to the penalty set out in section 67F(3).
 

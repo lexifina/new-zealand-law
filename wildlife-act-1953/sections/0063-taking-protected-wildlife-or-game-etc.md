@@ -10,11 +10,11 @@
 
 - **(1A)** Every person who contravenes subsection (1) commits an offence and,—
 
-  - **(a)** in respect of an offence committed in relation to absolutely protected wildlife, is liable on conviction to the penalty set out in section 67A(1):
+  - **(a)** in respect of an offence committed in relation to absolutely protected wildlife, is liable on conviction to the penalty set out in section 67A(1):
 
   - **(b)** in respect of an offence committed in relation to partially protected wildlife, is liable on conviction to the penalty set out in section 67C(1):
 
-  - **(c)** in respect of an offence committed in relation to game, is liable on conviction to the penalty set out in section 67E(3).
+  - **(c)** in respect of an offence committed in relation to game, is liable on conviction to the penalty set out in section 67E(3).
 
 - **(2)** Nothing in subsection (1) applies in respect of any marine wildlife.
 

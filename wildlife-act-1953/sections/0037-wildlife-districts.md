@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Proclamation, declare any portion of New Zealand to be a wildlife district for the purposes of this Act, subject to such conditions as may be specified in the Proclamation or as may be prescribed by regulations made under this Act, and may in like manner revoke or vary any such Proclamation.
 
-- **(2)** Without limiting the general power conferred by subsection (1), any Proclamation or regulations made under or pursuant to that subsection may provide for any of the following matters:
+- **(2)** Without limiting the general power conferred by subsection (1), any Proclamation or regulations made under or pursuant to that subsection may provide for any of the following matters:
 
   - **(a)** the vesting in the Department or a Fish and Game Council of the control of all species or of any specified species of wildlife (other than game) in the wildlife district:
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 37: replaced, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 37: replaced, on 10 April 1990, by section 75 of the Conservation Law Reform Act 1990 (1990 No 31).

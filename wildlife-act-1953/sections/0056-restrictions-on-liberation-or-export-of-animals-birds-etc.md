@@ -6,7 +6,7 @@
 
   - **(ab)** liberate or turn at large, or allow to go at large any wildlife; or
 
-  - **(b)** export from New Zealand any bat or any bird (not being a domestic bird) or any reptile or any amphibian or any terrestrial or freshwater invertebrate specified in Schedule 7 or any skin, feathers, egg, flesh, or other part of any such species; or
+  - **(b)** export from New Zealand any bat or any bird (not being a domestic bird) or any reptile or any amphibian or any terrestrial or freshwater invertebrate specified in Schedule 7 or any skin, feathers, egg, flesh, or other part of any such species.
 
   - **(c)**
 
@@ -34,7 +34,7 @@
 - Section 56(1)(a): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 56(1)(ab): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 56(1)(b): amended, on 6 December 1983, by section 11 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 56(1)(c): repealed, on 19 September 1975, by section 24(a) of the Protected Objects Act 1975 (1975 No 41).
+- Section 56(1)(c): repealed, on 1 April 1976, by section 24(a) of the Protected Objects Act 1975 (1975 No 41).
 - Section 56(1A): inserted, on 10 May 1956, by section 7(1) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Section 56(1A): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 56(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

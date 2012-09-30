@@ -16,7 +16,7 @@
 
   - **(c)** a description of the conditions and the circumstances of the event.
 
-- **(4)** In addition to providing the particulars required by subsection (1) or subsection (2), a person required to report an event to which that subsection applies shall provide to the Director-General such other particulars relating to the event as the Director-General may require for the purposes of this Act.
+- **(4)** In addition to providing the particulars required by subsection (1) or subsection (2), a person required to report an event to which that subsection applies shall provide to the Director-General such other particulars relating to the event as the Director-General may require for the purposes of this Act.
 
 - **(5)** Every person who contravenes subsection (1) or subsection (2) commits an offence and is liable on conviction to the penalty set out in section 67(fb).
 

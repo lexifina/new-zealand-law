@@ -85,12 +85,12 @@
 - [Section 26: Societies to be bodies corporate](sections/0026-societies-to-be-bodies-corporate.md) *(repealed)*
 - [Section 27: Appointment to councils of societies of representatives of farming interests, etc](sections/0027-appointment-to-councils-of-societies-of-representatives-of-farming-int.md) *(repealed)*
 - [Section 28: Disqualification of officers of societies](sections/0028-disqualification-of-officers-of-societies.md) *(repealed)*
-- [Section 29: Rules of societies](sections/0029-rules-of-societies.md) *(repealed)*
+- [Section 29: Rules of acclimatisation societies](sections/0029-rules-of-acclimatisation-societies.md) *(repealed)*
 - [Section 30: Functions of societies](sections/0030-functions-of-societies.md) *(repealed)*
 - [Section 31: Appointment of officers and servants](sections/0031-appointment-of-officers-and-servants.md) *(repealed)*
 - [Section 32: Societies may undertake research](sections/0032-societies-may-undertake-research.md) *(repealed)*
 - [Section 33: Expenditure by societies](sections/0033-expenditure-by-societies.md) *(repealed)*
-- [Section 34: Annual reports and balance sheets of societies to be forwarded to the Minister](sections/0034-annual-reports-and-balance-sheets-of-societies-to-be-forwarded-to-the.md) *(repealed)*
+- [Section 34: Annual reports and balance sheets of societies to be forwarded to Minister](sections/0034-annual-reports-and-balance-sheets-of-societies-to-be-forwarded-to-mini.md) *(repealed)*
 - [Section 35: Failure of society to act](sections/0035-failure-of-society-to-act.md) *(repealed)*
 - [Section 36: Dissolution of societies](sections/0036-dissolution-of-societies.md) *(repealed)*
 
@@ -177,7 +177,7 @@
 - [Section 67H: Offenders also liable for loss or damage](sections/0067h-offenders-also-liable-for-loss-or-damage.md)
 - [Section 68: Offences to be tried summarily](sections/0068-offences-to-be-tried-summarily.md)
 - [Section 68A: Proceedings in respect of offences](sections/0068a-proceedings-in-respect-of-offences.md)
-- [Section 68AB: *Mens rea* and strict liability offences](sections/0068ab-mens-rea-and-strict-liability-offences.md)
+- [Section 68AB: Mens rea and strict liability offences](sections/0068ab-mens-rea-and-strict-liability-offences.md)
 - [Section 68B: Defences to offences in respect of marine wildlife](sections/0068b-defences-to-offences-in-respect-of-marine-wildlife.md)
 - [Section 69: Evidence of boundaries, etc](sections/0069-evidence-of-boundaries-etc.md)
 - [Section 70: Forfeitures](sections/0070-forfeitures.md)

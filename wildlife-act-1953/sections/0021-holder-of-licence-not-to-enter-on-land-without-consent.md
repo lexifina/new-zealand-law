@@ -8,7 +8,7 @@
 
   - **(b)** in the case of any land actually and exclusively used by any Fish and Game Council for the purposes of this Act, that Fish and Game Council:
 
-  - **(c)** in the case of any wildlife sanctuary, wildlife refuge, or wildlife management reserve, the Minister or Director-General, or, where authorised by the Director-General, the person or body having day to day control of the wildlife sanctuary, wildlife refuge, or wildlife management reserve:
+  - **(c)** in the case of any wildlife sanctuary, wildlife refuge, or wildlife management reserve, the Minister or Director-General, or, where authorised by the Director-General, the person or body having day-to-day control of the wildlife sanctuary, wildlife refuge, or wildlife management reserve:
 
   - **(d)** in any other case, the occupier.
 

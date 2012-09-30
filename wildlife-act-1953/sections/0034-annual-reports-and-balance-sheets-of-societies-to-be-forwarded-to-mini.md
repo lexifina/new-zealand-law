@@ -1,4 +1,4 @@
-# Section 34: Annual reports and balance sheets of societies to be forwarded to the Minister
+# Section 34: Annual reports and balance sheets of societies to be forwarded to Minister
 
 *[repealed]*
 

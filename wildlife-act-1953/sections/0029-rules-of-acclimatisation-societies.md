@@ -1,4 +1,4 @@
-# Section 29: Rules of societies
+# Section 29: Rules of acclimatisation societies
 
 *[repealed]*
 
