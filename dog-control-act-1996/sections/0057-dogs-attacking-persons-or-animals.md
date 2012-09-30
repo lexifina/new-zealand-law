@@ -26,7 +26,15 @@
 
     - **(ii)** has been identified by a witness to the attack; or
 
-  - **(b)** he or she is authorised in writing to do so by a Justice, who must not grant an authority unless the Justice is satisfied that there are reasonable grounds to believe that an offence has been committed under subsection (2), and, in the case of a dog control officer, he or she is accompanied by a constable.
+  - **(b)** he or she is authorised to enter by a warrant issued by an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012), made on application by the dog ranger or dog control officer in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012, who must not issue a warrant unless the issuing officer is satisfied that there are reasonable grounds to believe that an offence has been committed under subsection (2), and, in the case of a dog control officer, he or she is accompanied by a constable.
+
+- **(6A)** None of the following persons may act as an issuing officer under this section:
+
+  - **(a)** the mayor or any elected member of the local authority that employs or engages the dog ranger or dog control officer; or
+
+  - **(b)** any employee of the local authority that employs or engages the dog ranger or dog control officer.
+
+- **(6B)** The provisions of subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an authority applied for or issued under subsection (6).
 
 - **(7)** To avoid doubt, a constable may exercise the powers conferred on a dog control officer or dog ranger by this section.
 
@@ -39,4 +47,7 @@
 ## History
 
 - Section 57: substituted, on 1 December 2003, by section 35 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 57(6)(b): amended, on 1 October 2012, by section 233(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 57(6A): inserted, on 1 October 2012, by section 233(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 57(6B): inserted, on 1 October 2012, by section 233(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 57(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

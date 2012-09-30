@@ -14,13 +14,20 @@
 
 - **(3)** Nothing in this section shall authorise any dog control officer to enter any dwellinghouse unless—
 
-  - **(a)** the entry is authorised by a warrant given by a District Court Judge on written application on oath; and
+  - **(a)** the entry is authorised by a warrant given by an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) on application by a dog control officer in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012; and
 
   - **(b)** he or she is accompanied by a constable.
 
 - **(4)** This section is subject to any express provision to the contrary in this Act.
 
+- **(5)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subparts 3, 5, and 6) apply.
+
+- **(6)** Despite subsection (5), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
+
 ## History
 
 - Section 14(3)(a): substituted, on 28 June 2006, by section 7(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 14(3)(a): amended, on 1 October 2012, by section 232(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 14(4): added, on 28 June 2006, by section 7(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 14(5): inserted, on 1 October 2012, by section 232(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 14(6): inserted, on 1 October 2012, by section 232(2) of the Search and Surveillance Act 2012 (2012 No 24).
