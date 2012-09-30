@@ -14,4 +14,8 @@
 
 - **(2)** No person to whom this section applies is liable for an act done or omitted to be done in the performance or exercise in good faith of the person's functions, duties, or powers under this Act.
 
-- **(3)** This section and section 231 are subject to clauses 29 and 30 of Schedule 2 (which provide for immunities in relation to the exercise of entry and search powers).
+- **(3)** This section and section 231 are subject to subpart 7 of Part 4 of the Search and Surveillance Act 2012.
+
+## History
+
+- Section 230(3): replaced, on 1 October 2012, by section 265(4) of the Search and Surveillance Act 2012 (2012 No 24).

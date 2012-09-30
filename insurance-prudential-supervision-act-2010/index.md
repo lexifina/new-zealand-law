@@ -475,5 +475,5 @@
 ### Schedules
 
 - [Schedule 1: General provisions relating to incorporation by reference](schedules/0001-general-provisions-relating-to-incorporation-by-reference/index.md)
-- [Schedule 2: General provisions relating to search powers](schedules/0002-general-provisions-relating-to-search-powers/index.md)
+- [Schedule 2: General provisions relating to search powers](schedules/0002-general-provisions-relating-to-search-powers.md) *(repealed)*
 - [Schedule 3: Consequential amendments](schedules/0003-consequential-amendments.md)
