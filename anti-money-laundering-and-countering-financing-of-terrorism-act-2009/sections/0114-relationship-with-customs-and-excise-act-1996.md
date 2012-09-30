@@ -12,7 +12,7 @@
 
   - **(b)** section 148 (detention of persons questioned about goods or debt):
 
-  - **(c)** sections 149, 149A, 149B, 149C(1) and (2), and 149D (which relate to search and seizure):
+  - **(c)** sections 149, 149A, 149B, and 149C(1) (which relate to search and seizure):
 
   - **(d)** sections 151 and 152 (which relate to examination of goods):
 
@@ -25,3 +25,7 @@
   - **(h)** sections 166A to 166F (which relate to seizure and detention of goods suspected to be tainted property):
 
   - **(i)** sections 167 to 172 (which relate to search warrants and use of aids by Customs officers).
+
+## History
+
+- Section 114(4)(c): amended, on 1 October 2012, by section 201(2) of the Search and Surveillance Act 2012 (2012 No 24).
