@@ -23,11 +23,11 @@
 - [Section 17: Rangers](sections/0017-rangers.md)
 - [Section 18: General powers of rangers](sections/0018-general-powers-of-rangers.md)
 - [Section 18A: Powers of seizure](sections/0018a-powers-of-seizure.md)
-- [Section 18B: Director-General may release seized property under bond](sections/0018b-director-general-may-release-seized-property-under-bond.md)
-- [Section 18C: Seized property to be held by Crown if not released](sections/0018c-seized-property-to-be-held-by-crown-if-not-released.md)
-- [Section 18D: Crown to release seized property in certain circumstances](sections/0018d-crown-to-release-seized-property-in-certain-circumstances.md)
-- [Section 18E: Seized property forfeited to Crown if ownership not established](sections/0018e-seized-property-forfeited-to-crown-if-ownership-not-established.md)
-- [Section 18F: Protection of Crown](sections/0018f-protection-of-crown.md)
+- [Section 18B: Director-General may release seized property under bond](sections/0018b-director-general-may-release-seized-property-under-bond.md) *(repealed)*
+- [Section 18C: Seized property to be held by Crown if not released](sections/0018c-seized-property-to-be-held-by-crown-if-not-released.md) *(repealed)*
+- [Section 18D: Crown to release seized property in certain circumstances](sections/0018d-crown-to-release-seized-property-in-certain-circumstances.md) *(repealed)*
+- [Section 18E: Seized property forfeited to Crown if ownership not established](sections/0018e-seized-property-forfeited-to-crown-if-ownership-not-established.md) *(repealed)*
+- [Section 18F: Protection of Crown](sections/0018f-protection-of-crown.md) *(repealed)*
 - [Section 18G: Forfeiture of property on conviction](sections/0018g-forfeiture-of-property-on-conviction.md)
 - [Section 18H: Provisions relating to forfeit property](sections/0018h-provisions-relating-to-forfeit-property.md)
 - [Section 18I: Offences](sections/0018i-offences.md)

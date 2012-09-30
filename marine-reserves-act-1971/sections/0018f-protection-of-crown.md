@@ -1,15 +1,7 @@
 # Section 18F: Protection of Crown
 
-- **(1)** Any person who,—
-
-  - **(a)** pursuant to this Act, examines or renders ineffective any net, line, pot, gear, tackle, or device which the person has reasonable cause to believe has been set for the purpose of taking marine life in contravention of this Act or any regulations made under this Act, or of any conditions of any permit, authority, or licence issued in respect of the taking; or
-
-  - **(b)** does any act under this Act, or any regulations made under this Act, or omits to do any act required by this Act or by any regulations made under this Act,—
-
-  shall not be under any civil or criminal liability as a result of that act or omission on the ground of want of jurisdiction or mistake of law or fact, or any other ground, unless he or she has acted in bad faith or without reasonable cause.
-
-- **(2)** The Crown shall not be held directly or indirectly liable for any such act or omission of any such person, unless the person himself or herself would incur liability for the act or omission.
+*[repealed]*
 
 ## History
 
-- Section 18F: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18F: repealed, on 1 October 2012, by section 276(4) of the Search and Surveillance Act 2012 (2012 No 24).
