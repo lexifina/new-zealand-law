@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Electricity Act 1992.
-The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,6 +82,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
+Search and Surveillance Act 2012 (2012 No 24): section 315
+
 Electricity Industry Act 2010 (2010 No 116): sections 161–164
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): sections 14–16
@@ -137,8 +139,6 @@ Electricity Amendment Act 2000
 Land Transport Act 1998 (1998 No 110): section 215(1)
 
 Electricity Industry Reform Act 1998 (1998 No 88): section 100
-
-District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Electricity Amendment Act 1997
 
