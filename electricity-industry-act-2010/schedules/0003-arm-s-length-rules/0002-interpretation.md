@@ -2,7 +2,7 @@
 
 - **(1)** In this schedule,—
 
-  **business A** means a business that is required to be carried out in 1 company under section 76 and the term *business B* then refers to a business that is required to be carried out in another company under that section
+  **business A** means a business that is required to be carried out in 1 company under section 76 and the term **business B** then refers to a business that is required to be carried out in another company under that section
 
   **common parent**, in relation to business A and business B, means a person that is involved in both business A and business B
 
