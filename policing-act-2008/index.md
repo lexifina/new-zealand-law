@@ -86,9 +86,9 @@
 
 *Searches of people in custody*
 
-- [Section 37: General searches of people in custody](sections/0037-general-searches-of-people-in-custody.md)
-- [Section 38: Searchers](sections/0038-searchers.md)
-- [Section 39: Property taken from people in custody](sections/0039-property-taken-from-people-in-custody.md)
+- [Section 37: General searches of people in custody](sections/0037-general-searches-of-people-in-custody.md) *(repealed)*
+- [Section 38: Searchers](sections/0038-searchers.md) *(repealed)*
+- [Section 39: Property taken from people in custody](sections/0039-property-taken-from-people-in-custody.md) *(repealed)*
 - [Section 40: District Court Judge may determine title to certain property](sections/0040-district-court-judge-may-determine-title-to-certain-property.md)
 - [Section 41: Unclaimed property](sections/0041-unclaimed-property.md)
 - [Section 42: Unclaimed money, and proceeds of sale of unclaimed property](sections/0042-unclaimed-money-and-proceeds-of-sale-of-unclaimed-property.md)

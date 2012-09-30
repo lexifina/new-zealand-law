@@ -1,23 +1,7 @@
 # Section 37: General searches of people in custody
 
-- **(1)** This section applies to any person who—
+*[repealed]*
 
-  - **(a)** has been taken into lawful custody; and
+## History
 
-  - **(b)** is—
-
-    - **(i)** at a Police station; or
-
-    - **(ii)** in other premises, or in a vehicle, being used for Police purposes; and
-
-  - **(c)** is to be detained securely (whether pending a decision as to bail under section 21 of the Bail Act 2000, or in any other circumstances).
-
-- **(2)** A constable, or a searcher used in accordance with section 38, may—
-
-  - **(a)** conduct a search of a person to whom subsection (1) applies; and
-
-  - **(b)** take from him or her all money, and all or any property, found on him or her or in his or her possession.
-
-- **(3)** In acting under subsection (2), a constable or searcher may use or cause to be used any reasonable force necessary to conduct a search or take any money or property.
-
-- **(4)** Nothing in this section affects the right at common law of a constable to search any person on the person’s arrest.
+- Section 37: repealed, on 1 October 2012, by section 336(2) of the Search and Surveillance Act 2012 (2012 No 24).

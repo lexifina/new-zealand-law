@@ -1,13 +1,7 @@
 # Section 38: Searchers
 
-- **(1)** The Police employee in charge of the place or vehicle in which a person is detained in custody may use a searcher to carry out a search of the person under section 37 if—
+*[repealed]*
 
-  - **(a)** the searcher’s use is necessary to enable the search to be carried out—
+## History
 
-    - **(i)** by someone of the same sex as the person; or
-
-    - **(ii)** within a reasonable time of the person’s being taken into custody; and
-
-  - **(b)** the Police employee is satisfied that the searcher has received appropriate training.
-
-- **(2)** The searcher must carry out the search as if he or she were a Police employee.
+- Section 38: repealed, on 1 October 2012, by section 336(2) of the Search and Surveillance Act 2012 (2012 No 24).
