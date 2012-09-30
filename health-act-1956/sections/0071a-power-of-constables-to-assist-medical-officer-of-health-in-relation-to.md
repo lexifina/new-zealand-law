@@ -32,11 +32,7 @@
 
 - **(4)** A constable may do a thing authorised by subsection (1) or (2) whether or not a medical officer of health has asked him or her to do so.
 
-- **(5)** Subsections (2) to (6) of section 314B, and sections 314C and 314D, of the Crimes Act 1961, with any necessary modifications, apply to the powers conferred by subsection (2)﻿(c)—
-
-  - **(a)** as if they were a statutory search power within the meaning of section 314A of that Act; but
-
-  - **(b)** as if a ship or taxiing aircraft were a vehicle.
+- **(5)** Sections 128, 129, and 177 of the Search and Surveillance Act 2012, with any necessary modifications, apply to the powers conferred by subsection (2)﻿(c).
 
 - **(6)** A constable does not incur any personal liability by reason of anything done by him or her in good faith in the exercise or intended exercise of a power conferred by this section.
 
@@ -47,4 +43,5 @@
 - Section 71A(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 71A(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 71A(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 71A(5): replaced, on 1 October 2012, by section 330 of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71A(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

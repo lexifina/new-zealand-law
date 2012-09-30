@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Search and Surveillance Act 2012 (2012 No 24): section 330
+
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Immigration Act 2009 (2009 No 51): section 406(1)
