@@ -175,7 +175,8 @@
 - [Section 89: Power to interrupt operations, etc](sections/0089-power-to-interrupt-operations-etc.md)
 - [Section 90: Power to condemn and require disposal of animal products that are diseased, contaminated, etc](sections/0090-power-to-condemn-and-require-disposal-of-animal-products-that-are-dise.md)
 - [Section 91: Power to require presentation of live animals](sections/0091-power-to-require-presentation-of-live-animals.md)
-- [Section 92: Powers under search warrant](sections/0092-powers-under-search-warrant.md)
+- [Section 91A: Disposal of seized animals prior to commencement or determination of proceedings](sections/0091a-disposal-of-seized-animals-prior-to-commencement-or-determination-of-p.md)
+- [Section 92: Powers under search warrant](sections/0092-powers-under-search-warrant.md) *(repealed)*
 
 *Powers of official assessors*
 

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Animal Products Act 1999.
-The reprint incorporates all the amendments to the Act as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,6 +83,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Biosecurity Law Reform Act 2012 (2012 No 73): section 93
 
 Animal Products Amendment Act 2012
+
+Search and Surveillance Act 2012 (2012 No 24): sections 190–193
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): section 75
 

@@ -22,11 +22,13 @@
 
     - **(ii)** any lawful direction of an animal product officer has been complied with.
 
-- **(2)** An animal product officer must return any documents or records removed under subsection (1)(b)(i) within such time as is reasonable to allow for their copying.
+- **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 (other than subparts 2, 3, and 8, and sections 118 and 119) apply in respect of the exercise of powers under subsection (1)(a) or (b).
 
-- **(3)** An animal product officer may call on any person to assist him or her in the exercise of his or her powers under this section.
+- **(3)** An animal product officer may call on any person to assist him or her in the exercise of his or her powers under this section (other than under subsection (1)(a) or (b)).
   Any such person may act only under the supervision and in accordance with the instructions of the animal product officer.
 
 ## History
 
 - Section 88(1)(b)(i): amended, on 1 June 2005, by section 20 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 88(2): replaced, on 1 October 2012, by section 191(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 88(3): amended, on 1 October 2012, by section 191(2) of the Search and Surveillance Act 2012 (2012 No 24).

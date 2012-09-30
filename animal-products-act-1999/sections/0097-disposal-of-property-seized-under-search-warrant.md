@@ -1,20 +1,18 @@
 # Section 97: Disposal of property seized under search warrant
 
-Section 199 of the Summary Proceedings Act 1957 applies to any property seized by a constable under a search warrant and, with any necessary modifications, to property seized under a search warrant by an animal product officer, subject to the following provisions:
+Subparts 1, 5, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of any property seized under a search warrant, subject to the following provisions:
 
-- **(a)** where a constable seized the item in question, it may be retained by the Commissioner of Police pending the trial of the person for the offence in respect of which the item was seized:
+- **(a)**
 
-- **(b)** where an animal product officer seized the item in question, it may be retained by the Director-General pending the trial of the person for the offence in respect of which the item was seized:
+- **(b)**
 
-- **(c)** the item in question must be returned to the person from whom it was seized—
-
-  - **(i)** if no proceedings are taken in respect of an offence to which the item relates within 2 years after its seizure; or
-
-  - **(ii)** if proceedings are completed in respect of such an offence and no order of forfeiture is made in respect of the item:
+- **(c)**
 
 - **(d)** if any person is convicted of an offence to which the item relates, the court may if it thinks fit order that the item be forfeited to the Crown or disposed of as the court directs at the expense of the convicted person, and may order that the person pay any reasonable costs incurred by the Commissioner of Police or the Director-General in retaining the item.
 
 ## History
 
-- Section 97: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 97(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 97: amended, on 1 October 2012, by section 193(6)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 97(a): repealed, on 1 October 2012, by section 193(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 97(b): repealed, on 1 October 2012, by section 193(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 97(c): repealed, on 1 October 2012, by section 193(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
