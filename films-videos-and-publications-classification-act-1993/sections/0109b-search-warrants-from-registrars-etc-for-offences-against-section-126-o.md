@@ -1,6 +1,6 @@
 # Section 109B: Search warrants from Registrars, etc, for offences against section 126 or section 131A
 
-A Justice, Community Magistrate, or Registrar (not being a constable) may, on an application in writing made on oath, issue a search warrant if satisfied—
+An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) may, on an application made in the manner provided in subpart 3 of Part 4 of that Act, issue a search warrant if satisfied—
 
 - **(a)** that, in the particular case,—
 
@@ -23,4 +23,4 @@ A Justice, Community Magistrate, or Registrar (not being a constable) may, on an
 ## History
 
 - Section 109B: inserted, on 22 February 2005, by section 23(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 109B: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109B: amended, on 1 October 2012, by section 242(3) of the Search and Surveillance Act 2012 (2012 No 24).

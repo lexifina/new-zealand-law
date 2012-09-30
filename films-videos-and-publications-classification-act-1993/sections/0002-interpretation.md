@@ -122,7 +122,7 @@ whether self-contained or not
 
 **rating** means the description of the audience for which a film is suitable (as determined in accordance with regulations made under this Act) assigned to a film under this Act
 
-**Register** means the Register of Classification Decisions kept under section 39
+**register** means the register of classification decisions established and maintained under section 39
 
 **restricted publication** means a publication that is classified under section 23(2)(c)
 
@@ -178,4 +178,5 @@ and **public supply** has a corresponding meaning
 - Section 2 *printed matter*: substituted, on 27 April 1995, by section 4(1) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 *publication* paragraph (c): substituted, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *publication* paragraph (d): added, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 *register*: amended, on 1 October 2012, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 2 *search warrant*: amended, on 22 February 2005, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

@@ -34,6 +34,12 @@
 
 ### Part 3: Classification of publications
 
+> Heading: replaced, on 1 October 2012, by section 8 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+> Heading: inserted, on 1 October 2012, by section 9 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
+> Heading: inserted, on 1 October 2012, by section 13 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+
 
 *Submission of publications*
 
@@ -80,13 +86,22 @@
 
 - [Section 37: Serial publications](sections/0037-serial-publications.md)
 
-*Classification decisions*
+*Notice of classification decisions*
 
 - [Section 38: Decisions of Classification Office](sections/0038-decisions-of-classification-office.md)
-- [Section 39: Register of Classification Decisions](sections/0039-register-of-classification-decisions.md)
-- [Section 40: Classification Office to publish list of decisions](sections/0040-classification-office-to-publish-list-of-decisions.md)
+
+*Classification decisions made on or after 1 October 2012*
+
+- [Section 39: Register of classification decisions made on or after 1 October 2012](sections/0039-register-of-classification-decisions-made-on-or-after-1-october-2012.md)
+- [Section 40: Search criteria](sections/0040-search-criteria.md)
 - [Section 41: Decisions to be conclusive evidence](sections/0041-decisions-to-be-conclusive-evidence.md)
 - [Section 42: Reconsideration of publications](sections/0042-reconsideration-of-publications.md)
+
+*Classification decisions made before 1 October 2012*
+
+- [Section 42A: Register of classification decisions made before 1 October 2012](sections/0042a-register-of-classification-decisions-made-before-1-october-2012.md)
+- [Section 42B: Classification Office to publish list of decisions made before 1 October 2012](sections/0042b-classification-office-to-publish-list-of-decisions-made-before-1-octob.md)
+- [Section 42C: Saving in respect of decisions made before 1 October 2012](sections/0042c-saving-in-respect-of-decisions-made-before-1-october-2012.md)
 
 *Film posters*
 
@@ -206,16 +221,16 @@
 - [Section 109A: Search warrants from District Court Judges for offences against sections 126 and 131A](sections/0109a-search-warrants-from-district-court-judges-for-offences-against-sectio.md)
 - [Section 109B: Search warrants from Registrars, etc, for offences against section 126 or section 131A](sections/0109b-search-warrants-from-registrars-etc-for-offences-against-section-126-o.md)
 - [Section 109C: Who may apply for search warrants](sections/0109c-who-may-apply-for-search-warrants.md)
-- [Section 110: Form and content of search warrant](sections/0110-form-and-content-of-search-warrant.md)
-- [Section 111: Powers conferred by warrant](sections/0111-powers-conferred-by-warrant.md)
-- [Section 111A: Power to stop vehicles](sections/0111a-power-to-stop-vehicles.md)
-- [Section 112: Person executing warrant to produce evidence of authority](sections/0112-person-executing-warrant-to-produce-evidence-of-authority.md)
-- [Section 113: Notice of execution of warrant](sections/0113-notice-of-execution-of-warrant.md)
-- [Section 114: Custody of property seized](sections/0114-custody-of-property-seized.md)
+- [Section 110: Application of Part 4 of Search and Surveillance Act 2012](sections/0110-application-of-part-4-of-search-and-surveillance-act-2012.md)
+- [Section 111: Powers conferred by warrant](sections/0111-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 111A: Power to stop vehicles](sections/0111a-power-to-stop-vehicles.md) *(repealed)*
+- [Section 112: Person executing warrant to produce evidence of authority](sections/0112-person-executing-warrant-to-produce-evidence-of-authority.md) *(repealed)*
+- [Section 113: Notice of execution of warrant](sections/0113-notice-of-execution-of-warrant.md) *(repealed)*
+- [Section 114: Custody of property seized](sections/0114-custody-of-property-seized.md) *(repealed)*
 - [Section 115: Summons to be issued](sections/0115-summons-to-be-issued.md)
 - [Section 116: Disposal of publications seized](sections/0116-disposal-of-publications-seized.md)
 - [Section 117: Appeal against order for destruction](sections/0117-appeal-against-order-for-destruction.md)
-- [Section 118: Disposal of things seized](sections/0118-disposal-of-things-seized.md)
+- [Section 118: Disposal of things seized](sections/0118-disposal-of-things-seized.md) *(repealed)*
 - [Section 118A: Application of Customs and Excise Act 1996](sections/0118a-application-of-customs-and-excise-act-1996.md)
 - [Section 119: No action to lie](sections/0119-no-action-to-lie.md)
 

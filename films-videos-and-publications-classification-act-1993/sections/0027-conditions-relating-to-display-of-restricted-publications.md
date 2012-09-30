@@ -18,7 +18,7 @@
 
     - **(i)** issued in accordance with a direction under section 36A(2); and either
 
-    - **(ii)** affixed to the publication in a manner specified by the Classification Office; or
+    - **(ii)** displayed on the publication in a manner specified by the Classification Office; or
 
     - **(iii)** brought in some other, more practical or convenient way to the attention of persons to whom the publication is displayed in a manner specified by the Classification Office:
 
@@ -65,3 +65,4 @@
 ## History
 
 - Section 27(4)(a): substituted, on 21 May 2005, by section 12(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 27(4)(a)(ii): amended, on 1 October 2012, by section 6 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

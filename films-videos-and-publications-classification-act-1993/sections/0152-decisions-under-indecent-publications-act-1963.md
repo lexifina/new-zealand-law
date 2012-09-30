@@ -6,7 +6,7 @@
 
 - **(3)** For the purposes of section 39, where notice of a decision to which this section applies has been published in the *Gazette*, that decision shall be deemed to have been entered in, and to form part of, the register.
 
-- **(4)** For the purposes of the application of sections 41 and 42 to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1) as they appear in each of those provisions, there were substituted in each case the word made.
+- **(4)** For the purposes of the application of sections 41 and 42 to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words entered in the register as they appear in each of those provisions, there were substituted in each case the word made.
 
 - **(5)** Subject to section 155, where, in respect of a decision to which this section applies (being a decision of the Tribunal), the period of 28 days referred to in section 19(1) of the Indecent Publications Act 1963 within which any party to the proceedings before the Tribunal is entitled to appeal to the High Court against that decision has not, at the date of the commencement of this section, expired, and no such appeal has been lodged before that date,—
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 152(4): amended, on 22 February 2005, by section 36 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 152(4): amended, on 1 October 2012, by section 24 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

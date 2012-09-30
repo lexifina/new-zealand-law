@@ -14,7 +14,7 @@
 
 - **(4)** For the purposes of section 39, every decision to which this section applies shall be deemed to have been entered in, and to form part of, the register.
 
-- **(5)** For the purposes of the application of sections 41 and 42 to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1) as they appear in each of those provisions, there were substituted in each case the word made.
+- **(5)** For the purposes of the application of sections 41 and 42 to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words entered in the register as they appear in each of those provisions, there were substituted in each case the word made.
 
 - **(6)** Subject to section 164, where, in respect of a decision to which this section applies (being a decision of the Authority), the period of 30 days prescribed by section 37(1)(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 161(5): amended, on 22 February 2005, by section 37 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 161(5): amended, on 1 October 2012, by section 25 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

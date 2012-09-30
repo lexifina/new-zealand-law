@@ -30,11 +30,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(i)** prescribing the form and content of labels to be used for the purposes of this Act, and regulating—
 
-  - **(i)** the affixing of such labels to films that are supplied to the public or offered for supply to the public, and to the cassettes, cases, or other containers in or on which such films are kept:
+  - **(i)** the display of such labels on films that are supplied to the public or offered for supply to the public, and on the cassettes, cases, or other containers in or on which such films are kept:
 
   - **(ii)** the public display or advertising, in respect of films exhibited to the public, of the content of such labels:
 
-  - **(iii)** the affixing of such labels to, or the display of such labels on, or the inclusion of the content of such labels in, any posters or other advertising material used or intended for use in relation to the advertising of any film to the public:
+  - **(iii)** the display of such labels on, or the inclusion of the content of such labels in, any posters or other advertising material used or intended for use in relation to the advertising of any film to the public:
 
 - **(j)** requiring the display, on premises where films are supplied to the public, offered for supply to the public, or exhibited to the public, of posters and advertising material explaining the ratings and classifications assigned to films under this Act:
 
@@ -42,9 +42,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(k)** prescribing the procedures relating to the examination and approval of film posters by the labelling body and the Classification Office:
 
-- **(l)** prescribing the form and content of the register to be kept pursuant to section 39:
+- **(l)** prescribing information to be included in the register of classification decisions:
 
-- **(m)** prescribing the form and content of the lists to be produced pursuant to section 40:
+- **(m)**
 
 - **(n)** providing for the dissemination, by the labelling body, of notice of the rating and description (if any) assigned by it to any film, and for the labelling body to charge a reasonable fee for supplying to any person a copy of any such notice:
 
@@ -69,7 +69,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 ## History
 
 - Section 149(ha): inserted, on 22 February 2005, by section 35 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 149(i)(i): amended, on 1 October 2012, by section 23(1)(a) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)(i): amended, on 1 October 2012, by section 23(1)(b) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)(iii): amended, on 1 October 2012, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(ja): inserted, on 24 March 1999, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(l): replaced, on 1 October 2012, by section 23(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(m): repealed, on 1 October 2012, by section 23(4) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(na): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nb): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nc): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
