@@ -1,4 +1,4 @@
-# Section 3: Meaning of *anti-personnel mine*
+# Section 3: Meaning of anti-personnel mine
 
 For the purposes of this Act, **anti-personnel mine**—
 

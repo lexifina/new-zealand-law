@@ -12,8 +12,8 @@
 *Interpretation*
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *anti-personnel mine*](sections/0003-meaning-of-anti-personnel-mine.md)
-- [Section 4: Meaning of *officer*](sections/0004-meaning-of-officer.md)
+- [Section 3: Meaning of anti-personnel mine](sections/0003-meaning-of-anti-personnel-mine.md)
+- [Section 4: Meaning of officer](sections/0004-meaning-of-officer.md)
 
 *Purpose of this Act*
 

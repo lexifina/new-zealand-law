@@ -1,4 +1,4 @@
-# Section 4: Meaning of *officer*
+# Section 4: Meaning of officer
 
 - **(1)** For the purposes of this Act, **officer** means—
 
