@@ -4,13 +4,13 @@
 
   - **(a)** account to the Registrar for the proceeds of the sale:
 
-  - **(b)** pay into Court the proceeds of the sale, less—
+  - **(b)** pay into court the proceeds of the sale, less—
 
     - **(i)** any amount paid under section 100M; and
 
     - **(ii)** the amount of the costs and expenses of, and incidental to, the sale.
 
-- **(2)** The Registrar must then apply the balance remaining in accordance with section 100R(1)(c) to (j)and (2), with all necessary modifications.
+- **(2)** The Registrar must then apply the balance remaining in accordance with section 100R(1)(c) to (j) and (2), with all necessary modifications.
 
 ## History
 

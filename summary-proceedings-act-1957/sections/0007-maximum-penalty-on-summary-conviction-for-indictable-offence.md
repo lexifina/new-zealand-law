@@ -1,6 +1,6 @@
 # Section 7: Maximum penalty on summary conviction for indictable offence
 
-- **(1)** Subject to subsection (2), where any person is summarily convicted of an offence mentioned in section 6, the Court may sentence that person—
+- **(1)** Subject to subsection (2), where any person is summarily convicted of an offence mentioned in section 6, the court may sentence that person—
 
   - **(a)** to imprisonment for a term not exceeding 5 years; or
 
@@ -10,7 +10,7 @@
 
     - **(ii)** if no maximum amount is so prescribed, $10,000,—
 
-    or to both.
+  or to both.
 
 - **(2)** No person shall be sentenced pursuant to subsection (1) in respect of an indictable offence—
 

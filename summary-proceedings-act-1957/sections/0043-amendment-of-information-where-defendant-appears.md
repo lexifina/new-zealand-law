@@ -1,6 +1,6 @@
 # Section 43: Amendment of information where defendant appears
 
-- **(1)** Subject to the succeeding provisions of this section, where the defendant appears to answer a charge to which this Part applies, the Court may amend the information in any way at any time during the hearing.
+- **(1)** Subject to the succeeding provisions of this section, where the defendant appears to answer a charge to which this Part applies, the court may amend the information in any way at any time during the hearing.
 
 - **(2)** Without limiting the generality of the powers conferred by subsection (1), it is hereby declared that those powers shall include power to amend an information by substituting one offence (whether an indictable offence or a summary offence) for another offence (whether an indictable offence or a summary offence), and shall also include power to amend the information to an information to which Part 5 applies.
 
@@ -10,10 +10,10 @@
 
   - **(b)** if the substituted offence is one to which section 66 applies, the defendant shall, before the hearing is continued, be entitled to elect to be tried by a jury for that offence, and the provisions of that section, with the necessary modifications, shall accordingly apply as if for the words before the charge is gone into in subsections (1) and (2) of that section there were substituted in each case the words before the hearing is continued:
 
-  - **(c)** before the hearing is continued, the substance of the charge as amended shall be stated to the defendant and he shall be asked how he pleads; and, if he pleads guilty, the Court may convict him or deal with him in any other manner authorised by law:
+  - **(c)** before the hearing is continued, the substance of the charge as amended shall be stated to the defendant and he shall be asked how he pleads; and, if he pleads guilty, the court may convict him or deal with him in any other manner authorised by law:
 
   - **(d)** any evidence already given shall be deemed to have been given in and for the purposes of the hearing of the charge as amended, but either party shall have the right to examine or cross-examine or re-examine any witness whose evidence has already been given in respect of the offence originally charged.
 
 - **(4)** Where under subsection (2) any information is amended to an information to which Part 5 applies, the case shall be dealt with under that Part in all respects as if the defendant had originally been charged under that Part with the indictable offence stated in the amended information.
 
-- **(5)** The Court may, at the request of the defendant, if it is of opinion that he would be embarrassed in his defence by reason of an amendment made or proposed to be made under this section, adjourn the hearing of the case.
+- **(5)** The court may, at the request of the defendant, if it is of opinion that he would be embarrassed in his defence by reason of an amendment made or proposed to be made under this section, adjourn the hearing of the case.

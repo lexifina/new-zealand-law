@@ -1,6 +1,6 @@
-# Section 44A: Power of Court to decline summary jurisdiction in case of certain summary offences
+# Section 44A: Power of court to decline summary jurisdiction in case of certain summary offences
 
-- **(1)** Whenever the Court commits a defendant to the High Court for sentence in respect of any offence, the Court may also commit the defendant to the High Court for sentence in respect of any other offence—
+- **(1)** Whenever the court commits a defendant to the High Court for sentence in respect of any offence, the court may also commit the defendant to the High Court for sentence in respect of any other offence—
 
   - **(a)** that is related to the first-mentioned offence or arises from the same course of conduct as that offence; and
 

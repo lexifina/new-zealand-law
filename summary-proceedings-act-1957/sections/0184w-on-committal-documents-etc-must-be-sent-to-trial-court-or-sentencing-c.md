@@ -1,6 +1,6 @@
-# Section 184W: On committal, documents, etc, must be sent to trial Court or sentencing Court
+# Section 184W: On committal, documents, etc, must be sent to trial court or sentencing court
 
-- **(1)** If any person is committed for trial or sentence (other than under section 161), the Registrar of the District Court must immediately send to the Registrar of the Court in the place where the trial is to be held or the person is to be sentenced—
+- **(1)** If any person is committed for trial or sentence (other than under section 161), the Registrar of the District Court must immediately send to the Registrar of the court in the place where the trial is to be held or the person is to be sentenced—
 
   - **(a)** the information; and
 
@@ -22,7 +22,7 @@
 
   - **(h)** any certificate filed by the Commissioner of Police under section 108(2) of the Evidence Act 2006 in respect of any witness; and
 
-  - **(i)** a copy of the notice to attend the Court issued to any witness.
+  - **(i)** a copy of the notice to attend the court issued to any witness.
 
 - **(2)** If any person is committed for sentence under section 161, or under section 28G of the District Courts Act 1947 following a plea of guilty under section 161, the Registrar of the District Court must immediately send to the Registrar of the High Court in the place where the person is to be sentenced—
 

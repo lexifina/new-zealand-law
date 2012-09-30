@@ -22,7 +22,7 @@
 
 - **(5)** After the amount of reparation referred to in subsection (4) has been paid in full, any further payments received from the liable person must next be applied (in accordance with section 86F or subsection (3), if applicable) in satisfaction of the amount of reparation that was imposed next in time.
 
-- **(6)** This section applies subject to any contrary direction by a Court.
+- **(6)** This section applies subject to any contrary direction by a court.
 
 ## History
 

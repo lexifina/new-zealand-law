@@ -4,7 +4,7 @@ The Registrar must serve on the defendant's counsel or solicitor, or on the defe
 
 - **(a)** elected trial by jury under section 66; or
 
-- **(b)** if the information was laid indictably, made his or her first appearance in Court in relation to the offence:
+- **(b)** if the information was laid indictably, made his or her first appearance in court in relation to the offence:
 
 If you wish to have a committal hearing at which you give oral evidence, or call witnesses on your behalf, or cross-examine a prosecution witness, you must apply for an oral evidence order under section 178 of the Summary Proceedings Act 1957.
 

@@ -1,4 +1,4 @@
-# Section 4: Summary criminal jurisdiction of Court
+# Section 4: Summary criminal jurisdiction of court
 
 The summary criminal jurisdiction of a District Court must be exercised in accordance with this Act—
 

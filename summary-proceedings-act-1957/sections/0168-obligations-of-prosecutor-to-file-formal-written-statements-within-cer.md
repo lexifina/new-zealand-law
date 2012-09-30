@@ -1,12 +1,12 @@
 # Section 168: Obligations of prosecutor to file formal written statements within certain period
 
-- **(1)** The prosecutor must file in the office of the Court the formal written statements that form all or part of the evidence for the prosecution for the purposes of the standard committal or at the committal hearing, as the case may require, together with the exhibits referred to in those statements, not later than—
+- **(1)** The prosecutor must file in the office of the court the formal written statements that form all or part of the evidence for the prosecution for the purposes of the standard committal or at the committal hearing, as the case may require, together with the exhibits referred to in those statements, not later than—
 
   - **(a)** 42 days after—
 
     - **(i)** the date on which the defendant elects trial by jury under section 66; or
 
-    - **(ii)** if the information is laid indictably, the date on which the defendant first appears in Court in relation to that information:
+    - **(ii)** if the information is laid indictably, the date on which the defendant first appears in court in relation to that information:
 
   - **(b)** such earlier or later date specified for the purposes of this section by a District Court Judge.
 

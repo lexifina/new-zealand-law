@@ -4,6 +4,8 @@
 
 ### Part 1: Indictable offences under the Crimes Act 1961
 
+> Schedule 1 Part 1: replaced, on 1 January 1962, by section 4(1)(h) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+
 | *Section of Act* |  | *Offence* |
 | --- | --- | --- |
 | *Part 5—Crimes against public order* |  |  |
@@ -20,7 +22,7 @@
 | 119 |  | Breaking prison |
 | 120 |  | Escape from lawful custody |
 | 121 |  | Assisting escape from lawful custody |
-| 122 |  | Assisting escape of mentally defective person under detention for offence |
+| 122 |  | Assisting escape of mentally disordered person under detention for offence |
 | *Part 7—Crimes against religion, morality, and public welfare* |  |  |
 | 124 |  | Distribution or exhibition of indecent matter |
 | 125, 126 |  | Indecent acts |
@@ -120,8 +122,6 @@
 | 308 |  | Threatening acts |
 | 309 |  | Conspiring to prevent collection of rates or taxes |
 
-> Schedule 1 Part 1: replaced, on 1 January 1962, by section 4(1)(h) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
-
 > Schedule 1 Part 1: amended, on 19 March 2012, by section 11(2) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 
 > Schedule 1 Part 1: amended, on 19 March 2012, by section 11(3) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
@@ -174,13 +174,19 @@
 
 > Schedule 1 Part 1: amended, on 15 December 1994, by section 8 of the Summary Proceedings Amendment Act 1994 (1994 No 161).
 
-> Schedule 1 Part 1: amended, on 28 October 1986, by section 2 of the Summary Proceedings Amendment Act 1986 (1986 No 73).
+> Schedule 1 Part 1: amended, on 28 October 1986, by section 2(1) of the Summary Proceedings Amendment Act 1986 (1986 No 73).
+
+> Schedule 1 Part 1: amended, on 28 October 1986, by section 2(2) of the Summary Proceedings Amendment Act 1986 (1986 No 73).
 
 > Schedule 1 Part 1: amended, on 1 July 1983, by section 5 of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
 
 > Schedule 1 Part 1: amended, on 1 February 1982, by section 48(2) of the Summary Offences Act 1981 (1981 No 113).
 
+> Schedule 1 Part 1: amended, on 1 May 1981, by section 25(1)(b) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+
 > Schedule 1 Part 1: amended, on 6 August 1979, by section 6 of the Crimes Amendment Act 1979 (1979 No 5).
+
+> Schedule 1 Part 1: amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
 
 ### Part 2: Indictable offences under other enactments
 
@@ -247,6 +253,7 @@
 | Compulsory Retirement Savings Scheme Referendum Act 1997 |  | 54 |  | Voting papers |
 | Copyright Act 1994 |  | 131 |  | Offences relating to making or dealing with infringing objects |
 | Cornish Companies Management Act 1974 |  | 22 |  | Destroying or altering records |
+| Coroners Act 1988 |  | 43(4) |  | False statement |
 | Corporations (Investigation and Management) Act 1989 |  | 9 |  | Information offences |
 |  |  | 17 |  | Hindering inspection |
 |  |  | 20(1) |  | Hindering investigation |
@@ -257,7 +264,6 @@
 |  |  | 36 |  | Unauthorised disclosure |
 |  |  | 43 |  | Unauthorised removal of assets |
 |  |  | 68 |  | Destroying, altering, or concealing records |
-| Coroners Act 1988 |  | 43(4) |  | False statement |
 | Credit Contracts and Consumer Finance Act 2003 |  | 103(2) |  | Dealing with land without leave of the High Court |
 | Criminal Investigations (Bodily Samples) Act 1995 |  | 77(2) |  | Offences in respect of DNA profile databank |
 | Criminal Proceeds (Recovery) Act 2009 |  | 150 |  | Contravention of restraining orders or foreign restraining orders |
@@ -295,7 +301,6 @@
 | Financial Advisers Act 2008 |  | 137E |  | Contravening banning order |
 |  |  | 137J |  | Breaching orders |
 | Financial Reporting Act 1993 |  | 41 |  | False statements |
-| Fire Services Act 1949 |  | 79(4) |  | Giving false information as to insurance on premises where fire occurs |
 | Fisheries Act 1908 |  | 63 |  | Removing boundary marks of oyster bed |
 | Fisheries Act 1996 |  | 231(1) and (2) |  | Knowingly making a false or misleading statement or using a false document to obtain a benefit |
 |  |  | 233(1) |  | Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
@@ -374,8 +379,7 @@
 | Patents Act 1953 |  | 25(6) |  | Breach of secrecy as to certain inventions |
 |  |  | 26(8) |  | Unlawful publication of information as to inventions relating to atomic energy |
 |  |  | 105 |  | Falsification of register of patents |
-| Police Offences Act 1927 |  | 32 |  | Conversion or attempted conversion of motor car, etc |
-|  |  | 53A |  | Unlawfully carrying offensive weapon in a public place |
+| Police Offences Act 1927 |  | 53A |  | Unlawfully carrying offensive weapon in a public place |
 | Prostitution Reform Act 2003 |  | 23 |  | Offence to breach prohibitions on use in prostitution of persons under 18 years |
 | Protection of Personal and Property Rights Act 1988 |  | 45(3) |  | False statement |
 | Public Service Investment Society Management Act (No 2) 1979 |  | 22 |  | Destroying or altering records |
@@ -384,6 +388,8 @@
 |  |  | 176 |  | Offence against Act |
 | Residential Tenancies Act 1986 |  | 106 |  | Giving false evidence |
 | Sales Tax Act 1932–33 |  | 46 |  | Making false declaration |
+| Search and Surveillance Act 2012 |  | 173 |  | Failing to comply with examination order |
+|  |  | 174 |  | Failing to comply with production order |
 | Secret Commissions Act 1910 |  | 3 |  | Gifts to agent without consent of principal an offence |
 |  |  | 4 |  | Acceptance of such gifts by agent an offence |
 |  |  | 5 |  | Duty of agent to disclose pecuniary interest in contract |
@@ -440,13 +446,15 @@
 | Trustee Companies Management Act 1975 |  | 20 |  | Destroying or altering records |
 | Veterinary Surgeons Act 1956 |  | 22 |  | Offences as to registration |
 
+> Schedule 1 Part 2: amended, on 1 October 2012, by section 337(5) of the Search and Surveillance Act 2012 (2012 No 24).
+
 > Schedule 1 Part 2: amended, on 10 September 2012, by section 100(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 > Schedule 1 Part 2: amended, on 17 August 2011, by section 7(2) of the Adoption Amendment Act 2011 (2011 No 60).
 
-> Schedule 1 Part 2: amended, on 1 July 2011, by section 50 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Schedule 1 Part 2: amended, on 1 July 2011, by section 50 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Schedule 1 Part 2: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+> Schedule 1 Part 2: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 > Schedule 1 Part 2: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -538,17 +546,17 @@
 
 > Schedule 1 Part 2: amended, on 15 April 2004, by section 53 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> Schedule 1 Part 2: amended, on 28 June 2003, by section 50(1) of the Prostitution Reform Act 2003 (2003 No 28).
+> Schedule 1 Part 2: amended, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 > Schedule 1 Part 2: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
+
+> Schedule 1 Part 2: amended, on 28 June 2003, by section 50(1) of the Prostitution Reform Act 2003 (2003 No 28).
 
 > Schedule 1 Part 2: amended, on 2 May 2003, by section 11(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 
 > Schedule 1 Part 2: amended, on 18 June 2002, by section 12(1) of the Passports Amendment Act 2002 (2002 No 24).
 
 > Schedule 1 Part 2: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-
-> Schedule 1 Part 2: amended, on 1 October 2001, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 
 > Schedule 1 Part 2: amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
 
@@ -558,7 +566,7 @@
 
 > Schedule 1 Part 2: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 
-> Schedule 1 Part 2: amended, on 9 September 1999, by  section 87(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+> Schedule 1 Part 2: amended, on 9 September 1999, by section 87(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 > Schedule 1 Part 2: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 
@@ -575,6 +583,8 @@
 > Schedule 1 Part 2: amended, on 26 November 1997, by section 127(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
 > Schedule 1 Part 2: amended, on 29 May 1997, by section 64 of the Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13).
+
+> Schedule 1 Part 2: amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 
 > Schedule 1 Part 2: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
@@ -616,9 +626,9 @@
 
 > Schedule 1 Part 2: amended, on 1 September 1987, by section 41(3) of the Building Societies Amendment Act 1987 (1987 No 175).
 
-> Schedule 1 Part 2: amended, on 1 August 1987, by section 7 of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
-
 > Schedule 1 Part 2: amended, on 1 August 1987, by section 29(2) of the Shipping and Seamen Amendment Act 1987 (1987 No 184).
+
+> Schedule 1 Part 2: amended, on 1 August 1987, by section 7 of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 
 > Schedule 1 Part 2: amended, on 1 February 1987, by section 144(3) of the Residential Tenancies Act 1986 (1986 No 120).
 
@@ -632,33 +642,43 @@
 
 > Schedule 1 Part 2: amended, on 1 May 1981, by section 25(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
 
-> Schedule 1 Part 2: amended, on 1 April 1980, by section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
+> Schedule 1 Part 2: amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
 
-> Schedule 1 Part 2: amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
+> Schedule 1 Part 2: amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
 
-> Schedule 1 Part 2: amended, at 9 pm on 28 June 1979, by section 22(3) of the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9).
+> Schedule 1 Part 2: amended (with effect at 9 pm on 28 June 1979), on 5 July 1979, by section 22(3) of the Public Service Investment Society Management Act (No 2) 1979 (1979 No 9).
 
 > Schedule 1 Part 2: amended, on 16 November 1977, by section 7(2) of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
 
-> Schedule 1 Part 2: amended, at 7:30 pm on 8 June 1977, by section 19(3) of the Chateau Companies Act 1977 (1977 No 4).
+> Schedule 1 Part 2: amended (with effect at 7.30 pm on 8 June 1977), on 9 June 1977, by section 19(3) of the Chateau Companies Act 1977 (1977 No 4).
+
+> Schedule 1 Part 2: amended, on 1 June 1977, by section 28(3) of the Misuse of Drugs Act 1975 (1975 No 116).
 
 > Schedule 1 Part 2: amended, on 7 December 1976, by section 23(2) of the Commerce Amendment Act 1976 (1976 No 67).
 
-> Schedule 1 Part 2: amended, at 7:30 pm on 14 August 1975, by section 20(3) of the Trustee Companies Management Act 1975 (1975 No 25).
+> Schedule 1 Part 2: amended (with effect at 7.30 pm on 14 August 1975), on 15 August 1975, by section 20(3) of the Trustee Companies Management Act 1975 (1975 No 25).
 
-> Schedule 1 Part 2: amended, at 7:30 pm on 2 July 1974, by section 22(3) of the Cornish Companies Management Act 1974 (1974 No 27)
+> Schedule 1 Part 2: amended (with effect at 7.30 pm on 2 July 1974), on 3 July 1974, by section 22(3) of the Cornish Companies Management Act 1974 (1974 No 27).
+
+> Schedule 1 Part 2: amended, on 1 April 1973, by section 100(1) of the Fire Services Act 1972 (1972 No 119).
+
+> Schedule 1 Part 2: amended, on 1 January 1971, by section 170(1) of the Insolvency Act 1967 (1967 No 54).
 
 > Schedule 1 Part 2: amended, on 16 November 1967, by section 108(2)(a) of the Animals Act 1967 (1967 No 50).
 
 > Schedule 1 Part 2: amended, on 16 November 1967, by section 108(2)(b) of the Animals Act 1967 (1967 No 50).
 
-> Schedule 1 Part 2: amended, on 1 January 1966, by section 134 of the Building Societies Act 1965 (1965 No 44).
+> Schedule 1 Part 2: amended, on 1 June 1966, by section 5(7) of the Narcotics Act 1965 (1965 No 45).
+
+> Schedule 1 Part 2: amended, on 1 January 1966, by section 134 of the Building Societies Act 1965 (1965 No 22).
 
 > Schedule 1 Part 2: amended, on 1 April 1965, by section 56(4) of the Burial and Cremation Act 1964 (1964 No 75).
 
 > Schedule 1 Part 2: amended, on 1 June 1963, by section 301(1) of the Sale of Liquor Act 1962 (1962 No 139).
 
-> Schedule 1 Part 2: amended, on 1 December 1961, by section 73(1) of the Counties Amendment Act 1961 (1961 No 131).
+> Schedule 1 Part 2: amended, on 1 January 1962, by section 4(1)(i) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+
+> Schedule 1 Part 2: amended, on 1 December 1961, by section 73(1) of the Waimakariri - Ashley Water Supply Act 1961 (1961 No 131).
 
 > Schedule 1 Part 2: amended, on 1 December 1961, by section 14(15) of the Reserves and Other Lands Disposal Act 1961 (1961 No 128).
 

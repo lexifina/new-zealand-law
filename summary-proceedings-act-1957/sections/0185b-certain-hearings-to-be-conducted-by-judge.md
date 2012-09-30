@@ -1,6 +1,6 @@
 # Section 185B: Certain hearings to be conducted by Judge
 
-Every Court that hears the oral evidence of a complainant at a committal hearing must be presided over by a District Court Judge if the defendant is charged with any of the following offences:
+Every court that hears the oral evidence of a complainant at a committal hearing must be presided over by a District Court Judge if the defendant is charged with any of the following offences:
 
 - **(a)** sexual violation:
 

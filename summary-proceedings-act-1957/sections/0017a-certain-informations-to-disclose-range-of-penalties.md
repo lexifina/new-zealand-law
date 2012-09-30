@@ -18,7 +18,7 @@
 
 - **(5)** This section does not limit or affect—
 
-  - **(a)** the right of the Court, when sentencing the defendant, to take previous convictions into account; or
+  - **(a)** the right of the court, when sentencing the defendant, to take previous convictions into account; or
 
   - **(b)** section 341 of the Crimes Act 1961.
 

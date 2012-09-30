@@ -22,7 +22,7 @@
 
 - **(4)** If the Registrar decides to remit the whole or part of any penalty and any amount of the penalty has been paid under this section, the Registrar may refund any excess.
 
-- **(5)** Any amount payable under subsection (1) is a debt due to the Crown and may be recovered from the bank by the Crown in any Court of competent jurisdiction.
+- **(5)** Any amount payable under subsection (1) is a debt due to the Crown and may be recovered from the bank by the Crown in any court of competent jurisdiction.
 
 ## History
 

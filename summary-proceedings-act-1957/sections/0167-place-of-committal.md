@@ -1,8 +1,8 @@
 # Section 167: Place of committal
 
-- **(1)** Unless an order is made under section 4A of the District Courts Act 1947 or there is a statutory provision to the contrary, the committal proceedings for an information must take place in the Court in the office of which the information is filed.
+- **(1)** Unless an order is made under section 4A of the District Courts Act 1947 or there is a statutory provision to the contrary, the committal proceedings for an information must take place in the court in the office of which the information is filed.
 
-- **(2)** Despite subsection (1), any District Court Judge or Justice or Community Magistrate or Registrar may order that any of the following take place in some other Court:
+- **(2)** Despite subsection (1), any District Court Judge or Justice or Community Magistrate or Registrar may order that any of the following take place in some other court:
 
   - **(a)** the committal proceedings in their entirety:
 
@@ -16,7 +16,7 @@
 
 - **(4)** When an order is made under subsection (2), the Registrar must—
 
-  - **(a)** forward the information to the Registrar of the Court to which the committal proceedings, standard committal, committal hearing, or other part of the committal hearings is ordered to be transferred; and
+  - **(a)** forward the information to the Registrar of the court to which the committal proceedings, standard committal, committal hearing, or other part of the committal hearings is ordered to be transferred; and
 
   - **(b)** notify each party in writing.
 

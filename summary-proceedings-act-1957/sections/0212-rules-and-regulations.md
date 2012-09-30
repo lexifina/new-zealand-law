@@ -6,7 +6,7 @@
 
   - **(a)** prescribing the forms to be used in respect of any proceedings to which this Act applies:
 
-  - **(b)** prescribing the Court fees to be paid in respect of any proceedings or any processes to which this Act applies:
+  - **(b)** prescribing the court fees to be paid in respect of any proceedings or any processes to which this Act applies:
 
   - **(c)** prescribing the fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which this Act applies:
 
@@ -50,12 +50,13 @@
 
 ## History
 
+- Section 212(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 212(2)(b): amended, on 9 October 2006, by section 30(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 212(2)(ca): inserted, on 23 July 2011, by section 45(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 212(2)(da): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 212(2)(db): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 212(2)(daa): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 212(2)(dab): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 212(2)(da): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 212(2)(db): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 212(2)(ea): inserted, on 23 November 1973, by section 25 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Section 212(2)(eb): inserted, on 1 July 1996, by section 5 of the Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87).
 - Section 212(2)(eb): amended, on 1 January 1998, by section 44 of the Harassment Act 1997 (1997 No 92).

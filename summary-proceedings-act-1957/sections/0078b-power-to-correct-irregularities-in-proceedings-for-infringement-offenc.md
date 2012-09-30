@@ -42,9 +42,9 @@
 
 - **(1C)** An application under subsection (1) may be—
 
-  - **(a)** made to any Court; and
+  - **(a)** made to any court; and
 
-  - **(b)** considered in another Court besides the one to which it is made.
+  - **(b)** considered in another court besides the one to which it is made.
 
 - **(2)** The Judge or, subject to subsections (3) and (4), the Registrar may do 1 or more of the following:
 
@@ -100,25 +100,25 @@
 
 - **(5)** If a Judge or Registrar exercises a power under subsection (2)(a), (b), or (c), the order made or deemed to have been made against the defendant ceases to have effect and the Registrar must take appropriate steps to ensure that the order is not acted on.
 
-- **(6)** If a defendant granted a hearing or rehearing under this section does not appear, the Court may, if it thinks fit, without hearing or rehearing the matter, direct that the original order be restored.
+- **(6)** If a defendant granted a hearing or rehearing under this section does not appear, the court may, if it thinks fit, without hearing or rehearing the matter, direct that the original order be restored.
 
 ## History
 
 - Section 78B: replaced, on 9 October 2006, by section 9 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 78(1)(a): amended, on 1 August 2012, by section 8(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(1)(a)(ii): replaced, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(1)(a)(ii): inserted, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(1)(a)(viii): inserted, on 1 August 2012, by section 8(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(1A): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(1B): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(1C): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(2)(c): amended, on 1 August 2012, by section 8(5) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4): replaced, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4A): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4B): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4C): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4D): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4E): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4F): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4G): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78(4H): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)(a): amended, on 1 August 2012, by section 8(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)(a)(ii): replaced, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)(a)(iia): inserted, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)(a)(viii): inserted, on 1 August 2012, by section 8(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1A): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1B): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1C): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(2)(c): amended, on 1 August 2012, by section 8(5) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4): replaced, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4A): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4B): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4C): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4D): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4E): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4F): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4G): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(4H): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

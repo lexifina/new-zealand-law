@@ -16,15 +16,18 @@
 
   - **(c)** any decision to give consent under paragraph (b) must be made by the Attorney-General personally.
 
-- **(3)** Every appeal under this section against a sentence of detention which is not heard before the date on which the defendant is released from detention under that sentence, whether that sentence has expired or not, shall lapse on that date and thereupon the appeal shall be deemed to have been dismissed by the High Court for non-prosecution.
+- **(3)** Every appeal under this section against a sentence of detention which is not heard before the date on which the defendant is released from detention under that sentence, whether that sentence has expired or not, shall lapse on that date, and thereupon the appeal shall be deemed to have been dismissed by the High Court for non-prosecution.
   The manager of any prison from which the defendant is released shall, if he has knowledge of the appeal under this section, notify the Registrar of the High Court that the defendant has been released.
 
 - **(4)** For the purposes of an appeal under this section, the term **sentence** shall include any method of disposing of a case following conviction.
 
 ## History
 
-- Section 115A: inserted, by section 5(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115A: inserted, on 1 January 1970, by section 5(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115A(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 115A(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 115A(1A): inserted, on 26 June 2008, by section 10 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 115A(2) proviso: inserted, by section 13 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 115A(2) proviso: inserted, on 23 November 1973, by section 13 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Section 115A(2A): inserted, on 18 October 2002, by section 32 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 115A(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 115A(3): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

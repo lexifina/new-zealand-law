@@ -10,7 +10,9 @@
 
 ### Part 1: Criminal jurisdiction of District Court
 
-- [Section 4: Summary criminal jurisdiction of Court](sections/0004-summary-criminal-jurisdiction-of-court.md)
+> Part 1 heading: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+
+- [Section 4: Summary criminal jurisdiction of court](sections/0004-summary-criminal-jurisdiction-of-court.md)
 - [Section 5: Jurisdiction in relation to committal for indictable offences](sections/0005-jurisdiction-in-relation-to-committal-for-indictable-offences.md)
 - [Section 6: Summary jurisdiction in respect of indictable offences](sections/0006-summary-jurisdiction-in-respect-of-indictable-offences.md)
 - [Section 7: Maximum penalty on summary conviction for indictable offence](sections/0007-maximum-penalty-on-summary-conviction-for-indictable-offence.md)
@@ -22,7 +24,7 @@
 - [Section 9D: Power to impose penalties provided for in Land Transport Act 1998](sections/0009d-power-to-impose-penalties-provided-for-in-land-transport-act-1998.md)
 - [Section 9E: Ancillary powers under Criminal Justice Act 1985, Sentencing Act 2002, and Land Transport Act 1998, and Criminal Procedure Act 2011](sections/0009e-ancillary-powers-under-criminal-justice-act-1985-sentencing-act-2002-a.md)
 - [Section 9F: Power of Community Magistrates to decline jurisdiction](sections/0009f-power-of-community-magistrates-to-decline-jurisdiction.md)
-- [Section 9G: Power to transfer matter to Court presided over by District Court Judge](sections/0009g-power-to-transfer-matter-to-court-presided-over-by-district-court-judg.md)
+- [Section 9G: Power to transfer matter to court presided over by District Court Judge](sections/0009g-power-to-transfer-matter-to-court-presided-over-by-district-court-judg.md)
 - [Section 10: Jurisdiction in respect of fugitive offenders](sections/0010-jurisdiction-in-respect-of-fugitive-offenders.md) *(repealed)*
 
 ### Part 2: Procedure where defendant proceeded against summarily
@@ -38,17 +40,17 @@
 - [Section 16: Information to be for 1 offence only](sections/0016-information-to-be-for-1-offence-only.md)
 - [Section 17: Information to contain sufficient particulars](sections/0017-information-to-contain-sufficient-particulars.md)
 - [Section 17A: Certain informations to disclose range of penalties](sections/0017a-certain-informations-to-disclose-range-of-penalties.md)
-- [Section 18: Information to be filed in nearest Court](sections/0018-information-to-be-filed-in-nearest-court.md)
+- [Section 18: Information to be filed in nearest court](sections/0018-information-to-be-filed-in-nearest-court.md)
 
 *Summons and warrant*
 
-- [Section 19: Issue of summons to or warrant to arrest defendant](sections/0019-issue-of-summons-to-or-warrant-to-arrest-defendant.md)
+- [Section 19: Issue of summons or warrant to arrest defendant](sections/0019-issue-of-summons-or-warrant-to-arrest-defendant.md)
 - [Section 19A: Summons following arrest](sections/0019a-summons-following-arrest.md)
 - [Section 19B: Summons following evidential breath test](sections/0019b-summons-following-evidential-breath-test.md)
 - [Section 20: Issue of summons or warrant for attendance of witness](sections/0020-issue-of-summons-or-warrant-for-attendance-of-witness.md)
 - [Section 20A: Summary procedure for minor offences](sections/0020a-summary-procedure-for-minor-offences.md)
 - [Section 21: Summary procedure for infringement offences](sections/0021-summary-procedure-for-infringement-offences.md)
-- [Section 21A: Evidence of particulars of reminder notice deemed to have been filed in Court by electronic means](sections/0021a-evidence-of-particulars-of-reminder-notice-deemed-to-have-been-filed-i.md)
+- [Section 21A: Evidence of particulars of reminder notice deemed to have been filed in court by electronic means](sections/0021a-evidence-of-particulars-of-reminder-notice-deemed-to-have-been-filed-i.md)
 - [Section 22: To whom warrant to be directed and power of person executing warrant to enter premises](sections/0022-to-whom-warrant-to-be-directed-and-power-of-person-executing-warrant-t.md)
 - [Section 23: Withdrawal of warrant](sections/0023-withdrawal-of-warrant.md)
 
@@ -72,7 +74,7 @@
 *General provisions as to hearing*
 
 - [Section 34: Place of hearing of information](sections/0034-place-of-hearing-of-information.md)
-- [Section 35: Power to clear Court and forbid report of proceedings](sections/0035-power-to-clear-court-and-forbid-report-of-proceedings.md) *(repealed)*
+- [Section 35: Power to clear court and forbid report of proceedings](sections/0035-power-to-clear-court-and-forbid-report-of-proceedings.md) *(repealed)*
 - [Section 36: Withdrawal of information by informant](sections/0036-withdrawal-of-information-by-informant.md)
 - [Section 37: Who may conduct proceedings](sections/0037-who-may-conduct-proceedings.md)
 - [Section 38: Court may issue warrant for appearance of witness](sections/0038-court-may-issue-warrant-for-appearance-of-witness.md)
@@ -80,11 +82,11 @@
 - [Section 40: Witnesses at the hearing](sections/0040-witnesses-at-the-hearing.md)
 - [Section 41: Right to plead guilty by notice to Registrar](sections/0041-right-to-plead-guilty-by-notice-to-registrar.md)
 - [Section 41A: Registrar may receive not guilty pleas](sections/0041a-registrar-may-receive-not-guilty-pleas.md)
-- [Section 42: Plea of guilty may be withdrawn by leave of Court](sections/0042-plea-of-guilty-may-be-withdrawn-by-leave-of-court.md)
+- [Section 42: Plea of guilty may be withdrawn by leave of court](sections/0042-plea-of-guilty-may-be-withdrawn-by-leave-of-court.md)
 - [Section 43: Amendment of information where defendant appears](sections/0043-amendment-of-information-where-defendant-appears.md)
 - [Section 43A: Amendment of information to correct particulars of defendant](sections/0043a-amendment-of-information-to-correct-particulars-of-defendant.md)
-- [Section 44: Power of Court to decline summary jurisdiction](sections/0044-power-of-court-to-decline-summary-jurisdiction.md)
-- [Section 44A: Power of Court to decline summary jurisdiction in case of certain summary offences](sections/0044a-power-of-court-to-decline-summary-jurisdiction-in-case-of-certain-summ.md)
+- [Section 44: Power of court to decline summary jurisdiction](sections/0044-power-of-court-to-decline-summary-jurisdiction.md)
+- [Section 44A: Power of court to decline summary jurisdiction in case of certain summary offences](sections/0044a-power-of-court-to-decline-summary-jurisdiction-in-case-of-certain-summ.md)
 
 *Adjournments and bail*
 
@@ -95,7 +97,7 @@
 - [Section 46AB: Application of section 45 during epidemic](sections/0046ab-application-of-section-45-during-epidemic.md) *(repealed)*
 - [Section 46AC: Application of section 46 during epidemic](sections/0046ac-application-of-section-46-during-epidemic.md)
 - [Section 47: Warrant for detention of defendant remanded in custody](sections/0047-warrant-for-detention-of-defendant-remanded-in-custody.md)
-- [Section 48: Defendant, if bailable as of right, to be brought before Court on request](sections/0048-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md) *(repealed)*
+- [Section 48: Defendant, if bailable as of right, to be brought before court on request](sections/0048-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md) *(repealed)*
 - [Section 49: Conditions of bail](sections/0049-conditions-of-bail.md) *(repealed)*
 - [Section 49A: Variation of conditions of bail](sections/0049a-variation-of-conditions-of-bail.md) *(repealed)*
 - [Section 50: Release of defendant granted bail](sections/0050-release-of-defendant-granted-bail.md) *(repealed)*
@@ -113,17 +115,17 @@
 *Procedure at hearing*
 
 - [Section 60: Evidence to be given on oath](sections/0060-evidence-to-be-given-on-oath.md) *(repealed)*
-- [Section 61: Powers of Court when defendant does not appear](sections/0061-powers-of-court-when-defendant-does-not-appear.md)
+- [Section 61: Powers of court when defendant does not appear](sections/0061-powers-of-court-when-defendant-does-not-appear.md)
 - [Section 61A: Powers of Registrar to adjourn hearing or issue warrant to arrest defendant](sections/0061a-powers-of-registrar-to-adjourn-hearing-or-issue-warrant-to-arrest-defe.md)
-- [Section 62: Powers of Court when informant does not appear](sections/0062-powers-of-court-when-informant-does-not-appear.md)
-- [Section 63: Powers of Court when neither party appears](sections/0063-powers-of-court-when-neither-party-appears.md)
+- [Section 62: Powers of court when informant does not appear](sections/0062-powers-of-court-when-informant-does-not-appear.md)
+- [Section 63: Powers of court when neither party appears](sections/0063-powers-of-court-when-neither-party-appears.md)
 - [Section 64: Dismissal for want of prosecution not to operate as bar to other proceedings](sections/0064-dismissal-for-want-of-prosecution-not-to-operate-as-bar-to-other-proce.md)
 - [Section 65: Court to proceed when both parties appear](sections/0065-court-to-proceed-when-both-parties-appear.md)
 - [Section 66: Defendant's right to elect trial by jury where offence punishable by more than 3 months' imprisonment](sections/0066-defendant-s-right-to-elect-trial-by-jury-where-offence-punishable-by-m.md)
 - [Section 66A: Registrar may receive elections](sections/0066a-registrar-may-receive-elections.md)
 - [Section 67: Conduct of hearing](sections/0067-conduct-of-hearing.md)
 - [Section 67A: Identification evidence](sections/0067a-identification-evidence.md)
-- [Section 68: Decision of Court](sections/0068-decision-of-court.md)
+- [Section 68: Decision of court](sections/0068-decision-of-court.md)
 - [Section 69: Procedure where defendant liable to greater penalty because of previous convictions](sections/0069-procedure-where-defendant-liable-to-greater-penalty-because-of-previou.md)
 - [Section 69AA: Further provisions relating to previous convictions](sections/0069aa-further-provisions-relating-to-previous-convictions.md)
 - [Section 69A: Proof of previous convictions](sections/0069a-proof-of-previous-convictions.md)
@@ -146,7 +148,7 @@
 *Miscellaneous*
 
 - [Section 76: Proceedings against parties to offences](sections/0076-proceedings-against-parties-to-offences.md)
-- [Section 77: Power of the Court to amend defective sentences](sections/0077-power-of-the-court-to-amend-defective-sentences.md)
+- [Section 77: Power of the court to amend defective sentences](sections/0077-power-of-the-court-to-amend-defective-sentences.md)
 - [Section 77A: Stay of proceedings](sections/0077a-stay-of-proceedings.md)
 - [Section 78: Court may state case for opinion of High Court](sections/0078-court-may-state-case-for-opinion-of-high-court.md)
 - [Section 78A: Conviction not to be recorded for infringement offences](sections/0078a-conviction-not-to-be-recorded-for-infringement-offences.md)
@@ -259,7 +261,7 @@
 - [Section 100I: What happens if lessor does not apply to Registrar before property sold or disposed of](sections/0100i-what-happens-if-lessor-does-not-apply-to-registrar-before-property-sol.md)
 - [Section 100J: Claims by secured parties](sections/0100j-claims-by-secured-parties.md)
 - [Section 100K: Certification of default balance](sections/0100k-certification-of-default-balance.md)
-- [Section 100L: Sale of secured property by secured party or by Court](sections/0100l-sale-of-secured-property-by-secured-party-or-by-court.md)
+- [Section 100L: Sale of secured property by secured party or by court](sections/0100l-sale-of-secured-property-by-secured-party-or-by-court.md)
 - [Section 100M: Certain payments required before release to lessor or secured party takes effect](sections/0100m-certain-payments-required-before-release-to-lessor-or-secured-party-ta.md)
 - [Section 100N: Application of proceeds of sale by secured party](sections/0100n-application-of-proceeds-of-sale-by-secured-party.md)
 - [Section 100O: Failure by secured party to sell or account for proceeds](sections/0100o-failure-by-secured-party-to-sell-or-account-for-proceeds.md)
@@ -274,9 +276,9 @@
 - [Section 100X: Failure by creditor to sell or account for proceeds](sections/0100x-failure-by-creditor-to-sell-or-account-for-proceeds.md) *(repealed)*
 - [Section 100Y: Compensation to person with interest in motor vehicle sold](sections/0100y-compensation-to-person-with-interest-in-motor-vehicle-sold.md) *(repealed)*
 - [Section 101: Offence to interfere with or rescue property seized](sections/0101-offence-to-interfere-with-or-rescue-property-seized.md)
-- [Section 102: Protection of Registrar, Bailiff, etc](sections/0102-protection-of-registrar-bailiff-etc.md)
-- [Section 102A: Resisting or obstructing Bailiffs](sections/0102a-resisting-or-obstructing-bailiffs.md)
-- [Section 102B: Proceedings against Bailiffs acting under warrants](sections/0102b-proceedings-against-bailiffs-acting-under-warrants.md)
+- [Section 102: Protection of Registrar, bailiff, etc](sections/0102-protection-of-registrar-bailiff-etc.md)
+- [Section 102A: Resisting or obstructing bailiffs](sections/0102a-resisting-or-obstructing-bailiffs.md)
+- [Section 102B: Proceedings against bailiffs acting under warrants](sections/0102b-proceedings-against-bailiffs-acting-under-warrants.md)
 - [Section 103: Effect of attachment order](sections/0103-effect-of-attachment-order.md)
 - [Section 104: Attachment order to be served on employer](sections/0104-attachment-order-to-be-served-on-employer.md)
 - [Section 104A: Power to obtain information in respect of employers](sections/0104a-power-to-obtain-information-in-respect-of-employers.md)
@@ -310,7 +312,7 @@
 
 - [Section 115: Defendant's general right of appeal to High Court](sections/0115-defendant-s-general-right-of-appeal-to-high-court.md)
 - [Section 115A: Informant's right of appeal against sentence](sections/0115a-informant-s-right-of-appeal-against-sentence.md)
-- [Section 115B: Right of appeal against sentence for contempt of Court](sections/0115b-right-of-appeal-against-sentence-for-contempt-of-court.md)
+- [Section 115B: Right of appeal against sentence for contempt of court](sections/0115b-right-of-appeal-against-sentence-for-contempt-of-court.md)
 - [Section 115C: Right of appeal against decisions relating to publication of reports of proceedings or identifying particulars](sections/0115c-right-of-appeal-against-decisions-relating-to-publication-of-reports-o.md)
 - [Section 115D: Rights of appeal against decisions relating to bail](sections/0115d-rights-of-appeal-against-decisions-relating-to-bail.md) *(repealed)*
 - [Section 115DA: Right of appeal against order for costs](sections/0115da-right-of-appeal-against-order-for-costs.md)
@@ -322,7 +324,7 @@
 - [Section 119: Procedure on appeal](sections/0119-procedure-on-appeal.md)
 - [Section 120: Defects in notice of appeal](sections/0120-defects-in-notice-of-appeal.md)
 - [Section 121: High Court to hear and determine appeal](sections/0121-high-court-to-hear-and-determine-appeal.md)
-- [Section 122: Power to clear Court and forbid report of proceedings](sections/0122-power-to-clear-court-and-forbid-report-of-proceedings.md) *(repealed)*
+- [Section 122: Power to clear court and forbid report of proceedings](sections/0122-power-to-clear-court-and-forbid-report-of-proceedings.md) *(repealed)*
 
 *Provisions relating to all appeals*
 
@@ -350,7 +352,7 @@
 - [Section 140: Orders as to costs](sections/0140-orders-as-to-costs.md) *(repealed)*
 - [Section 141: Party giving notice of appeal and not prosecuting same may be ordered to pay costs](sections/0141-party-giving-notice-of-appeal-and-not-prosecuting-same-may-be-ordered.md) *(repealed)*
 - [Section 142: Enforcement of order as to costs](sections/0142-enforcement-of-order-as-to-costs.md) *(repealed)*
-- [Section 143: No Court fees payable on appeal by person sentenced to detention](sections/0143-no-court-fees-payable-on-appeal-by-person-sentenced-to-detention.md)
+- [Section 143: No court fees payable on appeal by person sentenced to detention](sections/0143-no-court-fees-payable-on-appeal-by-person-sentenced-to-detention.md)
 
 *Appeal to Court of Appeal*
 
@@ -438,7 +440,7 @@
 - [Section 160: Defendant may plead guilty before committal](sections/0160-defendant-may-plead-guilty-before-committal.md)
 - [Section 160A: Committal without consideration of evidence](sections/0160a-committal-without-consideration-of-evidence.md) *(repealed)*
 - [Section 161: Procedure if defendant makes request under section 160](sections/0161-procedure-if-defendant-makes-request-under-section-160.md)
-- [Section 161A: Application for leave to question undercover police officer's identity to be removed into High Court](sections/0161a-application-for-leave-to-question-undercover-police-officer-s-identity.md) *(repealed)*
+- [Section 161A: Application for leave to question undercover Police officer's identity to be removed into High Court](sections/0161a-application-for-leave-to-question-undercover-police-officer-s-identity.md) *(repealed)*
 
 *Formal written statements for purposes of committal*
 
@@ -455,9 +457,9 @@
 
 - [Section 167: Place of committal](sections/0167-place-of-committal.md)
 - [Section 168: Obligations of prosecutor to file formal written statements within certain period](sections/0168-obligations-of-prosecutor-to-file-formal-written-statements-within-cer.md)
-- [Section 168AA: High Court Judge to determine Court of trial in certain cases](sections/0168aa-high-court-judge-to-determine-court-of-trial-in-certain-cases.md) *(repealed)*
-- [Section 168AB: Notice of transfer of case to District Court](sections/0168ab-notice-of-transfer-of-case-to-district-court.md) *(repealed)*
 - [Section 168A: Court to which defendant to be committed](sections/0168a-court-to-which-defendant-to-be-committed.md) *(repealed)*
+- [Section 168AA: High Court Judge to determine court of trial in certain cases](sections/0168aa-high-court-judge-to-determine-court-of-trial-in-certain-cases.md) *(repealed)*
+- [Section 168AB: Notice of transfer of case to District Court](sections/0168ab-notice-of-transfer-of-case-to-district-court.md) *(repealed)*
 - [Section 168B: Defendant to be warned as to law relating to notice of alibi](sections/0168b-defendant-to-be-warned-as-to-law-relating-to-notice-of-alibi.md) *(repealed)*
 - [Section 168C: Defendant to be advised of his right to apply for trial before a Judge without a jury](sections/0168c-defendant-to-be-advised-of-his-right-to-apply-for-trial-before-a-judge.md) *(repealed)*
 - [Section 169: Standard committal is not hearing and does not involve prosecutor's or defendant's presence](sections/0169-standard-committal-is-not-hearing-and-does-not-involve-prosecutor-s-or.md)
@@ -477,10 +479,10 @@
 *Oral evidence orders*
 
 - [Section 178: Application for oral evidence order](sections/0178-application-for-oral-evidence-order.md)
-- [Section 179: Application for leave to question undercover police officer's identity must be removed into High Court](sections/0179-application-for-leave-to-question-undercover-police-officer-s-identity.md)
+- [Section 179: Application for leave to question undercover Police officer's identity must be removed into High Court](sections/0179-application-for-leave-to-question-undercover-police-officer-s-identity.md)
 - [Section 180: Determination of application for oral evidence order](sections/0180-determination-of-application-for-oral-evidence-order.md)
 - [Section 181: Judge may make oral evidence order of own motion](sections/0181-judge-may-make-oral-evidence-order-of-own-motion.md)
-- [Section 182: Oral evidence of witness who resides at distance, is ill, or is departing New Zealand may be taken at any Court](sections/0182-oral-evidence-of-witness-who-resides-at-distance-is-ill-or-is-departin.md)
+- [Section 182: Oral evidence of witness who resides at distance, is ill, or is departing New Zealand may be taken at any court](sections/0182-oral-evidence-of-witness-who-resides-at-distance-is-ill-or-is-departin.md)
 
 *When committal hearing must be held*
 
@@ -500,9 +502,9 @@
 - [Section 184F: If evidence insufficient, defendant must be discharged](sections/0184f-if-evidence-insufficient-defendant-must-be-discharged.md)
 - [Section 184G: If evidence sufficient, defendant must be committed for trial](sections/0184g-if-evidence-sufficient-defendant-must-be-committed-for-trial.md)
 
-*Powers of Court if defendant seeks to provide undisclosed evidence at committal hearing*
+*Powers of court if defendant seeks to provide undisclosed evidence at committal hearing*
 
-- [Section 184H: Powers of Court if defendant seeks to provide evidence at committal hearing that was not disclosed as required by section 176](sections/0184h-powers-of-court-if-defendant-seeks-to-provide-evidence-at-committal-he.md)
+- [Section 184H: Powers of court if defendant seeks to provide evidence at committal hearing that was not disclosed as required by section 176](sections/0184h-powers-of-court-if-defendant-seeks-to-provide-evidence-at-committal-he.md)
 
 *Committal for trial or sentence*
 
@@ -519,8 +521,8 @@
 - [Section 184M: Procedure if standard committal occurs or defendant does not plead guilty](sections/0184m-procedure-if-standard-committal-occurs-or-defendant-does-not-plead-gui.md)
 - [Section 184N: Court to which defendant must be committed](sections/0184n-court-to-which-defendant-must-be-committed.md)
 - [Section 184O: Court to which defendant must be committed if related charge must be heard in High Court](sections/0184o-court-to-which-defendant-must-be-committed-if-related-charge-must-be-h.md)
-- [Section 184P: Committal to wrong Court](sections/0184p-committal-to-wrong-court.md)
-- [Section 184Q: High Court Judge must determine trial Court in certain cases](sections/0184q-high-court-judge-must-determine-trial-court-in-certain-cases.md)
+- [Section 184P: Committal to wrong court](sections/0184p-committal-to-wrong-court.md)
+- [Section 184Q: High Court Judge must determine trial court in certain cases](sections/0184q-high-court-judge-must-determine-trial-court-in-certain-cases.md)
 - [Section 184R: Notice of transfer of case to District Court](sections/0184r-notice-of-transfer-of-case-to-district-court.md)
 - [Section 184S: Defendant must be advised of right to apply for trial before Judge without jury](sections/0184s-defendant-must-be-advised-of-right-to-apply-for-trial-before-judge-wit.md)
 
@@ -528,8 +530,8 @@
 
 - [Section 184T: Dealing with defendant committed for trial or for sentence](sections/0184t-dealing-with-defendant-committed-for-trial-or-for-sentence.md)
 - [Section 184U: Evidence of witness taken after defendant committed for trial](sections/0184u-evidence-of-witness-taken-after-defendant-committed-for-trial.md)
-- [Section 184V: Notice to witnesses to attend at trial Court](sections/0184v-notice-to-witnesses-to-attend-at-trial-court.md)
-- [Section 184W: On committal, documents, etc, must be sent to trial Court or sentencing Court](sections/0184w-on-committal-documents-etc-must-be-sent-to-trial-court-or-sentencing-c.md)
+- [Section 184V: Notice to witnesses to attend at trial court](sections/0184v-notice-to-witnesses-to-attend-at-trial-court.md)
+- [Section 184W: On committal, documents, etc, must be sent to trial court or sentencing court](sections/0184w-on-committal-documents-etc-must-be-sent-to-trial-court-or-sentencing-c.md)
 - [Section 184X: Every party entitled to records of oral evidence or summary of facts](sections/0184x-every-party-entitled-to-records-of-oral-evidence-or-summary-of-facts.md)
 - [Section 184Y: When formal written statement or record of oral evidence may be read in evidence at trial](sections/0184y-when-formal-written-statement-or-record-of-oral-evidence-may-be-read-i.md)
 - [Section 185: Witness about to leave New Zealand may be arrested](sections/0185-witness-about-to-leave-new-zealand-may-be-arrested.md)
@@ -543,10 +545,12 @@
 - [Section 185C: Evidence of complainant](sections/0185c-evidence-of-complainant.md)
 - [Section 185CA: Child complainant's evidence may be given by videotape](sections/0185ca-child-complainant-s-evidence-may-be-given-by-videotape.md) *(repealed)*
 - [Section 185D: Child complainant's evidence may be given by video record](sections/0185d-child-complainant-s-evidence-may-be-given-by-video-record.md)
-- [Section 185E: Power of Court to prohibit publication of certain details](sections/0185e-power-of-court-to-prohibit-publication-of-certain-details.md) *(repealed)*
-- [Section 185F: Other powers of Court preserved](sections/0185f-other-powers-of-court-preserved.md)
+- [Section 185E: Power of court to prohibit publication of certain details](sections/0185e-power-of-court-to-prohibit-publication-of-certain-details.md) *(repealed)*
+- [Section 185F: Other powers of court preserved](sections/0185f-other-powers-of-court-preserved.md)
 
 ### Part 6: Conservation of the peace
+
+> Heading: repealed, on 1 October 2008, pursuant to section 130(1) of the Policing Act 2008 (2008 No 72).
 
 
 *Sureties of the peace*
@@ -566,8 +570,8 @@
 
 > Part 7 heading: replaced, on 20 May 2004, by section 3 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 
-- [Section 193: No action against Justice unless act in excess of jurisdiction or without jurisdiction](sections/0193-no-action-against-justice-unless-act-in-excess-of-jurisdiction-or-with.md)
-- [Section 194: No action against Justice or Community Magistrate to be brought in District Court](sections/0194-no-action-against-justice-or-community-magistrate-to-be-brought-in-dis.md)
+- [Section 193: No action against Justice, or Community Magistrate unless act in excess of jurisdiction or without jurisdiction](sections/0193-no-action-against-justice-or-community-magistrate-unless-act-in-excess.md)
+- [Section 194: No action against Justice, or Community Magistrate to be brought in District Court](sections/0194-no-action-against-justice-or-community-magistrate-to-be-brought-in-dis.md)
 - [Section 195: Onus of proof](sections/0195-onus-of-proof.md)
 - [Section 196: Plaintiff may be ordered to give security for costs](sections/0196-plaintiff-may-be-ordered-to-give-security-for-costs.md)
 - [Section 196A: Indemnity to District Court Judge](sections/0196a-indemnity-to-district-court-judge.md) *(repealed)*
@@ -575,16 +579,18 @@
 
 ### Part 8: General provisions
 
+> Heading: repealed, on 1 October 2012, by section 337(3) of the Search and Surveillance Act 2012 (2012 No 24).
+
 > Heading: repealed, on 18 April 2012, by section 337(4) of the Search and Surveillance Act 2012 (2012 No 24).
 
 
 *Search*
 
-- [Section 198: Search warrants](sections/0198-search-warrants.md)
-- [Section 198A: Procedure where certain documents seized from solicitors' offices](sections/0198a-procedure-where-certain-documents-seized-from-solicitors-offices.md)
-- [Section 198B: Person with knowledge of computer or computer network to assist access](sections/0198b-person-with-knowledge-of-computer-or-computer-network-to-assist-access.md)
-- [Section 199: Disposal of things seized](sections/0199-disposal-of-things-seized.md)
-- [Section 200: Other enactments as to search warrants not affected](sections/0200-other-enactments-as-to-search-warrants-not-affected.md)
+- [Section 198: Search warrants](sections/0198-search-warrants.md) *(repealed)*
+- [Section 198A: Procedure where certain documents seized from solicitors' offices](sections/0198a-procedure-where-certain-documents-seized-from-solicitors-offices.md) *(repealed)*
+- [Section 198B: Person with knowledge of computer or computer network to assist access](sections/0198b-person-with-knowledge-of-computer-or-computer-network-to-assist-access.md) *(repealed)*
+- [Section 199: Disposal of things seized](sections/0199-disposal-of-things-seized.md) *(repealed)*
+- [Section 200: Other enactments as to search warrants not affected](sections/0200-other-enactments-as-to-search-warrants-not-affected.md) *(repealed)*
 
 *Tracking devices*
 
@@ -612,7 +618,7 @@
 - [Section 203: Acts not generally to be done on Sunday](sections/0203-acts-not-generally-to-be-done-on-sunday.md)
 - [Section 204: Proceedings not to be questioned for want of form](sections/0204-proceedings-not-to-be-questioned-for-want-of-form.md)
 - [Section 205: Proceedings not invalid because defendant should have been dealt with in Youth Court](sections/0205-proceedings-not-invalid-because-defendant-should-have-been-dealt-with.md)
-- [Section 206: Contempt of Court](sections/0206-contempt-of-court.md)
+- [Section 206: Contempt of court](sections/0206-contempt-of-court.md)
 - [Section 207: Payment and recovery of fees](sections/0207-payment-and-recovery-of-fees.md)
 - [Section 208: Payment of money to department](sections/0208-payment-of-money-to-department.md)
 - [Section 209: Act not to apply to Youth Court unless provided](sections/0209-act-not-to-apply-to-youth-court-unless-provided.md)

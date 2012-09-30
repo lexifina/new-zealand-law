@@ -1,4 +1,4 @@
-# Section 122: Power to clear Court and forbid report of proceedings
+# Section 122: Power to clear court and forbid report of proceedings
 
 *[repealed]*
 

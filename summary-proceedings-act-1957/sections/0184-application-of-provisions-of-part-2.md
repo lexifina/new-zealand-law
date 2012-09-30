@@ -14,7 +14,7 @@
 
   - **(c)** section 39 (which relates to the imprisonment of a witness refusing to give evidence):
 
-  - **(d)** section 40(1) (which relates to the power to order witnesses to remain outside the Court):
+  - **(d)** section 40(1) (which relates to the power to order witnesses to remain outside the court).
 
   - **(e)**
 

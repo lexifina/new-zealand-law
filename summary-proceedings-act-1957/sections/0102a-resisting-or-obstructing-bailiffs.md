@@ -1,4 +1,4 @@
-# Section 102A: Resisting or obstructing Bailiffs
+# Section 102A: Resisting or obstructing bailiffs
 
 - **(1)** If any person, without reasonable excuse, resists or obstructs a bailiff while the bailiff is executing a warrant for arrest issued under section 88(4) or a computer printout that, under section 88AA, constitutes a warrant for arrest, the bailiff or any constable may take that person into custody, with or without a warrant, and bring that person before a Judge.
 

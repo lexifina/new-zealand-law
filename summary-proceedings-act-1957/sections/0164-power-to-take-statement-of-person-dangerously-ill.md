@@ -20,13 +20,13 @@
 
 - **(4)** A District Court Judge, Registrar, Justice, or Community Magistrate who takes a statement under this section must,—
 
-  - **(a)** if it relates to an indictable offence for which an accused person is already committed for trial, send it and the attached certificate to the Registrar of the Court in the place to which the accused person has been committed for trial; or
+  - **(a)** if it relates to an indictable offence for which an accused person is already committed for trial, send it and the attached certificate to the Registrar of the court in the place to which the accused person has been committed for trial; or
 
   - **(b)** if it does not relate to an indictable offence for which an accused person is already committed for trial, send it and the attached certificate to the Registrar of the District Court nearest to the place where the trial would be held if the defendant were committed for trial.
 
 - **(5)** A Registrar of a District Court to whom a statement under subsection (4)(b) is sent must—
 
-  - **(a)** file a copy of it as part of the Court records; and
+  - **(a)** file a copy of it as part of the court records; and
 
   - **(b)** forward it to a District Court in which—
 

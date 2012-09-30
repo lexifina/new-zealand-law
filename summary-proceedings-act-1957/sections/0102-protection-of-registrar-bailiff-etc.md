@@ -1,4 +1,4 @@
-# Section 102: Protection of Registrar, Bailiff, etc
+# Section 102: Protection of Registrar, bailiff, etc
 
 No Registrar and no bailiff, constable or other officer shall be personally liable for any act done or omitted in good faith in the performance or purported performance of any power or function under this Act relating to the immobilisation of any vehicle or to the seizure of property or its subsequent sale, assignment, application, or disposal.
 

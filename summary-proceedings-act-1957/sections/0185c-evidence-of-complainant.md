@@ -2,9 +2,9 @@
 
 - **(1)** Despite anything in Part 5, at any committal hearing to which this Part applies, the complainant's evidence must be given in the form of a written statement, and the complainant must not be examined or cross-examined on that statement unless—
 
-  - **(a)** the Court is satisfied that the complainant has been advised of the right to give evidence in the form of a written statement but nevertheless wishes to give evidence orally; or
+  - **(a)** the court is satisfied that the complainant has been advised of the right to give evidence in the form of a written statement but nevertheless wishes to give evidence orally; or
 
-  - **(b)** the Court orders, either of its own motion or on the application of the defendant, that the complainant's evidence be given orally on the ground that it is necessary to hear the witness in order to determine whether there is sufficient evidence to commit the defendant for trial.
+  - **(b)** the court orders, either of its own motion or on the application of the defendant, that the complainant's evidence be given orally on the ground that it is necessary to hear the witness in order to determine whether there is sufficient evidence to commit the defendant for trial.
 
 - **(2)** At any committal hearing, no person may be present in the courtroom except the following:
 
@@ -16,11 +16,11 @@
 
   - **(d)** any barrister or solicitor engaged in the proceedings:
 
-  - **(e)** any officer of the Court:
+  - **(e)** any officer of the court:
 
   - **(f)** any person who is for the time being responsible for recording the proceedings:
 
-  - **(g)** the member of the police in charge of the case:
+  - **(g)** the constable in charge of the case:
 
   - **(h)** any accredited news media reporter:
 

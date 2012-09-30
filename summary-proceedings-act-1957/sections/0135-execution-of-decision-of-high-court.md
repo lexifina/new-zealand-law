@@ -23,13 +23,25 @@
   - **(c)** the sentence is varied by a reduction in the amount of the fine imposed,—
 
   that party shall be entitled, subject to the order of the High Court, to a return of the sum paid or part thereof, as the case may be.
-  For the purposes of this subsection the term **fine** includes any costs or other money ordered by the Court to be paid on the conviction of that party.
+  For the purposes of this subsection the term **fine** includes any costs or other money ordered by the court to be paid on the conviction of that party.
 
 ## History
 
+- Section 135 heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 135(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 135(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 135(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 135(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 135(2): amended, on 17 December 1976, pursuant to section 71(5).
+- Section 135(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 135(3): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 135(3) first proviso: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 135(3) first proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 135(3) second proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 135(3) second proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 135(3) third proviso: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
 - Section 135(3A): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
 - Section 135(3B): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Section 135(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 135(4): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 135(4): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 135(4): amended, on 1 January 1970, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

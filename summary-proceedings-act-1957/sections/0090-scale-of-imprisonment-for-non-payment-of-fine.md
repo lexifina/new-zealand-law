@@ -1,6 +1,6 @@
 # Section 90: Scale of imprisonment for non-payment of fine
 
-The period of imprisonment imposed under this Act in respect of the non-payment of 1 or more fines or where the sale of any property under any process does not produce sufficient proceeds to pay the fine, shall be such period as in the opinion of the Court or District Court Judge fixing the period will satisfy the justice of the case, not exceeding, for each fine,—
+The period of imprisonment imposed under this Act in respect of the non-payment of 1 or more fines or where the sale of any property under any process does not produce sufficient proceeds to pay the fine, shall be such period as in the opinion of the court or District Court Judge fixing the period will satisfy the justice of the case, not exceeding, for each fine,—
 
 - **(a)** in the case of an offence that was punishable by a period of imprisonment of more than 3 months, the maximum term of imprisonment to which the defendant was liable on the conviction, or a period of 1 year, whichever is the lesser:
 

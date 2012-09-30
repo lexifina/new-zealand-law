@@ -2,7 +2,7 @@
 
 - **(1)** This section applies where—
 
-  - **(a)** the identifying particulars submitted in a fine status query about a query subject diverge in 1 or more respects (the *diverging particulars*) from the identifying particulars by which a particular defendant, with a default balance, is identified in the fines enforcement records; and
+  - **(a)** the identifying particulars submitted in a fine status query about a query subject diverge in 1 or more respects (the **diverging particulars**) from the identifying particulars by which a particular defendant, with a default balance, is identified in the fines enforcement records; and
 
   - **(b)** the chief executive nevertheless has reason to believe that the identifying particulars are those of that defendant; and
 

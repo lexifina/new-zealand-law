@@ -1,6 +1,6 @@
 # Section 153: Service of summons on defendant
 
-Every summons to a defendant must be served on him or her by a member of the police, by—
+Every summons to a defendant must be served on him or her by a constable, by—
 
 - **(a)** delivering the summons to the defendant personally; or
 

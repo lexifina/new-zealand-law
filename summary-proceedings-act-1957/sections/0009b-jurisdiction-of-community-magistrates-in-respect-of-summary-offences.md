@@ -1,18 +1,18 @@
 # Section 9B: Jurisdiction of Community Magistrates in respect of summary offences
 
-- **(1)** A Court presided over by 1 Community Magistrate has jurisdiction in respect of a summary offence in the following cases, and (except as provided in section 9C) in no other case, namely:
+- **(1)** A court presided over by 1 Community Magistrate has jurisdiction in respect of a summary offence in the following cases, and (except as provided in section 9C) in no other case, namely:
 
-  - **(a)** in any case where, under section 9A(1), a Court presided over by 2 or more Justices has jurisdiction in respect of the summary offence:
+  - **(a)** in any case where, under section 9A(1), a court presided over by 2 or more Justices has jurisdiction in respect of the summary offence:
 
-  - **(b)** in any case where, under section 9A(2), a Court presided over by any 1 Justice has jurisdiction in respect of the summary offence:
+  - **(b)** in any case where, under section 9A(2), a court presided over by any 1 Justice has jurisdiction in respect of the summary offence:
 
-  - **(c)** in any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a Court presided over by 1 Community Magistrate or by 1 or more Community Magistrates:
+  - **(c)** in any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a court presided over by 1 Community Magistrate or by 1 or more Community Magistrates:
 
   - **(d)** in any case where by any enactment jurisdiction is expressly given to 1 Community Magistrate or 1 or more Community Magistrates.
 
-- **(2)** A Court presided over by 2 or more Community Magistrates has the same jurisdiction in respect of a summary offence as a Court presided over by 1 Community Magistrate.
+- **(2)** A court presided over by 2 or more Community Magistrates has the same jurisdiction in respect of a summary offence as a court presided over by 1 Community Magistrate.
 
-- **(3)** Nothing in subsection (1) or subsection (2) confers on a Court presided over by 1 Community Magistrate or by 2 or more Community Magistrates jurisdiction in respect of any summary offence that is a continuing offence.
+- **(3)** Nothing in subsection (1) or subsection (2) confers on a court presided over by 1 Community Magistrate or by 2 or more Community Magistrates jurisdiction in respect of any summary offence that is a continuing offence.
 
 ## History
 

@@ -1,8 +1,8 @@
 # Section 45: Power to adjourn
 
-- **(1)** The hearing of any charge may from time to time be adjourned by the Court to a time and place then appointed.
+- **(1)** The hearing of any charge may from time to time be adjourned by the court to a time and place then appointed.
 
-- **(2)** If at any time and place appointed for the hearing of any charge, or when a defendant is brought before a Court on arrest, the Court by reason of its constitution has no jurisdiction to hear the charge, any Justice or Community Magistrate may adjourn the hearing to a time and place then appointed.
+- **(2)** If at any time and place appointed for the hearing of any charge, or when a defendant is brought before a court on arrest, the court by reason of its constitution has no jurisdiction to hear the charge, any Justice or Community Magistrate may adjourn the hearing to a time and place then appointed.
 
 - **(3)**
 

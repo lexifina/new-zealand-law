@@ -10,11 +10,11 @@
 
 - **(3)** All sums so deducted are hereby deemed to have been paid by the defendant in satisfaction of the defendant's liability to pay the fine.
 
-- **(4)** If the defendant gives notice of resignation, or is given notice of dismissal, from the employment of the employer to whom the attachment order relates, the employer must, within 7 days after receiving or giving the notice, notify the Registrar of the Court in which the attachment order was issued of the date of the last day of the defendant's employment.
+- **(4)** If the defendant gives notice of resignation, or is given notice of dismissal, from the employment of the employer to whom the attachment order relates, the employer must, within 7 days after receiving or giving the notice, notify the Registrar of the court in which the attachment order was issued of the date of the last day of the defendant's employment.
 
-- **(4A)** If the employer to whom the attachment order relates ceases to pay salary or wages to the defendant for a reason other than the defendant's dismissal or resignation from the employment of the employer, the employer must, within 7 days after ceasing to pay the salary or wages, notify the Registrar of the Court in which the attachment order was issued of the day on which the salary or wages ceased to be paid.
+- **(4A)** If the employer to whom the attachment order relates ceases to pay salary or wages to the defendant for a reason other than the defendant's dismissal or resignation from the employment of the employer, the employer must, within 7 days after ceasing to pay the salary or wages, notify the Registrar of the court in which the attachment order was issued of the day on which the salary or wages ceased to be paid.
 
-- **(5)** Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the Crown, and may be recovered by the Crown by action in any Court of competent jurisdiction.
+- **(5)** Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the Crown, and may be recovered by the Crown by action in any court of competent jurisdiction.
 
 - **(6)** Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1).
 

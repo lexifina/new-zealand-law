@@ -1,6 +1,6 @@
 # Section 81: Time to pay or payment by instalments
 
-- **(1)** If a fine is payable, the Court may—
+- **(1)** If a fine is payable, the court may—
 
   - **(a)** make an order doing either or both of the following:
 
@@ -20,9 +20,9 @@
 
   - **(b)** must not result in amounts owed by a defendant being paid in a different order of priority to that set out in section 86E.
 
-- **(3)** The Court may take into account information received from any source about the defendant's financial capacity before making an order under subsection (1)(a).
+- **(3)** The court may take into account information received from any source about the defendant's financial capacity before making an order under subsection (1)(a).
 
-- **(4)** If the Court makes an order under subsection (1)(a) and the Court is subsequently satisfied either that the defendant provided false or misleading information about the defendant's financial capacity before the order was made or that the defendant's financial capacity has changed significantly since the order was made, the Court may, after giving the defendant the opportunity to be heard, vary, suspend, or cancel the order.
+- **(4)** If the court makes an order under subsection (1)(a) and the court is subsequently satisfied either that the defendant provided false or misleading information about the defendant's financial capacity before the order was made or that the defendant's financial capacity has changed significantly since the order was made, the court may, after giving the defendant the opportunity to be heard, vary, suspend, or cancel the order.
 
 ## History
 

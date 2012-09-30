@@ -12,6 +12,7 @@
 
 ## History
 
+- Section 37(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 37(4): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 37(5): inserted, on 1 November 1987, by section 8 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 37(5): amended, on 1 July 1991, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).

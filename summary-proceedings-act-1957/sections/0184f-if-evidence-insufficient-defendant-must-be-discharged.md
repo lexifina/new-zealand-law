@@ -1,6 +1,6 @@
 # Section 184F: If evidence insufficient, defendant must be discharged
 
-When all the evidence has been given at a committal hearing, if the Court is of the opinion that the evidence adduced by the prosecutor is not sufficient to put the defendant on trial for any indictable offence, it must discharge the defendant.
+When all the evidence has been given at a committal hearing, if the court is of the opinion that the evidence adduced by the prosecutor is not sufficient to put the defendant on trial for any indictable offence, it must discharge the defendant.
 
 ## History
 

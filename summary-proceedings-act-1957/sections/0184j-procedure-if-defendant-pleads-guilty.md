@@ -1,10 +1,10 @@
 # Section 184J: Procedure if defendant pleads guilty
 
-- **(1)** If, after receiving the advice in section 184I, the defendant pleads guilty, then the Court must record the plea and,—
+- **(1)** If, after receiving the advice in section 184I, the defendant pleads guilty, then the court must record the plea and,—
 
-  - **(a)** if the Court has jurisdiction to sentence the defendant under section 28A of the District Courts Act 1947, either proceed immediately to sentence the defendant, or adjourn the proceedings for the sentencing of the defendant, in accordance with section 28F of that Act; and
+  - **(a)** if the court has jurisdiction to sentence the defendant under section 28A of the District Courts Act 1947, either proceed immediately to sentence the defendant, or adjourn the proceedings for the sentencing of the defendant, in accordance with section 28F of that Act; and
 
-  - **(b)** if the Court does not have jurisdiction to sentence the defendant, commit the defendant to the High Court for sentence.
+  - **(b)** if the court does not have jurisdiction to sentence the defendant, commit the defendant to the High Court for sentence.
 
 - **(2)** Subsection (1) is subject to section 66(6) and (6A).
 

@@ -22,7 +22,7 @@
 
   - **(b)** the reader must attach to the statement a signed statement by that reader to the effect that the statement was read to the person and that the person to whom it was read appeared to understand its contents.
 
-- **(5)** Any document or object accompanying a formal written statement, and referred to in that statement as an exhibit, must be treated as if it had been identified in Court and produced as an exhibit by the maker of the statement.
+- **(5)** Any document or object accompanying a formal written statement, and referred to in that statement as an exhibit, must be treated as if it had been identified in court and produced as an exhibit by the maker of the statement.
 
 ## History
 

@@ -1,4 +1,4 @@
-# Section 161A: Application for leave to question undercover police officer's identity to be removed into High Court
+# Section 161A: Application for leave to question undercover Police officer's identity to be removed into High Court
 
 *[repealed]*
 

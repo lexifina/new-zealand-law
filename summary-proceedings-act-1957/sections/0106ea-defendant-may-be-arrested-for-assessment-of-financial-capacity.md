@@ -4,7 +4,7 @@
 
 - **(2)** In assessing the defendant's financial capacity to pay the fine or fines, a District Court Judge must take into account—
 
-  - **(a)** the Court's assessment of the defendant's capacity to pay the fine or fines (whether based on the defendant's declaration of financial capacity or otherwise) when the fine or fines were imposed; and
+  - **(a)** the court's assessment of the defendant's capacity to pay the fine or fines (whether based on the defendant's declaration of financial capacity or otherwise) when the fine or fines were imposed; and
 
   - **(b)** any change of circumstances since that original assessment was made; and
 

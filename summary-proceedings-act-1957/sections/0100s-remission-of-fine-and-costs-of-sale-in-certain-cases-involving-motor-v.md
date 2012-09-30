@@ -21,7 +21,7 @@
 
 - **(3)** The reference to **fine** in subsection (2)(b) excludes—
 
-  - **(a)** any reparation that the defendant is liable to pay, other than Court costs and other costs that have been added to that reparation; and
+  - **(a)** any reparation that the defendant is liable to pay, other than court costs and other costs that have been added to that reparation; and
 
   - **(b)** any offender levy.
 

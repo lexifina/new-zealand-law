@@ -1,6 +1,6 @@
 # Section 186: Application for order for bond to keep the peace
 
-Any person may apply, by complaint, to a Court presided over by a District Court Judge for an order requiring any other person to enter into a bond, either with or without sureties, for keeping the peace, on any of the following grounds:
+Any person may apply, by complaint, to a court presided over by a District Court Judge for an order requiring any other person to enter into a bond, either with or without sureties, for keeping the peace, on any of the following grounds:
 
 - **(a)** that the complainant has cause to fear that the defendant—
 
@@ -44,9 +44,10 @@ Any person may apply, by complaint, to a Court presided over by a District Court
 
 ## History
 
+- Section 186: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 186(a)(i): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 186(a)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 186(c): replaced, by section 24(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 186(c): replaced, on 23 November 1973, by section 24(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Section 186(c)(iv): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 186(c)(v): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 186(c)(vi): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).

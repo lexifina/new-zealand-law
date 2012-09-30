@@ -16,7 +16,7 @@
 
 - **(4)** Where, pursuant to section 43, an information for an offence is amended to disclose a previous conviction to which subsection (2) applies, then, unless the defendant has already been given the right, under section 66, to elect to be tried by a jury for that offence, the defendant shall then be given that right, and the provisions of section 66, as far as they are applicable and with the necessary modifications, shall apply.
 
-- **(5)** Nothing in this section shall affect the right of the Court, when sentencing the defendant, to take any previous convictions into account.
+- **(5)** Nothing in this section shall affect the right of the court, when sentencing the defendant, to take any previous convictions into account.
 
 - **(6)** Nothing in this section limits section 341 of the Crimes Act 1961.
 

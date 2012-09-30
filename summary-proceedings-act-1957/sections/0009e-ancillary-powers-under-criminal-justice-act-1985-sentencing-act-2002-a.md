@@ -1,6 +1,6 @@
 # Section 9E: Ancillary powers under Criminal Justice Act 1985, Sentencing Act 2002, and Land Transport Act 1998, and Criminal Procedure Act 2011
 
-A Court presided over by 1 or more Community Magistrates has, in exercising any power conferred on it by section 9C or section 9D,—
+A court presided over by 1 or more Community Magistrates has, in exercising any power conferred on it by section 9C or section 9D,—
 
 - **(a)** power to make orders of any kind provided under section 197 or 205 of the Criminal Procedure Act 2011, subject to section 198 of that Act:
 
@@ -11,8 +11,8 @@ A Court presided over by 1 or more Community Magistrates has, in exercising any 
 ## History
 
 - Section 9E: replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 9E heading: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 9E heading: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9E heading: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 9E(a): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 9E(b): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 9E(a): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 9E(b): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9E(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

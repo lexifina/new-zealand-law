@@ -12,7 +12,7 @@
 
     - **(iii)** an order for the estreat of a bond,—
 
-    the person convicted or against whom the order is made may appeal to the High Court.
+  the person convicted or against whom the order is made may appeal to the High Court.
 
 - **(2)** In the case of a conviction, the appeal may be against the conviction and the sentence passed on the conviction, or against the conviction only, or against the sentence only; and, in the case of an order for the payment of money, the appeal may be against the order and the amount of the sum ordered to be paid, or only against the amount of the sum ordered to be paid.
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section 115 heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 115(1): replaced, on 3 June 1998, by section 2(1) of the Summary Proceedings Amendment Act 1998 (1998 No 61).
 - Section 115(2A): inserted, on 26 June 2008, by section 9 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 115(4): replaced, on 3 June 1998, by section 2(2) of the Summary Proceedings Amendment Act 1998 (1998 No 61).

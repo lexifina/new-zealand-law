@@ -1,8 +1,8 @@
-# Section 102B: Proceedings against Bailiffs acting under warrants
+# Section 102B: Proceedings against bailiffs acting under warrants
 
 - **(1)** No proceeding may be commenced against a bailiff for anything done under a warrant for arrest issued under section 88(4) or a computer printout that, under section 88AA, constitutes a warrant for arrest, unless—
 
-  - **(a)** a demand for inspection of the warrant and for a copy of the warrant is made or left at the office of the Court by the party intending to bring the proceeding, or by his or her solicitor or agent; and
+  - **(a)** a demand for inspection of the warrant and for a copy of the warrant is made or left at the office of the court by the party intending to bring the proceeding, or by his or her solicitor or agent; and
 
   - **(b)** the demand is in writing and is signed by the person making the demand; and
 

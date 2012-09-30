@@ -1,14 +1,14 @@
 # Section 184T: Dealing with defendant committed for trial or for sentence
 
-- **(1)** If a defendant is committed for trial at a standard committal, the Court must remand the defendant to appear in the Court to which the defendant is committed for trial, and—
+- **(1)** If a defendant is committed for trial at a standard committal, the court must remand the defendant to appear in the court to which the defendant is committed for trial, and—
 
   - **(a)** if the defendant is in custody at the time of committal, the defendant must be remanded in custody; and
 
-  - **(b)** if the defendant is on bail at the time of committal, the Court, despite the absence of the defendant, must impose the condition required by section 52(2) of the Bail Act 2000 and that condition and the conditions of bail to which the defendant is subject continue in force until—
+  - **(b)** if the defendant is on bail at the time of committal, the court, despite the absence of the defendant, must impose the condition required by section 52(2) of the Bail Act 2000 and that condition and the conditions of bail to which the defendant is subject continue in force until—
 
-    - **(i)** the date on which the defendant is due to appear in the Court to which the defendant is committed for trial; or
+    - **(i)** the date on which the defendant is due to appear in the court to which the defendant is committed for trial; or
 
-    - **(ii)** any earlier date on which the defendant appears before a Court; and
+    - **(ii)** any earlier date on which the defendant appears before a court; and
 
   - **(c)** the Registrar must ensure that notice of the defendant's committal and the conditions required by section 52(2) of the Bail Act 2000 are given to the defendant, the defendant's counsel (if any), the prosecutor, and also to the sureties under any surety bond.
 

@@ -33,8 +33,8 @@
 - Section 104A(1A): inserted, on 9 October 2006, by section 22(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 104A(1A): amended, on 13 February 2012, by section 35(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 104A(2): amended, on 13 February 2012, by section 35(2)(a) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 104A(2)(b): amended, on 13 February 2012, by section 35(2)(b) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 104A(2): amended, on 9 October 2006, by section 22(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 104A(2)(b): amended, on 13 February 2012, by section 35(2)(b) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 104A(2A): inserted, on 13 February 2012, by section 35(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 104A(3): inserted, on 9 October 2006, by section 22(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 104A(3): amended, on 13 February 2012, by section 35(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

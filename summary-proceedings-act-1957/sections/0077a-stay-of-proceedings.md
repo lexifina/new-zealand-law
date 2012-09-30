@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 77A: inserted, by section 2 of the Summary Proceedings Amendment Act 1967 (1967 No 33).
-- Section 77A(1): amended, on 17 December 1967, pursuant to section 71(5).
+- Section 77A: inserted, on 29 September 1967, by section 2 of the Summary Proceedings Amendment Act 1967 (1967 No 33).
+- Section 77A(1): amended, on 17 December 1976, pursuant to section 71(5).
 - Section 77A(2): inserted, on 18 October 2002, by section 31 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).

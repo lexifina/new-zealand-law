@@ -6,7 +6,7 @@
 
   - **(b)** in the case of a motor vehicle seized in respect of a traffic fine, the person is not a substitute for the defendant or a nominee for the defendant or the substitute.
 
-- **(2)** If a person other than the defendant claims to own the property and the Registrar is not satisfied of the matters specified in subsection (1), the Registrar must issue a summons in a form approved under section 209A calling before the Court the claimant and the defendant or, if applicable in the case of a motor vehicle seized in respect of a traffic fine, the substitute for the defendant.
+- **(2)** If a person other than the defendant claims to own the property and the Registrar is not satisfied of the matters specified in subsection (1), the Registrar must issue a summons in a form approved under section 209A calling before the court the claimant and the defendant or, if applicable in the case of a motor vehicle seized in respect of a traffic fine, the substitute for the defendant.
 
 - **(3)** The issue of a summons under subsection (2) stays any action brought in respect of the claim.
 
@@ -22,7 +22,7 @@
 
     - **(i)** the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
 
-    - **(ii)** any impoundment costs have been paid into Court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
+    - **(ii)** any impoundment costs have been paid into court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
 
   - **(b)** may be sold under section 100P if those costs are not paid in accordance with paragraph (a)(ii).
 

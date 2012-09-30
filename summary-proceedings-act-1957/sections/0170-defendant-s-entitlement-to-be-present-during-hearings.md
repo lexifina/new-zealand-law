@@ -1,12 +1,12 @@
 # Section 170: Defendant's entitlement to be present during hearings
 
-- **(1)** The defendant is entitled to be present in Court during any hearing that is part of the committal proceedings.
+- **(1)** The defendant is entitled to be present in court during any hearing that is part of the committal proceedings.
 
 - **(2)** Subsection (1) does not apply if the defendant interrupts the proceedings to such an extent that it is impracticable to continue in the defendant's presence.
 
-- **(3)** The Court may permit the defendant to be out of Court during the whole or any part of the hearing on whatever terms it thinks fit.
+- **(3)** The court may permit the defendant to be out of court during the whole or any part of the hearing on whatever terms it thinks fit.
 
-- **(4)** Nothing in this section limits any other enactment or rule of law under which a defendant may appear or be represented in Court by counsel, rather than having to appear in person.
+- **(4)** Nothing in this section limits any other enactment or rule of law under which a defendant may appear or be represented in court by counsel, rather than having to appear in person.
 
 ## History
 

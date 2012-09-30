@@ -1,6 +1,6 @@
 # Section 184B: No oral evidence without order
 
-The Court must not hear the oral evidence of the defendant or of any witness at a committal hearing unless an oral evidence order has been made in relation to that person.
+The court must not hear the oral evidence of the defendant or of any witness at a committal hearing unless an oral evidence order has been made in relation to that person.
 
 ## History
 

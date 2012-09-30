@@ -18,7 +18,7 @@
 
     - **(iii)** has had the opportunity to exercise those rights and has refused or failed to exercise those rights, or has engaged a barrister or solicitor to represent him or her and has subsequently terminated the engagement.
 
-- **(3)** If a Registrar receives and records a not guilty plea under subsection (1), the Court has the same power to deal with the defendant as if he or she had appeared before it and pleaded not guilty.
+- **(3)** If a Registrar receives and records a not guilty plea under subsection (1), the court has the same power to deal with the defendant as if he or she had appeared before it and pleaded not guilty.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 184C: Court may direct that formal written statements be read aloud
 
-At a committal hearing, the Court may direct that a formal written statement provided as evidence be read aloud, or that an oral account be given of so much of the statement as is not read aloud.
+At a committal hearing, the court may direct that a formal written statement provided as evidence be read aloud, or that an oral account be given of so much of the statement as is not read aloud.
 
 ## History
 

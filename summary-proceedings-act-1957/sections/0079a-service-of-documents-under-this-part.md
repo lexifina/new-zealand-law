@@ -38,7 +38,7 @@
 
   - **(b)** a Police employee authorised by the Commissioner of Police to serve documents under this Part; or
 
-  - **(c)** an officer of the Court; or
+  - **(c)** an officer of the court; or
 
   - **(d)** a person or a member of a class of persons authorised by a District Court Judge or Registrar to serve documents either generally or in respect of a particular case or class of case; or
 
@@ -52,7 +52,7 @@
 
   - **(a)** includes giving the document to a person; but
 
-  - **(b)** does not include filing the document in a Court under rules of court or otherwise.
+  - **(b)** does not include filing the document in a court under rules of court or otherwise.
 
 ## History
 

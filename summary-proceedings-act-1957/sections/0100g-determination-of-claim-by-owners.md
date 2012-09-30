@@ -26,7 +26,7 @@
 
     - **(i)** the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
 
-    - **(ii)** any impoundment costs have been paid into Court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
+    - **(ii)** any impoundment costs have been paid into court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
 
   - **(b)** may be sold under section 100P if those costs are not paid in accordance with paragraph (a)(ii).
 
@@ -34,7 +34,7 @@
 
   - **(a)** any deposit paid or security provided must be returned to the person who provided it; and
 
-  - **(b)** a District Court Judge may order the defendant to reimburse any person for any costs that have been paid into Court under section 100Q.
+  - **(b)** a District Court Judge may order the defendant to reimburse any person for any costs that have been paid into court under section 100Q.
 
 - **(7)** If the claimant does not succeed in the claim to the property, any deposit paid or security provided may be applied as if it were the proceeds of the sale of the property.
 

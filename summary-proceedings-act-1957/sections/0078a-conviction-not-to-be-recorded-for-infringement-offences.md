@@ -1,6 +1,6 @@
 # Section 78A: Conviction not to be recorded for infringement offences
 
-- **(1)** Notwithstanding any other provision of this or any other Act, where in proceedings for an infringement offence (whether being an offence for which an infringement notice has been issued or not) the defendant is found guilty of, or pleads guilty to, the offence and the Court would, but for this subsection, convict the defendant, the Court shall not convict the defendant but may order the defendant to pay such fine and costs and may make such other orders as the Court would be authorised to order or make on convicting the defendant of the offence.
+- **(1)** Notwithstanding any other provision of this or any other Act, where in proceedings for an infringement offence (whether being an offence for which an infringement notice has been issued or not) the defendant is found guilty of, or pleads guilty to, the offence and the court would, but for this subsection, convict the defendant, the court shall not convict the defendant but may order the defendant to pay such fine and costs and may make such other orders as the court would be authorised to order or make on convicting the defendant of the offence.
 
 - **(2)** Every reference in this or any other Act or in any regulation or bylaw to a conviction for an offence shall, in relation to an infringement offence where—
 

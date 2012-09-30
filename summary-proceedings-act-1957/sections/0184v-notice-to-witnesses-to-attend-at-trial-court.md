@@ -1,4 +1,4 @@
-# Section 184V: Notice to witnesses to attend at trial Court
+# Section 184V: Notice to witnesses to attend at trial court
 
 - **(1)** The presiding District Court Judge, Justices, Community Magistrate, Community Magistrates, or Registrar may issue to any person specified in subsection (2) a notice requiring that person, if the defendant is committed for trial, to attend at the High Court or the District Court, as the case may be, in accordance with the terms of the notice, to give evidence.
 
@@ -16,7 +16,7 @@
 
   - **(b)** has effect as if it were a summons to a witness issued out of the High Court or District Court, as the case may be; and
 
-  - **(c)** must be served personally, by an officer of the District Court or by any member of the police, on the person to whom it is addressed.
+  - **(c)** must be served personally, by an officer of the District Court or by any constable, on the person to whom it is addressed.
 
 - **(4)** The service of a notice under subsection (1) may be proved in the High Court or District Court, as the case may be,—
 

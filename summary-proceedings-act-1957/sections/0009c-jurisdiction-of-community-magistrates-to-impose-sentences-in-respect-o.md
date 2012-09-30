@@ -38,7 +38,7 @@
 
   - **(m)** make, under section 131(3)(a) of that Act, an order that sets aside the disposition by the offender of a motor vehicle or of an interest in a motor vehicle.
 
-- **(3)** No Court presided over by 1 or more Community Magistrates may impose on any person for any offence a sentence of imprisonment (within the meaning of section 4(1) of the Sentencing Act 2002).
+- **(3)** No court presided over by 1 or more Community Magistrates may impose on any person for any offence a sentence of imprisonment (within the meaning of section 4(1) of the Sentencing Act 2002).
 
 ## History
 

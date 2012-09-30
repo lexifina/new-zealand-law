@@ -4,7 +4,7 @@
 
   - **(a)** Part 1 (which relates to jurisdiction), except section 8:
 
-  - **(b)** section 13 (which preserves the powers of Courts under other Acts):
+  - **(b)** section 13 (which preserves the powers of courts under other Acts):
 
   - **(c)** section 17 (which prohibits a sentence of solitary confinement):
 
@@ -16,7 +16,7 @@
 
   - **(g)** sections 315 and 316 (which relate to arrests):
 
-  - **(h)** section 317 (which relates to entry on premises):
+  - **(h)**
 
   - **(i)**
 
@@ -30,7 +30,7 @@
 
   - **(m)** section 400 (which relates to the consent of the Attorney-General in certain proceedings):
 
-  - **(n)** section 403 (which relates to the power of the Court to order payment of compensation):
+  - **(n)** section 403 (which relates to the power of the court to order payment of compensation):
 
   - **(o)** section 404 (which relates to restitution of property):
 
@@ -56,7 +56,9 @@
 
 ## History
 
-- Section 3: replaced, by section 2 of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 3: replaced, on 1 January 1962, by section 2 of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 3(1)(h): repealed, on 1 October 2012, by section 337(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1)(i): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Section 3(1)(jj): inserted, by section 3(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 3(1)(jj): inserted, on 23 November 1973, by section 3(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Section 3(1)(k): repealed, on 1 August 2007, by section 215 of the Evidence Act 2006 (2006 No 69).
+- Section 3(2)(d): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

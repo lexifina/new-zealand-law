@@ -4,7 +4,7 @@
 
   - **(a)** with the leave of a District Court Judge or a Registrar, by laying an information under this Act, or by filing a notice of prosecution under section 20A; or
 
-  - **(b)** where an infringement notice has been issued in respect of the offence, by providing particulars of a reminder notice in accordance with subsections (4) and (4A), or by filing a notice of hearing in a Court, under this section.
+  - **(b)** where an infringement notice has been issued in respect of the offence, by providing particulars of a reminder notice in accordance with subsections (4) and (4A), or by filing a notice of hearing in a court, under this section.
 
 - **(2)** Where—
 
@@ -16,7 +16,7 @@
 
     - **(ii)** the informant has not received at that address a notice requesting a hearing in respect of the offence,—
 
-  the informant may serve on the person or 1 of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
+  the informant may serve on the person or one of the persons served with the infringement notice, or a copy of the infringement notice, a reminder notice that contains the same or substantially the same particulars as the infringement notice.
 
 - **(2AA)** The reminder notice referred to in subsection (2) and subsection (3C) must,—
 
@@ -40,7 +40,7 @@
 
   - **(a)** the informant has not provided particulars of a reminder notice under subsection (3), in accordance with subsections (4) and (4A); and
 
-  - **(b)** the informant has instituted the necessary management and accounting systems to allow the infringement fee to be paid to the informant by instalments—
+  - **(b)** the informant has instituted the necessary management and accounting systems to allow the infringement fee to be paid to the informant by instalments,—
 
   the informant may, but is not required to, enter into an arrangement allowing the infringement fee to be paid to the informant by instalments.
 
@@ -74,11 +74,11 @@
 
   - **(a)** must be provided by the informant in electronic form in a manner and by means of an electronic system approved by the chief executive of the Ministry of Justice; and
 
-  - **(b)** once provided, must, for the purposes of any enactment or rule of law, be treated as information held in a Court in relation to its judicial functions.
+  - **(b)** once provided, must, for the purposes of any enactment or rule of law, be treated as information held in a court in relation to its judicial functions.
 
 - **(4B)** Particulars of a reminder notice provided under subsection (3) or subsection (3D), and in accordance with subsection (4A), must be verified by the Ministry of Justice to ensure they contain the particulars described in subsection (4)(a) and (b), in accordance with a procedure approved by the chief executive of the Ministry of Justice.
 
-- **(4C)** When particulars of a reminder notice provided under subsection (3) or subsection (3D) are verified under subsection (4B) as containing the particulars described in subsection (4)(a) and (b), the reminder notice is deemed to have been filed in the Court appointed for the exercise of the criminal jurisdiction which is the nearest by the most practicable route to the place where the offence was alleged to have been committed.
+- **(4C)** When particulars of a reminder notice provided under subsection (3) or subsection (3D) are verified under subsection (4B) as containing the particulars described in subsection (4)(a) and (b), the reminder notice is deemed to have been filed in the court appointed for the exercise of the criminal jurisdiction which is the nearest by the most practicable route to the place where the offence was alleged to have been committed.
 
 - **(5)** If,—
 
@@ -102,7 +102,7 @@
 
 - **(6)** A notice requesting a hearing in respect of an infringement offence must—
 
-  - **(a)** be in writing signed by the person or 1 of the persons served with the infringement notice in respect of the offence, or a copy of the infringement notice; and
+  - **(a)** be in writing signed by the person or one of the persons served with the infringement notice in respect of the offence, or a copy of the infringement notice; and
 
   - **(b)** be delivered to the informant at the address specified in the infringement notice before or within 28 days after service of a reminder notice in respect of the offence, or within such further time as the informant may allow.
 
@@ -110,25 +110,25 @@
 
   - **(a)** admit liability in respect of the offence; and
 
-  - **(b)** make any submissions as to penalty or otherwise that the defendant would wish to be considered by a Court hearing proceedings in respect of the offence.
+  - **(b)** make any submissions as to penalty or otherwise that the defendant would wish to be considered by a court hearing proceedings in respect of the offence.
 
 - **(8)** Where a notice requesting a hearing in respect of an infringement offence is given in accordance with this section, the following provisions shall apply:
 
-  - **(a)** the informant shall, if it is proposed that proceedings be commenced in respect of the offence, file in a Court a notice of hearing in the prescribed form:
+  - **(a)** the informant shall, if it is proposed that proceedings be commenced in respect of the offence, file in a court a notice of hearing in the prescribed form:
 
   - **(b)** where the defendant does not, in the notice requesting a hearing, admit liability in respect of the offence, the informant shall serve on the defendant a copy of the notice of hearing filed pursuant to paragraph (a):
 
-  - **(c)** where the defendant does, in the notice requesting a hearing, admit liability in respect of the offence, the informant shall file that notice in the Court in which the notice of hearing is filed:
+  - **(c)** where the defendant does, in the notice requesting a hearing, admit liability in respect of the offence, the informant shall file that notice in the court in which the notice of hearing is filed:
 
-  - **(d)** where a notice of hearing is filed in a Court within 6 months from the time when the offence is alleged to have been committed, the provisions of this Act and the Costs in Criminal Cases Act 1967 shall apply, with such modifications as are necessary,—
+  - **(d)** where a notice of hearing is filed in a court within 6 months from the time when the offence is alleged to have been committed, the provisions of this Act and the Costs in Criminal Cases Act 1967 shall apply, with such modifications as are necessary,—
 
     - **(i)** in relation to the notice of hearing, as if it were an information:
 
     - **(ii)** in relation to a copy of the notice served on the defendant pursuant to paragraph (b), as if it were a summons to the defendant:
 
-    - **(iii)** in relation to a notice of the defendant filed in the Court pursuant to paragraph (c), as if it were a notice of the defendant pleading guilty to the offence pursuant to section 41.
+    - **(iii)** in relation to a notice of the defendant filed in the court pursuant to paragraph (c), as if it were a notice of the defendant pleading guilty to the offence pursuant to section 41.
 
-- **(9)** Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the Court shall order the defendant to pay costs of the prescribed amount in addition to the fine (if any) and other costs (if any) ordered by the Court.
+- **(9)** Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the court shall order the defendant to pay costs of the prescribed amount in addition to the fine (if any) and other costs (if any) ordered by the court.
 
 - **(10)** In any proceedings for an infringement offence for which an infringement notice has been issued—
 
@@ -152,7 +152,6 @@
 
 - Section 21: replaced, on 1 November 1987, by section 5 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 21(1)(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 21(2): replaced, on 1 April 1985, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 21(2): amended, on 9 October 2006, by section 5(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2AA): inserted, on 9 October 2006, by section 5(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2A): inserted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
@@ -170,7 +169,6 @@
 - Section 21(4A): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4B): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4C): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 21(4D): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5): replaced, on 1 August 2012, by section 5(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(5A): replaced, on 1 August 2012, by section 5(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(5AB): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

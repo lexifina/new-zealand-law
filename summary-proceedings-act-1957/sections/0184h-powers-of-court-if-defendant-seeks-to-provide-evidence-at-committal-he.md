@@ -1,8 +1,8 @@
-# Section 184H: Powers of Court if defendant seeks to provide evidence at committal hearing that was not disclosed as required by section 176
+# Section 184H: Powers of court if defendant seeks to provide evidence at committal hearing that was not disclosed as required by section 176
 
-- **(1)** This section applies if, at a committal hearing, the Court is satisfied that evidence sought to be provided by the defendant should have been disclosed to the prosecutor under section 176.
+- **(1)** This section applies if, at a committal hearing, the court is satisfied that evidence sought to be provided by the defendant should have been disclosed to the prosecutor under section 176.
 
-- **(2)** The Court may—
+- **(2)** the court may—
 
   - **(a)** exclude the evidence; or
 
@@ -10,7 +10,7 @@
 
   - **(c)** admit the evidence if it would not be contrary to the interests of justice to do so.
 
-- **(3)** The Court—
+- **(3)** The court—
 
   - **(a)** must not order the exclusion of evidence under this section if it is satisfied that the defendant was not given notice in accordance with section 21 of the Criminal Disclosure Act 2008 of the requirements of section 176; but
 

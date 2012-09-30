@@ -10,7 +10,7 @@
 
 - **(2)** As soon as practicable after the property is delivered into a Registrar’s custody under subsection (1), the Registrar must arrange for the sale of the property as if it were a sale under section 100P and apply the proceeds of sale in accordance with section 100R(1) or, as the case requires, in accordance with a direction under section 100R(5).
 
-- **(3)** A secured party who fails, in whole or in part, to pay into Court the money required under section 100N(1)(b) is liable to the Crown for any amount not paid, and that amount may be recovered from the secured party as a debt due to the Crown.
+- **(3)** A secured party who fails, in whole or in part, to pay into court the money required under section 100N(1)(b) is liable to the Crown for any amount not paid, and that amount may be recovered from the secured party as a debt due to the Crown.
 
 ## History
 

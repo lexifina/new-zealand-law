@@ -1,6 +1,6 @@
 # Section 106D: Transfer of enforcement to another District Court
 
-If a fine has been ordered to be paid or an order has been made by a Court or the Registrar of that Court under this Part, that fine or order (as the case may be) is enforceable in another District Court.
+If a fine has been ordered to be paid or an order has been made by a court or the Registrar of that court under this Part, that fine or order (as the case may be) is enforceable in another District Court.
 
 ## History
 

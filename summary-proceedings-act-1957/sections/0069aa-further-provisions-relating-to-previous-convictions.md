@@ -10,7 +10,7 @@
 
 - **(2)** Nothing in subsection (1) limits or affects any other enactment or rule of law that prohibits or regulates the admission of evidence relating to the previous convictions of the defendant.
 
-- **(3)** For the purpose of proving any previous conviction to which section 69(2)(a) applies in any proceedings in which the defendant is dealt with summarily, the production of a certificate containing the substance of the conviction for the offence, purporting to be signed by the Registrar or other officer having the custody of the records of the Court by or before which the offender was convicted, shall—
+- **(3)** For the purpose of proving any previous conviction to which section 69(2)(a) applies in any proceedings in which the defendant is dealt with summarily, the production of a certificate containing the substance of the conviction for the offence, purporting to be signed by the Registrar or other officer having the custody of the records of the court by or before which the offender was convicted, shall—
 
   - **(a)** be sufficient evidence of the conviction without proof of the signature or official character of the person appearing to have signed the certificate; and
 

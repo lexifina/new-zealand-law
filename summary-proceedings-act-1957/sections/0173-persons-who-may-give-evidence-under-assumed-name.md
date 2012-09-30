@@ -1,6 +1,6 @@
 # Section 173: Persons who may give evidence under assumed name
 
-- **(1)** An undercover police officer (within the meaning of section 108 of the Evidence Act 2006)—
+- **(1)** An undercover Police officer (within the meaning of section 108 of the Evidence Act 2006)—
 
   - **(a)** may make a written statement, or give oral evidence, in the name by which the officer was known during the relevant investigation; and
 

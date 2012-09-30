@@ -18,7 +18,7 @@
 
   - **(h)** in payment of any fees and accident insurance levies prescribed under section 242(2)(b) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
 
-  - **(i)** in payment of any road user charges under section 9 of the Road User Charges Act 1977 that are outstanding in respect of the vehicle:
+  - **(i)** in payment of any road user charges under Road User Charges Act 2012 that are outstanding in respect of the vehicle:
 
   - **(j)** to the defendant or, as the case requires, to the substitute for the defendant.
 

@@ -2,11 +2,11 @@
 
 If section 184G applies,—
 
-- **(a)** the defendant must be addressed by, or on behalf of, the Court as follows:
+- **(a)** the defendant must be addressed by, or on behalf of, the court as follows:
 
-  This Court proposes to commit you for trial, but you may, if you wish, plead guilty to the offence charged; and
+  This court proposes to commit you for trial, but you may, if you wish, plead guilty to the offence charged; and
 
-- **(b)** unless the Court is presided over by a trial Judge who would himself or herself impose sentence, the Court must also tell the defendant which Court he or she will be committed to for sentence if he or she pleads guilty.
+- **(b)** unless the court is presided over by a trial Judge who would himself or herself impose sentence, the court must also tell the defendant which court he or she will be committed to for sentence if he or she pleads guilty.
 
 ## History
 

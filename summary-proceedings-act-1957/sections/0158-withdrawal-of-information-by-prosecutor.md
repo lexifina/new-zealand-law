@@ -1,8 +1,8 @@
 # Section 158: Withdrawal of information by prosecutor
 
-- **(1)** Any information may, by leave of the Court, be withdrawn by the prosecutor at any time before the defendant is discharged or is committed for trial or for sentence.
+- **(1)** Any information may, by leave of the court, be withdrawn by the prosecutor at any time before the defendant is discharged or is committed for trial or for sentence.
 
-- **(2)** Despite subsection (1), the prosecutor may withdraw an information without the leave of the Court if—
+- **(2)** Despite subsection (1), the prosecutor may withdraw an information without the leave of the court if—
 
   - **(a)** an oral evidence order is made under section 178 allowing the oral examination of a prosecution witness; and
 

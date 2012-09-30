@@ -30,7 +30,7 @@
 
 - **(3)** Failure to comply with this section does not of itself invalidate any subsequent proceeding.
 
-- **(4)** Despite the requirements of this section, it is the responsibility of the defendant to take all necessary steps to find out the decision of the Court, the defendant's obligations under that decision, and the defendant's rights in relation to that decision.
+- **(4)** Despite the requirements of this section, it is the responsibility of the defendant to take all necessary steps to find out the decision of the court, the defendant's obligations under that decision, and the defendant's rights in relation to that decision.
 
 - **(5)** It is not necessary to comply with the requirements of this section in any case where, before the notice is given,—
 

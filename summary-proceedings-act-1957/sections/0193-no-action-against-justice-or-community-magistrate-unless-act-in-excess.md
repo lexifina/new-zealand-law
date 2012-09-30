@@ -1,4 +1,4 @@
-# Section 193: No action against Justice unless act in excess of jurisdiction or without jurisdiction
+# Section 193: No action against Justice, or Community Magistrate unless act in excess of jurisdiction or without jurisdiction
 
 - **(1)** No action shall be brought against any Justice or Community Magistrate for any act done by him, unless he has exceeded his jurisdiction or has acted without jurisdiction.
 
@@ -6,6 +6,7 @@
 
 ## History
 
+- Section 193 heading: replaced, on 30 June 1998, by section 45 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 193 heading: amended, on 20 May 2004, by section 4(1) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 - Section 193(1): amended, on 20 May 2004, by section 4(2) of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 - Section 193(1): amended, on 30 June 1998, by section 45(a) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

@@ -6,15 +6,15 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Child Welfare Act 1925 (1925 No 22) (Reprinted 1931, Vol 3, p 1107)
+### Child Welfare Act 1925 (1925 No 22) (1931 Reprint, Vol III, p 1107)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Act 1908 (1908 No 32) (Reprinted 1931 Vol 2, p 81)
+### Crimes Act 1908 (1908 No 32) (1931 Reprint, Vol II, p 182)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Crimes Amendment Act 1922 (1922 No 35) (Reprinted 1931, Vol 2, p 345)
+### Crimes Amendment Act 1922 (1922 No 35) (1931 Reprint, Vol II, p 345)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -32,15 +32,15 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Inferior Courts Procedure Act 1909 (1909 No 13) (Reprinted 1931, Vol 2, p 59)
+### Inferior Courts Procedure Act 1909 (1909 No 13) (1931 Reprint, Vol II, p 59)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Judicature Act 1908 (1908 No 89)
+### Judicature Act 1908 (1908 No 89) (1931 Reprint, Vol II, p 81)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Justices of the Peace Act 1927 (1927 No 37) (Reprinted 1931, Vol 2, p 351)
+### Justices of the Peace Act 1927 (1927 No 37) (1931 Reprint, Vol II, p 351)
 
 ### Justices of the Peace Amendment Act 1946 (1946 No 13)
 
@@ -84,7 +84,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Police Offences Act 1927 (1927 No 35) (Reprinted 1955, Vol 2, p 1744)
+### Police Offences Act 1927 (1927 No 35) (Reprinted 1955, Vol II, p 1744)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -118,7 +118,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transport Act 1949 (1949 No 7) (Reprinted 1955, Vol 2, p 1841)
+### Transport Act 1949 (1949 No 7) (Reprinted 1955, Vol II, p 1841)
 
 *Amendment(s) incorporated in the Act(s).*
 

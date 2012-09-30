@@ -14,7 +14,7 @@
 
   - **(b)** the defendant is the debtor under the security agreement; and
 
-  - **(c)** the defendant has not become bankrupt or been put into liquidation since the date on which the defendant signed or assented to the security agreement (in this section and in section 100K referred to as the *agreement date*).
+  - **(c)** the defendant has not become bankrupt or been put into liquidation since the date on which the defendant signed or assented to the security agreement (in this section and in section 100K referred to as the **agreement date**).
 
 - **(4)** The Registrar must—
 

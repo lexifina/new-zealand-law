@@ -1,6 +1,6 @@
 # Section 67A: Identification evidence
 
-Where any evidence of identity is given against the defendant and the defendant disputes that evidence, the Court shall bear in mind the need for caution before convicting the defendant in reliance on the correctness of any such identification and, in particular, the possibility that the witness may be mistaken.
+Where any evidence of identity is given against the defendant and the defendant disputes that evidence, the court shall bear in mind the need for caution before convicting the defendant in reliance on the correctness of any such identification and, in particular, the possibility that the witness may be mistaken.
 
 ## History
 

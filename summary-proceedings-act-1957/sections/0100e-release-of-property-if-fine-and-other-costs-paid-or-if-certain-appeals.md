@@ -26,7 +26,7 @@
 
   - **(a)** applies despite subsection (1) and sections 100F to 100J, 100L, and 100P; but
 
-  - **(b)** does not apply if the motor vehicle has already been released to a lessor or secured party under section 100H or 100L(1)(a) or been sold by the Court under section 100P.
+  - **(b)** does not apply if the motor vehicle has already been released to a lessor or secured party under section 100H or 100L(1)(a) or been sold by the court under section 100P.
 
 ## History
 

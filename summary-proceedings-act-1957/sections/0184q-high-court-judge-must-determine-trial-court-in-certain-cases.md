@@ -1,12 +1,12 @@
-# Section 184Q: High Court Judge must determine trial Court in certain cases
+# Section 184Q: High Court Judge must determine trial court in certain cases
 
 - **(1)** This section applies if a defendant is committed to the High Court for trial for any offence referred to in Part 1 of Schedule 1A of the District Courts Act 1947.
 
-- **(2)** If this section applies, a Judge of the High Court must determine on the papers whether it is more appropriate for the trial to be held in a District Court, and, if the Judge so determines, the Judge may transfer the case to the District Court exercising jurisdiction under Part 2A of the District Courts Act 1947 that is nearest to the committing Court.
+- **(2)** If this section applies, a Judge of the High Court must determine on the papers whether it is more appropriate for the trial to be held in a District Court, and, if the Judge so determines, the Judge may transfer the case to the District Court exercising jurisdiction under Part 2A of the District Courts Act 1947 that is nearest to the committing court.
 
 - **(3)** No party is entitled to be heard by, or to make submissions to, the Judge under subsection (2).
 
-- **(4)** In determining the appropriate Court under subsection (2), the Judge must have regard to the following matters:
+- **(4)** In determining the appropriate court under subsection (2), the Judge must have regard to the following matters:
 
   - **(a)** the gravity of the offence charged; and
 

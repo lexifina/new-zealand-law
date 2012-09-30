@@ -14,7 +14,7 @@
 
   - **(c)** the Registrar wishes to verify information supplied by the defendant in respect of that benefit, or obtain information relating to the defendant in respect of that benefit, or obtain and verify that information,—
 
-  the Registrar may require the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 (*the chief executive*) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
+  the Registrar may require the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 (**the chief executive**) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
 
 - **(2)** The information referred to in subsection (1) is—
 

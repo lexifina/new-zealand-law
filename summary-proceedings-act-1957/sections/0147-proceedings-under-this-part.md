@@ -2,7 +2,7 @@
 
 - **(1)** This Part applies if the defendant is to be proceeded against by indictment.
 
-- **(2)** All proceedings to which this Part applies must be commenced by information in form 2 of Schedule 2 and substantiated on oath before a District Court Judge, Justice, Community Magistrate, or any Registrar (not being a member of the police).
+- **(2)** All proceedings to which this Part applies must be commenced by information in form 2 of Schedule 2 and substantiated on oath before a District Court Judge, Justice, Community Magistrate, or any Registrar (not being a constable).
 
 - **(3)** Subsection (2) is subject to sections 44 and 66.
 

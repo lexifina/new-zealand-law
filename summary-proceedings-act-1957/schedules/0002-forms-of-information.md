@@ -8,13 +8,13 @@ I, [*full name*], of [*address, occupation*], say on oath that (*I have just cau
 
 Signature:
 
-(Informant or complainant)
+(informant or complainant)
 
-Sworn before me at [*place*] this [*date*]
+Sworn before me at: [*place, date*]
 
 Signature:
 
-District Court Judge, Justice of the Peace, Community Magistrate, Registrar (not being a constable).
+(District Court Judge, Justice of the Peace, Community Magistrate, Registrar (not being a constable))
 
 | *Delete if inapplicable. |
 | --- |
@@ -29,13 +29,13 @@ I, [*full name*], of [*address, occupation*], say on oath that I have just cause
 
 Signature:
 
-(Informant)
+(informant)
 
-Sworn before me at [*place*] this [*date*]
+Sworn before me at: [*place, date*]
 
 Signature:
 
-District Court Judge, Justice of the Peace, Community Magistrate, Registrar (not being a constable).
+(District Court Judge, Justice of the Peace, Community Magistrate, Registrar (not being a constable))
 
 | *Delete if inapplicable. |
 | --- |

@@ -1,6 +1,6 @@
 # Section 161: Procedure if defendant makes request under section 160
 
-- **(1)** When the defendant (or, if the defendant is a corporation, a representative of the defendant) attends before a Court for the purposes of section 160,—
+- **(1)** When the defendant (or, if the defendant is a corporation, a representative of the defendant) attends before a court for the purposes of section 160,—
 
   - **(a)** the charge to which the defendant is required to plead must be read to the defendant; and
 
@@ -14,7 +14,7 @@
 
   - **(c)** the request is not admissible in evidence against the defendant in any proceedings.
 
-- **(3)** If the defendant pleads guilty, then, subject to section 66(6), the Court must record the plea and,—
+- **(3)** If the defendant pleads guilty, then, subject to section 66(6), the court must record the plea and,—
 
   - **(a)** if—
 
@@ -22,9 +22,9 @@
 
     - **(ii)** the offence is an indictable offence under any enactment (other than an offence referred to in Part 2 of Schedule 1A of the District Courts Act 1947); or
 
-    - **(iii)** the offence is an offence to which section 28A(1)(d), (e), or (f)of the District Courts Act 1947 applies—
+    - **(iii)** the offence is an offence to which section 28A(1)(d), (e), or (f) of the District Courts Act 1947 applies—
 
-    the Court must either proceed immediately to sentence the defendant, or adjourn the proceedings for the sentencing of the defendant in accordance with section 28F of the District Courts Act 1947:
+    the court must either proceed immediately to sentence the defendant, or adjourn the proceedings for the sentencing of the defendant in accordance with section 28F of the District Courts Act 1947:
 
   - **(b)** in any other case, commit the defendant to the High Court for sentence.
 

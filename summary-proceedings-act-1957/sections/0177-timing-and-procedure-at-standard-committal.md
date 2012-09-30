@@ -6,11 +6,11 @@
 
     - **(i)** the date on which the prosecutor is required to file written statements under section 168(1); or
 
-    - **(ii)** the date on which the Court receives a notice from the defendant that he or she will not apply for an oral evidence order:
+    - **(ii)** the date on which the court receives a notice from the defendant that he or she will not apply for an oral evidence order:
 
   - **(b)** in a case where an application for an oral evidence order is made within the period specified in section 178(2), before the date on which that application is declined.
 
-- **(2)** At a standard committal, the Court must, without considering any evidence that has been filed by the prosecution, commit the defendant for trial in accordance with sections 184M and 184N.
+- **(2)** At a standard committal, the court must, without considering any evidence that has been filed by the prosecution, commit the defendant for trial in accordance with sections 184M and 184N.
 
 ## History
 

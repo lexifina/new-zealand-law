@@ -4,11 +4,11 @@
 
   - **(a)** section 100H applies; but
 
-  - **(b)** the lessor does not apply to the Court for the release of the property under section 100H(2) before it is sold or disposed of; and
+  - **(b)** the lessor does not apply to the court for the release of the property under section 100H(2) before it is sold or disposed of; and
 
   - **(c)** the proceeds of the sale have not been fully applied.
 
-- **(2)** The lessor may apply to the Court for the release of the proceeds of the sale of the property that have not been applied.
+- **(2)** The lessor may apply to the court for the release of the proceeds of the sale of the property that have not been applied.
 
 - **(3)** On an application under subsection (2), the Registrar or a District Court Judge may release the proceeds of the sale of the property in accordance with subsections (4) and (5).
 

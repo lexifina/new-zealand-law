@@ -1,8 +1,8 @@
 # Section 9: Jurisdiction of District Court Judges in respect of summary offences
 
-- **(1)** A Court presided over by a District Court Judge has jurisdiction in respect of every summary offence.
+- **(1)** A court presided over by a District Court Judge has jurisdiction in respect of every summary offence.
 
-- **(2)** A Court presided over by a District Court Judge has summary jurisdiction in respect of every offence that by any Act is punishable by a fine, penalty, or forfeiture if no other form of procedure is prescribed by that Act for the recovery of the same.
+- **(2)** A court presided over by a District Court Judge has summary jurisdiction in respect of every offence that by any Act is punishable by a fine, penalty, or forfeiture if no other form of procedure is prescribed by that Act for the recovery of the same.
 
 ## History
 

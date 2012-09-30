@@ -4,7 +4,7 @@
 
 - **(2)** Every party to the proceedings is entitled to a copy of any summary of facts and evidence sent to the Registrar of the High Court in accordance with section 184W(2)(b) and (c), without fee.
 
-- **(3)** If the evidence of the complainant is to be given by way of video record in accordance with section 185D, the defendant is not entitled to a copy of the video record, but is entitled to view the video record within the Court precincts in the presence of an officer of the Court.
+- **(3)** If the evidence of the complainant is to be given by way of video record in accordance with section 185D, the defendant is not entitled to a copy of the video record, but is entitled to view the video record within the court precincts in the presence of an officer of the court.
 
 ## History
 

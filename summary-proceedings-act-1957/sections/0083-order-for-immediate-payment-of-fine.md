@@ -1,14 +1,14 @@
 # Section 83: Order for immediate payment of fine
 
-- **(1)** If a fine is payable, the Court may order the defendant to pay the fine immediately if,—
+- **(1)** If a fine is payable, the court may order the defendant to pay the fine immediately if,—
 
-  - **(a)** in the case of a fine that consists of or includes an amount of reparation, the Court is satisfied that the defendant has sufficient means to pay the fine immediately; or
+  - **(a)** in the case of a fine that consists of or includes an amount of reparation, the court is satisfied that the defendant has sufficient means to pay the fine immediately; or
 
-  - **(b)** in any other case, the Court is satisfied that the defendant has sufficient means to pay the fine immediately and either—
+  - **(b)** in any other case, the court is satisfied that the defendant has sufficient means to pay the fine immediately and either—
 
     - **(i)** the defendant has no fixed place of residence; or
 
-    - **(ii)** the Court is satisfied that, because of the gravity of the offence, the character of the defendant, or other special circumstances, the fine should be paid immediately.
+    - **(ii)** the court is satisfied that, because of the gravity of the offence, the character of the defendant, or other special circumstances, the fine should be paid immediately.
 
 - **(1A)** If an amount of reparation or an offender levy (whenever imposed) is payable, an order made under subsection (1)—
 
@@ -28,7 +28,7 @@
 
   - **(c)** refer the matter to a District Court Judge for the Judge to consider whether a warrant of commitment should be issued under subsection (2)(b) (which applies with any necessary modifications).
 
-- **(2)** Where any order to pay a fine immediately is not complied with, the Court may—
+- **(2)** Where any order to pay a fine immediately is not complied with, the court may—
 
   - **(a)** direct that a warrant to seize property be issued in a form approved under section 209A; or
 
@@ -46,10 +46,11 @@
 
   - **(b)** the defendant is before a District Court Judge.
 
-- **(4)** Where a Court makes an order under subsection (1), or gives a direction under subsection (2), a record of the order or direction and the grounds on which it was made or given shall be entered in the Criminal Records required to be kept under section 71.
+- **(4)** Where a court makes an order under subsection (1), or gives a direction under subsection (2), a record of the order or direction and the grounds on which it was made or given shall be entered in the Criminal Records required to be kept under section 71.
 
 ## History
 
+- Section 83: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 83(1): replaced, on 13 February 2012, by section 15(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(1A): replaced, on 13 February 2012, by section 15(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(1B): inserted, on 13 February 2012, by section 15(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

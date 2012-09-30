@@ -6,7 +6,7 @@
 
     - **(i)** the complainant is under the age of 17 years or in the opinion of the prosecutor the complainant is mentally handicapped; and
 
-    - **(ii)** the Court is satisfied that the video record has been made, and is identified, in the prescribed manner and form:
+    - **(ii)** the court is satisfied that the video record has been made, and is identified, in the prescribed manner and form:
 
   - **(b)** in the case of a committal hearing an order has been made under section 178 for the complainant to give oral evidence at a committal hearing; and
 
@@ -14,9 +14,9 @@
 
       - **(A)** the complainant is under the age of 17 years; or
 
-      - **(B)** it is apparent to the Court from viewing the video record, or from some other admissible evidence, that the complainant is mentally handicapped; and
+      - **(B)** it is apparent to the court from viewing the video record, or from some other admissible evidence, that the complainant is mentally handicapped; and
 
-    - **(ii)** the Court is satisfied that the video record has been made, and is identified, in the prescribed manner and form.
+    - **(ii)** the court is satisfied that the video record has been made, and is identified, in the prescribed manner and form.
 
 - **(2)** If the video record is shown at a committal hearing, only those persons specified in section 185C(2), and any witness involved in, and testifying about, the making of the video record, may be present in the courtroom.
 

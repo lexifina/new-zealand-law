@@ -6,7 +6,7 @@
 
 By omitting subsection (1), and substituting the following subsection:
 
-- **(1)** Where any information or complaint has been determined by a District Court presided over by a Community Magistrate or 2 or more Community Magistrates, either party may, if dissatisfied with the determination as being erroneous in point of law, appeal to a District Court presided over by a District Court Judge by way of case stated for the opinion of that Court on a question of law only.
+- **(1)** Where any information or complaint has been determined by a District Court presided over by a Community Magistrate or 2 or more Community Magistrates, either party may, if dissatisfied with the determination as being erroneous in point of law, appeal to a District Court presided over by a District Court Judge by way of case stated for the opinion of that court on a question of law only.
 
 By omitting from subsections (3) and (4) the words District Court Judge or Justice or Justices wherever they appear, and substituting in each case the words Community Magistrate or Community Magistrates.
 
@@ -28,7 +28,7 @@ By omitting this section, and substituting the following section:
 
 - **(1)** If the Community Magistrate or Community Magistrates are of the opinion that the appeal is merely frivolous, but not otherwise, the Community Magistrate or Community Magistrates may refuse to state a case, and shall, on the request of the applicant for the case, sign and deliver to the applicant a certificate of that refusal.
 
-- **(2)** Where the Community Magistrate or Community Magistrates refuse to state a case, the applicant for the case may apply to a Court presided over by a District Court Judge for an order requiring the Community Magistrate or Community Magistrates to state a case.
+- **(2)** Where the Community Magistrate or Community Magistrates refuse to state a case, the applicant for the case may apply to a court presided over by a District Court Judge for an order requiring the Community Magistrate or Community Magistrates to state a case.
   A copy of the application shall be served on the Community Magistrate or Community Magistrates and on the other party, and any such Community Magistrate and that other party may appear and be heard.
 
 - **(3)** The District Court to which an application under subsection (2) is made may, if it thinks fit, make an order requiring the Community Magistrate or Community Magistrates to state a case, and the Community Magistrate or Community Magistrates on being served with the order shall state a case accordingly.
@@ -86,7 +86,7 @@ By omitting the words of the High Court, and substituting the words of the Distr
 
 By omitting the words the High Court, and substituting the words a District Court presided over by a District Court Judge.
 
-### Section 115C *(as inserted by section 2 of the Summary Proceedings Amendment Act (No 5) 1985)*
+### Section 115C *(as inserted by section 2 of the Summary Proceedings Amendment Act (No 5) 1985)*
 
 By omitting this section, and substituting the following section:
 
@@ -138,13 +138,13 @@ By omitting this section, and substituting the following section:
 
   - **(a)** as to any evidence given orally, by the production of any note made by the Community Magistrate or Community Magistrates or such other materials as the District Court hearing the appeal considers expedient:
 
-  - **(b)** as to any evidence taken by affidavit and as to any exhibits, by the production of the affidavits and of such of the exhibits as may have been forwarded by the Registrar of the Court appealed from and by the production by the parties to the appeal of such exhibits as are in their custody:
+  - **(b)** as to any evidence taken by affidavit and as to any exhibits, by the production of the affidavits and of such of the exhibits as may have been forwarded by the Registrar of the court appealed from and by the production by the parties to the appeal of such exhibits as are in their custody:
 
   - **(c)** as to any evidence taken under section 31 (which relates to taking the evidence of a defence witness at a distance) or under section 32 (which relates to taking the evidence of a person about to leave the country), or to any statement admitted under section 33 (which relates to the admissibility of a statement made by a person who is seriously ill), by the production of a copy of that evidence or statement:
 
-  provided that the District Court hearing the appeal may in its discretion rehear the whole or any part of the evidence, and must rehear the evidence of any witness if the Court has reason to believe that any note of the evidence of that witness made by the Community Magistrates or Community Magistrates is or may be incomplete in any material particular.
+  provided that the District Court hearing the appeal may in its discretion rehear the whole or any part of the evidence, and must rehear the evidence of any witness if the court has reason to believe that any note of the evidence of that witness made by the Community Magistrates or Community Magistrates is or may be incomplete in any material particular.
 
-- **(3)** The District Court hearing the appeal has full discretionary power to hear and receive further evidence, if that further evidence could not in the circumstances have reasonably been adduced at the hearing, and for that purpose has the same jurisdiction and authority to make any order under section 31 or section 32 as the Court from whose decision the appeal is made.
+- **(3)** The District Court hearing the appeal has full discretionary power to hear and receive further evidence, if that further evidence could not in the circumstances have reasonably been adduced at the hearing, and for that purpose has the same jurisdiction and authority to make any order under section 31 or section 32 as the court from whose decision the appeal is made.
 
 ### Section 120
 
@@ -223,7 +223,7 @@ By omitting this section, and substituting the following section:
 
 - **(1)** Where on any appeal a District Court presided over by a District Court Judge confirms any conviction, sentence, order, or amount of any sum to be paid, or where the appeal is dismissed for non-prosecution, or where a certificate has been given under section 107 that the appeal has been not been prosecuted, the decision appealed against shall be enforced.
 
-- **(2)** Where on any appeal a District Court presided over by a District Court Judge sets aside or reverses any conviction or other determination, or amends any conviction or other determination, or quashes or varies any sentence or order, or increases or reduces the amount of any sum ordered to be paid, the Registrar of the District Court shall make in the entry in the Criminal Record Book kept pursuant to section 71 relating to the decision appealed against a note of the decision on the appeal.
+- **(2)** Where on any appeal a District Court presided over by a District Court Judge sets aside or reverses any conviction or other determination, or amends any conviction or other determination, or quashes or varies any sentence or order, or increases or reduces the amount of any sum ordered to be paid, the Registrar of the District Court shall make in the entry in the Criminal Records kept pursuant to section 71 relating to the decision appealed against a note of the decision on the appeal.
 
 - **(3)** In any case to which subsection (2) applies, the decision on the appeal or the decision appealed against as amended or varied by the decision on the appeal, as the case may be, takes effect as a decision of the District Court:
 
@@ -240,7 +240,7 @@ By omitting this section, and substituting the following section:
   - **(c)** the sentence is varied by a reduction in the amount of the fine imposed,—
 
   that party shall be entitled, subject to the order of the District Court that heard the appeal, to a return of the sum paid or part thereof, as the case may be.
-  For the purposes of this subsection the term **fine** includes any costs or other money ordered by the Court to be paid on the conviction of that party.
+  For the purposes of this subsection the term **fine** includes any costs or other money ordered by the court to be paid on the conviction of that party.
 
 ### Section 136
 
@@ -259,7 +259,7 @@ By omitting subsection (4), and substituting the following subsection:
 
 By inserting in subsection (1), after the words a District Court, the words presided over by a Community Magistrate or Community Magistrates.
 
-By omitting from subsection (1) the words High Court, and substituting the words Court that determines the appeal.
+By omitting from subsection (1) the words High Court, and substituting the words court that determines the appeal.
 
 By omitting from subsection (2) the words the District Court has, and substituting the words a District Court presided over by a Community Magistrate or Community Magistrates has.
 
@@ -277,13 +277,15 @@ By omitting from subsection (2) the words The High Court, and substituting the w
 
 By omitting this section.
 
-> Schedule 2A: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), pursuant to section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+> Schedule 2A: amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), pursuant to section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 
 > Schedule 2A: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
 > Schedule 2A: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 
 > Schedule 2A: amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+
+> Schedule 2A: amended, on 17 December 1976, pursuant to section 71(5).
 
 ## History
 

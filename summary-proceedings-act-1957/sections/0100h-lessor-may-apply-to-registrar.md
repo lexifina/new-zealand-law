@@ -12,7 +12,7 @@
 
     - **(ii)** a nominee for the defendant or the substitute.
 
-- **(2)** The lessor may apply to the Court, at any time before the Registrar has sold the property, for the release of the property to the lessor as if the defendant or the substitute for the defendant or the nominee for the defendant or the substitute had breached the terms of the lease.
+- **(2)** The lessor may apply to the court, at any time before the Registrar has sold the property, for the release of the property to the lessor as if the defendant or the substitute for the defendant or the nominee for the defendant or the substitute had breached the terms of the lease.
 
 - **(3)** On an application under subsection (2), the Registrar or a District Court Judge may release the property to the lessor.
 

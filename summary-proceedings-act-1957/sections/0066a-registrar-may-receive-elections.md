@@ -20,7 +20,7 @@
 
   - **(c)** inform the defendant of the right to make an election in the manner set out in section 66(2).
 
-- **(3)** If a Registrar receives and records an election under subsection (1), the Court has the same power to deal with the defendant as if he or she had appeared before it and made his or her election.
+- **(3)** If a Registrar receives and records an election under subsection (1), the court has the same power to deal with the defendant as if he or she had appeared before it and made his or her election.
 
 ## History
 

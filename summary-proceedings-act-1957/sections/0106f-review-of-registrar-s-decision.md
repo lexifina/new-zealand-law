@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 106F: replaced, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106F: inserted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 106F(1): amended, on 1 August 2012, by section 41(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 106F(3): inserted, on 13 February 2012, by section 41(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 106F(4): inserted, on 13 February 2012, by section 41(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

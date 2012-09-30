@@ -1,4 +1,4 @@
-# Section 48: Defendant, if bailable as of right, to be brought before Court on request
+# Section 48: Defendant, if bailable as of right, to be brought before court on request
 
 *[repealed]*
 

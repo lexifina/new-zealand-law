@@ -20,7 +20,7 @@
 
   - **(h)** any exhibits remaining in his custody; and
 
-  - **(i)** any report made by a Probation Officer.
+  - **(i)** any report made by a probation officer.
 
 - **(3)** Where an informant appeals against sentence only, the Registrar shall not be obliged to send to the High Court Registry—
 
@@ -32,8 +32,14 @@
 
 ## History
 
+- Section 117 heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 117(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 117(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 117(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 117(2)(a): replaced, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 - Section 117(2)(c): amended, on 17 December 1976, pursuant to section 71(5).
 - Section 117(2)(d): amended, on 1 September 1993, by section 21(1) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(d): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 117(2)(g): amended, on 1 September 1993, by section 21(1) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 117(2)(g): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 117(3): inserted, on 1 September 1993, by section 21(2) of the Summary Proceedings Amendment Act 1993 (1993 No 47).

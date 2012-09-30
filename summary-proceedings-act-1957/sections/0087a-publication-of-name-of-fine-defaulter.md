@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a defendant has been ordered by a Court (other than a Youth Court) to pay any fine; and
+  - **(a)** a defendant has been ordered by a court (other than a Youth Court) to pay any fine; and
 
   - **(b)** the defendant has not made any payment in respect of the fine for at least 3 months before the date on which the Registrar proposes to arrange the publication of a notice under subsection (2) relating to the defendant; and
 

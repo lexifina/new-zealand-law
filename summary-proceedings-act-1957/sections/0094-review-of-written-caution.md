@@ -1,6 +1,6 @@
 # Section 94: Review of written caution
 
-- **(1)** A person served with a written caution under section 93 may, within 20 working days after the date of service, apply to the Court for a review by a District Court Judge of the decision to serve the person, on 1 or more of the following grounds:
+- **(1)** A person served with a written caution under section 93 may, within 20 working days after the date of service, apply to the court for a review by a District Court Judge of the decision to serve the person, on 1 or more of the following grounds:
 
   - **(a)** the motor vehicle was stolen or converted at the material time:
 

@@ -2,7 +2,7 @@
 
 - **(1)** Nothing in this Part shall limit in any way—
 
-  - **(a)** the right to proceed against any person under Part 5 or under subsection (3) of section 345 of the Crimes Act 1961:
+  - **(a)** the right to proceed against any person under Part 5 of this Act or under subsection (3) of section 345 of the Crimes Act 1961:
 
   - **(b)** the jurisdiction and powers of any District Court under Part 5 where any charge is made against any person under that Part:
 
@@ -24,7 +24,9 @@
 
 ## History
 
-- Section 8(1)(a): amended, by section 4(1)(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 8(1)(a): amended, on 1 January 1962, by section 4(1)(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 8(1)(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 8(1)(c): replaced, on 1 May 1981, by section 6 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 8(1)(d): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 8(1)(e): replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- Section 8(2): amended, by section 4(1)(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 8(2): amended, on 1 January 1962, by section 4(1)(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

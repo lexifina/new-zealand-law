@@ -22,7 +22,7 @@
 
 - **(7)** The formal written statement provided, or oral evidence taken, under this section—
 
-  - **(a)** must be forwarded to the Registrar of the Court in the place to which the defendant was committed for trial; and
+  - **(a)** must be forwarded to the Registrar of the court in the place to which the defendant was committed for trial; and
 
   - **(b)** has effect as if it were a formal written statement or oral evidence taken at a committal hearing.
 

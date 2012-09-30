@@ -1,6 +1,6 @@
 # Section 184M: Procedure if standard committal occurs or defendant does not plead guilty
 
-- **(1)** If section 177 (the standard committal) applies, or if, after receiving the advice in section 184I, the defendant does not plead guilty, then the Court must,—
+- **(1)** If section 177 (the standard committal) applies, or if, after receiving the advice in section 184I, the defendant does not plead guilty, then the court must,—
 
   - **(a)** if the defendant is a natural person, commit the defendant for trial; or
 

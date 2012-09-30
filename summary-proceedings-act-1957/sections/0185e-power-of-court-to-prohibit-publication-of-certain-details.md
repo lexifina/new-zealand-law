@@ -1,7 +1,7 @@
-# Section 185E: Power of Court to prohibit publication of certain details
+# Section 185E: Power of court to prohibit publication of certain details
 
 *[repealed]*
 
 ## History
 
-- Section 185E: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 185E: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -1,4 +1,4 @@
-# Section 100L: Sale of secured property by secured party or by Court
+# Section 100L: Sale of secured property by secured party or by court
 
 - **(1)** When the applicability of a default balance has been ascertained under section 100K, a District Court Judge or the Registrar may, if the property has not yet been sold,—
 

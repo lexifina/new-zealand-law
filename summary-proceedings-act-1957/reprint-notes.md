@@ -4,28 +4,83 @@
 
 - **(1)** General
 
-- **(2)** About this eprint
+- **(2)** Status of reprints
 
-- **(3)** List of amendments incorporated in this eprint (most recent first)
+- **(3)** How reprints are prepared
+
+- **(4)** Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+- **(5)** List of amendments incorporated in this reprint (most recent first)
 
 ### Notes
 
 ### 1: General
 
-This is an eprint of the Summary Proceedings Act 1957.
-The eprint incorporates all the amendments to the Act as at 10 September 2012.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Summary Proceedings Act 1957.
+The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2: About this eprint
+### 2: Status of reprints
 
-This eprint has not been officialised.
-For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under section 16D of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment.
+This presumption applies even though editorial changes authorised by section 17C of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-Search and Surveillance Act 2012 (2012 No 24): section 337(4)
+### 3: How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints.
+For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4: Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+Section 17C of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in sections 17D and 17E of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice.
+Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000.
+Changes to legislative drafting style have also been made since 1997, and are ongoing.
+To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- **(•)** omission of unnecessary referential words (such as of this section and of this Act)
+
+- **(•)** typeface and type size (Times Roman, generally in 11.5 point)
+
+- **(•)** layout of provisions, including:
+
+  - **(•)** indentation
+
+  - **(•)** position of section headings (eg, the number and heading now appear above the section)
+
+- **(•)** format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+
+- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
+
+- **(•)** position of the date of assent (it now appears on the front page of each Act)
+
+- **(•)** punctuation (eg, colons are not used after definitions)
+
+- **(•)** Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+
+- **(•)** case and appearance of letters and words, including:
+
+  - **(•)** format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+
+  - **(•)** small capital letters in section and subsection references are now capital letters
+
+- **(•)** schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+
+- **(•)** running heads (the information that appears at the top of each page)
+
+- **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5: List of amendments incorporated in this reprint(most recent first)
+
+Search and Surveillance Act 2012 (2012 No 24): section 337
 
 Summary Proceedings Amendment Act (No 2) 2011
 
@@ -33,11 +88,11 @@ Criminal Procedure Act 2011 (2011 No 81): section 393
 
 Crimes Amendment Act (No 3) 2011 (2011 No 79): section 11
 
-Adoption Amendment Act 2011 (2011 No 60): section 7(2)
+Adoption Amendment Act 2011 (2011 No 60): section 7
 
 Summary Proceedings Amendment Act 2011
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(2), (3)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(2), (3)
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
@@ -55,7 +110,7 @@ Animal Welfare Amendment Act 2010 (2010 No 93): section 10(1)
 
 Summary Proceedings Amendment Act 2010
 
-Financial Advisers Amendment Act 2010 (2010 No 40): section 50
+Financial Advisers Amendment Act 2010 (2010 No 40): section 50
 
 Sentencing and Parole Reform Act 2010 (2010 No 33): section 13
 
@@ -75,7 +130,7 @@ Electoral Amendment Act 2009 (2009 No 1): section 16
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): section 56
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)(ii), (vii), (d), 130(1)
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
 
@@ -115,8 +170,6 @@ Securities Amendment Act 2006 (2006 No 46): section 25
 
 Summary Proceedings Amendment Act 2006
 
-Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
-
 Overseas Investment Act 2005 (2005 No 82): section 75
 
 Misuse of Drugs Amendment Act 2005 (2005 No 81): section 23
@@ -127,7 +180,7 @@ Crimes Amendment Act 2005 (2005 No 41): section 10
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): sections 23(5), 46
+Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): section 46
 
 Civil Union Act 2004 (2004 No 102): section 46
 
@@ -145,8 +198,6 @@ Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): section 
 
 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113): section 53
 
-Summary Proceedings Amendment Act 2003
-
 Supreme Court Act 2003 (2003 No 53): section 47
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): section 103(4)
@@ -154,6 +205,8 @@ Credit Contracts and Consumer Finance Act 2003 (2003 No 52): section 103(4)
 Gambling Act 2003 (2003 No 51): section 374
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+
+Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46): section 48(1)
 
 Crimes Amendment Act 2003 (2003 No 39): section 34
 
@@ -175,7 +228,7 @@ Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 40
 
 Local Electoral Act 2001 (2001 No 35): section 151
 
-Summary Proceedings Amendment Act 2000 (2000 No 82): section 4(1)
+Summary Proceedings Amendment Act 2000
 
 Referenda (Postal Voting) Act 2000 (2000 No 48): section 81
 
@@ -189,7 +242,9 @@ Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No�
 
 Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
-Fisheries Act 1996 Amendment Act 1999 (1999 No 101):  section 87(2)
+Fisheries Act 1996 Amendment Act 1999 (1999 No 101): section 87(2)
+
+Interpretation Act 1999 (1999 No 85): section 38(1)
 
 Extradition Act 1999 (1999 No 55): section 111
 
@@ -301,6 +356,8 @@ Plant Variety Rights Act 1987 (1987 No 5): section 37(8)
 
 Residential Tenancies Act 1986 (1986 No 120): section 144(3)
 
+Constitution Act 1986 (1986 No 114): section 29(2)
+
 Summary Proceedings Amendment Act 1986 (1986 No 73)
 
 Area Health Boards Amendment Act 1986 (1986 No 16): section 5(2)
@@ -308,8 +365,6 @@ Area Health Boards Amendment Act 1986 (1986 No 16): section 5(2)
 Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191)
 
 Criminal Justice Act 1985 (1985 No 120): section 150(1)
-
-Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55)
 
 Summary Proceedings Amendment Act 1985 (1985 No 51)
 
@@ -325,11 +380,15 @@ Summary Offences Act 1981 (1981 No 113): section 48(2)
 
 Credit Contracts Act 1981 (1981 No 27): section 48(1)(i)
 
-Transport Amendment Act 1980 (1980 No 96): sections 15(1), 17(1), (3)
+Transport Amendment Act 1980 (1980 No 96): sections 15–18
 
 Summary Proceedings Amendment Act 1980 (1980 No 84)
 
+Summary Proceedings Amendment Act 1979 (1979 No 126)
+
 District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
+
+Judicature Amendment Act 1979 (1979 No 124): section 12
 
 Local Government Amendment Act 1979 (1979 No 59): section 8(3)
 
@@ -343,28 +402,64 @@ New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50): secti
 
 Chateau Companies Act 1977 (1977 No 4): section 19(3)
 
+Summary Proceedings Amendment Act 1976
+
 Commerce Amendment Act 1976 (1976 No 67): section 23(2)
+
+Misuse of Drugs Act 1975 (1975 No 116): section 28(3)
+
+Summary Proceedings Amendment Act 1975 (1975 No 105)
 
 Trustee Companies Management Act 1975 (1975 No 25): section 20(3)
 
 Cornish Companies Management Act 1974 (1974 No 27): section 22(3)
 
+Summary Proceedings Amendment Act 1973 (1973 No 117)
+
+Fire Services Act 1972 (1972 No 119): section 100(1)
+
+Summary Proceedings Amendment Act 1969 (1969 No 43)
+
+Criminal Justice Amendment Act 1969 (1969 No 17): section 3
+
+Mental Health Act 1969 (1969 No 16): section 129(4)
+
+Summary Proceedings Amendment Act 1968 (1968 No 108)
+
+Costs in Criminal Cases Act 1967 (1967 No 129): section 14(2)
+
+Insolvency Act 1967 (1967 No 54): section 170(1)
+
 Animals Act 1967 (1967 No 50): section 108(2)
+
+Summary Proceedings Amendment Act 1967 (1967 No 33)
+
+Alcoholism and Drug Addiction Act 1966 (1966 No 97): section 40(1)
 
 Customs Act 1966 (1966 No 19): section 311(1)
 
-Building Societies Act 1965 (1965 No 44): section 134
+Narcotics Act 1965 (1965 No 45): section 5(7)
+
+Building Societies Act 1965 (1965 No 22): section 134
 
 Burial and Cremation Act 1964 (1964 No 75): section 56(4)
 
+Summary Proceedings Amendment Act 1964 (1964 No 22)
+
 Sale of Liquor Act 1962 (1962 No 139): section 301(1)
 
-Counties Amendment Act 1961 (1961 No 131): section 73(1)
+Transport Act 1962 (1962 No 135): section 201(1)
+
+Waimakariri - Ashley Water Supply Act 1961 (1961 No 131): section 73(1)
 
 Reserves and Other Lands Disposal Act 1961 (1961 No 128): section 14(15)
 
 Summary Proceedings Amendment Act 1961 (1961 No 44)
 
+Crimes Act 1961 (1961 No 43): section 412(2)
+
 Motor-Vehicle Dealers Act 1958 (1958 No 112): section 24(2)
 
 Companies Special Investigations Act 1958 (1958 No 23): section 28(3)
+
+Summary Proceedings Act 1957(1957 No 87): section 71(5)

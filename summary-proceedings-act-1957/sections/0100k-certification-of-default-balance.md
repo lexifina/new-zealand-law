@@ -32,7 +32,7 @@
 
 - **(5)** If section 92D was not in force as at the agreement date, the Registrar must certify that the secured party's security interest is not subject to a default balance.
 
-- **(6)** In this section, *fine status response* has the same meaning as in section 92A.
+- **(6)** In this section, **fine status response** has the same meaning as in section 92A.
 
 ## History
 

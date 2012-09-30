@@ -1,4 +1,4 @@
-# Section 168AA: High Court Judge to determine Court of trial in certain cases
+# Section 168AA: High Court Judge to determine court of trial in certain cases
 
 *[repealed]*
 

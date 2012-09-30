@@ -2,7 +2,7 @@
 
 - **(1)** If a person undergoes an evidential breath test under section 69 of the Land Transport Act 1998 and the test is positive, but the person who underwent the test does not advise an enforcement officer within 10 minutes of being advised of the matters specified in section 77(3)(a) of the Land Transport Act 1998 that the person wishes to undergo a blood test, an enforcement officer may sign and serve on the person a summons in a form prescribed for the purposes of this section.
 
-- **(2)** Every such summons shall require the person to appear on a day not later than 2 months after the date of the summons at the Court where the information required by subsection (3) is to be filed.
+- **(2)** Every such summons shall require the person to appear on a day not later than 2 months after the date of the summons at the court where the information required by subsection (3) is to be filed.
 
 - **(3)** An information under this Part in respect of the offence with which the person is charged shall be laid and filed by an enforcement officer as soon as practicable after the evidential breath test was administered, and in any event not later than 7 days after the day the test was administered.
 

@@ -12,7 +12,7 @@
 
   - **(d)** section 17A (which requires that certain informations disclose the range of penalties available for the offence):
 
-  - **(e)** section 18 (which specifies the Court in which an information must be filed):
+  - **(e)** section 18 (which specifies the court in which an information must be filed):
 
   - **(f)** section 20 (which relates to the issue of a summons or a warrant for the attendance of a witness):
 

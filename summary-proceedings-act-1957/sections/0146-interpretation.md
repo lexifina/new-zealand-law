@@ -6,7 +6,7 @@ In this Part and Part 5A,—
 
 **committal proceedings**—
 
-- **(a)** means the proceedings comprising each and every occasion on which a defendant to whom this Part applies is required to appear in Court, or on which a Court considers his or her case under this Part or Part 5A, pending the committal of the defendant for trial or sentence; and
+- **(a)** means the proceedings comprising each and every occasion on which a defendant to whom this Part applies is required to appear in court, or on which a court considers his or her case under this Part or Part 5A, pending the committal of the defendant for trial or sentence; and
 
 - **(b)** includes a standard committal, a committal hearing, and any proceedings under section 160, 180 or 181
 

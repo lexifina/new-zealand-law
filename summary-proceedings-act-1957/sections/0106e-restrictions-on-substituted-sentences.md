@@ -16,7 +16,7 @@
 
   - **(b)** issue, or direct the issue of, a warrant of commitment for the imprisonment of a defendant for non-payment of 1 or more fines under this Part.
 
-- **(4)** In sentencing a defendant for non-payment of 1 or more fines under this Part, the Court must impose the least restrictive sentence that is appropriate in the circumstances.
+- **(4)** In sentencing a defendant for non-payment of 1 or more fines under this Part, the court must impose the least restrictive sentence that is appropriate in the circumstances.
 
 - **(5)** A District Court Judge or Community Magistrate must not sentence a defendant to a sentence of community detention in accordance with subsection (2) unless—
 
