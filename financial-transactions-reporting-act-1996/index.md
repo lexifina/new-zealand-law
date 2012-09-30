@@ -89,14 +89,14 @@
 *Search warrants*
 
 - [Section 44: Search warrants](sections/0044-search-warrants.md)
-- [Section 45: Form and content of search warrant](sections/0045-form-and-content-of-search-warrant.md)
-- [Section 46: Powers conferred by warrant](sections/0046-powers-conferred-by-warrant.md)
-- [Section 46A: Power to stop vehicles](sections/0046a-power-to-stop-vehicles.md)
-- [Section 47: Person executing warrant to produce evidence of authority](sections/0047-person-executing-warrant-to-produce-evidence-of-authority.md)
-- [Section 48: Notice of execution of warrant](sections/0048-notice-of-execution-of-warrant.md)
-- [Section 49: Custody of property seized](sections/0049-custody-of-property-seized.md)
-- [Section 50: Procedure where certain documents seized from lawyers' offices](sections/0050-procedure-where-certain-documents-seized-from-lawyers-offices.md)
-- [Section 51: Disposal of things seized](sections/0051-disposal-of-things-seized.md)
+- [Section 45: Form and content of search warrant](sections/0045-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 46: Powers conferred by warrant](sections/0046-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 46A: Power to stop vehicles](sections/0046a-power-to-stop-vehicles.md) *(repealed)*
+- [Section 47: Person executing warrant to produce evidence of authority](sections/0047-person-executing-warrant-to-produce-evidence-of-authority.md) *(repealed)*
+- [Section 48: Notice of execution of warrant](sections/0048-notice-of-execution-of-warrant.md) *(repealed)*
+- [Section 49: Custody of property seized](sections/0049-custody-of-property-seized.md) *(repealed)*
+- [Section 50: Procedure where certain documents seized from lawyers' offices](sections/0050-procedure-where-certain-documents-seized-from-lawyers-offices.md) *(repealed)*
+- [Section 51: Disposal of things seized](sections/0051-disposal-of-things-seized.md) *(repealed)*
 
 *Offences*
 

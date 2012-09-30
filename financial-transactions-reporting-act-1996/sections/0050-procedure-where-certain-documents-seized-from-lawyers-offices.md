@@ -1,3 +1,7 @@
 # Section 50: Procedure where certain documents seized from lawyers' offices
 
-Section 198A of the Summary Proceedings Act 1957, so far as applicable and with all necessary modifications, shall apply in respect of the seizure of any documents under any search warrant as if the search warrant had been issued under section 198 of that Act.
+*[repealed]*
+
+## History
+
+- Section 50: repealed, on 1 October 2012, by section 246(4) of the Search and Surveillance Act 2012 (2012 No 24).
