@@ -46,7 +46,7 @@
 
   - **(b)** pursuant to a warrant issued in accordance with subsection (3).
 
-- **(3)** Any District Court Judge, Justice, or Community Magistrate, or any Registrar (not being a constable), who, on an application in writing made on oath, is satisfied that there is reasonable ground for believing that it is necessary for the purpose of exercising the powers conferred under subsection (1) that an Inspector enter a dwellinghouse, may issue a warrant in the prescribed form authorising an Inspector to enter that dwellinghouse for the purpose of exercising those powers.
+- **(3)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012, is satisfied that there is reasonable ground for believing that it is necessary for the purpose of exercising the powers conferred under subsection (1) that an Inspector enter a dwellinghouse, may issue a warrant authorising an Inspector to enter that dwellinghouse for the purpose of exercising those powers.
 
 - **(4)** Every warrant shall continue in force for 1 month from the date on which it was issued or until the purpose for which it was granted has been satisfied, whichever occurs first.
 
@@ -60,8 +60,12 @@
 
   - **(c)** any goods referred to in subsection (1)(a), (b), (c), or (g) where the Inspector is satisfied on reasonable grounds that an offence against this Act or any regulations made under this Act has been committed.
 
+- **(7)** The provisions of subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
+
 ## History
 
 - Section 28(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 28(1)(fa): inserted, on 1 July 1991, by section 11 of the Weights and Measures Amendment Act 1991 (1991 No 9).
-- Section 28(3): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 28(3): amended, on 1 October 2012, by section 322(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 28(3): amended, on 1 October 2012, by section 322(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 28(7): inserted, on 1 October 2012, by section 322(3) of the Search and Surveillance Act 2012 (2012 No 24).
