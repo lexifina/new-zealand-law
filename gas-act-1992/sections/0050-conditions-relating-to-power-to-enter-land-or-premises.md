@@ -10,7 +10,9 @@
 
   - **(d)** the person entering shall carry a warrant of authority or be working under the immediate control of a person holding such authority, which shall be produced on initial entry and, if requested, at any subsequent time:
 
-  - **(e)** entry into a dwellinghouse shall be authorised by a warrant from a District Court Judge, Justice, or Community Magistrate, or any court Registrar (not being a constable), by written application on oath.
+  - **(e)** entry into a dwellinghouse must be authorised by a warrant issued by an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) on an application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012.
+
+- **(1A)** Subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an application for, and issue of, a warrant under subsection (1)(e).
 
 - **(2)** The conditions specified in subsection (1) shall not apply where the entry is necessary in circumstances of probable danger to life or property or where entry is necessary to maintain the continuity or safety of the supply and distribution of gas.
 
@@ -20,4 +22,5 @@
 
 ## History
 
-- Section 50(1)(e): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 50(1)(e): replaced, on 1 October 2012, by section 318(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 50(1A): inserted, on 1 October 2012, by section 318(6) of the Search and Surveillance Act 2012 (2012 No 24).
