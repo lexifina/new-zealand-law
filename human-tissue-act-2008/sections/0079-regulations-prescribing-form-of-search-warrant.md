@@ -1,5 +1,7 @@
 # Section 79: Regulations prescribing form of search warrant
 
-- **(1)** The Governor-General may, by Order in Council, make regulations prescribing the form of a search warrant issued under section 69(2) (entry of dwellinghouses and marae).
+*[repealed]*
 
-- **(2)** Schedule 4 is repealed on the commencement of the first regulations made under this section.
+## History
+
+- Section 79: repealed, on 1 October 2012, by section 258(9) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -160,8 +160,8 @@
 - [Section 67: Matters to be ascertained by authorised persons](sections/0067-matters-to-be-ascertained-by-authorised-persons.md)
 - [Section 68: Powers of authorised persons](sections/0068-powers-of-authorised-persons.md)
 - [Section 69: Entry of dwellinghouses and marae](sections/0069-entry-of-dwellinghouses-and-marae.md)
-- [Section 70: Identification of authorised person](sections/0070-identification-of-authorised-person.md)
-- [Section 71: Notice requirements when place entered](sections/0071-notice-requirements-when-place-entered.md)
+- [Section 70: Identification of authorised person](sections/0070-identification-of-authorised-person.md) *(repealed)*
+- [Section 71: Notice requirements when place entered](sections/0071-notice-requirements-when-place-entered.md) *(repealed)*
 - [Section 72: Disposal of property seized](sections/0072-disposal-of-property-seized.md)
 
 **
@@ -175,7 +175,7 @@
 - [Section 76: Regulations may incorporate standards by reference](sections/0076-regulations-may-incorporate-standards-by-reference.md)
 - [Section 77: Orders authorising establishment of schools of anatomy](sections/0077-orders-authorising-establishment-of-schools-of-anatomy.md)
 - [Section 78: Regulations establishing or recognising national organ and tissue donor register](sections/0078-regulations-establishing-or-recognising-national-organ-and-tissue-dono.md)
-- [Section 79: Regulations prescribing form of search warrant](sections/0079-regulations-prescribing-form-of-search-warrant.md)
+- [Section 79: Regulations prescribing form of search warrant](sections/0079-regulations-prescribing-form-of-search-warrant.md) *(repealed)*
 
 *Inspectors of schools of anatomy*
 

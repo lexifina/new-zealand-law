@@ -10,11 +10,7 @@
 
     - **(ii)** any document or record (whether in electronic or other form) in the place and that is believed on reasonable grounds to relate to any collection or use of human tissue:
 
-  - **(c)** take or make copies of, or copies of extracts from, any document or record inspected and, for that purpose,—
-
-    - **(i)** take possession of and remove the document or record from the place for any reasonable period:
-
-    - **(ii)** in the case of a document or information stored otherwise than on paper, take any reasonable steps to reproduce, in usable form, any or all of the information in it:
+  - **(c)**
 
   - **(d)** search for and seize—
 
@@ -24,14 +20,23 @@
 
     - **(iii)** any document or record (whether in electronic or other form) in the place and that is believed on reasonable grounds to relate to any collection or use of human tissue:
 
-  - **(e)** use any force for gaining entry to the place and for breaking open any article or thing that is in the place, being force that is reasonable in the circumstances and applied in a manner that is calculated to avoid adverse effects on any human tissue:
+  - **(e)** use any force for gaining entry to the place and for breaking open any article or thing that is in the place, being force that is reasonable in the circumstances and applied in a manner that is calculated to avoid adverse effects on any human tissue.
 
-  - **(f)** take photographs, and make drawings, or other representations, of any item that may be seized under paragraph (d):
+  - **(f)**
 
-  - **(g)** mark or identify, by any appropriate means, any item that may be seized under paragraph (d):
+  - **(g)**
 
-  - **(h)** require any person appearing to be in charge of the place concerned (or any part of it) to ensure that any item that may be seized under paragraph (d) is not removed or interfered with.
+  - **(h)**
 
-- **(2)** An authorised person who enters a place under this section may be accompanied by any number of persons (including any member of the police) reasonably necessary to assist him or her with the exercise of his or her powers under this section.
+- **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3 and sections 118 and 119) apply with any necessary modifications.
 
-- **(3)** A person who accompanies an authorised person under subsection (2) may, under the direction of the authorised person, exercise each of the powers described in subsection (1)(a) to (g).
+- **(3)**
+
+## History
+
+- Section 68(1)(c): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1)(f): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1)(g): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1)(h): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(2): replaced, on 1 October 2012, by section 258(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(3): repealed, on 1 October 2012, by section 258(3) of the Search and Surveillance Act 2012 (2012 No 24).
