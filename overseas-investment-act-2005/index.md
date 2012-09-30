@@ -108,10 +108,10 @@
 *Search and seizure*
 
 - [Section 56: Search warrant](sections/0056-search-warrant.md)
-- [Section 57: Form and content of search warrant](sections/0057-form-and-content-of-search-warrant.md)
-- [Section 58: Powers conferred by search warrant](sections/0058-powers-conferred-by-search-warrant.md)
-- [Section 59: Requirements when executing search warrant](sections/0059-requirements-when-executing-search-warrant.md)
-- [Section 60: Disposal of things seized under search warrant](sections/0060-disposal-of-things-seized-under-search-warrant.md)
+- [Section 57: Form and content of search warrant](sections/0057-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 58: Powers conferred by search warrant](sections/0058-powers-conferred-by-search-warrant.md) *(repealed)*
+- [Section 59: Requirements when executing search warrant](sections/0059-requirements-when-executing-search-warrant.md) *(repealed)*
+- [Section 60: Disposal of things seized under search warrant](sections/0060-disposal-of-things-seized-under-search-warrant.md) *(repealed)*
 
 #### Subpart 6: Miscellaneous provisions
 

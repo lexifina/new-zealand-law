@@ -1,15 +1,7 @@
 # Section 57: Form and content of search warrant
 
-- **(1)** A search warrant must not be executed later than 14 clear days after the day on which it was issued.
+*[repealed]*
 
-- **(2)** A search warrant must be in the prescribed form and must contain the following information:
+## History
 
-  - **(a)** the place or thing that may be searched:
-
-  - **(b)** the offence or offences in respect of which the warrant is issued:
-
-  - **(c)** a description of the kind of property or thing that may be seized:
-
-  - **(d)** the period during which the warrant may be executed:
-
-  - **(e)** any special conditions set out in the warrant.
+- Section 57: repealed, on 1 October 2012, by section 286(6) of the Search and Surveillance Act 2012 (2012 No 24).
