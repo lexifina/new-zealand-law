@@ -22,8 +22,17 @@
 
   - **(b)** his authorisation.
 
-- **(4)** Petroleum demand restraint regulations may provide for the application of sections 198 and 199 of the Summary Proceedings Act 1957 where an offence created by, or pursuant to, this Act or any regulations made under this Act has been or is suspected of having been committed, notwithstanding that the offence is not punishable by imprisonment.
+- **(4)** Petroleum demand restraint regulations may provide for the following matters in respect of suspected offences against this Act or against any petroleum demand restraint regulations, regardless of whether any such suspected offences (**relevant offences**) are imprisonable or not:
+
+  - **(a)** authorising persons, designated by the Minister in writing for the purpose (**designated persons**), to search places, vehicles, or other things under a warrant in relation to any relevant offence:
+
+  - **(b)** providing for the application of provisions of the Search and Surveillance Act 2012 to the powers conferred under paragraph (a) and, in particular and without limitation,—
+
+    - **(i)** deeming all designated persons, or any designated persons of a specified class, to be enforcement officers for the purposes of that Act:
+
+    - **(ii)** authorising all designated persons, or any designated persons of a specified class, to apply for a warrant under section 6 of that Act as if such designated persons were constables.
 
 ## History
 
 - Section 17(1): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 17(4): replaced, on 1 October 2012, by section 291(2) of the Search and Surveillance Act 2012 (2012 No 24).
