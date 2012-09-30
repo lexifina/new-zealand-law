@@ -6,7 +6,7 @@
 
   - **(b)** with the authority of a search warrant issued under subsection (2).
 
-- **(2)** A District Court Judge, a Justice, or a court Registrar who is not a constable, may, on a written application made on oath by an authorised person, issue a search warrant in the form set out in Schedule 2 in respect of a dwellinghouse if satisfied that there are reasonable grounds to believe that in that house—
+- **(2)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) may, on an application made in the manner provided in subpart 3 of Part 4 of that Act, issue a search warrant in respect of a dwellinghouse if satisfied that there are reasonable grounds to believe that in that house—
 
   - **(a)** an offence against this Act has been or is being committed; or
 
@@ -14,10 +14,12 @@
 
 - **(3)** The search warrant authorises the authorised person to whom it is directed to exercise in respect of the dwellinghouse all or any of the powers described in section 68, and the provisions of that section apply to the execution of the warrant.
 
-- **(4)** The Judge, Justice, or court Registrar may issue the warrant unconditionally or subject to any conditions that he or she thinks fit.
+- **(4)** Subject to section 72, the provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply.
 
-- **(5)** The authorised person to whom the search warrant is directed may execute it on 1 occasion within 14 days after the date of its issue.
+- **(5)**
 
 ## History
 
-- Section 69(2): amended, on 1 October 2008, by section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 69(2): amended, on 1 October 2012, by section 257(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(4): replaced, on 1 October 2012, by section 257(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(5): repealed, on 1 October 2012, by section 257(5) of the Search and Surveillance Act 2012 (2012 No 24).

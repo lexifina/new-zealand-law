@@ -1,13 +1,7 @@
 # Section 70: Identification of authorised person
 
-- **(1)** An authorised person exercising powers under section 68 in respect of any place,—
+*[repealed]*
 
-  - **(a)** if a person appearing to be in charge of the place is present on first entering the place, must identify himself or herself to that person; and
+## History
 
-  - **(b)** if asked by the person appearing to be in charge of the place or any part of the place to do so, must produce evidence of his or her identity and evidence of his or her appointment as an authorised person.
-
-- **(2)** If the authorised person executes a search warrant issued under section 69, the authorised person must produce the warrant,—
-
-  - **(a)** on first entering the place specified in the warrant, to the person appearing to be in charge of the place; and
-
-  - **(b)** whenever subsequently required to do so by any person appearing to be in charge of the place or any part of that place.
+- Section 70: repealed, on 1 October 2012, by section 257(6) of the Search and Surveillance Act 2012 (2012 No 24).

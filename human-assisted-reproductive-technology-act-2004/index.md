@@ -149,8 +149,8 @@
 - [Section 67: Matters to be ascertained by authorised persons](sections/0067-matters-to-be-ascertained-by-authorised-persons.md)
 - [Section 68: Powers of authorised persons](sections/0068-powers-of-authorised-persons.md)
 - [Section 69: Entry of dwellinghouses](sections/0069-entry-of-dwellinghouses.md)
-- [Section 70: Identification of authorised person](sections/0070-identification-of-authorised-person.md)
-- [Section 71: Notice requirements when place entered](sections/0071-notice-requirements-when-place-entered.md)
+- [Section 70: Identification of authorised person](sections/0070-identification-of-authorised-person.md) *(repealed)*
+- [Section 71: Notice requirements when place entered](sections/0071-notice-requirements-when-place-entered.md) *(repealed)*
 - [Section 72: Disposal of property seized](sections/0072-disposal-of-property-seized.md)
 - [Section 73: Detection of import and export offences](sections/0073-detection-of-import-and-export-offences.md)
 - [Section 74: Exclusion of liability of authorised persons, Customs officers, and assistants](sections/0074-exclusion-of-liability-of-authorised-persons-customs-officers-and-assi.md)
@@ -180,4 +180,4 @@
 ### Schedules
 
 - [Schedule 1: Prohibited actions](schedules/0001-prohibited-actions/index.md)
-- [Schedule 2: Form of search warrant](schedules/0002-form-of-search-warrant.md)
+- [Schedule 2: Form of search warrant](schedules/0002-form-of-search-warrant.md) *(repealed)*
