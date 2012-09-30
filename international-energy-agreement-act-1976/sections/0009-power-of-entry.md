@@ -14,4 +14,8 @@
 
   - **(b)** may be exercised only at reasonable hours and after reasonable notice has been given to the occupier of the proposed entry.
 
-- **(3)** Without limiting or restricting the application of sections 198 and 199 of the Summary Proceedings Act 1957, regulations made under section 4(1) may provide that the powers set out in this section shall be available, with all necessary modifications, for the purpose of ensuring that the provisions of those regulations are effectively carried out and complied with.
+- **(3)** Regulations made under section 4(1) may provide that the powers set out in this section shall be available, with all necessary modifications, for the purpose of ensuring that the provisions of those regulations are effectively carried out and complied with.
+
+## History
+
+- Section 9(3): amended, on 1 October 2012, by section 320 of the Search and Surveillance Act 2012 (2012 No 24).
