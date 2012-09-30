@@ -1,9 +1,7 @@
 # Section 21: Warrant to be produced
 
-A person executing a warrant under section 19—
+*[repealed]*
 
-- **(a)** shall produce the warrant on initial entry and, if requested, at any subsequent time; and
+## History
 
-- **(b)** shall identify the person to the owner or occupier, or person in charge, of the place concerned if that person is present; and
-
-- **(c)** shall produce evidence of identity if asked by the owner, occupier, or person in charge.
+- Section 21: repealed, on 1 October 2012, by section 211(4) of the Search and Surveillance Act 2012 (2012 No 24).

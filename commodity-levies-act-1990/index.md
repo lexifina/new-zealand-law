@@ -29,9 +29,9 @@
 - [Section 17: Power of auditors to require production of records](sections/0017-power-of-auditors-to-require-production-of-records.md)
 - [Section 18: Assessment of performance of industry organisations](sections/0018-assessment-of-performance-of-industry-organisations.md)
 - [Section 19: Power of search](sections/0019-power-of-search.md)
-- [Section 20: Powers conferred by warrant](sections/0020-powers-conferred-by-warrant.md)
-- [Section 21: Warrant to be produced](sections/0021-warrant-to-be-produced.md)
-- [Section 22: Other duties of person who executes a warrant](sections/0022-other-duties-of-person-who-executes-a-warrant.md)
+- [Section 20: Powers conferred by warrant](sections/0020-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 21: Warrant to be produced](sections/0021-warrant-to-be-produced.md) *(repealed)*
+- [Section 22: Other duties of person who executes a warrant](sections/0022-other-duties-of-person-who-executes-a-warrant.md) *(repealed)*
 - [Section 23: Prohibition on obstruction](sections/0023-prohibition-on-obstruction.md)
 - [Section 24: Offences](sections/0024-offences.md)
 - [Section 25: Annual report and statements](sections/0025-annual-report-and-statements.md)

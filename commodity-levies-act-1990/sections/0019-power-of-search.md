@@ -1,12 +1,10 @@
 # Section 19: Power of search
 
-- **(1)** A District Court Judge, a Justice, a Community Magistrate, or a court Registrar (not being a constable) who, on an application in writing made on oath by a constable or designated person, is satisfied that there are reasonable grounds to believe that there is in any place any document, article, commodity, or thing that is evidence of the commission of an offence against this Act, may by warrant in the form set out in the Schedule authorise the constable or person to search the place.
+- **(1)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided in subpart 3 of Part 4 of that Act by a constable or designated person, is satisfied that there are reasonable grounds to believe that there is in any place any document, article, commodity, or thing that is evidence of the commission of an offence against this Act, may by warrant authorise the constable or person to search the place.
 
-- **(2)** A person who applies for a warrant shall, having made reasonable inquiries, disclose—
+- **(2)** Subject to subsection (2A), the provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
-  - **(a)** details of every previous application for a warrant to search the place that the person knows has been made within the preceding 28 days; and
-
-  - **(b)** the result of each application.
+- **(2A)** Despite subsection (2), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
 - **(3)** In this section a **designated person** means a person (being an auditor or a person employed in the Public Service) who is for the time being—
 
@@ -18,5 +16,8 @@
 
 ## History
 
+- Section 19(1): amended, on 1 October 2012, by section 211(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 19(1): amended, on 1 October 2012, by section 211(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 19(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 19(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 19(2): replaced, on 1 October 2012, by section 211(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 19(2A): inserted, on 1 October 2012, by section 211(3) of the Search and Surveillance Act 2012 (2012 No 24).
