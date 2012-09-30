@@ -103,9 +103,9 @@
 
 *Search and seizure of firearms*
 
-- [Section 60: Search of suspected persons and seizure of firearms, airguns, pistols, imitation firearms, restricted weapons, ammunition, or explosives](sections/0060-search-of-suspected-persons-and-seizure-of-firearms-airguns-pistols-im.md)
-- [Section 60A: Search of suspected persons and seizure of firearms in cases of domestic violence](sections/0060a-search-of-suspected-persons-and-seizure-of-firearms-in-cases-of-domest.md)
-- [Section 61: Search of land or buildings for firearms, airguns, pistols, imitation firearms, restricted weapons, ammunition, or explosives](sections/0061-search-of-land-or-buildings-for-firearms-airguns-pistols-imitation-fir.md)
+- [Section 60: Search of suspected persons and seizure of firearms, airguns, pistols, imitation firearms, restricted weapons, ammunition, or explosives](sections/0060-search-of-suspected-persons-and-seizure-of-firearms-airguns-pistols-im.md) *(repealed)*
+- [Section 60A: Search of suspected persons and seizure of firearms in cases of domestic violence](sections/0060a-search-of-suspected-persons-and-seizure-of-firearms-in-cases-of-domest.md) *(repealed)*
+- [Section 61: Search of land or buildings for firearms, airguns, pistols, imitation firearms, restricted weapons, ammunition, or explosives](sections/0061-search-of-land-or-buildings-for-firearms-airguns-pistols-imitation-fir.md) *(repealed)*
 
 *Appeals*
 

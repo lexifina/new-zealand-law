@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Arms Act 1983.
-The reprint incorporates all the amendments to the Act as at 1 August 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -32,7 +33,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 A number of editorial conventions are followed in the preparation of reprints.
 For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted.
-For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4: Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -79,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Search and Surveillance Act 2012 (2012 No 24): section 323
+
 Cluster Munitions Prohibition Act 2009 (2009 No 68): section 20
 
 Policing Act 2008 (2008 No 72): section 130(1)
@@ -93,11 +96,9 @@ Anti-Personnel Mines Prohibition Act 1998 (1998 No 111): sections 28, 30
 
 Postal Services Act 1998 (1998 No 2): section 62(1)
 
-Crimes Amendment Act (No 2) 1997 (1997 No 93): section 25
-
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 149
 
-Domestic Violence Act 1995 (1995 No 86): section 130(1), (2)
+Domestic Violence Act 1995 (1995 No 86): section 130(1)
 
 Arms Amendment Act 1992
 
