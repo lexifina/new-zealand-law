@@ -44,15 +44,13 @@
 
   **interception capability** means the capability to intercept a telecommunication as described in section 8
 
-  **interception warrant** means a warrant that is issued to a surveillance agency under any of the following enactments:
+  **interception warrant** means a warrant that is issued under any of the following enactments:
 
-  - **(a)** section 312C or section 312CB or section 312CD or section 312G of the Crimes Act 1961:
+  - **(a)** section 53 of the Search and Surveillance Act 2012:
 
-  - **(b)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
+  - **(b)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
 
-  - **(c)** section 15 or section 15B or section 19 of the Misuse of Drugs Amendment Act 1978:
-
-  - **(d)** section 17 of the Government Communications Security Bureau Act 2003
+  - **(c)** section 17 of the Government Communications Security Bureau Act 2003
 
   **law enforcement agency** means—
 
@@ -145,3 +143,7 @@
   - **(b)** includes a telephone device.
 
 - **(2)** In this Act, unless the context otherwise requires, **network**, **telecommunication**, **telecommunication link**, **telecommunications service**, and **telephone device** have the meanings given to them by section 5 of the Telecommunications Act 2001.
+
+## History
+
+- Section 3(1) *interception warrant*: replaced, on 1 October 2012, by section 340(2) of the Search and Surveillance Act 2012 (2012 No 24).
