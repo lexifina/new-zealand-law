@@ -7,3 +7,7 @@
 - **(3)** To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
 
 - **(4)** In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+## History
+
+- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by clause 3 of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).

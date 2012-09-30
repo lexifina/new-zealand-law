@@ -167,5 +167,3 @@
 |  |  | 63(1)(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
-
-> Schedule: during the transitional period, section 198 of the Summary Proceedings Act 1957 is, for the purposes of section 51(a)(i) of this Act, deemed to be an enactment specified in column 2, on 18 May 2012, pursuant to regulation 4 of the Search and Surveillance (Transitional Provision) Regulations 2012 (SR 2012/87).
