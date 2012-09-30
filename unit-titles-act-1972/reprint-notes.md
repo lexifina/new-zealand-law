@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Unit Titles Act 1972.
-The eprint incorporates all the amendments to the Act as at 20 June 2011.
+The eprint incorporates all the amendments to the Act as at 1 October 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,6 +25,6 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Unit Titles Act 2010
+Unit Titles Act 2010 (2010 No 22): section 218
 
 Property Law Act 2007 (2007 No 91): section 364(1)
