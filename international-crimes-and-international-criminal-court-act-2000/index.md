@@ -202,11 +202,11 @@
 
 - [Section 101: Request for search and seizure](sections/0101-request-for-search-and-seizure.md)
 - [Section 102: Issue of search warrant](sections/0102-issue-of-search-warrant.md)
-- [Section 103: Form and content of search warrant](sections/0103-form-and-content-of-search-warrant.md)
-- [Section 104: Powers conferred by warrant](sections/0104-powers-conferred-by-warrant.md)
-- [Section 105: Power to stop vehicles](sections/0105-power-to-stop-vehicles.md)
-- [Section 106: Person executing warrant to produce evidence of authority](sections/0106-person-executing-warrant-to-produce-evidence-of-authority.md)
-- [Section 107: Notice of execution of warrant](sections/0107-notice-of-execution-of-warrant.md)
+- [Section 103: Form and content of search warrant](sections/0103-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 104: Powers conferred by warrant](sections/0104-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 105: Power to stop vehicles](sections/0105-power-to-stop-vehicles.md) *(repealed)*
+- [Section 106: Person executing warrant to produce evidence of authority](sections/0106-person-executing-warrant-to-produce-evidence-of-authority.md) *(repealed)*
+- [Section 107: Report to Attorney-General on execution of warrant](sections/0107-report-to-attorney-general-on-execution-of-warrant.md)
 - [Section 108: Disposal of things seized](sections/0108-disposal-of-things-seized.md)
 
 *Provision of records and documents*

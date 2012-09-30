@@ -20,13 +20,13 @@
 
   - **(b)** requiring the Commissioner of Police or designated constable to deal with the thing in some other way.
 
-- **(4)** The Attorney-General must direct the Commissioner of Police or designated constable to return the thing seized to the person from whose possession it was seized as soon as practicable, if—
+- **(4)** Subject to section 155 of the Search and Surveillance Act 2012 (which applies with any necessary modifications), the Attorney-General must direct the Commissioner of Police or designated constable to return the thing seized to the person from whose possession it was seized as soon as practicable, if—
 
   - **(a)** the ICC advises that the thing is not required for the Prosecutor’s investigation or its proceeding; or
 
   - **(b)** no other direction is given by the Attorney-General before the expiry of 3 months from the day on which the thing was seized.
 
-- **(5)** Despite subsection (4), the Attorney-General may refuse to return the thing to the person from whom it was seized if—
+- **(5)** Despite subsection (4), but subject to section 154 of the Search and Surveillance Act 2012 (which applies with any necessary modifications), the Attorney-General may refuse to return the thing to the person from whom it was seized if—
 
   - **(a)** the thing is the subject of a dispute as to who is entitled to it; or
 
@@ -42,4 +42,6 @@
 - Section 108(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 108(3)(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 108(3)(b): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(4): amended, on 1 October 2012, by section 266(10) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 108(4): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(5): amended, on 1 October 2012, by section 266(11) of the Search and Surveillance Act 2012 (2012 No 24).
