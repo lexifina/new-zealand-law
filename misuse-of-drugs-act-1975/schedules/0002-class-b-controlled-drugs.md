@@ -124,19 +124,19 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 > Schedule 2 Part 2 clause 1 *Ephedrine*: inserted, on 8 September 2011, by section 8 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
-> Schedule 2 Part 2 clause 1 *N-ethyl MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+> Schedule 2 Part 2 clause 1 *N-ethyl MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Schedule 2 Part 2 clause 1 *N-hydroxy MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+> Schedule 2 Part 2 clause 1 *N-hydroxy MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 2 Part 2 clause 1 *MDMA*: repealed, on 9 September 2005, by clause 4(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
 > Schedule 2 Part 2 clause 1 *Methamphetamine*: repealed, on 30 May 2003, by clause 5(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-> Schedule 2 Part 2 clause 1 *4-methylaminorex*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+> Schedule 2 Part 2 clause 1 *4-methylaminorex*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 2 Part 2 clause 1 *4-methylthioamphetamine*: inserted, on 30 May 2003, by clause 5(3) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-> Schedule 2 Part 2 clause 1 *Norpseudoephedrine*: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+> Schedule 2 Part 2 clause 1 *Norpseudoephedrine*: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 2 Part 2 clause 1 *Pseudoephedrine*: inserted, on 8 September 2011, by section 8 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
@@ -196,7 +196,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Codoxime** (dihydrocodeinone-6-carboxymethyloxime)
 
-**Concentrate of poppy straw**—that is, the material arising when parts of any plant of the species*Papaver somniferum* have entered a process for the concentration of the alkaloids
+**Concentrate of poppy straw**—that is, the material arising when parts of any plant of the species *Papaver somniferum* have entered a process for the concentration of the alkaloids
 
 **Dextromoramide** ((+)-4-[2-methyl-4-oxo-3,3-diphenyl-4-(1-pyrrolidinyl) butyl] morpholine)
 

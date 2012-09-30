@@ -35,8 +35,8 @@
 - [Section 15: False statements](sections/0015-false-statements.md)
 - [Section 16: Obstruction of officers](sections/0016-obstruction-of-officers.md)
 - [Section 17: Liability of principal for acts of agent, etc](sections/0017-liability-of-principal-for-acts-of-agent-etc.md)
-- [Section 18: Search and seizure](sections/0018-search-and-seizure.md)
-- [Section 18A: Internal search of person under arrest](sections/0018a-internal-search-of-person-under-arrest.md)
+- [Section 18: Seizing and destroying prohibited plants and seeds](sections/0018-seizing-and-destroying-prohibited-plants-and-seeds.md)
+- [Section 18A: Internal search of person under arrest](sections/0018a-internal-search-of-person-under-arrest.md) *(repealed)*
 - [Section 19: Power to demand production of records and to inspect stocks of controlled drugs](sections/0019-power-to-demand-production-of-records-and-to-inspect-stocks-of-control.md)
 - [Section 20: Statements regarding drug dependent persons](sections/0020-statements-regarding-drug-dependent-persons.md)
 - [Section 21: Power of court to restrict publication of name of controlled drug](sections/0021-power-of-court-to-restrict-publication-of-name-of-controlled-drug.md)

@@ -26,5 +26,5 @@
 
 - Section 32(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 32(4): added, on 7 January 1981, by section 4 of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
-- Section 35(5): replaced, on 1 August 2012, by section 4 of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
-- Section 35(6): inserted, on 1 August 2012, by section 4 of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
+- Section 32(5): replaced, on 1 August 2012, by section 4 of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
+- Section 32(6): inserted, on 1 August 2012, by section 4 of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
