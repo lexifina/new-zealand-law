@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Wine Act 2003.
-The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
 Wine Amendment Act 2012
+
+Search and Surveillance Act 2012 (2012 No 24): section 310
 
 Policing Act 2008 (2008 No 72): section 116(a)(ii)
 

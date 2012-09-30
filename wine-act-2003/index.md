@@ -285,5 +285,5 @@
 
 ### Schedules
 
-- [Schedule 1: Form of search warrant](schedules/0001-form-of-search-warrant.md)
+- [Schedule 1: Form of search warrant](schedules/0001-form-of-search-warrant.md) *(repealed)*
 - [Schedule 2: Amendments to Alcohol Advisory Council Act 1976](schedules/0002-amendments-to-alcohol-advisory-council-act-1976.md)

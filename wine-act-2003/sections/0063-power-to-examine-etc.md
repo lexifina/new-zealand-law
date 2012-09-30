@@ -24,5 +24,12 @@
 
 - **(2)** A wine officer must return any documents or records removed under subsection (1)(b)(i) within such time as is reasonable to allow for their copying.
 
-- **(3)** A wine officer may call on any person to assist him or her in the exercise of his or her powers under this section.
+- **(2A)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subparts 2, 3, and 8, and sections 118 and 119) apply.
+
+- **(3)** A wine officer may call on any person to assist him or her in the exercise of his or her powers under any of paragraphs (c) to (f) of subsection (1).
   Any such person may act only under the supervision and in accordance with the instructions of the wine officer.
+
+## History
+
+- Section 63(2A): inserted, on 1 October 2012, by section 310(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 63(3): amended, on 1 October 2012, by section 310(6) of the Search and Surveillance Act 2012 (2012 No 24).
