@@ -14,13 +14,9 @@
 
   - **(d)** order the person in charge of the place to identify and hold any agricultural compound for up to 5 working days.
 
-- **(3)** Every ACVM officer exercising any of the powers conferred by this section must, at the time of exercising that power and thereafter on request, produce—
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subparts 2 and 3, sections 118 and 119, and subpart 8) apply.
 
-  - **(a)** evidence of that person’s appointment as an ACVM officer; and
-
-  - **(b)** evidence of that person’s identity.
-
-- **(4)** An ACVM officer may take any person on to the place to assist him or her with the inspection.
+- **(4)**
 
 - **(5)** Nothing in this section limits or affects the privilege against self-incrimination.
 
@@ -29,6 +25,5 @@
 - Section 64(1): substituted, on 18 October 2007, by section 38(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(1A): inserted, on 18 October 2007, by section 38(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(2): amended, on 18 October 2007, by section 38(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 64(3): amended, on 18 October 2007, by section 38(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 64(3)(a): amended, on 18 October 2007, by section 38(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 64(4): amended, on 18 October 2007, by section 38(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 64(3): replaced, on 1 October 2012, by section 183 of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 64(4): repealed, on 1 October 2012, by section 183 of the Search and Surveillance Act 2012 (2012 No 24).

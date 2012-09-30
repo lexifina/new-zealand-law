@@ -249,7 +249,7 @@
 
 *Amendments, repeals, and revocations*
 
-- [Section 84: Amendment of Schedule 1](sections/0084-amendment-of-schedule-1.md)
+- [Section 84: Amendment of Schedule 1](sections/0084-amendment-of-schedule-1.md) *(repealed)*
 - [Section 85: Amendments to other Acts](sections/0085-amendments-to-other-acts.md)
 - [Section 86: Repeals and revocations](sections/0086-repeals-and-revocations.md)
 
@@ -311,7 +311,7 @@
 
 ### Schedules
 
-- [Schedule 1: Search warrant](schedules/0001-search-warrant.md)
+- [Schedule 1: Search warrant](schedules/0001-search-warrant.md) *(repealed)*
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Regulations and orders revoked](schedules/0004-regulations-and-orders-revoked.md)
