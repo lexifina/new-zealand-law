@@ -20,7 +20,7 @@ The following provisions of the Commerce Act 1986 apply with all necessary modif
 
 - **(i)** section 98A (power to search):
 
-- **(j)** sections 98B to 98G (relating to warrants, etc):
+- **(j)** section 98G (relating to warrants, etc):
 
 - **(k)** section 99 (powers of Commission to take evidence):
 
@@ -41,4 +41,5 @@ The following provisions of the Commerce Act 1986 apply with all necessary modif
 ## History
 
 - Section 145(a): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 145(j): amended, on 1 October 2012, by section 230(7) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 145(o): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

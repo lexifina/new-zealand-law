@@ -125,8 +125,8 @@
 *Search warrants*
 
 - [Section 29I: Issue of search warrant](sections/0029i-issue-of-search-warrant.md)
-- [Section 29J: Entry and search powers when executing warrant](sections/0029j-entry-and-search-powers-when-executing-warrant.md)
-- [Section 29K: Requirements when executing warrant](sections/0029k-requirements-when-executing-warrant.md)
+- [Section 29J: Entry and search powers when executing warrant](sections/0029j-entry-and-search-powers-when-executing-warrant.md) *(repealed)*
+- [Section 29K: Requirements when executing warrant](sections/0029k-requirements-when-executing-warrant.md) *(repealed)*
 - [Section 29L: Disposal of property seized under search warrant](sections/0029l-disposal-of-property-seized-under-search-warrant.md)
 
 *Enforcement*
@@ -479,7 +479,7 @@
 - [Schedule 5A: Designated markets following expiry of initial and interim licences](schedules/0005a-designated-markets-following-expiry-of-initial-and-interim-licences.md)
 - [Schedule 5B: Rules for allocation of export licences to multiple participants for designated markets in Schedule 5A](schedules/0005b-rules-for-allocation-of-export-licences-to-multiple-participants-for-d.md)
 - [Schedule 5C: Form of statutory declaration](schedules/0005c-form-of-statutory-declaration.md)
-- [Schedule 5D: Search warrant](schedules/0005d-search-warrant.md)
+- [Schedule 5D: Search warrant](schedules/0005d-search-warrant.md) *(repealed)*
 - [Schedule 5E: Incorporation of material by reference in regulations](schedules/0005e-incorporation-of-material-by-reference-in-regulations/index.md)
 - [Schedule 6: Orders revoked](schedules/0006-orders-revoked.md)
 - [Schedule 7: Enactments amended](schedules/0007-enactments-amended.md)
