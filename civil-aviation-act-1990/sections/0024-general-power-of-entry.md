@@ -28,9 +28,11 @@
 
 - **(3A)** The right of access and the powers conferred by any of subsections (1) to (3) may not be used to gain a right of access to, to inspect, or to require the production or surrender of a record specified in paragraph (a) or paragraph (b) of section 14C(2) of the Transport Accident Investigation Commission Act 1990.
 
-- **(4)** Nothing in subsection (1) or subsection (2) shall confer on any person the power to enter any dwellinghouse, or any marae or building associated with a marae, unless the entry is authorised by a warrant given by a judicial officer on written application on oath, which shall not be granted unless the judicial officer is satisfied that the entry is essential to enable the inspection to be carried out.
+- **(4)** Nothing in subsection (1) or subsection (2) shall confer on any person the power to enter any dwellinghouse, or any marae or building associated with a marae, unless the entry is authorised by a warrant given by an issuing officer on application in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012, which must not be granted unless the issuing officer is satisfied that the entry is essential to enable the inspection to be carried out.
 
-- **(5)** Every warrant issued under subsection (4) shall be directed to a named person and shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and the period of validity shall be shown in the warrant.
+- **(5)** Subject to subsections (5A), (6), and (7), subparts 1, 3, 4, 5, 7, 9, and 10 of the Search and Surveillance Act 2012 apply in relation to the issue of a warrant under subsection (4) and its execution.
+
+- **(5A)** Despite subsection (5), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
 - **(6)** Every person exercising the power of entry conferred by subsection (1) or subsection (2) shall carry a warrant of authority issued by the Director specifying—
 
@@ -61,6 +63,9 @@
 - Section 24(3)(a): amended, on 30 March 2007, by section 14(6) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(3)(b): substituted, on 30 March 2007, by section 14(7) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(3A): inserted, on 10 September 1999, by section 10 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 24(4): amended, on 1 October 2012, by section 210(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 24(5): replaced, on 1 October 2012, by section 210(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 24(5A): inserted, on 1 October 2012, by section 210(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 24(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 24(6)(b): amended, on 30 March 2007, by section 14(8) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(6)(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
