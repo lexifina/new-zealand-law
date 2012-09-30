@@ -1247,7 +1247,7 @@
 
 - [Section DX 1: Testamentary annuities](sections/dx-0001-testamentary-annuities.md)
 - [Section DX 2: Tax credits: conduit financing arrangements](sections/dx-0002-tax-credits-conduit-financing-arrangements.md) *(repealed)*
-- [Section DX 3: Tax credits: supplementary dividend holding companies](sections/dx-0003-tax-credits-supplementary-dividend-holding-companies.md)
+- [Section DX 3: Tax credits: supplementary dividend holding companies](sections/dx-0003-tax-credits-supplementary-dividend-holding-companies.md) *(repealed)*
 
 #### Subpart DZ: Terminating provisions
 

@@ -1,11 +1,7 @@
 # Section DX 3: Tax credits: supplementary dividend holding companies
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies when a supplementary dividend holding company derives a supplementary dividend in relation to which its annual total deduction is allocated as described in section LP 10 (Limitation on deductions).
+## History
 
-### Limited deduction
-
-- **(2)** Despite section BD 4 (Allocation of deductions to particular income years), the company is allowed a deduction for the expenditure for an income year only to the extent set out in section LP 10(1).
-
-*Defined in this Act: annual total deduction, deduction, income year, supplementary dividend holding company*
+- Section DX 3: repealed, on 1 October 2012 (applying for the 2013–14 and later income years), by section 17(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
