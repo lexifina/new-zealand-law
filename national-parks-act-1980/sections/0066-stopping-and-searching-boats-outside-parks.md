@@ -8,9 +8,9 @@
 
   - **(c)** arrest without warrant any person whom he has good cause to suspect of having committed such an offence.
 
-- **(2)** Any authorised officer may exercise the powers conferred on him by subsection (1) with the aid of such assistants as he considers to be necessary for the purpose.
+- **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply.
 
-- **(3)** When exercising any power conferred by subsection (1), an authorised officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+- **(3)**
 
 - **(4)** Every person commits an offence against this Act who in any way prevents or attempts to prevent any authorised officer or any assistant of any authorised officer from exercising any power conferred by this section.
 
@@ -32,4 +32,5 @@
 
 - Section 66(1)(a): amended, on 10 April 1990, by section 126(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 66(1)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 66(3): replaced, on 10 April 1990, by section 126(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 66(2): replaced, on 1 October 2012, by section 285(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 66(3): repealed, on 1 October 2012, by section 285(7) of the Search and Surveillance Act 2012 (2012 No 24).

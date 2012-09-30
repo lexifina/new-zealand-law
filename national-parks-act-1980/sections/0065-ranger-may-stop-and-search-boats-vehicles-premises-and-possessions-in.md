@@ -10,9 +10,9 @@
 
   - **(b)** in the presence of the owner or other person in possession, open and search any parcel, package, case, bag, luggage, or other container in or on that vehicle, riding or pack animal, boat, aircraft, tent, caravan, hut, or bach.
 
-- **(2)** When exercising any power conferred by this section, a ranger shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+- **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3 and sections 118 and 119) apply.
 
 ## History
 
 - Section 65(1): amended, on 10 April 1990, by section 125(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 65(2): inserted, on 10 April 1990, by section 125(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 65(2): replaced, on 1 October 2012, by section 285(6) of the Search and Surveillance Act 2012 (2012 No 24).
