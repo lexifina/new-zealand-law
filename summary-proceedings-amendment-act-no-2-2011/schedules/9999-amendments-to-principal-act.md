@@ -224,18 +224,6 @@ Unless otherwise stated in section 78B or Part 3, the provisions of the Criminal
 
 Repeal.
 
-### Section 198B(6)
-
-Omit summary.
-
-### Section 199(4)(a)
-
-Repeal and substitute:
-
-- **(a)** in any case until the expiration of the time prescribed by subpart 3 of Part 6 of the Criminal Procedure Act 2011 for the filing of a notice of appeal or of an application for leave to appeal; and
-
-.
-
 ### Sections 201 and 202
 
 Repeal.
@@ -291,3 +279,5 @@ Repeal.
 ### Schedules 1 to 4
 
 Repeal.
+
+> Schedule: amended, on 1 October 2012, by section 338 of the Search and Surveillance Act 2012 (2012 No 24).

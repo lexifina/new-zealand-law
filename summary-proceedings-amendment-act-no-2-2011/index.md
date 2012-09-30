@@ -12,7 +12,7 @@
 - [Section 6: Expiry of section 4](sections/0006-expiry-of-section-4.md)
 - [Section 7: Other amendments to principal Act](sections/0007-other-amendments-to-principal-act.md)
 - [Section 8: Transitional provision relating to enforcement of fines](sections/0008-transitional-provision-relating-to-enforcement-of-fines.md)
-- [Section 9: Repeal of sections 19 and 20 of Summary Proceedings Amendment Act (No 2) 2008](sections/0009-repeal-of-sections-19-and-20-of-summary-proceedings-amendment-act-no-2.md)
+- [Section 9: Repeal of sections 19 and 20 of Summary Proceedings Amendment Act (No 2) 2008](sections/0009-repeal-of-sections-19-and-20-of-summary-proceedings-amendment-act-no-2.md)
 
 ### Schedules
 
