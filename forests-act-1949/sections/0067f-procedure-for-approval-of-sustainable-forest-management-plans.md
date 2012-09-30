@@ -12,7 +12,7 @@
 
 ## History
 
-- Part 3A (comprising sections 67A to 67V) was inserted, as from 1 July 1993, by section 3 Forests Amendment Act 1993 (1993 No 7).
-- Subsection (1) was substituted, as from 20 May 2004, by section 9(1) Forests Amendment Act 2004 (2004 No 49).
-- Subsection (1A) was inserted, as from 20 May 2004, by section 9(1) Forests Amendment Act 2004 (2004 No 49).
-- Subsection (2) was amended, as from 20 May 2004, by section 9(2) Forests Amendment Act 2004 (2004 No 49), by substituting the words area of indigenous forest land specified in the plan as the area of land to which the plan applies for the words land concerned.
+- Section 67F: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+- Section 67F(1): replaced, on 20 May 2004, by section 9(1) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67F(1A): inserted, on 20 May 2004, by section 9(1) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67F(2): amended, on 20 May 2004, by section 9(2) of the Forests Amendment Act 2004 (2004 No 49).

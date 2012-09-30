@@ -18,9 +18,9 @@
 
     - **(ii)** of the quantity of each species of indigenous timber (excluding roots) capable of being milled standing on the area of land specified in the permit; and
 
-  - **(b)** of more than the following volumes of indigenous timber:—
+  - **(b)** of more than the following volumes of indigenous timber:
 
-    - **(i)** 250 cubic metres of podocarp or kauri or shade-tolerant, exposure-sensitive, broadleaved hard-wood species; and
+    - **(i)** 250 cubic metres of podocarp or kauri or shade-tolerant, exposure-sensitive, broadleaved hardwood species; and
 
     - **(ii)** 500 cubic metres of beech or other light-demanding hardwood species.
 
@@ -40,14 +40,8 @@
 
   - **(a)** to every proposal under this section as if it were a draft sustainable forest management plan; and
 
-  - **(b)** to every permit under this section as if it were a sustain-able forest management plan.
+  - **(b)** to every permit under this section as if it were a sustainable forest management plan.
 
 ## History
 
-- Part 3A (comprising sections 67A to 67V) was inserted, as from 1 July 1993, by section 3 Forests Amendment Act 1993 (1993 No 7).
-- Subsection (2) was amended, as from 30 March 1995, by section 6(1)(a) Forests Amendment Act 1995 (1995 No 10) by inserting the words shall have effect for a period of 10 years and.
-- Subsection (2)(a) was amended, as from 30 March 1995, by section 6(1)(b) Forests Amendment Act 1995 (1995 No 10) by inserting the words , irrespective of its quality.
-- Subsection (3) was amended, as from 30 March 1995, by section 6(2)(a) Forests Amendment Act 1995 (1995 No 10) by inserting the word indigenous.
-- Subsection (3) was further amended, as from 30 March 1995, by section 6(2)(b) Forests Amendment Act 1995 (1995 No 10) by inserting the words , irrespective of its quality.
-- Subsection (7) was substituted, as from 30 March 1995, by section 6(3) Forests Amendment Act 1995 (1995 No 10).
-- Section 67M was substituted, as from 20 May 2004, by section 14(1) Forests Amendment Act 2004 (2004 No 49).
+- Section 67M: replaced, on 20 May 2004, by section 14(1) of the Forests Amendment Act 2004 (2004 No 49).

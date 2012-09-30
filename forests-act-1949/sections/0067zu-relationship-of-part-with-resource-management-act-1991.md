@@ -4,4 +4,4 @@ Nothing in this Part derogates from any provision of the Resource Management Act
 
 ## History
 
-- Part 3B (comprising sections 67W to 67ZU) was inserted, as from 14 November 2006, by section 31(4) Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZU: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).

@@ -1,6 +1,6 @@
 # Section 67E: Sustainable forest management plans
 
-- **(1)** For the purposes of this Part of this Act, the Secretary may approve sustainable forest management plans under section 67F of this Act.
+- **(1)** For the purposes of this Part, the Secretary may approve sustainable forest management plans under section 67F.
 
 - **(2)** A sustainable forest management plan applies to the area or areas of indigenous forest land specified in that plan.
 
@@ -16,5 +16,6 @@
 
 ## History
 
-- Part 3A (comprising sections 67A to 67V) was inserted, as from 1 July 1993, by section 3 Forests Amendment Act 1993 (1993 No 7).
-- Subsections (2) and (3) were substituted, as from 20 May 2004, by section 8 Forests Amendment Act 2004 (2004 No 49).
+- Section 67E: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+- Section 67E(2): replaced, on 20 May 2004, by section 8 of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67E(3): replaced, on 20 May 2004, by section 8 of the Forests Amendment Act 2004 (2004 No 49).

@@ -9,75 +9,92 @@
 
 ### Part 1: Administration
 
-- [Section 3: Ministry of Agriculture and Forestry](sections/0003-ministry-of-agriculture-and-forestry.md)
+- [Section 3: Minister of Forestry](sections/0003-minister-of-forestry.md)
 - [Section 4: Delegation of Minister's powers](sections/0004-delegation-of-minister-s-powers.md) *(repealed)*
 - [Section 4A: Delegation of powers by Secretary](sections/0004a-delegation-of-powers-by-secretary.md) *(repealed)*
-- [Section 5](sections/0005.md) *(repealed)*
-- [Section 6](sections/0006.md) *(repealed)*
-- [Section 7](sections/0007.md) *(repealed)*
-- [Section 8](sections/0008.md) *(repealed)*
+- [Section 5: New Zealand Forest Service](sections/0005-new-zealand-forest-service.md) *(repealed)*
+- [Section 6: Conservancies](sections/0006-conservancies.md) *(repealed)*
+- [Section 7: Director-General of Forests](sections/0007-director-general-of-forests.md) *(repealed)*
+- [Section 8: Appointment of Conservators of Forests](sections/0008-appointment-of-conservators-of-forests.md) *(repealed)*
 - [Section 9: Deputy of Secretary](sections/0009-deputy-of-secretary.md) *(repealed)*
 - [Section 10: Appointment of other officers](sections/0010-appointment-of-other-officers.md)
-- [Section 11: Forestry Officers](sections/0011-forestry-officers.md)
-- [Section 12](sections/0012.md) *(repealed)*
-- [Section 13: Protection of Forestry Officers, etc](sections/0013-protection-of-forestry-officers-etc.md)
-- [Section 14](sections/0014.md) *(repealed)*
+- [Section 11: Forestry officers](sections/0011-forestry-officers.md)
+- [Section 12: Officers not eligible to hold licence or lease under this Act](sections/0012-officers-not-eligible-to-hold-licence-or-lease-under-this-act.md) *(repealed)*
+- [Section 13: Protection of forestry officers, etc](sections/0013-protection-of-forestry-officers-etc.md)
+- [Section 14: Functions of the Forest Service](sections/0014-functions-of-the-forest-service.md) *(repealed)*
 - [Section 15: Powers of Minister](sections/0015-powers-of-minister.md)
-- [Section 15A](sections/0015a.md) *(repealed)*
+- [Section 15A: Powers in respect of leased land](sections/0015a-powers-in-respect-of-leased-land.md) *(repealed)*
 - [Section 15B: Collection and disclosure of statistical information](sections/0015b-collection-and-disclosure-of-statistical-information.md)
 
 *Financial provisions*
 
 - [Section 16: Receipts and expenditure](sections/0016-receipts-and-expenditure.md)
-- [Section 17](sections/0017.md) *(repealed)*
+- [Section 17: Proportion of timber royalties applicable for roadmaking in certain cases](sections/0017-proportion-of-timber-royalties-applicable-for-roadmaking-in-certain-ca.md) *(repealed)*
 
 ### Part 2: State forest land
 
-- [Section 18](sections/0018.md) *(repealed)*
-- [Section 19](sections/0019.md) *(repealed)*
-- [Section 20](sections/0020.md) *(repealed)*
-- [Section 21](sections/0021.md) *(repealed)*
-- [Section 22](sections/0022.md) *(repealed)*
-- [Section 23](sections/0023.md) *(repealed)*
-- [Section 24](sections/0024.md) *(repealed)*
-- [Section 25](sections/0025.md) *(repealed)*
-- [Section 26](sections/0026.md) *(repealed)*
-- [Section 27](sections/0027.md) *(repealed)*
-- [Section 28](sections/0028.md) *(repealed)*
-- [Section 29](sections/0029.md) *(repealed)*
-- [Section 30](sections/0030.md) *(repealed)*
-- [Section 31](sections/0031.md) *(repealed)*
-- [Section 32](sections/0032.md) *(repealed)*
-- [Section 33](sections/0033.md) *(repealed)*
-- [Section 34](sections/0034.md) *(repealed)*
-- [Section 35](sections/0035.md) *(repealed)*
-- [Section 36](sections/0036.md) *(repealed)*
-- [Section 37](sections/0037.md) *(repealed)*
-- [Section 38](sections/0038.md) *(repealed)*
-- [Section 39](sections/0039.md) *(repealed)*
-- [Section 40](sections/0040.md) *(repealed)*
-- [Section 41](sections/0041.md) *(repealed)*
-- [Section 42](sections/0042.md) *(repealed)*
-- [Section 43](sections/0043.md) *(repealed)*
-- [Section 44](sections/0044.md) *(repealed)*
-- [Section 45](sections/0045.md) *(repealed)*
-- [Section 46](sections/0046.md) *(repealed)*
-- [Section 47](sections/0047.md) *(repealed)*
-- [Section 48](sections/0048.md) *(repealed)*
-- [Section 49](sections/0049.md) *(repealed)*
-- [Section 50](sections/0050.md) *(repealed)*
-- [Section 51](sections/0051.md) *(repealed)*
-- [Section 52](sections/0052.md) *(repealed)*
-- [Section 53](sections/0053.md) *(repealed)*
+> Heading: repealed, on 1 April 1987, pursuant to section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+
+> Heading: repealed, on 1 April 1987, pursuant to section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+
+> Heading: repealed, on 20 October 1955, pursuant to section 62(1) of the Forest and Rural Fires Act 1955 (1955 No 44).
+
+- [Section 18: Minister may set apart land as State forest land](sections/0018-minister-may-set-apart-land-as-state-forest-land.md) *(repealed)*
+- [Section 18A: Certificates of title for State forest land](sections/0018a-certificates-of-title-for-state-forest-land.md) *(repealed)*
+- [Section 19: Effect of setting apart land as State forest land](sections/0019-effect-of-setting-apart-land-as-state-forest-land.md) *(repealed)*
+- [Section 20: Forest sanctuaries](sections/0020-forest-sanctuaries.md) *(repealed)*
+- [Section 21: Errors of description in Proclamations may be amended](sections/0021-errors-of-description-in-proclamations-may-be-amended.md) *(repealed)*
+- [Section 22: Exchanges of land and forest produce](sections/0022-exchanges-of-land-and-forest-produce.md) *(repealed)*
+- [Section 23: Fencing of State forest land](sections/0023-fencing-of-state-forest-land.md) *(repealed)*
+- [Section 24: State forest land not to be dealt with except pursuant to this Act](sections/0024-state-forest-land-not-to-be-dealt-with-except-pursuant-to-this-act.md) *(repealed)*
+- [Section 25: Maps of State forest land to be prepared and recorded](sections/0025-maps-of-state-forest-land-to-be-prepared-and-recorded.md) *(repealed)*
+- [Section 26: Working plans](sections/0026-working-plans.md) *(repealed)*
+- [Section 27: Forest produce presumed to be the property of the Crown](sections/0027-forest-produce-presumed-to-be-the-property-of-the-crown.md) *(repealed)*
+- [Section 28: Property in forest produce not to pass until paid for](sections/0028-property-in-forest-produce-not-to-pass-until-paid-for.md) *(repealed)*
+- [Section 29: Power to sell by auction without licence as auctioneer](sections/0029-power-to-sell-by-auction-without-licence-as-auctioneer.md) *(repealed)*
+
+*Licenses, leases, permits, etc*
+
+- [Section 30: Power to grant licences, leases, permits, etc](sections/0030-power-to-grant-licences-leases-permits-etc.md) *(repealed)*
+- [Section 31: Licences](sections/0031-licences.md) *(repealed)*
+- [Section 32: Leases](sections/0032-leases.md) *(repealed)*
+- [Section 33: Permits](sections/0033-permits.md) *(repealed)*
+- [Section 34: Service tenancies](sections/0034-service-tenancies.md) *(repealed)*
+- [Section 35: Mining privileges and coal-mining rights](sections/0035-mining-privileges-and-coal-mining-rights.md) *(repealed)*
+- [Section 36: Timber-cutting leases or licences over coal-bearing lands in State forests](sections/0036-timber-cutting-leases-or-licences-over-coal-bearing-lands-in-state-for.md) *(repealed)*
+- [Section 37: Minister to enforce obligations of licensee, etc](sections/0037-minister-to-enforce-obligations-of-licensee-etc.md) *(repealed)*
+- [Section 38: Boundaries to be kept clear](sections/0038-boundaries-to-be-kept-clear.md) *(repealed)*
+- [Section 39: Forfeiture of forest produce not removed during currency of licence](sections/0039-forfeiture-of-forest-produce-not-removed-during-currency-of-licence.md) *(repealed)*
+- [Section 40: Forfeiture of licences, etc](sections/0040-forfeiture-of-licences-etc.md) *(repealed)*
+- [Section 41: Production of licence, etc, on demand](sections/0041-production-of-licence-etc-on-demand.md) *(repealed)*
+- [Section 41A: Seizure of firearms](sections/0041a-seizure-of-firearms.md) *(repealed)*
+- [Section 42: Power of entry on land](sections/0042-power-of-entry-on-land.md) *(repealed)*
+
+*Seizure of forest produce*
+
+- [Section 43: Seizure of forest produce](sections/0043-seizure-of-forest-produce.md) *(repealed)*
+- [Section 44: Procedure subsequent to seizure](sections/0044-procedure-subsequent-to-seizure.md) *(repealed)*
+- [Section 45: Disposal of forfeited produce](sections/0045-disposal-of-forfeited-produce.md) *(repealed)*
+
+*Protection of State forest land against fire*
+
+- [Section 46: Unlawful lighting of fires on State forest land](sections/0046-unlawful-lighting-of-fires-on-state-forest-land.md) *(repealed)*
+- [Section 47: Offence to leave burning or smouldering substance](sections/0047-offence-to-leave-burning-or-smouldering-substance.md) *(repealed)*
+- [Section 48: Right holders to provide firefighting equipment](sections/0048-right-holders-to-provide-firefighting-equipment.md) *(repealed)*
+- [Section 49: Duty to endeavour to extinguish fires](sections/0049-duty-to-endeavour-to-extinguish-fires.md) *(repealed)*
+- [Section 50: Offence not to comply with 2 last preceding sections](sections/0050-offence-not-to-comply-with-2-last-preceding-sections.md) *(repealed)*
+- [Section 51: Requisition of assistance to extinguish fires](sections/0051-requisition-of-assistance-to-extinguish-fires.md) *(repealed)*
+- [Section 52: Costs of firefighting](sections/0052-costs-of-firefighting.md) *(repealed)*
+- [Section 53: Operation of Forest and Rural Fires Act 1947](sections/0053-operation-of-forest-and-rural-fires-act-1947.md) *(repealed)*
 
 *Offences*
 
 - [Section 54: False entries or returns](sections/0054-false-entries-or-returns.md)
-- [Section 55](sections/0055.md) *(repealed)*
-- [Section 56](sections/0056.md) *(repealed)*
-- [Section 57](sections/0057.md) *(repealed)*
-- [Section 58](sections/0058.md) *(repealed)*
-- [Section 59: Offences with respect to Forestry Officers](sections/0059-offences-with-respect-to-forestry-officers.md)
+- [Section 55: Unlawful cutting or removal of forest produce](sections/0055-unlawful-cutting-or-removal-of-forest-produce.md) *(repealed)*
+- [Section 56: Unlawful interference with property of Crown](sections/0056-unlawful-interference-with-property-of-crown.md) *(repealed)*
+- [Section 57: Offences with respect to State forest land and wildlife thereon](sections/0057-offences-with-respect-to-state-forest-land-and-wildlife-thereon.md) *(repealed)*
+- [Section 58: Cattle trespassing on State forest land may be destroyed](sections/0058-cattle-trespassing-on-state-forest-land-may-be-destroyed.md) *(repealed)*
+- [Section 59: Offences with respect to forestry officers](sections/0059-offences-with-respect-to-forestry-officers.md)
 - [Section 60: Other offences](sections/0060-other-offences.md)
 - [Section 61: General penalty for offences](sections/0061-general-penalty-for-offences.md)
 - [Section 62: Liability for loss or damage](sections/0062-liability-for-loss-or-damage.md)
@@ -85,25 +102,39 @@
 
 ### Part 2A: Use of State forest land for public recreation
 
-- [Section 63A](sections/0063a.md) *(repealed)*
-- [Section 63B](sections/0063b.md) *(repealed)*
-- [Section 63C](sections/0063c.md) *(repealed)*
-- [Section 63D](sections/0063d.md) *(repealed)*
-- [Section 63E](sections/0063e.md) *(repealed)*
-- [Section 63F](sections/0063f.md) *(repealed)*
-- [Section 63G](sections/0063g.md) *(repealed)*
-- [Section 63H](sections/0063h.md) *(repealed)*
+> Part 2A: repealed (with effect on 1 April 1987), on 1 July 1987, pursuant to section 11(1) of the Forests Amendment Act 1987 (1987 No 118).
 
-### Part 3: Forest Service administration of private forests
+- [Section 63A: Recreation areas](sections/0063a-recreation-areas.md) *(repealed)*
+- [Section 63B: Establishment of State forest parks](sections/0063b-establishment-of-state-forest-parks.md) *(repealed)*
+- [Section 63C: Management plans for State forest parks](sections/0063c-management-plans-for-state-forest-parks.md) *(repealed)*
+- [Section 63D: Open indigenous State forests](sections/0063d-open-indigenous-state-forests.md) *(repealed)*
+- [Section 63E: Wilderness areas](sections/0063e-wilderness-areas.md) *(repealed)*
+- [Section 63F: Regulations as to use of State forest land for public recreation](sections/0063f-regulations-as-to-use-of-state-forest-land-for-public-recreation.md) *(repealed)*
+- [Section 63G: Offences](sections/0063g-offences.md) *(repealed)*
+- [Section 63H: Application of other Parts of this Act](sections/0063h-application-of-other-parts-of-this-act.md) *(repealed)*
+
+### Part 3: Ministry of Forestry administration of private forests
+
+> Part 3 heading: amended, on 1 April 1987, by section 2(2)(b).
 
 - [Section 64: Minister of Forestry may act as agent for owner of private forest](sections/0064-minister-of-forestry-may-act-as-agent-for-owner-of-private-forest.md)
-- [Section 65](sections/0065.md) *(repealed)*
-- [Section 66](sections/0066.md) *(repealed)*
-- [Section 67](sections/0067.md) *(repealed)*
+- [Section 65: Sale of Maori-owned forest](sections/0065-sale-of-maori-owned-forest.md) *(repealed)*
+- [Section 66: Administration of certain timber-bearing land in Buller Coalfield Reserve](sections/0066-administration-of-certain-timber-bearing-land-in-buller-coalfield-rese.md) *(repealed)*
+- [Section 67: Revenue under last preceding section](sections/0067-revenue-under-last-preceding-section.md) *(repealed)*
 
 ### Part 3A: Provisions relating to indigenous forests
 
-> Part 3A (comprising sections 67A to 67V) was inserted, as from 1 July 1993, by section 3 Forests Amendment Act 1993 (1993 No 7).
+> Part 3A: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+
+> Heading: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+
+> Heading: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+
+> Heading: inserted, on 20 May 2004, by section 7 of the Forests Amendment Act 2004 (2004 No 49).
+
+> Heading: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+
+> Heading: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
 
 - [Section 67A: Part binds the Crown](sections/0067a-part-binds-the-crown.md)
 - [Section 67AB: Part does not permit felling or harvesting other than in accordance with relevant enactment](sections/0067ab-part-does-not-permit-felling-or-harvesting-other-than-in-accordance-wi.md)
@@ -148,12 +179,14 @@
 
 ### Part 3B: Mechanism allowing landowners to access value created by Kyoto Protocol of carbon sequestration on land through establishment of forest sink covenants
 
-> Part 3B (comprising sections 67W to 67ZU) was inserted, as from 14 November 2006, by section 31(4) Climate Change Response Amendment Act 2006 (2006 No 59).
+> Part 3B: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 
 - [Section 67W: Purpose of Part](sections/0067w-purpose-of-part.md)
 - [Section 67X: Interpretation of Part](sections/0067x-interpretation-of-part.md)
 
 #### Subpart 1: Forest sink covenants
+
+> Subpart 1: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 
 - [Section 67Y: Regulation-making powers for forest sink covenants](sections/0067y-regulation-making-powers-for-forest-sink-covenants.md)
 - [Section 67Z: Content of forest sink covenants](sections/0067z-content-of-forest-sink-covenants.md)
@@ -166,6 +199,8 @@
 - [Section 67ZG: Minister must give notice to Registrar-General of Land if forest sink covenants are varied, cancelled, or terminated](sections/0067zg-minister-must-give-notice-to-registrar-general-of-land-if-forest-sink.md)
 
 #### Subpart 2: Cost recovery
+
+> Subpart 2: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 
 - [Section 67ZH: Principles of cost recovery](sections/0067zh-principles-of-cost-recovery.md)
 - [Section 67ZI: Methods of cost recovery](sections/0067zi-methods-of-cost-recovery.md)
@@ -185,14 +220,11 @@
 ### Part 4: Miscellaneous provisions
 
 - [Section 68: Annual report](sections/0068-annual-report.md) *(repealed)*
-- [Section 68A: Supply contracts](sections/0068a-supply-contracts.md) *(repealed)*
-- [Section 68B: Effect of registration of supply contract](sections/0068b-effect-of-registration-of-supply-contract.md) *(repealed)*
-- [Section 68C: Registration of discharge of supply contract](sections/0068c-registration-of-discharge-of-supply-contract.md) *(repealed)*
 - [Section 69: Control of injurious importations and exportations](sections/0069-control-of-injurious-importations-and-exportations.md) *(repealed)*
 - [Section 70: Regulations as to control and eradication of diseases affecting trees, etc](sections/0070-regulations-as-to-control-and-eradication-of-diseases-affecting-trees.md) *(repealed)*
-- [Section 70A: Compensation for destruction of diseased trees](sections/0070a-compensation-for-destruction-of-diseased-trees.md) *(repealed)*
+- [Section 70A: Compensation for destruction](sections/0070a-compensation-for-destruction.md) *(repealed)*
 - [Section 71: Plants Act 1970 not affected](sections/0071-plants-act-1970-not-affected.md) *(repealed)*
-- [Section 71A](sections/0071a.md) *(repealed)*
+- [Section 71A: Regulations as to establishment and powers of Timber Preservation Authority](sections/0071a-regulations-as-to-establishment-and-powers-of-timber-preservation-auth.md) *(repealed)*
 - [Section 71B: Restrictions on exercise of power of entry](sections/0071b-restrictions-on-exercise-of-power-of-entry.md)
 - [Section 71C: Powers relating to ships](sections/0071c-powers-relating-to-ships.md) *(repealed)*
 - [Section 72: Regulations](sections/0072-regulations.md)
@@ -202,4 +234,4 @@
 ### Schedules
 
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
-- [Schedule 2: Provisions relating to sustainable forest management plans](schedules/0002-provisions-relating-to-sustainable-forest-management-plans.md)
+- [Schedule 2: Provisions relating to sustainable forest management plans](schedules/0002-provisions-relating-to-sustainable-forest-management-plans/index.md)

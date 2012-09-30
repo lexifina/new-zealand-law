@@ -1,52 +1,57 @@
 # Section 71B: Restrictions on exercise of power of entry
 
-- **(1)** Notwithstanding any other provision of this Act but subject to subsection (2) of this section, any provision in this Act or any regulations made under this Act giving any person the power to enter any land or premises, vehicle, conveyance, ship, vessel, aircraft, bulk cargo container, railway, or drilling rig without the consent of the owner or occupier shall be subject to the following conditions:
+- **(1)** Notwithstanding any other provision of this Act but subject to subsection (2), any provision in this Act or any regulations made under this Act giving any person the power to enter any land or premises, vehicle, conveyance, ship, vessel, aircraft, bulk cargo container, railway, or drilling rig without the consent of the owner or occupier shall be subject to Part 4 of the Search and Surveillance Act 2012 and to the following conditions:
 
-  - **(a)** Entry shall only be made by the person or class of persons specified in the relevant provision or any member of the Police authorised by the person or a member of that class of persons:
+  - **(a)** entry shall only be made by the person or class of persons specified in the relevant provision or any constable authorised by the person or a member of that class of persons:
 
-  - **(b)** Reasonable notice of the intention to enter shall be given unless the giving of the notice would defeat the purpose of the entry:
-
-  - **(c)** Entry shall be made at times reasonable in the circumstances:
-
-  - **(d)** The person entering shall carry a warrant of authority or be working under the direction of a person holding such authority which shall be produced on initial entry and, if requested, at any subsequent time:
-
-  - **(e)** Entry—
-
-    - **(i)** Into any dwellinghouse; and
-
-    - **(ii)** On to any land or into premises, vehicle, conveyance, ship, vessel, aircraft, railway, or drilling rig to obtain evidence of an offence—
-
-    shall be made following application in writing on oath by an authorised person to a District Court Judge, Justice of the Peace, Community Magistrate, or Registrar or Deputy Registrar of any Court, who, if he has reason to believe that entry is necessary, may issue a warrant directed to the authorised person by name directing him to enter for the stated purpose:
-
-  - **(f)** Every person shall have the same privileges in relation to—
-
-    - **(i)** The production to an authorised person of any books, accounts, vouchers, records, or documents; and
-
-    - **(ii)** The furnishing to any authorised person of any information or particulars; and
-
-    - **(iii)** The answering of any questions put by any authorised person under this Act—
-
-    as witnesses have in Courts of law.
-
-- **(2)** The conditions specified in subsection (1) of this section, other than that specified in paragraph (a) of that subsection, shall not apply in circumstances where there are reasonable grounds to believe—
-
-  - **(a)** That there is an immediate danger to life or property; or
-
-  - **(b)** That immediate entry is necessary to contain, eradicate, or prevent—
-
-    - **(i)**
-
-    - **(ii)** Fire,—
-
-    in order to avert serious damage to or destruction of any forest or forest produce:
+  - **(b)**
 
   - **(c)**
 
+  - **(d)**
+
+  - **(e)** entry—
+
+    - **(i)** into any dwellinghouse; and
+
+    - **(ii)** on to any land or into any premises, vehicle, conveyance, ship, vessel, aircraft, railway, or drilling rig to obtain evidence of an offence—
+
+    shall be made following application in writing in the manner provided for an application for a search warrant in Part 4 of the Search and Surveillance Act 2012 by an authorised person to an issuing officer, who, if he has reason to believe that entry is necessary, may issue a warrant directed to the authorised person by name directing him to enter for the stated purpose.
+
+  - **(f)**
+
+- **(2)** The conditions specified in subsection (1), other than that specified in paragraph (a) of that subsection, and the conditions set out in Part 4 of the Search and Surveillance Act 2012 relating to time of entry, notification of intention to enter, and evidence of identification or authorisation to enter, shall not apply in circumstances where there are reasonable grounds to believe—
+
+  - **(a)** that there is an immediate danger to life or property; or
+
+  - **(b)** that immediate entry is necessary to contain, eradicate, or prevent—
+
+    - **(i)**
+
+    - **(ii)** fire,—
+
+    in order to avert serious damage to or destruction of any forest or forest produce.
+
+  - **(c)**
+
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
+
+- **(4)** Despite subsection (3), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
+
 ## History
 
-- Section 71B was inserted by section 6(1) Forests Amendment Act 1983.
-- Subsection (1) was amended by section 16(a) Forests Amendment Act 1987.
-- Subsection (1) was amended by section 16(b) Forests Amendment Act 1987 by inserting the words bulk cargo container,.
-- Subsection (1)(e) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76) by inserting the words Community Magistrate,.
-- Subsection (2)(b)(i) was repealed, as from 8 July 2003, by section 28(2) Biosecurity Amendment Act 2003 (2003 No 38).
-- Subsection (2)(c) was repealed, as from 8 July 2003, by section 28(2) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 71B: inserted, on 16 December 1983, by section 6(1) of the Forests Amendment Act 1983 (1983 No 136).
+- Section 71B(1): amended, on 1 October 2012, by section 317(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 16(a) of the Forests Amendment Act 1987 (1987 No 118).
+- Section 71B(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 16(b) of the Forests Amendment Act 1987 (1987 No 118).
+- Section 71B(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 71B(1)(b): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)(c): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)(d): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)(e): amended, on 1 October 2012, by section 317(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)(f): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(2): amended, on 1 October 2012, by section 317(8) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(2)(b)(i): repealed, on 8 July 2003, by section 28(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 71B(2)(c): repealed, on 8 July 2003, by section 28(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 71B(3): inserted, on 1 October 2012, by section 317(9) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(4): inserted, on 1 October 2012, by section 317(9) of the Search and Surveillance Act 2012 (2012 No 24).

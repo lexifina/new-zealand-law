@@ -4,4 +4,4 @@ Any proceedings in respect of any offence committed against this Act, or for the
 
 ## History
 
-- Section 63 was amended by section 18 Forests Amendment Act 1976 by substituting the words in respect of any offence committed against this Act for the former words.
+- Section 63: amended, on 19 November 1976, by section 18 of the Forests Amendment Act 1976 (1976 No 45).

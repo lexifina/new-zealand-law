@@ -40,4 +40,4 @@ Without limiting the content of forest sink covenants, a forest sink covenant ma
 
 ## History
 
-- Part 3B (comprising sections 67W to 67ZU) was inserted, as from 14 November 2006, by section 31(4) Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67Z: inserted, on 14 November 2006, by section 31(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).

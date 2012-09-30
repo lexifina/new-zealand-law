@@ -1,6 +1,6 @@
 # Section 67DA: Forests on specified Maori land to which sawmill controls apply
 
-- **(1)** The Governor-General may from time to time, by Order in Council, specify forests on specified Maori land to which section 67D(l)(b)(i)(A) does not apply.
+- **(1)** The Governor-General may from time to time, by Order in Council, specify forests on specified Maori land to which section 67D(1)(b)(i)(A) does not apply.
 
 - **(2)** The Governor-General may make an Order in Council under subsection (1) in relation to a forest only if he or she is satisfied that the owner of the forest has agreed with the Minister to—
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 67DA was inserted, as from 20 May 2004, by section 7 Forests Amendment Act 2004 (2004 No 49).
+- Section 67DA: inserted, on 20 May 2004, by section 7 of the Forests Amendment Act 2004 (2004 No 49).

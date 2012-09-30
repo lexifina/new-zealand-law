@@ -4,4 +4,4 @@ Where any land is specified in a registered sustainable forest management plan o
 
 ## History
 
-- Section 67DB and its preceding heading were inserted, as from 20 May 2004, by section 7 Forests Amendment Act 2004 (2004 No 49).
+- Section 67DB: inserted, on 20 May 2004, by section 7 of the Forests Amendment Act 2004 (2004 No 49).

@@ -6,16 +6,16 @@
 
 - **(3)** All statistical information made available by the Secretary shall be arranged in such a manner as to prevent any particulars being identifiable by any person (other than the person by whom such particulars were supplied) as particulars relating to any particular person.
 
-- **(4)** Notwithstanding subsection (3) of this section the Secretary may disclose the following information:
+- **(4)** Notwithstanding subsection (3) the Secretary may disclose the following information:
 
-  - **(a)** Information supplied by a person in respect of which disclosure is consented to in writing by the person who supplied it:
+  - **(a)** information supplied by a person in respect of which disclosure is consented to in writing by the person who supplied it:
 
-  - **(b)** Information available to the public under any Act or public document:
+  - **(b)** information available to the public under any Act or public document:
 
-  - **(c)** Information supplied by a local authority.
+  - **(c)** information supplied by a local authority.
 
-- **(5)** Except in respect of a prosecution under this Act, no return or copy of a return made pursuant to this Act shall be disclosed or used as evidence in any proceedings whatever, and no Forestry Officer shall be compelled to give oral testimony in any proceedings regarding any return.
+- **(5)** Except in respect of a prosecution under this Act, no return or copy of a return made pursuant to this Act shall be disclosed or used as evidence in any proceedings whatever, and no forestry officer shall be compelled to give oral testimony in any proceedings regarding any return.
 
 ## History
 
-- Section 15B was inserted by section 7 Forests Amendment Act 1987.
+- Section 15B: inserted (with effect on 1 April 1987), on 1 July 1987, by section 7 of the Forests Amendment Act 1987 (1987 No 118).

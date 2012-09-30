@@ -4,4 +4,4 @@ In the case of land held, managed, or administered by the Crown under the Conser
 
 ## History
 
-- Section 67AB was inserted, as from 20 May 2004, by section 4(1) Forests Amendment Act 2004 (2004 No 49).
+- Section 67AB: inserted, on 20 May 2004, by section 4(1) of the Forests Amendment Act 2004 (2004 No 49).

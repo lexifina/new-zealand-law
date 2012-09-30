@@ -24,7 +24,7 @@
 
       - **(C)** for construction or maintenance of an access way or water impoundment, or for a purpose directly necessary or desirable for scientific research; or
 
-    - **(iii)** the timber was first milled before 1 July 1993; or
+    - **(iii)** the timber was first milled before 1 July 1993; or
 
     - **(iv)** the timber is salvaged timber that has been or will be harvested from an area of land that is not indigenous forest land; or
 
@@ -34,24 +34,21 @@
 
   - **(d)** the timber is a tree fern trunk, or is from a tree fern trunk, and has been or will be harvested, with the prior written approval of the Secretary, from an area of land that is not subject to either a registered sustainable forest management plan or a registered sustainable forest management permit:
 
-  - **(e)** the timber has been seized under section 67R and sold, released, or disposed of under section 67S and the Secretary has stated in writing that the person to whom the timber is sold, released, or disposed was not involved in the felling and harvesting of the timber in contravention of this Part.
+  - **(e)** the timber has been seized under section 67R and sold, released, or disposed of in accordance with section 67S and the provisions of subparts 1, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 and the Secretary has stated in writing that the person to whom the timber is sold, released, or disposed was not involved in the felling and harvesting of the timber in contravention of this Part.
 
 - **(2)** Before giving an approval under subsection (1)(d), the Secretary must be satisfied that the area concerned can continue to supply an annual or periodic non-diminishing yield of tree fern trunks in perpetuity, and that yield must include the harvesting of windthrown ferns or dead ferns as they become available.
 
 - **(3)** On the application of the owner of any area of land not subject to a sustainable forest management plan or a sustainable forest management permit, the Secretary may, in consultation with the Director-General of Conservation,—
 
-  - **(a)** Approve the harvesting and milling, for the owner's personal use, of not more than 50 cubic metres of indigenous timber (being roundwood) in any 10-year period; and
+  - **(a)** approve the harvesting and milling, for the owner's personal use, of not more than 50 cubic metres of indigenous timber (being roundwood) in any 10-year period; and
 
-  - **(b)** Define the area from which the timber may be harvested and milled.
+  - **(b)** define the area from which the timber may be harvested and milled.
 
 ## History
 
-- Part 3A (comprising sections 67A to 67V) was inserted, as from 1 July 1993, by section 3 Forests Amendment Act 1993 (1993 No 7). *See* section 7 of that Act for the transitional provisions relating to section 67D.
-- Subsection (1)(b)(i)(D) was inserted, as from 14 November 2006, by section 31(3) Climate Change Response Amendment Act 2006 (2006 No 59).
-- Subsection (1)(b)(ii)(B) was amended, as from 30 March 1995, by section 4(1) Forests Amendment Act 1995 (1995 No 10) by omitting the words as defined in the Crown Minerals Act 1991.
-- Subsection (1)(b)(vii)(B) was amended, as from 1 July 1994, by section 3 Forests Amendment Act 1994 (1994 No 33) by substituting the words permanently reserved under the South Island Landless Maori Act 1906 and having the status of Maori land or General land owned by Maori under Te Ture Whenua Maori Act 1993 for the words reserved under the South Island Landless Natives Act 1906.
-- Subsection (1)(b)(vii) was substituted, as from 30 March 1995, by section 4(2) Forests Amendment Act 1995 (1995 No 10). Section 3 Forests Amendment Act 1994 was consequentially repealed by section 4(4) Forests Amendment Act 1995.
-- Subsection (1)(b)(vii)(B) was substituted, as from 2 September 1996, by section 3 Forests Amendment Act (No 2) 1996 (1996 No 124).
-- Subsection (1)(b)(ix) was amended, as from 30 March 1995, by section 4(3) Forests Amendment Act 1995 (1995 No 10) by inserting the word registered.
-- Subsections (1) and (2) were substituted, as from 20 May 2004, by section 6(1) Forests Amendment Act 2004 (2004 No 49).
-- Subsection (3) was amended, as from 20 May 2004, by section 6(2) Forests Amendment Act 2004 (2004 No 49) by inserting the words or a sustainable forest management permit after the word plan.
+- Section 67D: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+- Section 67D(1): replaced, on 20 May 2004, by section 6(1) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67D(1)(b)(i)(D): inserted, on 14 November 2006, by section 31(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67D(1)(e): amended, on 1 October 2012, by section 317(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 67D(2): replaced, on 20 May 2004, by section 6(1) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67D(3): amended, on 20 May 2004, by section 6(2) of the Forests Amendment Act 2004 (2004 No 49).

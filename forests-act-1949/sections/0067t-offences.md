@@ -2,15 +2,15 @@
 
 Every person commits an offence who—
 
-- **(a)** Exports from New Zealand any indigenous timber in contravention of section 67C of this Act; or
+- **(a)** exports from New Zealand any indigenous timber in contravention of section 67C; or
 
-- **(b)** Mills any indigenous timber contrary to section 67D of this Act; or
+- **(b)** mills any indigenous timber contrary to section 67D; or
 
-- **(c)** Falsifies any milling records required under this Part of this Act; or
+- **(c)** falsifies any milling records required under this Part; or
 
-- **(d)** Contravenes any provision of a registered sustainable forest management plan or registered sustainable forest management permit; or
+- **(d)** contravenes any provision of a registered sustainable forest management plan or registered sustainable forest management permit; or
 
-- **(e)** Wilfully damages any indigenous timber in an area subject to a registered sustainable forest management plan or registered sustainable forest management permit; or
+- **(e)** wilfully damages any indigenous timber in an area subject to a registered sustainable forest management plan or registered sustainable forest management permit; or
 
 - **(f)** carries out work for the harvesting of timber (including, but not limited to, the felling of timber and the construction of roads, tracks, or landings) on an area of land subject to a registered sustainable forest management plan, or a registered sustainable forest management permit, other than in accordance with an annual logging plan approved under section 67H; or
 
@@ -20,15 +20,17 @@ Every person commits an offence who—
 
 - **(fc)** harvests or mills indigenous timber that is subject to an approval under section 67D(3) other than in accordance with the approval; or
 
-- **(g)** Fails to keep records required under section 67Q of this Act; or
+- **(g)** fails to keep records required under section 67Q; or
 
-- **(h)** Fails, without lawful excuse, to comply with the requirements of any Forestry Officer under this Part of this Act; or
+- **(h)** fails, without lawful excuse, to comply with the requirements of any forestry officer under this Part; or
 
-- **(i)** Gives to any Forestry Officer, under this Part of this Act, any particulars knowing that they are false or misleading in any material respect.
+- **(i)** gives to any forestry officer, under this Part, any particulars knowing that they are false or misleading in any material respect.
 
 ## History
 
-- Part 3A (comprising sections 67A to 67V) was inserted, as from 1 July 1993, by section 3 Forests Amendment Act 1993 (1993 No 7).
-- Paragraph (b) was amended, as from 30 March 1995, by section 7 Forests Amendment Act 1995 (1995 No 10) by substituting the word timber for the word logs.
-- Paragraph (f) was substituted, as from 20 May 2004, by section 17 Forests Amendment Act 2004 (2004 No 49).
-- Paragraphs (fa) to (fc) were inserted, as from 20 May 2004, by section 17 Forests Amendment Act 2004 (2004 No 49).
+- Section 67T: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
+- Section 67T(b): amended, on 30 March 1995, by section 7 of the Forests Amendment Act 1995 (1995 No 10).
+- Section 67T(f): replaced, on 20 May 2004, by section 17 of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67T(fa): inserted, on 20 May 2004, by section 17 of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67T(fb): inserted, on 20 May 2004, by section 17 of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67T(fc): inserted, on 20 May 2004, by section 17 of the Forests Amendment Act 2004 (2004 No 49).
