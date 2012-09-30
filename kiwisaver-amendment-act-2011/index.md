@@ -72,8 +72,8 @@
 - [Section 60: FMA must amend register](sections/0060-fma-must-amend-register.md)
 - [Section 61: Certain employer schemes to be restricted schemes](sections/0061-certain-employer-schemes-to-be-restricted-schemes.md)
 - [Section 62: Certain restricted-entry schemes to be restricted schemes](sections/0062-certain-restricted-entry-schemes-to-be-restricted-schemes.md)
-- [Section 63: Parties to trust deed may execute amendment to trust deed](sections/0063-parties-to-trust-deed-may-execute-amendment-to-trust-deed.md)
-- [Section 64: Conversion of umbrella trusts to separate trusts](sections/0064-conversion-of-umbrella-trusts-to-separate-trusts.md)
+- [Section 63: Parties to trust deed may execute amendment to trust deed](sections/0063-parties-to-trust-deed-may-execute-amendment-to-trust-deed.md) *(repealed)*
+- [Section 64: Conversion of umbrella trusts to separate trusts](sections/0064-conversion-of-umbrella-trusts-to-separate-trusts.md) *(repealed)*
 - [Section 65: Providers must notify existing members of changes](sections/0065-providers-must-notify-existing-members-of-changes.md)
 - [Section 66: Application of Securities Act 1978: promoter](sections/0066-application-of-securities-act-1978-promoter.md)
 - [Section 67: Application of Securities Act 1978: offer of securities to public](sections/0067-application-of-securities-act-1978-offer-of-securities-to-public.md)
