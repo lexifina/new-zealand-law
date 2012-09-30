@@ -1,11 +1,7 @@
 # Section 133: Warrant must be produced
 
-A person executing a warrant must—
+*[repealed]*
 
-- **(a)** have the warrant with him or her; and
+## History
 
-- **(b)** produce it on initial entry and, if requested, at any subsequent time; and
-
-- **(c)** identify himself or herself to the owner or occupier or person in charge of the place if that person is present; and
-
-- **(d)** produce evidence of his or her identity.
+- Section 133: repealed, on 1 October 2012, by section 284(4) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -1,9 +1,7 @@
 # Section 136: Matters that must be stated in list of documents
 
-A list under section 134 must state—
+*[repealed]*
 
-- **(a)** the documents, articles, and things that have been seized; and
+## History
 
-- **(b)** the location from where they were seized; and
-
-- **(c)** the location where they are being held.
+- Section 136: repealed, on 1 October 2012, by section 284(4) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -319,16 +319,16 @@
 *Search warrants*
 
 - [Section 130: Issue of warrant](sections/0130-issue-of-warrant.md)
-- [Section 131: Powers conferred by warrant](sections/0131-powers-conferred-by-warrant.md)
-- [Section 132: Form and content of search warrant](sections/0132-form-and-content-of-search-warrant.md)
-- [Section 133: Warrant must be produced](sections/0133-warrant-must-be-produced.md)
-- [Section 134: Other duties of person who executes warrant](sections/0134-other-duties-of-person-who-executes-warrant.md)
-- [Section 135: When alternative to list of seized documents may be provided](sections/0135-when-alternative-to-list-of-seized-documents-may-be-provided.md)
-- [Section 136: Matters that must be stated in list of documents](sections/0136-matters-that-must-be-stated-in-list-of-documents.md)
-- [Section 137: Duty to assist](sections/0137-duty-to-assist.md)
-- [Section 138: Power to inspect and take copies of documents, etc, obtained under warrant](sections/0138-power-to-inspect-and-take-copies-of-documents-etc-obtained-under-warra.md)
-- [Section 139: Disposal of things seized](sections/0139-disposal-of-things-seized.md)
-- [Section 140: Court order for disposal of things seized to be suspended on conviction](sections/0140-court-order-for-disposal-of-things-seized-to-be-suspended-on-convictio.md)
+- [Section 131: Powers conferred by warrant](sections/0131-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 132: Form and content of search warrant](sections/0132-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 133: Warrant must be produced](sections/0133-warrant-must-be-produced.md) *(repealed)*
+- [Section 134: Other duties of person who executes warrant](sections/0134-other-duties-of-person-who-executes-warrant.md) *(repealed)*
+- [Section 135: When alternative to list of seized documents may be provided](sections/0135-when-alternative-to-list-of-seized-documents-may-be-provided.md) *(repealed)*
+- [Section 136: Matters that must be stated in list of documents](sections/0136-matters-that-must-be-stated-in-list-of-documents.md) *(repealed)*
+- [Section 137: Duty to assist](sections/0137-duty-to-assist.md) *(repealed)*
+- [Section 138: Power to inspect and take copies of documents, etc, obtained under warrant](sections/0138-power-to-inspect-and-take-copies-of-documents-etc-obtained-under-warra.md) *(repealed)*
+- [Section 139: Disposal of things seized](sections/0139-disposal-of-things-seized.md) *(repealed)*
+- [Section 140: Court order for disposal of things seized to be suspended on conviction](sections/0140-court-order-for-disposal-of-things-seized-to-be-suspended-on-convictio.md) *(repealed)*
 
 ### Part 5: Miscellaneous provisions
 

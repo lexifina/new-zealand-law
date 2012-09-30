@@ -1,3 +1,7 @@
 # Section 138: Power to inspect and take copies of documents, etc, obtained under warrant
 
-The Registrar, or any person authorised by the Registrar for the purpose, may inspect and take copies of any documents or extracts from them obtained under a warrant.
+*[repealed]*
+
+## History
+
+- Section 138: repealed, on 1 October 2012, by section 284(4) of the Search and Surveillance Act 2012 (2012 No 24).
