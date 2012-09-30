@@ -148,14 +148,6 @@ Insert after section 243:
 
 A person charged with an offence against section 243(2) or (3) of this Act or section 12B of the Misuse of Drugs Act 1975 in respect of any property that is the proceeds of a serious offence may be charged whether or not the person who committed that serious offence has been charged or convicted or is amenable to justice
 
-### Section 312I(2)
-
-Omit summary.
-
-### Section 312K(2)
-
-Omit summary.
-
 ### Section 313
 
 Repeal.
@@ -163,18 +155,6 @@ Repeal.
 ### Section 314
 
 Repeal.
-
-### Section 314D(1)
-
-Omit summary.
-
-### Section 317AB(1)
-
-Omit summary.
-
-### Section 317B(7)
-
-Omit summary.
 
 ### Sections 321 to 344A and the headings above sections 321, 322, 328, and 344A
 
@@ -223,3 +203,5 @@ Subsection (3): omit read as a reference to an indictment or, as the case may re
 Form 3: repeal.
 
 Form 4: repeal.
+
+> Schedule: amended, on 1 October 2012, by section 326(2) of the Search and Surveillance Act 2012 (2012 No 24).
