@@ -1,50 +1,38 @@
 # Section 177: Search warrant
 
-- **(1)** If any District Court Judge, Justice, or Community Magistrate, or any Registrar (not being a constable), is satisfied, on application in writing made on oath, that there is reasonable ground for believing that—
+- **(1)** If an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) is satisfied, on an application made by a constable in the manner provided in subpart 3 of Part 4 of that Act, that there is reasonable ground for believing that—
 
   - **(a)** any liquor is being sold, or exposed or kept for sale, on any premises or conveyance in which that liquor may not lawfully be sold or exposed or kept for sale; or
 
   - **(b)** any premises or conveyance are or is being kept or used as a place of resort for the consumption of liquor in contravention of this Act,—
 
-  the Judge, Justice, Community Magistrate, or Registrar may issue a warrant in the prescribed form to search the premises or conveyance.
+  the issuing officer may issue a warrant in the prescribed form to search the premises or conveyance.
 
-- **(2)** The applicant for a search warrant shall include in the application details, so far as they are known to the applicant after making reasonable enquiries, of—
+- **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
-  - **(a)** any other application for a warrant under this section to search the premises or conveyance made within the preceding period of 28 days; and
+- **(3)**
 
-  - **(b)** the result of that other application.
+- **(4)**
 
-- **(3)** Every search warrant shall be directed either to a constable by name or to every constable, but, in either case, the warrant may be executed by any constable.
+- **(5)**
 
-- **(4)** The Judge, Justice, Community Magistrate, or Registrar, on issuing a search warrant, may impose such reasonable conditions on its execution as he or she thinks fit.
+- **(6)**
 
-- **(5)** Any constable may call any person to assist him or her in the execution of a search warrant.
+- **(7)**
 
-- **(6)** Every search warrant shall, subject to any conditions imposed under subsection (4), authorise the constable who is executing it, and any person called by that constable to assist,—
+- **(8)**
 
-  - **(a)** to enter the premises on 1 occasion within 14 days of the date of the issue of the warrant at any time that is reasonable in the circumstances; and
-
-  - **(b)** to use such force, both for making entry (whether by breaking open doors or otherwise) and for breaking open any thing on the premises or conveyance, as is reasonable in the circumstances; and
-
-  - **(c)** to search for and seize any liquor, or any packages or containers containing or believed to contain any liquor, or any vessels used or believed to be used for the consumption of any liquor, or any other thing, found on the premises or conveyance and believed on reasonable grounds to have been involved in the commission of any offence specified in the warrant or any other offence against this Act.
-
-- **(7)** Any constable who executes a search warrant shall carry the warrant with him or her, and shall produce it for inspection—
-
-  - **(a)** on first entering the premises or conveyance to the person appearing to be in charge of the premises; and
-
-  - **(b)** whenever subsequently required to do so on the premises or conveyance by any other person appearing to be in charge of the premises or conveyance or any part of the premises or conveyance.
-
-- **(8)** Where the occupier of the premises or conveyance is not present at the time the search warrant is executed, the constable shall leave in a prominent place on the premises or conveyance a written statement of the time and date of the search, and of that constable's name and the address of the Police station to which enquiries should be made.
-
-- **(9)** Where any thing is seized in execution of a search warrant, the constable executing the warrant shall leave in a prominent place on the premises or conveyance, or send to the occupier within 10 working days after the date of the search, a written inventory of all things so seized.
+- **(9)**
 
 ## History
 
-- Section 177(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 177(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 177(4): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 177(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 177(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 177(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 177(8): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 177(9): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 177(1): amended, on 1 October 2012, by section 301(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(1): amended, on 1 October 2012, by section 301(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(2): replaced, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(3): repealed, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(4): repealed, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(5): repealed, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(6): repealed, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(7): repealed, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(8): repealed, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 177(9): repealed, on 1 October 2012, by section 301(3) of the Search and Surveillance Act 2012 (2012 No 24).
