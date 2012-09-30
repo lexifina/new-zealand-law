@@ -1,4 +1,4 @@
-# Section 8
+# Section 8: Analyst's certificate to be evidence of weight
 
 *[repealed]*
 

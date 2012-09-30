@@ -20,4 +20,4 @@
 
 ## History
 
-- Sections 12A to 12D were inserted, as from 22 June 2005, by section 25 Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12D: inserted, as from 22 June 2005, by section 25 Misuse of Drugs Amendment Act 2005 (2005 No 81).

@@ -8,22 +8,22 @@
 
 ### Part 1: Amendments to principal Act
 
-- [Section 2](sections/0002.md)
+- [Section 2: Functions of Minister](sections/0002-functions-of-minister.md)
 - [Section 3: Maximum penalties for dealing with controlled drugs increased](sections/0003-maximum-penalties-for-dealing-with-controlled-drugs-increased.md)
 - [Section 4: Conspiring to commit certain offences](sections/0004-conspiring-to-commit-certain-offences.md)
-- [Section 5](sections/0005.md) *(repealed)*
-- [Section 6](sections/0006.md)
-- [Section 7](sections/0007.md)
-- [Section 8](sections/0008.md) *(repealed)*
-- [Section 9](sections/0009.md)
+- [Section 5: Court to consider possibility of fine in addition to imprisonment](sections/0005-court-to-consider-possibility-of-fine-in-addition-to-imprisonment.md) *(repealed)*
+- [Section 6: Use of premises or vehicle](sections/0006-use-of-premises-or-vehicle.md)
+- [Section 7: Issue of usable quantity](sections/0007-issue-of-usable-quantity.md)
+- [Section 8: Analyst's certificate to be evidence of weight](sections/0008-analyst-s-certificate-to-be-evidence-of-weight.md) *(repealed)*
+- [Section 9: Protection of Police officers](sections/0009-protection-of-police-officers.md)
 
 ### Part 2: Special provisions relating to detection, enforcement, and sentencing
 
-> Heading: repealed, on 18 April 2012, by section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
+> Heading: repealed, on 18 April 2012, pursuant to section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
 
-> Heading: repealed, on 18 April 2012, by section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
+> Heading: repealed, on 18 April 2012, pursuant to section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
 
-> Heading: repealed, on 18 April 2012, by section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
+> Heading: repealed, on 18 April 2012, pursuant to section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
 
 > This heading was repealed, as from 30 June 2002, by section 182(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 
@@ -33,9 +33,9 @@
 *Special powers of Police and Customs officers*
 
 - [Section 12: Allowing delivery of unlawfully imported drugs or precursor substances for purpose of detection, etc](sections/0012-allowing-delivery-of-unlawfully-imported-drugs-or-precursor-substances.md)
-- [Section 12A: Searches relating to persons involved in delivery under section 12](sections/0012a-searches-relating-to-persons-involved-in-delivery-under-section-12.md)
-- [Section 12B: Seizure of items found during search under section 12A](sections/0012b-seizure-of-items-found-during-search-under-section-12a.md)
-- [Section 12C: Obligations on member of police or Customs officer conducting search under section 12A to identify self and power relied on](sections/0012c-obligations-on-member-of-police-or-customs-officer-conducting-search-u.md)
+- [Section 12A: Searches relating to persons involved in delivery under section 12](sections/0012a-searches-relating-to-persons-involved-in-delivery-under-section-12.md) *(repealed)*
+- [Section 12B: Seizure of items found during search under section 12A](sections/0012b-seizure-of-items-found-during-search-under-section-12a.md) *(repealed)*
+- [Section 12C: Obligations on member of police or Customs officer conducting search under section 12A to identify self and power relied on](sections/0012c-obligations-on-member-of-police-or-customs-officer-conducting-search-u.md) *(repealed)*
 - [Section 12D: International controlled delivery and liability for offences](sections/0012d-international-controlled-delivery-and-liability-for-offences.md)
 - [Section 13: Use of tracking devices by Police and Customs officers](sections/0013-use-of-tracking-devices-by-police-and-customs-officers.md) *(repealed)*
 

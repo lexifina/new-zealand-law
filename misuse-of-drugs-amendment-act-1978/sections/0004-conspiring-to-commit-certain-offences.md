@@ -1,6 +1,6 @@
 # Section 4: Conspiring to commit certain offences
 
-- **(1)** This subsection inserted subs (2A) in s 6 of the principal Act.
+- **(1)** This subsection inserted subsection (2A) in s 6 of the principal Act.
 
 - **(2)**
 

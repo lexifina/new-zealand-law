@@ -1,4 +1,4 @@
-# Section 5
+# Section 5: Court to consider possibility of fine in addition to imprisonment
 
 *[repealed]*
 
