@@ -94,14 +94,14 @@
 *Search warrants*
 
 - [Section 48: Issue of search warrants](sections/0048-issue-of-search-warrants.md)
-- [Section 49: Form and content of search warrant](sections/0049-form-and-content-of-search-warrant.md)
-- [Section 50: Powers conferred by warrant](sections/0050-powers-conferred-by-warrant.md)
-- [Section 50A: Power to stop vehicles](sections/0050a-power-to-stop-vehicles.md)
+- [Section 49: Form and content of search warrant](sections/0049-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 50: Powers conferred by warrant](sections/0050-powers-conferred-by-warrant.md) *(repealed)*
+- [Section 50A: Power to stop vehicles](sections/0050a-power-to-stop-vehicles.md) *(repealed)*
 
 *Execution of search warrants*
 
-- [Section 51: Person executing warrant to produce evidence of authority](sections/0051-person-executing-warrant-to-produce-evidence-of-authority.md)
-- [Section 52: Notice to owner or occupier of execution of warrant](sections/0052-notice-to-owner-or-occupier-of-execution-of-warrant.md)
+- [Section 51: Person executing warrant to produce evidence of authority](sections/0051-person-executing-warrant-to-produce-evidence-of-authority.md) *(repealed)*
+- [Section 52: Notice to owner or occupier of execution of warrant](sections/0052-notice-to-owner-or-occupier-of-execution-of-warrant.md) *(repealed)*
 - [Section 53: Certificate to Tribunal of execution of warrant](sections/0053-certificate-to-tribunal-of-execution-of-warrant.md)
 
 *Arrest*
