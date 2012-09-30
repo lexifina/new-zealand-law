@@ -2,7 +2,7 @@
 
 - **(1)** The general scheme and effect of the provisions governing overseas investments in fishing quota are as follows:
 
-  - **(a)** their interpretation is covered by section 57Aof this Act and Part 1 of the Overseas Investment Act 2005:
+  - **(a)** their interpretation is covered by section 57A of this Act and Part 1 of the Overseas Investment Act 2005:
 
   - **(b)** when consent is required and the criteria for consent are stated in sections 57B to 57I:
 

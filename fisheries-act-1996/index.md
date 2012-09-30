@@ -599,6 +599,7 @@
 
 - [Section 199: Powers of entry and examination for regulatory purposes](sections/0199-powers-of-entry-and-examination-for-regulatory-purposes.md)
 - [Section 199A: Powers of entry and search for law enforcement purposes](sections/0199a-powers-of-entry-and-search-for-law-enforcement-purposes.md)
+- [Section 199B: Application of Part 4 of Search and Surveillance Act 2012](sections/0199b-application-of-part-4-of-search-and-surveillance-act-2012.md)
 - [Section 200: Conditions relating to exercise of powers of entry, etc](sections/0200-conditions-relating-to-exercise-of-powers-of-entry-etc.md)
 - [Section 201: Power to question persons and require production of documents](sections/0201-power-to-question-persons-and-require-production-of-documents.md)
 - [Section 202: Powers for purpose of ascertaining financial status or interest in forfeit property of certain persons](sections/0202-powers-for-purpose-of-ascertaining-financial-status-or-interest-in-for.md)
@@ -625,10 +626,10 @@
 
 *Provisions relating to seized property*
 
-- [Section 208: Chief executive may release seized property under bond](sections/0208-chief-executive-may-release-seized-property-under-bond.md)
-- [Section 209: Seized property to be held by the Crown if not released](sections/0209-seized-property-to-be-held-by-the-crown-if-not-released.md)
-- [Section 210: Crown to release seized property in certain circumstances](sections/0210-crown-to-release-seized-property-in-certain-circumstances.md)
-- [Section 211: Seized property forfeited to the Crown if ownership not established](sections/0211-seized-property-forfeited-to-the-crown-if-ownership-not-established.md)
+- [Section 208: Chief executive may release seized property under bond](sections/0208-chief-executive-may-release-seized-property-under-bond.md) *(repealed)*
+- [Section 209: Seized property to be held by the Crown if not released](sections/0209-seized-property-to-be-held-by-the-crown-if-not-released.md) *(repealed)*
+- [Section 210: Crown to release seized property in certain circumstances](sections/0210-crown-to-release-seized-property-in-certain-circumstances.md) *(repealed)*
+- [Section 211: Seized property forfeited to the Crown if ownership not established](sections/0211-seized-property-forfeited-to-the-crown-if-ownership-not-established.md) *(repealed)*
 - [Section 212: Chief executive may sell perishable seized property](sections/0212-chief-executive-may-sell-perishable-seized-property.md)
 - [Section 213: Protection of the Crown](sections/0213-protection-of-the-crown.md)
 

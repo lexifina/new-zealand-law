@@ -1,7 +1,7 @@
 # Section 209: Seized property to be held by the Crown if not released
 
-All property seized under section 207 and (if applicable) the proceeds from the sale of any such property under section 212, except where such property or proceeds have been forfeited to the Crown under section 211, shall, subject to section 208(1), be held in the custody of the Crown—
+*[repealed]*
 
-- **(a)** until a decision is made not to lay any information or charge for any alleged offence in respect of which the property was seized; or
+## History
 
-- **(b)** if a charge or information is laid for an offence in respect of which the property was seized, until the completion of such proceedings, and, if the property is forfeit, until the disposal of the property under this Act or such sooner time as the court may determine.
+- Section 209: repealed, on 1 October 2012, by section 251(1) of the Search and Surveillance Act 2012 (2012 No 24).

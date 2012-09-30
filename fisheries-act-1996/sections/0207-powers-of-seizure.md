@@ -8,8 +8,14 @@
 
   - **(c)** any article, record, document, or thing which he or she believes on reasonable grounds is evidence of the commission of an offence against this Act.
 
-- **(2)** Any property seized under subsection (1) shall be delivered into the custody of the chief executive.
+- **(2)** Subparts 1, 5, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
 
-- **(3)** Any documents to which section 198A of the Summary Proceedings Act 1957 applies that are seized by a fishery officer under this section shall be dealt with in accordance with section 198A of that Act, and the provisions of that section, with any necessary modifications, shall apply accordingly.
+- **(3)**
 
-- **(4)** The decision whether to lay any information or charge for an alleged offence in respect of which any property is seized under subsection (1) shall be made as soon as reasonably practicable after the property is seized.
+- **(4)**
+
+## History
+
+- Section 207(2): replaced, on 1 October 2012, by section 250(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 207(3): repealed, on 1 October 2012, by section 250(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 207(4): repealed, on 1 October 2012, by section 250(7) of the Search and Surveillance Act 2012 (2012 No 24).

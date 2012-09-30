@@ -2,38 +2,6 @@
 
 *Made under s 200*
 
-*I am satisfied* having considered:
+## History
 
-- **(a)** an application made in writing on oath/affirmation,
-
-- **(b)** an oral application made on oath/affirmation,
-
-*that there are reasonable grounds for requiring entry to*:
-
-[*insert address or description of dwelling place, curtilage, or enclosed garden of such a dwelling place, or Maori reservation*]
-
-*because*:
-
-- **(a)** the administration and enforcement of the Fisheries Act 1996 requires such entry; or
-
-- **(b)** there are reasonable grounds to believe that an offence is being or has been committed against the Fisheries Act 1996, namely: [*insert details of alleged offence*]
-
-and that the following things are at the place specified above:
-
-[*insert details of things in respect of which entry is sought*].
-
-### This is to authorise
-
-[*insert name(s) of fishery officer(s)*]
-
-or any other fishery officer, at any time, within 30 days [*or insert other time period*], from the date of this Authority, to enter the said dwelling place, curtilage, or enclosed garden of such dwelling place, or Maori reservation, with the aid of such assistants as are necessary, for the purpose of exercising his/her lawful powers under the Fisheries Act 1996.
-
-This Authorisation authorises entry on 1/..... [*delete whichever does not apply*] occasion within the time period specified.
-
-The requirements of section 200(4)(e) of the Fisheries Act 1996, shall/shall not [*delete whichever does not apply*] apply in respect of the execution of this Authority.
-
-I [*name*] give this Authority under section 200 of the Fisheries Act 1996, at [*place*], [*date*].
-
-District Court Judge/Justice of the Peace/Community Magistrate/Registrar of a District Court.
-
-> Schedule 7: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Schedule 7: repealed, on 1 October 2012, by section 252 of the Search and Surveillance Act 2012 (2012 No 24).
