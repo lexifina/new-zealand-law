@@ -1,7 +1,7 @@
 # Section 120: Dealing with property seized by enforcement officers
 
-Section 199 of the Summary Proceedings Act 1957 applies, with the necessary modifications, to any property seized by any enforcement officer as if—
+*[repealed]*
 
-- **(a)** the reference in that section to section 198 of that Act were a reference to section 119 or section 137 of this Act; and
+## History
 
-- **(b)** references in that section to a constable were references to an enforcement officer.
+- Section 120: repealed, on 1 October 2012, by section 255(4) of the Search and Surveillance Act 2012 (2012 No 24).

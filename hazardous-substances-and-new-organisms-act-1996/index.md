@@ -317,7 +317,7 @@
 - [Section 117: Strict liability and defences](sections/0117-strict-liability-and-defences.md)
 - [Section 118: Fines to be paid to territorial authority instituting prosecution](sections/0118-fines-to-be-paid-to-territorial-authority-instituting-prosecution.md)
 - [Section 119: Search warrants](sections/0119-search-warrants.md)
-- [Section 120: Dealing with property seized by enforcement officers](sections/0120-dealing-with-property-seized-by-enforcement-officers.md)
+- [Section 120: Dealing with property seized by enforcement officers](sections/0120-dealing-with-property-seized-by-enforcement-officers.md) *(repealed)*
 - [Section 121: Application of Customs and Excise Act 1996 to hazardous substance imported in breach of this Act](sections/0121-application-of-customs-and-excise-act-1996-to-hazardous-substance-impo.md)
 - [Section 122: Power to require hazardous substance to leave New Zealand](sections/0122-power-to-require-hazardous-substance-to-leave-new-zealand.md)
 - [Section 123: Declaration that organism not genetically modified](sections/0123-declaration-that-organism-not-genetically-modified.md)
