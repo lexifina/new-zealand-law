@@ -1,17 +1,7 @@
 # Section 76: Disposal of things seized
 
-- **(1)** In any proceedings for an offence relating to any thing seized under warrant, a court may order, either at the trial or hearing or on an application, that it be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
+*[repealed]*
 
-- **(2)** Any member of the Police or an enforcement officer may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
+## History
 
-- **(3)** An application under subsection (2) must be made on notice to any person known to have an interest in the thing.
-
-- **(4)** On an application under subsection (2), the Judge may make any order that a court may make under subsection (1).
-
-- **(5)** If proceedings for an offence relating to the thing are not brought within 3 months of seizure, any person claiming to be entitled to it may, after the expiry of that period, apply to a Judge for an order that it be delivered to him or her.
-
-- **(6)** On any such application, the Judge may—
-
-  - **(a)** adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
-
-  - **(b)** make any order that a court may make under subsection (1).
+- Section 76: repealed, on 1 October 2012, by section 272(8) of the Search and Surveillance Act 2012 (2012 No 24).

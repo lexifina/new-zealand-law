@@ -1,3 +1,7 @@
 # Section 74: Duty to assist
 
-The occupier or person in charge of the place that a person authorised by a warrant enters for the purpose of searching must provide that person with all reasonable facilities and assistance in executing the warrant.
+*[repealed]*
+
+## History
+
+- Section 74: repealed, on 1 October 2012, by section 272(8) of the Search and Surveillance Act 2012 (2012 No 24).

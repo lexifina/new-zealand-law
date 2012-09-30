@@ -132,14 +132,14 @@
 
 - [Section 67: Issue of warrant](sections/0067-issue-of-warrant.md)
 - [Section 68: Powers conferred by warrant](sections/0068-powers-conferred-by-warrant.md)
-- [Section 69: Form and content of search warrant](sections/0069-form-and-content-of-search-warrant.md)
-- [Section 70: Warrant must be produced](sections/0070-warrant-must-be-produced.md)
-- [Section 71: Other duties of person who executes warrant](sections/0071-other-duties-of-person-who-executes-warrant.md)
-- [Section 72: When alternative to list of seized things may be provided](sections/0072-when-alternative-to-list-of-seized-things-may-be-provided.md)
-- [Section 73: Matters that must be stated in list of documents](sections/0073-matters-that-must-be-stated-in-list-of-documents.md)
-- [Section 74: Duty to assist](sections/0074-duty-to-assist.md)
-- [Section 75: Power to inspect and take copies of documents, etc, obtained under warrant](sections/0075-power-to-inspect-and-take-copies-of-documents-etc-obtained-under-warra.md)
-- [Section 76: Disposal of things seized](sections/0076-disposal-of-things-seized.md)
+- [Section 69: Form and content of search warrant](sections/0069-form-and-content-of-search-warrant.md) *(repealed)*
+- [Section 70: Warrant must be produced](sections/0070-warrant-must-be-produced.md) *(repealed)*
+- [Section 71: Other duties of person who executes warrant](sections/0071-other-duties-of-person-who-executes-warrant.md) *(repealed)*
+- [Section 72: When alternative to list of seized things may be provided](sections/0072-when-alternative-to-list-of-seized-things-may-be-provided.md) *(repealed)*
+- [Section 73: Matters that must be stated in list of documents](sections/0073-matters-that-must-be-stated-in-list-of-documents.md) *(repealed)*
+- [Section 74: Duty to assist](sections/0074-duty-to-assist.md) *(repealed)*
+- [Section 75: Power to inspect and take copies of documents, etc, obtained under warrant](sections/0075-power-to-inspect-and-take-copies-of-documents-etc-obtained-under-warra.md) *(repealed)*
+- [Section 76: Disposal of things seized](sections/0076-disposal-of-things-seized.md) *(repealed)*
 - [Section 77: Uncovering or disposal of things covered](sections/0077-uncovering-or-disposal-of-things-covered.md)
 - [Section 78: Court order to be suspended on conviction](sections/0078-court-order-to-be-suspended-on-conviction.md)
 

@@ -1,9 +1,7 @@
 # Section 73: Matters that must be stated in list of documents
 
-A list under section 71 must state—
+*[repealed]*
 
-- **(a)** the things that have been seized; and
+## History
 
-- **(b)** the location from where they were seized; and
-
-- **(c)** the location where they are being held.
+- Section 73: repealed, on 1 October 2012, by section 272(8) of the Search and Surveillance Act 2012 (2012 No 24).

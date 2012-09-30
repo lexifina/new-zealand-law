@@ -1,23 +1,19 @@
 # Section 68: Powers conferred by warrant
 
-- **(1)** A warrant authorises the person named in it—
+- **(1)** Without limiting the powers conferred by any warrant issued under section 67(1), and subject to any conditions specified by the issuing officer, every warrant issued under that section authorises a person authorised to execute it to search for and cover any thing that the warrant authorises to be covered.
 
-  - **(a)** to enter and search the place, vehicle, or thing specified in the warrant on 1 occasion within 14 days of the date of issue of the warrant at a time that is reasonable in the circumstances:
+- **(1A)** In applying the provisions of Part 4 of the Search and Surveillance Act 2012, any requirement in that Part to provide details or other information in relation to a thing that is seized is to be taken to include the same requirement in relation to a thing that is covered.
 
-  - **(b)** to use any assistance that is reasonable in the circumstances:
+- **(2)** The power conferred by a warrant to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the Police.
 
-  - **(c)** to use any force for gaining entry and for breaking open any article or thing that is reasonable in the circumstances:
+- **(3)**
 
-  - **(d)** to search for and seize any thing that the warrant authorises the person who is executing the warrant to search for and seize:
+- **(4)**
 
-  - **(e)** to search for and cover any thing that the warrant authorises the person who is executing the warrant to search for and cover:
+## History
 
-  - **(f)** if necessary, to take copies of documents, or extracts from documents, that the warrant authorises the person who is executing the warrant to copy:
-
-  - **(g)** if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
-
-- **(2)** The power in subsection (1) to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the Police.
-
-- **(3)** A person assisting the person executing the warrant also has the powers referred to in subsection (1)(c) to (f).
-
-- **(4)** The warrant must be executed in accordance with any reasonable conditions that may be specified in the warrant when it is issued.
+- Section 68(1): replaced, on 1 October 2012, by section 272(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1A): inserted, on 1 October 2012, by section 272(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(2): amended, on 1 October 2012, by section 272(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(3): repealed, on 1 October 2012, by section 272(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(4): repealed, on 1 October 2012, by section 272(7) of the Search and Surveillance Act 2012 (2012 No 24).

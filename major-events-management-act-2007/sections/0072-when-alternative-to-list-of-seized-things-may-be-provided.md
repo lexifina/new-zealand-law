@@ -1,13 +1,7 @@
 # Section 72: When alternative to list of seized things may be provided
 
-If it is not practicable to prepare a list under section 71 after completing the search in relation to seized things, or if the owner or occupier of the place being searched consents, the person executing the warrant—
+*[repealed]*
 
-- **(a)** may, instead of leaving a list, leave a notice stating that things have been seized during the search and that, within 7 days of the search, a list will be delivered, left, or sent stating what things have been seized; and
+## History
 
-- **(b)** must, within 7 days of the search,—
-
-  - **(i)** deliver a list to the owner or occupier; or
-
-  - **(ii)** leave a list in a prominent position at the place searched; or
-
-  - **(iii)** send a list by post to the owner or occupier of the place searched.
+- Section 72: repealed, on 1 October 2012, by section 272(8) of the Search and Surveillance Act 2012 (2012 No 24).
