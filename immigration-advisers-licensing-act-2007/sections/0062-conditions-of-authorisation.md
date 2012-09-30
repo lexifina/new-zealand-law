@@ -14,6 +14,10 @@
 
   - **(b)** the full name of the authorised person; and
 
-  - **(c)** a statement of the powers conferred on the authorised person by section 57 or 58; and
+  - **(c)** a statement of the powers conferred on the authorised person by section 57; and
 
   - **(d)** the purpose for which those powers may be exercised.
+
+## History
+
+- Section 62(3)(c): amended, on 1 October 2012, by section 264(1) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -1,6 +1,6 @@
 # Section 61: Entry warrant
 
-- **(1)** A Judge who, on written application made on oath, is satisfied that there is reasonable ground for believing that a dwellinghouse—
+- **(1)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of that Act, is satisfied that there is reasonable ground for believing that a dwellinghouse—
 
   - **(a)** is a place in which—
 
@@ -12,4 +12,9 @@
 
   may issue a warrant authorising the person named in it to enter that dwellinghouse or any part of that dwellinghouse that is, or is the only practicable means through which the person may enter, a place of a kind referred to in paragraph (a).
 
-- **(2)** A person applying for a warrant under subsection (1) must disclose in the application any previous application made in respect of the same matter.
+- **(2)** The provisions of subparts 1, 3, and 9 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an entry warrant.
+
+## History
+
+- Section 61(1): amended, on 1 October 2012, by section 262(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(2): replaced, on 1 October 2012, by section 262(5) of the Search and Surveillance Act 2012 (2012 No 24).

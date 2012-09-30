@@ -86,12 +86,13 @@
 
 *Inspection*
 
-- [Section 56: Purpose of inspection](sections/0056-purpose-of-inspection.md)
-- [Section 57: Inspection powers for administration of licensing regime and obtaining information in relation to complaints](sections/0057-inspection-powers-for-administration-of-licensing-regime-and-obtaining.md)
-- [Section 58: Inspection powers for investigating offences](sections/0058-inspection-powers-for-investigating-offences.md)
+- [Section 56: Purposes of inspection](sections/0056-purposes-of-inspection.md)
+- [Section 57: Inspection powers](sections/0057-inspection-powers.md)
+- [Section 58: Inspection powers for investigating offences](sections/0058-inspection-powers-for-investigating-offences.md) *(repealed)*
 - [Section 59: Privilege against self-incrimination](sections/0059-privilege-against-self-incrimination.md)
 - [Section 60: Entry of dwellinghouses](sections/0060-entry-of-dwellinghouses.md)
 - [Section 61: Entry warrant](sections/0061-entry-warrant.md)
+- [Section 61A: Search warrant](sections/0061a-search-warrant.md)
 - [Section 62: Conditions of authorisation](sections/0062-conditions-of-authorisation.md)
 
 *Offences*
