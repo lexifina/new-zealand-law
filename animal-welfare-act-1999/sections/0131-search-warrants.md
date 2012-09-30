@@ -1,6 +1,6 @@
 # Section 131: Search warrants
 
-- **(1)** Any District Court Judge or Justice or Community Magistrate or any Registrar (not being a constable) who, on an application in writing made on oath by a constable or an inspector, is satisfied that there are reasonable grounds for believing that in or on any land, premises, or place specified in the application or any vehicle, aircraft, or ship specified in the application—
+- **(1)** Any issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided in subpart 3 of Part 4 of that Act by a constable or an inspector, is satisfied that there are reasonable grounds for believing that in or on any land, premises, or place specified in the application or any vehicle, aircraft, or ship specified in the application—
 
   - **(a)** an offence against this Act or any regulations made under this Act has been, or is being, committed; or
 
@@ -18,13 +18,14 @@
 
   - **(b)** is otherwise within the internal waters of New Zealand as defined by section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
 
-- **(3)** A person who applies for a search warrant must, having made reasonable inquiries, disclose—
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 apply, subject to subsection (4) and sections 133(2) and (4), 136, and 136A.
 
-  - **(a)** details of every previous application for a search warrant (being an application made under this Act or the Animals Protection Act 1960) to search the land, premises, or place or the vehicle, aircraft, or ship that the person knows has been made in respect of the land, premises, or place concerned or the vehicle, aircraft, or ship concerned; and
-
-  - **(b)** the result of each application.
+- **(4)** Despite subsection (3), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a warrant issued to a named constable or to every constable.
 
 ## History
 
+- Section 131(1): amended, on 1 October 2012, by section 195(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 131(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 131(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 131(3): replaced, on 1 October 2012, by section 195(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 131(4): inserted, on 1 October 2012, by section 195(4) of the Search and Surveillance Act 2012 (2012 No 24).

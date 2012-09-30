@@ -232,14 +232,15 @@
 *Search warrants*
 
 - [Section 131: Search warrants](sections/0131-search-warrants.md)
-- [Section 132: Form and content of search warrant](sections/0132-form-and-content-of-search-warrant.md)
+- [Section 132: Form and content of search warrant](sections/0132-form-and-content-of-search-warrant.md) *(repealed)*
 - [Section 133: Powers conferred by search warrant](sections/0133-powers-conferred-by-search-warrant.md)
-- [Section 134: Production of search warrant](sections/0134-production-of-search-warrant.md)
-- [Section 135: Notice of execution of search warrant](sections/0135-notice-of-execution-of-search-warrant.md)
+- [Section 134: Production of search warrant](sections/0134-production-of-search-warrant.md) *(repealed)*
+- [Section 135: Notice of execution of search warrant](sections/0135-notice-of-execution-of-search-warrant.md) *(repealed)*
 
 *Further provisions relating to powers of search and entry*
 
 - [Section 136: Disposal of thing seized](sections/0136-disposal-of-thing-seized.md)
+- [Section 136A: Disposal of animals seized or taken into custody prior to commencement or determination of proceedings](sections/0136a-disposal-of-animals-seized-or-taken-into-custody-prior-to-commencement.md)
 - [Section 137: Vehicle, aircraft, ship, or animal may be detained](sections/0137-vehicle-aircraft-ship-or-animal-may-be-detained.md)
 
 *Powers in relation to injured or sick animals*

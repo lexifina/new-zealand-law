@@ -1,14 +1,14 @@
 # Section 136: Disposal of thing seized
 
-- **(1)** Subject to subsections (2) and (3), section 199 of the Summary Proceedings Act 1957 applies—
+- **(1)** Subject to subsections (2) and (3) and section 136A, subparts 1, 5, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of—
 
-  - **(a)** to any thing seized by a constable (including any animal seized by a constable under the authority of a search warrant issued under section 131 and any animal of which a constable takes possession under section 137(1)); and
+  - **(a)** any thing seized by a constable (including any animal seized by a constable under the authority of a search warrant issued under section 131 and any animal of which a constable takes possession under section 137(1)); and
 
-  - **(b)** with the necessary modifications, to any thing seized by an inspector (including any animal seized by an inspector under the authority of a search warrant issued under section 131 and any animal of which an inspector takes possession under section 127(5)).
+  - **(b)** with the necessary modifications, any thing seized by an inspector (including any animal seized by an inspector under the authority of a search warrant issued under section 131 and any animal of which an inspector takes possession under section 127(5)).
 
-- **(2)** Despite section 199(1) of the Summary Proceedings Act 1957, any constable or inspector who is required by that subsection to retain custody of an animal may place that animal in the care of any other person until it is required to be used in evidence and until it is disposed of under section 199 of the Summary Proceedings Act 1957.
+- **(2)** Despite anything in subpart 6 of Part 4 of the Search and Surveillance Act 2012, a constable or an inspector who has custody of an animal may place that animal in the care of any other person.
 
-- **(3)** If the court orders, under section 199(3) of the Summary Proceedings Act 1957, that any animal or thing seized must be disposed of by way of sale, the proceeds of that sale must be applied—
+- **(3)** If the court orders, under section 154(2)(c) of the Search and Surveillance Act 2012, that any animal or thing seized must be disposed of by way of sale, the proceeds of that sale must be applied—
 
   - **(a)** first, in the payment of the expenses incurred in arranging the sale:
 
@@ -22,5 +22,6 @@
 
 ## History
 
-- Section 136(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 136(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 136(1): replaced, on 1 October 2012, by section 195(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 136(2): replaced, on 1 October 2012, by section 195(8) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 136(3): amended, on 1 October 2012, by section 195(9) of the Search and Surveillance Act 2012 (2012 No 24).

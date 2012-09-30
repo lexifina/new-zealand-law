@@ -1,14 +1,18 @@
 # Section 137: Vehicle, aircraft, ship, or animal may be detained
 
-- **(1)** If a constable arrests a person on a charge of an offence against section 22(2) or section 23(1) or section 23(2) or section 40(1) and that person is in charge of the vehicle, aircraft, or ship for the time being, the constable may take possession of the vehicle, aircraft, or ship or animal or both and may convey that vehicle, aircraft, or ship or animal or both, as the case may be, to another place.
+- **(1)** If a constable arrests a person for an offence against section 22(2), 23(1) or (2), or 40(1) and the person is for the time being in charge of a vehicle, an aircraft, or a ship, or an animal, the constable may—
 
-- **(2)** The constable may keep the vehicle, aircraft, ship, or animal at a place chosen by that constable until—
+  - **(a)** take possession of the vehicle, aircraft, or ship, or the animal, or both, and may take that vehicle, aircraft, or ship, or take that animal, or both, as the case may be, to another place; and
 
-  - **(a)** the information in respect of that offence has been heard and determined; or
+  - **(b)** detain that vehicle, aircraft, or ship, or that animal, or both, at a place chosen by the constable for a period that is reasonably necessary to—
 
-  - **(b)** a District Court Judge orders that the vehicle, aircraft, or ship or animal or both be delivered to the owner of the vehicle, aircraft, or ship or animal, as the case may be, or to the person charged with the offence against this Act.
+    - **(i)** conduct a search of the vehicle, aircraft, or ship, or animal, or both, under another provision in this Act or under any other enactment that authorises such a search; or
 
-- **(3)** In the case of a ship that is neither a ship registered under the Ship Registration Act 1992 nor a ship entitled under any provision of that Act (other than section 8(1)(b)) to be registered as a New Zealand ship, the powers that a constable has, under subsections (1) and (2), may be exercised only if the ship—
+    - **(ii)** provide humane treatment for any animal that is moved.
+
+- **(2)**
+
+- **(3)** In the case of a ship that is neither a ship registered under the Ship Registration Act 1992 nor a ship entitled under any provision of that Act (other than section 8(1)(b)) to be registered as a New Zealand ship, the powers that a constable has, under subsection (1), may be exercised only if the ship—
 
   - **(a)** is in a port, harbour, roadstead, or anchorage in New Zealand; or
 
@@ -16,6 +20,7 @@
 
 ## History
 
-- Section 137(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 137(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 137(1): replaced, on 1 October 2012, by section 197(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 137(2): repealed, on 1 October 2012, by section 197(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 137(3): amended, on 1 October 2012, by section 197(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 137(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
