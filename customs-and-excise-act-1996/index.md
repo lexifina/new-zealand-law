@@ -365,7 +365,7 @@
 - [Section 149B: Searching of persons if reasonable cause to suspect items hidden](sections/0149b-searching-of-persons-if-reasonable-cause-to-suspect-items-hidden.md)
 - [Section 149BA: Searching of persons for dangerous items](sections/0149ba-searching-of-persons-for-dangerous-items.md)
 - [Section 149C: Seizure of items found](sections/0149c-seizure-of-items-found.md)
-- [Section 149D: Rights of persons detained under section 149B](sections/0149d-rights-of-persons-detained-under-section-149b.md)
+- [Section 149D: Rights of persons detained under section 149B](sections/0149d-rights-of-persons-detained-under-section-149b.md) *(repealed)*
 - [Section 150: Access of Customs officers to Customs controlled area](sections/0150-access-of-customs-officers-to-customs-controlled-area.md)
 - [Section 151: Examination of goods subject to control of Customs](sections/0151-examination-of-goods-subject-to-control-of-customs.md)
 - [Section 152: Examination of goods no longer subject to control of Customs](sections/0152-examination-of-goods-no-longer-subject-to-control-of-customs.md)
@@ -382,8 +382,8 @@
 - [Section 162: Privilege in respect of confidential communications between legal practitioners and between legal practitioners and their clients](sections/0162-privilege-in-respect-of-confidential-communications-between-legal-prac.md)
 - [Section 163: Documents in foreign language](sections/0163-documents-in-foreign-language.md)
 - [Section 164: Chief executive may take possession of and retain documents and records](sections/0164-chief-executive-may-take-possession-of-and-retain-documents-and-record.md)
-- [Section 165: Copying of documents obtained during search](sections/0165-copying-of-documents-obtained-during-search.md)
-- [Section 166: Retention of documents and goods obtained during search](sections/0166-retention-of-documents-and-goods-obtained-during-search.md)
+- [Section 165: Copying of documents obtained during inspection](sections/0165-copying-of-documents-obtained-during-inspection.md)
+- [Section 166: Retention of documents and goods obtained during inspection](sections/0166-retention-of-documents-and-goods-obtained-during-inspection.md)
 - [Section 166A: Detention of goods suspected to be instrument of crime or tainted property](sections/0166a-detention-of-goods-suspected-to-be-instrument-of-crime-or-tainted-prop.md)
 - [Section 166B: Return of cash necessary to satisfy essential human needs](sections/0166b-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
 - [Section 166C: Further provisions about detention under section 166A](sections/0166c-further-provisions-about-detention-under-section-166a.md)
@@ -391,19 +391,20 @@
 - [Section 166E: Extension of 7-day period in section 166D(1)(a)](sections/0166e-extension-of-7-day-period-in-section-166d-1-a.md)
 - [Section 166F: Custody of certain goods detained under section 166A](sections/0166f-custody-of-certain-goods-detained-under-section-166a.md)
 - [Section 167: Search warrants](sections/0167-search-warrants.md)
-- [Section 168: Entry and search under warrant](sections/0168-entry-and-search-under-warrant.md)
-- [Section 168A: Searching of persons for dangerous items when executing search warrant](sections/0168a-searching-of-persons-for-dangerous-items-when-executing-search-warrant.md)
-- [Section 168B: Detention of dangerous items](sections/0168b-detention-of-dangerous-items.md)
-- [Section 169: Search warrant to be produced](sections/0169-search-warrant-to-be-produced.md)
-- [Section 170: Duty to inform owner where thing seized](sections/0170-duty-to-inform-owner-where-thing-seized.md)
-- [Section 171: Emergency warrants](sections/0171-emergency-warrants.md)
+- [Section 168: Entry and search under warrant](sections/0168-entry-and-search-under-warrant.md) *(repealed)*
+- [Section 168A: Searching of persons for dangerous items when executing search warrant](sections/0168a-searching-of-persons-for-dangerous-items-when-executing-search-warrant.md) *(repealed)*
+- [Section 168B: Detention of dangerous items](sections/0168b-detention-of-dangerous-items.md) *(repealed)*
+- [Section 169: Search warrant to be produced](sections/0169-search-warrant-to-be-produced.md) *(repealed)*
+- [Section 170: Duty to inform owner where thing seized](sections/0170-duty-to-inform-owner-where-thing-seized.md) *(repealed)*
+- [Section 171: Emergency warrants](sections/0171-emergency-warrants.md) *(repealed)*
 - [Section 172: Use of aids by Customs officer](sections/0172-use-of-aids-by-customs-officer.md)
-- [Section 173: Conditions applying to entry of buildings](sections/0173-conditions-applying-to-entry-of-buildings.md)
+- [Section 173: Conditions applying to entry of buildings](sections/0173-conditions-applying-to-entry-of-buildings.md) *(repealed)*
 - [Section 174: Arrest of suspected offenders](sections/0174-arrest-of-suspected-offenders.md)
 - [Section 175: Protection of persons acting under authority of Act](sections/0175-protection-of-persons-acting-under-authority-of-act.md)
 - [Section 175A: Seizure and detention of dangerous civil aviation goods](sections/0175a-seizure-and-detention-of-dangerous-civil-aviation-goods.md)
 - [Section 175B: Unlawful travel document](sections/0175b-unlawful-travel-document.md)
-- [Section 175C: Seizure and detention of goods suspected to be certain risk goods or evidence of commission of certain offences](sections/0175c-seizure-and-detention-of-goods-suspected-to-be-certain-risk-goods-or-e.md)
+- [Section 175C: Seizure and detention of goods or documents suspected to be certain risk goods or evidence of commission of certain offences](sections/0175c-seizure-and-detention-of-goods-or-documents-suspected-to-be-certain-ri.md)
+- [Section 175D: Seizure and detention of certain drugs and objectionable publications](sections/0175d-seizure-and-detention-of-certain-drugs-and-objectionable-publications.md)
 
 ### Part 13: Offences and penalties
 

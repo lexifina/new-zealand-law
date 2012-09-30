@@ -1,11 +1,7 @@
 # Section 173: Conditions applying to entry of buildings
 
-Notwithstanding anything in this Act, every provision of this Act that confers on a Customs officer the power to enter any building, whether under the authority of a warrant or otherwise, is subject to the following conditions:
+*[repealed]*
 
-- **(a)** reasonable notice of the intention to enter must be given, except where it would frustrate the purpose of the entry:
+## History
 
-- **(b)** entry must be made at a time that is reasonable in the particular circumstances except where it would frustrate the purpose of the entry:
-
-- **(c)** identification must be produced on initial entry and, if requested, at any subsequent time:
-
-- **(d)** the authority for the entry and the purpose of the entry must be clearly stated to the owner or occupier of the building if he or she is present.
+- Section 173: repealed, on 1 October 2012, by section 226(1) of the Search and Surveillance Act 2012 (2012 No 24).

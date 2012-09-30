@@ -26,6 +26,12 @@
 
 - **(4)** No charge shall be levied against the Customs for the carriage of a Customs officer who is stationed on board a craft or for his or her accommodation and board.
 
+- **(5)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of the power conferred by subsection (1)(d).
+
+- **(6)** Despite subsection (5), sections 125(4), 131(5)(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.
+
 ## History
 
 - Section 139(1): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 139(5): inserted, on 1 October 2012, by section 221(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 139(6): inserted, on 1 October 2012, by section 221(1) of the Search and Surveillance Act 2012 (2012 No 24).

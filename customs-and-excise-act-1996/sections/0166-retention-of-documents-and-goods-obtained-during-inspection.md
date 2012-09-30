@@ -1,6 +1,6 @@
-# Section 166: Retention of documents and goods obtained during search
+# Section 166: Retention of documents and goods obtained during inspection
 
-- **(1)** Where a Customs officer carries out any lawful search, inspection, audit, or examination under this Act, and has reasonable cause to believe that any documents or goods coming into his or her possession during such search, inspection, audit, or examination are evidence of the commission of an offence against this Act, or are intended to be used for the purpose of committing any offence against this Act, the officer may, subject to subsection (4), take possession of and retain the documents or goods.
+- **(1)** Where a Customs officer carries out any lawful inspection, audit, or examination under this Act, and has reasonable cause to believe that any documents or goods coming into his or her possession during such inspection, audit, or examination are evidence of the commission of an offence against this Act, or are intended to be used for the purpose of committing any offence against this Act, the officer may, subject to subsection (4), take possession of and retain the documents or goods.
 
 - **(2)** Where a Customs officer takes possession of a document under subsection (1), he or she shall, at the request of the person otherwise entitled to the document, provide that person with a copy of the document certified by or on behalf of the chief executive under the seal of the Customs as a true copy.
 
@@ -28,6 +28,8 @@
 
 ## History
 
+- Section 166 heading: amended, on 1 October 2012, by section 225(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 166(1): amended, on 1 October 2012, by section 225(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 166(1): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(2): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(4): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).

@@ -1,9 +1,7 @@
 # Section 169: Search warrant to be produced
 
-- **(1)** Every Customs officer executing a search warrant must produce it for inspection upon initial entry and in response to any reasonable request thereafter and, when requested by or on behalf of the owner or occupier, must provide a copy of the warrant no later than 7 days after the making of the request.
+*[repealed]*
 
-- **(2)** Subject to subsection (3), if the owner or occupier of the place being searched or the owner of the thing being searched, as the case may be, is not present at the time of the search, the Customs officer executing the warrant must leave in a prominent position at the place being searched or attached to the thing searched, as the case may be, a written notice stating the date and time of the execution of the warrant and the name of the officer in charge of the search.
+## History
 
-- **(3)** Where the officer executing the warrant believes that a notice under subsection (2) would unduly prejudice subsequent investigations, that officer may refrain from leaving such notice and, in that event, must, within 7 days, apply to a Judge for confirmation of his or her decision.
-
-- **(4)** If the Judge refuses to confirm the decision, the officer who executed the warrant must forthwith notify, or cause to be notified, the owner or occupier of the place searched or the owner of the thing searched, as the case may be, of the particulars referred to in subsection (2).
+- Section 169: repealed, on 1 October 2012, by section 226(1) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -70,7 +70,7 @@
 
   - **(z)** prescribing the documents that a Customs officer may require and the form of declaration to be completed under section 147(2):
 
-  - **(aa)** prescribing the form and content of the written report required by section 171(8):
+  - **(aa)**
 
   - **(bb)** prescribing the procedure to be followed in the making of applications to Customs Appeal Authorities and in the conduct of appeals by Customs Appeal Authorities:
 
@@ -112,4 +112,5 @@
 - Section 286(1)(o): amended, on 9 October 2002, by section 26 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 286(1)(pa): inserted, on 1 October 2004, by section 44(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1)(xa): inserted, on 2 July 2004, by section 44(5) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)(aa): repealed, on 1 October 2012, by section 229(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 286(1A): inserted, on 24 September 2009, by section 17(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

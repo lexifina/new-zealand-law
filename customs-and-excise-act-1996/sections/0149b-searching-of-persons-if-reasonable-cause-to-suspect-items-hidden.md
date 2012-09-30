@@ -26,17 +26,17 @@
 
   - **(c)** has hidden on or about his or her person any thing described in subsection (1)(a), (b), or (c).
 
-- **(4)** Reasonable force may be used if it is necessary for either or both of the following purposes:
+- **(4)**
 
-  - **(a)** to detain the person:
+- **(5)**
 
-  - **(b)** to search the person.
-
-- **(5)** If a person is detained under subsection (1) or subsection (2) or subsection (3), and there is no suitable searcher available at the place where the search is to take place, the person detained may be taken to another place to be searched.
-
-- **(6)** Any Customs officer or constable who searches a person under this section may require any person that the officer or constable thinks necessary to assist him or her.
+- **(6)**
 
 - **(7)** A search of a person may be conducted under this section whether or not that person has earlier been the subject of a preliminary search under section 149A.
+
+- **(8)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of the powers conferred by this section.
+
+- **(9)** Despite subsection (8), sections 125(4), 131(5)(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.
 
 ## History
 
@@ -44,4 +44,8 @@
 - Section 149B(1): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149B(2): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 149B(3): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 149B(6): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 149B(4): repealed, on 1 October 2012, by section 223(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(5): repealed, on 1 October 2012, by section 223(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(6): repealed, on 1 October 2012, by section 223(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(8): inserted, on 1 October 2012, by section 223(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 149B(9): inserted, on 1 October 2012, by section 223(3) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -1,15 +1,7 @@
 # Section 170: Duty to inform owner where thing seized
 
-- **(1)** Except in any case to which section 169(3) applies and continues to apply following a ruling under section 169(3) or unless a Judge because of exceptional circumstances otherwise orders, the person executing the warrant must, within 7 days after the seizure of any thing, inform the owner or occupier of the place searched or the owner of the thing searched of the fact that any thing has been seized and of the place from where it was seized.
+*[repealed]*
 
-- **(2)** The person executing the warrant must inform the owner or occupier by—
+## History
 
-  - **(a)** delivering to him or her a written notice containing such information; or
-
-  - **(b)** leaving such a notice in a prominent position at the place searched or attached to the thing searched, as the case may be; or
-
-  - **(c)** by sending such a notice to the owner or occupier by registered mail; or
-
-  - **(d)** in such other manner as a Judge may direct in any particular case.
-
-- **(3)** A person affected by the execution of a search warrant may apply to a Judge for an order for the disclosure of the application for the warrant, and any documents submitted in support of the application, and the Judge may, if satisfied that the disclosure of the information will not prejudice the prevention, investigation, or detection of offences, or endanger the safety of any person, order the disclosure of the whole or any part of the application and supporting documents.
+- Section 170: repealed, on 1 October 2012, by section 226(1) of the Search and Surveillance Act 2012 (2012 No 24).
