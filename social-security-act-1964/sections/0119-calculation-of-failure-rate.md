@@ -12,7 +12,7 @@
 
     - **(ii)** it occurred more than 12 months before the failure for which the calculation is made if, during that period, that beneficiary has not incurred a failure to which any of those sections applies.
 
-- **(2)** For the purpose of subsection (1)(b)(ii), a failure under section 115 is considered to have occurred on the date the chief executive decides he or she is satisfied the beneficiary has failed, without a good and sufficient reason, to comply with the appropriate work test obligation or other obligation imposed by this Act.
+- **(2)** For the purpose of subsection (1)(b)(ii), a failure under section 115 or section 116A is considered to have occurred on the date the chief executive decides he or she is satisfied the beneficiary has failed, without a good and sufficient reason, to comply with the appropriate work test obligation or other obligation imposed by this Act.
 
 - **(3)** In determining whether a benefit has been continuously paid in respect of the beneficiary, the chief executive must disregard any period during which the benefit was cancelled or suspended because the beneficiary commenced in employment that continued for less than 10 working days.
 
@@ -29,6 +29,7 @@
 - Section 119(1)(a): replaced, on 1 July 2001, by section 37(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(1)(a): amended, on 27 September 2010, by section 26(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(1)(ab): inserted, on 27 September 2010, by section 26(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 119(2): amended, on 15 October 2012, by section 45 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 119(2): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 119(2): amended, on 24 September 2007, by section 42(3)(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(2): amended, on 1 July 2001, by section 37(3) of the Social Security Amendment Act 2001 (2001 No 1).

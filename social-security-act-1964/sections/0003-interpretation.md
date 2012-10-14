@@ -428,11 +428,13 @@
 
   **part-time work-tested beneficiary** means—
 
-  - **(a)** a person with a youngest dependent child aged 6 or older, but under 18 years, and who is—
+  - **(a)** a person with a youngest dependent child aged 5 or older, but under 14 years, who is—
 
     - **(i)** a work-tested spouse or partner; or
 
     - **(ii)** a work-tested domestic purposes beneficiary; or
+
+    - **(iii)** a work-tested widow's beneficiary; or
 
   - **(b)** a person who is a work-tested sickness beneficiary
 
@@ -508,7 +510,7 @@
 
   **student allowance** means an allowance established by regulations made under section 303 of the Education Act 1989
 
-  **suitable employment**, in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for a number of hours a week that is at least the employment required to satisfy the work test for that person
+  **suitable employment** in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for a number of hours a week determined by the chief executive having regard to the employment required to satisfy the work test for that person
 
   **temporary employment** means full employment for a period of less than 26 weeks
 
@@ -536,49 +538,41 @@
 
     - **(ii)** includes an emergency benefit paid to the spouse or partner of a resident assessed as requiring care (as defined in section 136) under regulations made under section 155
 
-  **work-tested beneficiary** means a person who is—
+  **work-tested beneficiary** means a person—
 
-  - **(a)** a person granted an unemployment benefit; or
+  - **(a)** who is granted an unemployment benefit; or
 
-  - **(b)** a work-tested spouse or partner; or
+  - **(b)** who is—
 
-  - **(c)**
+    - **(i)** a work-tested spouse or partner; or
 
-  - **(d)**
+    - **(ii)** a work-tested domestic purposes beneficiary; or
 
-  - **(e)**
+    - **(iii)** a work-tested widow's beneficiary; or
 
-  - **(f)** a work-tested domestic purposes beneficiary; or
+    - **(iv)** a work-tested sickness beneficiary
 
-  - **(g)** a work-tested sickness beneficiary
+  **work-tested benefit**—
 
-  **work-tested benefit** means—
+  - **(a)** except in relation to a work-tested domestic purposes beneficiary, a work-tested sickness beneficiary, or a work-tested widow's beneficiary, means an unemployment benefit; and
 
-  - **(a)** an unemployment benefit; or
+  - **(b)** in relation to a work-tested spouse or partner, includes a sickness benefit, an emergency benefit, and an invalid's benefit; and
 
-  - **(b)**
+  - **(c)** in relation to a work-tested domestic purposes beneficiary, means a domestic purposes benefit under section 27B or 27C; and
 
-  - **(c)**
+  - **(d)** in relation to a work-tested sickness beneficiary, means a sickness benefit; and
 
-  - **(d)**
+  - **(e)** in relation to a work-tested widow's beneficiary, means a widow's benefit
 
-  - **(e)** in relation to a work-tested spouse or partner—
+  **work-tested domestic purposes beneficiary** means a person who has been granted a domestic purposes benefit under section 27B or 27C; and—
 
-    - **(i)** a sickness benefit; or
+  - **(a)** who has no dependent children; or
 
-    - **(ii)** an emergency benefit; or
+  - **(b)** whose youngest dependent child—
 
-    - **(iii)** an invalid's benefit; or
+    - **(i)** is aged 5 years or older, but under 18 years; or
 
-  - **(f)** in relation to a work-tested domestic purposes beneficiary, a domestic purposes benefit under section 27B; or
-
-  - **(g)** in relation to a work-tested sickness beneficiary, a sickness benefit
-
-  **work-tested domestic purposes beneficiary** means a person—
-
-  - **(a)** who has been granted a domestic purposes benefit under section 27B; and
-
-  - **(b)** whose youngest dependent child is aged 6 years or older, but under 18 years, or is aged 18 years and is a child in respect of whom that benefit is paid, or continues to be paid, under section 63A
+    - **(ii)** is aged 18 years or older, and is a child in respect of whom that benefit is paid, or continues to be paid, under section 63A
 
   **work-tested sickness beneficiary** means a person granted a sickness benefit who is required under section 54DA(1) to comply with the work test
 
@@ -586,7 +580,7 @@
 
   - **(a)** who—
 
-    - **(i)** has no dependent child under 6 years (or has no dependent child at all); and
+    - **(i)** has no dependent child under 5 years (or has no dependent child at all); and
 
     - **(ii)** is not subject to obligations under section 171; and
 
@@ -609,6 +603,16 @@
       - **(B)** aged under 60 years; and
 
       - **(C)** in receipt of an invalid's benefit under section 42(2) or an emergency benefit under regulations under section 155
+
+  **work-tested widow's beneficiary** means a person who has been granted a widow's benefit; and—
+
+  - **(a)** who has no dependent children; or
+
+  - **(b)** whose youngest dependent child—
+
+    - **(i)** is aged 5 years or older, but under 18 years; or
+
+    - **(ii)** is aged 18 years or older, and is a child in respect of whom that benefit is paid, or continues to be paid, under section 63A
 
   **working day** means any day of the week other than—
 
@@ -831,6 +835,7 @@
 - Section 3(1) *part-time work*: inserted, on 1 April 1997, by section 2(5) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *part-time work*: amended, on 1 October 1998, by section 18(8) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *part-time work-tested beneficiary*: replaced, on 2 May 2011, by section 4(15) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *part-time work-tested beneficiary* paragraph (a): replaced, on 15 October 2012, by section 33(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *pay day*: replaced, on 1 April 1990, by section 37(1)(a) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 3(1) *pay day*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *pay day*: amended, on 17 September 1997, by section 2(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
@@ -861,8 +866,7 @@
 - Section 3(1) *spouse*: inserted, on 11 October 1978, by section 2(2) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 3(1) *strike*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) *student allowance*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 3(1) *suitable employment*: replaced, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 3(1) *suitable employment*: amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *suitable employment*: replaced, on 15 October 2012, by section 33(3) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *temporary employment*: inserted, on 1 March 1991, by section 2(3) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *temporary employment*: amended, on 9 December 1994, by section 2 of the Social Security Amendment Act (No 2) 1994 (1994 No 142).
 - Section 3(1) *transitional retirement benefit*: repealed, on 15 April 2005, by section 3(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -883,29 +887,14 @@
 - Section 3(1) *work-test married rate* paragraph (c)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-test married rate* paragraph (c)(ii): replaced, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(1) *work-test married rate* paragraph (c)(ii): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-tested beneficiary*: replaced, on 1 October 1998, by section 18(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *work-tested beneficiary* paragraph (a): replaced, on 1 July 2001, by section 13(5) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 3(1) *work-tested beneficiary* paragraph (b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-tested beneficiary* paragraph (c): repealed, on 10 March 2003, by section 4(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 3(1) *work-tested beneficiary* paragraph (d): repealed, on 10 March 2003, by section 4(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 3(1) *work-tested beneficiary* paragraph (e): repealed, on 24 September 2007, by section 22(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 3(1) *work-tested beneficiary* paragraph (f): inserted, on 27 September 2010, by section 4(9) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested beneficiary* paragraph (f): amended, on 2 May 2011, by section 4(16) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested beneficiary* paragraph (g): inserted, on 2 May 2011, by section 4(16) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested benefit*: replaced, on 1 October 1998, by section 18(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *work-tested benefit* paragraph (a): replaced, on 1 July 2001, by section 13(6) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 3(1) *work-tested benefit* paragraph (b): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 3(1) *work-tested benefit* paragraph (c): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 3(1) *work-tested benefit* paragraph (d): repealed, on 24 September 2007, by section 22(2)(b) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 3(1) *work-tested benefit* paragraph (e): replaced, on 27 September 2010, by section 4(10) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested benefit* paragraph (f): inserted, on 27 September 2010, by section 4(10) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested benefit* paragraph (f): amended, on 2 May 2011, by section 4(17) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested benefit* paragraph (g): inserted, on 2 May 2011, by section 4(17) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-tested domestic purposes beneficiary*: replaced, on 27 September 2010, by section 4(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *work-tested beneficiary*: replaced, on 15 October 2012, by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *work-tested benefit*: replaced, on 15 October 2012, by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *work-tested domestic purposes beneficiary*: replaced, on 15 October 2012, by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *work-tested sickness beneficiary*: inserted, on 2 May 2011, by section 4(14) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested spouse*: repealed, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-tested spouse or partner*: replaced, on 20 August 2012, by section 5(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *work-tested widow's beneficiary*: repealed, on 10 March 2003, by section 4(6) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *work-tested spouse or partner* paragraph (a)(i): amended, on 15 October 2012, by section 33(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *work-tested widow's beneficiary*: inserted, on 15 October 2012, by section 33(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *working day*: inserted, on 30 June 1993, by section 2(6) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *working day* paragraph (aa): inserted, on 1 October 1998, by section 2(4) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) *young parent payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

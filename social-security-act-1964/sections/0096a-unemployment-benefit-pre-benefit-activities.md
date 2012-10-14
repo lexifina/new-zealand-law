@@ -1,14 +1,24 @@
 # Section 96A: Unemployment benefit: pre-benefit activities
 
-- **(1)** This section applies to a person who contacts the department requesting financial assistance on or after the commencement of this section.
+- **(1)** This section applies to a person if—
 
-- **(2)** If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in section 1A(a)(ii)) require him or her to do any or all of the following:
+  - **(a)** he or she contacts the department requesting financial assistance after the commencement of this section; and
+
+  - **(b)** the chief executive considers that the appropriate financial assistance for him or her would be an unemployment benefit.
+
+- **(2)** The chief executive may (for the purpose stated in section 1A(a)(ii)) require a person to whom this section applies to do any or all of the following:
 
   - **(a)** undertake 1 or more stated pre-benefit activities:
 
   - **(b)** at any time before an unemployment benefit commences, attend and participate in any interview for an opportunity of suitable employment to which the person is referred by the chief executive:
 
   - **(c)** at any time before an unemployment benefit commences, accept any offer of suitable employment (whether or not the offer results from an interview of the kind described in paragraph (b)).
+
+- **(2A)** For the purposes of subsection (2), **suitable employment**,—
+
+  - **(a)** in relation to a person who has a dependent child aged under 14 years, and to whom this section applies by virtue of section 21A or 27CA, means employment that would be suitable employment within the meaning of section 3(1) if he or she were a part-time work-tested beneficiary:
+
+  - **(b)** in relation to any other person, means employment that would be suitable employment within the meaning of section 3(1) if he or she were a work-tested beneficiary.
 
 - **(3)** A requirement under subsection (2) may be oral or written.
 
@@ -59,4 +69,8 @@
 ## History
 
 - Section 96A: inserted, on 24 September 2007, by section 38 of the Social Security Amendment Act 2007 (2007 No 20).
+- 
+- Section 96A(1): replaced, on 15 October 2012, by section 41(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 96A(2): amended, on 15 October 2012, by section 41(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 96A(2A): inserted, on 15 October 2012, by section 41(3) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 96A(8): amended, on 7 July 2010, by section 14 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

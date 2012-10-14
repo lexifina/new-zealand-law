@@ -40,11 +40,7 @@
 
   - **(d)** she had the responsibility for the full-time care and attention of an incapacitated relative for not less than 5 years and ceased to have responsibility for the said relative after she had attained the age of 50 years.
 
-- **(4)** A woman who receives a benefit under this section must—
-
-  - **(a)** comply with a requirement under section 60Q:
-
-  - **(b)** comply with any other obligation arising under any of sections 60Q to 60S.
+- **(4)** A woman who receives a benefit under this section must comply with the work test.
 
 - **(5)**
 
@@ -63,6 +59,6 @@
 - Section 27C(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(c): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(4): replaced, on 10 March 2003, by section 8 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 27C(4): replaced, on 15 October 2012, by section 37 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 27C(5): repealed, on 10 March 2003, by section 8 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 27C(6): repealed, on 10 March 2003, by section 8 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

@@ -34,11 +34,7 @@
 
 - **(2A)** A person who receives a benefit under this section must—
 
-  - **(a)** comply with—
-
-    - **(i)** a requirement under section 60Q; and
-
-    - **(ii)** any other obligation arising under any of sections 60Q to 60S; or
+  - **(a)** comply with all obligations arising under section 60Q; or
 
   - **(b)** comply with the work test if that person is a work-tested domestic purposes beneficiary.
 
@@ -73,6 +69,7 @@
 - Section 27B(2)(a): replaced, on 20 August 2012, by section 9 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 27B(2)(c): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(2A): replaced, on 27 September 2010, by section 5 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 27B(2A)(a): replaced, on 15 October 2012, by section 36 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 27B(2B): repealed, on 10 March 2003, by section 7 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 27B(2C): repealed, on 10 March 2003, by section 7 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 27B(3): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).
