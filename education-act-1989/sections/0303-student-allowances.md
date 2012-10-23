@@ -24,7 +24,7 @@
 
 - **(3B)** The rates of student allowances set under this section (except the rates of allowances provided in respect of accommodation expenses) must be adjusted, by regulations made under subsection (1), as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by an amount equal to the percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
-- **(3C)** The adjustments (by any percentage movement upwards in the CPI) required under subsection (3B) as at 1 April 2011, 1 April 2012, and 1 April 2013 must, despite subsections (3B) and (3F), be calculated,—
+- **(3C)** The adjustments (by any percentage movement upwards in the CPI) required under subsection (3B) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (3B) and (3F), be calculated,—
 
   - **(a)** if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
 
@@ -57,6 +57,7 @@
 - Section 303(3A): inserted, on 17 May 2006, by section 47 of the Education Amendment Act 2006 (2006 No 19).
 - Section 303(3B): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3C): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3C): amended, on 24 October 2012, by section 3 of the Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012 (2012 No 79).
 - Section 303(3D): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3E): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3F): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
