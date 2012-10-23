@@ -10,7 +10,7 @@
 
 - **(2)** Subject to subsection (3), the rates of veterans’ pensions specified in clauses 1 and 2(b) of Schedule 11 must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter that ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter that ended with the immediately preceding 31 December.
 
-- **(2A)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (2) as at 1 April 2011, 1 April 2012, and 1 April 2013 must, despite subsections (1) and (2), be calculated,—
+- **(2A)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (2) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
   - **(a)** if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
 
@@ -37,6 +37,7 @@
 - Section 74C: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 74C(1) *standard tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 74C(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by section 3 of the War Pensions Amendment Act 2010 (2010 No 31).
+- Section 74C(2A): amended, on 24 October 2012, by section 3 of the War Pensions (Indexation—Budget Measures) Amendment Act 2012 (2012 No 83).
 - Section 74C(3)(a): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(a): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(b): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
