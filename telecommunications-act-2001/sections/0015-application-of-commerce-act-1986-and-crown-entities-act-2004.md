@@ -18,6 +18,12 @@ The following provisions of the Commerce Act 1986 apply with any necessary modif
 
 - **(h)** section 99 (powers of Commission to take evidence):
 
+- **(ha)** sections 99B(a) and 99C to 99P (assistance to overseas regulators), as if—
+
+  - **(i)** references in those sections to competition law functions, or functions in relation to competition law, were references to functions relating to the regulation of telecommunications; and
+
+  - **(ii)** references in those sections to the Minister were references to the Minister responsible for telecommunications:
+
 - **(i)** section 100 (powers of Commission to prohibit disclosure of information, documents, and evidence):
 
 - **(j)** section 100A (Commission may state case for opinion of High Court):
@@ -44,4 +50,5 @@ The following provisions of the Commerce Act 1986 apply with any necessary modif
 - Section 15(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(e): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(g): amended, on 1 October 2012, by section 339(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 15(ha): inserted, on 24 October 2012, by section 4 of the Telecommunications (International Co-operation) Amendment Act 2012 (2012 No 87).
 - Section 15(n): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
