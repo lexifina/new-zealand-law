@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012
 
+Education (Extension of Application Period) Order 2012 (SR 2012/204): clause 3
+
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 28(2)
 
 Education (Freedom of Association) Amendment Act 2011
@@ -40,8 +42,6 @@ Education Amendment Act 2010
 Education (Polytechnics) Amendment Act 2009
 
 Immigration Act 2009 (2009 No 51): section 406(1)
-
-Education (Extension of Application Period) Order 2009 (SR 2009/232): clause 3
 
 Education (National Standards) Amendment Act 2008
 
