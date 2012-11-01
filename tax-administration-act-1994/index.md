@@ -250,7 +250,7 @@
 - [Section 46C: FBT returns for years](sections/0046c-fbt-returns-for-years.md)
 - [Section 46D: FBT returns: changes in payment periods](sections/0046d-fbt-returns-changes-in-payment-periods.md)
 - [Section 46E: FBT returns: information for calculations](sections/0046e-fbt-returns-information-for-calculations.md)
-- [Section 47: ESCT statements provided by employers](sections/0047-esct-statements-provided-by-employers.md)
+- [Section 47: ESCT statements provided by employers and others](sections/0047-esct-statements-provided-by-employers-and-others.md)
 - [Section 47B: RSCT statements provided by retirement scheme contributor or retirement savings scheme](sections/0047b-rsct-statements-provided-by-retirement-scheme-contributor-or-retiremen.md)
 - [Section 48: Special arrangements for supply of information by employer or PAYE intermediary to Commissioner](sections/0048-special-arrangements-for-supply-of-information-by-employer-or-paye-int.md)
 - [Section 48B: Reconciliation statement for retirement scheme contribution withholding tax](sections/0048b-reconciliation-statement-for-retirement-scheme-contribution-withholdin.md)

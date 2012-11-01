@@ -48,7 +48,9 @@
 
   - **(c)** is given personally to any person authorised to act on behalf of the shareholder; or
 
-  - **(d)** is sent by post addressed to that other person at that other person's last known place of abode or business.
+  - **(d)** is sent by post addressed to that other person at that other person's last known place of abode or business; or
+
+  - **(e)** is made available electronically to the shareholder or to a person authorised to act on behalf of the shareholder and the shareholder or the authorised person agrees to having the shareholder dividend statement made available in this way.
 
 ## History
 
@@ -69,3 +71,5 @@
 - Section 29(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 213(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1C)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 29(2)﻿(d): amended, on 2 November 2012, by section 174 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 29(2)﻿(e): inserted, on 2 November 2012, by section 174 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

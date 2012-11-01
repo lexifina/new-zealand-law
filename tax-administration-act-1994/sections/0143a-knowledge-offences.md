@@ -36,7 +36,7 @@
 
     - **(ii)** non-resident passive income:
 
-    - **(iii)** an employer’s superannuation contribution:
+    - **(iii)** an employer's superannuation cash contribution:
 
   - **(d)** a deduction of contribution that was payable under Part 3, subpart 1 of the KiwiSaver Act 2006:
 
@@ -83,6 +83,7 @@
 - Section 143A(5)﻿(a): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)﻿(c)﻿(iii): amended (with effect on 1 April 2008), on 2 November 2012, by section 202 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 143A(5)﻿(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(e): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 143A(5)﻿(f): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

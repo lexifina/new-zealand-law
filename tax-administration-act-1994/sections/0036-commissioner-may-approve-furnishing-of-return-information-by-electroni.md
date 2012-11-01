@@ -12,11 +12,13 @@
 
 - **(3)** Where a taxpayer or registered person, or agent of a taxpayer or registered person, transmits to the Commissioner in the prescribed electronic format the information contained in any return of the taxpayer or registered person in accordance with an approval given under subsection (1),—
 
-  - **(a)** the taxpayer or registered person shall retain or cause to be retained a hard copy transcript of the information so transmitted; and
+  - **(a)** the taxpayer or registered person shall retain or cause to be retained the information in—
 
-  - **(b)** the hard copy transcript shall be deemed to be the return of the taxpayer or registered person, and shall be signed by the taxpayer or registered person in accordance with section 40 and held by the taxpayer or registered person on behalf of the Commissioner; and
+    - **(i)** a hard-copy transcript:
 
-  - **(ba)** paragraph (b) does not apply to an employer monthly schedule or annual reconciliation statement under section 57B furnished electronically; and
+    - **(ii)** an electronic form meeting the requirements of section 25 of the Electronic Transactions Act 2002; and
+
+  - **(b)** if no electronic form under paragraph (a)﻿(ii) of a return is retained, and the return is not an employer monthly schedule or annual reconciliation statement under section 57B, the hard-copy transcript must be signed under section 40 and held by the taxpayer or registered person on behalf of the Commissioner; and
 
   - **(c)** the information transmitted to the Commissioner shall be treated for the purposes of this Act and the Goods and Services Tax Act 1985 as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
 
@@ -26,5 +28,6 @@
 
 - Section 36: substituted, on 12 December 1995, by section 4(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 36(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 36(3)﻿(ba): inserted, 7 October 1998 (applying on and after 1 April 1999), by section 11(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 36(3)﻿(ba): amended, on 1 October 2007, by section 54 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 36(3)﻿(a): replaced, on 2 November 2012, by section 182 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 36(3)﻿(b): replaced, on 2 November 2012, by section 182 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 36(3)﻿(ba): repealed, on 2 November 2012, by section 182 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

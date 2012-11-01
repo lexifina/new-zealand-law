@@ -26,11 +26,13 @@
 
   - **(a)** given to the member personally; or
 
-  - **(b)** is sent by post to the member's usual or last known place of abode or business; or
+  - **(b)** sent by post to the member's usual or last known place of abode or business; or
 
-  - **(c)** is given personally to a person authorised to act on behalf of the member; or
+  - **(c)** given personally to a person authorised to act on behalf of the member; or
 
-  - **(d)** is sent by post to the person at their last known place of abode or business.
+  - **(d)** sent by post to the authorised person at their last known place of abode or business; or
+
+  - **(e)** made available electronically to the member or to a person authorised to act on behalf of the member and the member or the authorised person agrees to having the notice made available in this way.
 
 ## History
 
@@ -42,3 +44,7 @@
 - Section 31(1)﻿(ed): amended, on 1 April 2008, by section 194(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)﻿(ee): inserted (with effect on 1 April 2007), on 19 December 2007, by section 194(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)﻿(ee): amended, on 1 April 2008, by section 194(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 31(2)﻿(b): amended, on 2 November 2012, by section 175(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 31(2)﻿(c): amended, on 2 November 2012, by section 175(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 31(2)﻿(d): replaced, on 2 November 2012, by section 175(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 31(2)﻿(e): inserted, on 2 November 2012, by section 175(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

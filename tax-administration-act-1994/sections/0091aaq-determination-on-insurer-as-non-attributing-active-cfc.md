@@ -10,9 +10,9 @@
 
   - **(a)** the CFC is controlled by a company resident in New Zealand that—
 
-    - **(i)** has a business of insurance registered and rated under the Insurance Companies (Ratings and Inspection) Act 1994:
+    - **(i)** has a business of insurance to which section 60(1) of the Insurance (Prudential Supervision) Act 2010 applies:
 
-    - **(ii)** is in the same group of companies as a company resident in New Zealand that has a business of insurance registered and rated under that Act; and
+    - **(ii)** is in the same group of companies as a company resident in New Zealand that has a business of insurance to which section 60(1) of that Act applies; and
 
   - **(b)** the CFC has, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 
@@ -32,7 +32,7 @@
 
   - **(b)** each CFC is—
 
-    - **(i)** controlled by a company resident in New Zealand that has a business of insurance registered and rated under the Insurance Companies (Ratings and Inspection) Act 1994 or that is in the same group of companies as such a company; and
+    - **(i)** controlled by a company resident in New Zealand that has a business of insurance to which section 60(1) of the Insurance (Prudential Supervision) Act 2010 applies or that is in the same group of companies as such a company; and
 
     - **(ii)** is incorporated in the same country or territory as the other CFCs; and
 
@@ -79,6 +79,9 @@
 ## History
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(2)﻿(a)﻿(i): replaced (with effect on 7 March 2012), on 2 November 2012, by section 194(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 91AAQ(2)﻿(a)﻿(ii): replaced (with effect on 7 March 2012), on 2 November 2012, by section 194(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 91AAQ(3)﻿(b)﻿(i): amended (with effect on 7 March 2012), on 2 November 2012, by section 194(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(4)﻿(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(5B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(8): amended, on 7 September 2010, by section 150 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

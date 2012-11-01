@@ -60,7 +60,7 @@
 
       - **(B)** Schedule 2, Part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
 
-    - **(via)** dividends if that person's annual gross income is more than $70,000; and
+    - **(via)**
 
     - **(vib)** taxable Maori authority distributions if the person's annual gross income is more than $48,000; and
 
@@ -210,8 +210,7 @@
 - Section 33A(1)﻿(b)﻿(vi)﻿(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)﻿(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)﻿(b)﻿(vi)﻿(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by section 10(1)﻿(l) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)﻿(b)﻿(vi)﻿(B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)﻿(b)﻿(via): inserted, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
-- Section 33A(1)﻿(b)﻿(via): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by section 10(1)﻿(m) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)﻿(b)﻿(via): repealed, on 2 November 2012, by section 178 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 33A(1)﻿(b)﻿(vib): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 90(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33A(1)﻿(b)﻿(vib): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)﻿(j) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)﻿(b)﻿(vii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

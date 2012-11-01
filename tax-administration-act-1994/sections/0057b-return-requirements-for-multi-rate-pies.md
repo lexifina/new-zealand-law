@@ -26,6 +26,9 @@
 
   - **(b)** for an investor who holds an investor interest at the end of the tax year, for the tax year by the end of the month after the end of the tax year.
 
+- **(5B)** Despite subsection (5), a foreign investment zero-rate PIE is not required to carry out the responsibilities in relation to exiting investors as described in subsection (5) for a tax year if the only exiting investors of the PIE in the tax year are notified foreign investors.
+  Instead, the PIE must provide the required information in its return for the tax year.
+
 - **(6)** If the PIE voluntarily makes a payment of income tax under section HM 45 of that Act for a period in a tax year that is not included in a return required under subsection (5), the PIE must file a return in the prescribed form as described in subsection (2)—
 
   - **(a)** the end of the month that follows the month in which the period ends:
@@ -61,5 +64,6 @@
 ## History
 
 - Section 57B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by section 626(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 57(5B): inserted, on 2 November 2012, by section 188 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 57B(7)﻿(a): substituted, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 57B(7)﻿(ab): inserted, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

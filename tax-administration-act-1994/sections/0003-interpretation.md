@@ -486,7 +486,11 @@
 
   **petroleum mining operations**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **petroleum permit**, in section 91, has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **petroleum permit**, in section 91 of this Act, means—
+
+  - **(a)** a petroleum permit under section YA 1 of the Income Tax Act 2007:
+
+  - **(b)** a replacement permit under section YA 1 of that Act
 
   **policyholder net loss**, in section 112 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -1067,7 +1071,9 @@
 - Section 3(1) *person incorrectly assumed to be a provisional taxpayer*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(45) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *person incorrectly assumed to be a taxpayer*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(45) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *petroleum mining operations*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *petroleum permit*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *petroleum permit*: replaced (with effect on 1 April 2005), on 2 November 2012, by section 170(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 3(1) *petroleum permit*: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 170(3)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 3(1) *petroleum permit*: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 170(3)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3(1) *policyholder loss*: repealed, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 430(e) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *policyholder net loss*: inserted, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 430(e) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *policyholder net loss*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

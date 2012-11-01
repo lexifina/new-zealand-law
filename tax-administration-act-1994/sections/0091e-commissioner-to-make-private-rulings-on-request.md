@@ -12,6 +12,8 @@
 
   - **(c)** the applicant has outstanding debts relating to earlier binding ruling applications.
 
+- **(3B)** Despite subsection (1), the Commissioner may decide to not make a private ruling, to the extent to which it would be a ruling on how section GA 1 of the Income Tax Act 2007 applies or would apply.
+
 - **(4)** The Commissioner may not make a private ruling if—
 
   - **(a)** the application for the ruling would require the Commissioner to determine a proscribed question; or
@@ -54,6 +56,7 @@
 - Section 91E(3)﻿(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)﻿(b): amended (with effect on 1 October 1996), on 23 September 1997, by section 75(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91E(3)﻿(c): added, on 20 May 1999 (applying on and after 20 May 1999), by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3B): inserted, on 2 November 2012, by section 195 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91E(4)﻿(a): amended, on 7 September 2010, by section 154(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)﻿(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 82(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)﻿(d)﻿(i): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 82(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

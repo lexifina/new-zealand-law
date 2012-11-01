@@ -22,13 +22,13 @@
 
   - **(e)** the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the carrying on of that business.
 
-- **(2)** Subject to subsections (2B), (3), (4), and (6), every person who—
+- **(2)** Subject to subsections (2BA), (2B), (3), (4), and (6), every person who—
 
   - **(a)** carries on any business in New Zealand:
 
   - **(b)** carries on any other activity (not being the carrying on of employment as an employee) in New Zealand for the purpose of deriving assessable income:
 
-  - **(c)** is a person to whom the ESCT rules apply and who makes an employer’s superannuation contribution to a superannuation fund:
+  - **(c)** is a person to whom the ESCT rules apply and who makes an employer's superannuation cash contribution to a superannuation fund:
 
   - **(cb)** is a person to whom the RSCT rules apply and who makes a retirement scheme contribution to a retirement savings scheme:
 
@@ -46,7 +46,7 @@
 
   - **(fb)** is a resident foreign trustee of a foreign trust in any income year,—
 
-  shall keep in New Zealand sufficient records in the English language to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
+  shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
   - **(g)** the assessable income derived by that person from the carrying on of that business, or the carrying on of that other activity, or the making or holding or disposing of that investment; and
 
@@ -70,15 +70,23 @@
 
   - **(ke)** the transfer under section 24Q of an amount of an employee's payroll donation to the recipient of the donation; and
 
-  - **(l)** every employer’s superannuation contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer’s superannuation contribution, the occasion of making it, and any related tax credit under section MK 1(2) of the Income Tax Act 2007; and
+  - **(l)** every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under section MK 1(2) of the Income Tax Act 2007; and
 
   - **(lb)** every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 
   - **(m)** the financial position of the foreign trust,—
 
-  and shall retain in New Zealand all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate:
+  and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate.
 
-  provided that the Commissioner may, on application in writing being made to the Commissioner in that behalf, authorise any such person, by notice, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
+- **(2BA)** A taxpayer required by subsection (2) to keep and retain a record must keep and retain the record—
+
+  - **(a)** in English, or in a language in which the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record; and
+
+  - **(b)** at a place in New Zealand, or at a place outside New Zealand where—
+
+    - **(i)** the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record:
+
+    - **(ii)** the record is kept by a person authorised by the Commissioner under subsection (8) to keep records for taxpayers that include the taxpayer.
 
 - **(2B)** A taxpayer referred to in subsection (2)﻿(e) who is required by subsection (2) to retain records is not required to retain those records for a period of more than 7 years after the end of the income year to which the records relate.
 
@@ -130,6 +138,32 @@
 
   - **(e)** for the purposes of subsection (2)﻿(kc), other documents evidencing research and development activities.
 
+- **(8)** The Commissioner may, upon application in writing by the taxpayer or person, authorise for the purposes of subsection (2BA),—
+
+  - **(a)** a taxpayer to keep and retain a record or type of record—
+
+    - **(i)** in a language other than English:
+
+    - **(ii)** at a place outside New Zealand:
+
+  - **(b)** a person to hold, for taxpayers, records—
+
+    - **(i)** at places outside New Zealand; and
+
+    - **(ii)** in a form approved by the Commissioner; and
+
+    - **(iii)** accessible by the Commissioner in a way approved by the Commissioner.
+
+- **(9)** The Commissioner may, for an authorisation under subsection (8) of a person,—
+
+  - **(a)** impose reasonable conditions on the authorisation:
+
+  - **(b)** reasonably vary the conditions on the authorisation:
+
+  - **(c)** withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
+
+  - **(d)** give public notice of an action under subsection (8)﻿(b) or this subsection, in a publication chosen by the Commissioner.
+
 ## History
 
 - Section 22 heading: amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -146,11 +180,16 @@
 - Section 22(1)﻿(c)﻿(v): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)﻿(c)﻿(v): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(e): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2): amended, on 2 November 2012, by section 171(1)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(2): amended, on 2 November 2012, by section 171(1)﻿(c) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(2): amended, on 2 November 2012, by section 171(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2): amended (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2) proviso: repealed, on 2 November 2012, by section 171(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)﻿(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)﻿(c): amended (with effect on 1 April 2008), on 2 November 2012, by section 171(1)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(cb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 189(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(d): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -172,12 +211,15 @@
 - Section 22(2)﻿(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(kd): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ke): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 22(2)﻿(l): amended (with effect on 1 April 2008), on 2 November 2012, by section 171(1)﻿(d) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2)﻿(l): amended, on 1 April 2008, by section 17 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 22(2)﻿(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 189(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(m): added (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2BA): inserted, on 2 November 2012, by section 171(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by section 211(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2) proviso: repealed, on 2 November 2012, by section 171(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(3): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(3): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -196,3 +238,5 @@
 - Section 22(7)﻿(d): added, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)﻿(d)﻿(iii)﻿(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(7)﻿(e): added, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(8): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(9): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
