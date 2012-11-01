@@ -8,16 +8,14 @@
 
 - **(4)** If person B and person C each pay part of the consideration for the supply, the supply is treated as a supply from person A to person B. However, person B and person C may agree in writing that the supply is to be treated as a supply made to person C, but no such agreement can be made if person B has claimed input tax in relation to the supply.
 
-- **(5)** Despite subsections (2) to (4), if the registration status of person B differs from the registration status of person C, the supply must be treated as a supply from person A to person C. For the purposes of this subsection, registration status differs when—
+- **(5)**
 
-  - **(a)** person B is a registered person and person C is not a registered person; or
-
-  - **(b)** person C is a registered person and person B is not a registered person.
-
-- **(6)** Despite subsections (2) to (5), for a supply that wholly or partly consists of land, the supply is treated as made by person A to person C.
+- **(6)** Despite subsections (2) to (4), for a supply that wholly or partly consists of land, the supply is treated as made by person A to person C.
 
 - **(7)** Section 60 overrides this section.
 
 ## History
 
 - Section 60B: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 20(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 60B(5): repealed (with effect on 1 April 2011), on 2 November 2012, by section 224(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 60B(6): amended (with effect on 1 April 2011), on 2 November 2012, by section 224(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

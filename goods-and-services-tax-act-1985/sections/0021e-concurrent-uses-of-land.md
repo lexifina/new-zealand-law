@@ -1,6 +1,6 @@
 # Section 21E: Concurrent uses of land
 
-- **(1)** This section applies when a registered person uses all or part of an area of land during an adjustment period for making concurrent taxable and non-taxable supplies.
+- **(1)** This section applies when a registered person simultaneously uses the same area of land during an adjustment period for making concurrent taxable and non-taxable supplies.
   The percentages determined under this section apply for the purposes of sections 21A and 21G.
 
 - **(2)** This section does not apply if the Commissioner agrees that the registered person may use another calculation method.
@@ -44,3 +44,4 @@
 ## History
 
 - Section 21E: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21E(1): amended, on 2 November 2012, by section 219 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

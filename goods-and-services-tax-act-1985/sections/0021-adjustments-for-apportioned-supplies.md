@@ -21,6 +21,9 @@
 
   - **(b)** the person may include a group of companies.
 
+- **(5)** In determining the extent of percentage actual use and percentage intended use of a motor vehicle, a registered person may refer to a logbook as provided for in sections DE 6 to DE 11 of the Income Tax Act 2007.
+
 ## History
 
 - Section 21: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by section 216 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

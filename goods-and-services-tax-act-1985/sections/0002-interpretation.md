@@ -136,7 +136,7 @@
 
   **invoice** means a document notifying an obligation to make payment
 
-  **land**, in sections 5(24), 11(1)(mb), 60B(6), 75(3B), and 78F,—
+  **land**, in the zero-rating of land rules,—
 
   - **(a)** includes—
 
@@ -154,7 +154,7 @@
 
     - **(ii)** a lease of a dwelling:
 
-    - **(iii)** an interest in land in circumstances where the supply is made periodically and 25% or less of the total consideration specified in the agreement, in addition to any regular payments, is paid or payable under the agreement in advance of or contemporaneously with the supply being made
+    - **(iii)**
 
   **late payment penalty** has the meaning given to it in section 3(1) of the Tax Administration Act 1994
 
@@ -180,7 +180,9 @@
 
     - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
 
-    - **(viii)** Auckland Regional Holdings established by section 18 of the Local Government (Auckland) Amendment Act 2004
+    - **(viii)** Auckland Regional Holdings established by section 18 of the Local Government (Auckland) Amendment Act 2004:
+
+    - **(ix)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009
 
   **loyalty programme** means a consumer incentive scheme under which a customer can obtain loyalty points that are redeemable for goods or services
 
@@ -334,7 +336,9 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
+  - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year
+
+  **zero-rating of land rules** means sections 5(24), 11(1)(mb), 60B(6), 75(3B), and 78F.
 
 - **(2)** For the purposes of this Act, a reference to goods and services includes a reference to goods or services.
 
@@ -371,12 +375,15 @@
 - Section 2(1) *income year*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *input tax*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) *land*: amended (with effect on 1 April 2011), on 29 August 2011, by section 235(1)(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *land* paragraph (b)(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by section 207(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *late payment penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *licence to occupy*: inserted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *local authority* paragraph (b)(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 2(1) *local authority* paragraph (b)(viii): added, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 2(1) *local authority* paragraph (b)(viii): amended (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *local authority* paragraph (b)(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *member*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
@@ -437,3 +444,4 @@
 - Section 2(1) *unconditional gift*: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 2(1) *unincorporated body*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *warranty*: inserted, on 17 October 2002 (applying on and after 1 August 2002), by section 96(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 2(1) *zero-rating of land rules*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 207(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -82,7 +82,7 @@
 
   provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
-- **(7B)** Despite subsections (1) and (3), if a tax invoice is not available in relation to a supply of goods to which section 60B(3) to (5) apply, the nominated person must maintain sufficient records to enable the following particulars to be ascertained:
+- **(7B)** Despite subsections (1) and (3), if a tax invoice is not available in relation to a supply of goods to which section 60B(3), (4), and (6) apply, the nominated person must maintain sufficient records to enable the following particulars to be ascertained:
 
   - **(a)** the name and address of the supplier; and
 
@@ -124,6 +124,7 @@
 - Section 24(7) proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 19(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(7) proviso: amended, on 28 September 1993 (applying with respect to supplies of secondhand goods made on or after 28 September 1993), by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131).
 - Section 24(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 16(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 24(7B): amended (with effect on 1 April 2011), on 2 November 2012, by section 222 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 24(8): added (with effect on 3 December 1985), on 8 August 1986, by section 19(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(9): added, on 19 December 1989, by section 11(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(10): added, on 19 December 1989, by section 11(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

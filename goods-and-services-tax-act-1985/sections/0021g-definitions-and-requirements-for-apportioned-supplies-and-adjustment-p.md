@@ -53,8 +53,15 @@
 
 - **(7)** Despite subsection (4) if, after making adjustments for goods or services for the number of adjustment periods, the person subsequently disposes, or is treated as disposing, of the relevant asset, they must make a final adjustment under section 21F in the taxable period in which the disposal occurs.
 
+- **(7B)** If a person disposes, or is treated as disposing, of an asset before the last required adjustment period under subsection (4), then for the purposes of subsection (2)(a)(ii) and (b)(ii), the current adjustment period is treated as—
+
+  - **(a)** ending immediately before the date of the disposal; and
+
+  - **(b)** the final adjustment period.
+
 - **(8)** If a person does not choose the number of adjustment periods for an apportioned supply, the limits set out in subsection (4)(a) apply.
 
 ## History
 
 - Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21G(7B): inserted, on 2 November 2012, by section 220 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

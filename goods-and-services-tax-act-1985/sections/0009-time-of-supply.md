@@ -30,7 +30,7 @@
 
   - **(g)** if the supply is treated as having been made under section 5(11B) at the time a casino count takes place:
 
-  - **(h)** if section 8(4B)(b)(ii) applies, the supply is treated as having been made on the first day in the adjustment period when the percentage actual use of the services falls below 90%.
+  - **(h)** if section 8(4B)(b)(ii) applies, the supply is treated as having been made on the last day in the adjustment period when the percentage actual use of the services falls below 95%.
 
 - **(2A)** Despite subsection (1), a supply to which section 5(11G) applies is treated as taking place at the time the token, stamp or voucher is redeemed.
 
@@ -92,6 +92,8 @@
 - Section 9(2)(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 9(2)(g): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 9(2)(h): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 9(2)(h): amended (with effect on 1 April 2011), on 2 November 2012, by section 211(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 9(2)(h): amended (with effect on 1 April 2011), on 2 November 2012, by section 211(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 9(2A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 9(2B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 9(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

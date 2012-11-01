@@ -28,7 +28,7 @@
 
     - **(ii)** the first-mentioned registered person has objected to or challenged or appealed against an assessment or determination made, in relation to the matter by, the Commissioner under the provisions of the Income Tax Act 1976 or the Tax Administration Act 1994 or the Goods and Services Tax Act 1985,—
 
-  shall be deemed to be goods and services acquired by the registered person for the principal purpose of making taxable supplies; and the Commissioner shall allow that person to make a deduction under section 20(3) of the tax charged thereon.
+  shall be deemed to be goods and services acquired by the registered person for making taxable supplies; and the Commissioner shall allow that person to make a deduction under section 20(3) of the tax charged thereon.
 
 - **(3)** This section shall not apply in relation to any goods and services acquired by the registered person in connection with—
 
@@ -54,6 +54,7 @@
 - Section 20A(1) *taxable income*, *income year* and *taxpayer*: inserted, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 20A(1) *taxable income*, *tax year* and *taxpayer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 20A(1) *taxable income*, *tax year* and *taxpayer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 20A(2): amended (with effect on 1 April 2011), on 2 November 2012, by section 215 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 20A(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 20A(2)(a): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 20A(2)(c): amended, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 3(1)(a) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).

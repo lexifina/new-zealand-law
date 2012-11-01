@@ -152,6 +152,22 @@
 
 - **(8C)** Despite subsections (1)(mb) and (8B), a supplier may choose to apply the provisions of this Act applying before the changes made by the Taxation (GST and Remedial Matters) Act 2010 if they enter into a binding agreement before 1 April 2011 for which the time of supply is on or after that date.
 
+- **(8D)** For the purposes of the zero-rating of land rules,—
+
+  - **(a)** a supply that is an assignment or surrender of an interest in land, is a supply chargeable with tax at 0%:
+
+  - **(b)** the supply of an interest in land is not a supply chargeable with tax at 0% if—
+
+    - **(i)** the supply is made periodically; and
+
+    - **(ii)** an amount is paid or payable under the agreement for the supply in advance of, or contemporaneously with, the supply being made, that—
+
+      - **(A)** totals 25% or less of the consideration specified in the agreement; and
+
+      - **(B)** relates to the longer of 1 year and the shortest possible fixed term of the agreement; and
+
+      - **(C)** is not itself a regular payment under the agreement.
+
 - **(9)** For the purpose of this section—
 
   **aircraft** has the meaning set out in section 2 of the Civil Aviation Act 1990
@@ -203,6 +219,7 @@
 - Section 11(8B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 238(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 11(8D): inserted (with effect on 1 April 2011), on 2 November 2012, by section 212 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 11(9) *consumable stores*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *consumable stores* paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) *foreign-going ship*: substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -8,7 +8,7 @@
 
     - **(ii)** are part of a group of companies:
 
-    - **(iii)** would be a group of companies or part of a group of companies but for 1 or more of the companies being a multi-rate PIE:
+    - **(iii)** would be a group of companies or part of a group of companies but for 1 or more of the companies being a multi-rate PIE or a look-through company:
 
     - **(iv)** would be a group of companies or part of a group of companies but for 1 or more of the companies being a listed PIE; and
 
@@ -70,6 +70,10 @@
 
   - **(dc)** to the extent that goods and services acquired or produced on or after 1 October 1986 by any member of a group other than for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose of making taxable supplies, that acquisition or production of those goods and services shall, for the purposes of section 21E, be deemed to have been made by the representative member of that group; and
 
+  - **(dd)** any statement or other information provided to a member of the group under section 78F shall be deemed to be provided to the representative member; and
+
+  - **(de)** any statement or other information provided by a member of the group under section 78F shall be deemed to be provided by the representative member; and
+
   - **(e)** any input tax paid or payable by a member of the group shall be deemed to be paid or payable by the representative member; and
 
   - **(f)** any obligation on any member of the group, other than the representative member, pursuant to section 16, shall be disregarded:
@@ -96,7 +100,7 @@
 
 - Section 55(1): substituted (with effect on 1 October 2007), on 19 December 2007, by section 279(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 55(1)(a): amended, on 1 April 2008, by section 279(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 55(1)(a)(iii): amended, on 29 August 2011, by section 242 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 55(1)(a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 223(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 55(1)(a)(iv): added, on 29 August 2011, by section 242 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 55(3): substituted (with effect on 1 October 2001), on 18 December 2006, by section 218(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4): amended, on 18 December 2006, by section 218(6)(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -118,6 +122,8 @@
 - Section 55(7)(dc): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 55(7)(dc): amended, on 25 November 2003, by section 164(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(7)(dc): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 110(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(7)(dd): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 55(7)(de): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 55(7B): inserted, on 1 January 2005, by section 164(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(8): amended (with effect on 1 July 1994), on 14 September 1994, by section 7 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 55(8): amended (with effect on 3 December 1985), on 8 August 1986, by section 29(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
