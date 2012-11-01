@@ -17,4 +17,3 @@
 ## History
 
 - Section OP 44: substituted, on 1 July 2010, by section 458(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 44 list of defined terms *tax year*: added (with effect on 1 April 2008), on 6 October 2009, by section 457(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

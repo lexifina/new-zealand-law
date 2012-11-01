@@ -2,7 +2,7 @@
 
 A person's rights in a FIF in an income year are not an attributing interest if,—
 
-- **(a)** at all times in the year, the rights are a direct income interest of 10% or more; and
+- **(a)** at all times in the year, the item *income interest* calculated under section EX 50(4) for the person and the FIF is 10% or more; and
 
 - **(b)** at all times in the year, the FIF is—
 
@@ -35,3 +35,4 @@ A person's rights in a FIF in an income year are not an attributing interest if,
 ## History
 
 - Section EX 35: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 29(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 35(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 46(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

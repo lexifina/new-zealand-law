@@ -28,7 +28,7 @@
 
 ### Foreign investment zero-rate PIEs
 
-- **(2)** Section HM 19B(2) overrides this section.
+- **(2)** Section HM 19B(1) overrides this section.
 
 ### Foreign investment variable-rate PIEs
 
@@ -45,5 +45,6 @@
 - Section HM 12(1)(b)(ix): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(2) heading: added, on 29 August 2011, by section 59(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(2): added, on 29 August 2011, by section 59(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 12(2): amended (with effect on 29 August 2011), on 2 November 2012, by section 91 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 12(3) heading: added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 59(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(3): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 59(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

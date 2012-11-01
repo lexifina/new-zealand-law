@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employer or PAYE intermediary does not withhold under section RD 65(3) an amount of tax for an employer's superannuation cash contribution.
+- **(1)** This section applies when an employer, person, or PAYE intermediary does not withhold under section RD 65(3) an amount of tax for an employer's superannuation cash contribution.
 
 ### Calculation of amount of tax
 
@@ -27,6 +27,7 @@
 ## History
 
 - Section RD 70(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 523(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 70(1): amended (with effect on 1 April 2008), on 2 November 2012, by section 144(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 70(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RD 70 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 523(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 70 list of defined terms *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 523(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

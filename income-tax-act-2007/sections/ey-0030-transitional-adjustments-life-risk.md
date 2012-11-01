@@ -5,9 +5,9 @@
 - **(1)** This section applies to life insurance policies described in subsections (2) to (4).
   For the purposes of this section, a policy (the *new policy*) is treated as being issued at the same time as another policy (the *old policy*) that the new policy replaces, if the replacement is caused by––
 
-  - **(a)** reinstating the old policy due to a lapse by the insured in premium payments, if the new policy comes into force within 90 days of the lapse, and the life insurer treats the new policy and old policy the same; or
+  - **(a)** reinstating the old policy after either a lapse in premium payments or cancellation by the insured, if the new policy comes into force within 90 days of the lapse or cancellation, and the life insurer treats the new policy and old policy the same; or
 
-  - **(b)** the life insurer being sold, or the life insurer selling its rights and obligations under the old policy.
+  - **(b)** the life insurer being sold, or the life insurer selling or transferring its rights and obligations under the old policy.
 
 ### Separation of products into separate policies for purposes of transitional adjustment
 
@@ -27,13 +27,17 @@
 
 ### Multiple life policies
 
-- **(3)** This section applies to a multiple life policy through which the life insurer can look to the individual lives covered, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+- **(3)** This section applies to a multiple life policy through which the life insurer can look to either the individual lives covered or a relevant underlying life insurance policy, if the multiple life policy (the *policy*) is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
-  - **(b)** the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered, to the extent to which the policy meets the requirements for the period described in subsection (5)(a), (b), or (c); and
+  - **(b)** the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered or relevant underlying life insurance policy, to the extent to which the policy meets the requirements for the period described in subsection (5)(a), (b), or (c); and
 
-  - **(c)** to the extent to which, looking through to the individual lives covered, the cover was first in place before the grandparenting start day; and
+  - **(c)** to the extent to which, looking through to and in relation to the individual lives covered or relevant underlying policy,—
+
+    - **(i)** the cover was first in place before the grandparenting start day:
+
+    - **(ii)** the multiple life policy is a life reinsurance policy that was first in place before the grandparenting start day; and
 
   - **(d)** the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day; and
 
@@ -176,6 +180,9 @@
 ## History
 
 - Section EY 30: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 30(1)(a): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(1)(a): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(1)(b): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 30(1B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(1B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -183,10 +190,13 @@
 - Section EY 30(2)(c): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2)(d): added (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(3)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 30(3): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(3)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 30(3)(b): amended (with effect on 1 July 2010), on 21 December 2010, by section 59(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 30(3)(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3)(b): amended, on 1 July 2010, by section 38(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(3)(c): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 30(3)(e): substituted (with effect on 1 July 2010), on 21 December 2010, by section 59(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 30(4) heading: amended, on 1 July 2010, by section 38(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

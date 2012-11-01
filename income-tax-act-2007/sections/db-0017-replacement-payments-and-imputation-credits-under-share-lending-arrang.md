@@ -6,7 +6,7 @@ A person is allowed a deduction for—
 
 - **(b)** the amount of imputation credit attached under sections OB 64 (Replacement payments) and RE 25 (When amount of tax treated as imputation credit) to the replacement payment.
 
-*Defined in this Act: amount, deduction, imputation credit, pay, portfolio investment-linked life fund, replacement payment, share-lending arrangement*
+*Defined in this Act: amount, deduction, imputation credit, pay, replacement payment, share-lending arrangement*
 
 ## History
 

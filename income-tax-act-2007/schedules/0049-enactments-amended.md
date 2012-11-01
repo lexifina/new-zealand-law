@@ -704,7 +704,7 @@ Schedule 2, clause 8(a): section IF 1(1)(a) of the Income Tax Act 2004 is replac
 
 Schedule 2, clause 8(b): section IG 1 of the Income Tax Act 2004 is replaced by section IA 6 of that Act.
 
-Schedule 2, clause 8(c): dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004 is replaced by FDP account, or branch equivalent tax account under under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of that Act.
+Schedule 2, clause 8(c): dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004 is replaced by FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of that Act.
 
 Schedule 2, clause 9(a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -1403,9 +1403,9 @@ Regulation 3, heading and subclause (1): section KD 6(1)(b) of the Income Tax Ac
 
 ### Taxation (Australian Wine Equalisation Tax Rebate) Regulations 2006 (SR 2006/105)
 
-Regulation 4, definition of *Australian financial year*: section CV 4(3) of the Income Tax Act 2004 is replaced by section CV 8(3) of the Income Tax Act 2007.
+Regulation 4, definition of *Australian financial year*: section CV 4(3) of the Income Tax Act 2004 is replaced by section CV 8(3) of the Income Tax Act 2007.
 
-Regulation 4, definition of *Australian wine producer rebate*: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
+Regulation 4, definition of *Australian wine producer rebate*: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 ### Taxation Review Authorities Regulations 1998 (SR 1998/460)
 

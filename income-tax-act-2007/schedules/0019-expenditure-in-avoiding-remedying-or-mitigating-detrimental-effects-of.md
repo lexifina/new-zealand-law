@@ -52,7 +52,9 @@ expenditure, incurred after the discharge of a contaminant, on replanting land i
 
 ## 7
 
-expenditure, incurred in the cessation of a business, on disposing of a stored substance that is a potential contaminant in a way that avoids detrimental effects on the environment
+expenditure, on disposing of a stored substance that is a potential contaminant in a way that avoids detrimental effects on the environment
+
+> Schedule 19 part B clause 7: amended, on 2 November 2012, by section 164 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 ### Part C: Excluded expenditure
 

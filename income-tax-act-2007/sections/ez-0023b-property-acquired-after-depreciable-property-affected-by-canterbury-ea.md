@@ -4,11 +4,11 @@
 
 - **(1)** This section applies for a person and an income year (the *current year*) before the 2016–17 income year when the person,—
 
-  - **(a)** in or before the current year, receives insurance or compensation for items of depreciable property (the *affected property*) each of which, as a result of a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011,—
+  - **(a)** in or before the current year, receives insurance or compensation for items of depreciable property (the *affected property*) each of which, as a result of a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, is affected by—
 
-    - **(i)** if not a building or grandparented structure, is irreparably damaged; or
+    - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
 
-    - **(ii)** if a building or grandparented structure, is rendered useless for the purpose of deriving income, and demolished or abandoned for later demolition, because of damage to the building or grandparented structure or to the neighbourhood of the building or grandparented structure; and
+    - **(ii)** a disposal and reacquisition under section EZ 23C.
 
   - **(b)** in the absence of this section, would have in or before the current year, from insurance or compensation for the items of affected property (the *affected class*) in 1 of the categories referred to in subsection (10)(b), total depreciation recovery income under section EE 48 (Effect of disposal or event) exceeding the total amount for the affected class of depreciation loss, treated as a positive amount, under section EE 48; and
 
@@ -26,7 +26,7 @@
 
   - **(a)** remains after adjustment under subsection (3) or (6) (the *suspended recovery income*); and
 
-  - **(b)** is attributed to an income year by subsection (7).
+  - **(b)** is attributed to an income year by subsection (8).
 
 ### Effect of acquiring item of replacement property if suspended recovery income from affected property not in pool
 
@@ -149,3 +149,5 @@
 ## History
 
 - Section EZ 23B: inserted (with effect on 4 September 2010), on 29 August 2011, by section 43 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EZ 23B(1)(a): replaced (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by section 56(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 23B(2)(b): amended (with effect on 4 September 2010), on 2 November 2012, by section 56(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

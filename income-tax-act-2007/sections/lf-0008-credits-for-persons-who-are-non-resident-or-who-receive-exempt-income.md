@@ -6,7 +6,7 @@
 
   - **(a)** the person is non-resident; or
 
-  - **(b)** the person is resident in New Zealand and the dividend is exempt income other than under sections CW 9 to CW 11 (which relate to dividends that are exempt income).
+  - **(b)** the person is resident in New Zealand and the dividend is exempt income other than under sections CW 9 and CW 10 (which relate to dividends that are exempt income).
 
 ### Amount of tax credit
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section LF 8(1): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 108(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section LF 8(1)(b): amended (with effect on 1 July 2011), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 116(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -26,9 +26,12 @@
 
   - **(d)** a public fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a).
 
-*Defined in this Act: charitable or other public benefit, charitable purpose, gift, New Zealand, pay*
+*Defined in this Act: charitable or other public benefit gift, charitable purpose, New Zealand, pay*
 
 ## History
 
 - Section LD 3(2)(bb): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LD 3(2)(bc): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LD 3 list of defined terms *charitable or other public benefit*: repealed (with effect on 1 April 2008), on 2 November 2012, by section 115(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LD 3 list of defined terms *charitable or other public benefit gift*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 115(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LD 3 list of defined terms *gift*: repealed (with effect on 1 April 2008), on 2 November 2012, by section 115(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -68,7 +68,7 @@
 
   - **(bb)** a dividend from a portfolio investment entity:
 
-  - **(c)** an amount of attributed repatriation:
+  - **(c)**
 
   - **(d)** a dividend derived by a person who holds an RWT exemption certificate issued under section RE 27:
 
@@ -110,6 +110,7 @@
 - Section RE 2(3)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 525(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2(5)(a)(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 127(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RE 2(5)(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 146(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 2(5)(f): amended, on 21 December 2010, by section 129(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RE 2(5)(g): amended, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(h): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

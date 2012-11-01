@@ -2,7 +2,7 @@
 
 ### Formula
 
-- **(1)** If a person is using the**attributable FIF income method** to calculate FIF income or loss from an attributing interest in a FIF, the total FIF income or loss from all their attributing interests in the FIF for the relevant accounting period is calculated using the formula—
+- **(1)** If a person is using the **attributable FIF income method** to calculate FIF income or loss from an attributing interest in a FIF, the total FIF income or loss from all their attributing interests in the FIF for the relevant accounting period is calculated using the formula—
 
 > net attributable FIF income or loss × income interest.
 
@@ -139,19 +139,31 @@
 
   - **(a)** the foreign company meets the test for a non-attributing active CFC under section EX 21B(2) and the person—
 
-    - **(i)** would be able to use the attributable FIF income method for the foreign company if the person held the FIF's interest in the foreign company:
+    - **(i)**
 
     - **(ii)** is able to include the foreign company in the same test group as the FIF under section EX 21D or EX 21E:
 
-  - **(b)** the FIF would meet the test for a non-attributing active CFC under section EX 21B(2)(b) if the following amounts relating to the interest in the foreign company reported in the accounts of the FIF, or in the consolidated accounts of the FIF's test group under section EX 21E, were included in the items added passive and reported revenue under section EX 21E(5), (8), and (10) for the FIF or the test group:
+  - **(b)** the FIF would meet the test for a non-attributing active CFC under section EX 21B(2)(b) if the items *added passive* and *reported revenue* under section EX 21E(5), (8), and (10) for the FIF included the amounts given by subsection (7C)(a)—
 
-    - **(i)** amounts recognised in profit and loss under the equity method under whichever is appropriate of NZIAS 28, NZIAS 31, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America:
+    - **(i)** relating to the FIF's interests in each member of a grouping of one or more foreign companies including the foreign company; and
 
-    - **(ii)** amounts recognised in profit or loss under proportionate consolidation under whichever is appropriate of NZIAS 31, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America:
+    - **(ii)** reported in the accounts of the FIF, or in the consolidated accounts of the FIF's test group under section EX 21E.
 
-    - **(iii)** dividends and net fair value changes recognised in profit or loss in relation to investments accounted for under whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America:
+  - **(c)**
 
-  - **(c)** the interest in the foreign company would be excluded by section EX 35 from being an attributing interest if the interest were held by the person.
+### Requirements for test under subsection (7B)(b)
+
+- **(7C)** In determining whether a FIF would meet the requirements of subsection (7B)(b) for an accounting period,—
+
+  - **(a)** the amounts required to be included in the items are—
+
+    - **(i)** amounts recognised in profit and loss under the equity method under whichever is appropriate of NZIAS 28, NZIAS 31, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America:
+
+    - **(ii)** amounts recognised in profit or loss under proportionate consolidation under whichever is appropriate of NZIAS 31, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America:
+
+    - **(iii)** dividends and net fair value changes recognised in profit or loss in relation to investments accounted for under whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America; and
+
+  - **(b)** an interest holder must not use the result of the test applied to the FIF and a foreign company as a member of a grouping of foreign companies if the interest holder uses for the period a result of the test applied to the FIF and a different grouping of foreign companies.
 
 ### Application of CFC rules tax credit rules
 
@@ -199,6 +211,11 @@
 - Section EX 50(5)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 50(7B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(7B): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50(7B)(a)(i): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7B)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7B)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7C) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7C): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 50(9)(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *branch equivalent income*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

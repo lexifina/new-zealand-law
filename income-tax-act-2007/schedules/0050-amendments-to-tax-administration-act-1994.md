@@ -3024,7 +3024,11 @@ Section 140CB(1): section MK 8 of the Income Tax Act 2004 is replaced by section
 
 ### Section 140D
 
+Repeal.
+
 ### Section 140DB
+
+Repeal.
 
 ### Section 141
 

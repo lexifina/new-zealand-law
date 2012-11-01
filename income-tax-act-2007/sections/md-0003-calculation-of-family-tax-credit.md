@@ -10,7 +10,7 @@
 
 | prescribed amount |  | × |  | days |
 | --- | --- | --- | --- | --- |
-|  |  | 356. |  |  |
+|  |  | 365. |  |  |
 
 ### Definition of items in formula
 

@@ -26,7 +26,7 @@
 
   - **(b)** amounts that the LTC is debtor for in relation to the person, including a loan to the LTC and a credit balance in a current account:
 
-  - **(c)** the secured amounts, if not accounted for under paragraph (b).
+  - **(c)** the secured amounts, if not accounted for under paragraph (b) by the person or another person.
 
 ### Distributions
 
@@ -36,11 +36,32 @@
 
 - **(7)** *Income* is the total of—
 
-  - **(a)** income that the person has by virtue of section HB 1 in the income year and previous income years, excluding dividends paid by a FIF for which the person has FIF income to the extent to which those dividends are equal to or less than the person’s FIF income for the relevant income year:
+  - **(a)** income that the person has by virtue of section HB 1 in the income year and previous income years:
+
+  - **(ab)** if the person has FIF income or a FIF loss, an amount under subsection (7B):
 
   - **(b)** capital gain amounts under section CD 44(7)(a) (Available capital distribution amount) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person were treated as a company for the purposes of section CD 44(7)(a), unless the gain is accounted for under paragraph (a):
 
   - **(c)** assessable income that the person has in previous income years from goods and services they contributed to the LTC, if the income is not accounted for under subsection (5) or paragraph (a) or (b) of this subsection.
+
+### Formula
+
+- **(7B)** The amount described in subsection (7)(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
+
+| dividend – | FIF amount. |
+| --- | --- |
+
+### Definition of items in formula
+
+- **(7C)** In the formula,—
+
+  - **(a)** *dividend* is the amount that would, under section HB 1, be the person's proportion of the dividend paid by a FIF to the LTC, if section CD 36(1) were ignored:
+
+  - **(b)** *FIF amount* is––
+
+    - **(i)** zero, if subparagraph (ii) does not apply:
+
+    - **(ii)** the amount that is the person's FIF income, for the relevant income year and FIF, if the person has such an amount.
 
 ### Deductions
 
@@ -66,22 +87,49 @@
 
 ### Some definitions
 
-- **(12)** In this section,—
+- **(12)** In this section,––
+
+  **guarantor** means––
+
+  - **(a)** a person (*person A*) who has an effective look-through interest for the LTC, if—
+
+    - **(i)** person A, ignoring section HB 1, secures the relevant debt by guarantee or indemnity:
+
+    - **(ii)** an owner's associate of person A secures the relevant debt by guarantee or indemnity:
+
+  - **(b)** a person who is not described in paragraph (a)(i) and (ii) but who secures the relevant debt by guarantee or indemnity, if person A or an owner's associate also secures the relevant debt as described in paragraph (a)(i) or (ii)
 
   **look-through company deduction** means, for the person and the income year, the amount of the deductions that the person would be allowed if they were treated as having only income and deductions arising from the application of this subpart
 
-  **secured amounts** means, for the person, the lesser of—
+  **owner's associate** means a person who does not have an effective look-through interest for the LTC and who is—
 
-  - **(a)** the amount of the look-through company’s debt ignoring section HB 1 (the *debt*) that the person or an associated person secures by a guarantee or indemnity:
+  - **(a)** a relative of a person who has an effective look-through interest for the LTC:
 
-  - **(b)** the amount that results from dividing the amount described in paragraph (a) by the number of persons who secure by guarantee or indemnity on similar terms to the 1 described in paragraph (a), excluding the look-through company:
+  - **(b)** a trustee who is associated in their capacity of trustee, with a person who has an effective look-through interest for the LTC
 
-  - **(c)** the amount that is the market value of property against which the guarantee or indemnity described in paragraph (a) may be enforced, treating the person's owner's interests as having a market value of zero:
+  **recourse property** means property to which a creditor has recourse, to enforce a guarantee or indemnity for the relevant debt, if the guarantee or indemnity expressly provides recourse to only that property
 
-  - **(d)** the proportion of the amount described in paragraph (c) that is attributable to the person in the case of a number of persons securing the debt by guarantee or indemnity on similar terms to the 1 described in paragraph (a), excluding the look-through company.
+  **secured amounts** means, for the person, the lesser of the following applicable amounts:
 
-*Defined in this Act: amount, assessable income, associated person, company, deduction, dispose, dividend, effective look-through interest, FIF, FIF income, income, income year, loan, look-through company, look-through company deduction, loss, net income, net loss, owner's interests, pay, secured amounts, share*
+  - **(a)** the amount of the look-through company's debt ignoring section HB 1 (the*secured debt*) for which the person is a guarantor, divided by the total number of guarantors for the secured debt:
+
+  - **(b)** the market value of the recourse property for the secured debt to the extent of the interest that the person and their owner's associates have in it, net of higher-ranking calls whether actual, future or contingent, divided by the total number of guarantors described in paragraph (a) of the definition of **guarantor** who have an interest in the recourse property or have an owner's associate with an interest in the recourse property.
+
+*Defined in this Act: amount, assessable income, associated person, company, deduction, dispose, dividend, effective look-through interest, FIF, FIF income, FIF loss, income, income year, loan, look-through company, look-through company deduction, loss, net income, net loss, owner's interests, pay, secured amounts, share*
 
 ## History
 
 - Section HB 11: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HB 11(5)(c): amended (with effect on 1 April 2011), on 2 November 2012, by section 80(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7)(ab): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7B) heading: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7B): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7C) heading: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7C): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(12) heading: replaced (with effect on 1 April 2011), on 2 November 2012, by section 80(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(12): replaced (with effect on 1 April 2011), on 2 November 2012, by section 80(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11 list of defined terms *FIF loss*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11 list of defined terms *guarantor*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11 list of defined terms *owner's associate*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11 list of defined terms *recourse property*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

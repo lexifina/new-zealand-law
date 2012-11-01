@@ -42,6 +42,6 @@
 ## History
 
 - Section DP 11: substituted (with effect on 1 April 2008), on 7 December 2009, by section 15(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section DP 11(4): inserted (with effect on 1 April 2008), on 29 August 2011, by section 18(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DP 11(4B): inserted (with effect on 1 April 2008), on 29 August 2011, by section 18(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DP 11 list of defined terms *exempt income*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 18(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DP 11 list of defined terms *income*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 18(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

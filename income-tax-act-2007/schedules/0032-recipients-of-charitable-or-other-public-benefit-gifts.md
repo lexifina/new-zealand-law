@@ -108,6 +108,8 @@ Partners Relief and Development NZ
 
 Plan New Zealand
 
+Queen Elizabeth II Diamond Jubilee Trust
+
 Raphael (The Ryder-Cheshire Foundations of New Zealand)
 
 Register of Engineers for Disaster Relief New Zealand
@@ -236,6 +238,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 32 *Partners Relief and Development NZ*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *Queen Elizabeth II Diamond Jubilee Trust*: inserted (with effect on 31 May 2012), on 2 November 2012, by section 168(1)(d) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *RNZWCS Limited*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(d) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 

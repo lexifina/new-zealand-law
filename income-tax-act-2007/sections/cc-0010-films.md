@@ -48,6 +48,11 @@
 
 ### Relationship with sections CV 17 and YD 7
 
-- **(4)** This section is overridden by sections CV 17 and YD 7 (which relate to film rental income).
+- **(4)**
 
 *Defined in this Act: amount, film, income*
+
+## History
+
+- Section CC 10(4) heading: repealed, on 2 November 2012, by section 5 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CC 10(4): repealed, on 2 November 2012, by section 5 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

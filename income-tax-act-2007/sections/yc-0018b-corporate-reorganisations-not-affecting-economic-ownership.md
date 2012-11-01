@@ -12,7 +12,7 @@
 
   - **(b)** the ownership of the initial parent is reorganised so that another company (the *new parent*) is a limited attribution company that is treated under section YC 11(3) and (4) as holding ownership interests in the initial parent after the arrangement is implemented; and
 
-  - **(c)** the percentage ownership interests (the *final percentage*) that a person receives in the new parent is the same as their percentage ownership interests (the *inital percentage*) in the initial parent that they cease to hold as a result of the arrangement.
+  - **(c)** the percentage ownership interests (the *final percentage*) that a person receives in the new parent is the same as their percentage ownership interests (the *initial percentage*) in the initial parent that they cease to hold as a result of the arrangement.
     For the purposes of this paragraph, a difference between the initial and final percentages is ignored if the difference is caused by a transfer or non-transfer of ownership interests that—
 
     - **(i)** facilitates the arrangement, and the relevant ownership interests have a market value that is merely nominal relative to the value of the ownership interests in the new parent:
@@ -53,4 +53,5 @@
 ## History
 
 - Section YC 18B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 570 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YC 18B(2)(c): amended, on 2 November 2012, by section 157 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18B(3): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 134(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

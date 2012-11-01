@@ -59,16 +59,25 @@
 
 - **(8)** For the purposes of this section and section EY 29, **existing business** means, for a policy, that it is––
 
-  - **(a)** issued on or before 30 June 2009; or
+  - **(a)** issued on or before 30 June 2009:
 
   - **(b)** issued after 30 June 2009, if––
 
     - **(i)** issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the consumer price index:
 
-    - **(ii)** issued as the result of conversion rights in a policy issued on or before 30 June 2009.
+    - **(ii)** issued as the result of conversion rights in a policy issued on or before 30 June 2009:
+
+  - **(c)** the replacement of another policy (the *replaced policy*) caused by a life insurer being sold, or selling or transferring its rights and obligations under the replaced policy, and––
+
+    - **(i)** the replaced policy was existing business under this subsection; and
+
+    - **(ii)** the replaced policy and the policy have the same substantial and material terms, conditions, and bonus entitlements ignoring any annual increase in life insurance cover that is less than 10% or is less than the annual percentage change in the consumer price index.
 
 *Defined in this Act: actuarially determined, amount, best estimate assumptions, claim, existing business, income year, life insurance, life insurance policy, life insurer, life reinsurance, premium, present value (net), profit participation policy*
 
 ## History
 
 - Section EY 28: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 28(8) *existing business* paragraph (a): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) *existing business* paragraph (b)(ii): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) *existing business* paragraph (c): inserted (with effect on 1 July 2010), on 2 November 2012, by section 54(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

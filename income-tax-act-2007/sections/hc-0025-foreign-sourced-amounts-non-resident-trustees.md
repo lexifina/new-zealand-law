@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a non-resident trustee derives in an income year a foreign-sourced amount that would be assessable income if derived by a person resident in New Zealand.
+- **(1)** This section applies when a non-resident trustee derives, as trustee income, in an income year a foreign-sourced amount that would be assessable income if derived by a person resident in New Zealand.
 
 ### Trustee income
 
@@ -63,3 +63,4 @@
 ## History
 
 - Section HC 25(6)(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 75(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section HC 25(1): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 84(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

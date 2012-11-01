@@ -18,7 +18,7 @@
 
   - **(b)** no attributed CFC income or attributed CFC loss, if the CFC is—
 
-    - **(i)** a non-attributing active CFC under section EX 21B, determined as described in subsection (3):
+    - **(i)** a non-attributing active CFC under section EX 21B, determined as described in subsection (3), for which the interest holder is not affected by an election under section EX 73:
 
     - **(ii)** a non-attributing Australian CFC under section EX 22.
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section EX 18A: inserted (with effect on 30 June 2009), on 6 October 2009, by section 153(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 18A(2)(b)(i): amended (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 40(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -1,8 +1,8 @@
-# Section EX 20D: Adjustment of fraction for excessively debt funded CFC
+# Section EX 20D: Adjustment of cost fraction for excessively debt funded CFC
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section EX 20C(8) to a CFC that is excessively debt funded under subsection (2) in relation to a person (the *interest holder*) with an income interest in the CFC.
+- **(1)** This section applies for the purposes of the item (the CFC's *cost fraction*) in section EX 20C(11) to a CFC that is excessively debt funded under subsection (2) in relation to a person (the *interest holder*) with an income interest in the CFC.
 
 ### Excessive debt funding
 
@@ -62,21 +62,21 @@
 
 - **(8)** *Total CFC's assets* is the total value of the CFC's assets determined under generally accepted accounting practice.
 
-### Fraction for excessively debt funded CFC
+### Cost fraction for excessively debt funded CFC
 
-- **(9)** For a CFC that is excessively debt funded, the item *fraction* for the purposes of this section is the amount calculated using the formula in subsection (10) and determining the debts and assets of a CFC under sections FE 8 to FE 11 as if the CFC were—
+- **(9)** For a CFC that is excessively debt funded, the item *cost fraction* for the purposes of this section is the amount calculated using the formula in subsection (10) and determining the debts and assets of a CFC under sections FE 8 to FE 11 as if the CFC were—
 
   - **(a)** an excess debt outbound company; and
 
   - **(b)** the only member of the CFC's New Zealand group.
 
-### Formula for fraction
+### Formula for cost fraction
 
-- **(10)** The formula for the CFC's fraction is—
+- **(10)** The formula for the CFC's cost fraction is—
 
-|  | attributable foreign company assets |  |
-| --- | --- | --- |
-|  | total foreign company assets. |  |
+| attributable foreign company assets |
+| --- |
+| total foreign company assets. |
 
 ### Definition of items in formula
 
@@ -99,11 +99,17 @@
 ## History
 
 - Section EX 20D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20D heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20D(1): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(6)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(6)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(7)(b)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(7)(b)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by section 25(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 20D(10): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(9) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20D(9): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20D(10) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20D(10): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 43(7) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20D(10): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(12) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(12): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(13) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

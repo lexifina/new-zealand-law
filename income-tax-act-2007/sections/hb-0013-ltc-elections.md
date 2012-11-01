@@ -42,10 +42,11 @@
 
 ### Commissioner's discretion as to LTC elections
 
-- **(5)** An election that is late or does not have each person signing and dating as required by subsections (1)(b) and (2) is treated as an election that has been received by the Commissioner for the income year under subsection (3) but subject to subsection (4), if all relevant persons sign and date it during the income year it may first operate, and the Commissioner decides that exceptional circumstances are the sole cause of the lateness or failure to sign and date.
+- **(5)** An election that is late or does not have each person signing and dating as required by subsection (1)(a) and (d) is treated as an election that has been received by the Commissioner for the income year under subsection (3) but subject to subsection (4), if all relevant persons sign and date it during the income year it may first operate, and the Commissioner decides that exceptional circumstances are the sole cause of the lateness or failure to sign and date.
 
 *Defined in this Act: Commissioner, company, director, income year, look-through company, look-through interest, notice, qualifying company, return of income*
 
 ## History
 
 - Section HB 13: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HB 13(5): amended (with effect on 1 April 2011), on 2 November 2012, by section 81 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

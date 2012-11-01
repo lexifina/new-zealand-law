@@ -44,11 +44,11 @@
 
 ### Meaning of ownership interest
 
-- **(6)** In this section, **ownership interest**, for a company means—
+- **(6)** In this section and section YC 19B, **ownership interest**, for a company means—
 
-  - **(a)** a voting interest in the company as determined under section YC 4(2):
+  - **(a)** a voting interest in the company determined by applying section YC 4(2):
 
-  - **(b)** a market value interest in the company as determined under section YC 4(5).
+  - **(b)** a market value interest in the company determined by applying section YC 4(5).
 
 ### Limited application to changeovers before 3 April 2006
 
@@ -58,6 +58,9 @@
 
 ## History
 
+- Section YC 18(6): amended (with effect on 1 January 2011), on 2 November 2012, by section 156(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YC 18(6)(a): amended (with effect on 1 January 2011), on 2 November 2012, by section 156(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18(6)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 569(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YC 18(6)(b): amended (with effect on 1 January 2011), on 2 November 2012, by section 156(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18(6)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 569(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YC 18 list of defined terms *market value circumstance*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 569(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

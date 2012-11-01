@@ -4,7 +4,7 @@
 
 ## 1: Taxable income: general
 
-To the extent to which a person does not have a basic rate under clauses 2 to 9, the basic rate of income tax for the person on each dollar of the person’s taxable income is calculated using the formula—
+To the extent to which a person does not have a basic rate under clauses 2 to 8, the basic rate of income tax for the person on each dollar of the person’s taxable income is calculated using the formula—
 
 | tax under table 1 |
 | --- |
@@ -27,7 +27,11 @@ To the extent to which a person does not have a basic rate under clauses 2 to 9,
 | *How to use this table:*Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
-> Schedule 1 part A clause 1: amended (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 1 part A clause 1: replaced (with effect on 1 April 2011), on 2 November 2012 (applying for the 2011–12 and later income years), by section 162(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+> Schedule 1 part A clause 1: amended (with effect on 1 April 2011), on 2 November 2012, by section 162(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+> Schedule 1 part A clause 1: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 162(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 1 part A table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 71(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -83,11 +87,19 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 > Schedule 1 part A clause 8: amended, on 1 July 2010, by section 577(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-## 9: Taxable income: New Zealand Superannuation Fund
+## 9: Investment income from portfolio investment entities
+
+The basic rate of income tax for a person who is an investor in a PIE on each dollar of income attributed by the PIE is the rate set out in schedule 6 as notified by the person to the PIE.
+
+> Schedule 1 part A clause 9: inserted (with effect on 1 April 2008), on 2 November 2012, by section 162(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+> Schedule 1 part A clause 9: repealed (with effect on 1 April 2011), on 2 November 2012, by section 162(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+## 10: Taxable income: New Zealand Superannuation Fund
 
 The basic rate of income tax on each dollar of taxable income derived by the Crown through the New Zealand Superannuation Fund is the rate applying to companies set out in clause 2.
 
-> Schedule 1 part A clause 9: added (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 1 part A clause 10: inserted (with effect on 1 April 2011), on 2 November 2012 (applying for the 2011–12 and later income years), by section 162(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 ### Part B: Low income amount
 
@@ -131,8 +143,6 @@ For the purposes of section RD 67(a), the amount of tax is determined by applyin
 | --- |
 
 > Schedule 1 part D clause 1 heading: amended, on 1 April 2012, by section 136(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-
-> Schedule 1 part D clause 1 heading: amended, on 1 April 2012, by section 14(a) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 
 > Schedule 1 part D clause 1: amended, on 1 April 2012, by section 136(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -206,8 +216,6 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 
 > Schedule 1 part D table 2: substituted, on 1 October 2010, by section 32 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 1 part D table 2 item 3B: inserted (with effect on 1 April 2010), on 7 September 2010, by section 120(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-
 ## 4: Interest: most companies
 
 The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not a trustee or a Maori authority.
@@ -219,18 +227,18 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 | *Row* | *Conditions* | *Payment rate* |  |  |
 | --- | --- | --- | --- | --- |
 | 1 | The payer of the interest— |  |  |  |
-|  | ahas been supplied with the tax file number of a person who is paid the interest; and |  |  |  |
+|  | ahas been supplied with the tax file number of a person who is paid interest; and |  |  |  |
 |  |  |  |  |  |
-|  | bhas not received a payment rate election from the recipient of the interest. | 0.33 |  |  |
+|  | bhas not received a payment rate election from the recipient of the interest, ignoring the receipt of an election for the 0.33 payment rate before 1 October 2010 (if any). | 0.28 |  |  |
 | 2 | The payer of the interest— |  |  |  |
-|  | ahas been supplied with the tax file number of a person who is paid the interest; and |  |  |  |
-|  | bhas received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |  |  |
+|  | ahas been supplied with the tax file number of a person who is paid interest; and |  |  |  |
+|  | bhas received a payment rate election from the recipient of the interest, choosing the 0.28 payment rate. | 0.28 |  |  |
 | 3 | The payer of the interest— |  |  |  |
-|  | ahas been supplied with the tax file number of a person who is paid the interest; and |  |  |  |
-|  | beither— |  |  |  |
-|  |  |  | ihas received a payment rate election from the recipient of the interest, choosing the 0.38 payment rate; or |  |
-|  |  |  | iihas received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate before 1 April 2010. | 0.38 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.38 |  |  |
+|  | ahas been supplied with the tax file number of a person who is paid interest; and |  |  |  |
+|  | bhas received a payment rate election from the recipient of the interest,— |  |  |  |
+|  |  |  | ion or after 1 October 2010, choosing the 0.33 payment rate; or |  |
+|  |  |  | iibefore 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.33 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.33 |  |  |
 
 | *How to use this table:*Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |
 | --- |

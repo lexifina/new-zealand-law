@@ -2,7 +2,7 @@
 
 ### Treating bonus issues as dividends
 
-- **(1)** A bonus issue that is not a bonus issue in lieu is a dividend if—
+- **(1)** A bonus issue that is not a bonus issue in lieu or a share issued under a profit distribution plan is a dividend if—
 
   - **(a)** the bonus issue—
 
@@ -30,4 +30,7 @@
 
 ## History
 
+- Section CD 8(1): amended (with effect on 1 October 2012), on 2 November 2012, by section 8(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 8(1)(a)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 4(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CD 8 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 8(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CD 8 list of defined terms *share*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 8(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

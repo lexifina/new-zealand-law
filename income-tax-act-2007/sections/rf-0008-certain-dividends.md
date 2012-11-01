@@ -12,7 +12,7 @@
 
   - **(d)** a fully imputed dividend; or
 
-  - **(e)** an amount of a dividend that is fully credited for FDP; or
+  - **(e)** an amount of a dividend that is fully credited for FDP.
 
   - **(f)**
 

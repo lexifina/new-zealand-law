@@ -6,7 +6,8 @@
 
 ### Common span when balance dates differ
 
-- **(2)** If the income years of company A and company B do not end on the same date, the common span is that part of company B’s income year or income years in which the requirements for commonality are met. section IC 10(2)(b) (When companies have different balance dates) may apply to extend the period.
+- **(2)** If the income years of company A and company B do not end on the same date, the common span is that part of company B’s income year or income years in which the requirements for commonality are met.
+  Section IC 10(2)(b) (When companies have different balance dates) may apply to extend the period.
 
 ### Calculating group companies’ tax losses
 

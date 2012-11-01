@@ -72,7 +72,7 @@
 
 - **(10)** Section CX 51C (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
 
-*Defined in this Act: amount, convert, emissions unit, employee, employer, exempt income, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, income, New Zealand emissions unit, overtime, pay, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender*
+*Defined in this Act: amount, convert, emissions unit, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, New Zealand emissions unit, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender*
 
 ## History
 

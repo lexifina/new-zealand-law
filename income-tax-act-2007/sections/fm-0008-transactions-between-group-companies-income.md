@@ -18,8 +18,12 @@
 
     - **(i)** the disposal of a financial arrangement to which the financial arrangements rules apply; or
 
-    - **(ii)** the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not group companies for the whole term of the arrangement; or
+    - **(ii)** the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not consolidated group companies for the whole term of the arrangement; or
 
   - **(c)** a dividend under section CD 4(1) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under section FM 35 as part of the consolidated group.
 
 *Defined in this Act: amount, arrangement, company, consolidated group, dividend, excluded income, financial arrangement, financial arrangements rules, income, money lent, pay*
+
+## History
+
+- Section FM 8(3)(b)(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years, except for a tax position that is inconsistent with subsection (1) and is taken in a tax return filed before 14 September 2011), by section 72(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

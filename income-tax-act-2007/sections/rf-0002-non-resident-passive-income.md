@@ -18,7 +18,7 @@
 
   - **(a)** an amount of exempt income:
 
-  - **(b)** an amount of income to which section CV 17 (Non-resident film renters) applies:
+  - **(b)**
 
   - **(c)** an amount of excluded income under sections CX 56B and CX 56C (which relate to attributed PIE income), as applicable.
 
@@ -65,7 +65,7 @@
 
 - Section RF 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 531(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(1): amended, on 21 December 2010, by section 130(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section RF 2(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 531(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(2)(b): repealed, on 2 November 2012, by section 149 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 2(2)(c): added (with effect on 1 April 2008), on 6 October 2009, by section 531(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 130(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RF 2(2)(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 531(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

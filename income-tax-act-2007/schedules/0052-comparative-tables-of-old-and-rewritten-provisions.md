@@ -1439,7 +1439,7 @@ Notes
 | GC 9(3), (4) |  | EX 3(3)(e), (f), GB 13, GB 14 |
 | GC 9(5) |  | omitted |
 | GC 9(6) |  | YD 2(2) |
-| GC 9(7) |  | EX 3, GB 9– GB 14 |
+| GC 9(7) |  | EX 3, GB 9–GB 14 |
 | GC 10 |  | GB 15, GB 16 |
 | GC 11A |  | DB 58, GB 17 |
 | GC 11B |  | EJ 9, GB 18 |
@@ -1908,7 +1908,7 @@ Notes
 | KD 5(10), (12) |  | TAA 80KH |
 | KD 5(11) |  | TAA 80KE |
 | KD 5B |  | omitted |
-| KD 5C MF 7 |  |  |
+| KD 5C |  | MF 7 |
 | KD 6(1) |  | TAA 80KN |
 | KD 6(1A) |  | TAA 80KO |
 | KD 6(1B) |  | TAA 80KP |
@@ -2717,7 +2717,7 @@ Notes
 | NC 2(1) |  | RA 2, RD 16 |
 | NC 2(2)–(4) |  | RD 15 |
 | NC 2(5) |  | RD 17 |
-| NC 3 |  | YA 1 *pay* |
+| NC 3 |  | YA 1 pay |
 | NC 4 |  | RD 6 |
 | NC 5 |  | RD 21 |
 | NC 5(2) |  | RA 10 |
@@ -3212,7 +3212,7 @@ Notes
 
 ### Part B: Income Tax Act 2007: corresponding provisions in Income Tax Act 2004 and other legislation or regulation
 
-| *Provision Income Tax Act 2007* |  | *Corresponding provision in Income Tax Act 2004 (unless otherwise stated)* |
+| *Provision in Income Tax Act 2007* |  | *Corresponding provision in Income Tax Act 2004 (unless otherwise stated)* |
 | --- | --- | --- |
 | A 1 |  | A 1 |
 | A 2 |  | A 2 |
@@ -4909,9 +4909,9 @@ Notes
 | IP 6 |  | IF 1(2), (3), IG 2(4)(c), (d), (5)(c), (d), (10) |
 | IP 7 |  | IG 2(4), (5) |
 | *Subpart IQ* |  |  |
-| IQ 1 |  | IE 3 (1), IE 4 (1), IF 3, IF 6, IG 4(1), IG 5(1), IG 7(1) |
-| IQ 2 |  | IE 3 (2), (3), (5) |
-| IQ 3 |  | IE 4 (2)–(6) |
+| IQ 1 |  | IE 3(1), IE 4(1), IF 3, IF 6, IG 4(1), IG 5(1), IG 7(1) |
+| IQ 2 |  | IE 3(2), (3), (5) |
+| IQ 3 |  | IE 4(2)–(6) |
 | IQ 4 |  | IG 4 |
 | IQ 5 |  | IG 5 |
 | IQ 6 |  | IG 7(2) |

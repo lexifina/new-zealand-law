@@ -41,12 +41,14 @@
 ### Link with subpart DA
 
 - **(6)** This section supplements the general permission.
-  The general limitations still apply.
+  The general limitations still apply, except that the capital limitation does not apply for general insurance contracts after they are transferred to an insurer.
 
-*Defined in this Act: amount, deduction, general limitation, general permission, IFRS 4, income year, insurer, life insurer, outstanding claims reserve, pay*
+*Defined in this Act: amount, capital limitation, deduction, general limitation, general permission, IFRS 4, income year, insurer, life insurer, outstanding claims reserve, pay*
 
 ## History
 
 - Section DW 4: added (with effect on 1 April 2008), on 6 October 2009, by section 109(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DW 4(6): amended (with effect on 7 September 2010), on 2 November 2012, by section 27(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 4 list of defined terms *capital limitation*: inserted (with effect on 7 September 2010), on 2 November 2012, by section 27(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 4 list of defined terms *general insurance contract*: repealed (with effect on 1 April 2008), on 7 September 2010, by section 26(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section DW 4 list of defined terms *pay*: inserted (with effect on 1 April 2008), on 7 September 2010, by section 26(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

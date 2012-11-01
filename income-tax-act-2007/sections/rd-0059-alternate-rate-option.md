@@ -14,7 +14,7 @@
 
 ### Final quarter
 
-- **(4)** For the final quarter of the tax year, the employer must calculate the total pay of each employee under sections RD 50 and RD 53 for the tax year and subtract the amount of FBT payable for the previous 3 quarters of the tax year.
+- **(4)** For the final quarter of the tax year, the employer must calculate the total FBT payable for each employee under sections RD 50 and RD 53 for the tax year and subtract the amount of FBT payable for the previous 3 quarters of the tax year.
 
 ### Decision irrevocable
 
@@ -27,3 +27,4 @@
 - Section RD 59(2): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 68(2)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 59(2): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 68(1)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 59(3): substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 68(2)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 59(4): amended, on 2 November 2012, by section 138 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

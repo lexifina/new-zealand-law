@@ -65,7 +65,7 @@
 ### Form of election
 
 - **(9)** An election under this section must follow the form of an election under section OB 13(5).
-  However, if subsections (3) or (4) apply to transfer a debit or treat an amount of tax as having been paid, company A must also provide a notice of agreement from company B in relation to the amount of excess tax payment.
+  However, if subsection (3) or (4) apply to transfer a debit or treat an amount of tax as having been paid, company A must also provide a notice of agreement from company B in relation to the amount of excess tax payment.
 
 *Defined in this Act: amount, Commissioner, company, excess tax payment, imputation additional tax, imputation credit account, income tax, income tax liability, pay, provisional tax, tax loss, tax pooling account, tax year, ultimate owner, wholly-owned group of companies*
 

@@ -64,6 +64,10 @@
 
 - **(11)** Despite subsections (1) to (9), the cost of the interest is treated as equal to half the market value of the interest on 1 April 2007.
 
+### Optional transitional rule: interests excluded by section EX 39 until 2012–13 income year
+
+- **(12)** For interests that were acquired by the person before 1 January 2005 and excluded by section EX 39 from being attributing interests until the beginning of the 2012–13 income year, the person may choose to treat the cost of every interest as being the market value of the interest at the beginning of the 2012–13 income year, for the purposes of the $50,000 threshold in sections CQ 5(1)(d) or (e) and DN 6(1)(d) or (e).
+
 *Defined in this Act: accounting period, amount, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, financial arrangements rules, income, income year, interest, life insurance, life insurance policy, market value, non-taxable bonus issue, premium, share*
 
 ## History
@@ -72,3 +76,5 @@
 - Section EX 68(2): substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(3) heading: repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(3): repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(12) heading: inserted (with effect on 1 October 2011), on 2 November 2012 (applying for the 2012–13 and later income years), by section 51(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 68(12): inserted (with effect on 1 October 2011), on 2 November 2012 (applying for the 2012–13 and later income years), by section 51(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

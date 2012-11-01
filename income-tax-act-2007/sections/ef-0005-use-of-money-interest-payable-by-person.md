@@ -26,6 +26,7 @@
 
 - Section EF 5(1): substituted (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 29(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EF 5(2) heading: repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), pursuant to section 29(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5(2): amended (with effect on 1 April 2008), on 2 November 2012, by section 38 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EF 5(2): repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 29(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EF 5(3) heading: repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), pursuant to section 29(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EF 5(3): repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 29(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -42,7 +42,6 @@
 - Section CD 36(b): substituted, on 1 April 2008, by section 315(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36(1)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(1)(c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 36(c): added, on 1 April 2008, by section 315(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 36(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(2): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

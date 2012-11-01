@@ -2,7 +2,7 @@
 
 ### Subpart YC
 
-- **(1)** A person’s voting interest and market value interest in a company is measured under subpart YC (Measurement of company control and ownership).
+- **(1)** A person’s voting interest and market value interest in a company is measured under subpart YC (Measurement of company ownership).
   If the person is a company, the voting interest and market value interest are measured at a particular time or for an income year under those sections as if—
 
   - **(a)** the person were not a company; and
@@ -31,3 +31,7 @@
 - **(6)** If a majority shareholder’s election is revoked under section HA 32(1) or HA 33(1)(d), the effective interest of the minority shareholder for which the majority shareholder is liable is treated as zero for the part of the income year that follows the day on which the revocation takes effect.
 
 *Defined in this Act: company, effective interest, income year, market value interest, shareholder, trustee, voting interest*
+
+## History
+
+- Section HA 44(1): amended, on 2 November 2012, by section 77 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

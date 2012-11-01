@@ -78,7 +78,7 @@
 
 ## History
 
-- Section MF 7(1)(a): substituted, on 24 May 2011, by section 6(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(1)(a): amended, on 24 May 2011, by section 6(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(a): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by section 3(1) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

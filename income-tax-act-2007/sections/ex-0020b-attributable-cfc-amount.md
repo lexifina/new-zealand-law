@@ -36,7 +36,7 @@
 
   - **(e)** rent of a type referred to in subsection (6):
 
-  - **(f)** income from a business of general insurance or life insurance that is a premium under an insurance contract or reinsurance contract:
+  - **(f)** income from a business of insurance or from being an insurer:
 
   - **(g)** income from a life insurance policy of a type referred to in subsection (8):
 
@@ -278,6 +278,7 @@
 
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(3)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)(f): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 41(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20B(3)(m)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(3)(n): amended, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B(3)(o): added, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

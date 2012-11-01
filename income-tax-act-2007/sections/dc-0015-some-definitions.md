@@ -6,15 +6,19 @@
 
   **employee**—
 
-  - **(a)** means a person employed by a company:
+  - **(a)** means a person that—
+
+    - **(i)** is employed by a company:
+
+    - **(ii)** is not a corporation sole, a body corporate, or an unincorporated body:
 
   - **(b)** does not include—
 
     - **(i)** a director of the company; or
 
-    - **(ii)** a person who, with any associated person, holds 10% or more of the issued capital of the company; or
+    - **(ii)** a person who, with any associated person, holds 10% or more of the issued capital of the company
 
-    - **(iii)** a company, a local authority, a public authority, or an unincorporated body of persons
+    - **(iii)**
 
   **employing company**, for an employee, means the company that employs the employee
 
@@ -53,3 +57,9 @@
 - **(4)** If the employee buys or subscribes for the shares at market value, and the rules of the scheme provide a period of restriction, that period applies, but it must be no shorter than the period of repayment of a loan made under the scheme for the purpose, and must be no longer than the period described in subsection (3) that would apply in the absence of this subsection.
 
 *Defined in this Act: associated person, company, director, employee, employing company, group of companies, group of persons, local authority, normal retiring age, pay, period of restriction, public authority, share, share purchase scheme, trustee, year*
+
+## History
+
+- Section DC 15(1) *employee* paragraph (a): replaced (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 15(1) *employee* paragraph (b)(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(2)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 15(1) *employee* paragraph (b)(iii): repealed (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

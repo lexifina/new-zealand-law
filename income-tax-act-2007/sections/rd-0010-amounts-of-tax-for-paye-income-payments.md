@@ -40,7 +40,6 @@
 ## History
 
 - Section RD 10(2)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 10(2)(a): amended, on 1 October 2008, by section 14(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 10(2)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2)(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

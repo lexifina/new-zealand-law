@@ -18,10 +18,14 @@
 
 ### No deduction
 
-- **(4)** The non-resident is denied a deduction under section DW 3 (Non-resident general insurers, shippers, and film renters) for expenditure or loss incurred.
+- **(4)** The non-resident is denied a deduction under section DW 3 (Non-resident general insurers and shippers) for expenditure or loss incurred.
 
 ### Intervening stop in New Zealand
 
 - **(5)** The transport of people or property from a port in New Zealand is treated as transport to a place outside New Zealand even if the ship calls at another New Zealand port before leaving New Zealand.
 
 *Defined in this Act: amount, Commissioner, income, income tax, New Zealand resident, non-resident*
+
+## History
+
+- Section YD 6(4): amended, on 2 November 2012, by section 159 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

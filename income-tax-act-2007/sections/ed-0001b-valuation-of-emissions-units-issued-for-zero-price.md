@@ -6,19 +6,23 @@
 
   - **(a)** are transferred to the person at a price of zero—
 
-    - **(i)** under Part 4, subpart 2, of the Climate Change Response Act 2002:
+    - **(i)** under sections 80 to 86F of the Climate Change Response Act 2002:
 
-    - **(ii)** by a public authority under a supplementary agreement to a negotiated greenhouse agreement; and
+    - **(ii)** under section 64 of the Climate Change Response Act 2002 for a removal activity listed in Schedule 4, Part 2 of that Act:
+
+    - **(iii)** by a public authority under a supplementary agreement to a negotiated greenhouse agreement:
+
+    - **(iv)** by a public authority as a rebate, under a negotiated greenhouse agreement, for an indirect emissions charge; and
 
   - **(b)** have been held continuously by the person from the time of the transfer; and
 
   - **(c)** have not been valued under either of subsections (4)(a) and (8)(a) before the income year; and
 
-  - **(d)** are not forest land emissions units; and
+  - **(d)**
 
-  - **(e)** are not replacement forest land emissions units; and
+  - **(e)**
 
-  - **(f)** are not fishing quota emissions units.
+  - **(f)**
 
 ### Value of units transferred to person if no earlier emissions unit shortfall year
 
@@ -56,7 +60,11 @@
 
     - **(ii)** allocation entitlement under section 85 of that Act:
 
-    - **(iii)** emissions units corresponding to the actual emissions amount under a supplementary agreement to a negotiated greenhouse agreement:
+    - **(iii)** allocation entitlement under section 64 of the Climate Change Response Act 2002 for a removal activity listed in Schedule 4, Part 2 of that Act:
+
+    - **(iv)** emissions units corresponding to the actual emissions amount under a supplementary agreement to a negotiated greenhouse agreement:
+
+    - **(v)** emissions units corresponding to a rebate, under a negotiated greenhouse agreement, for an indirect emissions charge:
 
   - **(b)** *disposals at zero value* is the number of emissions units disposed of by the person in the income year that had a value of zero at the disposal.
 
@@ -97,3 +105,13 @@
 ## History
 
 - Section ED 1B: substituted (with effect on 1 July 2010), on 21 December 2010, by section 48 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section ED 1B(1)(a)(i): replaced (with effect on 1 July 2010), on 2 November 2012, by section 32(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(1)(a)(ii): replaced (with effect on 1 July 2010), on 2 November 2012, by section 32(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(1)(a)(iii): inserted (with effect on 1 July 2010), on 2 November 2012, by section 32(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(1)(a)(iv): inserted (with effect on 1 July 2010), on 2 November 2012, by section 32(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(1)(d): repealed (with effect on 1 July 2010), on 2 November 2012, by section 32(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(1)(e): repealed (with effect on 1 July 2010), on 2 November 2012, by section 32(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(1)(f): repealed (with effect on 1 July 2010), on 2 November 2012, by section 32(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(7)(a)(iii): replaced (with effect on 1 July 2010), on 2 November 2012, by section 32(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(7)(a)(iv): inserted (with effect on 1 July 2010), on 2 November 2012, by section 32(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section ED 1B(7)(a)(v): inserted (with effect on 1 July 2010), on 2 November 2012, by section 32(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -45,7 +45,7 @@
 
   - **(e)** section OP 42 (Consolidated ICA debit for loss of shareholder continuity):
 
-  - **(f)** section OP 73 (Consolidated FDPA debit for loss of shareholder continuity):
+  - **(f)** section OP 73 (Consolidated FDPA debit for loss of shareholder continuity).
 
   - **(g)**
 

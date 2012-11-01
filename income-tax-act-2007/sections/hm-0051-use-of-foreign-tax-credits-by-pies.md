@@ -8,7 +8,10 @@
 
   - **(b)** an exiting investor who is treated under section HM 61 as zero-rated:
 
-  - **(c)** a notified foreign investor in a foreign investment PIE.
+  - **(c)** a notified foreign investor in a foreign investment PIE:
+
+  - **(d)** a transitional resident who chooses under section HM 55D(8) to use a prescribed investor rate set out in schedule 6, table 1, row 10 (Prescribed rates:
+    PIE investments and retirement scheme contributions).
 
 ### Using tax credit to satisfy income tax liability
 
@@ -38,5 +41,9 @@
 - Section HM 51: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 51(1)(b): amended, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 77(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 51(1)(c): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 77(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 51(1)(c): amended, on 2 November 2012 (applying for the 2013–14 and later income years), by section 105(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 51(1)(d): inserted, on 2 November 2012 (applying for the 2013–14 and later income years), by section 105(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 51 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 77(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 51 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 77(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 51 list of defined terms *prescribed investor rate*: inserted, on 2 November 2012, by section 105(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 51 list of defined terms *transitional resident*: inserted, on 2 November 2012, by section 105(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -33,9 +33,10 @@
 
 ### Initial basis
 
-- **(5)** For the purposes of applying sections HG 11 and HG 12 (which relate to limited partnership deduction rules) to the partners of a limited partnership described in subsection (2), all of the partners must choose 1 of the 2 following methods for calculating their partner's basis under section HG 11(3):
+- **(5)** For the purposes of applying sections HG 11 and HG 12 (which relate to limited partnership deduction rules) to the partners of a limited partnership described in subsection (2) for the transitional income year and later years, all of the partners must choose 1 of the 2 following methods for calculating their partner's basis under section HG 11(3):
 
-  - **(a)** they may choose to use the market value or the accounting book value of the amounts described in section HG 11(3), as at the end of the income year before the transitional income year; or
+  - **(a)** for calculating amounts under section HG 11(5)(a) for shares that were held at the end of the income year (the *last year*) before the transitional income year, they may choose to use the market value or the accounting book value of those shares as at the end of the last year.
+    Calculations under section HG 11(7)(b) and (8)(b) are changed to account for the valuation under this paragraph; or
 
   - **(b)** they may choose to apply section HG 11(3) as if the qualifying company had always been a limited partnership and all relevant rules relating to limited partnerships had always existed, applying those rules with any necessary modifications.
 
@@ -61,3 +62,5 @@
 ## History
 
 - Section HZ 4B: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 104(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HZ 4B(5): amended (with effect on 1 April 2011), on 2 November 2012, by section 111(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HZ 4B(5)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 111(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

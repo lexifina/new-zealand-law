@@ -42,6 +42,8 @@
 
   - **(k)** lump sum compensation under the Accident Compensation Act 2001:
 
+  - **(kb)** a payment of a foster care allowance under section 363 of the Children, Young Persons, and Their Families Act 1989:
+
   - **(l)** a monetary benefit under the Social Security Act 1964 that is exempt income:
 
   - **(m)** a pension or allowance under the War Pensions Act 1954 that is exempt income:
@@ -70,5 +72,6 @@
 
 - Section MB 13: added, on 1 April 2011, by section 112 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 13(2)(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by section 123 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).

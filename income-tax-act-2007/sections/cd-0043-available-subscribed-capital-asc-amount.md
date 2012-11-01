@@ -18,7 +18,7 @@
 
   - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring section HB 1 (Look-through companies are transparent):
 
-  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22 or CD 24 or a corresponding provision of an earlier Act:
+  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22, CD 23B, or CD 24 or a corresponding provision of an earlier Act:
 
   - **(d)** *look-through company returns* is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring section HB 1.
 
@@ -56,7 +56,9 @@
 
   - **(a)** in the case of a bonus issue in lieu, the amount offered as an alternative to the bonus issue; and
 
-  - **(b)** in the case of a taxable bonus issue that is not a bonus issue in lieu, the amount of the dividend arising from the taxable bonus issue; and
+  - **(ab)** in the case of a share issued under a profit distribution plan, the amount offered by the company for the repurchase of the share; and
+
+  - **(b)** in the case of a taxable bonus issue that is not a bonus issue in lieu or a share issued under a profit distribution plan, the amount of the dividend arising from the taxable bonus issue; and
 
   - **(c)** in the case of shares issued on conversion of, or as consideration for the release of, a debt claim against the company, the amount of debt converted or released.
 
@@ -64,7 +66,7 @@
 
 - **(7)** The subscriptions amount does not include—
 
-  - **(a)** an amount for a bonus issue if neither subsection (6)(a) nor (b) applies; or
+  - **(a)** an amount for a bonus issue if none of subsection (6)(a), (ab), or (b) applies; or
 
   - **(b)** an amount for a taxable bonus issue made to a shareholder to whom the bonus issue was exempt income under section CW 9 (Dividend derived by company from overseas) or CW 10 (Dividend within New Zealand wholly-owned group), or under a corresponding repealed provision, except to the extent to which the taxable bonus issue is fully credited.
 
@@ -226,11 +228,16 @@
 
 - Section CD 43(1) formula: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(2)(c): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(2)(c): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(2)(d): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(6)(ab): inserted (with effect on 1 October 2012), on 2 November 2012, by section 10(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CD 43(6)(b): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CD 43(7)(a): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(8)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(27)(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 29(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 20(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 10(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

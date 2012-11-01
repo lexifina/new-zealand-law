@@ -16,9 +16,9 @@
 
 ### Part-year calculations for transfers
 
-- **(4)** Where a life insurer (the *transferor*) transfers life insurance business to another life insurer (the *transferee*), the transferor does a part-year calculation, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs.
+- **(4)** Where a life insurer (the *transferor*) transfers life insurance business to another life insurer (the *transferee*), the transferor does a part-year calculation immediately before the transfer, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs.
   The transferee also does a part-year calculation for the transferred policies, as described in subsection (2), but only for their part-year starting on the day the transfer occurs.
-  The transferee's relevant opening part-year reserve amounts under sections EY 23 to EY 27 equal the transferor's relevant closing part-year reserve amounts, and if the life reinsurance associated with a class of policies is not assigned by the transferor to the transferee, those reserve amounts are calculated without subtracting relevant life reinsurance amounts.
+  The transferee's relevant opening part-year reserve amounts under sections EY 23 to EY 27 equal the transferor's relevant closing part-year reserve amounts immediately before the transfer, and if the life reinsurance associated with a class of policies is not assigned by the transferor to the transferee, those reserve amounts are calculated without subtracting relevant life reinsurance amounts.
 
 ### Part-year calculations for transfers: effect
 
@@ -39,6 +39,8 @@
 
 - Section EY 5: substituted, on 1 July 2010, by section 185(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 5(3) heading: amended (with effect on 1 July 2010), on 7 September 2010, by section 45(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(4): amended (with effect on 1 July 2010), on 2 November 2012, by section 53(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 5(4): amended (with effect on 1 July 2010), on 2 November 2012, by section 53(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 45(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(6) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(6): substituted (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

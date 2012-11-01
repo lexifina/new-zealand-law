@@ -4,13 +4,9 @@
 
 - **(1)** A trustee must satisfy the income tax liability for their taxable income as if they were an individual beneficially entitled to the trustee income.
 
-### No tax credits, cash basis treatment
+### No tax credits
 
-- **(2)** In determining the income tax liability, the trustee is not entitled to—
-
-  - **(a)** have a tax credit under subparts LC and LD (which relate to tax credits for natural persons and for certain gifts):
-
-  - **(b)** be a cash basis person, unless section EW 60 (Trustee of deceased’s estate) applies.
+- **(2)** In determining the income tax liability, the trustee is not entitled to have a tax credit under subparts LC and LD (which relate to tax credits for natural persons and for certain gifts).
 
 ### Beneficiary income of minors
 
@@ -28,4 +24,5 @@
 
 ## History
 
-- Section HC 24(2)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 63(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HC 24(2) heading: replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by section 83(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HC 24(2): replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by section 83(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

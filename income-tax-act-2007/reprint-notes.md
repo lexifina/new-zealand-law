@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 24 October 2012.
+The eprint incorporates all the amendments to the Act as at 2 November 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): sections 6, 7, 8, 9, 10, 11, 12, 13, 16, 18, 19, 20, 21, 23, 24(1)–(4), (6)–(7), 25(1)–(4), (6)–(7), 27, 28, 29, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42(1)–(9), 43(1)–(6), (7)–(8), 44, 45, 46, 47, 48, 49, 50, 51, 52,53, 54, 55, 56, 57, 58, 59, 60, 61, 63, 64, 65, 66, 68, 69, 70, 71, 72, 73, 76, 78, 79, 80, 81, 82, 83, 84, 85(1)–(9), 86, 89, 90, 91, 94, 97, 98, 100, 111, 112, 114, 115, 116, 117, 120, 122, 123, 124, 125, 126(1)–(3), 127(1)–(3), 128, 129, 131, 132, 133, 134, 136, 139, 140(1)–(4), 141, 142, 143, 144, 145, 146, 147, 148, 151, 152, 153, 154(2)–(12), (14), (17), (19)–(20), (22), (27)–(28), (30)–(33),(37), (39)–(40), (42)–(44), 155, 156(a), 158, 162(1)–(8), 163(2), 168(1)(d)
 
 Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80): section 3
 

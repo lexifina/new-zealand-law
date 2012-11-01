@@ -51,7 +51,7 @@
 
 ### Irreparable damage or damage rendering building useless
 
-- **(8)** The amount that a person derives from the event described in section EE 47(4) is the amount of insurance, indemnity, or compensation they receive for the affected item (**amount A**).
+- **(8)** The amount that a person derives from the event described in section EE 47(4) is the total of the amount of insurance, indemnity, or compensation, and the amount of proceeds from the disposal, they receive for the affected item (**amount A**).
   If the person is a registered person, amount A does not include the amount, if any, of GST charged on amount A to the extent to which amount A is treated as being consideration received for a supply of services by the registered person under section 5(13) of the Goods and Services Tax Act 1985.
 
 ### Repossession
@@ -90,6 +90,7 @@
 - Section EE 45(6): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(7): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(8) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 25(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 45(8): amended (with effect on 4 September 2010), on 2 November 2012, by section 36(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EE 45(8): amended (with effect on 4 September 2010), on 29 August 2011, by section 25(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 45(8): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(9): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

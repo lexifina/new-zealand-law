@@ -24,7 +24,7 @@
 
 - **(3)** The following provisions apply in relation to taxation of the 10% amount:
 
-  - **(a)** the insurer is denied a deduction for expenditure or loss incurred, under section DW 3 (Non-resident general insurers, shippers, and film renters):
+  - **(a)** the insurer is denied a deduction for expenditure or loss incurred, under section DW 3 (Non-resident general insurers and shippers):
 
   - **(b)** sections HD 16 (Non-resident general insurers) and HD 17 (Agent paying premiums to residents of Switzerland) apply to impose certain obligations in relation to payment of income tax and provision of tax returns and other information.
 
@@ -69,3 +69,7 @@
   - **(b)** the insurer deriving the premium is not associated with the insured person.
 
 *Defined in this Act: business, fixed establishment, general insurance, insurance, insurance contract, insured person, insurer, pay, source in New Zealand*
+
+## History
+
+- Section YD 8(3)(a): amended, on 2 November 2012, by section 161 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

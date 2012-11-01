@@ -12,17 +12,37 @@
 
     - **(ii)** made available under section IQ 4 to the person by another company in the same group.
 
-### Limit on amount
+### Amount subtracted: losses not from elective attributing CFCs or elective attributing FIFs
 
-- **(1)** The total amount of attributed CFC net loss and FIF net loss, relating to a CFC or FIF that is resident in the jurisdiction when the loss arises, that is subtracted from the person's net income for the tax year is—
+- **(1)** The total amount of attributed CFC net loss and FIF net loss, relating to a CFC or FIF (the *loss entity*) resident in the jurisdiction when the loss arises and not an elective attributing CFC or elective attributing FIF, that is subtracted from the person's net income for the tax year is the lesser of—
 
-  - **(a)** the total amount of attributed CFC income and FIF income, calculated under the attributable FIF income method or branch equivalent method, that the person derives in the tax year in relation to a CFC or FIF that is resident in the jurisdiction, if that amount is less than or equal to the amount referred to in paragraph (b); or
+  - **(a)** the total amount of attributed CFC income, and FIF income calculated under the attributable FIF income method or branch equivalent method, that the person derives in the tax year in relation to a CFC or FIF that is resident in the jurisdiction for the accounting period corresponding to the tax year:
 
-  - **(b)** the total amount of such attributed CFC net loss and FIF net loss, available under subsection (1B), (1C) or section IQ 3, that—
+  - **(b)** the total amount of attributed CFC net loss and FIF net loss—
 
-    - **(i)** the person carries forward to the tax year:
+    - **(i)** relating to the loss entity and the jurisdiction; and
 
-    - **(ii)** is made available in the tax year to the person by another company in the same group.
+    - **(ii)** carried forward to the tax year or made available in the tax year to the person by another company in the same group; and
+
+    - **(iii)** available to the person under subsection (1B), (1C), or section IQ 3.
+
+### Amount subtracted: losses from elective attributing CFCs or elective attributing FIFs
+
+- **(1BA)** The total amount of attributed CFC net loss and FIF net loss, relating to an elective attributing CFC or elective attributing FIF (the *loss entity*) resident in the jurisdiction when the loss arises, that is subtracted from the person's net income for the tax year is the lesser of—
+
+  - **(a)** the total amount of attributed CFC income, and FIF income calculated under the attributable FIF income method or branch equivalent method, that the person derives in the tax year in relation to an elective attributing CFC or elective attributing FIF—
+
+    - **(i)** with the same election commencement date as the loss entity; and
+
+    - **(ii)** resident in the jurisdiction for the accounting period corresponding to the tax year:
+
+  - **(b)** the total amount of attributed CFC net loss and FIF net loss—
+
+    - **(i)** relating to the loss entity and the jurisdiction; and
+
+    - **(ii)** carried forward to the tax year or made available in the tax year to the person by another company in the same group; and
+
+    - **(iii)** available to the person under subsection (1B), (1C), or section IQ 3.
 
 ### Losses from year after transition
 
@@ -57,9 +77,10 @@
 - Section IQ 2(1A) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 94(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2(1A): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 94(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2(1A)(a): amended (with effect on 1 July 2011), on 29 August 2011 (applying for income years beginning on or after 1 July 2011), by section 94(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 2(1): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 94(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 2(1)(a): substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 94(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 2(1)(b): substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 94(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2(1) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 114(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section IQ 2(1): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 114(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section IQ 2(1BA) heading: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 114(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section IQ 2(1BA): inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 114(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section IQ 2(1B) heading: substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), pursuant to section 94(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2(1B): substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 94(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 302(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -72,6 +93,8 @@
 - Section IQ 2(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 302(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 2 list of defined terms *attributable FIF income*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 94(9) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2 list of defined terms *company*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 94(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2 list of defined terms *elective attributing CFC*: inserted (with effect on 30 June 2009), on 2 November 2012, by section 114(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section IQ 2 list of defined terms *elective attributing FIF*: inserted (with effect on 30 June 2009), on 2 November 2012, by section 114(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section IQ 2 list of defined terms *FIF net loss*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 94(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2 list of defined terms *income year*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 94(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2 list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

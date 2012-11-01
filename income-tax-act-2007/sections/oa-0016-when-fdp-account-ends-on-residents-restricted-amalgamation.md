@@ -18,4 +18,4 @@
 
   - **(b)** under section OB 53 (ICA debit on resident’s restricted amalgamation) as described in table O2: imputation debits, row 26 (debit on resident’s restricted amalgamation).
 
-*Defined in this Act: amalgamated company, consolidated group, FDP account, imputation credit account, resident’s restricted amalgamation, shareholder*
+*Defined in this Act: amalgamated company, consolidated group, FDP account, imputation credit account*

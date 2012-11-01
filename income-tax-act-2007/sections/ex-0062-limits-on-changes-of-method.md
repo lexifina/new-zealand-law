@@ -14,7 +14,7 @@
 
     - **(ii)** before the date of the repeal of section EX 46(2), that section prevents its continued use or it is impossible to obtain enough information to continue to use it:
 
-  - **(b)** in the case of the attributable FIF income method, section EX 46(3)(a) or (b) prevents its continued use or it is impossible to obtain enough information to continue to use it:
+  - **(b)** in the case of the attributable FIF income method, section EX 46(3)(a) and (b) prevent its continued use or it is impossible to obtain enough information to continue to use it:
 
   - **(c)** in the case of the comparative value method,—
 
@@ -68,7 +68,7 @@
 
   - **(c)** subsection (7) allows them to make another election.
 
-### Repeated changes to or from branch equivalent method
+### Repeated changes to or from attributable FIF income method
 
 - **(7)** A person may change more than once to, or from, the attributable FIF income method if—
 
@@ -111,6 +111,7 @@
 - Section EX 62(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 182(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62(2)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(2)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 62(2)(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 50(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 62(2)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(2)(d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(2)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

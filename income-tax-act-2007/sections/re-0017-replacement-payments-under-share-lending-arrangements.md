@@ -8,7 +8,7 @@
 
 - **(2)** The amount of tax for the payment is calculated using the formula—
 
-| tax rate × payment |  | − |  | credit attached − credit transferred − FDP credit transferred. |
+| tax rate × payment |  | − |  | credit attached − credit transferred − FDP credit transferred. |
 | --- | --- | --- | --- | --- |
 | 1 − tax rate |  |  |  |  |
 

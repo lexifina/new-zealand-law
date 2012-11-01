@@ -11,7 +11,7 @@
 
 ### Exiting investors: zero-rated
 
-- **(3)** If the investor interest of an investor in the PIE has reached the exit level, they are treated under section HM 61 as a zero-rated investor for the exit period which includes a grace period of 5 working days after the end of the quarter.
+- **(3)** If the investor interest of an investor in the PIE has reached the exit level, they are treated under section HM 61 as zero-rated for the exit period which includes a grace period of 5 working days after the end of the quarter.
   This subsection does not apply if the PIE voluntarily chooses to pay an amount under section HM 45.
 
 ### Exiting investors: remaining value to Commissioner
@@ -22,10 +22,12 @@
 
 - **(5)** The PIE is not required to pay provisional tax under subpart RC (Provisional tax) for the tax year.
 
-*Defined in this Act: amount, Commissioner, exit level, exit period, income tax liability, investor interest, multi-rate PIE, notice, pay, PIE, provisional tax, quarter, tax year, working day, zero-rated investor*
+*Defined in this Act: amount, Commissioner, exit level, exit period, income tax liability, investor interest, multi-rate PIE, notice, pay, PIE, provisional tax, quarter, tax year, working day*
 
 ## History
 
 - Section HM 43: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 43(3): amended, on 2 November 2012, by section 102(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 43(3): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 97(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 43(4): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 97(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 43 list of defined terms *zero-rated investor*: amended, on 2 November 2012, by section 102(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

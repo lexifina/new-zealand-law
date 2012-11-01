@@ -1,8 +1,12 @@
-# Section RE 14: Non-cash dividends other than bonus issues in lieu
+# Section RE 14: Non-cash dividends other than certain share issues
 
 ### When this section applies
 
-- **(1)** This section applies when a person makes a payment of resident passive income that consists of a non-cash dividend other than a bonus issue in lieu.
+- **(1)** This section applies when a person makes a payment of resident passive income that consists of a non-cash dividend other than—
+
+  - **(a)** a bonus issue in lieu:
+
+  - **(b)** a share issued under a profit distribution plan.
 
 ### Calculation of amount of tax
 
@@ -36,4 +40,7 @@
 
 ## History
 
+- Section RD 14 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by section 147(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 14(1): replaced (with effect on 1 October 2012), on 2 November 2012, by section 147(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 14 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 147(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 14(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

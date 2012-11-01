@@ -80,8 +80,5 @@
 - Section DT 2(1)(c)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 98(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(1)(c)(iii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 98(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 98(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DT 2 list of defined terms *1973 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 98(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 98(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DT 2 list of defined terms *1988 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 98(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 98(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DT 2 list of defined terms *1990 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 98(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,11 @@
 
 ### Non-attributing active CFC
 
-- **(1)** **Non-attributing active CFC**, for an accounting period and a person (the *interest holder*), means a CFC that, alone or as part of a test group of companies under section EX 21D or EX 21E, meets the requirements of subsection (2) or (3).
+- **(1)** **Non-attributing active CFC**, for an accounting period and a person (the *interest holder*), means a CFC—
+
+  - **(a)** for which the interest holder is not affected by an election under section EX 73 for the accounting period; and
+
+  - **(b)** that meets the requirements of subsection (2) or (3), alone or as part of a test group of companies under section EX 21D or EX 21E.
 
 ### CFC meeting test in section EX 21D or EX 21E
 
@@ -26,10 +30,12 @@
 
 - **(4)** In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in section EX 21D or EX 21E, an interest holder must not use the result of a test applied to a test group that includes a CFC if the person uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
 
-*Defined in this Act: accounting period, CFC, non-attributing active CFC*
+*Defined in this Act: accounting period, CFC, , non-attributing active CFC*
 
 ## History
 
 - Section EX 21B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 1B(1): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 44(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 21B(4) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 24(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21B(4): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 24(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 1B list of defined terms *group of companies*: inserted (with effect on 30 June 2009), on 2 November 2012, by section 44(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

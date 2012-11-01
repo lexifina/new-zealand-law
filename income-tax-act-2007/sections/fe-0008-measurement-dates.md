@@ -26,6 +26,10 @@
 
 ### Change in identity of reporting bank
 
-- **(4)** If the identity of the reporting bank changes, the first measurement date for the new reporting bank is the day after the last measurement date of the former reporting bank.
+- **(4)** If the identity of the reporting bank changes, the first measurement period for the new reporting bank begins on the day after the last measurement date of the former reporting bank.
 
 *Defined in this Act: amount, excess debt entity, income year, New Zealand, New Zealand banking group, quarter, reporting bank, total group assets, total group debt*
+
+## History
+
+- Section FE 8(4): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years) by section 69(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

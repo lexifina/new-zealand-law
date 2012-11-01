@@ -16,7 +16,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** is the deductions for interest allowed to the company or person under sections DB 6 to DB 9 (which relate to deductions for interest) from a financial arrangement providing funds to the company or person, reduced by the income of the company or person from a financial arrangement on arm's-length terms providing funds to a person who meets the requirements of section FE 13(3):
+  - **(a)** *net interest* is the deductions for interest allowed to the company or person under sections DB 6 to DB 9 (which relate to deductions for interest) from a financial arrangement providing funds to the company or person, reduced by the income of the company or person from a financial arrangement on arm's-length terms providing funds to a person who meets the requirements of section FE 13(3):
 
   - **(b)** *NZ group ratio* is the interest-income ratio given by section FE 5(1E) for the New Zealand group of the company or person:
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section FE 6B: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 54(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 6B(3)(a): amended (with effect on 1 July 2009), on 2 November 2012, by section 68 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

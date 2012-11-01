@@ -21,3 +21,4 @@
 ## History
 
 - Section EZ 63: added, on 30 June 2010, by section 200 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 63 list of defined terms *portfolio-listed company*: repealed (with effect on 30 June 2010), on 2 November 2012, by section 66 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

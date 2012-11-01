@@ -1,8 +1,12 @@
 # Section RD 65: Employer's superannuation cash contributions
 
-### Contribution in money for benefit of employees
+### Contribution in money for benefit of employees or past employees
 
-- **(1)** An **employer's superannuation cash contribution** means an employer's superannuation contribution paid in money either to a superannuation fund or under the KiwiSaver Act 2006 to the Commissioner for later payment to a superannuation fund.
+- **(1)** An **employer's superannuation cash contribution** means a superannuation contribution paid in money either to a superannuation fund or under the KiwiSaver Act 2006 to the Commissioner for later payment to a superannuation fund, if the contribution is––
+
+  - **(a)** an employer's superannuation contribution:
+
+  - **(b)** made by a person for the benefit of 1 or more of their past employees.
 
 ### Determining amount of contribution
 
@@ -14,9 +18,8 @@
 
 ### Payment of amount of tax
 
-- **(3)** An employer who makes an employer's superannuation cash contribution on behalf of an employee must pay to the Commissioner the amount of tax for the contribution.
+- **(3)** An employer or person who makes an employer's superannuation cash contribution on behalf of an employee or past employee must pay to the Commissioner the amount of tax for the contribution.
   The amount is payable in 2 payment periods in a month as set out in section RA 15 (Payment dates for interim and other tax payments) unless they are an employer to whom section RD 22(3) applies.
-  Subsection (4) overrides this subsection.
 
 ### Contributions to KiwiSaver schemes and complying superannuation funds
 
@@ -62,11 +65,11 @@
 
 ## History
 
-- Section RD 65 heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 519(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 65(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 519(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 65(1) heading: replaced (with effect on 1 April 2008), on 2 November 2012, by section 140(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 65(1): replaced (with effect on 1 April 2008), on 2 November 2012, by section 140(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 519(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 519(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 65(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 519(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 65(3): amended (with effect on 1 April 2012), on 2 November 2012, by section 140(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(4) heading: repealed, on 1 April 2012, pursuant to section 9(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65(4): repealed, on 1 April 2012, by section 9(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65(5) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

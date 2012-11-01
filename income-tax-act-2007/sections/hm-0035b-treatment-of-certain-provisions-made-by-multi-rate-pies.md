@@ -12,7 +12,7 @@
 
   - **(b)** the amount—
 
-    - **(i)** is reflected in the PIE's valuation of portfolio investor interests; or
+    - **(i)** is reflected in the PIE's valuation of investor interests; or
 
     - **(ii)** if subparagraph (i) does not apply, is shown in its financial statements.
 
@@ -45,4 +45,5 @@
 
 ## History
 
-- Section 35B: inserted (with effect on 1 April 2010), on 21 December 2010, by section 95(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 35B: inserted (with effect on 1 April 2010), on 21 December 2010, by section 95(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 35B(1)(b)(i): amended (with effect on 1 April 2010), on 2 November 2012, by section 100 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -12,9 +12,13 @@
 
   - **(b)** the item’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
 
+### Insurance or compensation for damage to item
+
+- **(2B)** If a person in an income year derives an amount of insurance, indemnity, or compensation (the *compensation amount*) for damage to an item included in a pool at the end of the income year and the compensation amount exceeds the expenditure or loss that the person incurs because of the damage, the excess is subtracted from the adjusted tax value of the pool.
+
 ### Item disposed of
 
-- **(3)** If a person disposes of an item included in a pool, any consideration they derive from the disposal is subtracted from the adjusted tax value of the pool in which the item was included on the date of the disposal.
+- **(3)** If a person disposes of an item included in a pool, and derives an amount of consideration from the disposal, or derives an amount of insurance, indemnity, or compensation to which subsection (2B) does not apply for damage to the item occurring before the disposal, any excess of the amount derived over the expenditure or loss incurred in deriving the amount is subtracted from the adjusted tax value of the pool in which the item was included on the date of the disposal.
 
 ### All items disposed of
 
@@ -37,3 +41,9 @@
 - **(6)** Section EZ 10 (Pool items accounted for by globo method for 1992–93 income year) limits the amount of income arising under subsection (5)(a) in the circumstances described in the section.
 
 *Defined in this Act: acquire, adjusted tax value, amount, depreciation loss, depreciation recovery income, dispose, income, income year, pool, poolable property*
+
+## History
+
+- Section EE 22(2B) heading: inserted (with effect on 4 September 2010), on 2 November 2012, by section 35(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EE 22(2B): inserted (with effect on 4 September 2010), on 2 November 2012, by section 35(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EE 22(3): amended (with effect on 4 September 2010), on 2 November 2012, by section 35(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

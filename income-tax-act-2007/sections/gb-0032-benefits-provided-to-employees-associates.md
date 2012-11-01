@@ -10,7 +10,7 @@
 
   - **(c)** the benefit is provided either by the employer or by another person under an arrangement with the employer for providing the benefit; and
 
-  - **(d)** the exemption in subsection (2) does not apply.
+  - **(d)** the exemptions in subsections (2) and (2B) do not apply.
 
 ### Exemption for shareholder-employees and corporate associates
 
@@ -28,6 +28,22 @@
 
     - **(ii)** free from fringe benefit tax.
 
+### Exemption for LTCs and partnerships
+
+- **(2B)** Subsection (3) does not apply when—
+
+  - **(a)** the benefit is provided by an employer that is––
+
+    - **(i)** an LTC:
+
+    - **(ii)** a partnership or limited partnership; and
+
+  - **(b)** the person associated with the employee, described in subsection (1)(a), is—
+
+    - **(i)** an owner of the relevant LTC:
+
+    - **(ii)** a partner of the relevant partnership or limited partnership.
+
 ### Benefit treated as provided to employee
 
 - **(3)** For the purposes of the FBT rules, the benefit is treated as provided by the employer to the employee.
@@ -36,4 +52,13 @@
 
 - **(4)** Section CX 18 (Benefits provided to associates of both employees and shareholders) applies to determine when a benefit provided to an associate of both an employee and a shareholder is treated as a fringe benefit and not a dividend.
 
-*Defined in this Act: arrangement, associated person, company, dividend, employee, employer, employment income, FBT rules, fringe benefit, fringe benefit tax*
+*Defined in this Act: arrangement, associated person, company, dividend, employee, employer, employment income, FBT rules, fringe benefit, fringe benefit tax, limited partnership, partner, partnership*
+
+## History
+
+- Section GB 32(1)(d): amended, on 2 November 2012, by section 74(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section GB 32(2B): inserted, on 2 November 2012, by section 74(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section GB 32 list of defined terms *limited partnership*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section GB 32 list of defined terms *LTC*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section GB 32 list of defined terms *partner*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section GB 32 list of defined terms *partnership*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

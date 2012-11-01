@@ -12,6 +12,11 @@
 
 ### Application
 
-- **(2)** The ESCT rules apply to an employer who makes an employer’s superannuation contribution.
+- **(2)** The ESCT rules apply to an employer or a person who makes an employer's superannuation cash contribution.
 
-*Defined in this Act: employer, employer’s superannuation contribution, ESCT rules*
+*Defined in this Act: employer, ESCT rules*
+
+## History
+
+- Section RD 64(2): amended (with effect on 1 April 2008), on 2 November 2012, by section 139(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 64 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 139(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

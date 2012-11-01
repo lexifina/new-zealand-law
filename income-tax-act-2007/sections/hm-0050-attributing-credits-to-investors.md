@@ -2,13 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a multi-rate PIE has—
-
-  - **(a)** a credit for tax paid or withheld under subpart LB (Tax credits for payments, deductions, and family income):
-
-  - **(b)** an imputation credit under subpart LE (Tax credits for imputation credits):
-
-  - **(c)** a credit for tax paid in a foreign country or territory under subpart LJ (Tax credits for foreign income tax).
+- **(1)** This section applies when a multi-rate PIE has a tax credit other than a tax credit under subpart LS (Tax credits for multi-rate PIEs and investors).
 
 ### Attributing amount to investor
 
@@ -35,8 +29,12 @@
 
   - **(d)** *days in period* is the number of days in the attribution period.
 
-*Defined in this Act: amount, attribution period, imputation credit, investor, investor class, multi-rate PIE, pay, PIE, tax credit*
+*Defined in this Act: amount, attribution period, foreign investment PIE, imputation credit, investor, investor class, multi-rate PIE, notified foreign investor, pay, PIE, prescribed investor rate, supplementary dividend, tax credit, transitional resident*
 
 ## History
 
 - Section HM 50: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 50(1): replaced, on 2 November 2012, by section 104(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50 list of defined terms *foreign investment PIE*: inserted, on 2 November 2012, by section 104(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50 list of defined terms *notified foreign investor*: inserted, on 2 November 2012, by section 104(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50 list of defined terms *supplementary dividend*: inserted, on 2 November 2012, by section 104(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

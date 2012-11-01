@@ -54,8 +54,14 @@
 
     - **(ii)** a person's market value interest for the time of look-through under subsection (4).
 
+### Elections and methods
+
+- **(6)** Inland Revenue Act elections and methods relating to an LTC are chosen by the company ignoring subsection (4), and then subsection (4) applies so that the elections and methods are those of an owner of an effective look-through interest for the look-through company.
+
 *Defined in this Act: arrangement, assessable income, Commissioner, company, effective look-through interest, ESCT rules, FBT rules, income year, look-through company, look-through interest, market value circumstance, market value interest, NRWT rules, PAYE rules, RSCT rules, RWT rules*
 
 ## History
 
 - Section HB 1: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HB 1(6) heading: inserted (with effect on 1 April 2011), on 2 November 2012, by section 78 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 1(6): inserted (with effect on 1 April 2011), on 2 November 2012, by section 78 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
