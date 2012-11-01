@@ -58,6 +58,12 @@
 
 > Section DL 1(18): added (with effect on 1 April 1995), on 29 August 2011, by section 222 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
+> Section DO 2(1): amended (with effect on 1 February 1995), on 2 November 2012 (applying for the 1995–96 to 1997–98 income years), by section 251(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+> Section DO 2(1): amended (with effect on 1 April 1998), on 2 November 2012 (applying for the 1998–99 and later income years), by section 251(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+> Section DO 2(2): amended (with effect on 1 October 2001), on 2 November 2012 (applying for the 2001–02 and later income years), by section 251(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
 > Section ED 4(3): amended (with effect on 1 January 2005), on 21 December 2010, by section 184 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Section EF 1(5A): amended (with effect on 1 October 2001), on 6 October 2009, by section 849 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
