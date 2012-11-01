@@ -8,7 +8,7 @@ For the purposes of subpart DN (Attributed losses from foreign equity), an amoun
 
   .
 
-- **(2)** Section DZ 19 is repealed.
+- **(2)**
 
 - **(3)** Subsection (1) applies for income years beginning—
 
@@ -17,3 +17,7 @@ For the purposes of subpart DN (Attributed losses from foreign equity), an amoun
   - **(b)** before 1 July 2013.
 
 - **(4)** Subsection (2) applies for income years beginning on or after 1 July 2013.
+
+## History
+
+- Section 21(2): repealed (with effect on 29 August 2011), on 2 November 2012, by section 253 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
