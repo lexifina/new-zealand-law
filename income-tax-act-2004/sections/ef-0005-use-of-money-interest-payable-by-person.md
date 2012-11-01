@@ -7,7 +7,7 @@
 
 ### Assessment made in same year as liability arises
 
-- **(2)** If the original assessment is made in the same tax year as that to which the income tax liability relates, the deduction is allocated to the following income year.
+- **(2)** If the original assessment is made in the same tax year as that to which the assessed liability relates, the deduction is allocated to the following income year.
 
 ### Effect of amended assessment
 
@@ -29,3 +29,7 @@
 - **(5)** For the purposes of subsection (4), if the Commissioner amends the person's assessment more than once in a tax year, only the last amended assessment is taken into account.
 
 *Defined in this Act: assessment, Commissioner, deduction, income tax liability, interest, income year, liquidation, notice, pay, tax year*
+
+## History
+
+- Section EF 5(2): amended (with effect on 1 April 2005), on 2 November 2012, by section 246 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

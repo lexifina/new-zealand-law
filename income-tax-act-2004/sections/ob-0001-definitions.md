@@ -1699,6 +1699,8 @@ where—
 
 - **(a)** means a person who receives or is entitled to receive a source deduction payment:
 
+- **(ab)** for the purposes of the FBT rules, includes a shareholder-employee:
+
 - **(b)** in sections CW 13, CW 13B, CW 13C, and CW 14 (which relate to expenditure, reimbursement, and allowances of employees),—
 
   - **(i)** means a person who receives or is entitled to receive a source deduction payment; and
@@ -7295,6 +7297,7 @@ Australian wine producer rebate) for the purposes of that section
 - eligible period: paragraph (e) of this definition was substituted, as from 1 October 2005, by section 87(8) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - eligible period: paragraph (f) of this definition was inserted, as from 1 April 2005, by section 155(11) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Section OB 1 *eligible period* paragraph (f): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *employee* paragraph (ab): inserted, on 2 November 2012, by section 249(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section OB 1 *employee* paragraph (b): amended (with effect on 1 April 2005), on 6 October 2009, by section 844(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - employee's superannuation accumulation: this definition was inserted, as from 18 December 2006, by section 155(12) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *employee's superannuation accumulation* paragraph (a): substituted, on 1 April 2008, by section 12(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

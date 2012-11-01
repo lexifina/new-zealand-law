@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2004.
-The eprint incorporates all the amendments to the Act as at 29 August 2011.
+The eprint incorporates all the amendments to the Act as at 2 November 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): sections 241–249
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 192–208
 

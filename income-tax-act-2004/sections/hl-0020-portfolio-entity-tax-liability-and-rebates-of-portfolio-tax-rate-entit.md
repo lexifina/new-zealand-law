@@ -58,6 +58,12 @@
 
   - **(b)** 30%, if the entity is treated as the sole investor under section HL 16.
 
+- **(9B)** For the purposes of subsection (9) and the determination of a person's prescribed investor rate, the person's taxable income does not include an amount that—
+
+  - **(a)** arises because their portfolio investor rate is lower than their prescribed investor rate; and
+
+  - **(b)** is treated as taxable income because section CX 44D does not apply.
+
 ### Days in allocation period
 
 - **(10)** Days in allocation period is the number of days in the portfolio allocation period.
@@ -76,11 +82,7 @@
 
 ### Determining investors' prescribed investor rate
 
-- **(13)** For the purposes of determining the item *rate* in subsection (9), the taxable income of the investor does not include an amount that—
-
-  - **(a)** arises because their portfolio investor rate is lower than their prescribed investor rate; and
-
-  - **(b)** is treated as taxable income because section CX 44D (Portfolio investor allocated income and distributions of income by portfolio investment entities) does not apply.
+- **(13)**
 
 *Defined in this Act: amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity, prescribed investor rate, tax year, taxable income*
 
@@ -96,13 +98,14 @@
 - Section HL 20(4) formula: amended (with effect from 1 October 2007), on 19 December 2007, by section 119(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(5): amended, on 1 October 2007, by section 27(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(9)(b): amended, on 1 October 2007, by section 27(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(9B): inserted (with effect on 1 October 2007), on 2 November 2012, by section 248(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HL 20(11) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 119(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(11) heading: added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(11): substituted (with effect from 1 October 2007), on 19 December 2007, by section 119(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(11): added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12) heading: added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12): added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 20(13) heading:added, (with effect on 1 October 2007), on 29 August 2011, by section 204(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HL 20(13): added (with effect on 1 October 2007), on 29 August 2011, by section 204(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20(13) heading: repealed (with effect on 1 October 2007), on 2 November 2012, pursuant to section 248(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HL 20(13): repealed (with effect on 1 October 2007), on 2 November 2012, by section 248(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HL 20 list of defined terms *prescribed investor rate*: inserted (with effect on 1 October 2007), on 29 August 2011, by section 204(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HL 20 list of defined terms *taxable income*: inserted (with effect on 1 October 2007), on 29 August 2011, by section 204(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

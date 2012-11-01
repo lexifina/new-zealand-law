@@ -2,7 +2,7 @@
 
 ### Meaning
 
-- **(1)** **Expenditure on account of an employee** means a payment made by an employer relating to expenditure incurred by an employee.
+- **(1)** **Expenditure on account of an employee** means a payment made by an employer relating to expenditure incurred by an employee or to be incurred by an employee.
 
 ### Inclusion
 
@@ -43,6 +43,7 @@
 
 ## History
 
+- Section CE 5(1): replaced (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by section 241(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Subsection (2) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (2) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
 - Subsection (3)(a) to (h) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

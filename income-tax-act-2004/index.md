@@ -730,6 +730,8 @@
 
 > This heading was inserted, as from 1 July 2006, by section 41 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
+> Heading: inserted (with effect on 1 April 2006), on 2 November 2012 (applying for the 2006–07 and later income years), by section 243(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
 > Heading: inserted, on 1 October 2007, by section 21 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 > This heading was inserted, as from 1 October 2005, by section 180 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -800,6 +802,10 @@
 - [Section DB 29: Patent rights: devising patented inventions](sections/db-0029-patent-rights-devising-patented-inventions.md)
 - [Section DB 30: Patent rights acquired before 1 April 1993](sections/db-0030-patent-rights-acquired-before-1-april-1993.md)
 - [Section DB 31: Patent applications or patent rights acquired on or after 1 April 1993](sections/db-0031-patent-applications-or-patent-rights-acquired-on-or-after-1-april-1993.md)
+
+*Unsuccessful software development*
+
+- [Section DB 31B: Expenditure in unsuccessful development of software](sections/db-0031b-expenditure-in-unsuccessful-development-of-software.md)
 
 *Marketing*
 
