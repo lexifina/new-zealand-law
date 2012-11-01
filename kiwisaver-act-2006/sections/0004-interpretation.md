@@ -222,6 +222,8 @@
 
   **nominee**, in relation to a nominated person, means a person appointed by the nominated person and eligible to act as a nominee under section 116I
 
+  **non-deduction notice** means a notice described in section 112B
+
   **opt in** means to opt in to the overall KiwiSaver scheme as provided in sections 33 to 39
 
   **opt out** means to opt out of the overall KiwiSaver scheme as provided in sections 16 to 21
@@ -350,6 +352,7 @@
 - Section 4(1) *New Zealand resident*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *nominated person*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *nominee*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *non-deduction notice*: inserted (with effect on 1 July 2012), on 2 November 2012, by section 228 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *PAYE period*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 715(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

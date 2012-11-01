@@ -245,6 +245,7 @@
 *Revocation and reinstatement of contributions holiday*
 
 - [Section 112: Revocation and reinstatement of contributions holiday](sections/0112-revocation-and-reinstatement-of-contributions-holiday.md)
+- [Section 112B: Non-deduction notices](sections/0112b-non-deduction-notices.md)
 - [Section 113: Refund of initial contributions](sections/0113-refund-of-initial-contributions.md)
 - [Section 114: Refunds if employee loses, etc, contributions holiday notice](sections/0114-refunds-if-employee-loses-etc-contributions-holiday-notice.md)
 
@@ -493,7 +494,7 @@
 - [Section 223: Use of information by Commissioner obtained under this Act and other Inland Revenue Acts](sections/0223-use-of-information-by-commissioner-obtained-under-this-act-and-other-i.md)
 - [Section 224: Administration of Act](sections/0224-administration-of-act.md)
 - [Section 225: Fee subsidies](sections/0225-fee-subsidies.md)
-- [Section 226: Crown contribution](sections/0226-crown-contribution.md)
+- [Section 226: Crown contribution: kick-start contributions](sections/0226-crown-contribution-kick-start-contributions.md)
 - [Section 227: Status of Crown contribution and fee subsidy for tax purposes](sections/0227-status-of-crown-contribution-and-fee-subsidy-for-tax-purposes.md)
 - [Section 228: Regulations](sections/0228-regulations.md)
 - [Section 229: Regulations relating to mortgage diversion facility](sections/0229-regulations-relating-to-mortgage-diversion-facility.md)
@@ -506,6 +507,7 @@
 - [Section 235: Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008](sections/0235-protection-from-non-compliance-taxation-urgent-measures-and-annual-rat.md)
 - [Section 236: Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009](sections/0236-protection-from-non-compliance-taxation-budget-tax-measures-act-2009.md)
 - [Section 237: Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011](sections/0237-protection-from-non-compliance-taxation-annual-rates-and-budget-measur.md)
+- [Section 238: Protection from non-compliance: Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](sections/0238-protection-from-non-compliance-taxation-annual-rates-returns-filing-an.md)
 
 ### Schedules
 

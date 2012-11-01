@@ -1,4 +1,4 @@
-# Section 226: Crown contribution
+# Section 226: Crown contribution: kick-start contributions
 
 - **(1)** The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (**A**) is a member before they reach the New Zealand superannuation qualification age.
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 226 heading: amended, on 2 November 2012, by section 236 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1): amended, on 21 December 2010, by section 179 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by section 731(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

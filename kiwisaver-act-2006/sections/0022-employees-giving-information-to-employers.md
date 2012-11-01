@@ -10,7 +10,9 @@
 
     - **(i)** give to his or her employer a KiwiSaver deduction notice; or
 
-    - **(ii)** give or show to his or her employer a copy of a notice given by the Commissioner under section 105 that grants a contributions holiday that has not yet ended.
+    - **(ii)** give or show to his or her employer a copy of a notice given by the Commissioner under section 105 that grants a contributions holiday that has not yet ended; or
+
+    - **(iii)** give his or her employer a non-deduction notice.
 
 - **(2)** That information must be given as soon as practicable after the person starts the new employment.
 
@@ -19,4 +21,6 @@
 ## History
 
 - Section 22 heading: amended, on 7 September 2010, by section 177(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(1)(c)(ii): amended (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(1)(c)(iii): inserted (with effect on 1 July 2012), on 2 November 2012, by section 229 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(3): added, on 7 September 2010, by section 177(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

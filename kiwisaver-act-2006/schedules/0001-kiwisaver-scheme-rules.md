@@ -118,13 +118,15 @@ If requested by the trustee, the manager must—
 
 - **(1)** For each pay period, an employee member must contribute to the KiwiSaver scheme at least the minimum contribution rate of that employee’s salary or wages in accordance with sections 64 to 68.
 
-- **(2)** Subclause (1) does not apply if the employee is taking a contributions holiday.
+- **(2)** Subclause (1) does not apply if the employee is taking a contributions holiday or for the period that the employee has a valid non-deduction notice under section 112B that they have given to their employer.
 
 - **(3)** For the purposes of this clause, a member does not contribute to the KiwiSaver scheme, if the contributions are made for a purpose other than—
 
   - **(a)** to enable the payment of future benefits to the member under the KiwiSaver scheme; or
 
   - **(b)** to enable the payment of fees in respect of the KiwiSaver scheme.
+
+> Schedule 1 clause 3(2): amended (with effect on 1 July 2012), on 2 November 2012, by section 238(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 ## 4: Lock-in of funds to KiwiSaver end payment date
 
@@ -134,7 +136,7 @@ If requested by the trustee, the manager must—
 
   - **(a)** the date on which the member reaches the New Zealand superannuation qualification age; or
 
-  - **(b)** the date on which the member has been a member of a KiwiSaver scheme for 5 years; or
+  - **(b)** the 5 year qualification date; or
 
   - **(c)** the date on which the member has been a member of a complying superannuation fund (or of a complying superannuation fund and a KiwiSaver scheme) for 5 years.
 
@@ -148,11 +150,19 @@ If requested by the trustee, the manager must—
 
   - **(b)** the provider gives notice to the member that the person’s membership is terminated.
 
-> Schedule 1 clause 4(2)(b): amended, on 1 July 2007, by section 227(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- **(6)** For the purposes of these rules, **5 year qualification date** means the earlier of––
+
+  - **(a)** the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
+
+  - **(b)** the date that is 5 years after the day, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member.
+
+> Schedule 1 clause 4(2)(b): replaced (with effect on 1 July 2012), on 2 November 2012, by section 238(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 1 clause 4(2)(c): added, on 1 July 2007, by section 227(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 > Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+> Schedule 1 clause 6: inserted (with effect on 1 July 2012), on 2 November 2012, by section 238(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 ## 5: Trustees and managers must pay permitted withdrawal as lump sum
 
