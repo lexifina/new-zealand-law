@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 154(2): added, on 1 July 2011, by section 139 of the Legal Services Act 2011 (2011 No 4).
+- Section 154(2): added, on 1 July 2011, by section 139 of the Legal Services Act 2011 (2011 No 4).

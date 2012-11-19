@@ -471,6 +471,8 @@
 
 ### Part 11: Miscellaneous provisions
 
+> Heading: repealed, on 20 November 2012, by section 27(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
 
 *Conditional fee agreements*
 
@@ -583,16 +585,16 @@
 
 *Transitional provisions relating to Disciplinary Tribunal*
 
-- [Section 391: Appointment of members of Disciplinary Tribunal](sections/0391-appointment-of-members-of-disciplinary-tribunal.md)
-- [Section 392: Quorum](sections/0392-quorum.md)
-- [Section 393: Power to alter period](sections/0393-power-to-alter-period.md)
+- [Section 391: Appointment of members of Disciplinary Tribunal](sections/0391-appointment-of-members-of-disciplinary-tribunal.md) *(repealed)*
+- [Section 392: Quorum](sections/0392-quorum.md) *(repealed)*
+- [Section 393: Power to alter period](sections/0393-power-to-alter-period.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule 1: Provisions requiring appointment of agent to conduct sole practice or act as board of incorporated firm](schedules/0001-provisions-requiring-appointment-of-agent-to-conduct-sole-practice-or.md)
-- [Schedule 2: Provisions applying in relation to investigations under section 109](schedules/0002-provisions-applying-in-relation-to-investigations-under-section-109.md)
-- [Schedule 3: Provisions applying in relation to Legal Complaints Review Officer](schedules/0003-provisions-applying-in-relation-to-legal-complaints-review-officer.md)
-- [Schedule 4: Provisions applying in relation to Disciplinary Tribunal](schedules/0004-provisions-applying-in-relation-to-disciplinary-tribunal.md)
-- [Schedule 5: Provisions applying in relation to New Zealand Council of Legal Education](schedules/0005-provisions-applying-in-relation-to-new-zealand-council-of-legal-educat.md)
+- [Schedule 1: Provisions requiring appointment of agent to conduct sole practice or act as board of incorporated firm](schedules/0001-provisions-requiring-appointment-of-agent-to-conduct-sole-practice-or/index.md)
+- [Schedule 2: Provisions applying in relation to investigations under section 109](schedules/0002-provisions-applying-in-relation-to-investigations-under-section-109/index.md)
+- [Schedule 3: Provisions applying in relation to Legal Complaints Review Officer](schedules/0003-provisions-applying-in-relation-to-legal-complaints-review-officer/index.md)
+- [Schedule 4: Provisions applying in relation to Disciplinary Tribunal](schedules/0004-provisions-applying-in-relation-to-disciplinary-tribunal/index.md)
+- [Schedule 5: Provisions applying in relation to New Zealand Council of Legal Education](schedules/0005-provisions-applying-in-relation-to-new-zealand-council-of-legal-educat/index.md)
 - [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)

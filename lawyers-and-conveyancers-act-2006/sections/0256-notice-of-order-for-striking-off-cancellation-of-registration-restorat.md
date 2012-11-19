@@ -4,11 +4,11 @@
 
   - **(a)** the Disciplinary Tribunal makes—
 
-    - **(i)** an order under section 242(1)(c) striking the name of a practitioner from the roll; or
+    - **(i)** an order under section 242(1)(c) striking the name of a lawyer or former lawyer from the roll; or
 
     - **(ii)** an order under section 242(1)(d) cancelling the registration of a person as a conveyancer; or
 
-    - **(iii)** an order under section 242(1)(e) or (f) suspending a practitioner from practice; or
+    - **(iii)** an order under section 242(1)(e) or (f) suspending a practitioner or former practitioner from practice; or
 
     - **(iv)** an order under section 242(1)(h)(ii) or (iii) in respect of an employee or former employee of a practitioner or an incorporated firm; and
 
@@ -20,13 +20,13 @@
 
   - **(a)** an appeal to the High Court against an order of the kind described in subsection (1) results—
 
-    - **(i)** in the name of a practitioner being ordered to be struck off the roll; or
+    - **(i)** in the name of a lawyer or former lawyer being ordered to be struck off the roll; or
 
     - **(ii)** in the registration of a person as a conveyancer being ordered to be cancelled; or
 
-    - **(iii)** in the name of a practitioner being ordered to be restored to the roll or the register of conveyancers; or
+    - **(iii)** in the name of a practitioner or former practitioner being ordered to be restored to the roll or the register of conveyancers; or
 
-    - **(iv)** in a practitioner being suspended from practice; or
+    - **(iv)** in a practitioner or former practitioner being suspended from practice; or
 
     - **(v)** in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section 242(1)(h)(ii) or (iii); and
 
@@ -36,13 +36,13 @@
 
 - **(3)** Where an appeal to the Court of Appeal against any determination of the High Court on an appeal under section 254 results—
 
-  - **(a)** in the name of a practitioner being ordered to be struck off or restored to the roll; or
+  - **(a)** in the name of a lawyer or former lawyer being ordered to be struck off or restored to the roll; or
 
   - **(b)** in the registration of a person as a conveyancer being ordered to be cancelled; or
 
   - **(c)** in the name of a person being ordered to be restored to the register of conveyancers; or
 
-  - **(d)** in a practitioner being suspended from practice; or
+  - **(d)** in a practitioner or former practitioner being suspended from practice; or
 
   - **(e)** in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section 242(1)(h)(ii) or (iii),—
 
@@ -53,3 +53,13 @@
   - **(a)** if the notice relates to a lawyer or an employee or a former employee of a lawyer or an incorporated law firm, be paid by the New Zealand Law Society; or
 
   - **(b)** if the notice relates to a conveyancing practitioner or an employee or former employee of a conveyancing practitioner or an incorporated conveyancing firm, be paid by the New Zealand Society of Conveyancers.
+
+## History
+
+- Section 256(1)(a)(i): amended, on 20 November 2012, by section 21(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(1)(a)(iii): amended, on 20 November 2012, by section 21(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)(a)(i): amended, on 20 November 2012, by section 21(3) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)(a)(iii): amended, on 20 November 2012, by section 21(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)(a)(iv): amended, on 20 November 2012, by section 21(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(3)(a): amended, on 20 November 2012, by section 21(5) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(3)(d): amended, on 20 November 2012, by section 21(6) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).

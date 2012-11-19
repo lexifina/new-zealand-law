@@ -22,4 +22,8 @@
 
   - **(b)** must, if the proceedings relate to a conveyancing practitioner or former conveyancing practitioner or an incorporated conveyancing firm or former incorporated conveyancing firm or an employee or former employee of a conveyancing practitioner or incorporated conveyancing firm, be members who hold office under section 228(e).
 
-- **(5)** This section is subject to section 392.
+- **(5)**
+
+## History
+
+- Section 234(5): repealed, on 20 November 2012, by section 27(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).

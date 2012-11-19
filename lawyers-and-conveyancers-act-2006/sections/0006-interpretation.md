@@ -158,7 +158,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** has as its shareholders, in respect of shares that do not confer voting rights, no persons other than—
 
-  - **(i)** conveyancing practitioners of the kind described in paragraph (b); or
+  - **(i)** conveyancing practitioners of the kind described in paragraph (b) (any 1 or more or each of whom may, but none of whom is required to, hold those shares as a trustee of a qualifying trust); or
 
   - **(ii)** persons who are relatives of conveyancing practitioners of the kind described in paragraph (b); or
 
@@ -180,7 +180,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** has as its shareholders, in respect of shares that do not confer voting rights, no persons other than—
 
-  - **(i)** lawyers of the kind described in paragraph (b); or
+  - **(i)** lawyers of the kind described in paragraph (b) (any 1 or more or each of whom may, but none of whom is required to, hold those shares as a trustee of a qualifying trust); or
 
   - **(ii)** persons who are relatives of lawyers of the kind described in paragraph (b); or
 
@@ -286,6 +286,12 @@ whether of New Zealand or any other country
 
   - **(ii)** which can be filled in, in whole or in part, before being transmitted electronically or being reproduced by printing it from that electronic file or record
 
+**qualifying trust** means, for the purposes of the definitions in this section of incorporated conveyancing firm and incorporated law firm, a trust in which—
+
+- **(a)** each beneficiary is a relative of 1 or more of the trustees; and
+
+- **(b)** each trustee is (for an incorporated conveyancing firm) a conveyancing practitioner, or (for an incorporated law firm) a lawyer, who is actively involved in the provision by the body corporate of regulated services
+
 **record** includes—
 
 - **(a)** any file, register, ledger, book of account, or passbook, and any reproduction or copy of any of them or of any entry in any of them; and
@@ -360,7 +366,7 @@ whether of New Zealand or any other country
 
 - **(d)** a brother, sister, half-brother, or half-sister of the conveyancing practitioner or lawyer:
 
-- **(e)** a child of the conveyancing practitioner or lawyer:
+- **(e)** a child or grandchild of the conveyancing practitioner or lawyer:
 
 - **(f)** a step-child of the conveyancing practitioner or lawyer:
 
@@ -442,8 +448,12 @@ whether of New Zealand or any other country
 
 ## History
 
-- Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 6 *employee*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 6 *employer organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 *incorporated conveyancing firm* paragraph (d)(i): amended, on 20 November 2012, by section 8(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 *incorporated law firm* paragraph (d)(i): amended, on 20 November 2012, by section 8(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 *qualifying trust*: inserted, on 20 November 2012, by section 8(3) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 *relative* paragraph (e): amended, on 20 November 2012, by section 8(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 *union*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

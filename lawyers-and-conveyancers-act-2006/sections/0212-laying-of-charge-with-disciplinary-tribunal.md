@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 212(5): added, on 1 July 2011, by section 141 of the Legal Services Act 2011 (2011 No 4).
+- Section 212(5): added, on 1 July 2011, by section 141 of the Legal Services Act 2011 (2011 No 4).

@@ -28,16 +28,10 @@
 
 - **(6)** If an order under subsection (1) is made or revoked by the Disciplinary Tribunal, the Disciplinary Tribunal must forthwith give written notice of the making or revocation of the order to the Registrar-General of Land.
 
-- **(7)** For the purposes of this section, a quorum of the Disciplinary Tribunal is formed by—
-
-  - **(a)** the chairperson of the Disciplinary Tribunal; and
-
-  - **(b)** a lay member of the Disciplinary Tribunal; and
-
-  - **(c)** either—
-
-    - **(i)** a member of the Disciplinary Tribunal appointed under section 228(d) (if the practitioner to whom the charge relates is a lawyer); or
-
-    - **(ii)** a member of the Disciplinary Tribunal appointed under section 228(e) (if the practitioner to whom the charge relates is a conveyancing practitioner).
+- **(7)** For the purposes of exercising the Disciplinary Tribunal's powers under this section, the quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is, despite section 235(1), the 3-member quorum specified in section 235(5).
 
 - **(8)** Nothing in this section or in section 236 requires the Disciplinary Tribunal to give a practitioner an opportunity to appear or be heard before the Disciplinary Tribunal makes an order under subsection (1) or gives a direction under subsection (3).
+
+## History
+
+- Section 245(7): replaced, on 20 November 2012, by section 19 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).

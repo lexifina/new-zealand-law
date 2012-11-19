@@ -8,7 +8,7 @@
 
   - **(c)** 5 members nominated by the Council of the New Zealand Law Society:
 
-  - **(d)** the Dean of the Faculty or School of Law of each of the following universities, namely, the University of Auckland, the University of Waikato, the Victoria University of Wellington, the University of Canterbury, and the University of Otago:
+  - **(d)** the Dean of the Faculty or School of Law of each of the following universities, namely, the University of Auckland, the Auckland University of Technology, the University of Waikato, the Victoria University of Wellington, the University of Canterbury, and the University of Otago:
 
   - **(e)** 2 members nominated by the Council of the New Zealand Law Students' Association Incorporated:
 
@@ -17,3 +17,7 @@
   - **(g)** not more than 1 member nominated by the Council.
 
 - **(2)** All members of the Council other than those referred to in subsection (1)(d) are appointed by the Governor-General, on the advice of the Attorney-General.
+
+## History
+
+- Section 282(1)(d): amended, on 20 November 2012, by section 26 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
