@@ -12,6 +12,7 @@
 
 ## History
 
+- Section 102: this section does not apply on and from 30 November 2012 because of section 109A and the Dairy Industry Restructuring (Trading Among Farmers) Order 2012 (SR 2012/345).
 - Section 102(3)(a): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 102(3)(a): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 102(3)(b): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).

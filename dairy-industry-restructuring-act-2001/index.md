@@ -451,6 +451,7 @@
 - [Section 161C: New co-op may exchange new co-op fund securities for co-operative shares](sections/0161c-new-co-op-may-exchange-new-co-op-fund-securities-for-co-operative-shar.md)
 - [Section 161D: Financial assistance by new co-op for purchase of co-operative shares](sections/0161d-financial-assistance-by-new-co-op-for-purchase-of-co-operative-shares.md)
 - [Section 161E: Application of Companies Act 1993](sections/0161e-application-of-companies-act-1993.md)
+- [Section 161F: Application of section 20(2) and (3) of Co-operative Companies Act 1996](sections/0161f-application-of-section-20-2-and-3-of-co-operative-companies-act-1996.md)
 - [Section 162: Shareholders’ Council of new co-op](sections/0162-shareholders-council-of-new-co-op.md)
 - [Section 163: General regulations](sections/0163-general-regulations.md)
 - [Section 164: Validation of issue of certain shares](sections/0164-validation-of-issue-of-certain-shares.md)

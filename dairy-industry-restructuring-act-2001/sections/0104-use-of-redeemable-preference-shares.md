@@ -22,5 +22,6 @@
 
 ## History
 
+- Section 104: this section does not apply on and from 30 November 2012 because of section 109A and the Dairy Industry Restructuring (Trading Among Farmers) Order 2012 (SR 2012/345).
 - Section 104(2): amended, on 15 December 2005, by section 3(1) of the Dairy Industry Restructuring Amendment Act 2005 (2005 No 99).
 - Section 104(3): amended, on 15 December 2005, by section 3(2) of the Dairy Industry Restructuring Amendment Act 2005 (2005 No 99).

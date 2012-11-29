@@ -27,3 +27,7 @@
   - **(c)** the price at which the person may require new co-op to acquire the capital notes:
 
   - **(d)** the date by which the person must make the requirement under this section.
+
+## History
+
+- Section 103: this section does not apply on and from 30 November 2012 because of section 109A and the Dairy Industry Restructuring (Trading Among Farmers) Order 2012 (SR 2012/345).
