@@ -154,6 +154,8 @@
 
 ### Part 6: Conduct of practice by practitioners
 
+> Heading: amended, on 3 December 2012, by section 5 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
 
 *Practice rules and regulations*
 
@@ -187,11 +189,18 @@
 - [Section 115: Regulations relating to trust accounts](sections/0115-regulations-relating-to-trust-accounts.md)
 - [Section 116: Provisions relating to regulations relating to trust accounts](sections/0116-provisions-relating-to-regulations-relating-to-trust-accounts.md)
 
-*Barristers, Senior Counsel, and Queen's Counsel*
+*Barristers and Queen's Counsel*
 
 - [Section 117: Status of barristers](sections/0117-status-of-barristers.md)
-- [Section 118: Office of Queen's Counsel to be known as Senior Counsel](sections/0118-office-of-queen-s-counsel-to-be-known-as-senior-counsel.md)
-- [Section 119: Power to make regulations in relation to Senior Counsel and Queen's Counsel](sections/0119-power-to-make-regulations-in-relation-to-senior-counsel-and-queen-s-co.md)
+- [Section 118: Office or rank of Queen's Counsel](sections/0118-office-or-rank-of-queen-s-counsel.md)
+- [Section 118A: Eligibility for appointment](sections/0118a-eligibility-for-appointment.md)
+- [Section 118B: Restrictions on practice of specified category of lawyers who hold rank](sections/0118b-restrictions-on-practice-of-specified-category-of-lawyers-who-hold-ran.md)
+- [Section 118C: Queen's Counsel appointed before 1 August 2008](sections/0118c-queen-s-counsel-appointed-before-1-august-2008.md)
+- [Section 118D: Senior Counsel appointed after 31 July 2008 and before 3 December 2012](sections/0118d-senior-counsel-appointed-after-31-july-2008-and-before-3-december-2012.md)
+- [Section 119: Regulations relating to Queen's Counsel](sections/0119-regulations-relating-to-queen-s-counsel.md)
+- [Section 119A: Other ways of ceasing to hold rank](sections/0119a-other-ways-of-ceasing-to-hold-rank.md)
+- [Section 119B: Style of rank if Sovereign for time being is King](sections/0119b-style-of-rank-if-sovereign-for-time-being-is-king.md)
+- [Section 119C: Royal prerogative power to appoint unaffected](sections/0119c-royal-prerogative-power-to-appoint-unaffected.md)
 
 ### Part 7: Complaints and discipline
 
