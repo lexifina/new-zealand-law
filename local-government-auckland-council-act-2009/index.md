@@ -78,17 +78,23 @@
 
 ### Part 3: Transitional arrangements
 
+> Part 3: repealed, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
 
 #### Subpart 1: Local Government Commission
 
-- [Section 33: Local Government Commission to determine boundaries of Auckland](sections/0033-local-government-commission-to-determine-boundaries-of-auckland.md)
-- [Section 34: Local Government Commission to determine local board areas and wards](sections/0034-local-government-commission-to-determine-local-board-areas-and-wards.md)
-- [Section 35: Order in Council to give effect to determinations](sections/0035-order-in-council-to-give-effect-to-determinations.md)
-- [Section 35A: Local Government (Auckland Wards and Local Boards) Determination 2010 amended](sections/0035a-local-government-auckland-wards-and-local-boards-determination-2010-am.md)
+> Subpart 1: repealed, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+- [Section 33: Local Government Commission to determine boundaries of Auckland](sections/0033-local-government-commission-to-determine-boundaries-of-auckland.md) *(repealed)*
+- [Section 34: Local Government Commission to determine local board areas and wards](sections/0034-local-government-commission-to-determine-local-board-areas-and-wards.md) *(repealed)*
+- [Section 35: Order in Council to give effect to determinations](sections/0035-order-in-council-to-give-effect-to-determinations.md) *(repealed)*
+- [Section 35A: Local Government (Auckland Wards and Local Boards) Determination 2010 amended](sections/0035a-local-government-auckland-wards-and-local-boards-determination-2010-am.md) *(repealed)*
 
 #### Subpart 2: Consequential amendments
 
-- [Section 36: Amendment to Local Government Act 2002](sections/0036-amendment-to-local-government-act-2002.md)
+> Subpart 2: repealed, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+- [Section 36: Amendment to Local Government Act 2002](sections/0036-amendment-to-local-government-act-2002.md) *(repealed)*
 
 ### Part 4: Transport management for Auckland
 

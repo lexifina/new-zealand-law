@@ -6,7 +6,7 @@
 
   - **(a)** as a consequence of a review carried out by the Council under the Local Electoral Act 2001 and section 103 of this Act:
 
-  - **(b)** as part of a reorganisation proposal under the Local Government Act 2002 and section 13A of this Act.
+  - **(b)** as part of a local government reorganisation under the Local Government Act 2002 and section 13A of this Act.
 
 - **(2)** Members of a local board—
 
@@ -44,6 +44,7 @@
 
 - Section 11(1): amended, on 1 November 2010, by section 12(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(1A): inserted, on 1 November 2010, by section 12(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 11(1A)(b): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 11(2): substituted, on 1 November 2010, by section 12(3) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(4): amended, on 1 November 2010, by section 12(4) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(5): added, on 1 November 2010, by section 12(5) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
