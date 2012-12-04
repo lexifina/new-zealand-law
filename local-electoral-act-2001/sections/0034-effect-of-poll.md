@@ -6,7 +6,7 @@
 
   - **(b)** for any associated election:
 
-  - **(c)** for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 255(1)(b) or Schedule 15 of the Local Government Act 2002, until a further resolution under section 27 takes effect or a further poll held under section 33 takes effect, whichever occurs first.
+  - **(c)** for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under section 27 takes effect or a further poll held under section 33 takes effect, whichever occurs first.
 
 - **(2)** If a poll is held under section 33 at some other time, the electoral system adopted or confirmed must be used—
 
@@ -14,8 +14,10 @@
 
   - **(b)** for any associated election:
 
-  - **(c)** for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 255(1)(b) or Schedule 15 of the Local Government Act 2002, until a further resolution under section 27 takes effect or a further poll held under section 33 takes effect, whichever occurs first.
+  - **(c)** for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under section 27 takes effect or a further poll held under section 33 takes effect, whichever occurs first.
 
 ## History
 
 - Section 34: substituted, on 25 December 2002, by section 16 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 34(1)(c): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 34(2)(c): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
