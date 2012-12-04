@@ -12,11 +12,15 @@ Every reference to a director or the directors must be read as if it were a refe
 
 ## 3: References to liquidator
 
-Every reference to a liquidator, except the reference in section 30(3), must be read as if it were a reference to a Commissioner appointed under section 255 or section 258 of the Local Government Act 2002 or to a commission appointed under clause 14 of Schedule 15 of that Act.
+Every reference to a liquidator, except the reference in section 30(3), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
+
+> Schedule clause 3: amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 ## 4: References to liquidation
 
-Every reference to a liquidation, except the references in section 30(3), must be read as if it were a reference to the appointment of a Commissioner under section 255 or section 258 of the Local Government Act 2002 or to a commission appointed under clause 14 of Schedule 15 of that Act.
+Every reference to a liquidation, except the references in section 30(3), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
+
+> Schedule clause 4: amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 ## 5: References to Registrar
 
