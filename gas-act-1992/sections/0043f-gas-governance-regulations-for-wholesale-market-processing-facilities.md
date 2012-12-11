@@ -30,10 +30,11 @@
 
 ### Transmission and distribution of gas
 
-  - **(c)** prescribing reasonable terms and conditions for access to transmission or distribution pipelines:
+  - **(c)** prescribing reasonable terms and conditions for access to and use of transmission or distribution pipelines:
 
   - **(d)** requiring expansions, upgrades, or service quality improvements to gas transmission pipelines including specifying how these will be paid for.
 
 ## History
 
 - Section 43F: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43F(2)(c): amended, on 12 December 2012, by section 8 of the Gas Amendment Act 2012 (2012 No 103).

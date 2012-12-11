@@ -170,6 +170,8 @@
 
 > Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
+> Heading: amended, on 12 December 2012, by section 10 of the Gas Amendment Act 2012 (2012 No 103).
+
 > Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 > Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
@@ -192,14 +194,14 @@
 - [Section 43ZO: Setting of GPS objectives and outcomes](sections/0043zo-setting-of-gps-objectives-and-outcomes.md)
 - [Section 43ZP: What Minister can do with industry body recommendations about wholesale market, processing facilities, transmission, and distribution of gas](sections/0043zp-what-minister-can-do-with-industry-body-recommendations-about-wholesal.md)
 
-*Industry body strategic plan*
+*Industry body statement of intent*
 
-- [Section 43ZQ: Industry body strategic plan](sections/0043zq-industry-body-strategic-plan.md)
-- [Section 43ZR: Extra information required in strategic plan for first financial year](sections/0043zr-extra-information-required-in-strategic-plan-for-first-financial-year.md)
-- [Section 43ZS: Application and term of strategic plan](sections/0043zs-application-and-term-of-strategic-plan.md)
-- [Section 43ZT: Process for providing strategic plan to Minister](sections/0043zt-process-for-providing-strategic-plan-to-minister.md)
+- [Section 43ZQ: Industry body statement of intent](sections/0043zq-industry-body-statement-of-intent.md)
+- [Section 43ZR: Extra information required in statement of intent for first financial year](sections/0043zr-extra-information-required-in-statement-of-intent-for-first-financial.md)
+- [Section 43ZS: Application and term of statement of intent](sections/0043zs-application-and-term-of-statement-of-intent.md)
+- [Section 43ZT: Process for providing statement of intent to Minister](sections/0043zt-process-for-providing-statement-of-intent-to-minister.md)
 - [Section 43ZU: Amendments by industry body](sections/0043zu-amendments-by-industry-body.md)
-- [Section 43ZV: Strategic plan must be publicised](sections/0043zv-strategic-plan-must-be-publicised.md)
+- [Section 43ZV: Statement of intent must be publicised](sections/0043zv-statement-of-intent-must-be-publicised.md)
 
 *Industry body annual report*
 

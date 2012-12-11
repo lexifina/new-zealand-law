@@ -2,7 +2,7 @@
 
 - **(1)** Within 3 months after the end of each financial year, the industry body must deliver to the Minister an annual report of the industry body’s operations and performance for that year, including—
 
-  - **(a)** information that is necessary to enable an informed assessment to be made of the industry body’s operations and performance under this Part for that year, including an assessment against its strategic plan prepared under this subpart at the beginning of the year and against the GPS objectives and outcomes; and
+  - **(a)** information that is necessary to enable an informed assessment to be made of the industry body’s operations and performance under this Part for that year, including an assessment against its statement of intent prepared under this subpart at the beginning of the year and against the GPS objectives and outcomes; and
 
   - **(b)** a report on the exercise of the powers conferred on it by this Part during the year; and
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 43ZW: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZW(1)(a): amended, on 12 December 2012, by section 17 of the Gas Amendment Act 2012 (2012 No 103).

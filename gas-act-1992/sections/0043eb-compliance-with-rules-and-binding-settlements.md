@@ -12,6 +12,9 @@
 
 - **(4)** If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by a District Court for the payment of a sum of money.
 
+- **(5)** A reference in this section to a *member* includes a reference to a person who was a member of the dispute resolution scheme at the relevant time but is no longer a member at the time of the application or order.
+
 ## History
 
 - Section 43EB: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+- Section 43EB(5): inserted, on 12 December 2012, by section 6 of the Gas Amendment Act 2012 (2012 No 103).

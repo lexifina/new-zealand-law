@@ -4,13 +4,7 @@
 
 - **(2)** The purposes are—
 
-### Complaints resolution system
-
-  - **(a)** providing for the establishment of, or participation by gas distributors and gas retailers in, a complaints resolution system (that may include codes of practice) for the purpose of addressing complaints by all or any of small consumers (including potential small consumers), or owners and occupiers of land into, through, or against which pipelines have been laid down or placed, relating to gas retailers and gas distributors, or setting out minimum requirements in relation to that system, including—
-
-    - **(i)** provision for compensation up to a maximum of $20,000 to be awarded, and other actions to be taken, by the complaints resolution agency in relation to those complaints:
-
-    - **(ii)** provision for rights of review, or rights of appeal on a question of law only, in relation to decisions relating to those complaints:
+  - **(a)**
 
 ### Prepayment meters
 
@@ -48,7 +42,7 @@
 
 ### Enforcement of gas governance regulations
 
-  - **(k)** providing for compliance with gas governance regulations and rules to be monitored and enforced by the industry body or the Commission or any other person or court, and the powers and procedure of that person or court:
+  - **(k)** providing for compliance with gas governance regulations and rules to be monitored and enforced by the industry body or the Commission or any other person or court, and the powers and procedures of that person or court:
 
 ### Processes
 
@@ -57,4 +51,6 @@
 ## History
 
 - Section 43G: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43G(2)(a): repealed, on 12 December 2012, by section 9(1) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43G(2)(c): substituted, on 20 September 2007, by section 4 of the Gas Amendment Act 2007 (2007 No 60).
+- Section 43G(2)(k): amended, on 12 December 2012, by section 9(2) of the Gas Amendment Act 2012 (2012 No 103).

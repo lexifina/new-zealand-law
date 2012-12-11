@@ -12,8 +12,6 @@ In this Part, unless the context otherwise requires,—
 
 **gas governance regulations** means regulations made under sections 43F to 43T
 
-**gas producer** means a person who supplies gas that is transmitted on gas transmission or distribution pipelines
-
 **GPS objectives and outcomes** means objectives and outcomes set under section 43ZO
 
 **industry body** means the body approved by Order in Council under section 43ZL
@@ -63,3 +61,4 @@ but does not include the industry body or the Commission (even to the extent tha
 ## History
 
 - Section 43D: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43D *gas producer*: repealed, on 12 December 2012, by section 5 of the Gas Amendment Act 2012 (2012 No 103).
