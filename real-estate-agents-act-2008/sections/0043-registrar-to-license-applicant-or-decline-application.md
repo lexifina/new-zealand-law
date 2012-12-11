@@ -6,7 +6,7 @@
 
   - **(b)** is not prohibited from being licensed as an agent, branch manager, or salesperson under section 37; and
 
-  - **(c)** if the applicant is a company, any person who will be an officer of the company if the application is granted is, by reason of his or her personal character or financial position, a proper person to be an officer of a licensee company.
+  - **(c)** if the applicant is a company, any person who will be an officer of the company if the application is granted is, by reason of both his or her personal character and his or her financial position, a proper person to be an officer of a licensee company.
 
 - **(2)** The Registrar, on granting the licence, must—
 
@@ -31,3 +31,7 @@
   - **(b)** notify the applicant of the Registrar’s decision and the reasons for it; and
 
   - **(c)** notify the applicant of his or her right of review by the Tribunal against the decision.
+
+## History
+
+- Section 43(1)(c): amended, on 12 December 2012, by section 5 of the Real Estate Agents Amendment Act 2012 (2012 No 112).

@@ -8,7 +8,11 @@
 
   - **(c)** a person whose licence or certificate of approval has been cancelled within the preceding 5 years or whose licence is suspended at the time of application under the Real Estate Agents Act 1976:
 
-  - **(d)** a person whose licence has been cancelled within the preceding 5 years or whose licence is suspended at the time of application under this Act:
+  - **(d)** a person—
+
+    - **(i)** whose licence has, within the preceding 5 years, been cancelled under section 54(c) to (h); or
+
+    - **(ii)** whose licence is currently suspended under section 110(2)(c) or 115:
 
   - **(e)** a person subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand, within the preceding 5 years who is prohibited from acting as an agent, branch manager, or salesperson (or equivalent) in that country, State, or territory, unless the person satisfies the Authority that he or she is a fit and proper person to hold a licence:
 
@@ -21,3 +25,7 @@
   - **(i)** a person described in section 7(1) (which relates to the exemption of lawyers and conveyancers from this Act) who is subject to the provisions of the Lawyers and Conveyancers Act 2006.
 
 - **(2)** A person is not eligible to hold an agent’s licence if he or she is an undischarged bankrupt or is subject to subpart 4 of Part 5 of the Insolvency Act 2006.
+
+## History
+
+- Section 37(1)(d): replaced, on 12 December 2012, by section 4 of the Real Estate Agents Amendment Act 2012 (2012 No 112).

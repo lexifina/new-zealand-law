@@ -18,6 +18,10 @@
 
   - **(g)** any other child who is being, or is to be, cared for on a continuous basis by the licensee or any person referred to in paragraph (d) or (e):
 
-  - **(h)** any parent of the licensee or of any person referred to in paragraph (d) or (e):
+  - **(h)** a grandparent, parent, uncle, or aunt of the licensee or of any person referred to in paragraph (d) or (e):
 
   - **(i)** an entity that has an interest in the licensee or an entity (not being an entity listed on the New Zealand Stock Exchange) in which the licensee has an interest.
+
+## History
+
+- Section 137(2)(h): replaced, on 12 December 2012, by section 7 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
