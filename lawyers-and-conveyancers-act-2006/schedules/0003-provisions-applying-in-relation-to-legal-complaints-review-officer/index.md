@@ -6,7 +6,7 @@
 
 - [Clause 1: Term of office of Legal Complaints Review Officer](0001-term-of-office-of-legal-complaints-review-officer.md)
 - [Clause 2: Vacation of office](0002-vacation-of-office.md)
-- [Clause 3: Deputy Legal Complaints Review Officer](0003-deputy-legal-complaints-review-officer.md)
+- [Clause 3: Deputy Legal Complaints Review Officers](0003-deputy-legal-complaints-review-officers.md)
 - [Clause 4: Remuneration and allowances](0004-remuneration-and-allowances.md)
 - [Clause 5: Accommodation and services](0005-accommodation-and-services.md)
 - [Clause 6: Delegation of powers by Legal Complaints Review Officer](0006-delegation-of-powers-by-legal-complaints-review-officer.md)
