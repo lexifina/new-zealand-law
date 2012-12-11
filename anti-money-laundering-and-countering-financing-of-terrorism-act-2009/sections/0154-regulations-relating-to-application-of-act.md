@@ -22,7 +22,7 @@
 
   - **(j)** declaring a person or class of persons to be, or not to be, a customer and the circumstances and conditions in which a person or class of persons is to be, or not to be, a customer for the purposes of this Act:
 
-  - **(k)** declaring an entity or class of entities (whether domestic or overseas) to be a member of a specified designated business group:
+  - **(k)** declaring an entity or class of entities (whether domestic or overseas) to be eligible for inclusion in a designated business group:
 
   - **(l)** declaring a person or class of persons to be, or not to be, a financial institution for the purposes of this Act.
 
@@ -53,3 +53,7 @@
 - **(4)** Failure to comply with subsection (3) does not affect the validity of any regulations made under this section.
 
 - **(5)** Any regulations made under this section expire on the day that is 5 years after the date on which regulations come into force.
+
+## History
+
+- Section 154(1)(k): amended, on 12 December 2012, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).

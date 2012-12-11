@@ -110,7 +110,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** related to 1 or more of the entities in subparagraph (iii) through the provision of common products or services; or
 
-  - **(v)** an entity or class of entities prescribed by regulations to be a member of a designated entity; and
+  - **(v)** an entity or class of entities prescribed by regulations; and
 
 - **(e)** each member of the group satisfies any conditions that may be prescribed by regulations and that apply to that member
 
@@ -386,5 +386,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *financial institution* paragraph (a)(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 2 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *designated business group* paragraph (d)(v): amended, on 12 December 2012, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 5 *financial institution* paragraph (a)(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
