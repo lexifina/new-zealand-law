@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Dumping and Countervailing Duties Act 1988.
-The reprint incorporates all the amendments to the Act as at 22 November 2006, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,15 +80,17 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Dumping and Countervailing Duties Amendment Act 2012
+
 Dumping and Countervailing Duties Amendment Act 2006
 
-New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95):
+New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95):
 Part 1
 
-Ministry of Economic Development Act 2000 (2000 No 28): section 8(1)
+Ministry of Economic Development Act 2000 (2000 No 28): section 8(1)
 
-Customs and Excise Act 1996 (1996 No 27): sections 289(1), 290(1)
+Customs and Excise Act 1996 (1996 No 27): sections 289(1), 290(1)
 
-Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131)
+Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131)
 
-Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43)
+Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43)

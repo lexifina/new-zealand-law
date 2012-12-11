@@ -24,6 +24,7 @@
 - [Section 12: Preliminary determination](sections/0012-preliminary-determination.md) *(repealed)*
 - [Section 13: Final determination](sections/0013-final-determination.md)
 - [Section 14: Anti-dumping and countervailing duties](sections/0014-anti-dumping-and-countervailing-duties.md)
+- [Section 14A: Refund of excess anti-dumping duty paid](sections/0014a-refund-of-excess-anti-dumping-duty-paid.md)
 - [Section 15: Price undertakings](sections/0015-price-undertakings.md)
 - [Section 16: Provisional measures](sections/0016-provisional-measures.md)
 - [Section 17: Date on and from which duty payable](sections/0017-date-on-and-from-which-duty-payable.md)
