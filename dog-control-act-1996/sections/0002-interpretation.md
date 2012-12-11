@@ -102,7 +102,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 - **(a)** any live horse, cattle, sheep, swine, alpaca, llama, bison, donkey, hinny, mule, or water buffalo that is not in a wild state:
 
-- **(b)** any deer, goat, thar, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes
+- **(b)** any deer, goat, tahr, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes
 
 **territorial authority** has the same meaning as in the Local Government Act 2002; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under clause 30(1)(b) of Schedule 7 of the Local Government Act 2002
 
@@ -146,6 +146,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *register*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *registration year*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *specified agency*: inserted, on 1 December 2003, by section 3(2) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *stock* paragraph (b): amended, on 12 December 2012, by section 4 of the Dog Control Amendment Act 2012 (2012 No 100).
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *veterinarian*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *working dog* paragraph (a): substituted, on 28 June 2006, by section 4(3) of the Dog Control Amendment Act 2006 (2006 No 23).
