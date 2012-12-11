@@ -8,4 +8,4 @@ Where pursuant to this Part the functions of a distribution authority are transf
 
 ## History
 
-- Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 184: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).

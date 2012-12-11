@@ -18,8 +18,9 @@
 
   - **(d)** every thing that has been seized, or that nothing has been seized, and every action taken, or that no action has been taken.
 
-- **(4)** This section applies to a member of the Police who exercises any power under section 650E as if his or her warrant card or other evidence of appointment were a warrant under section 710.
+- **(4)** This section applies to a constable who exercises any power under section 650E as if his or her warrant card or other evidence of appointment were a warrant under section 710.
 
 ## History
 
-- Part 39A (comprising sections 650A to 650K) was inserted, as from 29 April 1999, by section 6 Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650F: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650F(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

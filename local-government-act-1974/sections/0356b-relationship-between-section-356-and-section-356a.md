@@ -4,4 +4,4 @@ In any circumstances where a territorial authority is authorised to remove a mot
 
 ## History
 
-- Sections 356A and 356B were inserted, as from 28 June 2006, by section 5 Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356B: inserted, on 28 June 2006, by section 5 of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).

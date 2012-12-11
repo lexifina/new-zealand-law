@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 11 expired, as from 1 January 1993, pursuant to section 325(3) of this Act.
+- Schedule 11: expired, on 1 January 1993, by section 325(3).

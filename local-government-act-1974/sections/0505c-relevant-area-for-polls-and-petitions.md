@@ -1,6 +1,6 @@
 # Section 505C: Relevant area for polls and petitions
 
-In sections 504 to 505B, relevant area,—
+In sections 504 to 505B, *relevant area*,—
 
 - **(a)** in the case of a declaration under section 504(1)(a), means the district; and
 
@@ -16,4 +16,4 @@ In sections 504 to 505B, relevant area,—
 
 ## History
 
-- Sections 505A to 505C were inserted, as from 7 July 2004, by section 16 Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 505C: inserted, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

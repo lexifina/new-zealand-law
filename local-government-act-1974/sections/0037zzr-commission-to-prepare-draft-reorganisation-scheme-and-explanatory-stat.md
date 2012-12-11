@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 37ZZR was repealed, as from 1 July 1994, by section 7 Local Government Amendment Act 1994 (1994 No 68).
+- Section 37ZZR: repealed, on 1 July 1994, by section 7 of the Local Government Amendment Act 1994 (1994 No 68).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 594ZN was repealed, as from 7 July 1993, by section 226(7) Resource Management Amendment Act 1993 (1993 No 65).
+- Section 594ZN: repealed, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).

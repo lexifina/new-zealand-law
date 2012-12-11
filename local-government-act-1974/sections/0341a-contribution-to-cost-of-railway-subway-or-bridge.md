@@ -10,7 +10,7 @@
 
 - **(3)** A controlling authority or local authority that is authorised by this section to pay in whole or in part the cost of the construction of a subway, bridge, or railway bridge may agree with an infrastructure owner (and is deemed to always have had the power to agree) that—
 
-  - **(a)** the payment must be made by instalments extending over a period of not more than 10 years; and
+  - **(a)** the payment must be made by instalments extending over a period of not more than 10 years; and
 
   - **(b)** interest at a rate agreed on (if any) must be paid on any unpaid balance of that cost.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 341A was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 341A: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

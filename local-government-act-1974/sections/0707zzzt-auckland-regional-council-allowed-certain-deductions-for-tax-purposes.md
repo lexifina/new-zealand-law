@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 707ZZZT: repealed, on 1 April 2008, by section 707ZZZU.
+- Section 707ZZZT: repealed, on 1 April 2007, by section 707ZZZU.

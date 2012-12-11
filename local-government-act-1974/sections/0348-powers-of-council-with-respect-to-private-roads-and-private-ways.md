@@ -4,7 +4,7 @@
 
 - **(2)** Subject to section 347, in granting any such permission the council may—
 
-  - **(a)** impose such conditions as to widths, levels, entrances, courses, formation, cost of formation, maximum number of buildings to be erected fronting any such private road or private way, minimum distances between any 2 buildings, position of building line, and otherwise in all respects whatsoever as the council thinks fit; and
+  - **(a)** impose such conditions as to widths, levels, entrances, courses, formation, cost of formation, maximum number of buildings to be erected fronting any such private road or private way, minimum distances between any 2 buildings, position of building line, and otherwise in all respects whatsoever as the council thinks fit; and
 
   - **(b)** require the owner or owners to whom permission is given to enter into a bond to comply with any conditions imposed by the council.
     Every such bond shall be deemed—
@@ -13,7 +13,7 @@
 
     - **(ii)** to be a covenant running with each such parcel of land, and shall bind subsequent owners.
 
-- **(3)** Any permission of the council under subsection (1) to lay out or form any private road or private way as aforesaid shall be deemed to lapse on the expiration of 3 years after the grant thereof, unless the work has then been completed to the satisfaction of the council; but may from time to time be extended by the council for a period or periods not exceeding 1 year at any one time.
+- **(3)** Any permission of the council under subsection (1) to lay out or form any private road or private way as aforesaid shall be deemed to lapse on the expiration of 3 years after the grant thereof, unless the work has then been completed to the satisfaction of the council; but may from time to time be extended by the council for a period or periods not exceeding 1 year at any one time.
 
 - **(4)** With respect to any private road, the council—
 
@@ -23,12 +23,13 @@
 
   - **(c)** in case of default, may execute the said works, and recover the cost from the owners in the aforesaid proportions.
 
-- **(5)** Subsection (4) shall apply to every private way which for the time being serves as an approach to 2 or more allotments that are separately owned or separately occupied or to any allotment on which there are 2 or more buildings that are separately occupied.
+- **(5)** Subsection (4) shall apply to every private way which for the time being serves as an approach to 2 or more allotments that are separately owned or separately occupied or to any allotment on which there are 2 or more buildings that are separately occupied.
 
 - **(6)** Nothing in this section applies to a private road or right of way lawfully created as part of a subdivision under the Resource Management Act 1991.
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsections (1) and (3) were amended, as from 29 March 1985, by section 39(1) Local Government Amendment Act 1985 (1985 No 60) by substituting the word form for the word make.
-- Subsection (6) was inserted, as from 1 August 2003, by section 98(2) Resource Management Amendment Act 2003 (2003 No 23). *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
+- Section 348: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 348(1): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 348(3): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 348(6): inserted, on 1 August 2003, by section 98(2) of the Resource Management Amendment Act 2003 (2003 No 23).

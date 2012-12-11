@@ -8,15 +8,14 @@
 
   - **(b)** any condition subject to which any such notice is issued—
 
-  may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and the regulations under that Act.
+  may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and the regulations under that Act.
 
 - **(3)** Subject to section 299 of the Resource Management Act 1991, the decision of the Environment Court on any such objection shall be final.
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsection (2) was amended, as from 12 December 1979, by section 7(1) Local Government Amendment Act 1979 (1979 No 59) by inserting the words the objection.
-- The words Environment Court in subsection (2) were substituted, as from 2 September 1996, for the words Planning Tribunal pursuant to section 6(2)(a) Resource Management Amendment Act 1996 (1996 No 160).
-- Subsection (2)(b) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the words and the objection shall be made and determined by the Planning Tribunal in the manner prescribed by the Resource Management Act 1991 and the regulations under that Act. for the words and the objection shall be made and determined by the Planning Tribunal in the manner prescribed by the Town and Country Planning Act 1977 and the regulations under that Act.
-- Subsection (3) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the words Subject to section 299 of the Resource Management Act 1991 for the words Subject to section 162 of the Town and Country Planning Act 1977.
-- The words Environment Court in subsection (3) were substituted, as from 2 September 1996, for the words Planning Tribunal pursuant to section 6(2)(a) Resource Management Amendment Act 1996 (1996 No 160).
+- Section 346G: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 346G(2): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 346G(2): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 346G(3): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 346G(3): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

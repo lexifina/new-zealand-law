@@ -4,4 +4,4 @@
 
 ## History
 
-- Part 37, comprising sections 622 to 644, was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 641D: repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).

@@ -4,4 +4,4 @@ Nothing in this Part derogates from the provisions of the Resource Management Ac
 
 ## History
 
-- Part 29A (comprising sections 517A to 517ZM) was inserted, as from 15 October 1999, by section 11 Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517A: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

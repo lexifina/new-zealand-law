@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 37ZU was repealed, as from 1 July 1994, by section 5(2) Local Government Amendment Act 1994 (1994 No 68).
+- Section 37ZU: repealed, on 1 July 1994, by section 5(2) of the Local Government Amendment Act 1994 (1994 No 68).

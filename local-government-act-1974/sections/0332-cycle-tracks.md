@@ -8,5 +8,5 @@
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsection (1) was amended, as from 1 April 1980, by section 8(1) Local Government Amendment Act 1979 (1979 No 59) by substituting the words section 684 of this Act for the words section 386 of the Municipal Corporations Act 1954 or, as the case may be section 401 of the Counties Act 1956.
+- Section 332: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 332(1): amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).

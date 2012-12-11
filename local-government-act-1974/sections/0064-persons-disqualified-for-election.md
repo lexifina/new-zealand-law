@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 64 was repealed, as from 17 June 1986, by section 6 Local Government Amendment Act 1986 (1986 No 21).
+- Section 64: repealed, on 17 June 1986, by section 6 of the Local Government Amendment Act 1986 (1986 No 21).

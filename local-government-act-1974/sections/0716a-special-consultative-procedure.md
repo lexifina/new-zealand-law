@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 716A was repealed, as from 25 December 2002, by section 267(a) Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act for the savings and transitional provisions.
+- Section 716A: repealed, on 25 December 2002, by section 267(a) of the Local Government Act 2002 (2002 No 84).

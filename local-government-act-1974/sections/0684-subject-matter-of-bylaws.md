@@ -1,4 +1,4 @@
-# Section 684: Subject-matter of bylaws
+# Section 684: Subject matter of bylaws
 
 *[repealed]*
 

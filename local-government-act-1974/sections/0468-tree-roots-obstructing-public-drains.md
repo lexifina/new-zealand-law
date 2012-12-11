@@ -1,12 +1,12 @@
 # Section 468: Tree roots obstructing public drains
 
-- **(1)** The council may, by notice in writing under the hand of the Chairman or the principal administrative officer, require the occupier or, in any case where there is no occupier, the owner of any land within the district to cut down or remove any tree on that land, or any specified part of any such tree, the roots of which in the opinion of the council enter or are likely to enter any public drain.
+- **(1)** The council may, by notice in writing under the hand of the chairman or the principal administrative officer, require the occupier or, in any case where there is no occupier, the owner of any land within the district to cut down or remove any tree on that land, or any specified part of any such tree, the roots of which in the opinion of the council enter or are likely to enter any public drain.
 
-- **(2)** Within 10 days after service of the notice, the occupier or owner, as the case may be, may apply to a District Court for an order setting aside the notice.
+- **(2)** Within 10 days after service of the notice, the occupier or owner, as the case may be, may apply to a District Court for an order setting aside the notice.
 
-- **(3)** On the hearing of the application, the Court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
+- **(3)** On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
-- **(4)** In the case of a notice which is not set aside as aforesaid, if the occupier or owner, as the case may be, fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the Court, he commits an offence and is liable to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers, or agents, may enter on the land and do that act and recover the cost from him.
+- **(4)** In the case of a notice which is not set aside as aforesaid, if the occupier or owner, as the case may be, fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the court, he commits an offence and is liable to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers, or agents, may enter on the land and do that act and recover the cost from him.
 
 - **(5)** The said cost shall be a charge upon the land.
 
@@ -17,6 +17,8 @@
 
 ## History
 
-- Part 26 (comprising sections 440 to 469) was inserted, as from 12 December 1979, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-- The words District Court were substituted, as from 1 April 1980, for the words Magistrate's Court pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125).
-- The words principal administrative officer were substituted, as from 19 January 1981, for the words principal officer pursuant to section 2(2) Local Government Amendment Act 1980 (1980 No 82).
+- Section 468: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 468(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 468(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 468(6): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 468(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

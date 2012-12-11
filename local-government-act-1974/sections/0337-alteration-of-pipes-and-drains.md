@@ -4,4 +4,4 @@ The council may, by notice in writing, require the owner of any pipe, drain, or 
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
+- Section 337: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

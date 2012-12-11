@@ -4,4 +4,4 @@
 
 ## History
 
-- Part 11A expired, as from the close of 31 January 1996, pursuant to section 4 of that Act and is deemed to have been repealed as from that date.
+- Section 200J: repealed, on 1 February 1996, by section 4(1) of the Local Government Amendment Act (No 2) 1995 (1995 No 40).

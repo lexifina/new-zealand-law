@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 675A was repealed, as from 14 August 1986, by section 13(1) Local Government Amendment Act (No 3) 1986 (1986 No 50).
+- Section 675A: repealed, on 14 August 1986, by section 13(1) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).

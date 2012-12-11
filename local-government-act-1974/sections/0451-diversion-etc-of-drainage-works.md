@@ -12,4 +12,4 @@
 
 ## History
 
-- Part 26 (comprising sections 440 to 469) was inserted, as from 12 December 1979, by section 2 Local Government Amendment Act 1979 (1979 No 59).
+- Section 451: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).

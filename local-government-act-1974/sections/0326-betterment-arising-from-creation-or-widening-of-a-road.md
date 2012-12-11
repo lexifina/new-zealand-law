@@ -17,14 +17,14 @@
 - **(2)** Where an existing road is widened and land from only one side of the road is taken or purchased or otherwise acquired for that purpose, every owner of land with a frontage to the other side of the road shall, if so required by the council, pay to the council on account of betterment such sum of money as represents the increased value thereby given, or likely to be given, to his land.
   Where only part or parts of a road are widened, only those owners of land with frontages directly opposite the part or parts being widened may be required to pay betterment pursuant to this subsection.
 
-- **(3)** Any claim for payment of betterment under subsection (1) or subsection (2) shall be made within 1 year from the execution of the work out of which it arose, and shall be made in form 1 in Schedule 12.
+- **(3)** Any claim for payment of betterment under subsection (1) or subsection (2) shall be made within 1 year from the execution of the work out of which it arose, and shall be made in form 1 in Schedule 12.
   The amount to be paid to the council shall be ascertained in the manner provided by the Public Works Act 1981, or in a manner as near thereto as in the opinion of the Land Valuation Tribunal the circumstances of each claim will admit.
 
 - **(4)** Any or all claims arising out of the widening of any road or part thereof may, with the consent in writing of all parties, be heard and determined together, and the Land Valuation Tribunal shall have power, on the application of any party, to order that all or any claims under this section in respect of land in which several persons have interest shall be heard and determined together and to apportion the amount awarded on account of betterment and the costs of proceedings against the several persons, in such proportions and in such manner as it thinks fit.
 
-- **(5)** Any person liable may, if he so desires, pay the amount awarded to be payable by him, with interest at a rate per annum as fixed by the council, by equal half-yearly instalments extending over a period of 20 years or less, in which case he shall—
+- **(5)** Any person liable may, if he so desires, pay the amount awarded to be payable by him, with interest at a rate per annum as fixed by the council, by equal half-yearly instalments extending over a period of 20  years or less, in which case he shall—
 
-  - **(a)** within 14 days after the date of the award, give notice in writing to the principal administrative officer of the council of the period over which he intends to extend payment; and
+  - **(a)** within 14 days after the date of the award, give notice in writing to the principal administrative officer of the council of the period over which he intends to extend payment; and
 
   - **(b)** within 1 month after the date of the award, execute and deliver to the principal administrative officer a memorandum of charge, in form 2 in Schedule 12, upon the estate or interest forming the subject of the charge against him, and pay the costs of the preparation and completion of that memorandum;—
 
@@ -47,9 +47,14 @@
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsections (1) and (1)(c) and (3) were amended, as from 1 February 1982, by substituting the Public Works Act 1981 for the Public Works Amendment Act 1947.
-- Subsection (1)(b) was amended, as from 19 January 1981, by section 38 Local Government Amendment Act 1980 (1980 No 82) by inserting the words part of any land and the other part of that land for the words land that.
-- Subsection (1)(c) was amended, as from 29 April 1985, by section 39(1) Local Government Amendment Act 1985 (1985 No 60) by substituting the word formation for the word creation.
-- Subsection (6) was repealed, as from 1 July 1998, by section 10(1) Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Subsection (11) was amended, as from 29 April 1985, by section 39(1) Local Government Amendment Act 1985 (1985 No 60) by substituting the word formation for the word creation.
+- Section 326: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 326(1): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 326(1)(b): amended, on 19 January 1981, by section 38 of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 326(1)(c): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 326(1)(c): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 326(3): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 326(5)(a): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 326(5)(b): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 326(6): repealed, on 1 July 1998, by section 10(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 326(10): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 326(11): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).

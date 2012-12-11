@@ -4,5 +4,4 @@ If the council names any road for the first time, or alters the name of a road, 
 
 ## History
 
-- Section 319A was inserted, as from 19 January 1981, by section 37 Local Government Amendment Act 1980 (1980 No 82).
-- Section 319A was substituted, as from 7 July 2004, by section 5 Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 319A: replaced, on 7 July 2004, by section 5 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

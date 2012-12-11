@@ -12,7 +12,7 @@
 
   - **(b)** exercise navigation safety control over any area:
 
-  - **(c)** do any other thing that a regional council or other local authority may do in relation to waters, maritime facilities, or maritime works under this Part or under any of the provisions of sections 684B to 684F and sections 699A to 699D.
+  - **(c)** do any other thing that a regional council or other local authority may do in relation to waters, maritime facilities, or maritime works under this Part or under any of the provisions of sections 684B to 684F and sections 699A to 699D.
 
 - **(3)** The responsible Minister may appoint such harbourmasters and enforcement officers for the purposes of this section as he or she thinks fit; and such harbourmasters and enforcement officers have the powers of a harbourmaster or enforcement officer (as the case may be) under this Part.
 
@@ -34,6 +34,8 @@
 
 ## History
 
-- Part 39A (comprising sections 650A to 650K) was inserted, as from 29 April 1999, by section 6 Local Government Amendment Act (No 2) 1999 (1999 No 24). *See* section 14 of that Act as to transitional provisions relating to Lake Taupo.
-- Subsection (2)(c) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by inserting the words or under any of the provisions of sections 684B to 684F and sections 699A to 699D of this Act. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsections (5) to (7) were inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 650I: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650I(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I(5): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I(6): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I(7): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

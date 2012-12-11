@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 319B was inserted, as from 30 March 1985, by section 29 Local Government Amendment Act 1985 (1985 No 60).
+- Section 319B: inserted, on 30 March 1985, by section 29 of the Local Government Amendment Act 1985 (1985 No 60).

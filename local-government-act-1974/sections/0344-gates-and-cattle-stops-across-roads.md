@@ -6,9 +6,9 @@
 
   - **(b)** by agreement the road has been taken or may be constructed through private lands and the owner or occupier requests that a gate or a cattle stop or both be erected on the outer boundary at the cost (including maintenance) of one or both parties as may be agreed.
 
-- **(2)** Where a gate is erected across a road under subsection (1), a board with the words Public Road legibly painted thereon in letters of not less than 75 millimetres in height shall be fixed upon each side of the gate and at all times maintained thereon by the person authorised to erect the gate, or at whose cost it has been agreed that the gate shall be erected and maintained.
+- **(2)** Where a gate is erected across a road under subsection (1), a board with the words Public Road legibly painted thereon in letters of not less than 75 millimetres in height shall be fixed upon each side of the gate and at all times maintained thereon by the person authorised to erect the gate, or at whose cost it has been agreed that the gate shall be erected and maintained.
 
-- **(3)** Where a gate or cattle stop across any road is considered redundant or an inconvenience, either by the council or by a petition supported by 20 or more residents of the district, the council may serve notice upon the person authorised to erect the gate or cattle stop of the council's intention to remove it.
+- **(3)** Where a gate or cattle stop across any road is considered redundant or an inconvenience, either by the council or by a petition supported by 20 or more residents of the district, the council may serve notice upon the person authorised to erect the gate or cattle stop of the council's intention to remove it.
 
 - **(4)** Within 14 days after the service on any person of a notice pursuant to subsection (3), he may object, in writing to the council, against its intention to remove the gate or cattle stop.
 
@@ -25,16 +25,15 @@
 
 - **(10)** Neither the Crown nor the Minister of Transport nor the council shall be liable for damages in respect of any accident arising out of the existence of a gate or cattle stop across any road erected under a permit granted pursuant to this section.
 
-- **(11)** The power conferred by this section to erect and maintain any swing gate or cattle stop on any road shall be deemed to include power to fence the road up to that gate or cattle stop and to maintain that fence, and every reference in this section to a swing gate or cattle stop shall be deemed to include a reference to such a fence.
+- **(11)** The power conferred by this section to erect and maintain any swing gate or cattle stop on any road shall be deemed to include power to fence the road up to that gate or cattle stop and to maintain that fence, and every reference in this section to a *swing gate* or *cattle stop* shall be deemed to include a reference to such a fence.
 
-- **(12)** This section shall apply with respect to every gate or cattle stop and fence lawfully erected across any road at the commencement of this Part pursuant to a permit granted under section 141 or section 142 or section 144 of the Public Works Act 1928 or section 11 of the Public Works Amendment Act 1935, as if it had been erected pursuant to a permit granted under this section.
+- **(12)** This section shall apply with respect to every gate or cattle stop and fence lawfully erected across any road at the commencement of this Part pursuant to a permit granted under section 141 or section 142 or section 144 of the Public Works Act 1928 or section 11 of the Public Works Amendment Act 1935, as if it had been erected pursuant to a permit granted under this section.
 
-- **(13)** The Gates and Cattle Stops Order 1955 (SR 1955/67) shall continue in force and have effect after the commencement of this Part of this Act as if it were a notice issued under subsection (7).
+- **(13)** The Gates and Cattle Stops Order 1955 (SR 1955/67) shall continue in force and have effect after the commencement of this Part as if it were a notice issued under subsection (7).
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsection (7) was substituted, as from 1 April 1988, by section 17(1) Local Government Amendment Act 1988 (1988 No 71).
-- The reference to s 684 of this Act in subsection (9) was substituted, as from 1 April 1980, for the references to section 386 of the Municipal Corporations Act 1954 or, as the case may be, section 401 of the Counties Act 1956 by section 9 Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (10) was amended, as from 1 April 1988, by section 17(2) Local Government Amendment Act 1988 (1988 No 71) by substituting the words Crown nor the Minister of Transport for the words Minister of Works and Development.
-- The Public Works Act 1928 and the Public Works Amendment Act 1935 referred to in subsection (12) were repealed by section 248 Public Works Act 1981 (1981 No 35).
+- Section 344: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 344(7): replaced, on 1 April 1988, by section 17(1) of the Local Government Amendment Act 1988 (1988 No 71).
+- Section 344(9): amended, on 1 April 1980, by section 10(4) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 344(10): amended, on 1 April 1988, by section 17(2) of the Local Government Amendment Act 1988 (1988 No 71).

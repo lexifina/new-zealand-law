@@ -8,10 +8,10 @@
 
   - **(c)** whether any other council shall contribute to the cost of the construction, maintenance, lighting, widening, reconstruction, or upgrading of that road, and if so, in what proportions.
 
-- **(2)** Where the Commission determines, pursuant to subsection (1)(c) that any council is liable to pay any proportion of the cost of construction, maintenance, lighting, widening, or reconstruction, or upgrading of a road, the amount of that proportion shall be recoverable from that council in any Court of competent jurisdiction as a debt due to the council having control of the road.
+- **(2)** Where the Commission determines, pursuant to subsection (1)(c) that any council is liable to pay any proportion of the cost of construction, maintenance, lighting, widening, or reconstruction, or upgrading of a road, the amount of that proportion shall be recoverable from that council in any court of competent jurisdiction as a debt due to the council having control of the road.
 
 - **(3)** On the commencement of this Part, all warrants made under section 120 of the Public Works Act 1928 before the commencement of this Part shall remain in force until such time as they are either revoked by the Minister, by notice in the *Gazette*, or amended by an Order in Council made under section 36 giving effect to a final reorganisation scheme.
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
+- Section 318: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

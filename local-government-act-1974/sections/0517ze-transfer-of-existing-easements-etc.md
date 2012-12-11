@@ -1,6 +1,6 @@
 # Section 517ZE: Transfer of existing easements, etc
 
-- **(1)** Where a land drainage scheme or water-race scheme is transferred by a local authority under this Part, the benefit of any existing easement, agreement, or right over or in respect of land relating to land drainage works, drainage channels, water races, or other facilities, for the purposes of the scheme, is deemed to be transferred to the person or group of persons to whom the scheme is transferred, notwithstanding that the easement, agreement, or right may not have been registered.
+- **(1)** Where a land drainage scheme or water race scheme is transferred by a local authority under this Part, the benefit of any existing easement, agreement, or right over or in respect of land relating to land drainage works, drainage channels, water races, or other facilities, for the purposes of the scheme, is deemed to be transferred to the person or group of persons to whom the scheme is transferred, notwithstanding that the easement, agreement, or right may not have been registered.
 
 - **(2)** In respect of any land to which subsection (1) applies, the local authority must, at the request of the scheme owner, by notice registered in accordance with this section against the title of the land, indicate the existence of the relevant easement, agreement, or right and the fact that it has been transferred to the scheme owner pursuant to subsection (1).
 
@@ -22,8 +22,8 @@
 
 - **(7)** Notwithstanding any enactment or rule of law to the contrary, any notice registered under this section is deemed to be binding on any registered proprietor of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the notice.
 
-- **(8)** Any easement, agreement, or right referred to in any notice registered under this section may be transferred, by a memorandum of transfer registered under the Land Transfer Act 1952, to any person or group of persons to whom any land drainage scheme or water-race scheme is subsequently sold or otherwise disposed of.
+- **(8)** Any easement, agreement, or right referred to in any notice registered under this section may be transferred, by a memorandum of transfer registered under the Land Transfer Act 1952, to any person or group of persons to whom any land drainage scheme or water race scheme is subsequently sold or otherwise disposed of.
 
 ## History
 
-- Part 29A (comprising sections 517A to 517ZM) was inserted, as from 15 October 1999, by section 11 Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZE: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

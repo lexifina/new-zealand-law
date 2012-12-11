@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 15 was repealed, as from 15 September 1993, by section 24(2) Building Amendment Act 1993 (1993 No 99).
+- Schedule 15: repealed, on 15 September 1993, by section 24(2) of the Building Amendment Act 1993 (1993 No 99).

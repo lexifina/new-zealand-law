@@ -4,21 +4,11 @@
 
   **component authority** means a territorial authority
 
-> Component authority: a proviso was omitted, as from 16 December 1989, by section 23 Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
-
-> Component authority: substituted, as from 1 July 1992, by section 18 Local Government Amendment Act 1992 (1992 No 42).
-
   **component district** means the district of a component authority
-
-> Component district: substituted, as from 1 July 1992, by section 18 Local Government Amendment Act 1992 (1992 No 42).
 
   **distribution authority** means the territorial authority in each tax area whose name is for the time being distinguished by the letter D in that part of the second column of Schedule 7 which relates to that tax area
 
-> Distribution authority: substituted, as from 1 July 1992, by section 18 Local Government Amendment Act 1992 (1992 No 42).
-
   **engine fuel** has the meaning given by section 1B of the Energy (Fuels, Levies, and References) Act 1989
-
-  **petroleum**
 
   **specified engine fuel**—
 
@@ -58,10 +48,13 @@
 
 ## History
 
-- Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 181: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 181(1) *component authority*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 181(1) *component district*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 181(1) *distribution authority*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
 - Section 181(1) *engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) *petroleum*: repealed, on 1 October 2008, by section 5(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 181(1) *specified engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 181(1) *specified engine fuel* paragraph (a): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 181(1) *wholesale distributor*: substituted, on 1 October 2008, by section 5(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 181(2): added, on 1 October 2008, by section 5(4) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) *specified engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) *specified engine fuel* paragraph (a): replaced, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 181(1) *wholesale distributor*: replaced, on 1 October 2008, by section 5(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(2): inserted, on 1 October 2008, by section 5(4) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

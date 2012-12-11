@@ -12,5 +12,5 @@ Without limiting the general power to make regulations conferred by section 723,
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsection (1) was amended, as from 1 April 1980, by section 8(1) Local Government Amendment Act 1979 (1979 No 59) by substituting the words section 723 of this Act, regulations may be made under that section for the words section 639 of this Act or by section 410 of the Municipal Corporations Act 1954 or section 449 of the Counties Act 1956, regulations may from time to time be made under any of those sections.
+- Section 359: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 359: amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).

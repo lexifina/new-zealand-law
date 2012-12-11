@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 321 was repealed, as from 1 August 2003, by section 98(1) Resource Management Amendment Act 2003 (2003 No 23). *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
+- Section 321: repealed, on 1 August 2003, by section 98(1) of the Resource Management Amendment Act 2003 (2003 No 23).

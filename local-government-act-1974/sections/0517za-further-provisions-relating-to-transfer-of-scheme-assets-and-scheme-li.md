@@ -16,11 +16,11 @@
 
 - **(3)** Where—
 
-  - **(a)** any scheme assets held or used by a local authority are held or used for the purposes of, or in relation to, any other land drainage scheme or water-race scheme vested in the local authority; or
+  - **(a)** any scheme assets held or used by a local authority are held or used for the purposes of, or in relation to, any other land drainage scheme or water race scheme vested in the local authority; or
 
-  - **(b)** any scheme liabilities are incurred by a local authority for the purposes of any other land drainage scheme or water-race scheme vested in the local authority,—
+  - **(b)** any scheme liabilities are incurred by a local authority for the purposes of any other land drainage scheme or water race scheme vested in the local authority,—
 
-  the scheme owner must indemnify the local authority for that proportion of the liability which represents the share of the land drainage scheme or water-race scheme in any such scheme asset or scheme liability.
+  the scheme owner must indemnify the local authority for that proportion of the liability which represents the share of the land drainage scheme or water race scheme in any such scheme asset or scheme liability.
 
 - **(4)** Any satisfaction or performance by the scheme owners in respect of the asset or liability is deemed to be also satisfaction or performance by the local authority.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Part 29A (comprising sections 517A to 517ZM) was inserted, as from 15 October 1999, by section 11 Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZA: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

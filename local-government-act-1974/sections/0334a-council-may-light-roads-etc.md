@@ -24,5 +24,4 @@
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- This section was inserted, as from 7 October 1994, by section 89(1) Energy Companies Act 1992 (1992 No 56).
+- Section 334A: inserted, on 7 October 1994, by section 89(1) of the Energy Companies Act 1992 (1992 No 56).

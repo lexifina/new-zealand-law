@@ -1,6 +1,6 @@
 # Section 517ZC: Rights of entry
 
-- **(1)** Subject to subsections (2) to (6), any scheme owner may enter upon land (including land owned by the Crown) for the purpose of gaining access to any land drainage scheme or water-race scheme owned by the scheme owner and may perform any act or operation necessary for the purpose of operating, inspecting, maintaining, or repairing any such scheme.
+- **(1)** Subject to subsections (2) to (6), any scheme owner may enter upon land (including land owned by the Crown) for the purpose of gaining access to any land drainage scheme or water race scheme owned by the scheme owner and may perform any act or operation necessary for the purpose of operating, inspecting, maintaining, or repairing any such scheme.
 
 - **(2)** Subject to subsection (3), the power to enter upon land given by subsection (1) is subject to the following conditions:
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Part 29A (comprising sections 517A to 517ZM) was inserted, as from 15 October 1999, by section 11 Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZC: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

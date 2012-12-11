@@ -1,7 +1,7 @@
-# Section 13: Commission to be a Commission of Inquiry
+# Section 13: Commission to be a commission of inquiry
 
 *[repealed]*
 
 ## History
 
-- Part 1 (comprising sections 3 to 14) was repealed, as from 1 April 1990, by section 4(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 13: repealed, on 1 April 1990, by section 4(1) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).

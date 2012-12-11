@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 4A was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
+- Schedule 4A: repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).

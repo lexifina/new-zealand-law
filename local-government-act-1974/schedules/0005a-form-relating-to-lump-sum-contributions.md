@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 5A was repealed, as from 29 June 1988, by section 209(1) Rating Powers Amendment Act 1988 (1988 No 97).
+- Schedule 5A: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).

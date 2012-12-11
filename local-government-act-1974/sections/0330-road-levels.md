@@ -9,7 +9,7 @@
 
 - **(4)** The council may at any time, either before or after the making of any such map, fix the level of any road, subject to the conditions set out in Schedule 13:
 
-  Provided that where no building or land appurtenant thereto fronts upon any road the conditions numbered (1) to (5) in that Schedule need not apply.
+  provided that where no building or land appurtenant thereto fronts upon any road the conditions numbered 1 to 5 in that schedule need not apply.
 
 - **(5)** Where a road crosses the boundary of a district or meets another road on such a boundary, the level of the road at the point of crossing or meeting shall not be altered without the agreement of both councils controlling the respective roads.
 
@@ -21,4 +21,5 @@
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
+- Section 330: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 330(6): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).

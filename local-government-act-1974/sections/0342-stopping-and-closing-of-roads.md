@@ -6,12 +6,12 @@
 
     provided that the council (not being a borough council) shall not proceed to stop any road or part thereof in a rural area unless the prior consent of the Minister of Lands has been obtained; or
 
-  - **(b)** close any road to traffic or any specified type of traffic (including pedestrian traffic) on a temporary basis in accordance with that Schedule and impose or permit the imposition of charges as provided for in that Schedule.
+  - **(b)** close any road to traffic or any specified type of traffic (including pedestrian traffic) on a temporary basis in accordance with that schedule and impose or permit the imposition of charges as provided for in that schedule.
 
 - **(2)**
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsection (1)(b) was substituted, as from 14 August 1986, by section 9(1) Local Government Amendment Act (No 3) 1986 (1986 No 50).
-- Subsection (2) was repealed, as from 14 August 1986, by section 9(2) Local Government Amendment Act (No 3) 1986 (1986 No 50).
+- Section 342: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 342(1)(b): replaced, on 14 August 1986, by section 9(1) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).
+- Section 342(2): repealed, on 14 August 1986, by section 9(2) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).

@@ -4,5 +4,5 @@ Before making a navigation bylaw concerning a matter for which a maritime rule m
 
 ## History
 
-- Part 43 (comprising sections 679 to 692) was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-- Section 684F was amended, as from 1 July 2005, by section 11(3) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words Maritime Safety.
+- Section 684F: inserted, on 29 April 1999, by section 7 of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 684F: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).

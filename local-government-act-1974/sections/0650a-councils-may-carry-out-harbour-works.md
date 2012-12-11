@@ -16,7 +16,7 @@
 
     - **(iii)** carry out such other navigation or harbour-related functions and responsibilities as it may have under a local government reorganisation scheme under this Act.
 
-- **(2)** All wharves, jetties and other works constructed by a council under the authority of this section belong to the council.
+- **(2)** All wharves, jetties, and other works constructed by a council under the authority of this section belong to the council.
 
 - **(3)** A council or other local authority may not construct wharves or other works, or levy any tolls, on land owned by some other person, without that person's consent.
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Part 39A (comprising sections 650A to 650K) was inserted, as from 29 April 1999, by section 6 Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650A: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).

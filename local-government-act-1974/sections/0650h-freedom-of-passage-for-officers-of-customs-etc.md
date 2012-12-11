@@ -4,6 +4,5 @@ Officers of Customs, officers of the Ministry of Agriculture and Forestry, offic
 
 ## History
 
-- Part 39A (comprising sections 650A to 650K) was inserted, as from 29 April 1999, by section 6 Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 650H was amended, as from 1 July 2005, by section 11(3) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words the Maritime Safety Authority.
-- Section 650H was amended, as from 1 July 2005, by section 11(3) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words Maritime Safety.
+- Section 650H: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650H: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).

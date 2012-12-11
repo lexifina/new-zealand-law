@@ -1,7 +1,7 @@
-# Section 160: Water-race charge
+# Section 160: Water race charge
 
 *[repealed]*
 
 ## History
 
-- Part 9 (comprising sections 133 to 164K) was repealed, as from 1 April 1989, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 160: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).

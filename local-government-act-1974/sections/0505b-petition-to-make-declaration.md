@@ -4,7 +4,7 @@
 
   - **(a)** a majority of the electors in the relevant area petition the local authority to make the proposed declaration under section 504(1); and
 
-  - **(b)** a document containing the petitions is delivered to the principal office of the council at least 1 working day before the date referred to in section 504(5).
+  - **(b)** a document containing the petitions is delivered to the principal office of the council at least 1 working day before the date referred to in section 504(5).
 
 - **(2)** An elector has validly petitioned if he or she—
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 505A to 505C were inserted, as from 7 July 2004, by section 16 Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 505B: inserted, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

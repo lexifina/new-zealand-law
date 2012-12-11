@@ -4,4 +4,4 @@
 
 ## History
 
-- Part 8 (comprising sections 123 to 132) was repealed, as from 1 April 1990, by section 21 Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 131: repealed, on 1 April 1990, by section 21(1) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).

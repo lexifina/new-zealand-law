@@ -6,11 +6,11 @@
 
   - **(b)** the vehicle has—
 
-    - **(i)** an evidence of vehicle inspection and a licence label affixed to it, but each document has expired by more than 31 days; or
+    - **(i)** an evidence of vehicle inspection and a licence label affixed to it, but each document has expired by more than 31 days; or
 
-    - **(ii)** an evidence of vehicle inspection affixed to it that has expired by more than 31 days and no licence label affixed to it; or
+    - **(ii)** an evidence of vehicle inspection affixed to it that has expired by more than 31 days and no licence label affixed to it; or
 
-    - **(iii)** a licence label affixed to it that has expired by more than 31 days and no evidence of vehicle inspection affixed to it; or
+    - **(iii)** a licence label affixed to it that has expired by more than 31 days and no evidence of vehicle inspection affixed to it; or
 
     - **(iv)** neither an evidence of vehicle inspection nor a licence label affixed to it.
 
@@ -20,7 +20,7 @@
 
   - **(b)** if it does so, must—
 
-    - **(i)** store it for 10 days (the *10-day period*); and
+    - **(i)** store it for 10 days (the *10-day period*); and
 
     - **(ii)** during that time, make reasonable efforts to notify the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle—
 
@@ -32,7 +32,7 @@
 
 - **(3)** However, if the territorial authority is satisfied that the condition of the vehicle is such that it is of little or no value, it may dispose of the vehicle without complying with subsection (2)(b).
 
-- **(4)** A vehicle must not be removed under this section until a member of the police has been notified of the proposed removal.
+- **(4)** A vehicle must not be removed under this section until a constable has been notified of the proposed removal.
 
 - **(5)** If a vehicle is claimed by any person lawfully entitled to it before the end of the 10-day period, the territorial authority must release the vehicle to the person.
 
@@ -46,7 +46,7 @@
 
 - **(8)** A territorial authority may retain any proceeds from the disposal of a vehicle under this section that—
 
-  - **(a)** are not claimed by the person who owned the vehicle at the time it was disposed of within 12 months of the vehicle's disposal; and
+  - **(a)** are not claimed by the person who owned the vehicle at the time it was disposed of within 12 months of the vehicle's disposal; and
 
   - **(b)** are in addition to any costs incurred by the territorial authority for removing, storing, and disposing of the vehicle.
 
@@ -68,7 +68,8 @@
 
 ## History
 
-- Sections 356A and 356B were inserted, as from 28 June 2006, by section 5 Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356A: inserted, on 28 June 2006, by section 5 of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
 - Section 356A(2)(b)(ii): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356A(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 356A(7)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 356A(11) *territorial authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 356A(11) *territorial authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

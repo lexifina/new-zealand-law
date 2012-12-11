@@ -1,6 +1,6 @@
 # Section 461: Further provisions with respect to private drains
 
-- **(1)** Where any private drain constructed with the consent of the owners of all the lands affected or constructed by the council pursuant to section 460 passes through or serves separately owned premises, there shall be attached to each and all of the lands served by that private drain the following rights, namely:
+- **(1)** Where any private drain constructed with the consent of the owners of all the lands affected or constructed by the council pursuant to section 460 passes through or serves separately-owned premises, there shall be attached to each and all of the lands served by that private drain the following rights, namely:
 
   - **(a)** a right to the free and uninterrupted use of that private drain; and
 
@@ -20,11 +20,13 @@
 
   - **(b)** a memorandum that there are attached to the land the rights specified in subsection (1).
 
-- **(3)** If any question arises as to the liability of any owner or occupier under any provision of subsection (1), a District Court shall have jurisdiction to hear and determine the question, and the decision of the Court shall be final.
+- **(3)** If any question arises as to the liability of any owner or occupier under any provision of subsection (1), a District Court shall have jurisdiction to hear and determine the question, and the decision of the court shall be final.
 
 ## History
 
-- Part 26 (comprising sections 440 to 469) was inserted, as from 12 December 1979, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (1) was amended, as from 1 April 1980, by section 39 Local Government Amendment Act 1980 (1980 No 82) by substituting the expression paragraph (e) for the expression paragraph (c).
-- The words principal administrative officer were substituted for the words principal officer, as from 19 January 1981, pursuant to section 2(2) Local Government Amendment Act 1980 (1980 No 82).
-- The words District Court were substituted for the words Magistrate's Court, as from 1 April 1980, pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125).
+- Section 461: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 461(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 461(1): amended, on 19 January 1981, by section 39 of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 461(2): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 461(2)(a): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 461(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

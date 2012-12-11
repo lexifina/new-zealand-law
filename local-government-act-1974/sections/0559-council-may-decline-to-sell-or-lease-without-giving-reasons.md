@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 559 was repealed, as from 29 April 1985, by section 33 Local Government Amendment Act 1985 (1985 No 60).
+- Section 559: repealed, on 30 March 1985, by section 33 of the Local Government Amendment Act 1985 (1985 No 60).

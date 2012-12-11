@@ -2,7 +2,7 @@
 
 Where the Commission considers any transfer proposal under section 517T, the relevant criteria, in relation to any such consideration, are—
 
-- **(a)** the purposes of local government as set out in section 37K; and
+- **(a)** the purposes of local government as set out in section 37K; and
 
 - **(b)** the purposes of this Part as set out in section 517C; and
 
@@ -14,4 +14,4 @@ Where the Commission considers any transfer proposal under section 517T, the rel
 
 ## History
 
-- Part 29A (comprising sections 517A to 517ZM) was inserted, as from 15 October 1999, by section 11 Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517U: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

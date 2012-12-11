@@ -8,7 +8,7 @@ The council shall publish in the district a notice of its intention to fix the l
 
 ## 2
 
-The council shall in the notice appoint a day, not being less than 1 month after the publication of the notice, at which it will hear all objections to the proposed level by persons affected thereby.
+The council shall in the notice appoint a day, not being less than 1 month after the publication of the notice, at which it will hear all objections to the proposed level by persons affected thereby.
 
 ## 3
 
@@ -16,7 +16,7 @@ The council shall forthwith after the publication of the notice serve a notice i
 
 ## 4
 
-All such objections must be in writing, addressed to and sent to the council not less than 10 days before the day of meeting hereinafter referred to.
+All such objections must be in writing, addressed to and sent to the council not less than 10 days before the day of meeting hereinafter referred to.
 
 ## 5
 
@@ -32,4 +32,4 @@ The council shall publicly notify the level so fixed, and shall in the notice re
 
 ## History
 
-- Schedules 10, 11, 12, and 13 were inserted, as from 1 April 1979, by section 3(1) Local Government Amendment Act 1978 (1978 No 43).
+- Schedule 13: inserted, on 1 April 1979, by section 3(1) of the Local Government Amendment Act 1978 (1978 No 43).

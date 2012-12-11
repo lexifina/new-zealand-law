@@ -10,7 +10,7 @@
 
   - **(d)** authorise the use as a parking place or transport station of any part of a road:
 
-  - **(e)** appoint any place or any road or any specified part of any place or road as a transport station for the exclusive use of vehicles engaged in any passenger service or goods service or any other transport service:
+  - **(e)** appoint any place or any road or any specified part of any place or road as a transport station for the exclusive use of vehicles engaged in any passenger service or goods service or any other transport service.
 
 - **(2)** The council shall not authorise the use of any part of a road as a parking place or transport station so as unreasonably to prevent access to any premises adjoining the road, or the use of the road by any person entitled to the use thereof, or so as to be a nuisance.
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Part 34 (comprising sections 587 to 594) was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (1) proviso was repealed, as from 1 July 1992, by section 56 Local Government Amendment Act 1992 (1992 No 42).
+- Section 591: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 591(1) proviso: repealed, on 1 July 1992, by section 56 of the Local Government Amendment Act 1992 (1992 No 42).

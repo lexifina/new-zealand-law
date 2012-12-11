@@ -1,6 +1,6 @@
 # Section 354: Construction of cellar or making any excavation in vicinity of road
 
-- **(1)** Where the owner or occupier of any land proposes to construct a cellar, or make any other excavation (other than a cellar or other excavation to be constructed or made in accordance with a building consent under the Building Act 1991), within 20 metres from any road, private road, or any adjoining property, he shall give notice of his intention to the council, whose consent must first be obtained before the work is commenced; and the owner or occupier shall cause the cellar or excavation to be so constructed or made that it cannot become a receptacle for stagnant water or other impure matter.
+- **(1)** Where the owner or occupier of any land proposes to construct a cellar, or make any other excavation (other than a cellar or other excavation to be constructed or made in accordance with a building consent under the Building Act 2004), within 20 metres from any road, private road, or any adjoining property, he shall give notice of his intention to the council, whose consent must first be obtained before the work is commenced; and the owner or occupier shall cause the cellar or excavation to be so constructed or made that it cannot become a receptacle for stagnant water or other impure matter.
 
 - **(2)** Where, under subsection (1), the council grants its consent to the construction of any cellar, it may grant its consent subject to a condition that neither the owner nor the occupier nor their successors in title shall be entitled to claim against the council for any damage caused to the cellar or any property therein arising, whether directly or indirectly, from any defect in any water-supply system, sewerage system, or other public-utility service under the control of the council.
 
@@ -10,5 +10,6 @@
 
 ## History
 
-- Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
-- Subsection (1) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by inserting the words (other than a cellar or other excavation to be constructed or made in accordance with a building consent under the Building Act 1991).
+- Section 354: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 354(1): amended, on 31 March 2005, pursuant to section 415(1) of the Building Act 2004 (2004 No 72).
+- Section 354(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).

@@ -1,6 +1,6 @@
 # Section 459: Council may require owners of land in certain cases to provide private drains
 
-- **(1)** In respect of any land or building within the district, the council may, subject to sections 283 and 294(9) and to subsection (7), by notice in writing, require the owner thereof to do all or any of the following things:
+- **(1)** In respect of any land or building within the district, the council may, subject to sections 283 and 294(9) and to subsection (7), by notice in writing, require the owner thereof to do all or any of the following things:
 
   - **(a)** to provide, construct, and lay a private drain from any land or building which is not drained by some drain to the satisfaction of the council, and to connect that private drain with any public drain or watercourse or the sea, as the council thinks fit:
 
@@ -26,19 +26,19 @@
 
 - **(5)** The foregoing powers shall, among other things, enable the council to require any owner of premises to cause any pollutant and any water that does not contain any pollutant to be drained respectively by sewerage drains and stormwater drains to separate outfalls:
 
-  Provided that the council shall not in any such notice require any pollutant to be drained into any open drain.
+  provided that the council shall not in any such notice require any pollutant to be drained into any open drain.
 
 - **(6)** If the owner fails to do any work specified in the notice and as therein directed, the council may, if it thinks fit, cause the work to be done, and may recover from him the costs and expenses of the work together with 10% of those costs and expenses for supervision by the officers or agents of the council, and interest at a rate per annum, as fixed by the council, on the total sum until payment thereof.
   Where any work done by the council pursuant to this subsection is on account of several owners, the council may apportion the total amount as aforesaid between those owners, and the amount so apportioned to each such owner shall be the amount recoverable from him.
 
 - **(7)** No owner shall be required—
 
-  - **(a)** to construct any private drain, other than a common drain, to connect with any public drain or the sea at a point more than 30 metres from his land; or
+  - **(a)** to construct any private drain, other than a common drain, to connect with any public drain or the sea at a point more than 30  metres from his land; or
 
-  - **(b)** to construct any private drain for the drainage of a building if the nearest part of the building is situated more than 60 metres from the public drain, or watercourse, or sea to which it is required to be connected.
+  - **(b)** to construct any private drain for the drainage of a building if the nearest part of the building is situated more than 60 metres from the public drain, or watercourse, or sea to which it is required to be connected.
 
 ## History
 
-- Part 26 (comprising sections 440 to 469) was inserted, as from 12 December 1979, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (6) was amended, as from 10 September 1999, by section 5 Local Government Amendment (No 4) Act 1999 (1999 No 108), by omitting the words pursuant to section 221 of this Act.
-- Subsection (7) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by omitting the words Subject to Part 20 of this Act.
+- Section 459: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 459(6): amended, on 10 September 1999, by section 5 of the Local Government Amendment Act (No 4) 1999 (1999 No 108).
+- Section 459(7): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

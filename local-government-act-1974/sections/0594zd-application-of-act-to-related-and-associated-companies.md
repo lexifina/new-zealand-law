@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 594ZD(a) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 594ZD: repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).

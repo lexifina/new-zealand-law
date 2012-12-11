@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 684AA was inserted, as from 28 June 2006, by section 30 Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section 31 of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Section 684AA: inserted, on 28 June 2006, by section 30 of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).

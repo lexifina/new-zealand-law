@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 165 to 176 were repealed, as from 1 April 1989, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Section 172: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).

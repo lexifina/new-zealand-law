@@ -4,4 +4,4 @@
 
 ## History
 
-- This section was repealed, as from 14 December 1984, by section 4(1) Local Government Amendment Act 1984 (1984 No 18).
+- Section 343: repealed, on 14 December 1984, by section 4(1) of the Local Government Amendment Act 1984 (1984 No 18).

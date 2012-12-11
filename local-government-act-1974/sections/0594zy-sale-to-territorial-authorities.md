@@ -4,4 +4,4 @@
 
 ## History
 
-- Part 34B (comprising sections 594ZQ to 594ZZK) was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118).
+- Section 594ZY: repealed, on 1 July 1992, by section 5 of the Local Government Amendment Act (No 2) 1992 (1992 No 71).

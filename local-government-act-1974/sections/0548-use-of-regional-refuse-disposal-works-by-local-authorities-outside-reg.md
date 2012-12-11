@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 546 to 548 were repealed, as from 1 July 1992, by section 50 Local Government Amendment Act 1992 (1992 No 42).
+- Section 548: repealed, on 1 July 1992, by section 50 of the Local Government Amendment Act 1992 (1992 No 42).

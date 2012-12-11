@@ -54,4 +54,4 @@ A regional council may from time to time, by bylaw under this Act, do all or any
 
 ## History
 
-- Section 684B and the heading Navigation Bylaws were inserted, as from 29 April 1999, by section 7 Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 684B: inserted, on 29 April 1999, by section 7 of the Local Government Amendment Act (No 2) 1999 (1999 No 24).

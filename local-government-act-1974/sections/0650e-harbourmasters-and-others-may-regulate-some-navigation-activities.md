@@ -10,7 +10,7 @@
 
   - **(d)** regulate and control the traffic and navigation, and provide specially for the direct and personal control of that traffic, on any day or occasion of unusual or extraordinary traffic.
 
-- **(2)** A person authorised by the council, or any member of the Police acting on the request of the harbourmaster or such an authorised person, who—
+- **(2)** A person authorised by the council, or any constable acting on the request of the harbourmaster or such an authorised person, who—
 
   - **(a)** has received a complaint that there has been a breach of any of the council's navigation bylaws; and
 
@@ -20,8 +20,9 @@
 
 - **(3)** If a harbourmaster or enforcement officer of a regional council believes on reasonable grounds that a person has committed a breach of maritime rules involving navigation safety, the harbourmaster or enforcement officer may exercise any power under subsection (1)(a) to (c), and those provisions apply with any necessary modifications.
 
-- **(4)** No honorary enforcement officer may exercise any power under section (1)(c) or (d).
+- **(4)** No honorary enforcement officer may exercise any power under subsection (1)(c) or (d).
 
 ## History
 
-- Part 39A (comprising sections 650A to 650K) was inserted, as from 29 April 1999, by section 6 Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650E: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650E(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
