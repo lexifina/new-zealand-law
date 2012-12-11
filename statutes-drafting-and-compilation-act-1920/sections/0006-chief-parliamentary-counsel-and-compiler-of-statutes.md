@@ -1,7 +1,7 @@
 # Section 6: Chief Parliamentary Counsel, and Compiler of Statutes
 
 - **(1)** The chief officer of the Bill Drafting Department shall be called the Chief Parliamentary Counsel.
-  There shall be appointed one or more Parliamentary Counsel.
+  There shall be appointed 1 or more Parliamentary Counsel.
   The Chief Parliamentary Counsel and the Parliamentary Counsel shall be principal officers of the Parliamentary Counsel Office.
 
 - **(2)** The chief officer of the Compilation Department shall be called the Compiler of Statutes, and shall be a principal officer of the Parliamentary Counsel Office.

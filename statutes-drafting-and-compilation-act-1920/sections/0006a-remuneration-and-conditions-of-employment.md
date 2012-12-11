@@ -2,9 +2,9 @@
 
 - **(1)** The Chief Parliamentary Counsel shall be paid—
 
-  - **(a)** Such remuneration as is determined from time to time by the Remuneration Authority; and
+  - **(a)** such remuneration as is determined from time to time by the Remuneration Authority; and
 
-  - **(b)** Such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Minister of Finance.
+  - **(b)** such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Minister of Finance.
 
 - **(2)** The other principal officers of the Parliamentary Counsel Office must be paid remuneration (including travelling allowances and other incidental allowances) that the Chief Parliamentary Counsel determines.
 
