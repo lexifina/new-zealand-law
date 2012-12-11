@@ -8,9 +8,13 @@
 
 - **(4)**
 
-- **(5)** Nothing in subsection (1) of section 55 or in section 66 or in Schedule 9 or Schedule 10 shall apply with respect to any sickness benefit that was in force on 13 September 1961 (being the date of the passing of the Social Security Amendment Act 1961) and is in force at the date of the commencement of this Act, and any such benefit may be continued as if this Act and section 6 of the Social Security Amendment Act 1961 had not been passed.
+- **(5)** If a sickness benefit was in force on 13 September 1961 (the date of the passing of the Social Security Amendment Act 1961), and is in force at 1 April 1965 (the date of the commencement of this Act),—
+
+  - **(a)** nothing in section 55(1) or 66 or Schedule 9 or 10 applies with respect to it; and
+
+  - **(b)** it may be continued as if this Act, and section 6 of the Social Security Amendment Act 1961, had not been passed.
 
 ## History
 
 - Section 135(4): repealed, on 1 October 1987, by section 3(1)(b) of the Social Security (Reciprocity with Australia) Act 1987 (1987 No 71).
-- Section 135(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 135(5): replaced, on 12 December 2012, by section 6 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).

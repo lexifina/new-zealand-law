@@ -137,7 +137,7 @@ For the purposes of this schedule—
 
 - **(d)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subparts MA to MF and MZ of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
 
-- **(da)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner in not entitled to an accommodation supplement under section 80C, the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
+- **(da)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner is not entitled to an accommodation supplement under section 80C, the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
 
 - **(e)** in relation to a single non-beneficiary with 1 or more dependent children,—
 
@@ -188,6 +188,8 @@ For the purposes of this schedule—
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 1 October 1995, by section 40(1) of the Social Security Amendment Act 1996 (1996 No 20).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (da): inserted, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
+
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (da): amended, on 12 December 2012, by section 7 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (da): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 

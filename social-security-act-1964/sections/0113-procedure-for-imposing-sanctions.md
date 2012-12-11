@@ -10,9 +10,9 @@
 
   - **(c)** stating that, on the basis of that non-compliance, the chief executive is reducing, suspending, or cancelling the benefit payable to the beneficiary; and
 
-  - **(d)** specifying a date on which the reduction, suspension or cancellation is to take effect, and, in the case of a reduction, suspension, the nature and duration of the reduction, suspension; and
+  - **(d)** specifying a date on which the reduction, suspension, or cancellation is to take effect, and, in the case of a reduction or suspension, the nature and duration of the reduction or suspension; and
 
-  - **(e)** stating that the beneficiary has 5 working days from the giving of the notice to dispute the reduction, suspension or cancellation; and
+  - **(e)** stating that the beneficiary has 5 working days from the giving of the notice to dispute the reduction, suspension, or cancellation; and
 
   - **(f)** advising the beneficiary to contact the department if the beneficiary wants to dispute or discuss the decision to reduce or suspend or cancel the benefit; and
 
@@ -28,10 +28,8 @@
 - Section 113(2): amended, on 1 July 2001, by section 43(4)(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(2)(c): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 113(2)(c): amended, on 1 July 2001, by section 43(4)(b) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 113(2)(d): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 113(2)(d): amended, on 1 July 2001, by section 43(4)(b) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 113(2)(e): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 113(2)(e): amended, on 1 July 2001, by section 43(4)(b) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 113(2)(d): replaced, on 12 December 2012, by section 5 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
+- Section 113(2)(e): replaced, on 12 December 2012, by section 5 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 - Section 113(2)(f): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 113(2)(f): amended, on 1 July 2001, by section 43(4)(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 113(3): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

@@ -524,7 +524,7 @@
 
   **work-test married rate**—
 
-  - **(a)** means, in relation to an unemployment benefit or a sickness benefit, a rate in Schedule 9 that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
+  - **(a)** means, in relation to an unemployment benefit or a sickness benefit, a rate in Schedule 9 that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
 
   - **(b)** means, in relation to an invalid's benefit,—
 
@@ -876,10 +876,7 @@
 - Section 3(1) *work test*: replaced, on 1 October 1998, by section 2(3) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) *work test*: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-test married rate*: inserted, on 1 February 1999, by section 58(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *work-test married rate* paragraph (a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-test married rate* paragraph (a): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-test married rate* paragraph (a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-test married rate* paragraph (a): amended, on 1 July 2001, by section 13(4) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 3(1) *work-test married rate* paragraph (a): replaced, on 12 December 2012, by section 4 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 - Section 3(1) *work-test married rate* paragraph (b)(i): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-test married rate* paragraph (b)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-test married rate* paragraph (b)(ii): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
