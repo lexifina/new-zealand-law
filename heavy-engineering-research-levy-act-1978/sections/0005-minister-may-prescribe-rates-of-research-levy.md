@@ -4,9 +4,9 @@
 
 - **(2)** The prescribed rates shall not,—
 
-  - **(a)** in the case of levied items specified in Schedule 2, exceed $5 for each tonne of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 tonne; and
+  - **(a)** in the case of levied items specified in Schedule 2, exceed $20 for each tonne of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 tonne; and
 
-  - **(b)** in the case of levied items specified in Schedule 3, exceed 5 cents for each kilogram of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 kilogram.
+  - **(b)** in the case of levied items specified in Schedule 3, exceed 10 cents for each kilogram of goods upon which the levy is imposed apportioned rateably in respect of goods weighing less than 1 kilogram.
 
 - **(3)** The rates of research levy shall be published in the *Gazette* at least 28 days before they are to come into force.
 
@@ -15,3 +15,5 @@
 ## History
 
 - Section 5(2): substituted, on 6 November 1986, by section 4 of the Heavy Engineering Research Levy Amendment Act 1986 (1986 No 89).
+- Section 5(2)(a): amended, on 12 December 2012, by section 4(1) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
+- Section 5(2)(b): amended, on 12 December 2012, by section 4(2) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
