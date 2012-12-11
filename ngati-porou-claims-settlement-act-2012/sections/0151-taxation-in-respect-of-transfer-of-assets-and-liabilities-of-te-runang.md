@@ -24,7 +24,7 @@
 
 - **(6)** The trustee must identify the undistributed charitable amounts, using the following formula:
 
-> x – y
+> x − y
 
   where—
 

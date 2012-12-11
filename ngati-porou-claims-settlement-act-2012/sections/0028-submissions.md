@@ -12,6 +12,10 @@
 
 - **(4)** The parties and the Conservation Board may hear any other person or organisation whose views on the draft document were sought under section 27(4).
 
-- **(5)** The hearing of submissions must be concluded not later than 2 months after the date specified in the notice given under section 27(1)(b)(ii).
+- **(5)** The hearing of submissions must be concluded not later than 2 months after the date specified in the notice given under section 27(1)(b).
 
 - **(6)** The parties must jointly prepare a summary of the submissions on the draft document and any other views on it made known to the parties under section 27(4).
+
+## History
+
+- Section 28(5): amended, on 12 December 2012, by section 4 of the Ngati Porou Claims Settlement Amendment Act 2012 (2012 No 111).
