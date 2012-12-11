@@ -36,7 +36,7 @@
 
 - **(6)** To avoid doubt,—
 
-  - **(a)** sections 19F and 19H of the Local Electoral Act 2001 do not apply to a local board:
+  - **(a)** sections 19F and 19J of the Local Electoral Act 2001 do not apply to a local board:
 
   - **(b)** sections 117 and 117A of the Local Electoral Act 2001 apply to a local board.
 
@@ -49,3 +49,4 @@
 - Section 11(4): amended, on 1 November 2010, by section 12(4) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(5): added, on 1 November 2010, by section 12(5) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 11(6): added, on 1 November 2010, by section 12(5) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 11(6)(a): amended, on 12 December 2012, by section 4 of the Local Government (Auckland Council) Amendment Act 2012 (2012 No 108).
