@@ -30,6 +30,6 @@
 
 *Regulated scheme: rules of scheme and appointment of provider*
 
-- [Clause 18: Regulations setting out rules of related schemes](0018-regulations-setting-out-rules-of-related-schemes.md)
+- [Clause 18: Regulations setting out rules of regulated schemes](0018-regulations-setting-out-rules-of-regulated-schemes.md)
 - [Clause 19: Order in Council appointing provider of regulated scheme](0019-order-in-council-appointing-provider-of-regulated-scheme.md)
 - [Clause 20: Notice of intention to revoke appointment](0020-notice-of-intention-to-revoke-appointment.md)
