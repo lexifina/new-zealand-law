@@ -2,6 +2,8 @@
 
 In this Act, unless the context otherwise requires,—
 
+**alternative official geographic names**means any 2 or more alternative official geographic names for the same geographic feature or Crown protected area
+
 **Antarctica** has the same meaning as in section 2(1) of the Antarctica Act 1960
 
 **Board** means the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa continued by section 7
@@ -58,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** the name of a geographic feature assigned, approved, or altered by the Board and publicly notified in accordance with this Act; or
+  - **(i)** the name of a geographic feature assigned, approved, or altered under this Act and publicly notified in accordance with this Act; or
 
   - **(ii)** the names validated by section 35; and
 
@@ -68,7 +70,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** a name published in the *Gazette* under the New Zealand Geographic Board Act 1946; and
 
-  - **(iii)** the place names assigned, altered, or discontinued under a Treaty of Waitangi Settlement Act enacted before the commencement of this Act
+  - **(iii)** the place names assigned, altered, or discontinued under a Treaty of Waitangi Settlement Act enacted before the commencement of this Act; and
+
+  - **(iv)** alternative official geographic names
 
 **place**—
 
@@ -101,3 +105,10 @@ In this Act, unless the context otherwise requires,—
 **undersea feature** means a part of the ocean floor or seabed that has measurable relief or is delimited by relief, as, for example, set out in (but not limited to) the *Guidelines for the Standardization of Undersea Feature Names* (International Hydrographic Bureau, Monaco, April 2001)
 
 **ward** has the same meaning as in section 5 of the Local Electoral Act 2001.
+
+## History
+
+- Section 4 *alternative official geographic names*: inserted, on 12 December 2012, by section 4(1) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 *official geographic name* paragraph (a)(i): amended, on 12 December 2012, by section 4(2) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 *official geographic name* paragraph (b)(iii): amended, on 12 December 2012, by section 4(3) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 *official geographic name* paragraph (b)(iv): inserted, on 12 December 2012, by section 4(3) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).

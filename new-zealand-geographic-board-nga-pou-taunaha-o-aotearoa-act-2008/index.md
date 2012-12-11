@@ -81,6 +81,8 @@
 
 #### Subpart 3: Review of proposals for naming Crown protected areas
 
+> Heading: inserted, on 12 December 2012, by section 5 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+
 
 *Proposals notified and consulted on under another enactment*
 
@@ -95,6 +97,10 @@
 *Status of names of Crown protected areas*
 
 - [Section 31: Names of Crown protected areas](sections/0031-names-of-crown-protected-areas.md)
+
+*Requirement to notify Board if name discontinued*
+
+- [Section 31A: Requirement to notify Board if name of Crown protected area discontinued](sections/0031a-requirement-to-notify-board-if-name-of-crown-protected-area-discontinu.md)
 
 ### Part 3: Miscellaneous provisions
 
