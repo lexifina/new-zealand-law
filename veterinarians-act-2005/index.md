@@ -68,6 +68,7 @@
 - [Section 26: Council to issue certificate or decline application](sections/0026-council-to-issue-certificate-or-decline-application.md)
 - [Section 27: Content of certificate](sections/0027-content-of-certificate.md)
 - [Section 28: Expiry of certificate](sections/0028-expiry-of-certificate.md)
+- [Section 28A: Extension of expiry date of certificate on application for new certificate](sections/0028a-extension-of-expiry-date-of-certificate-on-application-for-new-certifi.md)
 - [Section 29: Surrender of certificate if certificate is cancelled or suspended](sections/0029-surrender-of-certificate-if-certificate-is-cancelled-or-suspended.md)
 - [Section 30: Effect of cancellation or suspension of practising certificate](sections/0030-effect-of-cancellation-or-suspension-of-practising-certificate.md)
 
@@ -198,6 +199,7 @@
 - [Section 87: Protection for members of Council and others](sections/0087-protection-for-members-of-council-and-others.md)
 - [Section 88: Approved and prescribed matters to be notified and available for inspection](sections/0088-approved-and-prescribed-matters-to-be-notified-and-available-for-inspe.md)
 - [Section 89: *Gazette* notices are regulations under Regulations (Disallowance) Act 1989](sections/0089-gazette-notices-are-regulations-under-regulations-disallowance-act-198.md)
+- [Section 89A: Notification of convictions](sections/0089a-notification-of-convictions.md)
 
 *Evidence*
 

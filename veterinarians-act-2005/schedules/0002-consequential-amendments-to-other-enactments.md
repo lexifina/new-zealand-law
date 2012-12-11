@@ -8,11 +8,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Animal Welfare Act 1999 (1999 No 142)
+### Animal Welfare Act 1999 (1999 No 142)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -20,11 +20,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Medicines Act 1981 (1981 No 118)
+### Medicines Act 1981 (1981 No 118)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Misuse of Drugs Act 1975 (1975 No 116)
+### Misuse of Drugs Act 1975 (1975 No 116)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -32,7 +32,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Securities Act 1978 (1978 No 103)
+### Securities Act 1978 (1978 No 103)
 
 *Amendment(s) incorporated in the Act(s).*
 

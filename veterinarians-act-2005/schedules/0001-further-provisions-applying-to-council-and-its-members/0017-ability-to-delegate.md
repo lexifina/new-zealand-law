@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1 clause 17(2): amended, on 27 March 2008, by section 13 of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Schedule 1 clause 17(2): amended, on 27 March 2008, by section 13 of the Veterinarians Amendment Act 2008 (2008 No 19).

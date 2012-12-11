@@ -39,5 +39,6 @@
 **Employees**
 
 - [Clause 20: Council to appoint Registrar](0020-council-to-appoint-registrar.md)
+- [Clause 20A: Registrar's ability to delegate](0020a-registrar-s-ability-to-delegate.md)
 - [Clause 21: Council may employ employees](0021-council-may-employ-employees.md)
 - [Clause 22: Superannuation or retiring allowance](0022-superannuation-or-retiring-allowance.md)

@@ -16,11 +16,15 @@
 
   - **(d)** inform the specified person that—
 
-    - **(i)** he or she may attend the examination with another person who may be a support person or an observer; and
+    - **(i)** he or she may attend the examination with another person, who may be a support person or an observer; and
 
-    - **(ii)** he or she may refuse to undertake the examination, but that the Council may, despite the refusal, act under section 57(1) in any event.
+    - **(ii)** the medical practitioner conducting the examination may consult with any other health practitioner regarding the examination; and
+
+    - **(iii)** the specified person may refuse to undertake the examination, but that the Council may, despite the refusal, act under section 57(1) in any event.
 
 - **(3)** Before giving a notice under this section, the Council must endeavour to consult with the specified person about the medical practitioner who is to conduct the examination.
+
+- **(3A)** The medical practitioner conducting the examination may consult with another health practitioner who the medical practitioner considers is able to assist in the completion of the examination or in the completion of the report under subsection (4).
 
 - **(4)** The medical practitioner must, as soon as practicable after conducting an examination, make a written report to the Council.
 
@@ -29,3 +33,8 @@
   - **(a)** send a copy to the specified person; and
 
   - **(b)** give the specified person a reasonable opportunity to make submissions and be heard on the matter (either personally or by counsel or agent).
+
+## History
+
+- Section 55(2)(d): replaced, on 12 December 2012, by section 7(1) of the Veterinarians Amendment Act 2012 (2012 No 116).
+- Section 55(3A): inserted, on 12 December 2012, by section 7(2) of the Veterinarians Amendment Act 2012 (2012 No 116).

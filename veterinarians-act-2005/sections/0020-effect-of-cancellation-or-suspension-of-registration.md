@@ -4,8 +4,8 @@
 
 - **(2)** At the end of a period of suspension, a person's registration is immediately reinstated and the Council must reissue to the person his or her certificate of registration.
 
-- **(3)** Subsection (1) applies in relation to the suspension of a person's registration unless the Council—
+- **(3)** Subsection (2) applies unless the Council cancels the person's registration before the end of the period of suspension.
 
-  - **(a)** cancels the person's registration before the end of the period of suspension; or
+## History
 
-  - **(b)** reinstates the person's registration before the end of the period of suspension.
+- Section 20(3): replaced, on 12 December 2012, by section 5 of the Veterinarians Amendment Act 2012 (2012 No 116).

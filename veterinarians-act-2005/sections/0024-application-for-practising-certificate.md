@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 24(2): substituted, on 27 March 2008, by section 9 of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 24(2): substituted, on 27 March 2008, by section 9 of the Veterinarians Amendment Act 2008 (2008 No 19).

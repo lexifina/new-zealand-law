@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 43(2A): inserted, on 27 March 2008, by section 10 of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 43(2A): inserted, on 27 March 2008, by section 10 of the Veterinarians Amendment Act 2008 (2008 No 19).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 6(1): amended, on 27 March 2008, by section 4 of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 6(1): amended, on 27 March 2008, by section 4 of the Veterinarians Amendment Act 2008 (2008 No 19).

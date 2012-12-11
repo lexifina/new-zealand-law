@@ -10,4 +10,4 @@ An application for registration must be made to the Council and must—
 
 ## History
 
-- Section 10: substituted, on 27 March 2008, by section 7 of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 10: substituted, on 27 March 2008, by section 7 of the Veterinarians Amendment Act 2008 (2008 No 19).

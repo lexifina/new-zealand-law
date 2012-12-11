@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 58(1): amended, on 27 March 2008, by section 11 of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 58(1): amended, on 27 March 2008, by section 11 of the Veterinarians Amendment Act 2008 (2008 No 19).

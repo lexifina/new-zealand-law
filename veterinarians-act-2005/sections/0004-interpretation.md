@@ -24,6 +24,8 @@ In this Act, unless the context otherwise requires,—
 
 **disciplinary hearing** means a hearing by the Council conducted under sections 47 to 49
 
+**health practitioner** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003
+
 **institution** means a university, veterinary college, or other institution providing tertiary education in veterinary science
 
 **judicial committee** means a judicial committee appointed under section 83
@@ -83,3 +85,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** who is a registered person; and
 
 - **(b)** who holds a current practising certificate.
+
+## History
+
+- Section 4 *health practitioner*: inserted, on 12 December 2012, by section 4 of the Veterinarians Amendment Act 2012 (2012 No 116).
