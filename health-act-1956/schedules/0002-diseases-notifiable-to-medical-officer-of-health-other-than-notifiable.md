@@ -4,21 +4,7 @@
 
 ### Section A: Conditions arising from occupation
 
-Cysticercosis
-
-Decompression sickness
-
-Lead absorption equal to or in excess of 15μg/dl
-
-Poisoning arising from chemical contamination of environment
-
-Taeniasis
-
-Trichinosis
-
-> Schedule 2 Section A: amended, on 6 June 1996, by clause 5(1) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
-
-> Schedule 2 Section A: amended, on 6 June 1996, by clause 5(2) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 2 Section A: amended, on 13 December 2012, by clause 4 of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
 
 ### Section B: Other conditions
 
@@ -26,7 +12,7 @@ Cysticercosis
 
 Decompression sickness
 
-Lead absorption equal to or in excess of 0.48 µmol/ℓ
+Lead absorption equal to or in excess of 0.48 µmol/ℓ
 
 Poisoning arising from chemical contamination of environment
 

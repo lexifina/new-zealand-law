@@ -19,9 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infectious and Notifiable Diseases Order 2012
+
 Search and Surveillance Act 2012 (2012 No 24): section 330
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
@@ -44,8 +46,6 @@ Infectious and Notifiable Diseases Order 2007
 Health Amendment Act 2006
 
 Coroners Act 2006 (2006 No 38): section 146
-
-Infectious and Notifiable Disease (*Enterobacter sakazakii* Invasive Disease) Order 2005 (SR 2005/168)
 
 Health Amendment Act 2005
 

@@ -84,9 +84,9 @@ Brucellosis
 
 Creutzfeldt Jakob Disease and other spongiform encephalopathies
 
-Diphtheria
+*Cronobacter* species
 
-*Enterobacter sakazakii* invasive disease
+Diphtheria
 
 Haemophilus influenzae b
 
@@ -122,7 +122,9 @@ Plague
 
 Poliomyelitis
 
-Rabies
+Q fever
+
+Rabies and other lyssaviruses
 
 Rheumatic fever
 
@@ -134,15 +136,21 @@ Severe Acute Respiratory Syndrome
 
 Tetanus
 
+Verotoxin-producing or shiga toxin-producing *Escherichia coli*
+
 Viral heamorrhagic fevers
 
 Yellow fever
 
+> Schedule 1 Part 1 Section B: amended, on 13 December 2012, by clause 3(a) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
+
+> Schedule 1 Part 1 Section B: amended, on 13 December 2012, by clause 3(b) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
+
+> Schedule 1 Part 1 Section B: amended, on 13 December 2012, by clause 3(c) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
+
 > Schedule 1 Part 1 Section B: amended, at 4 pm on 29 April 2009, by clause 3(a) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
 
 > Schedule 1 Part 1 Section B: amended, on 16 October 2008, by clause 3 of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
-
-> Schedule 1 Part 1 Section B: amended, on 21 July 2005, by clause 3 of the Infectious and Notifiable Disease (*Enterobacter sakazakii* Invasive Disease) Order 2005 (SR 2005/168).
 
 > Schedule 1 Part 1 Section B: amended, on 12 February 2004, by clause 3 of the Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8).
 
