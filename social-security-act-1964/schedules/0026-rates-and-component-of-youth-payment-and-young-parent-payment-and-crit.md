@@ -7,10 +7,12 @@
 |  |  | *$* |
 | --- | --- | --- |
 | 1For a single young person without dependent children. |  | 170.80 a week subject to clause 10 |
-| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children. |  | 134.64 a week subject to clause 10 |
+| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children. |  | 136.64 a week subject to clause 10 |
 | 3For any other single young person with a dependent child or children. |  | 293.58 a week subject to clause 10 |
 | 4For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. |  | 170.80 a week subject to clause 11 |
 | 5For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or children. |  | 170.80 a week subject to clause 11 |
+
+> Schedule 26 clause 2: amended, on 14 December 2012, by clause 4 of the Social Security (Rate of Young Parent Payment) Order 2012 (SR 2012/418).
 
 ### Component
 
