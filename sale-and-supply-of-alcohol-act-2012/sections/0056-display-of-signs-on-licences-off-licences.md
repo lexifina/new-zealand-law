@@ -1,0 +1,3 @@
+# Section 56: Display of signs: on-licences, off-licences
+
+The holder of an on-licence issued for premises or an off-licence (other than an off-licence issued for premises for which a club licence is held) must ensure that for each principal entrance to the premises there is displayed at all times a sign attached to the inside or outside of the premises, so as to be easily read by people immediately outside the entrance, stating the ordinary hours of business during which the premises are open for the sale of alcohol (or, in the case of an on-licence endorsed under section 37, open for the consumption of alcohol).

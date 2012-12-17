@@ -1,0 +1,5 @@
+# Section 272: Matters of proof relating to status of premises
+
+- **(1)** In any proceedings for an offence against any of the provisions of this Act in relation to anything done or omitted to be done on any licensed premises, it is not necessary for the prosecution to prove that the premises to which the charge relates are, or were at any material time, licensed premises, unless at least 3 working days before the hearing the defendant puts the question in issue by written notice to that effect served on the prosecution.
+
+- **(2)** In any proceedings for an offence against any of the provisions of this Act in relation to the sale of any alcohol, or the keeping or displaying of any alcohol for sale, on any unlicensed premises, it is not necessary for the prosecution to prove that the premises are, or were at any material time, unlicensed, unless at least 3 working days before the hearing the defendant puts the question in issue by written notice to that effect served on the prosecution.
