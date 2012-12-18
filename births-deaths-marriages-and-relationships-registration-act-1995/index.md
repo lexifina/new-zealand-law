@@ -149,6 +149,7 @@
 - [Section 78H: Registrar-General may make certain historical information available](sections/0078h-registrar-general-may-make-certain-historical-information-available.md)
 - [Section 78I: Index information must not be made available on Internet](sections/0078i-index-information-must-not-be-made-available-on-internet.md)
 - [Section 78J: Review of operation of sections 74 to 75G, 78F, and 78H](sections/0078j-review-of-operation-of-sections-74-to-75g-78f-and-78h.md)
+- [Section 78K: Disclosure of certain information for purposes of Identity Information Confirmation Act 2012](sections/0078k-disclosure-of-certain-information-for-purposes-of-identity-information.md)
 
 ### Part 10: Registrar-General and Registrars
 
@@ -175,6 +176,7 @@
 - [Section 86: Entries relating to illegitimate children](sections/0086-entries-relating-to-illegitimate-children.md)
 - [Section 87: Statutory declarations](sections/0087-statutory-declarations.md)
 - [Section 87A: Provision of information to Statistics New Zealand](sections/0087a-provision-of-information-to-statistics-new-zealand.md)
+- [Section 87AB: Access to information for purposes of Identity Information Confirmation Act 2012](sections/0087ab-access-to-information-for-purposes-of-identity-information-confirmatio.md)
 - [Section 87B: Registrar-General may issue standard forms](sections/0087b-registrar-general-may-issue-standard-forms.md)
 - [Section 88: Regulations](sections/0088-regulations.md)
 - [Section 89: Offences and penalties](sections/0089-offences-and-penalties.md)
