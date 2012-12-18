@@ -105,6 +105,7 @@
 - [Section 35: Disclosure of information to chief executive of New Zealand Customs Service](sections/0035-disclosure-of-information-to-chief-executive-of-new-zealand-customs-se.md) *(repealed)*
 - [Section 36: Disclosure of travel document and related information](sections/0036-disclosure-of-travel-document-and-related-information.md)
 - [Section 37: Information that may be disclosed](sections/0037-information-that-may-be-disclosed.md)
+- [Section 37A: Access to information for purposes of Identity Information Confirmation Act 2012](sections/0037a-access-to-information-for-purposes-of-identity-information-confirmatio.md)
 - [Section 38: Penalties](sections/0038-penalties.md)
 - [Section 39: Offences triable summarily](sections/0039-offences-triable-summarily.md) *(repealed)*
 
