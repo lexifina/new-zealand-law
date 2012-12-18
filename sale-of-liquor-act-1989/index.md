@@ -105,23 +105,25 @@
 
 ### Part 5: Licensing Authority and District Licensing Agencies
 
+> Heading: repealed, on 19 December 2012, pursuant to section 418(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
 
 *Licensing Authority*
 
-- [Section 85: Licensing Authority established](sections/0085-licensing-authority-established.md)
-- [Section 86: Term of office of members of Authority](sections/0086-term-of-office-of-members-of-authority.md)
-- [Section 87: Resignation or removal from office](sections/0087-resignation-or-removal-from-office.md)
-- [Section 88: Deputies of members](sections/0088-deputies-of-members.md)
-- [Section 89: Remuneration and travelling expenses](sections/0089-remuneration-and-travelling-expenses.md)
-- [Section 90: Officers of Authority and professional assistance](sections/0090-officers-of-authority-and-professional-assistance.md)
-- [Section 91: Functions of Authority](sections/0091-functions-of-authority.md)
-- [Section 92: Powers of Authority](sections/0092-powers-of-authority.md)
-- [Section 93: Authority may give directions where appropriate Agency in doubt](sections/0093-authority-may-give-directions-where-appropriate-agency-in-doubt.md)
-- [Section 94: Authority may refer matters for investigation](sections/0094-authority-may-refer-matters-for-investigation.md)
-- [Section 95: Authority may refer matters to District Licensing Agency](sections/0095-authority-may-refer-matters-to-district-licensing-agency.md)
-- [Section 96: Authority may send statements to Agencies](sections/0096-authority-may-send-statements-to-agencies.md)
-- [Section 97: Meetings of Authority](sections/0097-meetings-of-authority.md)
-- [Section 98: Annual report](sections/0098-annual-report.md)
+- [Section 85: Licensing Authority established](sections/0085-licensing-authority-established.md) *(repealed)*
+- [Section 86: Term of office of members of Authority](sections/0086-term-of-office-of-members-of-authority.md) *(repealed)*
+- [Section 87: Resignation or removal from office](sections/0087-resignation-or-removal-from-office.md) *(repealed)*
+- [Section 88: Deputies of members](sections/0088-deputies-of-members.md) *(repealed)*
+- [Section 89: Remuneration and travelling expenses](sections/0089-remuneration-and-travelling-expenses.md) *(repealed)*
+- [Section 90: Officers of Authority and professional assistance](sections/0090-officers-of-authority-and-professional-assistance.md) *(repealed)*
+- [Section 91: Functions of Authority](sections/0091-functions-of-authority.md) *(repealed)*
+- [Section 92: Powers of Authority](sections/0092-powers-of-authority.md) *(repealed)*
+- [Section 93: Authority may give directions where appropriate Agency in doubt](sections/0093-authority-may-give-directions-where-appropriate-agency-in-doubt.md) *(repealed)*
+- [Section 94: Authority may refer matters for investigation](sections/0094-authority-may-refer-matters-for-investigation.md) *(repealed)*
+- [Section 95: Authority may refer matters to District Licensing Agency](sections/0095-authority-may-refer-matters-to-district-licensing-agency.md) *(repealed)*
+- [Section 96: Authority may send statements to Agencies](sections/0096-authority-may-send-statements-to-agencies.md) *(repealed)*
+- [Section 97: Meetings of Authority](sections/0097-meetings-of-authority.md) *(repealed)*
+- [Section 98: Annual report](sections/0098-annual-report.md) *(repealed)*
 
 *District Licensing Agencies*
 
