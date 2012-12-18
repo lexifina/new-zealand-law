@@ -54,6 +54,7 @@
 - [Section 26: Discovery of documents held under this Act](sections/0026-discovery-of-documents-held-under-this-act.md)
 - [Section 26A: Disclosure of citizenship information to certain specified agencies for certain purposes](sections/0026a-disclosure-of-citizenship-information-to-certain-specified-agencies-fo.md)
 - [Section 26B: Access to information for citizenship purposes](sections/0026b-access-to-information-for-citizenship-purposes.md)
+- [Section 26C: Access to information for purposes of Identity Information Confirmation Act 2012](sections/0026c-access-to-information-for-purposes-of-identity-information-confirmatio.md)
 - [Section 27: Offences and penalties](sections/0027-offences-and-penalties.md)
 - [Section 28: Regulations](sections/0028-regulations.md)
 - [Section 29: Application of Act to Cook Islands, Niue, and Tokelau](sections/0029-application-of-act-to-cook-islands-niue-and-tokelau.md)
