@@ -362,6 +362,8 @@ Human Rights Commission
 
 Institutions established under Part 14 of the Education Act 1989
 
+KiwiRail Holdings Limited
+
 Kordia Group Limited
 
 Landcorp Farming Limited
@@ -759,6 +761,8 @@ Te Waka Toi
 > Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 
 > Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: inserted, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+
+> Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by clause 4 of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 
 > Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 
