@@ -32,7 +32,7 @@
 
 - **(6)** If an investor does not advise a multi-rate PIE of their notified investor rate, the rate applying for a period is 28%.
 
-*Defined in this Act: Commissioner, excluded income, income, investor, multi-rate PIE, notified foreign investor, notify, notified investor rate, pay, PIE, prescribed investor rate, tax file number*
+*Defined in this Act: Commissioner, excluded income, income, investor, multi-rate PIE, notified foreign investor, notified investor rate, notify, pay, PIE, prescribed investor rate, tax file number*
 
 ## History
 

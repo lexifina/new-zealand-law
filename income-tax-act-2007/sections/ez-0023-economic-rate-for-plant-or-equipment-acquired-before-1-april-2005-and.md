@@ -40,9 +40,10 @@
 
 - **(4)** The formula is—
 
-| 1 |  | − |  | (( |  | residual value |  | ) |  | 1 |  | ) | . |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cost | estimated useful life |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | ( | ( |  |  |  | ) |  | 1 |  | ) | . |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 |  | − |  |  | residual value |  |  | estimated useful life |  |  |  |  |  |  |
+|  |  |  | cost |  |  |  |  |  |  |  |  |  |  |  |
 
 ### Definition of items in formula
 

@@ -24,6 +24,8 @@ Housing New Zealand Corporation
 
 Housing New Zealand Limited
 
+KiwiRail Holdings Limited
+
 Landcorp Farming Limited
 
 Learning Media Limited
@@ -51,6 +53,8 @@ Timberlands West Coast Limited
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
+
+> Schedule 36 Part A: amended, on 31 December 2012, by clause 5 of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 
 ### Part B: Mixed-ownership enterprises
 

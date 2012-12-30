@@ -28,5 +28,4 @@
 
 - Section FC 4(1): substituted, on 6 October 2009, by section 205(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FC 4(2): amended, on 6 October 2009, by section 205(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FC 4 list of defined terms *tax base property*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FC 4 list of defined terms *tax-base property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 4 list of defined terms *tax-base property*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

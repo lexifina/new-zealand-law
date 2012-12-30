@@ -226,7 +226,6 @@
 - Section EY 30(14): amended, on 1 July 2010, by section 38(10) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15) heading: added, on 1 July 2010, by section 38(11) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(15) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(15): added, on 1 July 2010, by section 38(11) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms *employer sponsored group policy*: repealed, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(16) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms *workplace group policy*: added, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

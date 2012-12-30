@@ -36,3 +36,4 @@
 - Section HM 72(1): amended, on 29 August 2011, by section 87(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 72(2)(b): substituted, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by section 52(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 72 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 87(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 72 list of defined terms *quarter*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
