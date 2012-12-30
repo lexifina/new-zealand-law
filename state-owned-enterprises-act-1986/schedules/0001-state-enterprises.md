@@ -12,6 +12,8 @@ Electricity Corporation of New Zealand Limited
 
 Genesis Power Limited
 
+KiwiRail Holdings Limited
+
 Kordia Group Limited
 
 Landcorp Farming Limited
@@ -69,6 +71,8 @@ Transpower New Zealand Limited
 > Schedule 1 Government Supply Brokerage Corporation (N.Z.) Limited: repealed, on 17 March 1992, by section 10(1) of the Finance Act 1991 (1991 No 93).
 
 > Schedule 1 Hydro Energy Limited: repealed, on 16 April 1999, by clause 2 of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+
+> Schedule 1 KiwiRail Holdings Limited: inserted, on 31 December 2012, by clause 3 of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 
 > Schedule 1 Kordia Group Limited: inserted, on 22 March 2007, by clause 5(2)(b) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 
