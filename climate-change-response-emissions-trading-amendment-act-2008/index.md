@@ -56,7 +56,7 @@
 - [Section 50: New Parts 4 and 5 inserted](sections/0050-new-parts-4-and-5-inserted.md)
 - [Section 51: Regulations upon which consultation has been undertaken before commencement of this section](sections/0051-regulations-upon-which-consultation-has-been-undertaken-before-commenc.md)
 - [Section 52: New Schedules 3 and 4 added](sections/0052-new-schedules-3-and-4-added.md)
-- [Section 53: Process to apply before offsetting provisions may be commenced](sections/0053-process-to-apply-before-offsetting-provisions-may-be-commenced.md)
+- [Section 53: Process to apply before offsetting provisions may be commenced](sections/0053-process-to-apply-before-offsetting-provisions-may-be-commenced.md) *(repealed)*
 
 *Consequential amendments*
 
