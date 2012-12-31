@@ -68,4 +68,4 @@
 
 ### Part 2: Transitional provision
 
-- [Section 59: Transitional provision](sections/0059-transitional-provision.md)
+- [Section 59: Transitional provision](sections/0059-transitional-provision.md) *(repealed)*
