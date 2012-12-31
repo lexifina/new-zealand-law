@@ -1,6 +1,6 @@
 # Section 161: Appointment and conduct of review panel
 
-- **(1)** When appointing members to a review panel under section 160, the Minister must—
+- **(1)** If the Minister appoints a review panel under section 160, the Minister must—
 
   - **(a)** ensure that there are a minimum of 3 and a maximum of 7 members; and
 
@@ -18,13 +18,13 @@
 
 - **(2)** The Minister must, by written notice to the panel, specify the terms of reference for the review to be conducted by the panel.
 
-- **(3)** A review panel must complete a draft report on the review and provide the report to the Minister at least 1 month before the date on which the review is required to be completed under section 160.
+- **(3)** A review panel must complete a draft report on the review and provide the report to the Minister by the date set out in the terms of reference.
 
 - **(4)** The review panel must—
 
   - **(a)** allow the Minister at least 10 working days within which to respond to and comment on the contents of the draft report; and
 
-  - **(b)** after considering the Minister's response and comments (if any), prepare a final report and provide it to the Minister by the date on which the review is required to be completed under section 160.
+  - **(b)** after considering the Minister's response and comments (if any), prepare a final report and provide it to the Minister by the date set out in the terms of reference.
 
 - **(5)** In conducting a review, the review panel—
 
@@ -37,5 +37,7 @@
 ## History
 
 - Section 161: substituted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161(1): amended, on 1 January 2013, by section 62(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 161(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 161(3): replaced, on 1 January 2013, by section 62(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161(4)(b): amended, on 1 January 2013, by section 62(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

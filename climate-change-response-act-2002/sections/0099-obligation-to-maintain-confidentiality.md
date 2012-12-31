@@ -24,7 +24,7 @@
 
     - **(v)** in connection with any investigation or inquiry (whether or not preliminary to any proceedings) in respect of, or any proceedings for, an offence against this Act or any other Act; or
 
-    - **(vi)** for the purpose of complying with any obligation under the Protocol.
+    - **(vi)** for the purpose of complying with any obligation under the Convention or the Protocol.
 
 - **(3)** A person to whom this section applies commits an offence under section 130 if the person knowingly contravenes this section.
 
@@ -34,7 +34,7 @@
 
   - **(b)** with the prior approval of the Minister, preparing and supplying statistical information to any person in a form that does not identify any individual; or
 
-  - **(c)** providing information to any person about whether any forest land is considered by the chief executive or the EPA to be pre-1990 forest land or post-1989 forest land, or has been declared to be exempt land by the chief executive or the EPA.
+  - **(c)** providing information to any person about whether any forest land is considered by the chief executive or the EPA to be pre-1990 forest land, pre-1990 offsetting forest land, or post-1989 forest land, or has been declared to be exempt land by the chief executive or the EPA.
 
 ## History
 
@@ -42,5 +42,7 @@
 - Section 99(1)(a): substituted, on 5 December 2011, by section 16(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 99(2)(b)(iii): amended, on 5 December 2011, by section 16(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 99(2)(b)(iiia): inserted, on 5 December 2011, by section 16(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 99(2)(b)(vi): amended, on 1 January 2013, by section 42(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 99(4): amended, on 5 December 2011, by section 16(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 99(4)(c): amended, on 1 January 2013, by section 42(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 99(4)(c): amended, on 5 December 2011, by section 16(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).

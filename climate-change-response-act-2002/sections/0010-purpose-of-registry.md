@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of the Registry in relation to Kyoto units is to—
 
-  - **(a)** ensure, for the first commitment period or a subsequent commitment period, the accurate, transparent, and efficient accounting of—
+  - **(a)** ensure the accurate, transparent, and efficient accounting of—
 
     - **(i)** the issue, holding, transfer, retirement, surrender, and cancellation of Kyoto units; and
 
@@ -35,8 +35,8 @@
 ## History
 
 - Section 10(1): amended, on 26 September 2008, by section 10(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 10(1)(a): amended, on 1 January 2013, by section 11 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 10(1)(a): amended, on 26 September 2008, by section 10(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 10(1)(a): amended, on 19 November 2007, by section 9(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 10(1)(a)(i): amended, on 26 September 2008, by section 10(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 10(1)(a)(i): amended, on 26 September 2008, by section 10(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 10(1)(a)(i): amended, on 19 November 2007, by section 9(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).

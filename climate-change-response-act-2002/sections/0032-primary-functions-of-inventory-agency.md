@@ -6,7 +6,7 @@
 
   - **(b)** prepare the following reports for the purpose of discharging New Zealand's obligations:
 
-    - **(i)** New Zealand's annual inventory report under Article 7.1 of the Protocol, including (but not limited to) the quantities of long-term certified emission reduction units and temporary certified emission reduction units that have expired or have been replaced, retired, or cancelled; and
+    - **(i)** New Zealand's annual inventory report under Articles 4 and 12 of the Convention and Article 7.1 of the Protocol, including (but not limited to) the quantities of long-term certified emission reduction units and temporary certified emission reduction units that have expired or have been replaced, retired, or cancelled; and
 
     - **(ii)** New Zealand's national communication (or periodic report) under Article 7.2 of the Protocol and Article 12 of the Convention; and
 
@@ -34,5 +34,6 @@
 
 ## History
 
+- Section 32(1)(b)(i): amended, on 1 January 2013, by section 20 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 32(1)(b)(i): amended, on 14 November 2006, by section 25 of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 32(2)(b)(iii): amended, on 26 September 2008, by section 36 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -30,13 +30,19 @@
 
   - **(h)** the total number of New Zealand units transferred for removal activities; and
 
-  - **(i)** the total number of New Zealand units allocated under subpart 2 less any units repaid.
+  - **(i)** the total number of New Zealand units allocated under subpart 2 less any units repaid; and
+
+  - **(j)** the total sum of money paid to a Crown Bank Account in accordance with section 178A(2)(a)(ii) or (iii); and
+
+  - **(k)** the total sum of money paid by the EPA in accordance with section 178A(2)(b)(ii) or (iii).
 
 - **(2)** The EPA—
 
-  - **(a)** must publish the information specified in subsection (1) by 30 June in each year; and
+  - **(a)** must publish the information specified in subsection (1) as soon as practicable after the end of the reporting year; and
 
   - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the EPA considers appropriate.
+
+- **(2A)** In this section, **reporting year** means a 12-month period starting on 1 July of one year and ending with the close of 30 June of the following year.
 
 - **(3)** The EPA is not required to publish the information required under subsection (1)(e) in respect of an activity or the information required under subsection (1)(i) if the EPA is satisfied that publishing the information would result in the disclosure of a participant’s individual emissions or an eligible person's own allocation, unless—
 
@@ -53,8 +59,11 @@
 - Section 89(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 89(1)(e): amended, on 8 December 2009, by section 34(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 89(1)(i): substituted, on 8 December 2009, by section 34(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 89(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 89(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 89(1)(i): amended, on 1 January 2013, by section 41(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 89(1)(j): inserted, on 1 January 2013, by section 41(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 89(1)(k): inserted, on 1 January 2013, by section 41(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 89(2): replaced, on 1 January 2013, by section 41(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 89(2A): inserted, on 1 January 2013, by section 41(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 89(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 89(3): amended, on 8 December 2009, by section 34(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 89(3): amended, on 8 December 2009, by section 34(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -48,7 +48,7 @@
 
   - **(b)** 1 January or 1 July in a year before the year in which the regulation is made provided the regulation comes into force on or before 31 December 2012.
 
-- **(3)** Before recommending that a regulation be made under subsection (1)(a), the Minister must be satisfied either that the activity to be prescribed as an eligible industrial activity—
+- **(3)** The Minister may recommend that regulations be made under subsection (1)(a) that prescribe an activity as an eligible industrial activity if the Minister is satisfied that the activity—
 
   - **(a)** is—
 
@@ -56,7 +56,7 @@
 
     - **(ii)** trade-exposed; or
 
-  - **(b)** may be treated as meeting the criteria in paragraph (a) under section 161B(1).
+  - **(b)** is an Australian eligible industrial activity.
 
 - **(4)** Despite anything in this section or section 161B or 161C, a regulation may not be made under subsection (1) that prescribes electricity generation as an eligible industrial activity.
 
@@ -69,3 +69,4 @@
 ## History
 
 - Section 161A: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161A(3): replaced, on 1 January 2013, by section 63 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

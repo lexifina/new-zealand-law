@@ -16,7 +16,10 @@
 
 - **(4)** This section applies only if section 4(5) does not apply.
 
+- **(5)** This section does not apply to pre-1990 forest land that is the subject of an offsetting forest land application that the EPA has approved under section 186B.
+
 ## History
 
 - Section 181: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 181(4): added, on 8 December 2009, by section 60 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 181(5): inserted, on 1 January 2013, by section 75 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

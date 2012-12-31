@@ -1,12 +1,10 @@
 # Section 86: Applications for allocation of New Zealand units for industry and agriculture
 
-- **(1)** An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity or eligible agricultural activity under this subpart must, unless this subpart otherwise provides, apply to the EPA for an allocation—
+- **(1)** An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity or eligible agricultural activity under this subpart must, unless this subpart otherwise provides, apply to the EPA, in the period beginning on 1 January and ending with the close of 30 April in a year, for—
 
-  - **(a)** no later than 30 April in the year to which it relates, if the application is for a provisional allocation for an eligible industrial activity in respect of a year; and
+  - **(a)** a provisional allocation for an eligible industrial activity in respect of that year:
 
-  - **(b)** no later than 30 April in the year following the year to which it relates, if the application is for an allocation (other than a provisional allocation for an industrial activity) in respect of a year (including for an allocation of an annual allocation adjustment); and
-
-  - **(c)** on or after 1 January and before 31 December in the year following the year to which it relates, if the application is for an allocation for an eligible agricultural activity in respect of a year.
+  - **(b)** an allocation (other than a provisional allocation for an eligible industrial activity) in respect of the preceding year.
 
 - **(2)** An application under subsection (1) must—
 
@@ -41,5 +39,5 @@
 ## History
 
 - Section 86: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 86(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86(1): replaced, on 1 January 2013, by section 37 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 86(2)(c)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

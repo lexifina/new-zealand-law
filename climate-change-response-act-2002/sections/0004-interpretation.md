@@ -4,6 +4,12 @@
 
   **account number** means a unique account number assigned to a holding account by the Registrar under section 15(1)(a)
 
+  **agency** means,—
+
+  - **(a)** in relation to the motor vehicle levy, the Registrar of Motor Vehicles; and
+
+  - **(b)** in relation to the goods levy, the chief executive of the New Zealand Customs Service
+
   **allocate**, in relation to New Zealand units,—
 
   - **(a)** means the allocation or provisional allocation of New Zealand units; but
@@ -17,6 +23,8 @@
   **animal product** has the same meaning as in section 4(1) of the Animal Products Act 1999
 
   **animal welfare export certificate** means an animal welfare export certificate issued under section 46 of the Animal Welfare Act 1999
+
+  **annual financial statements of the Government** has the meaning given in section 2(1) of the Public Finance Act 1989
 
   **approved overseas unit** means a unit, other than a Kyoto unit,—
 
@@ -44,7 +52,9 @@
 
   - **(c)** is constituted as a carbon accounting area by operation of section 188(7)(b) or 192(3)(b)
 
-  **carbon dioxide equivalent**, in relation to a gas in Annex A of the Protocol, means the amount, in tonnes, of carbon dioxide that would produce the same global warming as the amount of that gas, calculated by multiplying the tonnes of that gas by its global warming potential (as determined under Article 5.3 of the Protocol)
+  **carbon dioxide equivalent**, in relation to a gas in Annex A of the Protocol, means the amount, in tonnes, of carbon dioxide that would produce the same global warming as the amount of that gas, calculated by multiplying the tonnes of that gas by its global warming potential (as determined under Article 5.3 of the Protocol, as if the commitment period were binding on New Zealand)
+
+  **carbon equivalence**, in relation to land that is the subject of an offsetting forest land application under section 186A, means that the offsetting forest land achieves, within the usual rotation period for forest species on the pre-1990 forest land, the same carbon stock as was contained in the pre-1990 forest land at the time of the clearing as determined in accordance with regulations made under section 186F
 
   **carry-over** means the transfer of an assigned amount unit, certified emission reduction unit, or emission reduction unit from the relevant commitment period to a subsequent commitment period so that the unit remains capable of being transferred, retired, cancelled, or carried-over in that subsequent commitment period
 
@@ -142,6 +152,14 @@
 
   **elect**, in relation to a sink activity under Article 3.4 of the Protocol, means that a Party has advised the Secretariat of its intention to report to the Secretariat on that activity for the purpose of compliance with that Party's obligations under Article 3.1 of the Protocol
 
+  **electrical switchgear** means fittings for—
+
+  - **(a)** controlling the distribution of electricity; or
+
+  - **(b)** controlling or protecting electrical circuits and electrical equipment; or
+
+  - **(c)** the transmission of electricity
+
   **eligible activity** means—
 
   - **(a)** an eligible agricultural activity; or
@@ -172,15 +190,19 @@
 
   **emissions**, in relation to an activity listed in Schedule 3 or 4, means carbon dioxide equivalent emissions of greenhouse gases from the activity
 
-  **emissions return** means—
+  **emissions return**—
 
-  - **(a)** an annual emissions return submitted under section 65; or
+  - **(a)** means—
 
-  - **(b)** an emissions return submitted under section 66; or
+    - **(i)** an annual emissions return submitted under section 65; or
 
-  - **(c)** a final emissions return submitted under section 118; or
+    - **(ii)** a quarterly emissions return submitted under section 66; or
 
-  - **(d)** an emissions return submitted under section 187, 189, 191, or 193
+    - **(iii)** a final emissions return submitted under section 118; or
+
+    - **(iv)** an emissions return submitted under section 186, 187, 189, 191, 192, or 193; and
+
+  - **(b)** includes any emissions return submitted under section 65, 66, 118, 186, 187, 189, 191, 192, or 193 that shows nil liability
 
   **entity**, in relation to a group, means a reporting entity or reporting entity’s subsidiary, within the meaning of section 2(1) of the Financial Reporting Act 1993
 
@@ -232,7 +254,13 @@
 
   **forest species** means a tree species capable of reaching at least 5 metres in height at maturity in the place where it is located, but does not include tree species grown or managed primarily for the production of fruit or nut crops
 
+  **fugitive coal seam gas** means gas released by the activity of mining coal as calculated in accordance with any regulations made under this Act
+
   **general cancellation account** means an account in the Registry for the purpose of holding units on behalf of the Crown that are cancelled for any reason other than sink activities being a source of emissions or a determination that New Zealand is not in compliance with Article 3.1 of the Protocol
+
+  **goods** means all kinds of movable property, including motor vehicles
+
+  **goods levy** means the synthetic greenhouse gas levy imposed by section 227(1)(b)
 
   **greenhouse gas** means a gas listed in Annex A of the Protocol
 
@@ -241,6 +269,8 @@
   **holding account** means an account in the Registry for the purpose of holding units that have not been retired, surrendered, converted, or cancelled
 
   **import** has a corresponding meaning to importation in section 2(1) of the Customs and Excise Act 1996
+
+  **importer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
 
   **indigenous forest species** means a forest species that occurs naturally in New Zealand or has arrived in New Zealand without human assistance
 
@@ -278,6 +308,12 @@
 
     - **(iii)** if the land is Maori freehold land (as defined in section 4 of Te Ture Whenua Maori Act 1993), the legal owner of the land
 
+  **leviable goods** means goods that contain a specified synthetic greenhouse gas, but does not include an air-conditioning system that is part of a motor vehicle
+
+  **leviable motor vehicle** means a motor vehicle that includes, as part of the motor vehicle, an air-conditioning system containing a specified synthetic greenhouse gas
+
+  **levy year** means the period of 12 months starting on 1 January and ending with the close of 31 December
+
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
   **long-term certified emission reduction replacement account** means an account in the Registry—
@@ -312,6 +348,10 @@
 
   **Minister** means the Minister who is, under the authority of any warrant or under the authority of the Prime Minister, responsible for the administration of this Act
 
+  **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
+
+  **motor vehicle levy** means the synthetic greenhouse gas levy imposed by section 227(1)(a)
+
   **natural gas** means—
 
   - **(a)** all gaseous hydrocarbons produced from wells, including wet gas and residual gas remaining after the extraction of condensate from wet gas; and
@@ -319,6 +359,8 @@
   - **(b)** liquid hydrocarbons, other than condensate, extracted from wet gas and sold as natural gas liquids, for example, liquid petroleum gas; and
 
   - **(c)** coal seam gas
+
+  **New Zealand Customs Service** and **the Customs** have the same meanings as in section 2(1) of the Customs and Excise Act 1996
 
   **New Zealand unit** means a unit issued by the Registrar and designated as a New Zealand unit
 
@@ -329,6 +371,8 @@
   **obligation fuel** means any fuel specified as obligation fuel in regulations made under this Act
 
   **obligation jet fuel** means any jet fuel specified as obligation jet fuel in regulations made under this Act
+
+  **offsetting forest land** means land that the EPA has approved as offsetting forest land under section 186B
 
   **operating**, in relation to a disposal facility, means being in control of the facility
 
@@ -360,6 +404,10 @@
 
     - **(ii)** in respect of which any liability to surrender units arising in relation to an activity listed in Part 1 of Schedule 3 has been satisfied; or
 
+  - **(ca)** was pre-1990 forest land, other than exempt land, that was deforested on or after 1 January 2013 and offset by pre-1990 offsetting forest land; or
+
+  - **(cb)** was pre-1990 offsetting forest land that was deforested after 1 January 2013 and in respect of which any liability to surrender units arising in relation to an activity listed in Part 1A of Schedule 3 has been satisfied; or
+
   - **(d)** was exempt land—
 
     - **(i)** that has been deforested; and
@@ -383,6 +431,8 @@
     - **(ii)** was declared to be exempt land, has been deforested, and the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3 had the land not been exempt land have been surrendered under section 187(2)(b)
 
   **pre-1990 forest land allocation plan** means an allocation plan that provides for the matters specified in section 72
+
+  **pre-1990 offsetting forest land** means offsetting forest land that the EPA has noted as pre-1990 offsetting forest land on the register under section 186D(3)
 
   **previous commitment period** means a commitment period, including (but not limited to) the first commitment period, that—
 
@@ -412,6 +462,12 @@
 
   **recycle**, in relation to dispose, means the reprocessing of waste to produce new materials
 
+  **registered**,—
+
+  - **(a)** in relation to a motor vehicle, has the same meaning as in section 2(1) of the Land Transport Act 1998; but
+
+  - **(b)** otherwise means registered in accordance with this Act
+
   **registered forestry right** means a forestry right registered under the Forestry Rights Registration Act 1983
 
   **registered lease**,—
@@ -425,6 +481,8 @@
   - **(b)** in relation to a lease in respect of land that is not registered under the Land Transfer Act 1952, means a lease registered under the Deeds Registration Act 1908
 
   **Registrar** means the person appointed under section 11
+
+  **Registrar of Motor Vehicles** has the same meaning as Registrar in section 233(1) of the Land Transport Act 1998
 
   **Registry** means the Registry established in New Zealand for the purpose set out in section 10
 
@@ -476,6 +534,8 @@
 
   **solid biofuel** means wood, wood waste, sulphate lyes, or charcoal
 
+  **specified synthetic greenhouse gas** means a hydrofluorocarbon or perfluorocarbon specified in regulations made under section 246(1)(a)
+
   **subsequent commitment period** means a commitment period that—
 
   - **(a)** is specified or determined under the Protocol; and
@@ -488,6 +548,14 @@
 
   **surrender account** means an account in the Registry for the purpose of holding units that account holders have surrendered
 
+  **synthetic greenhouse gas** means—
+
+  - **(a)** a hydrofluorocarbon; or
+
+  - **(b)** a perfluorocarbon
+
+  **synthetic greenhouse gas levy** or **levy** means the levy imposed by section 227
+
   **temporary certified emission reduction replacement account** means an account in the Registry—
 
   - **(a)** for the purpose of replacing temporary certified emission reduction units, before they are due to expire, with assigned amount units, certified emission reduction units, emission reduction units, removal units, or temporary certified emission reduction units that are due to expire in a subsequent commitment period; and
@@ -495,6 +563,14 @@
   - **(b)** that is limited to the relevant commitment period
 
   **temporary certified emission reduction unit** means a unit derived from a clean development mechanism project issued by the CDM registry, and designated as a temporary certified emission reduction unit by the CDM registry
+
+  **tree weed** means a tree that is defined or designated as—
+
+  - **(a)** a pest in a pest management strategy under the Biosecurity Act 1993; or
+
+  - **(b)** a tree weed in regulations made under this Act
+
+  **tree weed spread** means the spread of a tree weed by natural regeneration
 
   **unincorporated body**—
 
@@ -525,6 +601,8 @@
     - **(iv)** parties to a Crown conservation contract
 
   **unit** means a Kyoto unit, a New Zealand unit, or an approved overseas unit
+
+  **usual rotation period**, in relation to a forest species on land that is the subject of an offsetting forest land application under section 186A, means the usual rotation period prescribed for a forest species in any regulations made under this Act
 
   **waste** means any thing that has been disposed of or discarded—
 
@@ -568,15 +646,27 @@
 
   - **(b)** 4 years after the date on which the land met the conditions in paragraph (a), it is not forest land and no allocation has been made in respect of the land under the pre-1990 forest land allocation plan.
 
+- **(6)** For the purposes of sections 62, 65, 66, 67, 118, 187, 189, 191, 192, and 193, **activity** or **activities**, in relation to a participant who submits an emissions return that shows nil liability, includes any thing that would have been an activity listed in Schedule 3 or 4 if it had been carried out as, or to the extent, described in Schedule 3 or 4 during the period reported on in the emissions return.
+
+- **(7)** For the purposes of the definition of landowner in relation to the activity listed in Part 1 of Schedule 3, 1 or more pieces of land (**land A**) and 1 or more pieces of other land (**land B**) that are owned by the same person are to be treated as if they were owned by different persons if—
+
+  - **(a)** land A and land B are held under different trusts; and
+
+  - **(b)** each trust has the same trustee or trustees; and
+
+  - **(c)** the trustees hold land A and land B in their capacity as professional trustees (as defined in section 183(7)).
+
 ## History
 
 - Section 4(1) *account number*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *agency*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *allocate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *allocation plan*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *allocation plan*: amended, on 8 December 2009, by section 8(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *animal material*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *animal product*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *animal welfare export certificate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *annual financial statements of the Government*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *approved overseas unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *assigned amount unit*: amended, on 26 September 2008, by section 6(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *associated person*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -585,7 +675,9 @@
 - Section 4(1) *carbon accounting area*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carbon accounting area* paragraph (b): amended, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *carbon accounting area* paragraph (c): added, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *carbon dioxide equivalent*: amended, on 1 January 2013, by section 7(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *carbon dioxide equivalent*: amended, on 26 September 2008, by section 6(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carbon equivalence*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(a) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(b) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carry-over*: amended, on 1 August 2003, by section 5(1)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -612,6 +704,7 @@
 - Section 4(1) *dispose*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *document*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *draft allocation plan*: repealed, on 8 December 2009, by section 8(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *electrical switchgear*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *eligible activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *eligible agricultural activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *eligible industrial activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -619,7 +712,7 @@
 - Section 4(1) *eligible person*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *emission reduction unit*: amended, on 26 September 2008, by section 6(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *emissions*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *emissions return*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *emissions return*: replaced, on 1 January 2013, by section 7(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *entity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Environmental Protection Authority* or *EPA*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *executive board*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -638,10 +731,14 @@
 - Section 4(1) *forest land* paragraph (c)(ii): amended, on 8 December 2009, by section 8(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest species*: amended, on 8 December 2009, by section 8(10) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *fugitive coal seam gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *goods*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *goods levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *group*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *import*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *importer*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *independent transaction log*: repealed, on 26 September 2008, by section 6(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *indigenous forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *initial assigned amount*: amended, on 26 September 2008, by section 6(13) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -649,6 +746,9 @@
 - Section 4(1) *inventory agency*: substituted, on 5 December 2011, by section 4(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Kyoto units*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *landowner*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *leviable goods*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *leviable motor vehicle*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *levy year*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1): *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4(1) *long-term certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *long-term certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -661,18 +761,25 @@
 - Section 4(1) *Minister responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Minister responsible for the inventory agency*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Minister responsible for the Registry*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *motor vehicle*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *motor vehicle levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *natural gas*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *New Zealand Customs Service* and *the Customs*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *New Zealand unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *nominated entity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *obligation fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *obligation jet fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *offsetting forest land*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *operating*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *overseas registry* paragraph (c): added, on 26 September 2008, by section 6(16) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *participant*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *post-1989 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *post-1989 forest land* paragraph (b): amended, on 8 December 2009, by section 8(11) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *post-1989 forest land* paragraph (ca): inserted, on 1 January 2013, by section 7(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *post-1989 forest land* paragraph (cb): inserted, on 1 January 2013, by section 7(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *pre-1990 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *pre-1990 forest land allocation plan*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *pre-1990 offsetting forest land*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *previous commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *primary representative*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Protocol*: substituted, on 8 December 2009, by section 8(12) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -680,9 +787,11 @@
 - Section 4(1) *public notice*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *recover*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *recycle*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *registered*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *registered forestry right*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *registered lease*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Registrar*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 4(1) *Registrar of Motor Vehicles*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *relevant commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *relevant commitment period* paragraph (b): amended, on 26 September 2008, by section 6(17) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *removal activity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -693,16 +802,24 @@
 - Section 4(1) *retirement account*: amended, on 26 September 2008, by section 6(21) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *reuse*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *solid biofuel*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *specified synthetic greenhouse gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *subsequent commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *surrender*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *surrender account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *synthetic greenhouse gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *synthetic greenhouse gas levy* or *levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *temporary certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *temporary certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *temporary certified emission reduction unit*: amended, on 26 September 2008, by section 6(22) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *tree weed*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) *tree weed spread*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *unincorporated body*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *unit*: substituted, on 26 September 2008, by section 6(23) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *usual rotation period*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *waste*: substituted, on 8 December 2009, by section 8(13) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *year*: added, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(3): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(4): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(5): substituted, on 8 December 2009, by section 8(14) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(6): inserted, on 1 January 2013, by section 7(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(7): inserted, on 1 January 2013, by section 7(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

@@ -26,6 +26,8 @@
 
   - **(c)** subject to section 21(3), register the transaction applied for under subsection (2)(b).
 
+- **(3A)** The Registrar's obligations under subsection (3) apply only if, and to the extent that, there are sufficient designated assigned amount units to meet a request under subsection (2) to convert New Zealand units.
+
 - **(4)** If the Registrar receives notification from the international transaction log under section 21(3) that there are discrepancies in the transaction relating to the application submitted under subsection (2)(b), the Registrar must—
 
   - **(a)** comply with section 21(3); and
@@ -41,3 +43,4 @@
 ## History
 
 - Section 30E: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30E(3A): inserted, on 1 January 2013, by section 15 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

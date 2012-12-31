@@ -1,6 +1,6 @@
 # Section 195: Notification of status of forest land
 
-- **(1)** The EPA must, if required by regulations made under section 168, notify the following persons of the details of the land that the EPA is satisfied is pre-1990 forest land, post-1989 forest land in respect of which a person has registered as a participant under section 57, or that the EPA has declared to be exempt land:
+- **(1)** The EPA must, if required by regulations made under section 168, notify the following persons of the details of the land that the EPA is satisfied is pre-1990 forest land, pre-1990 offsetting forest land, or post-1989 forest land in respect of which a person has registered as a participant under section 57, or that the EPA has declared to be exempt land:
 
   - **(a)** the Registrar of the Maori Land Court in whose jurisdiction the land is situated in relation to Maori land; and
 
@@ -15,4 +15,5 @@
 ## History
 
 - Section 195: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 195(1): amended, on 1 January 2013, by section 88 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 195(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

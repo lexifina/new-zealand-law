@@ -44,6 +44,8 @@
 
   - **(f)** imports, exports, manufacture, sales, and the nature of the use of products that contain hydrofluorocarbons, perfluorocarbons, and sulphur hexafluoride:
 
+  - **(fa)** the registration of motor vehicles of each class that have air-conditioning systems that contain hydrofluorocarbons or perfluorocarbons:
+
   - **(g)** waste composition and weight, dimensional characteristics of landfills, and volume of landfill gases extracted and combusted:
 
   - **(h)** numbers of ruminants and other farmed livestock and their performance:
@@ -52,7 +54,7 @@
 
   - **(j)** amount of nitrogenous and lime fertilisers used:
 
-  - **(k)** native and planted trees, the amount of harvesting, the area of land in scrub, and the area of land in other land uses that are necessary to determine land use change under Article 3.3 or Article 3.4 of the Protocol.
+  - **(k)** native and planted trees, the amount of harvesting, the area of land in scrub, and the area of land in other land uses that are necessary to determine land use change under the Convention or the Protocol.
 
 - **(3)** If recommended by the Minister, the Governor-General may, by Order in Council, make regulations requiring persons to provide to the inventory agency information that the person holds on any matter specified in subsection (2) for any year from 1989 to the current reporting year.
 
@@ -93,6 +95,8 @@
 - Section 50(1)(i): amended, on 26 September 2008, by section 47(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(1)(k): amended, on 26 September 2008, by section 47(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(2): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(2)(fa): inserted, on 1 January 2013, by section 22(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 50(2)(k): amended, on 1 January 2013, by section 22(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 50(3): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(5): substituted, on 26 September 2008, by section 47(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(8): added, on 8 December 2009, by section 21 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

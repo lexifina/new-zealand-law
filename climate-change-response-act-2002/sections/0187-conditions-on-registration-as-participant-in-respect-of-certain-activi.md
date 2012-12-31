@@ -46,6 +46,10 @@
 
     - **(ii)** verified that any other person required to comply with the requirements has done so.
 
+- **(5)** A person may not be registered as a participant under section 57 in respect of carrying out an activity listed in Part 1 of Schedule 4 in relation to post-1989 forest land where the forest species on the land is predominantly naturally regenerated tree weeds unless the EPA is satisfied that the risk of tree weed spread from the land that is the subject of the application for registration is low.
+
+- **(6)** Subsection (5) does not apply to any person who has registered as a participant before the commencement of this section.
+
 ## History
 
 - Section 187: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -53,3 +57,5 @@
 - Section 187(3): amended, on 8 December 2009, by section 63(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4): added, on 8 December 2009, by section 63(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4)(b): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 187(5): inserted, on 1 January 2013, by section 82 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 187(6): inserted, on 1 January 2013, by section 82 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

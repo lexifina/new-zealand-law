@@ -88,7 +88,11 @@
 
 - **(5)** If a person submits an emissions return under subsection (3), section 189(7) applies to the person as if the references in that provision to subsection (4) were references to this section.
 
-- **(6)** Section 189(8) applies to a person who submits an emissions return under this section with any necessary modifications.
+- **(6)** Section 189(8) applies, with any necessary modifications, to a person who—
+
+  - **(a)** submits an emissions return under this section; or
+
+  - **(b)** submits an emissions return in respect of post-1989 forest land that is affected by a natural event that permanently prevents re-establishing a forest on that land because subsection (1)(a)(ii) or (iii) applies.
 
 - **(7)** An emissions return submitted under this section must be—
 
@@ -100,3 +104,4 @@
 
 - Section 191: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 191(1)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 191(6): replaced, on 1 January 2013, by section 87 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

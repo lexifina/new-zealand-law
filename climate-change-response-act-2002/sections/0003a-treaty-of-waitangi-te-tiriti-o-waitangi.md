@@ -10,7 +10,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - **(d)** with respect to section 161 (which relates to the appointment and conduct of a review panel),—
 
-  - **(i)** the Minister must, when appointing members to a review panel under section 160(6), ensure that the review panel has at least 1 member who, in the Minister’s opinion, has the appropriate knowledge, skill, and experience relating to the principles of the Treaty of Waitangi and tikanga Māori to conduct the review; and
+  - **(i)** if the Minister initiates a review under section 160(1) or 269(1) and appoints an independent panel under section 160(3) or 269(3), the Minister must ensure that the review panel has at least 1 member who, in the Minister’s opinion, has the appropriate knowledge, skill, and experience relating to the principles of the Treaty of Waitangi and tikanga Māori to conduct the review; and
 
   - **(ii)** the review panel must consult with the representatives of iwi and Māori that appear to the panel likely to have an interest in the review; and
 
@@ -31,4 +31,5 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 ## History
 
 - Section 3A: inserted, on 8 December 2009, by section 7 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 3A(d)(i): amended, on 1 January 2013, by section 6 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 3A(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -8,7 +8,7 @@
 
     - **(i)** of any international or national organisation that are adopted, agreed on, made, or approved in accordance with the Convention or the Protocol:
 
-    - **(ii)** prescribed in any country or jurisdiction that are adopted, agreed on, made, or approved in accordance with the Protocol.
+    - **(ii)** prescribed in any country or jurisdiction that are adopted, agreed on, made, or approved in accordance with the Convention or the Protocol.
 
 - **(2)** Material may be incorporated by reference in regulations—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 30I: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30I(1)(b)(ii): amended, on 1 January 2013, by section 19 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

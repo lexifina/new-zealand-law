@@ -1,0 +1,17 @@
+# Section 245: Regulations specifying levy rates
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for 1 or more of the following purposes:
+
+  - **(a)** prescribing the rate of the levy to apply to 1 or more classes of leviable motor vehicles:
+
+  - **(b)** prescribing the rate of the levy to apply to 1 or more items or classes of leviable goods.
+
+- **(2)** Regulations made under subsection (1)(a) may specify different rates for different classes of leviable motor vehicles.
+
+- **(3)** Regulations made under subsection (1)(b) may specify different rates for different classes of leviable goods.
+
+- **(4)** Regulations made under subsection (1) come into force on a date specified in the regulations that may not be earlier than 3 months after the date of their notification in the *Gazette*.
+
+## History
+
+- Section 245: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

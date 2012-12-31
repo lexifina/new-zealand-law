@@ -20,9 +20,12 @@
 ### Part 2: Institutional arrangements
 
 
-#### Subpart 1: Powers of Minister of Finance
+#### Subpart 1: Ministerial powers
+
+> Subpart 1 heading: replaced, on 1 January 2013, by section 8 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 - [Section 6: Minister of Finance may direct Registrar regarding establishment of Crown holding accounts and carry out trading activities with respect to units](sections/0006-minister-of-finance-may-direct-registrar-regarding-establishment-of-cr.md)
+- [Section 6A: Minister's power to sell by auction](sections/0006a-minister-s-power-to-sell-by-auction.md)
 - [Section 7: Minister of Finance may give directions to Registrar regarding accounts and units](sections/0007-minister-of-finance-may-give-directions-to-registrar-regarding-account.md)
 - [Section 8: Registrar must give effect to directions of Minister of Finance](sections/0008-registrar-must-give-effect-to-directions-of-minister-of-finance.md)
 - [Section 8A: Minister of Finance must publish directions](sections/0008a-minister-of-finance-must-publish-directions.md)
@@ -98,6 +101,8 @@
 - [Section 30E: Conversion of New Zealand units into designated assigned amount units for sale overseas or cancellation](sections/0030e-conversion-of-new-zealand-units-into-designated-assigned-amount-units.md)
 - [Section 30F: Restrictions on certain New Zealand units allocated to landowners of pre-1990 forest land](sections/0030f-restrictions-on-certain-new-zealand-units-allocated-to-landowners-of-p.md)
 - [Section 30G: Regulations relating to Part 2](sections/0030g-regulations-relating-to-part-2.md)
+- [Section 30GA: Further provisions governing regulations made under section 30G(1)(p)](sections/0030ga-further-provisions-governing-regulations-made-under-section-30g-1-p.md)
+- [Section 30GB: Further provisions governing regulations made under section 30G(1)(q)](sections/0030gb-further-provisions-governing-regulations-made-under-section-30g-1-q.md)
 - [Section 30H: Procedure for certain regulations relating to units](sections/0030h-procedure-for-certain-regulations-relating-to-units.md)
 - [Section 30I: Incorporation by reference in regulations made under section 30G](sections/0030i-incorporation-by-reference-in-regulations-made-under-section-30g.md)
 - [Section 30J: Signing false declaration with respect to regulations made under section 30G](sections/0030j-signing-false-declaration-with-respect-to-regulations-made-under-secti.md)
@@ -156,14 +161,16 @@
 - [Section 54: Participants](sections/0054-participants.md)
 - [Section 55: Associated persons](sections/0055-associated-persons.md)
 - [Section 56: Registration as participant in respect of activities listed in Schedule 3](sections/0056-registration-as-participant-in-respect-of-activities-listed-in-schedul.md)
-- [Section 57: Applications to be registered as participant in respect of activities listed in Schedule 4](sections/0057-applications-to-be-registered-as-participant-in-respect-of-activities.md)
+- [Section 57: Applicant to be registered as participant in respect of activities listed in Schedule 4](sections/0057-applicant-to-be-registered-as-participant-in-respect-of-activities-lis.md)
 - [Section 58: Removal from register of participants in respect of activities listed in Schedule 4](sections/0058-removal-from-register-of-participants-in-respect-of-activities-listed.md)
 - [Section 59: Removal from register of participants in respect of activities listed in Schedules 3 and 4](sections/0059-removal-from-register-of-participants-in-respect-of-activities-listed.md)
 - [Section 60: Exemptions in respect of activities listed in Schedule 3](sections/0060-exemptions-in-respect-of-activities-listed-in-schedule-3.md)
 - [Section 61: Requirement to have holding account](sections/0061-requirement-to-have-holding-account.md)
 - [Section 62: Monitoring of emissions and removals](sections/0062-monitoring-of-emissions-and-removals.md)
 - [Section 63: Liability to surrender units to cover emissions](sections/0063-liability-to-surrender-units-to-cover-emissions.md)
+- [Section 63A: Modification of liability to surrender units to cover certain emissions](sections/0063a-modification-of-liability-to-surrender-units-to-cover-certain-emission.md)
 - [Section 64: Entitlement to receive New Zealand units for removal activities](sections/0064-entitlement-to-receive-new-zealand-units-for-removal-activities.md)
+- [Section 64A: Modification of entitlement to receive New Zealand units for removal activities](sections/0064a-modification-of-entitlement-to-receive-new-zealand-units-for-removal-a.md)
 - [Section 65: Annual emissions returns](sections/0065-annual-emissions-returns.md)
 - [Section 66: Quarterly returns for other removal activities](sections/0066-quarterly-returns-for-other-removal-activities.md)
 - [Section 67: Retention of emissions records](sections/0067-retention-of-emissions-records.md)
@@ -199,14 +206,17 @@
 - [Section 82: Entitlement to allocation for eligible industrial activities where provisional allocation not received](sections/0082-entitlement-to-allocation-for-eligible-industrial-activities-where-pro.md)
 - [Section 83: Annual allocation adjustment](sections/0083-annual-allocation-adjustment.md)
 - [Section 84: Closing allocation adjustment](sections/0084-closing-allocation-adjustment.md)
+- [Section 84A: Temporary suspension of allocation entitlement for eligible industrial activities](sections/0084a-temporary-suspension-of-allocation-entitlement-for-eligible-industrial.md)
 - [Section 85: Allocation of New Zealand units in relation to agriculture](sections/0085-allocation-of-new-zealand-units-in-relation-to-agriculture.md)
+- [Section 85A: Temporary suspension of phase-out rates for assistance under sections 81, 83(2), and 85(2)](sections/0085a-temporary-suspension-of-phase-out-rates-for-assistance-under-sections.md)
+- [Section 85B: Temporary suspension of allocation entitlement for eligible agricultural activities](sections/0085b-temporary-suspension-of-allocation-entitlement-for-eligible-agricultur.md)
 - [Section 86: Applications for allocation of New Zealand units for industry and agriculture](sections/0086-applications-for-allocation-of-new-zealand-units-for-industry-and-agri.md)
 - [Section 86A: Provisional allocation to industry in and after 2013](sections/0086a-provisional-allocation-to-industry-in-and-after-2013.md)
 - [Section 86B: Decisions on applications for allocations of New Zealand units to industry and agriculture](sections/0086b-decisions-on-applications-for-allocations-of-new-zealand-units-to-indu.md)
 - [Section 86C: Reconsideration of allocation decisions](sections/0086c-reconsideration-of-allocation-decisions.md)
 - [Section 86D: Retention of records and materials in relation to allocation](sections/0086d-retention-of-records-and-materials-in-relation-to-allocation.md)
 - [Section 86E: Minister or EPA or chief executive may require further information for purpose of carrying out functions under subpart](sections/0086e-minister-or-epa-or-chief-executive-may-require-further-information-for.md)
-- [Section 86F: Balance of units at end of true-up period or other balance date](sections/0086f-balance-of-units-at-end-of-true-up-period-or-other-balance-date.md)
+- [Section 86F: Balance of units at end of true-up period or other balance date](sections/0086f-balance-of-units-at-end-of-true-up-period-or-other-balance-date.md) *(repealed)*
 
 #### Subpart 3: Environmental Protection Authority
 
@@ -280,12 +290,13 @@
 
 > Subpart 4: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-- [Section 129: Strict liability offences](sections/0129-strict-liability-offences.md)
+- [Section 129: Offences in relation to failure to comply with various provisions](sections/0129-offences-in-relation-to-failure-to-comply-with-various-provisions.md)
 - [Section 130: Offence for breach of section 99](sections/0130-offence-for-breach-of-section-99.md)
 - [Section 131: Offence for failure to provide information or documents](sections/0131-offence-for-failure-to-provide-information-or-documents.md)
 - [Section 132: Other offences](sections/0132-other-offences.md)
 - [Section 133: Evasion or similar offences](sections/0133-evasion-or-similar-offences.md)
 - [Section 134: Penalty for failing to surrender or repay units](sections/0134-penalty-for-failing-to-surrender-or-repay-units.md)
+- [Section 134A: Penalty for failing to surrender or repay units when required by notice given under section 134(3)](sections/0134a-penalty-for-failing-to-surrender-or-repay-units-when-required-by-notic.md)
 - [Section 135: Reductions in penalty](sections/0135-reductions-in-penalty.md)
 - [Section 136: Additional penalty for knowing failure to comply](sections/0136-additional-penalty-for-knowing-failure-to-comply.md)
 - [Section 137: Interest for late payment](sections/0137-interest-for-late-payment.md)
@@ -324,8 +335,8 @@
 - [Section 157: Unincorporated bodies](sections/0157-unincorporated-bodies.md)
 - [Section 157A: Changes to unincorporated bodies that are participants](sections/0157a-changes-to-unincorporated-bodies-that-are-participants.md)
 - [Section 158: Compensation for participants where public works result in liability to surrender units](sections/0158-compensation-for-participants-where-public-works-result-in-liability-t.md)
-- [Section 159: Chief executive must surrender or repay units for person who is in default or insolvent](sections/0159-chief-executive-must-surrender-or-repay-units-for-person-who-is-in-def.md)
-- [Section 160: Reviews of operation of emissions trading scheme](sections/0160-reviews-of-operation-of-emissions-trading-scheme.md)
+- [Section 159: Recovery of costs](sections/0159-recovery-of-costs.md)
+- [Section 160: Review of operation of emissions trading scheme](sections/0160-review-of-operation-of-emissions-trading-scheme.md)
 - [Section 161: Appointment and conduct of review panel](sections/0161-appointment-and-conduct-of-review-panel.md)
 - [Section 161A: Regulations in relation to eligible industrial activities](sections/0161a-regulations-in-relation-to-eligible-industrial-activities.md)
 - [Section 161B: Australian eligible industrial activities](sections/0161b-australian-eligible-industrial-activities.md)
@@ -338,10 +349,11 @@
 - [Section 162: Regulations adding further activity to Part 2 of Schedule 4](sections/0162-regulations-adding-further-activity-to-part-2-of-schedule-4.md)
 - [Section 163: Regulations relating to methodologies and verifiers](sections/0163-regulations-relating-to-methodologies-and-verifiers.md)
 - [Section 164: Regulations relating to unique emissions factors](sections/0164-regulations-relating-to-unique-emissions-factors.md)
+- [Section 165: Regulations relating to offsetting of pre-1990 forest land](sections/0165-regulations-relating-to-offsetting-of-pre-1990-forest-land.md) *(repealed)*
 - [Section 166: Procedure for regulations relating to methodologies, verification, unique emissions factors, and offsetting](sections/0166-procedure-for-regulations-relating-to-methodologies-verification-uniqu.md)
 - [Section 167: Regulations relating to fees and charges](sections/0167-regulations-relating-to-fees-and-charges.md)
 - [Section 168: Other regulations](sections/0168-other-regulations.md)
-- [Section 169: Incorporation by reference in regulations made under section 163, 164, 165, 167, or 168](sections/0169-incorporation-by-reference-in-regulations-made-under-section-163-164-1.md)
+- [Section 169: Incorporation by reference in regulations made under section 163, 164, 167, or 168](sections/0169-incorporation-by-reference-in-regulations-made-under-section-163-164-1.md)
 - [Section 170: Effect of amendments to, or replacement of, material incorporated by reference in regulations](sections/0170-effect-of-amendments-to-or-replacement-of-material-incorporated-by-ref.md)
 - [Section 171: Proof of material incorporated by reference](sections/0171-proof-of-material-incorporated-by-reference.md)
 - [Section 172: Effect of expiry of material incorporated by reference](sections/0172-effect-of-expiry-of-material-incorporated-by-reference.md)
@@ -351,6 +363,9 @@
 - [Section 176: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0176-application-of-regulations-disallowance-act-1989-to-material-incorpora.md)
 - [Section 177: Application of Standards Act 1988 not affected](sections/0177-application-of-standards-act-1988-not-affected.md)
 - [Section 178: Recovery of fees or charges](sections/0178-recovery-of-fees-or-charges.md)
+- [Section 178A: Option to pay money instead of surrendering units to cover emissions](sections/0178a-option-to-pay-money-instead-of-surrendering-units-to-cover-emissions.md)
+- [Section 178B: Issuing New Zealand units to meet surrender obligations](sections/0178b-issuing-new-zealand-units-to-meet-surrender-obligations.md)
+- [Section 178C: Prohibition on ability to export New Zealand units](sections/0178c-prohibition-on-ability-to-export-new-zealand-units.md)
 
 ### Part 5: Sector specific provisions
 
@@ -365,6 +380,8 @@
 
 > Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
+> Heading: inserted, on 1 January 2013, by section 81 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
 > Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 > Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -375,20 +392,38 @@
 *General*
 
 - [Section 179: Forest land to be treated as deforested in certain cases](sections/0179-forest-land-to-be-treated-as-deforested-in-certain-cases.md)
+- [Section 179A: Forest land may not be treated as deforested in certain cases](sections/0179a-forest-land-may-not-be-treated-as-deforested-in-certain-cases.md)
 
 *Pre-1990 forest land*
 
 - [Section 180: Participant in respect of pre-1990 forest land](sections/0180-participant-in-respect-of-pre-1990-forest-land.md)
 - [Section 181: When deforestation to be treated as occurring in respect of pre-1990 forest land](sections/0181-when-deforestation-to-be-treated-as-occurring-in-respect-of-pre-1990-f.md)
+- [Section 182: Offsetting in relation to pre-1990 forest land](sections/0182-offsetting-in-relation-to-pre-1990-forest-land.md) *(repealed)*
 - [Section 183: Applications for exemption for land holdings of less than 50 hectares of pre-1990 forest land](sections/0183-applications-for-exemption-for-land-holdings-of-less-than-50-hectares.md)
+- [Section 183A: Certain applications not otherwise permitted by section 183](sections/0183a-certain-applications-not-otherwise-permitted-by-section-183.md)
 - [Section 184: Exemptions for deforestation of land with tree weeds](sections/0184-exemptions-for-deforestation-of-land-with-tree-weeds.md)
 - [Section 185: Effect of exemption](sections/0185-effect-of-exemption.md)
-- [Section 186: Methodology for pre-1990 forest land](sections/0186-methodology-for-pre-1990-forest-land.md)
+- [Section 186: Methodology for pre-1990 forest land cleared in 8 years or less](sections/0186-methodology-for-pre-1990-forest-land-cleared-in-8-years-or-less.md)
+
+*Pre-1990 offsetting forest land*
+
+- [Section 186A: Persons who own pre-1990 forest land may submit offsetting forest land applications to EPA](sections/0186a-persons-who-own-pre-1990-forest-land-may-submit-offsetting-forest-land.md)
+- [Section 186B: Criteria for approving offsetting forest land applications](sections/0186b-criteria-for-approving-offsetting-forest-land-applications.md)
+- [Section 186C: Conditions applicable to offsetting forest land](sections/0186c-conditions-applicable-to-offsetting-forest-land.md)
+- [Section 186D: Requirements relating to offsetting forest land](sections/0186d-requirements-relating-to-offsetting-forest-land.md)
+- [Section 186E: Deforesting pre-1990 offsetting forest land before usual rotation period of forest species on pre-1990 forest land](sections/0186e-deforesting-pre-1990-offsetting-forest-land-before-usual-rotation-peri.md)
+- [Section 186F: Regulations relating to offsetting](sections/0186f-regulations-relating-to-offsetting.md)
+- [Section 186G: EPA may revoke approval in certain circumstances](sections/0186g-epa-may-revoke-approval-in-certain-circumstances.md)
+- [Section 186H: Treatment of allocations in respect of pre-1990 forest land that is offset](sections/0186h-treatment-of-allocations-in-respect-of-pre-1990-forest-land-that-is-of.md)
+- [Section 186I: Participant in respect of pre-1990 offsetting forest land](sections/0186i-participant-in-respect-of-pre-1990-offsetting-forest-land.md)
+- [Section 186J: Methodology for pre-1990 offsetting forest land cleared after usual rotation period is completed](sections/0186j-methodology-for-pre-1990-offsetting-forest-land-cleared-after-usual-ro.md)
 
 *Post-1989 forest land*
 
 - [Section 187: Conditions on registration as participant in respect of certain activities relating to post-1989 forest land](sections/0187-conditions-on-registration-as-participant-in-respect-of-certain-activi.md)
+- [Section 187A: EPA to give public notice of criteria for assessing risk of tree weed spread](sections/0187a-epa-to-give-public-notice-of-criteria-for-assessing-risk-of-tree-weed.md)
 - [Section 188: Registration as participant in respect of post-1989 forest land](sections/0188-registration-as-participant-in-respect-of-post-1989-forest-land.md)
+- [Section 188A: Person ceases to be participant in respect of post-1989 forest land if natural event permanently prevents re-establishing forest on that land](sections/0188a-person-ceases-to-be-participant-in-respect-of-post-1989-forest-land-if.md)
 - [Section 189: Emissions returns for post-1989 forest land activities](sections/0189-emissions-returns-for-post-1989-forest-land-activities.md)
 - [Section 190: Special rules regarding surrender of units in relation to post-1989 forest land](sections/0190-special-rules-regarding-surrender-of-units-in-relation-to-post-1989-fo.md)
 - [Section 191: Ceasing to be registered as participant in respect of post-1989 forest land](sections/0191-ceasing-to-be-registered-as-participant-in-respect-of-post-1989-forest.md)
@@ -450,22 +485,139 @@
 - [Section 220: Transitional provision relating to unit entitlements for subpart 1 or 3 of Part 2 of Schedule 4 participants](sections/0220-transitional-provision-relating-to-unit-entitlements-for-subpart-1-or.md)
 - [Section 221: Additional transitional provisions for Part 3 of Schedule 4 participants](sections/0221-additional-transitional-provisions-for-part-3-of-schedule-4-participan.md)
 - [Section 222: Transitional provisions regarding regulations that replace existing unit register regulations](sections/0222-transitional-provisions-regarding-regulations-that-replace-existing-un.md)
-- [Section 222A: Transitional provision for liability to surrender units to cover emissions from activities relating to liquid fossil fuels, stationary energy, and industrial processes](sections/0222a-transitional-provision-for-liability-to-surrender-units-to-cover-emiss.md)
-- [Section 222B: Transitional provision for entitlement to receive New Zealand units for removal activities](sections/0222b-transitional-provision-for-entitlement-to-receive-new-zealand-units-fo.md)
-- [Section 222C: Transitional provision permitting payment of money instead of surrender of units to cover emissions](sections/0222c-transitional-provision-permitting-payment-of-money-instead-of-surrende.md)
-- [Section 222D: Issuing New Zealand units to meet surrender obligation](sections/0222d-issuing-new-zealand-units-to-meet-surrender-obligation.md)
-- [Section 222E: Transitional provisions relating to reporting](sections/0222e-transitional-provisions-relating-to-reporting.md)
-- [Section 222F: Transitional provision for allocation to industry](sections/0222f-transitional-provision-for-allocation-to-industry.md)
-- [Section 222G: Transitional provision regarding prohibition on ability to export New Zealand units](sections/0222g-transitional-provision-regarding-prohibition-on-ability-to-export-new.md)
+- [Section 222A: Transitional provision for liability to surrender units to cover emissions from activities relating to liquid fossil fuels, stationary energy, and industrial processes](sections/0222a-transitional-provision-for-liability-to-surrender-units-to-cover-emiss.md) *(repealed)*
+- [Section 222B: Transitional provision for entitlement to receive New Zealand units for removal activities](sections/0222b-transitional-provision-for-entitlement-to-receive-new-zealand-units-fo.md) *(repealed)*
+- [Section 222C: Transitional provision permitting payment of money instead of surrender of units to cover emissions](sections/0222c-transitional-provision-permitting-payment-of-money-instead-of-surrende.md) *(repealed)*
+- [Section 222D: Issuing New Zealand units to meet surrender obligation](sections/0222d-issuing-new-zealand-units-to-meet-surrender-obligation.md) *(repealed)*
+- [Section 222E: Transitional provisions relating to reporting](sections/0222e-transitional-provisions-relating-to-reporting.md) *(repealed)*
+- [Section 222F: Transitional provision for allocation to industry](sections/0222f-transitional-provision-for-allocation-to-industry.md) *(repealed)*
+- [Section 222G: Transitional provision regarding prohibition on ability to export New Zealand units](sections/0222g-transitional-provision-regarding-prohibition-on-ability-to-export-new.md) *(repealed)*
 - [Section 222H: Transitional provision for unincorporated bodies](sections/0222h-transitional-provision-for-unincorporated-bodies.md)
 
-### Part 6: Other matters
+### Part 6: Targets
 
 > Part 6: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
+> Part 6 heading: replaced, on 1 January 2013, by section 98 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 - [Section 223: Establishment of Household Fund](sections/0223-establishment-of-household-fund.md) *(repealed)*
 - [Section 224: Gazetting of targets](sections/0224-gazetting-of-targets.md)
 - [Section 225: Regulations relating to targets](sections/0225-regulations-relating-to-targets.md)
+
+### Part 7: Synthetic greenhouse gas levy
+
+> Part 7: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+- [Section 226: Overview of functions and responsibilities of EPA and agencies under this Part, Customs and Excise Act 1996, and Land Transport Act 1998](sections/0226-overview-of-functions-and-responsibilities-of-epa-and-agencies-under-t.md)
+
+#### Subpart 1: Synthetic greenhouse gas levy
+
+> Subpart 1: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+
+*Levy imposed*
+
+- [Section 227: Synthetic greenhouse gas levy imposed](sections/0227-synthetic-greenhouse-gas-levy-imposed.md)
+- [Section 228: Person who registers leviable motor vehicle responsible for paying levy](sections/0228-person-who-registers-leviable-motor-vehicle-responsible-for-paying-lev.md)
+- [Section 229: Importer of leviable goods must pay levy](sections/0229-importer-of-leviable-goods-must-pay-levy.md)
+- [Section 230: Levies are debt due to the Crown](sections/0230-levies-are-debt-due-to-the-crown.md)
+- [Section 231: Penalties for failure to pay levy](sections/0231-penalties-for-failure-to-pay-levy.md)
+- [Section 232: Application of provisions of Customs and Excise Act 1996](sections/0232-application-of-provisions-of-customs-and-excise-act-1996.md)
+
+*Calculation of levy*
+
+- [Section 233: Rate of synthetic greenhouse gas levy](sections/0233-rate-of-synthetic-greenhouse-gas-levy.md)
+- [Section 234: Transitional provision for synthetic greenhouse gas levy](sections/0234-transitional-provision-for-synthetic-greenhouse-gas-levy.md)
+- [Section 235: Temporary suspension of levy set by section 233](sections/0235-temporary-suspension-of-levy-set-by-section-233.md)
+- [Section 236: Maximum price of carbon for purpose of levy calculation](sections/0236-maximum-price-of-carbon-for-purpose-of-levy-calculation.md)
+- [Section 237: Levy rate exclusive of GST](sections/0237-levy-rate-exclusive-of-gst.md)
+- [Section 238: Levy rate for period from 1 July 2013 to 31 December 2013](sections/0238-levy-rate-for-period-from-1-july-2013-to-31-december-2013.md)
+- [Section 239: Levy rate to apply for single calendar year on and after 1 January 2014](sections/0239-levy-rate-to-apply-for-single-calendar-year-on-and-after-1-january-201.md)
+
+*Levies to be paid into Crown Bank Account*
+
+- [Section 240: Agencies to pay levy into Crown Bank Account](sections/0240-agencies-to-pay-levy-into-crown-bank-account.md)
+
+*Information*
+
+- [Section 241: Agencies to provide information to EPA quarterly](sections/0241-agencies-to-provide-information-to-epa-quarterly.md)
+- [Section 242: Agencies and EPA to share information](sections/0242-agencies-and-epa-to-share-information.md)
+- [Section 243: Circumstances where levy may be refunded](sections/0243-circumstances-where-levy-may-be-refunded.md)
+- [Section 244: Exemptions from payment of synthetic greenhouse gas levy](sections/0244-exemptions-from-payment-of-synthetic-greenhouse-gas-levy.md)
+
+*Regulations*
+
+- [Section 245: Regulations specifying levy rates](sections/0245-regulations-specifying-levy-rates.md)
+- [Section 246: Regulations relating to synthetic greenhouse gas levy](sections/0246-regulations-relating-to-synthetic-greenhouse-gas-levy.md)
+- [Section 247: Process for making orders and regulations](sections/0247-process-for-making-orders-and-regulations.md)
+
+*Obligations of importers of leviable goods*
+
+- [Section 248: Collecting information and keeping records](sections/0248-collecting-information-and-keeping-records.md)
+
+#### Subpart 2: Administrative provisions and verification
+
+> Subpart 2: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+- [Section 249: Application of section 88 (Directions to EPA)](sections/0249-application-of-section-88-directions-to-epa.md)
+- [Section 250: EPA to publish information relating to levies](sections/0250-epa-to-publish-information-relating-to-levies.md)
+- [Section 251: Recognition of verifiers](sections/0251-recognition-of-verifiers.md)
+- [Section 252: Enforcement officers](sections/0252-enforcement-officers.md)
+- [Section 253: Power to require information](sections/0253-power-to-require-information.md)
+- [Section 254: Power to inquire](sections/0254-power-to-inquire.md)
+- [Section 255: Inquiry before District Court Judge](sections/0255-inquiry-before-district-court-judge.md)
+- [Section 256: Obligation to maintain confidentiality](sections/0256-obligation-to-maintain-confidentiality.md)
+- [Section 257: Power of entry for investigation, warrants, etc](sections/0257-power-of-entry-for-investigation-warrants-etc.md)
+- [Section 258: Regulations relating to verifiers](sections/0258-regulations-relating-to-verifiers.md)
+
+#### Subpart 3: Offences and penalties
+
+> Subpart 3: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+> Heading: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+
+*Offences relating to synthetic greenhouse gas levy*
+
+- [Section 259: Offence in relation to failure to collect data and keep records](sections/0259-offence-in-relation-to-failure-to-collect-data-and-keep-records.md)
+- [Section 260: Failure to provide information or documents](sections/0260-failure-to-provide-information-or-documents.md)
+- [Section 261: Other offences](sections/0261-other-offences.md)
+- [Section 262: Offence for breach of confidentiality](sections/0262-offence-for-breach-of-confidentiality.md)
+- [Section 263: Evasion](sections/0263-evasion.md)
+
+*Offence in relation to release of synthetic greenhouse gases*
+
+- [Section 264: Offence in relation to release of synthetic greenhouse gases](sections/0264-offence-in-relation-to-release-of-synthetic-greenhouse-gases.md)
+- [Section 265: Defence for release of synthetic greenhouse gas](sections/0265-defence-for-release-of-synthetic-greenhouse-gas.md)
+
+*Proceedings and liability*
+
+- [Section 266: Limitation period for commencement of proceedings](sections/0266-limitation-period-for-commencement-of-proceedings.md)
+- [Section 267: Evidence in proceedings](sections/0267-evidence-in-proceedings.md)
+- [Section 268: Liability of body corporate, directors, managers of companies, companies, and persons for actions of directors, agents, and employees](sections/0268-liability-of-body-corporate-directors-managers-of-companies-companies.md)
+
+#### Subpart 4: Other matters
+
+> Subpart 4: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+- [Section 269: Review of operation and effectiveness of levy](sections/0269-review-of-operation-and-effectiveness-of-levy.md)
+- [Section 270: Appointment and conduct of independent panel](sections/0270-appointment-and-conduct-of-independent-panel.md)
 
 ### Schedules
 

@@ -20,13 +20,13 @@
 
       - **(i)** 0.6 in 2010, 2011, and 2012; and
 
-      - **(ii)** in each year after 2012, the level of assistance from the previous year less 1.3% (the phase-out rate for a moderately emissions-intensive eligible industrial activity) (expressed to 2 decimal places):
+      - **(ii)** in each year after 2012, the level of assistance from the previous year less 0.01 (the phase-out rate for a moderately emissions-intensive eligible industrial activity):
 
     - **(b)** for a highly emissions-intensive eligible industrial activity,—
 
       - **(i)** 0.9 in 2010, 2011, and 2012; and
 
-      - **(ii)** in each year after 2012, the level of assistance from the previous year less 1.3% (the phase-out rate for a highly emissions-intensive eligible industrial activity) (expressed to 2 decimal places)
+      - **(ii)** in each year after 2012, the level of assistance from the previous year less 0.01 (the phase-out rate for a highly emissions-intensive eligible industrial activity)
 
   - **(∑)** is the symbol for summation (of each PDCT × AB calculation)
 
@@ -85,6 +85,8 @@
 ## History
 
 - Section 83: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 83(2) formula item LA paragraph (a)(ii): replaced, on 1 January 2013, by section 32(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 83(2) formula item LA paragraph (b)(ii): replaced, on 1 January 2013, by section 32(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 83(3) formula item PA: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 83(6)(a)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 83(6)(b)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -28,7 +28,7 @@
 
   - **(b)** the total holdings of assigned amount units, emission reduction units, certified emission reduction units, long-term certified emission reduction units, temporary certified emission reduction units, and removal units in the Registry; and
 
-  - **(c)** the total quantity of New Zealand units issued during that year; and
+  - **(c)** the total quantity of New Zealand units issued during that year under section 68 or 178B; and
 
   - **(d)** the total quantity of New Zealand units transferred for each removal activity during that year; and
 
@@ -107,3 +107,4 @@
 ## History
 
 - Section 27: substituted, on 26 September 2008, by section 31 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 27(2)(c): replaced, on 1 January 2013, by section 14 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

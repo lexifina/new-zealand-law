@@ -32,7 +32,7 @@
 
   - **(a)** the nominated entity ceases to be the nominated entity by reason of being liquidated; and
 
-  - **(b)** within 20 working days after that liquidation, or within such further period as the EPA may allow, the other entities in the consolidated group have selected another nominated entity and notified the EPA accordingly (in which case the selected entity is treated as the nominated entity with effect from the time of the liquidation).
+  - **(b)** within 20 working days of that liquidation, or within such further period as the EPA may allow, the other entities in the consolidated group have selected another nominated entity and notified the EPA accordingly (in which case the selected entity is treated as the nominated entity with effect from the time of the liquidation).
 
 - **(4)** An entity that ceases to be a member of a group in respect of which it is eligible to be a member of the consolidated group, or is a member of a consolidated group that ceases to have a nominated entity, must as soon as practicable give notice to the EPA of this change of circumstances.
 
@@ -68,6 +68,7 @@
 - Section 155(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(2)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(2)(d): amended, on 8 December 2009, by section 53(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 155(3)(b): amended, on 1 January 2013, by section 59 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 155(3)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

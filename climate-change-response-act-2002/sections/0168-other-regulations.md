@@ -10,7 +10,7 @@
 
   - **(ca)** prescribing a date by which an application to the EPA must be submitted under section 183; and
 
-  - **(d)** prescribing forest species that are tree weeds for the purposes of section 184; and
+  - **(d)** prescribing forest species that are tree weeds; and
 
   - **(e)** prescribing criteria for carbon accounting areas; and
 
@@ -30,7 +30,13 @@
 
   - **(m)** prescribing a threshold for the purposes of any removal activity listed in Part 2 of Schedule 4; and
 
-  - **(n)** prescribing criteria for registering as a participant in relation to an activity listed in subpart 2 of Part 2 of Schedule 4, which may include criteria for the type of carbon dioxide capture and storage in respect of which a person may register as a participant; and
+  - **(n)** prescribing criteria for registering as a participant in relation to an activity listed in—
+
+    - **(i)** subpart 1 of Part 2 of Schedule 4; and
+
+    - **(ii)** subpart 2 of Part 2 of Schedule 4, which may include criteria for the type of carbon dioxide capture and storage in respect of which a person may register as a participant; and
+
+    - **(iii)** subpart 3 of Part 2 of Schedule 4; and
 
   - **(o)** providing for any other matters contemplated by this Part and Part 5 or Schedules 3 and 4, necessary for their administration, or necessary for giving them full effect.
 
@@ -43,6 +49,8 @@
 - Section 168(1)(ca): inserted, on 1 July 2009, by section 4 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - Section 168(1)(ca): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 168(1)(ca): amended, on 8 December 2009, by section 59(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)(d): amended, on 1 January 2013, by section 69(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 168(1)(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 168(1)(h): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 168(1)(i): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)(n): replaced, on 1 January 2013, by section 69(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

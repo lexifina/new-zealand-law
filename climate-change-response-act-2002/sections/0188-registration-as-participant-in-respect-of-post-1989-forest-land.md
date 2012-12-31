@@ -32,7 +32,11 @@
 
     - **(ii)** remove post-1989 forest land from any carbon accounting area or areas in respect of which the person is recorded as a participant; and
 
-  - **(b)** must, as soon as practicable, notify the EPA if the person ceases to carry out the activity in respect of a carbon accounting area or any land in a carbon accounting area in respect of which the person is recorded as a participant.
+  - **(b)** must, as soon as practicable, notify the EPA if—
+
+    - **(i)** the person ceases to carry out the activity in respect of a carbon accounting area or any land in a carbon accounting area in respect of which the person is recorded as a participant; or
+
+    - **(ii)** the post-1989 forest land in respect of which the person carries out the activity, or any part of the land in which the person carries out the activity, is affected by a natural event that permanently prevents re-establishing a forest on that land.
 
 - **(4)** An application or a notice under subsection (3) must be—
 
@@ -94,6 +98,8 @@
 
     - **(iii)** notify the participant accordingly.
 
+- **(7A)** If the EPA is notified under subsection (3)(b)(ii), the EPA must, if satisfied that the post-1989 forest land is affected by a natural event that permanently prevents re-establishing a forest on that land, comply with the requirements specified in subsection (7)(b)(i) to (iii).
+
 - **(8)** A change made to the participant's record under subsection (6)(b)(ii) or (7)(b)(ii) has effect on and after the date of the relevant notice given under subsection (6)(b)(iii) or (7)(b)(iii), as the case may be.
 
 - **(9)** Subsection (10) applies if a person terminates a forest sink covenant registered under section 67ZD of the Forests Act 1949 and then registers as a participant in respect of the post-1989 forest land that was covered by the covenant.
@@ -116,8 +122,7 @@
 - Section 188(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(3)(a)(i): amended, on 8 December 2009, by section 64(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(3)(a)(ii): amended, on 8 December 2009, by section 64(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 188(3)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(3)(b): amended, on 8 December 2009, by section 64(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(3)(b): replaced, on 1 January 2013, by section 84(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 188(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(6)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -129,6 +134,7 @@
 - Section 188(7)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(7)(b)(ii): substituted, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(7)(b)(iii): added, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(7A): inserted, on 1 January 2013, by section 84(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 188(8): substituted, on 8 December 2009, by section 64(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(9): substituted, on 8 December 2009, by section 64(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(10): added, on 8 December 2009, by section 64(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

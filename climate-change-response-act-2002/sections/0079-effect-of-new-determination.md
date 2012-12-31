@@ -20,7 +20,7 @@
 
     - **(ii)** the Crown holding account into which they must be transferred; and
 
-  - **(b)** the person must, within 60 working days after the date of the notice, repay those units by transferring the specified number of units to a Crown holding account in accordance with the notice, and sections 134 and 135 apply, with any necessary modifications, as if—
+  - **(b)** the person must, within 60 working days of the date of the notice, repay those units by transferring the specified number of units to a Crown holding account in accordance with the notice, and sections 134 and 135 apply, with any necessary modifications, as if—
 
     - **(i)** the units the person is required to repay were units transferred to the person in error; and
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 79: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 79(3)(b): amended, on 1 January 2013, by section 30 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

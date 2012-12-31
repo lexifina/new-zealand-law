@@ -6,7 +6,11 @@
 
     - **(i)** Part 2, Part 3, or subpart 1 of Part 4 of Schedule 3 in the period 1 January 2010 to 30 June 2010:
 
-    - **(ii)** subpart 1 or 3 of Part 5 of Schedule 3 in the period 1 January 2012 to 31 December 2014:
+    - **(ii)** subpart 1 or 3 of Part 5 of Schedule 3 in the period—
+
+      - **(A)** beginning on 1 January 2012; and
+
+      - **(B)** ending on the date that surrender obligations for agriculture start:
 
     - **(iii)** subpart 2 of Part 4 of Schedule 3 or Part 6 of Schedule 3 in the period 1 January 2012 to 31 December 2012:
 
@@ -34,7 +38,7 @@
 
 - Section 219: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 219(1)(a)(i): substituted, on 8 December 2009, by section 78(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 219(1)(a)(ii): substituted, on 8 December 2009, by section 78(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 219(1)(a)(ii): replaced, on 1 January 2013, by section 96 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 219(1)(a)(iii): amended, on 8 December 2009, by section 78(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 219(1)(a)(iii): amended, on 8 December 2009, by section 78(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 219(1)(a)(iv): added, on 8 December 2009, by section 78(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -36,7 +36,7 @@
 
     - **(AA)** is the person’s annual allocation adjustment of units for the eligible industrial activity for the year
 
-    - **(PA)** is the person's provisional allocation for the eligible industrial activity for the year notified by the chief executive under section 86B
+    - **(PA)** is the person's provisional allocation for the eligible industrial activity for the year notified by the EPA under section 86B
 
     - **(FA)** is the person's final allocation entitlement for the eligible industrial activity for the year (which must be calculated in accordance with section 83(2))
 
@@ -53,3 +53,4 @@
 - Section 84(1)(c)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 84(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 84(2)(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 84(4)(a) formula item PA: amended, on 1 January 2013, by section 33 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

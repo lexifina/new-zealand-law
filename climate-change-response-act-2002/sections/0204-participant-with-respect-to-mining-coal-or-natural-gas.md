@@ -8,7 +8,7 @@
 
 - **(2)** If this section applies and—
 
-  - **(a)** a permit is required under any Act to carry out the mining, then the person who holds the permit is to be treated as the person carrying out the activity; or
+  - **(a)** a permit is required under the Crown Minerals Act 1991 to carry out the mining, then the person who holds the permit is to be treated as the person carrying out the activity; or
 
   - **(b)** no permit is required to carry out the mining, then the owner of the mine is to be treated as the person carrying out the activity.
 
@@ -31,5 +31,6 @@
 ## History
 
 - Section 204: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 204(2)(a): amended, on 1 January 2013, by section 93 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 204(3): added, on 8 December 2009, by section 71 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 204(4): added, on 8 December 2009, by section 71 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

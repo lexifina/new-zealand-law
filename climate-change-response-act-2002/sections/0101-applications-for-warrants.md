@@ -6,9 +6,9 @@
 
   - **(a)** enter and search the land, premises, dwellinghouse, or marae, at any time that is reasonable in the circumstances during the ordinary hours of business, within—
 
-    - **(i)** 14 working days after the date of the warrant; or
+    - **(i)** 10 working days of the date of the warrant; or
 
-    - **(ii)** if the Judge or other person issuing the warrant is satisfied that special circumstances justify a longer period, any period of up to 28 working days that is specified in the warrant:
+    - **(ii)** if the Judge or other person issuing the warrant is satisfied that special circumstances justify a longer period, any period of up to 20 working days that is specified in the warrant:
 
   - **(b)** seize any document or other thing that the enforcement officer has reasonable cause to suspect may be evidence of the commission of an offence under section 129, 132, or 133:
 
@@ -28,4 +28,6 @@
 
 - Section 101: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 101(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 101(2)(a)(i): amended, on 1 January 2013, by section 43(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 101(2)(a)(ii): amended, on 1 January 2013, by section 43(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 101(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

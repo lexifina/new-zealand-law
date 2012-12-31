@@ -28,6 +28,12 @@
 
   - **(da)** transfer long-term certified emission reduction units or temporary certified emission reduction units from holding accounts to the general cancellation account, the long-term certified emission reduction replacement account, the temporary certified emission reduction replacement account, or the retirement account:
 
+  - **(db)** transfer Kyoto units from the surrender account to a Crown holding account if the units are not required, at the time of the transfer, to meet—
+
+    - **(i)** New Zealand's international obligations; or
+
+    - **(ii)** any equivalent domestic targets:
+
   - **(e)** carry-over assigned amount units, certified emission reduction units, and emission reduction units held in holding accounts:
 
 - **(2)** Despite subsection (1), or any regulations made under this Act, the Minister of Finance may not give a direction to transfer units from an account held by an account holder other than the Crown to another account in the Registry, unless—
@@ -55,6 +61,7 @@
 - Section 7(1)(d): amended, on 26 September 2008, by section 7(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 7(1)(d): amended, on 26 September 2008, by section 7(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 7(1)(da): inserted, on 19 November 2007, by section 6(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(db): inserted, on 1 January 2013, by section 10 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 7(1)(e): substituted, on 19 November 2007, by section 6(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 7(1)(e): amended, on 26 September 2008, by section 7(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 7(2): added, on 19 November 2007, by section 6(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).

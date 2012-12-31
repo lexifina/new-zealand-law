@@ -22,7 +22,7 @@
 
 - **(2)** For the purposes of section 161D(1)(c),—
 
-  - **(a)** the emissions that must be included in any information provided under section 161D(1)(e)(ii) and (iii) may only include—
+  - **(a)** the emissions that must be included in any information provided under section 161D(1)(e)(i)(B) and (C) may only include—
 
     - **(i)** emissions of greenhouse gases resulting from—
 
@@ -31,6 +31,10 @@
       - **(B)** the direct use of any coal, natural gas, geothermal fluid, used oil, or waste oil to generate steam that is used as part of the activity; and
 
       - **(C)** any of the activities listed in Part 4 of Schedule 3 carried out as part of the activity; and
+
+      - **(D)** the direct use of any liquid fossil fuel in stationary equipment; and
+
+      - **(E)** fugitive coal seam gas from coal that is used as part of, or to generate steam that is used as part of, the activity; and
 
     - **(ii)** a number of whole tonnes of emissions, which must be treated for the purpose of this section and sections 161C and 161D as emissions from the activity, calculated in accordance with the following formula:
 
@@ -71,3 +75,6 @@
 ## History
 
 - Section 161E: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161E(2)(a): amended, on 1 January 2013, by section 65(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161E(2)(a)(i)(D): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161E(2)(a)(i)(E): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

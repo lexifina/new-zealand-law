@@ -1,8 +1,8 @@
 # Section 161B: Australian eligible industrial activities
 
-- **(1)** An activity may be treated as meeting the criteria specified in section 161A(3)(a) if the activity is an Australian eligible industrial activity.
+- **(1)**
 
-- **(2)** If an activity is treated as meeting the criteria specified in section 161A(3)(a) because it is an Australian eligible industrial activity, any regulations that prescribe that activity as an eligible industrial activity must prescribe—
+- **(2)** Any regulations that prescribe an activity as an eligible industrial activity under section 161A(3)(b) must prescribe—
 
   - **(a)** the same activity description for the activity, including (but not limited to) the matters listed in section 161A(1)(b)(i), as the activity description for the Australian eligible industrial activity; and
 
@@ -17,3 +17,5 @@
 ## History
 
 - Section 161B: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161B(1): repealed, on 1 January 2013, by section 64(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161B(2): amended, on 1 January 2013, by section 64(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

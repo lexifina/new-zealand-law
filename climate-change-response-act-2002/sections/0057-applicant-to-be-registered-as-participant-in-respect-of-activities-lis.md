@@ -1,4 +1,4 @@
-# Section 57: Applications to be registered as participant in respect of activities listed in Schedule 4
+# Section 57: Applicant to be registered as participant in respect of activities listed in Schedule 4
 
 - **(1)** A person who carries out an activity listed in Schedule 4, or who will do so at the time that the person’s registration takes effect, may apply to be registered as a participant in respect of the activity by application to the EPA in accordance with subsection (2).
 
@@ -30,6 +30,8 @@
 
   - **(b)** has met any conditions of registration in respect of the activity in this Part or Part 5; and
 
+  - **(ba)** has met any eligibility criteria prescribed in relation to the activity; and
+
   - **(c)** has paid any prescribed fees or charges.
 
 - **(5)** The EPA registers a person by entering on a register kept by the EPA for the purpose of this section—
@@ -59,12 +61,14 @@
 ## History
 
 - Section 57: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 57 heading: amended, on 1 January 2013, by section 24(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 57(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(2)(b)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(3)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(4)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(4)(b): amended, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 57(4)(ba): inserted, on 1 January 2013, by section 24(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 57(4)(c): added, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 57(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

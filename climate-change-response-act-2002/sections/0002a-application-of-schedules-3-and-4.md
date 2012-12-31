@@ -8,11 +8,11 @@
 
     - **(ii)** the person, if carrying out an activity listed in subpart 2 or 4 of Part 5 of Schedule 3, falls within a class of persons prescribed in an Order in Council that applies that subpart; and
 
-  - **(b)** applies subject to sections 2C(3), 217 to 221, and 222A to 222D.
+  - **(b)** applies subject to sections 2C(3), 217 to 221, and 63A, 64A, 178A, and 178B.
 
 - **(2)** Part 1 of Schedule 3 and Parts 1 and 3 of Schedule 4 apply on and after 1 January 2008.
 
-- **(3)** Part 2 of Schedule 3 and Part 4 of Schedule 4 apply on and after 1 January 2009.
+- **(3)** Subpart 1 of Part 2 of Schedule 3 and Part 4 of Schedule 4 apply on and after 1 January 2009.
 
 - **(4)** Part 3 of Schedule 3, subpart 1 of Part 4 of Schedule 3, and subpart 1 of Part 2 of Schedule 4 apply on and after 1 January 2010.
 
@@ -21,6 +21,10 @@
 - **(6)** Subpart 3 of Part 5 of Schedule 3 applies on and after 1 January 2011.
 
 - **(7)** Subpart 2 of Part 4 of Schedule 3, Part 6 of Schedule 3, and subpart 3 of Part 2 of Schedule 4 apply on and after 1 January 2011.
+
+- **(7A)** Part 1A of Schedule 3 applies on and after 1 January 2013.
+
+- **(7B)** Subpart 2 of Part 3 of Schedule 3 applies on and after 1 January 2014.
 
 - **(8)** Subpart 2 of Part 5 of Schedule 3 applies on and after a date appointed by the Governor-General by Order in Council.
 
@@ -50,8 +54,12 @@
 
 - Section 2A: inserted, on 26 September 2008, by section 4 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 2A(1): substituted, on 8 December 2009, by section 4(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(1)(b): amended, on 1 January 2013, by section 4(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 2A(3): amended, on 1 January 2013, by section 4(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(5): amended, on 8 December 2009, by section 4(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(6): amended, on 8 December 2009, by section 4(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2A(7A): inserted, on 1 January 2013, by section 4(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 2A(7B): inserted, on 1 January 2013, by section 4(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(8): amended, on 8 December 2009, by section 4(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(9): amended, on 8 December 2009, by section 4(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(10): repealed, on 8 December 2009, by section 4(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -16,13 +16,13 @@
 
     - **(ii)** the expiry of an interest referred to in section 192(1)(c) is imminent; or
 
-    - **(iii)** within 20 working days after applying under section 188(3)(a)(i) to remove a carbon accounting area from the land in respect of which the person is recorded as carrying out an activity listed in Part 1 of Schedule 4 or being removed from the register as a participant in respect of all the land in respect of an activity listed in Part 1 of Schedule 4, the person applies to—
+    - **(iii)** within 20 working days of applying under section 188(3)(a)(i) to remove a carbon accounting area from the land in respect of which the person is recorded as carrying out an activity listed in Part 1 of Schedule 4 or being removed from the register as a participant in respect of all the land in respect of an activity listed in Part 1 of Schedule 4, the person applies to—
 
       - **(A)** add a carbon accounting area or areas consisting of all the post-1989 forest land that was the subject of the application under section 188(3)(a)(i); or
 
       - **(B)** register as a participant under section 57 in relation to all the post-1989 forest land in respect of which the person had ceased to be registered as a participant.
 
-- **(3)** A person to whom this section applies may, on 1 occasion, on or before 31 March in any year, submit an emissions return that—
+- **(3)** A person to whom this section applies may, on 1 occasion, on or before 30 June in any year, submit an emissions return that—
 
   - **(a)** relates to the preceding year or years; and
 
@@ -42,7 +42,7 @@
 
     - **(ii)** ending on 31 December in the last year to which it relates.
 
-- **(4)** A person to whom this section applies must, if registered as a participant on the last day of any mandatory emissions return period, within 3 months of the end of that period, submit an emissions return that—
+- **(4)** A person to whom this section applies must, if registered as a participant on the last day of any mandatory emissions return period, within 6 months of the end of that period, submit an emissions return that—
 
   - **(a)** is in respect of each of the carbon accounting areas in respect of which the person was recorded as a participant on the last day of the mandatory emissions return period; and
 
@@ -142,6 +142,12 @@
 
       - **(B)** the requirement to repay the units arose under section 125.
 
+- **(8A)** Despite subsection (8)(d), a person who submits an emissions return under this section that shows a liability or a net liability is under no obligation to surrender units if—
+
+  - **(a)** the emissions return is in respect of post-1989 forest land; and
+
+  - **(b)** that land is affected by a natural event that permanently prevents re-establishing a forest on that land.
+
 - **(9)** In this section,—
 
   **mandatory emissions return period** means any of the following periods:
@@ -163,9 +169,12 @@
 - Section 189: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 189(2)(c): amended, on 8 December 2009, by section 65(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(2)(d): added, on 8 December 2009, by section 65(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 189(2)(d)(iii): amended, on 1 January 2013, by section 86(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 189(3): amended, on 1 January 2013, by section 86(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 189(3): amended, on 8 December 2009, by section 65(2)(a) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(3): amended, on 8 December 2009, by section 65(2)(b) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(3)(c)(i)(BA): inserted, on 8 December 2009, by section 65(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 189(4): amended, on 1 January 2013, by section 86(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 189(4)(b)(i)(B): amended, on 8 December 2009, by section 65(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(4)(b)(i)(C): added, on 8 December 2009, by section 65(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(4)(b)(i)(D): added, on 8 December 2009, by section 65(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -176,3 +185,4 @@
 - Section 189(7)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 189(7A): inserted, on 8 December 2009, by section 65(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(8)(d)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 189(8A): amended, on 1 January 2013, by section 86(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

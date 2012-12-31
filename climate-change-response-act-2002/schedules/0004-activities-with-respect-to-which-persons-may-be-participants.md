@@ -52,9 +52,11 @@ Storing of carbon dioxide after capture, where—
 
 ### (applies, subject to sections 218, 219, and 220, on and after 1 January 2011)
 
-Exporting hydro fluorocarbons, per fluorocarbons, or sulphur hexafluoride, including hydro fluorocarbons, per fluorocarbons, or sulphur hexafluoride contained in goods, where any prescribed threshold is met.
+> Schedule 4 Part 2 subpart 3: replaced, on 1 January 2013, by section 102(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
-Destroying hydro fluorocarbons, per fluorocarbons, or sulphur hexafluoride where any prescribed threshold is met.
+Exporting hydrofluorocarbons or perfluorocarbons, including hydrofluorocarbons or perfluorocarbons contained in goods, where any prescribed threshold is met.
+
+Destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold is met.
 
 ### Part 3: Liquid fossil fuels
 

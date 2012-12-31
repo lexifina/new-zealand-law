@@ -36,11 +36,11 @@
 
     - **(ii)** amount of the excess emissions penalty to which the person is liable under subsection (2); and
 
-  - **(b)** requires the person to transfer to the designated Crown holding account or surrender the additional units, and pay the penalty within 90 days after the date of the notice; and
+  - **(b)** requires the person to transfer to the designated Crown holding account or surrender the additional units, and pay the penalty within 60 working days of the date of the notice; and
 
   - **(c)** advises that, unless both the units are transferred to the designated Crown holding account or surrendered (as the case may require) and the penalty paid in full by the due date, interest on the amount of the penalty will accrue in accordance with section 137.
 
-- **(4)** To avoid doubt, any liability to transfer units to a Crown holding account or surrender units and pay a penalty under subsection (2) is additional to, and does not affect, the liability of a person to surrender or repay units under any other section of this Act or to pay a penalty under a penalty notice given by the EPA under section 134.
+- **(4)** To avoid doubt, any liability to transfer units to a Crown holding account or surrender units and pay a penalty under subsection (2) is additional to, and does not affect, the liability of a person to surrender or repay units under any other section of this Act or to pay a penalty under a penalty notice given by the EPA under section 134 or 134A.
 
 - **(5)** The amount of the excess emissions penalty, together with any interest that accrues on that penalty, constitutes a debt due to the Crown and is recoverable by the EPA in a court of competent jurisdiction.
 
@@ -50,5 +50,7 @@
 - Section 136(2)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 136(2)(a)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 136(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 136(3)(b): amended, on 1 January 2013, by section 53(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 136(4): amended, on 1 January 2013, by section 53(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 136(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 136(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
