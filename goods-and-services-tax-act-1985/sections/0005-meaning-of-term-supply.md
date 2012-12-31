@@ -30,6 +30,12 @@
 
 - **(6)** For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the Public Finance Act 1989, any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
+- **(6AA)** For the purposes of this Act, a levy that is paid under the Climate Change Response Act 2002 is treated as if it were consideration for a supply of services in furtherance of a taxable activity carried on by—
+
+  - **(a)** the New Zealand Transport Agency, if the levy is paid under section 228 of that Act; or
+
+  - **(b)** the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011, if the levy is recovered under section 230 of that Act.
+
 - **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 243(1)(b)(i) of the Land Transport Act 1998 and any licence fees paid pursuant to section 244(2) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 - **(6AB)** For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under section 48 of the Fire Service Act 1975 and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
@@ -231,6 +237,7 @@
 - Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by section 86(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 5(6AA): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
