@@ -29,6 +29,7 @@
 - [Section 14: Student loan establishment fee](sections/0014-student-loan-establishment-fee.md)
 - [Section 15: Right to cancel loan contract](sections/0015-right-to-cancel-loan-contract.md)
 - [Section 16: Loan manager must notify Commissioner of borrower's details](sections/0016-loan-manager-must-notify-commissioner-of-borrower-s-details.md)
+- [Section 16A: Loan manager must notify Commissioner of any details held about borrower’s contact person](sections/0016a-loan-manager-must-notify-commissioner-of-any-details-held-about-borrow.md)
 - [Section 17: Loan manager must transfer loan advance debts to Commissioner for collection](sections/0017-loan-manager-must-transfer-loan-advance-debts-to-commissioner-for-coll.md)
 - [Section 18: Commissioner must notify borrowers of loan advances](sections/0018-commissioner-must-notify-borrowers-of-loan-advances.md)
 - [Section 19: Commissioner must inform borrowers about consolidated loan balance](sections/0019-commissioner-must-inform-borrowers-about-consolidated-loan-balance.md)
