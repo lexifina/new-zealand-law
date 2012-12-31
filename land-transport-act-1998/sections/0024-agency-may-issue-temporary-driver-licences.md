@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 24 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 24(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 24(3): added, on 16 January 2006, by section 12 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 24(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24(3): added, on 16 January 2006, by section 12 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 24(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

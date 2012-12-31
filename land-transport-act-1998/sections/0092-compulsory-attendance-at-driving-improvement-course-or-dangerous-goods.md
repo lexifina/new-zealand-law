@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 92(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 92(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 92(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 92(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 92(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 92(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 92(4): replaced, on 10 September 2012, by section 55 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 92(5): inserted, on 10 September 2012, by section 55 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

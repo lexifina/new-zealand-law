@@ -14,7 +14,7 @@ Every person commits an offence who fails or refuses to comply with any of the r
 
 ## History
 
-- Section 79N: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79N: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79N(a): amended, on 7 August 2011, by section 40(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79N(a)(i): amended, on 7 August 2011, by section 40(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79N(a)(ii): amended, on 7 August 2011, by section 40(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

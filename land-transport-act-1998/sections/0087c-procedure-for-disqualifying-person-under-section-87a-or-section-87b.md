@@ -4,4 +4,4 @@ Subpart 5 of Part 4A applies to a decision to disqualify a person under section 
 
 ## History
 
-- Section 87C: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 87C: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).

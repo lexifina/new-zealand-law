@@ -8,5 +8,5 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 ## History
 
-- Section 87B: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 87B: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87B: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 87B: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

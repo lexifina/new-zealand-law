@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 79M: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 79M(1): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 79M(3): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 79M: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79M(1): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 79M(3): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

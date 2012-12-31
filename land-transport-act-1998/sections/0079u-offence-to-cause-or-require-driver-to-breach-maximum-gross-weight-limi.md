@@ -4,4 +4,4 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 ## History
 
-- Section 79U: inserted, on 22 June 2005, by section 41 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79U: inserted, on 22 June 2005, by section 41 of the Land Transport Amendment Act 2005 (2005 No 77).

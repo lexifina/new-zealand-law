@@ -39,4 +39,4 @@
 - Section 164(2)(e): substituted, on 1 December 2004, by section 5 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 164(2)(ea): inserted, on 1 December 2004, by section 5 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 164(2)(eb): inserted, on 10 May 2011, by section 85(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 164(2)(g): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 164(2)(g): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

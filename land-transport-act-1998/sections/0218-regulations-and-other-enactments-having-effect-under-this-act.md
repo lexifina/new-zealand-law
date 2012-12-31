@@ -55,4 +55,4 @@
 - Section 218(2)(d): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(2)(f): repealed, on 29 June 2009, by section 30(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(4): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 218(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 218(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

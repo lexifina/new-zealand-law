@@ -91,23 +91,23 @@ Without limiting the general power to make rules under section 152, ordinary rul
 ## History
 
 - Section 158(a)(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 158(b)(vi)(A): amended, on 22 June 2005, by section 76(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(vi)(A): amended, on 22 June 2005, by section 76(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(vii): substituted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)(viia): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)(viib): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)(viic): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 158(b)(viii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(viii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 158(b)(ix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(ix): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 158(b)(x): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xi): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xiii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xiv): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xv): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xvi): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xvii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xviii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xx): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(viii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(viii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 158(b)(ix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(ix): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 158(b)(x): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xi): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xiii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xiv): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xv): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xvi): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xvii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xviii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xx): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).

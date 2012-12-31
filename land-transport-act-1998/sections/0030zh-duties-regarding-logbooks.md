@@ -34,8 +34,8 @@
 
 ## History
 
-- Section 30ZH: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZH: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30ZH(1)(a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 30ZH(1)(b): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 30ZH(1A): inserted, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 30ZH(2)(a): amended, on 1 October 2007, by section 6 of the Land Transport Amendment Act 2007 (2007 No 66).
+- Section 30ZH(2)(a): amended, on 1 October 2007, by section 6 of the Land Transport Amendment Act 2007 (2007 No 66).

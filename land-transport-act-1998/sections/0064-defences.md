@@ -58,12 +58,12 @@
 
 ## History
 
-- Section 64(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 64(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 64(1A): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(1A): amended, on 1 November 2009, by section 15(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1A)(a)(ii): amended, on 1 November 2009, by section 15(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1B): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 29 December 2001, by section 5(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 64(3): substituted, on 7 August 2011, by section 28 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 64(3A): inserted, on 22 June 2005, by section 35 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 64(3A): inserted, on 22 June 2005, by section 35 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 64(4)(a): amended, on 29 December 2001, by section 5(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

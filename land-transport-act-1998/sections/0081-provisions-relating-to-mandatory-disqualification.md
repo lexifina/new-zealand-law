@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 81(1): amended, on 1 October 2007, by section 42(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 81(2): amended, on 1 October 2007, by section 42(2)(a) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 81(2): amended, on 1 October 2007, by section 42(2)(b) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 81(1): amended, on 1 October 2007, by section 42(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 81(2): amended, on 1 October 2007, by section 42(2)(a) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 81(2): amended, on 1 October 2007, by section 42(2)(b) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -38,8 +38,8 @@
 
 - Section 32(1)(b): amended, on 10 September 2012, by section 18(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 32(2)(a): amended, on 10 September 2012, by section 18(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 32(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 32(2)(a): amended, on 16 January 2006, by section 21(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 32(2)(b): amended, on 16 January 2006, by section 21(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 32(2)(b)(i): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 32(2)(b)(ii): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(2)(a): amended, on 16 January 2006, by section 21(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(2)(b): amended, on 16 January 2006, by section 21(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(2)(b)(i): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(2)(b)(ii): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).

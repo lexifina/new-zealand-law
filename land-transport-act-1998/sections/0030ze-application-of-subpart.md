@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 30ZE: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZE: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).

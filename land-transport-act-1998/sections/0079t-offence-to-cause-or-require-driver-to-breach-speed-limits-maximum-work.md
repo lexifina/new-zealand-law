@@ -16,4 +16,4 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 ## History
 
-- Section 79T: inserted, on 1 October 2007, by section 40 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79T: inserted, on 1 October 2007, by section 40 of the Land Transport Amendment Act 2005 (2005 No 77).

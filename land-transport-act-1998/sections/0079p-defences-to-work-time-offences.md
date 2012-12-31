@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 79P: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79P: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79P(3): added, on 7 August 2011, by section 42 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79P(4): added, on 7 August 2011, by section 42 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

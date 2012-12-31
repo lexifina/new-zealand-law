@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Land Transport Act 1998.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Search and Surveillance Act 2012 (2012 No  24): section 268
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): section 103
+
+Search and Surveillance Act 2012 (2012 No 24): section 268
 
 Road User Charges Act 2012 (2012 No 1): section 94
 
@@ -110,7 +112,7 @@ Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (20
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1), clause 40(2) Schedule 2
 
-Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
 
 Land Transport Amendment Act 2007
 
@@ -118,7 +120,7 @@ Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Evidence Act 2006 (2006 No 69): section 216
 
-Land Transport Amendment Act (No 2) 2006
+Land Transport Amendment Act (No 2) 2006
 
 Summary Proceedings Amendment Act 2006 (2006 No 13): section 35
 
@@ -150,7 +152,7 @@ Land Transport (Road Safety Enforcement) Amendment Act 2001
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
-Land Transport (Commencement of Repeals) Order (No 2) 1999
+Land Transport (Commencement of Repeals) Order (No 2) 1999
 
 Land Transport (Commencement of Provisions) Order 1999
 

@@ -19,4 +19,4 @@
 ## History
 
 - Section 123(3): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 123(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 123(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).

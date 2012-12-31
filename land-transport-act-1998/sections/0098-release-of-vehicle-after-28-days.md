@@ -73,7 +73,7 @@
 - Section 98(1)(a)(i): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 98(2): amended, on 1 December 2009, by section 25(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4): amended, on 1 December 2009, by section 25(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 98(4)(a): amended, on 16 January 2006, by section 52 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 98(4)(a): amended, on 16 January 2006, by section 52 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 98(5): amended, on 1 December 2009, by section 25(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(6): added, on 1 November 2009, by section 21 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 98(7): added, as section 98(6), on 1 December 2009, by section 25(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

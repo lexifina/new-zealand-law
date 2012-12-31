@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 111(4): amended, on 1 October 2007, by section 61(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 111(4): amended, on 1 October 2007, by section 61(2) of the Land Transport Amendment Act 2005 (2005 No 77).

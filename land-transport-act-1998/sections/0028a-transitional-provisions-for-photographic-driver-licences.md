@@ -4,4 +4,4 @@ Despite section 28(1)(g) and (4), the date of issue of a driver licence continue
 
 ## History
 
-- Section 28A: inserted, on 16 January 2006, by section 15 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28A: inserted, on 16 January 2006, by section 15 of the Land Transport Amendment Act 2005 (2005 No 77).

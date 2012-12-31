@@ -70,14 +70,14 @@
 
 ## History
 
-- Section 95(1)(a): substituted, on 16 January 2006, by section 49(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)(a): substituted, on 16 January 2006, by section 49(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1)(a)(i): amended, on 10 May 2011, by section 57(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)(a)(ii)(B): amended, on 10 May 2011, by section 57(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 95(1)(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 95(1A)(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1A)(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(6)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 95(8): added, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 95(8)(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(8)(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(9): added, on 10 May 2011, by section 57(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -10,4 +10,4 @@ The holder of a transport service licence under which a taxi is operated and the
 
 ## History
 
-- Section 30B: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30B: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).

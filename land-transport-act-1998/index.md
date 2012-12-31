@@ -41,7 +41,7 @@
 
 > Heading: inserted, on 1 December 2009, by section 8 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
-> Heading: inserted, on 16 January 2006, by section 11 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 16 January 2006, by section 11 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 14: False or misleading information not to be given](sections/0014-false-or-misleading-information-not-to-be-given.md)
 - [Section 15: Persons not to impersonate enforcement officers](sections/0015-persons-not-to-impersonate-enforcement-officers.md)
@@ -86,23 +86,23 @@
 
 ### Part 4A: Transport services licensing
 
-> Part 4A: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Part 4A: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 
 #### Subpart 1: Primary responsibilities of holders of transport service licences
 
-> Subpart 1: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 1: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30A: Requirements for vehicles](sections/0030a-requirements-for-vehicles.md)
 - [Section 30B: Provision of identification information in Braille](sections/0030b-provision-of-identification-information-in-braille.md)
 
 #### Subpart 2: Fit and proper person test
 
-> Subpart 2: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 2: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
-> Heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
-> Heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 
 *Assessment criteria*
@@ -120,7 +120,7 @@
 
 #### Subpart 3: Licensing of transport services
 
-> Subpart 3: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 3: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30J: Transport service operators may not carry on certain transport services unless licensed to do so](sections/0030j-transport-service-operators-may-not-carry-on-certain-transport-service.md)
 - [Section 30K: Application for transport service licence](sections/0030k-application-for-transport-service-licence.md)
@@ -134,7 +134,7 @@
 
 #### Subpart 4: Revocation of transport service licences
 
-> Subpart 4: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 4: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30S: When Agency may revoke transport service licence](sections/0030s-when-agency-may-revoke-transport-service-licence.md)
 - [Section 30T: Procedure Agency must follow before revoking transport service licence](sections/0030t-procedure-agency-must-follow-before-revoking-transport-service-licence.md)
@@ -142,7 +142,7 @@
 
 #### Subpart 5: Adverse decisions
 
-> Subpart 5: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 5: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30V: Interpretation](sections/0030v-interpretation.md)
 - [Section 30W: Agency to notify proposal to make adverse decision](sections/0030w-agency-to-notify-proposal-to-make-adverse-decision.md)
@@ -151,14 +151,14 @@
 
 ### Part 4B: Work time and logbooks
 
-> Part 4B: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Part 4B: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30Z: Application of Part](sections/0030z-application-of-part.md)
 - [Section 30ZA: Agency may grant exemptions or approve alternative fatigue management schemes](sections/0030za-agency-may-grant-exemptions-or-approve-alternative-fatigue-management.md)
 
 #### Subpart 1: Work time
 
-> Subpart 1: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 1: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30ZB: Application of subpart](sections/0030zb-application-of-subpart.md)
 - [Section 30ZC: Limits on work time](sections/0030zc-limits-on-work-time.md)
@@ -166,7 +166,7 @@
 
 #### Subpart 2: Logbooks
 
-> Subpart 2: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 2: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30ZE: Application of subpart](sections/0030ze-application-of-subpart.md)
 - [Section 30ZF: Drivers must maintain logbooks](sections/0030zf-drivers-must-maintain-logbooks.md)
@@ -175,7 +175,7 @@
 
 #### Subpart 3: Evidence in proceedings
 
-> Subpart 3: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 3: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30ZI: Evidence in proceedings for offences against subpart 1 or subpart 2](sections/0030zi-evidence-in-proceedings-for-offences-against-subpart-1-or-subpart-2.md)
 
@@ -291,7 +291,7 @@
 
 ### Part 6A: Offences relating to transport services and penalties
 
-> Part 6A: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Part 6A: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 79A: Offence to carry on transport service without licence](sections/0079a-offence-to-carry-on-transport-service-without-licence.md)
 - [Section 79B: Provision of incorrect information](sections/0079b-provision-of-incorrect-information.md)
@@ -309,12 +309,12 @@
 
 ### Part 6B: Offences relating to work time and logbooks
 
-> Part 6B: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Part 6B: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 
 #### Subpart 1: Work time
 
-> Subpart 1: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 1: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 79N: Failure to keep or produce records or comply with conditions of exemption or approval](sections/0079n-failure-to-keep-or-produce-records-or-comply-with-conditions-of-exempt.md)
 - [Section 79O: Failure to comply with prescribed work time restrictions or rest time requirements](sections/0079o-failure-to-comply-with-prescribed-work-time-restrictions-or-rest-time.md)
@@ -323,7 +323,7 @@
 
 #### Subpart 2: Logbooks
 
-> Subpart 2: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 2: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 79Q: Failure to discharge duties regarding logbooks](sections/0079q-failure-to-discharge-duties-regarding-logbooks.md)
 - [Section 79R: Offences and proceedings concerning logbooks](sections/0079r-offences-and-proceedings-concerning-logbooks.md)
@@ -331,7 +331,7 @@
 
 ### Part 6C: Offences relating to chain of responsibility
 
-> Part 6C: inserted, on 1 October 2007, by section 40 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Part 6C: inserted, on 1 October 2007, by section 40 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 79T: Offence to cause or require driver to breach speed limits, maximum work time, or rest time requirements](sections/0079t-offence-to-cause-or-require-driver-to-breach-speed-limits-maximum-work.md)
 - [Section 79U: Offence to cause or require driver to breach maximum gross weight limits](sections/0079u-offence-to-cause-or-require-driver-to-breach-maximum-gross-weight-limi.md)
@@ -339,11 +339,11 @@
 
 ### Part 7: Disqualification, demerit points, licence suspension, and vehicle impoundment
 
-> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
 
-> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
 
-> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 > Heading: inserted, on 1 December 2009, by section 26 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
@@ -563,11 +563,11 @@
 
 ### Part 13: Land transport strategies
 
-> Part 13: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Part 13: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 *National land transport strategy*
@@ -592,7 +592,7 @@
 
 ### Part 14: Administrative provisions
 
-> Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Heading: repealed, on 1 December 2004, by section 11(1)(f) of the Land Transport Amendment Act 2004 (2004 No 96).
 

@@ -26,4 +26,4 @@
 
 - Section 104(1)(c): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 104(2): amended, on 10 May 2011, by section 65 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 104(3): substituted, on 22 June 2005, by section 58 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 104(3): substituted, on 22 June 2005, by section 58 of the Land Transport Amendment Act 2005 (2005 No 77).

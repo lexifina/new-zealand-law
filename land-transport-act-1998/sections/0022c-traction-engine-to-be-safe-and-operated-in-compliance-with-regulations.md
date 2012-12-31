@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 22C: inserted, on 16 January 2006, by section 11 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 22C: inserted, on 16 January 2006, by section 11 of the Land Transport Amendment Act 2005 (2005 No 77).

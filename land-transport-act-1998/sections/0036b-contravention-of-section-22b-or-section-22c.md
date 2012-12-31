@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 36B: inserted, on 16 January 2006, by section 24 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 36B: inserted, on 16 January 2006, by section 24 of the Land Transport Amendment Act 2005 (2005 No 77).

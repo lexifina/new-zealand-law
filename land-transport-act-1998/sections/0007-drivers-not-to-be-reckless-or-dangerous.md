@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 7(1): substituted, on 22 June 2005, by section 6(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 7(2): amended, on 22 June 2005, by section 6(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 7(1): substituted, on 22 June 2005, by section 6(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 7(2): amended, on 22 June 2005, by section 6(2) of the Land Transport Amendment Act 2005 (2005 No 77).

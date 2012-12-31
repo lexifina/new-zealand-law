@@ -4,4 +4,4 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 ## History
 
-- Section 128B: inserted, on 1 October 2007, by section 69 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 128B: inserted, on 1 October 2007, by section 69 of the Land Transport Amendment Act 2005 (2005 No 77).

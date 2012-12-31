@@ -92,7 +92,7 @@
 
 ## History
 
-- Section 96A: inserted, on 1 October 2007, by section 51 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96A: inserted, on 1 October 2007, by section 51 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96A(2)(a)(i): amended, on 1 December 2009, by section 23(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2)(a)(ii): amended, on 1 December 2009, by section 23(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2)(c): substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).

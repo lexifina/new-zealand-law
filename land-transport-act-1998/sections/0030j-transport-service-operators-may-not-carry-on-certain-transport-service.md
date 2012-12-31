@@ -12,4 +12,4 @@ A transport service operator may not carry on any of the following transport ser
 
 ## History
 
-- Section 30J: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30J: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).

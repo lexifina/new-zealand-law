@@ -12,4 +12,4 @@ If an offence is committed against this Part by a person as the employee, agent,
 
 ## History
 
-- Section 79J: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79J: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).

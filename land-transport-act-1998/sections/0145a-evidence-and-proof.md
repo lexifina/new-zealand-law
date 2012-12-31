@@ -12,10 +12,10 @@ In any proceedings for an offence against Part 6A,—
 
 ## History
 
-- Section 145A: inserted, on 1 October 2007, by section 73 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 145A: inserted, on 1 October 2007, by section 73 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 145A(b): amended, on 10 May 2011, by section 78(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 145A(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 145A(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 145A(c): amended, on 10 May 2011, by section 78(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 145A(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 145A(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 145A(d): amended, on 10 May 2011, by section 78(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 145A(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 145A(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

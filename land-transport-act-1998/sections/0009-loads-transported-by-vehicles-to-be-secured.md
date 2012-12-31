@@ -4,4 +4,4 @@ A person operating a motor vehicle on a road, and any person loading that vehicl
 
 ## History
 
-- Section 9: amended, on 22 June 2005, by section 8 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 9: amended, on 22 June 2005, by section 8 of the Land Transport Amendment Act 2005 (2005 No 77).

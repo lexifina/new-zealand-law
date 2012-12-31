@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 33A: inserted, on 22 June 2005, by section 22 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 33A: inserted, on 22 June 2005, by section 22 of the Land Transport Amendment Act 2005 (2005 No 77).

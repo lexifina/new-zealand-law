@@ -32,6 +32,6 @@
 - Section 58(1)(b): amended, on 9 August 2011, by section 12(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 58(1A): inserted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 58(3): amended, on 16 January 2006, by section 32(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 58(3)(b): amended, on 16 January 2006, by section 32(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 58(3A): inserted, on 16 January 2006, by section 32(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 58(3): amended, on 16 January 2006, by section 32(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 58(3)(b): amended, on 16 January 2006, by section 32(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 58(3A): inserted, on 16 January 2006, by section 32(3) of the Land Transport Amendment Act 2005 (2005 No 77).

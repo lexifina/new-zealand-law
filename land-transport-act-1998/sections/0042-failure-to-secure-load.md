@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 42(1): amended, on 22 June 2005, by section 26 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 42(1): amended, on 22 June 2005, by section 26 of the Land Transport Amendment Act 2005 (2005 No 77).

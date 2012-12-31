@@ -2,19 +2,19 @@
 
 *Made under s 214*
 
-### Part 1: Provisions of Transport Act 1962 repealed on 1 March 1999
+### Part 1: Provisions of Transport Act 1962 repealed on 1 March 1999
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Part 2: Provisions of Transport (Vehicle and Driver Registration and Licensing) Act 1986 repealed on 1 March 1999
+### Part 2: Provisions of Transport (Vehicle and Driver Registration and Licensing) Act 1986 repealed on 1 March 1999
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Part 3: Land Transport Acts repealed on 1 March 1999
+### Part 3: Land Transport Acts repealed on 1 March 1999
 
-### Land Transport Act 1993 (1993 No 88)
+### Land Transport Act 1993 (1993 No 88)
 
-### Land Transport Amendment Act 1995 (1995 No 43)
+### Land Transport Amendment Act 1995 (1995 No 43)
 
 ### Part 4: Land Transport enactments repealed on date or dates appointed by Order in Council
 
@@ -50,7 +50,7 @@
 
 ### Land Transport Amendment Act 1997
 
-- **(14)** Land Transport Amendment Act 1997 (1997 No 4) (which relates to the transfer of staff).
+- **(14)** Land Transport Amendment Act 1997 (1997 No 4) (which relates to the transfer of staff).
 
 ### Part 5: Enactments repealed on date or dates appointed by Order in Council
 

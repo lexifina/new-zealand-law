@@ -56,9 +56,9 @@
 
 ## History
 
-- Section 28(1)(g): amended, on 16 January 2006, by section 14(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 28(4): amended, on 16 January 2006, by section 14(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 28(4A): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 28(4B): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 28(4C): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 28(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 28(1)(g): amended, on 16 January 2006, by section 14(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(4): amended, on 16 January 2006, by section 14(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(4A): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(4B): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(4C): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

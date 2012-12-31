@@ -4,4 +4,4 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 
 ## History
 
-- Section 12: amended, on 22 June 2005, by section 10 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 12: amended, on 22 June 2005, by section 10 of the Land Transport Amendment Act 2005 (2005 No 77).

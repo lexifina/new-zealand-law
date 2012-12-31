@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 61(1): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(1): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2)(b): amended, on 9 August 2011, by section 12(4) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 61(2)(b): amended, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -50,9 +50,9 @@
 - Section 61(2A): inserted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2A): amended, on 10 May 2011, by section 27(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(3): amended, on 10 May 2011, by section 27(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 61(3)(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3)(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3AA): inserted, on 10 May 2011, by section 27(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 61(3A): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3A): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3A): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 61(3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3C): inserted, on 10 May 2011, by section 27(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

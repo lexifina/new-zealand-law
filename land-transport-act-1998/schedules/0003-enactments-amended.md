@@ -18,15 +18,15 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
+### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Civil Defence Act 1983 (1983 No 46)
+### Civil Defence Act 1983 (1983 No 46)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Conservation Act 1987 (1987 No 65) (RS Vol 36, p 1)
+### Conservation Act 1987 (1987 No 65) (RS Vol 36, p 1)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -46,7 +46,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Gaming and Lotteries Act 1977 (1977 No 84) (RS Vol 33, p 17)
+### Gaming and Lotteries Act 1977 (1977 No 84) (RS Vol 33, p 17)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -58,7 +58,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
+### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -66,15 +66,15 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Juries Act 1981 (1981 No 23)
+### Juries Act 1981 (1981 No 23)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Litter Act 1979 (1979 No 41)
+### Litter Act 1979 (1979 No 41)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
+### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -90,7 +90,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### National Parks Act 1980 (1980 No 66) (RS Vol 36, p 517)
+### National Parks Act 1980 (1980 No 66) (RS Vol 36, p 517)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -106,7 +106,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -114,11 +114,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Reserves Act 1977 (1977 No 66) (RS Vol 36, p 603)
+### Reserves Act 1977 (1977 No 66) (RS Vol 36, p 603)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Resource Management Act 1991 (1991 No 69) (RS Vol 32, p 131)
+### Resource Management Act 1991 (1991 No 69) (RS Vol 32, p 131)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -126,11 +126,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
+### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transit New Zealand Act 1989 (1989 No 75)
+### Transit New Zealand Act 1989 (1989 No 75)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -146,14 +146,14 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transport Services Licensing Act 1989 (1989 No 74)
+### Transport Services Licensing Act 1989 (1989 No 74)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6)
+### Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
+### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 *Amendment(s) incorporated in the Act(s).*

@@ -35,4 +35,4 @@
 ## History
 
 - Section 5(1)(c): amended, on 10 September 2012, by section 5 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 5(5)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 5(5)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

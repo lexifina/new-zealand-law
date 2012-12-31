@@ -20,9 +20,9 @@
 
 ## History
 
-- Section 209(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 209(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
+- Section 209(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 209(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 - Section 209(2A): inserted, on 7 August 2011, by section 91 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 209(2B): inserted, on 7 August 2011, by section 91 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 209(2C): inserted, on 7 August 2011, by section 91 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 209(4): added, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
+- Section 209(4): added, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

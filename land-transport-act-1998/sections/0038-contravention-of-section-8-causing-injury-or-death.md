@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 38(1A): inserted, on 22 June 2005, by section 25(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 38(2): amended, on 22 June 2005, by section 25(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 38(1A): inserted, on 22 June 2005, by section 25(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 38(2): amended, on 22 June 2005, by section 25(2) of the Land Transport Amendment Act 2005 (2005 No 77).

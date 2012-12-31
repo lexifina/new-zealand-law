@@ -8,7 +8,7 @@ The Agency may require an applicant for a driver licence and holders of driver l
 
 ## History
 
-- Section 26: substituted, on 16 January 2006, by section 13 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 26: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26: substituted, on 16 January 2006, by section 13 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 26: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

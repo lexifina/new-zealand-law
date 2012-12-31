@@ -64,14 +64,14 @@
 
 ## History
 
-- Section 99 heading: amended, on 16 January 2006, by section 53(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(1): substituted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99 heading: amended, on 16 January 2006, by section 53(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(1): substituted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1)(b)(via): inserted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 99(1)(b)(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 99(1A): inserted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(2)(a): amended, on 16 January 2006, by section 53(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(a): substituted, on 16 January 2006, by section 53(4) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(1A): inserted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(2)(a): amended, on 16 January 2006, by section 53(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(a): substituted, on 16 January 2006, by section 53(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).

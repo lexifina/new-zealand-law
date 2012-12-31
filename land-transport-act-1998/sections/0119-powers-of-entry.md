@@ -42,7 +42,7 @@
 
 - Section 119(2A): inserted, on 1 October 2012, by section 268(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(3): replaced, on 1 October 2012, by section 268(3) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 119(4): amended, on 1 October 2007, by section 67(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(4): amended, on 1 October 2007, by section 67(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 119(5): amended, on 1 October 2012, by section 268(4) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 119(5): amended, on 1 October 2007, by section 67(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(5): amended, on 1 October 2007, by section 67(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 119(6): replaced, on 1 October 2012, by section 268(5) of the Search and Surveillance Act 2012 (2012 No 24).

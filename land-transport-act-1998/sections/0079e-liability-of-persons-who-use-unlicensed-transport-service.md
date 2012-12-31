@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 79E: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79E: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
