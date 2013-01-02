@@ -18,6 +18,8 @@
 
 | Chondrichthyes (cartilaginous fishes)— |  |  |
 | --- | --- | --- |
+|  | Carcharhiniformes (ground sharks)— |  |
+|  |  | Oceanic whitetip shark (*Carcharhinus longimanus*) |
 |  | Lamniformes (mackerel sharks)— |  |
 |  |  | Basking shark (*Cetorhinus maximus*) |
 |  |  | Deepwater nurse shark (*Odontaspis ferox*) |
@@ -31,6 +33,8 @@
 |  | Perciformes (perch-like fishes)— |  |
 |  |  | Giant grouper (Queensland grouper) (*Epinephelus lanceolatus*) |
 |  |  | Spotted black grouper (*Epinephelus daemelii*) |
+
+> Schedule 7A: amended, on 3 January 2013, by clause 3 of the Wildlife (Oceanic Whitetip Shark) Order 2012 (SR 2012/356).
 
 > Schedule 7A: amended, on 16 December 2010, by clause 3 of the Wildlife (Basking Shark) Order 2010 (SR 2010/411).
 

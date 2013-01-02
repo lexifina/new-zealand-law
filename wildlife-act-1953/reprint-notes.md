@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Wildlife Act 1953.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 3 January 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,13 +80,15 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Wildlife (Oceanic Whitetip Shark) Order 2012
+
 Biosecurity Law Reform Act 2012 (2012 No 73): section 91
 
 Search and Surveillance Act 2012 (2012 No 24): section 309
 
-Wildlife (Canada Goose) Order 2011 (SR 2011/128): clauses 3, 4
+Wildlife (Canada Goose) Order 2011
 
-Wildlife (Basking Shark) Order 2010 (SR 2010/411): clause 3
+Wildlife (Basking Shark) Order 2010
 
 Wildlife Order 2010 (SR 2010/159): clause 3
 
@@ -110,13 +112,13 @@ Wildlife (Penalties and Related Matters) Amendment Act 2000
 
 Interpretation Act 1999 (1999 No 85): section 38(1)
 
-Wildlife Order (No 2) 1996 (SR 1996/258): clause 2
+Wildlife Order (No 2) 1996
 
 Wildlife Amendment Act (No 2) 1996
 
 Fisheries Act 1996 (1996 No 88): section 316(1)
 
-Wildlife Order 1996 (SR 1996/95): clause 2
+Wildlife Order 1996
 
 Conservation Amendment Act (No 2) 1996 (1996 No 14): section 8
 
@@ -139,9 +141,9 @@ State Sector Act 1988 (1988 No 20): section 88(1)
 
 Conservation Act 1987 (1987 No 65): section 65(1)
 
-Wildlife Order (No 2) 1986 (SR 1986/330): clause 3
+Wildlife Order (No 2) 1986
 
-Wildlife Order 1986 (SR 1986/7): clause 4
+Wildlife Order 1986
 
 Wildlife Amendment Act 1983 (1983 No 48)
 
@@ -169,7 +171,7 @@ Protected Objects Act 1975 (1975 No 41): section 24(a)
 
 Wildlife Amendment Act 1973 (1973 No 99)
 
-Wildlife (Cape Barren Goose) Order 1973 (SR 1973/210): clause 3
+Wildlife (Cape Barren Goose) Order 1973
 
 Wildlife (Canada Goose) Order 1973 (SR 1973/2): clause 2
 
@@ -181,9 +183,9 @@ Wildlife Amendment Act 1971 (1971 No 140)
 
 Mining Act 1971 (1971 No 25): section 247(1)
 
-Wildlife Order (No 2) 1970 (SR 1970/208): clause 3
+Wildlife Order (No 2) 1970
 
-Wildlife Order 1970 (SR 1970/124): clauses 3–5
+Wildlife Order 1970
 
 Wildlife Amendment Act 1968 (1968 No 120)
 
@@ -195,7 +197,7 @@ Animals Protection Act 1960 (1960 No 30): section 21(1)
 
 Wildlife Amendment Act 1959 (1959 No 49)
 
-Wildlife (Canada Goose) Order 1959 (SR 1959/43): clause 2
+Wildlife (Canada Goose) Order 1959 (SR 1959/43)
 
 Wildlife Amendment Act 1956 (1956 No 5)
 
