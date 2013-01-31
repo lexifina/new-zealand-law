@@ -40,6 +40,8 @@ Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, section 15(3) and 
 
 Ngāti Whare Claims Settlement Act 2012, section 13(3) to (6)
 
+Ngāti Whātua Ōrākei Claims Settlement Act 2012, section 13(4) and (5)
+
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, section 10(4) and (5)
 
 Pouakani Claims Settlement Act 2000, section 12(3) and (4)
@@ -56,35 +58,37 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
-> Schedule 3: amended, on 20 November 2012, by section 15(2) of the Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90).
+> Schedule 3: amended, on 1 February 2013, by section 14 of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 
-> Schedule 3: amended, on 1 August 2012, by section 14(2) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
+> Schedule 3: amended, on 20 November 2012, by section 15 of the Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90).
 
-> Schedule 3: amended, on 1 August 2012, by section 16(2) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
+> Schedule 3: amended, on 1 August 2012, by section 14 of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
 
-> Schedule 3: amended, on 1 August 2012, by section 12(2) of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
+> Schedule 3: amended, on 1 August 2012, by section 16 of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 
-> Schedule 3: amended, on 31 July 2012, by section 15(2) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
+> Schedule 3: amended, on 1 August 2012, by section 12 of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
 
-> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+> Schedule 3: amended, on 31 July 2012, by section 15 of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 
-> Schedule 3: amended, on 6 April 2012, by section 15(2) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
+> Schedule 3: amended, on 6 April 2012, by section 14 of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 
-> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+> Schedule 3: amended, on 6 April 2012, by section 15 of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
 
-> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
+> Schedule 3: amended, on 6 April 2012, by section 14 of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 
-> Schedule 3: amended, on 16 December 2010, by section 14(2) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
+> Schedule 3: amended, on 6 April 2012, by section 14 of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
+
+> Schedule 3: amended, on 16 December 2010, by section 14 of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 
 > Schedule 3: amended, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 
-> Schedule 3: amended, on 5 August 2009, by section 11(2) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
+> Schedule 3: amended, on 5 August 2009, by section 11 of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 
 > Schedule 3: amended, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
 > Schedule 3: amended, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 
-> Schedule 3: amended, on 30 September 2008, by section 33(2) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
+> Schedule 3: amended, on 30 September 2008, by section 33 of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
 
 ## History
 

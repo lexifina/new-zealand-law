@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Treaty of Waitangi Act 1975.
-The reprint incorporates all the amendments to the Act as at 20 November 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,15 +80,17 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): section 14
+
 Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90): section 15
 
-Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55): section 14(2)
+Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55): section 14
 
-Rongowhakaata Claims Settlement Act 2012 (2012 No 54): section 16(2)
+Rongowhakaata Claims Settlement Act 2012 (2012 No 54): section 16
 
-Ngāti Mākino Claims Settlement Act 2012 (2012 No 53): section 12(2)
+Ngāti Mākino Claims Settlement Act 2012 (2012 No 53): section 12
 
-Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52): section 15(2)
+Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52): section 15
 
 Ngati Porou Claims Settlement Act 2012 (2012 No 31): section 14
 
