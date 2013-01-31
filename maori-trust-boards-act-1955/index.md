@@ -11,7 +11,7 @@
 
 > Heading: repealed, on 26 September 2006, pursuant to section 96(2) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 
-> Heading: repealed, on 24 April 1996, pursuant to section 34(1) of the Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
+> Heading: repealed, on 24 April 1996, pursuant to section 34(1) of the Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
 
 > Heading: repealed, on 30 April 1999, pursuant to section 28(4)(a) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 
@@ -33,7 +33,7 @@
 *Ngaitahu Maori Trust Board*
 
 - [Section 6: Ngaitahu Maori Trust Board](sections/0006-ngaitahu-maori-trust-board.md) *(repealed)*
-- [Section 6A: Ngati Whatua o Orakei Maori Trust Board](sections/0006a-ngati-whatua-o-orakei-maori-trust-board.md)
+- [Section 6A: Ngati Whatua o Orakei Maori Trust Board](sections/0006a-ngati-whatua-o-orakei-maori-trust-board.md) *(repealed)*
 
 *Tainui Maori Trust Board*
 

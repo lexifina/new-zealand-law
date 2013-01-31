@@ -1,9 +1,7 @@
 # Section 6A: Ngati Whatua o Orakei Maori Trust Board
 
-- **(1)** The body corporate constituted by section 4 of the Orakei Block (Vesting and Use) Act 1978, under the name of the Ngati Whatua of Orakei Maori Trust Board, shall continue to exist and shall henceforth be known as the Ngati Whatua o Orakei Maori Trust Board.
-
-- **(2)** Subject to the provisions of the Orakei Act 1991, the provisions of this Act shall apply to the Ngati Whatua o Orakei Maori Trust Board.
+*[repealed]*
 
 ## History
 
-- Section 6A: inserted, on 9 December 1991, by section 39 of the Orakei Act 1991 (1991 No 122).
+- Section 6A: repealed, on 1 February 2013, by section 101 of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
