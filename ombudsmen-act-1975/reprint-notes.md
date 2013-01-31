@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Ombudsmen Act 1975.
-The reprint incorporates all the amendments to the Act as at 31 December 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -79,6 +79,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Callaghan Innovation Act 2012 (2012 No 94): section 21
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 4
 

@@ -282,6 +282,8 @@ Broadcasting Standards Authority
 
 Building Practitioners Board
 
+Callaghan Innovation
+
 Careers New Zealand
 
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
@@ -597,6 +599,8 @@ Te Waka Toi
 > Schedule 1 Part 2 Building Practitioners Board: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 
 > Schedule 1 Part 2 Business Development Boards established pursuant to the Business Development Boards Act 1991: repealed, on 22 October 2003, by section 4(1) of the Business Development Boards Act Repeal Act 2003 (2003 No 64).
+
+> Schedule 1 Part 2 Callaghan Innovation: inserted, on 1 February 2013, by section 21 of the Callaghan Innovation Act 2012 (2012 No 94).
 
 > Schedule 1 Part 2 Canteen Fund Board: repealed, on 1 October 1987, by section 5(3) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 
