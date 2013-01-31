@@ -11,6 +11,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Accident Compensation Corporation |  |  |  |  |  |  |  |
+| Callaghan Innovation |  |  |  |  |  |  |  |
 | Careers New Zealand |  |  |  |  |  |  |  |
 | Civil Aviation Authority of New Zealand |  |  |  |  |  |  |  |
 | District Health Boards |  |  |  |  |  |  |  |
@@ -22,7 +23,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |  |  |
-| Maritime Safety Authority of New Zealand |  |  |  |  |  |  |  |
+| Maritime New Zealand |  |  |  |  |  |  |  |
 | New Zealand Antarctic Institute |  |  |  |  |  |  |  |
 | New Zealand Blood Service |  |  |  |  |  |  |  |
 | New Zealand Fire Service Commission |  |  |  |  |  |  |  |
@@ -36,6 +37,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Social Workers Registration Board |  |  |  |  |  |  |  |
 | Sport and Recreation New Zealand |  |  |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
+
+> Schedule 1 Part 1 Callaghan Innovation: inserted, on 1 February 2013, by section 21 of the Callaghan Innovation Act 2012 (2012 No 94).
 
 > Schedule 1 Part 1 Career Services: repealed, on 30 August 2011, by section 47(2) of the Education Amendment Act 2011 (2011 No 66).
 
@@ -60,6 +63,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+
+> Schedule 1 Part 1 Maritime New Zealand: amended, on 1 July 2005, pursuant to section 11(1)(a) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 
 > Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 

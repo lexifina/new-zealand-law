@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Crown Entities Act 2004.
-The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Callaghan Innovation Act 2012 (2012 No 94): section 21
+
 Charities Amendment Act (No 2) 2012 (2012 No 43): section 16(2)
 
 Mental Health Commission Amendment Act 2012 (2012 No 42): section 7(2)
@@ -125,3 +127,5 @@ Securities Amendment Act 2006 (2006 No 46): section 25
 New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63): section 5(2)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+
+Maritime Transport Amendment Act 2004 (2004 No 98): section 11(1)(a)
