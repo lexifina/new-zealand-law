@@ -46,7 +46,7 @@ Wild Animal Control Act 1977
 
 Wildlife Act 1953
 
-> Schedule 1: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+> Schedule 1: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 > Schedule 1: amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 

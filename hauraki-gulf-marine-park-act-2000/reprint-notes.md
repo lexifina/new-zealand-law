@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Hauraki Gulf Marine Park Act 2000.
-The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 8 February 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,9 +80,11 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): section 55
+
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
 Walking Access Act 2008 (2008 No 101): section 82
 
