@@ -1,4 +1,4 @@
-# Section 5
+# Section 5: Consequential amendment and repeal
 
 *[repealed]*
 
