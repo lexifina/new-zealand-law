@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tax Administration Amendment Act 2013
+
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): sections 170(1)–(3), (5), (6), 171(1), (2), (4), 172–175, 178, 182, 186–188, 194–196, 199, 202–205
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): section 16(2)

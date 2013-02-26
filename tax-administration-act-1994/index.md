@@ -378,6 +378,7 @@
 ### Part 4: Secrecy
 
 - [Section 81: Officers to maintain secrecy](sections/0081-officers-to-maintain-secrecy.md)
+- [Section 81A: Disclosure of information under approved information sharing agreement](sections/0081a-disclosure-of-information-under-approved-information-sharing-agreement.md)
 - [Section 81BA: Government agency communication](sections/0081ba-government-agency-communication.md)
 - [Section 81B: Disclosure of information concerning tax advisor or person acting as tax agent](sections/0081b-disclosure-of-information-concerning-tax-advisor-or-person-acting-as-t.md)
 - [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
