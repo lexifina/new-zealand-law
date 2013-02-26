@@ -6,7 +6,7 @@
 
 - **(3)** An agreement entered into under subsection (2) may be varied by the Registrar-General and the chief executive.
 
-- **(4)** The Registrar-General may disclose birth information, death information, marriage information, civil union information, and name change information to the chief executive only in accordance with Schedule 1A and an agreement entered into under subsection (2).
+- **(4)** The Registrar-General may disclose birth information, death information, marriage information, civil union information, and name change information to the chief executive under this section only in accordance with Schedule 1A and an agreement entered into under subsection (2).
 
 - **(4A)** Sections 74, 75A(2)(b), 75B(2), and 75D(2) do not apply if this section applies.
 
@@ -21,6 +21,7 @@
 - Section 78A heading: amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(1): amended, on 24 January 2009, by section 29(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(1): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 78A(4): amended, on 27 February 2013, by section 4 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013 (2013 No 3).
 - Section 78A(4): amended, on 24 January 2009, by section 29(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(4): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(4A): inserted, on 24 January 2009, by section 29(4) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

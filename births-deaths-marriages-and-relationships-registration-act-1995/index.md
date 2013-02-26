@@ -140,6 +140,7 @@
 - [Section 77: Restrictions on searches where error relating to person's sex has been corrected or sexual assignment or reassignment has been registered](sections/0077-restrictions-on-searches-where-error-relating-to-person-s-sex-has-been.md)
 - [Section 78: Restrictions on searches relating to new names of certain witnesses, etc](sections/0078-restrictions-on-searches-relating-to-new-names-of-certain-witnesses-et.md)
 - [Section 78A: Disclosure of birth information, death information, marriage information, civil union information, and name change information to certain specified agencies for certain purposes](sections/0078a-disclosure-of-birth-information-death-information-marriage-information.md)
+- [Section 78AA: Disclosure of birth information, death information, marriage information, civil union information, and name change information under approved information sharing agreement](sections/0078aa-disclosure-of-birth-information-death-information-marriage-information.md)
 - [Section 78B: Information matching to trace unregistered births](sections/0078b-information-matching-to-trace-unregistered-births.md)
 - [Section 78C: Disclosure of statistical information](sections/0078c-disclosure-of-statistical-information.md)
 - [Section 78D: Registrar-General may share name change information and death information with foreign registration authorities](sections/0078d-registrar-general-may-share-name-change-information-and-death-informat.md)
