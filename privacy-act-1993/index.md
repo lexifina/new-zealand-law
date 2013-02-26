@@ -159,6 +159,112 @@
 - [Section 95: Disclosures of information, etc](sections/0095-disclosures-of-information-etc.md)
 - [Section 96: Proceedings privileged](sections/0096-proceedings-privileged.md)
 
+### Part 9A: Information sharing
+
+> Part 9A: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+
+#### Subpart 1: Preliminary matters
+
+> Subpart 1: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+- [Section 96A: Purpose of Part](sections/0096a-purpose-of-part.md)
+- [Section 96B: Relationship between this Part and other law relating to information sharing](sections/0096b-relationship-between-this-part-and-other-law-relating-to-information-s.md)
+- [Section 96C: Interpretation](sections/0096c-interpretation.md)
+
+#### Subpart 2: Information sharing agreements
+
+> Subpart 2: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+
+*Authority for information sharing*
+
+- [Section 96D: Information sharing between agencies](sections/0096d-information-sharing-between-agencies.md)
+- [Section 96E: Information sharing within agencies](sections/0096e-information-sharing-within-agencies.md)
+
+*Parties*
+
+- [Section 96F: Parties to information sharing agreement](sections/0096f-parties-to-information-sharing-agreement.md)
+- [Section 96G: Representative parties](sections/0096g-representative-parties.md)
+
+*Lead agency*
+
+- [Section 96H: Determining which party is lead agency](sections/0096h-determining-which-party-is-lead-agency.md)
+
+*Form and content*
+
+- [Section 96I: Form and content of information sharing agreement](sections/0096i-form-and-content-of-information-sharing-agreement.md)
+
+*Approval of information sharing agreements*
+
+- [Section 96J: Governor-General may approve information sharing agreement by Order in Council](sections/0096j-governor-general-may-approve-information-sharing-agreement-by-order-in.md)
+- [Section 96K: Requirements for Order in Council](sections/0096k-requirements-for-order-in-council.md)
+- [Section 96L: Further provisions about Order in Council](sections/0096l-further-provisions-about-order-in-council.md)
+- [Section 96M: Application of Acts and Regulations Publication Act 1989 and Regulations (Disallowance) Act 1989](sections/0096m-application-of-acts-and-regulations-publication-act-1989-and-regulatio.md)
+
+*Procedure for recommending Order in Council*
+
+- [Section 96N: Matters to which relevant Minister must have regard before recommending Order in Council](sections/0096n-matters-to-which-relevant-minister-must-have-regard-before-recommendin.md)
+- [Section 96O: Consultation on proposed information sharing agreement](sections/0096o-consultation-on-proposed-information-sharing-agreement.md)
+
+*Commissioner's report on approved information sharing agreement*
+
+- [Section 96P: Commissioner may prepare and publish report on approved information sharing agreement](sections/0096p-commissioner-may-prepare-and-publish-report-on-approved-information-sh.md)
+
+#### Subpart 3: Matters relating to operation of approved information sharing agreements
+
+> Subpart 3: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+> Heading: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+
+*Notice of adverse action*
+
+- [Section 96Q: Requirement to give notice of adverse action](sections/0096q-requirement-to-give-notice-of-adverse-action.md)
+- [Section 96R: When requirement to give notice of adverse action applies](sections/0096r-when-requirement-to-give-notice-of-adverse-action-applies.md)
+
+*Responsibilities of lead agency*
+
+- [Section 96S: Responsibilities of lead agency](sections/0096s-responsibilities-of-lead-agency.md)
+- [Section 96T: Report of lead agency](sections/0096t-report-of-lead-agency.md)
+- [Section 96U: Commissioner may specify frequency of reporting by lead agency](sections/0096u-commissioner-may-specify-frequency-of-reporting-by-lead-agency.md)
+
+*Amendment of approved information sharing agreements*
+
+- [Section 96V: Amendment of approved information sharing agreement](sections/0096v-amendment-of-approved-information-sharing-agreement.md)
+
+*Review of approved information sharing agreement*
+
+- [Section 96W: Review of operation of approved information sharing agreement](sections/0096w-review-of-operation-of-approved-information-sharing-agreement.md)
+- [Section 96X: Report on findings of review](sections/0096x-report-on-findings-of-review.md)
+- [Section 96Y: Relevant Minister must present to House of Representatives copy of report under section 96X(1) and report setting out Government's response](sections/0096y-relevant-minister-must-present-to-house-of-representatives-copy-of-rep.md)
+
+#### Subpart 4: Miscellaneous
+
+> Subpart 4: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+
+- [Section 96Z: Power to amend Schedule 2A](sections/0096z-power-to-amend-schedule-2a.md)
+
 ### Part 10: Information matching
 
 
@@ -243,6 +349,8 @@
 *Amendments, repeals, and revocations*
 
 - [Section 129: Amendments, repeals, and revocations](sections/0129-amendments-repeals-and-revocations.md)
+- [Section 129A: Amendment relating to Legislation Act 2012](sections/0129a-amendment-relating-to-legislation-act-2012.md)
+- [Section 129B: New section 96M substituted](sections/0129b-new-section-96m-substituted.md)
 
 *Transitional provisions and savings*
 

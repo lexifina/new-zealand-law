@@ -112,7 +112,7 @@ The information privacy principles are as follows:
 |  |  | (ii) | for the enforcement of a law imposing a pecuniary penalty; or |
 |  |  | (iii) | for the protection of the public revenue; or |
 |  |  | (iv) | for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or |
-|  | (d) | that the use of the information for that other purpose is necessary to prevent or lessen a serious and imminent threat to— |  |
+|  | (d) | that the use of the information for that other purpose is necessary to prevent or lessen a serious threat (as defined in section 2(1)) to— |  |
 |  |  | (i) | public health or public safety; or |
 |  |  | (ii) | the life or health of the individual concerned or another individual; or |
 |  | (e) | that the purpose for which the information is used is directly related to the purpose in connection with which the information was obtained; or |  |
@@ -133,7 +133,7 @@ The information privacy principles are as follows:
 |  | (ii) | for the enforcement of a law imposing a pecuniary penalty; or |  |
 |  | (iii) | for the protection of the public revenue; or |  |
 |  | (iv) | for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or |  |
-| (f) | that the disclosure of the information is necessary to prevent or lessen a serious and imminent threat to— |  |  |
+| (f) | that the disclosure of the information is necessary to prevent or lessen a serious threat (as defined in section 2(1)) to— |  |  |
 |  | (i) | public health or public safety; or |  |
 |  | (ii) | the life or health of the individual concerned or another individual; or |  |
 | (g) | that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or |  |  |
@@ -154,6 +154,8 @@ The information privacy principles are as follows:
 - Section 6 principle 2(2)(d)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 10(d): amended, on 27 February 2013, by section 5(1) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 11(f): amended, on 27 February 2013, by section 5(2) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 6 principle 12(2): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 6 principle 12(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

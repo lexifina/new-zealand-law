@@ -8,6 +8,10 @@
 
     - **(ii)** the action breaches a code of practice issued under section 63 (which relates to public registers); or
 
+    - **(iia)** the action breaches an information privacy principle or a code of practice as modified by an Order in Council made under section 96J; or
+
+    - **(iib)** the provisions of an information sharing agreement approved by an Order in Council made under section 96J have not been complied with; or
+
     - **(iii)** the provisions of Part 10 (which relates to information matching) have not been complied with; and
 
   - **(b)** in the opinion of the Commissioner or, as the case may be, the Tribunal, the action—
@@ -39,3 +43,8 @@
 - **(3)** If, in relation to any information privacy request, any agency fails within the time limit fixed by section 40(1) (or, where that time limit has been extended under this Act, within that time limit as so extended) to comply with paragraph (a) or paragraph (b) of section 40(1), that failure shall be deemed, for the purposes of subsection (2)(a)(i) of this section, to be a refusal to make available the information to which the request relates.
 
 - **(4)** Undue delay in making information available in response to an information privacy request for that information shall be deemed, for the purposes of subsection (2)(a)(i), to be a refusal to make that information available.
+
+## History
+
+- Section 66(1)(a)(iia): inserted, on 27 February 2013, by section 7 of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 66(1)(a)(iib): inserted, on 27 February 2013, by section 7 of the Privacy Amendment Act 2013 (2013 No 1).

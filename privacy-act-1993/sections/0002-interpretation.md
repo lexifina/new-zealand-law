@@ -140,7 +140,7 @@
 
     - **(iii)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-  **personal information** means information about an identifiable individual; and includes information relating to a death that is maintained by the Registrar-General pursuant to the Births, Deaths, Marriages, and Relationships Registration Act 1995, or any former Act
+  **personal information** means information about an identifiable individual; and includes information relating to a death that is maintained by the Registrar-General pursuant to the Births, Deaths, Marriages, and Relationships Registration Act 1995, or any former Act (as defined by the Births, Deaths, Marriages, and Relationships Registration Act 1995)
 
   **public register** has the meaning given to it in section 58
 
@@ -161,6 +161,14 @@
   **publicly available publication** means a magazine, book, newspaper, or other publication that is or will be generally available to members of the public; and includes a public register
 
   **responsible Minister** means the Minister of Justice
+
+  **serious threat**, for the purposes of principle 10(d) or 11(f), means a threat that an agency reasonably believes to be a serious threat having regard to all of the following:
+
+  - **(a)** the likelihood of the threat being realised; and
+
+  - **(b)** the severity of the consequences if the threat is realised; and
+
+  - **(c)** the time at which the threat may be realised
 
   **statutory officer** means a person—
 
@@ -194,5 +202,7 @@
 - Section 2(1) *news medium*: amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Section 2(1) *permanent resident of New Zealand*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) *personal information*: substituted, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 2(1) *personal information*: amended, on 27 February 2013, by section 4(1) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 2(1) *personal information*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *Proceedings Commissioner*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) *serious threat*: inserted, on 27 February 2013, by section 4(2) of the Privacy Amendment Act 2013 (2013 No 1).
