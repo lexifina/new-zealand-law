@@ -59,7 +59,7 @@ The subscription of each member shall be divided into two parts as follows:
 
 - **(i)** Twenty per cent shall be paid or subject to call under section 7(i) of this article as needed by the Bank for its operations:
 
-- **(ii)** The remaining 80 per cent shall be subject to call by the Bank only when required to meet obligations of the Bank created under Article IV, section 1(a)(ii) and (iii).
+- **(ii)** The remaining 80 per cent shall be subject to call by the Bank only when required to meet obligations of the Bank created under Article IV, section 1(a)﻿(ii) and (iii).
 
 Calls on unpaid subscriptions shall be uniform on all shares.
 
@@ -159,7 +159,7 @@ The Bank may guarantee, participate in, or make loans to any member or any polit
 
   - **(iii)** By guaranteeing in whole or in part loans made by private investors through the usual investment channels.
 
-- **(b)** The Bank may borrow funds under (a)(ii) above or guarantee loans under (a)(iii) above only with the approval of the member in whose markets the funds are raised and the member in whose currency the loan is denominated, and only if those members agree that the proceeds may be exchanged for the currency of any other member without restriction.
+- **(b)** The Bank may borrow funds under (a)﻿(ii) above or guarantee loans under (a)﻿(iii) above only with the approval of the member in whose markets the funds are raised and the member in whose currency the loan is denominated, and only if those members agree that the proceeds may be exchanged for the currency of any other member without restriction.
 
 ### Section 2: Availability and transferability of currencies
 
@@ -167,15 +167,15 @@ The Bank may guarantee, participate in, or make loans to any member or any polit
 
 - **(b)** Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made with currencies referred to in (a) above shall be exchanged for the currencies of other members or reloaned only with the approval in each case of the members whose currencies are involved; provided, however, that if necessary, after the Bank's subscribed capital has been entirely called, such currencies shall without restriction by the members whose currencies are offered, be used or exchanged for the currencies required to meet contractual payments of interest, other charges or amortisation on the Bank's own borrowings, or to meet the Bank's liabilities with respect to such contractual payments on loans guaranteed by the Bank.
 
-- **(c)** Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made by the Bank under section 1(a)(ii) of this article, shall be held and used without restriction by the members, to make amortisation payments, or to anticipate payment of or repurchase part or all of the Bank's own obligations.
+- **(c)** Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made by the Bank under section 1(a)﻿(ii) of this article, shall be held and used without restriction by the members, to make amortisation payments, or to anticipate payment of or repurchase part or all of the Bank's own obligations.
 
-- **(d)** All other currencies available to the Bank, including those raised in the market or otherwise borrowed under section 1(a)(ii) of this article, those obtained by the sale of gold, those received as payments of interest and other charges for direct loans made under section 1(a)(i) and (ii), and those received as payments of commissions and other charges under section 1(a)(iii), shall be used or exchanged for other currencies or gold required in the operations of the Bank without restriction by the members whose currencies are offered.
+- **(d)** All other currencies available to the Bank, including those raised in the market or otherwise borrowed under section 1(a)﻿(ii) of this article, those obtained by the sale of gold, those received as payments of interest and other charges for direct loans made under section 1(a)﻿(i) and (ii), and those received as payments of commissions and other charges under section 1(a)﻿(iii), shall be used or exchanged for other currencies or gold required in the operations of the Bank without restriction by the members whose currencies are offered.
 
-- **(e)** Currencies raised in the markets of members by borrowers on loans guaranteed by the Bank under section 1(a)(iii) of this article, shall also be used or exchanged for other currencies without restriction by such members.
+- **(e)** Currencies raised in the markets of members by borrowers on loans guaranteed by the Bank under section 1(a)﻿(iii) of this article, shall also be used or exchanged for other currencies without restriction by such members.
 
 ### Section 3: Provision of currencies for direct loans
 
-The following provisions shall apply to direct loans under section 1(a)(i) and (ii) of this article:
+The following provisions shall apply to direct loans under section 1(a)﻿(i) and (ii) of this article:
 
 - **(a)** The Bank shall furnish the borrower with such currencies of members other than the member in whose territories the project is located as are needed by the borrower for expenditures to be made in the territories of such other members to carry out the purposes of the loan:
 
@@ -187,22 +187,22 @@ The following provisions shall apply to direct loans under section 1(a)(i) and (
 
 ### Section 4: Payment provisions for direct loans
 
-Loan contracts under section 1(a)(i) or (ii) of this article shall be made in accordance with the following payment provisions:
+Loan contracts under section 1(a)﻿(i) or (ii) of this article shall be made in accordance with the following payment provisions:
 
 - **(a)** The terms and conditions of interest and amortisation payments, maturity and dates of payment of each loan shall be determined by the Bank.
   The Bank shall also determine the rate and any other terms and conditions of commission to be charged in connection with such loans.
 
-  In the case of loans made under section 1(a)(ii) of this article during the first 10 years of the Bank's operations, this rate of commission shall be not less than 1 per cent per annum and not greater than 11/2 per cent per annum, and shall be charged on the outstanding portion of any such loan.
+  In the case of loans made under section 1(a)﻿(ii) of this article during the first 10 years of the Bank's operations, this rate of commission shall be not less than 1 per cent per annum and not greater than 11/2 per cent per annum, and shall be charged on the outstanding portion of any such loan.
   At the end of this period of 10 years, the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already made and to future loans, if the reserve accumulated by the Bank under section 6 of this article and out of other earnings is considered by it sufficient to justify a reduction.
   In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit, if experience indicates that an increase is advisable:
 
 - **(b)** All loan contracts shall stipulate the currency or currencies in which payments under the contract shall be made to the Bank.
   At the option of the borrower, however, such payments may be made in gold, or subject to the agreement of the Bank, in the currency of a member other than that prescribed in the contract:
 
-  - **(i)** In the case of loans made under section 1(a)(i) of this article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies.
+  - **(i)** In the case of loans made under section 1(a)﻿(i) of this article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies.
     These payments, subject to the provisions of Articles II, section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power.
 
-  - **(ii)** In the case of loans made under section 1(a)(ii) of this article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under section 1(a)(ii) and payable in the same currency:
+  - **(ii)** In the case of loans made under section 1(a)﻿(ii) of this article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under section 1(a)﻿(ii) and payable in the same currency:
 
 - **(c)** If a member suffers from an acute exchange stringency, so that the service of any loan contracted by that member or guaranteed by it or by one of its agencies cannot be provided in the stipulated manner, the member concerned may apply to the Bank for a relaxation of the conditions of payment.
   If the Bank is satisfied that some relaxation is in the interests of the particular member and of the operations of the Bank and of its members as a whole, it may take action under either, or both, of the following paragraphs with respect to the whole, or part, of the annual service:
@@ -235,7 +235,7 @@ In cases of default on loans made, participated in, or guaranteed by the Bank:
 
 - **(a)** The Bank shall make such arrangements as may be feasible to adjust the obligations under the loans, including arrangements under or analogous to those provided in section 4(c) of this article:
 
-- **(b)** The payments in discharge of the Bank's liabilities on borrowings or guarantees under section 1(a)(ii) and (iii) of this article shall be charged:
+- **(b)** The payments in discharge of the Bank's liabilities on borrowings or guarantees under section 1(a)﻿(ii) and (iii) of this article shall be charged:
 
   - **(i)** First, against the special reserve provided in section 6 of this article;
 
@@ -429,7 +429,7 @@ The Bank shall accept from any member, in place of any part of the member's curr
 
 - **(a)** The Board of Governors shall determine annually what part of the Bank's net income, after making provision for reserves, shall be allocated to surplus, and what part, if any, shall be distributed.
 
-- **(b)** If any part is distributed, up to 2 per cent non-cumulative shall be paid, as a first charge against the distribution for any year, to each member on the basis of the average amount of the loans outstanding during the year made under Article IV, section 1(a)(i), out of currency corresponding to its subscription.
+- **(b)** If any part is distributed, up to 2 per cent non-cumulative shall be paid, as a first charge against the distribution for any year, to each member on the basis of the average amount of the loans outstanding during the year made under Article IV, section 1(a)﻿(i), out of currency corresponding to its subscription.
   If 2 per cent is paid as a first charge, any balance remaining to be distributed shall be paid to all members in proportion to their shares.
   Payments to each member shall be made in its own currency, or, if that currency is not available, in other currency acceptable to the member.
   If such payments are made in currencies other than the member's own currency, the transfer of the currency and its use by the receiving member after payment shall be without restriction by the members.
@@ -465,7 +465,7 @@ Any member which ceases to be a member of the International Monetary Fund shall 
     No amount shall be withheld on account of the liability of the government resulting from its subscription for shares under Article II, Section 5(ii).
     In any event, no amount due to a member for its shares shall be paid until six months after the date upon which the government ceases to be a member:
 
-  - **(ii)** Payments for shares may be made from time to time, upon their surrender by the government, to the extent by which the amount due as the repurchase price in (b) above exceeds the aggregate of liabilities on loans and guarantees in (c)(i) above until the former member has received the full repurchase price:
+  - **(ii)** Payments for shares may be made from time to time, upon their surrender by the government, to the extent by which the amount due as the repurchase price in (b) above exceeds the aggregate of liabilities on loans and guarantees in (c)﻿(i) above until the former member has received the full repurchase price:
 
   - **(iii)** Payments shall be made in the currency of the country receiving payment or at the option of the Bank in gold:
 

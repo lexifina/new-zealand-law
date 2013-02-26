@@ -42,7 +42,7 @@ The Corporation shall be guided in all its decisions by the provisions of this a
 
   - **(ii)** In any other case, by a four-fifths majority of the total voting power.
 
-- **(d)** In case of an increase authorised pursuant to paragraph (c)(ii) above, each member shall have a reasonable opportunity to subscribe, under such conditions as the Corporation shall decide, to a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Corporation, but no member shall be obligated to subscribe to any part of the increased capital.
+- **(d)** In case of an increase authorised pursuant to paragraph (c)﻿(ii) above, each member shall have a reasonable opportunity to subscribe, under such conditions as the Corporation shall decide, to a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Corporation, but no member shall be obligated to subscribe to any part of the increased capital.
 
 - **(e)** Issuance of shares of stock, other than those subscribed either on initial subscription or pursuant to paragraph (d) above, shall require a three-fourths majority of the total voting power.
 
@@ -447,7 +447,7 @@ International Bank for Reconstruction and Development:Eugene R. BlackPresident
 
 [*Here follow the signatures*.]
 
-> Schedule 3 Article II section 2(c)(ii): amended, on 1 June 1993, by section 3(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+> Schedule 3 Article II section 2(c)﻿(ii): amended, on 1 June 1993, by section 3(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 
 > Schedule 3 Article VII(a): amended, on 1 June 1993, by section 3(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 

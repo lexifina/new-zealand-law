@@ -14,6 +14,7 @@
 - [Section 7: Issue of securities](sections/0007-issue-of-securities.md)
 - [Section 8: Application of certain Articles of Agreements](sections/0008-application-of-certain-articles-of-agreements.md)
 - [Section 9: Application of certain Articles of Convention](sections/0009-application-of-certain-articles-of-convention.md)
+- [Section 10: Power to amend schedules](sections/0010-power-to-amend-schedules.md)
 
 ### Schedules
 

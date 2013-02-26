@@ -53,7 +53,7 @@ The subscription of each member shall be equal to its quota and shall be paid in
 - **(a)** The Board of Governors shall at intervals of not more than five years conduct a general review, and if it deems it appropriate propose an adjustment, of the quotas of the members.
   It may also, if it thinks fit, consider at any other time the adjustment of any particular quota at the request of the member concerned.
 
-- **(b)** The Fund may at any time propose an increase in the quotas of those members of the Fund that were members on August 31, 1975 in proportion to their quotas on that date in a cumulative amount not in excess of amounts transferred under Article V, Section 12(f)(i) and (j) from the Special Disbursement Account to the General Resources Account.
+- **(b)** The Fund may at any time propose an increase in the quotas of those members of the Fund that were members on August 31, 1975 in proportion to their quotas on that date in a cumulative amount not in excess of amounts transferred under Article V, Section 12(f)﻿(i) and (j) from the Special Disbursement Account to the General Resources Account.
 
 - **(c)** An eighty-five percent majority of the total voting power shall be required for any change in quotas.
 
@@ -64,7 +64,7 @@ The subscription of each member shall be equal to its quota and shall be paid in
 - **(a)** Each member which consents to an increase in its quota under Section 2(a) of this Article shall, within a period determined by the Fund, pay to the Fund twenty-five percent of the increase in special drawing rights, but the Board of Governors may prescribe that this payment may be made, on the same basis for all members, in whole or in part in the currencies of other members specified, with their concurrence, by the Fund, or in the member's own currency.
   A non-participant shall pay in the currencies of other members specified by the Fund, with their concurrence, a proportion of the increase corresponding to the proportion to be paid in special drawing rights by participants.
   The balance of the increase shall be paid by the member in its own currency.
-  The Fund's holdings of a member's currency shall not be increased above the level at which they would be subject to charges under Article V, Section 8(b)(ii), as a result of payments by other members under this provision.
+  The Fund's holdings of a member's currency shall not be increased above the level at which they would be subject to charges under Article V, Section 8(b)﻿(ii), as a result of payments by other members under this provision.
 
 - **(b)** Each member which consents to an increase in its quota under Section 2(b) of this Article shall be deemed to have paid to the Fund an amount of subscription equal to such increase.
 
@@ -165,7 +165,7 @@ Each member shall deal with the Fund only through its Treasury, central bank, st
 
 ### Section 4: Waiver of conditions
 
-The Fund may in its discretion, and on terms which safeguard its interests, waive any of the conditions prescribed in Section 3(b)(iii) and (iv) of this Article, especially in the case of members with a record of avoiding large or continuous use of the Fund's general resources.
+The Fund may in its discretion, and on terms which safeguard its interests, waive any of the conditions prescribed in Section 3(b)﻿(iii) and (iv) of this Article, especially in the case of members with a record of avoiding large or continuous use of the Fund's general resources.
 In making a waiver it shall take into consideration periodic or exceptional requirements of the member requesting the waiver.
 The Fund shall also take into consideration a member's willingness to pledge as collateral security acceptable assets having a value sufficient in the opinion of the Fund to protect its interests and may require as a condition of waiver the pledge of such collateral security.
 
@@ -180,7 +180,7 @@ If no reply to the report is received from the member within the prescribed time
 - **(a)** The Fund may accept special drawing rights offered by a participant in exchange for an equivalent amount of the currencies of other members.
 
 - **(b)** The Fund may provide a participant, at its request, with special drawing rights for an equivalent amount of the currencies of other members.
-  The Fund's holdings of a member's currency shall not be increased as a result of these transactions above the level at which the holdings would be subject to charges under Section 8(b)(ii) of this Article.
+  The Fund's holdings of a member's currency shall not be increased as a result of these transactions above the level at which the holdings would be subject to charges under Section 8(b)﻿(ii) of this Article.
 
 - **(c)** The currencies provided or accepted by the Fund under this Section shall be selected in accordance with policies that take into account the principles of Section 3(d) or 7(i) of this Article.
   The Fund may enter into transactions under this Section only if a member whose currency is provided or accepted by the Fund concurs in that use of its currency.
@@ -198,7 +198,7 @@ If no reply to the report is received from the member within the prescribed time
 
 - **(d)** The Fund, by an eighty-five percent majority of the total voting power, may adopt periods other than those that apply in accordance with (c) above, which shall be the same for all members, for the repurchase of holdings of currency acquired by the Fund pursuant to a special policy on the use of its general resources.
 
-- **(e)** A member shall repurchase, in accordance with policies that the Fund shall adopt by a seventy percent majority of the total voting power, the Fund's holdings of its currency that are not acquired as a result of purchases and are subject to charges under Section 8(b)(ii) of this Article.
+- **(e)** A member shall repurchase, in accordance with policies that the Fund shall adopt by a seventy percent majority of the total voting power, the Fund's holdings of its currency that are not acquired as a result of purchases and are subject to charges under Section 8(b)﻿(ii) of this Article.
 
 - **(f)** A decision prescribing that under a policy on the use of the general resources of the Fund the period for repurchase under (c) or (d) above shall be shorter than the one in effect under the policy shall apply only to holdings acquired by the Fund subsequent to the effective date of the decision.
 
@@ -208,13 +208,13 @@ If no reply to the report is received from the member within the prescribed time
 
 - **(i)** All repurchases under this Section shall be made with special drawing rights or with the currencies of other members specified by the Fund.
   The Fund shall adopt policies and procedures with regard to the currencies to be used by members in making repurchases that take into account the principles in Section 3(d) of this Article.
-  The Fund's holdings of a member's currency that is used in repurchase shall not be increased by the repurchase above the level at which they would be subject to charges under Section 8(b)(ii) of this Article.
+  The Fund's holdings of a member's currency that is used in repurchase shall not be increased by the repurchase above the level at which they would be subject to charges under Section 8(b)﻿(ii) of this Article.
 
 | (j) | (i) | If a member's currency specified by the Fund under (i) above is not a freely usable currency, the member shall ensure that the repurchasing member can obtain it at the time of the repurchase in exchange for a freely usable currency selected by the member whose currency has been specified. An exchange of currency under this provision shall take place at an exchange rate between the two currencies equivalent to the exchange rate between them on the basis of Article XIX, Section 7(a). |
 | --- | --- | --- |
 |  | (ii) | Each member whose currency is specified by the Fund for repurchase shall collaborate with the Fund and other members to enable repurchasing members, at the time of the repurchase, to obtain the specified currency in exchange for the freely usable currencies of other members. |
-|  | (iii) | An exchange under (j)(i) above shall be made with the member whose currency is specified unless that member and the repurchasing member agree on another procedure. |
-|  | (iv) | If a repurchasing member wishes to obtain, at the time of the repurchase, the freely usable currency of another member specified by the Fund under (i) above, it shall, if requested by the other member, obtain the currency from the other member in exchange for a freely usable currency at the rate of exchange referred to in (j)(i) above. The Fund may adopt regulations on the freely usable currency to be provided in an exchange. |
+|  | (iii) | An exchange under (j)﻿(i) above shall be made with the member whose currency is specified unless that member and the repurchasing member agree on another procedure. |
+|  | (iv) | If a repurchasing member wishes to obtain, at the time of the repurchase, the freely usable currency of another member specified by the Fund under (i) above, it shall, if requested by the other member, obtain the currency from the other member in exchange for a freely usable currency at the rate of exchange referred to in (j)﻿(i) above. The Fund may adopt regulations on the freely usable currency to be provided in an exchange. |
 
 ### Section 8: Charges
 
@@ -235,7 +235,7 @@ If no reply to the report is received from the member within the prescribed time
 - **(d)** A seventy percent majority of the total voting power shall be required for the determination of the rates of charge under (a) and (b) above, which shall be uniform for all members, and under (c) above.
 
 - **(e)** A member shall pay all charges in special drawing rights, provided that in exceptional circumstances the Fund may permit a member to pay charges in the currencies of other members specified by the Fund, after consultation with them, or in its own currency.
-  The Fund's holdings of a member's currency shall not be increased as a result of payments by other members under this provision above the level at which they would be subject to charges under (b)(ii) above.
+  The Fund's holdings of a member's currency shall not be increased as a result of payments by other members under this provision above the level at which they would be subject to charges under (b)﻿(ii) above.
 
 ### Section 9: Remuneration
 
@@ -247,9 +247,9 @@ If no reply to the report is received from the member within the prescribed time
 
   - **(i)** for each member that became a member before the second amendment of this Agreement, a percentage of quota corresponding to seventy-five percent of its quota on the date of the second amendment of this Agreement, and for each member that became a member after the date of the second amendment of this Agreement, a percentage of quota calculated by dividing the total of the amounts corresponding to the percentages of quota that apply to the other members on the date on which the member became a member by the total of the quotas of the other members on the same date; plus
 
-  - **(ii)** the amounts it has paid to the Fund in currency or special drawing rights under Article III, Section 3(a) since the date applicable under (b)(i) above; and minus
+  - **(ii)** the amounts it has paid to the Fund in currency or special drawing rights under Article III, Section 3(a) since the date applicable under (b)﻿(i) above; and minus
 
-  - **(iii)** the amounts it has received from the Fund in currency or special drawing rights under Article III, Section 3(c) since the date applicable under (b)(i) above.
+  - **(iii)** the amounts it has received from the Fund in currency or special drawing rights under Article III, Section 3(c) since the date applicable under (b)﻿(i) above.
 
 - **(c)** The Fund, by a seventy percent majority of the total voting power, may raise the latest percentage of quota applying for the purposes of (a) above to each member to:
 
@@ -280,8 +280,8 @@ If no reply to the report is received from the member within the prescribed time
 
 - **(b)** Decisions of the Fund to engage in operations or transactions under (c), (d), and (e) below shall be made by an eighty-five percent majority of the total voting power.
 
-- **(c)** The Fund may sell gold for the currency of any member after consulting the member for whose currency the gold is sold, provided that the Fund's holdings of a member's currency held in the General Resources Account shall not be increased by the sale above the level at which they would be subject to charges under Section 8(b)(ii) of this Article without the concurrence of the member, and provided that, at the request of the member, the Fund at the time of sale shall exchange for the currency of another member such part of the currency received as would prevent such an increase.
-  The exchange of a currency for the currency of another member shall be made after consultation with that member, and shall not increase the Fund's holdings of that member's currency above the level at which they would be subject to charges under Section 8(b)(ii) of this Article.
+- **(c)** The Fund may sell gold for the currency of any member after consulting the member for whose currency the gold is sold, provided that the Fund's holdings of a member's currency held in the General Resources Account shall not be increased by the sale above the level at which they would be subject to charges under Section 8(b)﻿(ii) of this Article without the concurrence of the member, and provided that, at the request of the member, the Fund at the time of sale shall exchange for the currency of another member such part of the currency received as would prevent such an increase.
+  The exchange of a currency for the currency of another member shall be made after consultation with that member, and shall not increase the Fund's holdings of that member's currency above the level at which they would be subject to charges under Section 8(b)﻿(ii) of this Article.
   The Fund shall adopt policies and procedures with regard to exchanges that take into account the principles applied under Section 7(i) of this Article.
   Sales under this provision to a member shall be at a price agreed for each transaction on the basis of prices in the market.
 
@@ -289,7 +289,7 @@ If no reply to the report is received from the member within the prescribed time
   Payments to the Fund under this provision shall be at a price agreed for each operation or transaction on the basis of prices in the market.
 
 - **(e)** The Fund may sell gold held by it on the date of the second amendment of this Agreement to those members that were members on August 31, 1975 and that agree to buy it, in proportion to their quotas on that date.
-  If the Fund intends to sell gold under (c) above for the purpose of (f)(ii) below, it may sell to each developing member that agrees to buy it that portion of the gold which, if sold under (c) above, would have produced the excess that could have been distributed to it under (f)(iii) below.
+  If the Fund intends to sell gold under (c) above for the purpose of (f)﻿(ii) below, it may sell to each developing member that agrees to buy it that portion of the gold which, if sold under (c) above, would have produced the excess that could have been distributed to it under (f)﻿(iii) below.
   The gold that would be sold under this provision to a member that has been declared ineligible to use the general resources of the Fund under Section 5 of this Article shall be sold to it when the ineligibility ceases, unless the Fund decides to make the sale sooner.
   The sale of gold to a member under this subsection (e) shall be made in exchange for its currency and at a price equivalent at the time of sale to one special drawing right per 0.888 671 gram of fine gold.
 
@@ -299,7 +299,7 @@ If no reply to the report is received from the member within the prescribed time
   - **(i)** to make transfers to the General Resources Account for immediate use in operations and transactions authorised by provisions of this Agreement other than this Section;
 
   - **(ii)** for operations and transactions that are not authorised by other provisions of this Agreement but are consistent with the purposes of the Fund.
-    Under this subsection (f)(ii) balance of payments assistance may be made available on special terms to developing members in difficult circumstances, and for this purpose the Fund shall take into account the level of per capita income;
+    Under this subsection (f)﻿(ii) balance of payments assistance may be made available on special terms to developing members in difficult circumstances, and for this purpose the Fund shall take into account the level of per capita income;
 
   - **(iii)** for distribution to those developing members that were members on August 31, 1975, in proportion to their quotas on that date, of such part of the assets that the Fund decides to use for the purposes of (ii) above as corresponds to the proportion of the quotas of these members on the date of distribution to the total of the quotas of all members on the same date, provided that the distribution under this provision to a member that has been declared ineligible to use the general resources of the Fund under Section 5 of this Article shall be made when the ineligibility ceases, unless the Fund decides to make the distribution sooner.
 
@@ -307,16 +307,17 @@ If no reply to the report is received from the member within the prescribed time
 
 - **(g)** The Fund may decide, by an eighty-five percent majority of the total voting power, to transfer a part of the excess referred to in (f) above to the Investment Account for use pursuant to the provisions of Article XII, Section 6(f).
 
-- **(h)** Pending uses specified under (f) above, the Fund may invest a member's currency held in the Special Disbursement Account in marketable obligations of that member or in marketable obligations of international financial organisations.
-  The income of investment and interest received under (f)(ii) above shall be placed in the Special Disbursement Account.
-  No investment shall be made without the concurrence of the member whose currency is used to make the investment.
-  The Fund shall invest only in obligations denominated in special drawing rights or in the currency used for investment.
+- **(h)** Pending uses specified under (f) above, the Fund may use a member’s currency held in the Special Disbursement Account for investment as it may determine, in accordance with rules and regulations adopted by the Fund by a seventy percent majority of the total voting power.
+  The income of investment and interest received under (f)﻿(ii) above shall be placed in the Special Disbursement Account.
 
 - **(i)** The General Resources Account shall be reimbursed from time to time in respect of the expenses of administration of the Special Disbursement Account paid from the General Resources Account by transfers from the Special Disbursement Account on the basis of a reasonable estimate of such expenses.
 
 - **(j)** The Special Disbursement Account shall be terminated in the event of the liquidation of the Fund and may be terminated prior to liquidation of the Fund by a seventy percent majority of the total voting power.
   Upon termination of the account because of the liquidation of the Fund, any assets in this account shall be distributed in accordance with the provisions of Schedule K. Upon termination prior to liquidation of the Fund, any assets in this account shall be transferred to the General Resources Account for immediate use in operations and transactions.
   The Fund, by a seventy percent majority of the total voting power, shall adopt rules and regulations for the administration of the Special Disbursement Account.
+
+- **(k)** Whenever under (c) above the Fund sells gold acquired by it after the date of the second amendment of this Agreement, an amount of the proceeds equivalent to the acquisition price of the gold shall be placed in the General Resources Account, and any excess shall be placed in the Investment Account for use pursuant to the provisions of Article XII, Section 6(f).
+  If any gold acquired by the Fund after the date of the second amendment of this Agreement is sold after April 7, 2008 but prior to the date of entry into force of this provision, then, upon the entry into force of this provision, and notwithstanding the limit set forth in Article XII, Section 6(f)﻿(ii), the Fund shall transfer to the Investment Account from the General Resources Account an amount equal to the proceeds of such sale less (i) the acquisition price of the gold sold, and (ii) any amount of such proceeds in excess of the acquisition price that may have already been transferred to the Investment Account prior to the date of entry into force of this provision.
 
 ### Article VI: Capital transfers
 
@@ -589,12 +590,14 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
   For the purpose of each regular election of Executive Directors, the Board of Governors, by an eighty-five percent majority of the total voting power, may increase or decrease the number of Executive Directors in (ii) above.
   The number of Executive Directors in (ii) above shall be reduced by one or two, as the case may be, if Executive Directors are appointed under (c) below, unless the Board of Governors decides, by an eighty-five percent majority of the total voting power, that this reduction would hinder the effective discharge of the functions of the Executive Board or of Executive Directors or would threaten to upset a desirable balance in the Executive Board.
 
-- **(c)** If, at the second regular election of Executive Directors and thereafter, the members entitled to appoint Executive Directors under (b)(i) above do not include the two members, the holdings of whose currencies by the Fund in the General Resources Account have been, on the average over the preceding two years, reduced below their quotas by the largest absolute amounts in terms of the special drawing right, either one or both of such members, as the case may be, may appoint an Executive Director.
+- **(c)** If, at the second regular election of Executive Directors and thereafter, the members entitled to appoint Executive Directors under (b)﻿(i) above do not include the two members, the holdings of whose currencies by the Fund in the General Resources Account have been, on the average over the preceding two years, reduced below their quotas by the largest absolute amounts in terms of the special drawing right, either one or both of such members, as the case may be, may appoint an Executive Director.
 
 - **(d)** Elections of elective Executive Directors shall be conducted at intervals of two years in accordance with the provisions of Schedule E, supplemented by such regulations as the Fund deems appropriate.
   For each regular election of Executive Directors, the Board of Governors may issue regulations making changes in the proportion of votes required to elect Executive Directors under the provisions of Schedule E.
 
-- **(e)** Each Executive Director shall appoint an Alternate with full power to act for him when he is not present.
+- **(e)** Each Executive Director shall appoint an Alternate with full power to act for him when he is not present, provided that the Board of Governors may adopt rules enabling an Executive Director elected by more than a specified number of members to appoint two Alternates.
+  Such rules, if adopted, may only be modified in the context of the regular election of Executive Directors and shall require an Executive Director appointing two Alternates to designate:
+  (i) the Alternate who shall act for the Executive Director when he is not present and both Alternates are present and (ii) the Alternate who shall exercise the powers of the Executive Director under (f) below.
   When the Executive Directors appointing them are present, Alternates may participate in meetings but may not vote.
 
 - **(f)** Executive Directors shall continue in office until their successors are appointed or elected.
@@ -611,7 +614,7 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 |  | (ii) | If the votes allotted to a member that appoints an Executive Director under (c) above were cast by an Executive Director together with the votes allotted to other members as a result of the last regular election of Executive Directors, the member may agree with each of the other members that the number of votes allotted to it shall be cast by the appointed Executive Director. A member making such an agreement shall not participate in the election of Executive Directors. |
 |  | (iii) | Each elected Executive Director shall be entitled to cast the number of votes which counted towards his election. |
 |  | (iv) | When the provisions of Section 5(b) of this Article are applicable, the votes which an Executive Director would otherwise be entitled to cast shall be increased or decreased correspondingly. All the votes which an Executive Director is entitled to cast shall be cast as a unit. |
-|  | (v) | When the suspension of the voting rights of a member is terminated under Article XXVI, Section 2(b), and the member is not entitled to appoint an Executive Director, the member may agree with all the members that have elected an Executive Director that the number of votes allotted to that member shall be cast by such Executive Director, provided that, if no regular election of Executive Directors has been conducted during the period of the suspension, the Executive Director in whose election the member had participated prior to the suspension, or his successor elected in accordance with paragraph 3(c)(i) of Schedule L or with (f) above, shall be entitled to cast the number of votes allotted to the member. The member shall be deemed to have participated in the election of the Executive Director entitled to cast the number of votes allotted to the member. |
+|  | (v) | When the suspension of the voting rights of a member is terminated under Article XXVI, Section 2(b), and the member is not entitled to appoint an Executive Director, the member may agree with all the members that have elected an Executive Director that the number of votes allotted to that member shall be cast by such Executive Director, provided that, if no regular election of Executive Directors has been conducted during the period of the suspension, the Executive Director in whose election the member had participated prior to the suspension, or his successor elected in accordance with paragraph 3(c)﻿(i) of Schedule L or with (f) above, shall be entitled to cast the number of votes allotted to the member. The member shall be deemed to have participated in the election of the Executive Director entitled to cast the number of votes allotted to the member. |
 
 - **(j)** The Board of Governors shall adopt regulations under which a member not entitled to appoint an Executive Director under (b) above may send a representative to attend any meeting of the Executive Board when a request made by, or a matter particularly affecting, that member is under consideration.
 
@@ -632,7 +635,11 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 
 ### Section 5: Voting
 
-- **(a)** Each member shall have two hundred fifty votes plus one additional vote for each part of its quota equivalent to one hundred thousand special drawing rights.
+- **(a)** The total votes of each member shall be equal to the sum of its basic votes and its quota-based votes.
+
+  - **(i)** The basic votes of each member shall be the number of votes that results from the equal distribution among all the members of 5.502 percent of the aggregate sum of the total voting power of all the members, provided that there shall be no fractional basic votes.
+
+  - **(ii)** The quota-based votes of each member shall be the number of votes that results from the allocation of one vote for each part of its quota equivalent to one hundred thousand special drawing rights.
 
 - **(b)** Whenever voting is required under Article V, Section 4 or 5, each member shall have the number of votes to which it is entitled under (a) above adjusted:
 
@@ -660,11 +667,11 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 | (f) | (i) | The Fund may establish an Investment Account for the purposes of this subsection (f). The assets of the Investment Account shall be held separately from the other accounts of the General Department. |
 | --- | --- | --- |
 |  | (ii) | The Fund may decide to transfer to the Investment Account a part of the proceeds of the sale of gold in accordance with Article V, Section 12(g) and, by a seventy percent majority of the total voting power, may decide to transfer to the Investment Account, for immediate investment, currencies held in the General Resources Account. The amount of these transfers shall not exceed the total amount of the general reserve and the special reserve at the time of the decision. |
-|  | (iii) | The Fund may invest a member's currency held in the Investment Account in marketable obligations of that member or in marketable obligations of international financial organizations. No investment shall be made without the concurrence of the member whose currency is used to make the investment. The Fund shall invest only in obligations denominated in special drawing rights or in the currency used for investment. |
+|  | (iii) | The Fund may use a member’s currency held in the Investment Account for investment as it may determine, in accordance with rules and regulations adopted by the Fund by a seventy percent majority of the total voting power. The rules and regulations adopted pursuant to this provision shall be consistent with (vii), (viii), and (ix) below. |
 |  | (iv) | The income of investment may be invested in accordance with the provisions of this subsection (f). Income not invested shall be held in the Investment Account or may be used for meeting the expenses of conducting the business of the Fund. |
 |  | (v) | The Fund may use a member's currency held in the Investment Account to obtain the currencies needed to meet the expenses of conducting the business of the Fund. |
-|  | (vi) | The Investment Account shall be terminated in the event of liquidation of the Fund and may be terminated, or the amount of the investment may be reduced, prior to liquidation of the Fund by a seventy percent majority of the total voting power. The Fund, by a seventy percent majority of the total voting power, shall adopt rules and regulations regarding administration of the Investment Account, which shall be consistent with (vii), (viii), and (ix) below. |
-|  | (vii) | Upon termination of the Investment Account because of liquidation of the Fund, any assets in this account shall be distributed in accordance with the provisions of Schedule K, provided that a portion of these assets corresponding to the proportion of the assets transferred to this account under Article V, Section 12(g) to the total of the assets transferred to this account shall be deemed to be assets held in the Special Disbursement Account and shall be distributed in accordance with Schedule K, paragraph 2(a)(ii). |
+|  | (vi) | The Investment Account shall be terminated in the event of liquidation of the Fund and may be terminated, or the amount of the investment may be reduced, prior to liquidation of the Fund by a seventy percent majority of the total voting power. |
+|  | (vii) | Upon termination of the Investment Account because of liquidation of the Fund, any assets in this account shall be distributed in accordance with the provisions of Schedule K, provided that a portion of these assets corresponding to the proportion of the assets transferred to this account under Article V, Section 12(g) to the total of the assets transferred to this account shall be deemed to be assets held in the Special Disbursement Account and shall be distributed in accordance with Schedule K, paragraph 2(a)﻿(ii). |
 |  | (viii) | Upon termination of the Investment Account prior to liquidation of the Fund, a portion of the assets held in this account corresponding to the proportion of the assets transferred to this account under Article V, Section 12(g) to the total of the assets transferred to the account shall be transferred to the Special Disbursement Account if it has not been terminated, and the balance of the assets held in the Investment Account shall be transferred to the General Resources Account for immediate use in operations and transactions. |
 |  | (ix) | On a reduction of the amount of the investment by the Fund, a portion of the reduction corresponding to the proportion of the assets transferred to the Investment Account under Article V, Section 12(g) to the total of the assets transferred to this account shall be transferred to the Special Disbursement Account if it has not been terminated, and the balance of the reduction shall be transferred to the General Resources Account for immediate use in operations and transactions. |
 
@@ -885,7 +892,7 @@ Special drawing rights may be used in the operations and transactions authorized
 
   - **(iii)** In designating participants, the Fund normally shall give priority to those that need to acquire special drawing rights to meet the objectives of designation under (ii) above.
 
-- **(b)** In order to promote over time a balanced distribution of holdings of special drawing rights under (a)(i) above, the Fund shall apply the rules for designation in Schedule F or such rules as may be adopted under (c) below.
+- **(b)** In order to promote over time a balanced distribution of holdings of special drawing rights under (a)﻿(i) above, the Fund shall apply the rules for designation in Schedule F or such rules as may be adopted under (c) below.
 
 - **(c)** The rules for designation may be reviewed at any time and new rules shall be adopted if necessary.
   Unless new rules are adopted, the rules in force at the time of the review shall continue to apply.
@@ -944,7 +951,7 @@ Special drawing rights acquired by a participant after the date for payment shal
   - **(ii)** For decisions by the Executive Board on matters pertaining exclusively to the Special Drawing Rights Department only Executive Directors appointed or elected by at least one member that is a participant shall be entitled to vote.
     Each of these Executive Directors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants whose votes counted towards his election.
     Only the presence of Executive Directors appointed or elected by members that are participants and the votes allotted to members that are participants shall be counted for the purpose of determining whether a quorum exists or whether a decision is made by the required majority.
-    For the purposes of this provision, an agreement under Article XII, Section 3(i)(ii) by a member that is a participant shall entitle an appointed Executive Director to vote and cast the number of votes allotted to the member.
+    For the purposes of this provision, an agreement under Article XII, Section 3(i)﻿(ii) by a member that is a participant shall entitle an appointed Executive Director to vote and cast the number of votes allotted to the member.
 
   - **(iii)** Questions of the general administration of the Fund, including reimbursement under Article XVI, Section 2, and any question whether a matter pertains to both Departments or exclusively to the Special Drawing Rights Department shall be decided as if they pertained exclusively to the General Department.
     Decisions with respect to the method of valuation of the special drawing right, the acceptance and holding of special drawing rights in the General Resources Account of the General Department and the use of them, and other decisions affecting the operations and transactions conducted through both the General Resources Account of the General Department and the Special Drawing Rights Department shall be made by the majorities required for decisions on matters pertaining exclusively to each Department.
@@ -979,7 +986,7 @@ In the event of an emergency or the development of unforeseen circumstances thre
 
 - **(d)** Suspension under (a) or (b) above or limitation under (c) above shall not affect a participant's obligation to provide currency in accordance with Article XIX, Section 4.
 
-- **(e)** The Fund may at any time terminate a suspension under (a) or (b) above, provided that a suspension imposed on a participant under (b) above for failure to fulfill the obligations under Article XIX, Section (6)(a) shall not be terminated until one hundred eighty days after the end of the first calendar quarter during which the participant complies with the rules for reconstitution.
+- **(e)** The Fund may at any time terminate a suspension under (a) or (b) above, provided that a suspension imposed on a participant under (b) above for failure to fulfill the obligations under Article XIX, Section (6)﻿(a) shall not be terminated until one hundred eighty days after the end of the first calendar quarter during which the participant complies with the rules for reconstitution.
 
 - **(f)** The right of a participant to use its special drawing rights shall not be suspended because it has become ineligible to use the Fund's general resources under Article V, Section 5, Article VI, Section 1, or Article XXVI, Section 2(a).
   Article XXVI, Section 2 shall not apply because a participant has failed to fulfill any obligations with respect to special drawing rights.
@@ -1073,7 +1080,7 @@ If agreement is not reached promptly, the provisions of Schedule J shall apply t
 
 - **(a)** In the event of an emergency or the development of unforeseen circumstances threatening the activities of the Fund, the Executive Board, by an eighty-five percent majority of the total voting power, may suspend for a period of not more than one year the operation of any of the following provisions:
 
-  - **(i)** Article V, Sections 2, 3, 7, 8(a)(i) and (e);
+  - **(i)** Article V, Sections 2, 3, 7, 8(a)﻿(i) and (e);
 
   - **(ii)** Article VI, Section 2;
 
@@ -1197,7 +1204,19 @@ This agreement shall enter into force when it has been signed on behalf of gover
 
 Done at Washington, in a single copy which shall remain deposited in the archives of the Government of the United States of America, which shall transmit certified copies to all governments whose names are set forth in Schedule A and to all governments whose membership is approved in accordance with Article II, Section 2.
 
-> Schedule 1 Article XII section 3(i)(v): inserted, on 1 June 1993, by section 2(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+> Schedule 1 Article V section 12(h): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article V section 12(k): inserted, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 3(e): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 3(i)﻿(v): inserted, on 1 June 1993, by section 2(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+
+> Schedule 1 Article XII section 5(a): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 6(f)﻿(iii): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 6(f)﻿(vi): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 > Schedule 1 Article XV section 1: replaced, on 1 October 2010, by section 2(1) of the International Finance Agreements Amendment Act 1998 (1998 No 115).
 
@@ -1314,12 +1333,12 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 |  | (b) | Each Councillor shall be entitled to cast the number of votes allotted under Article XII, Section 5 to the member or group of members appointing him. A Councillor appointed by a group of members may cast separately the votes allotted to each member in the group. If the number of votes allotted to a member cannot be cast by an Executive Director, the member may make arrangements with a Councillor for casting the number of votes allotted to the member. |
 |  | (c) | The Council shall not take any action pursuant to powers delegated by the Board of Governors that is inconsistent with any action taken by the Board of Governors and the Executive Board shall not take any action pursuant to powers delegated by the Board of Governors that is inconsistent with any action taken by either the Board of Governors or the Council. |
 | 4. |  | The Council shall select a Councillor as chairman, shall adopt regulations as may be necessary or appropriate to perform its functions, and shall determine any aspect of its procedure. The Council shall hold such meetings as may be provided for by the Council or called by the Executive Board. |
-| 5. | (a) | The Council shall have powers corresponding to those of the Executive Board under the following provisions: Article XII, Section 2(c), (f), (g), and (j); Article XVIII, Section 4(a) and Section 4(c)(iv); Article XXIII, Section 1; and Article XXVII, Section 1(a). |
+| 5. | (a) | The Council shall have powers corresponding to those of the Executive Board under the following provisions: Article XII, Section 2(c), (f), (g), and (j); Article XVIII, Section 4(a) and Section 4(c)﻿(iv); Article XXIII, Section 1; and Article XXVII, Section 1(a). |
 |  | (b) | For decisions by the Council on matters pertaining exclusively to the Special Drawing Rights Department only Councillors appointed by a member that is a participant or a group of members at least one member of which is a participant shall be entitled to vote. Each of these Councillors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants in the group of members that appointed him, and may cast the votes allotted to a participant with which arrangements have been made pursuant to the last sentence of 3(b) above. |
 |  | (c) | The Council may by regulation establish a procedure whereby the Executive Board may obtain a vote of the Councillors on a specific question without a meeting of the Council when in the judgment of the Executive Board an action must be taken by the Council which should not be postponed until the next meeting of the Council and which does not warrant the calling of a special meeting. |
 |  | (d) | Article IX, Section 8 shall apply to Councillors, their Alternates, and Associates, and to any other person entitled to attend a meeting of the Council. |
-|  | (e) | For the purposes of (b) and 3(b) above, an agreement under Article XII, Section 3(i)(ii) by a member, or by a member that is a participant, shall entitle a Councillor to vote and cast the number of votes allotted to the member. |
-|  | (f) | When an Executive Director is entitled to cast the number of votes allotted to a member pursuant to Article XII, Section 3(i)(v), the Councillor appointed by the group whose members elected such Executive Director shall be entitled to vote and cast the number of votes allotted to such member. The member shall be deemed to have participated in the appointment of the Councillor entitled to vote and cast the number of votes allotted to the member. |
+|  | (e) | For the purposes of (b) and 3(b) above, an agreement under Article XII, Section 3(i)﻿(ii) by a member, or by a member that is a participant, shall entitle a Councillor to vote and cast the number of votes allotted to the member. |
+|  | (f) | When an Executive Director is entitled to cast the number of votes allotted to a member pursuant to Article XII, Section 3(i)﻿(v), the Councillor appointed by the group whose members elected such Executive Director shall be entitled to vote and cast the number of votes allotted to such member. The member shall be deemed to have participated in the appointment of the Councillor entitled to vote and cast the number of votes allotted to the member. |
 | 6. |  | The first sentence of Article XII, Section 2(a) shall be deemed to include a reference to the Council. |
 
 > Schedule 1 Schedule D paragraph 5(f): inserted, on 1 June 1993, by section 2(3) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
@@ -1344,7 +1363,7 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 During the first basic period the rules for designation shall be as follows:
 
-- **(a)** Participants subject to designation under Article XIX, Section 5(a)(i) shall be designated for such amounts as will promote over time equality in the ratios of the participants' holdings of special drawing rights in excess of their net cumulative allocations to their official holdings of gold and foreign exchange.
+- **(a)** Participants subject to designation under Article XIX, Section 5(a)﻿(i) shall be designated for such amounts as will promote over time equality in the ratios of the participants' holdings of special drawing rights in excess of their net cumulative allocations to their official holdings of gold and foreign exchange.
 
 - **(b)** The formula to give effect to (a) above shall be such that participants subject to designation shall be designated:
 
@@ -1357,8 +1376,8 @@ During the first basic period the rules for designation shall be as follows:
 | During the first basic period the rules for reconstitution shall be as follows: |  |  |  |
 | --- | --- | --- | --- |
 | 1. | (a) | (i) | A participant shall so use and reconstitute its holdings of special drawing rights that, five years after the first allocation and at the end of each calendar quarter thereafter, the average of its total daily holdings of special drawing rights over the most recent five-year period will be not less than thirty percent of the average of its daily net cumulative allocation of special drawing rights over the same period. |
-|  |  | (ii) | Two years after the first allocation and at the end of each calendar month thereafter the Fund shall make calculations for each participant so as to ascertain whether and to what extent the participant would need to acquire special drawing rights between the date of the calculation and the end of any five-year period in order to comply with the requirement in (a)(i) above. The Fund shall adopt regulations with respect to the bases on which these calculations shall be made and with respect to the timing of the designation of participants under Article XIX, Section 5(a)(ii), in order to assist them to comply with the requirement in (a)(i) above. |
-|  |  | (iii) | The Fund shall give special notice to a participant when the calculations under (a)(ii) above indicate that it is unlikely that the participant will be able to comply with the requirement in (a)(i) above unless it ceases to use special drawing rights for the rest of the period for which the calculation was made under (a)(ii) above. |
+|  |  | (ii) | Two years after the first allocation and at the end of each calendar month thereafter the Fund shall make calculations for each participant so as to ascertain whether and to what extent the participant would need to acquire special drawing rights between the date of the calculation and the end of any five-year period in order to comply with the requirement in (a)﻿(i) above. The Fund shall adopt regulations with respect to the bases on which these calculations shall be made and with respect to the timing of the designation of participants under Article XIX, Section 5(a)﻿(ii), in order to assist them to comply with the requirement in (a)﻿(i) above. |
+|  |  | (iii) | The Fund shall give special notice to a participant when the calculations under (a)﻿(ii) above indicate that it is unlikely that the participant will be able to comply with the requirement in (a)﻿(i) above unless it ceases to use special drawing rights for the rest of the period for which the calculation was made under (a)﻿(ii) above. |
 |  |  | (iv) | A participant that needs to acquire special drawing rights to fulfill this obligation shall be obligated and entitled to obtain them, for currency acceptable to the Fund, in a transaction with the Fund conducted through the General Resources Account. If sufficient special drawing rights to fulfill this obligation cannot be obtained in this way, the participant shall be obligated and entitled to obtain them with a freely usable currency from a participant which the Fund shall specify. |
 |  | (b) | Participants shall also pay due regard to the desirability of pursuing over time a balanced relationship between their holdings of special drawing rights and their other reserves. |  |
 | 2. | If a participant fails to comply with the rules for reconstitution, the Fund shall determine whether or not the circumstances justify suspension under Article XXIII, Section 2(b). |  |  |
@@ -1435,7 +1454,7 @@ During the first basic period the rules for designation shall be as follows:
 - **(6.)** The withdrawing member guarantees the unrestricted use at all times of the currency disposed of under 4 and 5 above for the purchase of goods or for payment of sums due to it or to persons within its territories.
   It shall compensate the Fund for any loss resulting from the difference between the value of its currency in terms of the special drawing right on the date of withdrawal and the value realized in terms of the special drawing right by the Fund on disposal under 4 and 5 above.
 
-- **(7.)** If the withdrawing member is indebted to the Fund as the result of transactions conducted through the Special Disbursement Account under Article V, Section 12(f)(ii), the indebtedness shall be discharged in accordance with the terms of the indebtedness.
+- **(7.)** If the withdrawing member is indebted to the Fund as the result of transactions conducted through the Special Disbursement Account under Article V, Section 12(f)﻿(ii), the indebtedness shall be discharged in accordance with the terms of the indebtedness.
 
 - **(8.)** If the Fund holds the withdrawing member's currency in the Special Disbursement Account or in the Investment Account, the Fund may in an orderly manner exchange in any market for the currencies of members the amount of the currency of the withdrawing member remaining in each account after use under 1 above, and the proceeds of the exchange of the amount in each account shall be kept in that account.
   Paragraph 5 above and the first sentence of 6 above shall apply to the withdrawing member's currency.
@@ -1479,13 +1498,15 @@ In the case of a suspension of voting rights of a member under Article XXVI, Sec
 | --- | --- | --- | --- |
 |  | (a) | participate in the adoption of a proposed amendment of this Agreement, or be counted in the total number of members for that purpose, except in the case of an amendment requiring acceptance by all members under Article XXVIII(b) or pertaining exclusively to the Special Drawing Rights Department; |  |
 |  | (b) | appoint a Governor or Alternate Governor, appoint or participate in the appointment of a Councillor or Alternate Councillor, or appoint, elect, or participate in the election of an Executive Director. |  |
-| 2. | The number of votes allotted to the member shall not be cast in any organ of the Fund. They shall not be included in the calculation of the total voting power, except for purposes of the acceptance of a proposed amendment pertaining exclusively to the Special Drawing Rights Department. |  |  |
+| 2. | The number of votes allotted to the member shall not be cast in any organ of the Fund. They shall not be included in the calculation of the total voting power, except for purposes of: (a) the acceptance of a proposed amendment pertaining exclusively to the Special Drawing Rights Department and (b) the calculation of basic votes pursuant to Article XII, Section 5(a)﻿(i). |  |  |
 | 3. | (a) | The Governor and Alternate Governor appointed by the member shall cease to hold office. |  |
 |  | (b) | The Councillor and Alternate Councillor appointed by the member, or in whose appointment the member has participated, shall cease to hold office, provided that, if such Councillor was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended, another Councillor and Alternate Councillor shall be appointed by such other members under Schedule D, and, pending such appointment, the Councillor and Alternate Councillor shall continue to hold office, but for a maximum of 30 days from the date of the suspension. |  |
 |  | (c) | The Executive Director appointed or elected by the member, or in whose election the member has participated, shall cease to hold office, unless such Executive Director was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended. In the latter case: |  |
 |  |  | (i) | if more than 90 days remain before the next regular election of Executive Directors, another Executive Director shall be elected for the remainder of the term by such other members by a majority of the votes cast; pending such election, the Executive Director shall continue to hold office, but for a maximum of 30 days from the date of suspension; |
 |  |  | (ii) | if not more than 90 days remain before the next regular election of Executive Directors, the Executive Director shall continue to hold office for the remainder of the term. |
 |  |  | The member shall be entitled to send a representative to attend any meeting of the Board of Governors, the Council, or the Executive Board, but not any meeting of their committees, when a request made by, or a matter particularly affecting, the member is under consideration. |  |
+
+> Schedule 1 Schedule L paragraph 2: replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 ### Schedule M: Special one-time allocation of special drawing rights
 
@@ -1499,7 +1520,7 @@ In the case of a suspension of voting rights of a member under Article XXVI, Sec
 |  |  | (ii) | second, by multiplying the product of (i) above by the ratio of the total of the sum of the net cumulative allocations of special drawing rights received under Article XVIII of the participants described in (c) below as of the date on which the member became a participant in the Special Drawing Rights Department and the allocations received by such participants under 1 above to the total of the sum of the net cumulative allocations of special drawing rights received under Article XVIII of such participants as of September 19, 1997 and the allocations received by such participants under 1 above. |
 |  | (c) | For the purposes of the adjustments to be made under (b) above, the participants in the Special Drawing Rights Department shall be members that are participants as of September 19, 1997 and (i) continue to be participants in the Special Drawing Rights Department as of the date on which the member became a participant in the Special Drawing Rights Department, and (ii) have received all allocations made by the Fund after September 19, 1997. |  |
 | 3. | (a) | Subject to 4 below, if the Federal Republic of Yugoslavia (Serbia/Montenegro) succeeds to the membership in the Fund and the participation in the Special Drawing Rights Department of the former Socialist Federal Republic of Yugoslavia in accordance with the terms and conditions of Executive Board Decision No. 10237-(92/150), adopted December 14, 1992, it shall receive an allocation of special drawing rights in an amount calculated in accordance with (b) below on the 30th day following the later of: (i) the date on which the Federal Republic of Yugoslavia (Serbia/Montenegro) succeeds to membership in the Fund and participation in the Special Drawing Rights Department in accordance with the terms and conditions of Executive Board Decision No. 10237-(92/150), or (ii) the effective date of the fourth amendment of this Agreement. |  |
-|  | (b) | For the purposes of (a) above, the Federal Republic of Yugoslavia (Serbia/Montenegro) shall receive an amount of special drawing rights that will result in its net cumulative allocation being equal to 29.315788813 percent of the quota proposed to it under paragraph 3(c) of Executive Board Decision No. 10237-(92/150), as adjusted in accordance with 2(b)(ii) and (c) above as of the date on which the Federal Republic of Yugoslavia (Serbia/Montenegro) qualifies for an allocation under (a) above. |  |
+|  | (b) | For the purposes of (a) above, the Federal Republic of Yugoslavia (Serbia/Montenegro) shall receive an amount of special drawing rights that will result in its net cumulative allocation being equal to 29.315788813 percent of the quota proposed to it under paragraph 3(c) of Executive Board Decision No. 10237-(92/150), as adjusted in accordance with 2(b)﻿(ii) and (c) above as of the date on which the Federal Republic of Yugoslavia (Serbia/Montenegro) qualifies for an allocation under (a) above. |  |
 | 4. | The Fund shall not allocate special drawing rights under this Schedule to those participants that have notified the Fund in writing prior to the date of the allocation of their desire not to receive the allocation. |  |  |
 | 5. | (a) | If, at the time an allocation is made to a participant under 1, 2, or 3 above, the participant has overdue obligations to the Fund, the special drawing rights so allocated shall be deposited and held in an escrow account within the Special Drawing Rights Department and shall be released to the participant upon discharge of all its overdue obligations to the Fund. |  |
 |  | (b) | Special drawing rights being held in an escrow account shall not be available for any use and shall not be included in any calculations of allocations or holdings of special drawing rights for the purposes of the Articles, except for calculations under this Schedule. If special drawing rights allocated to a participant are held in an escrow account when the participant terminates its participation in the Special Drawing Rights Department or when it is decided to liquidate the Special Drawing Rights Department, such special drawing rights shall be canceled. |  |

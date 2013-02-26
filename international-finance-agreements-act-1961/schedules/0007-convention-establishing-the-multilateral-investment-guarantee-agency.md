@@ -288,7 +288,7 @@ The Agency shall establish and periodically review the rates of premiums, fees a
 
 ### Article 27: Allocation of Net Income
 
-- **(a)** Without prejudice to the provisions of Section (a)(iii) of Article 10, the Agency shall allocate net income to reserves until such reserves reach five times the subscribed capital of the Agency.
+- **(a)** Without prejudice to the provisions of Section (a)﻿(iii) of Article 10, the Agency shall allocate net income to reserves until such reserves reach five times the subscribed capital of the Agency.
 
 - **(b)** After the reserves of the Agency have reached the level prescribed in Section (a) above, the Council shall decide whether, and to what extent, the Agency's net income shall be allocated to reserves, be distributed to the Agency's members or be used otherwise.
   Any distribution of net income to the Agency's members shall be made in proportion to the share of each member in the capital of the Agency in accordance with a decision of the Council acting by special majority.
@@ -706,7 +706,7 @@ Such additional votes shall be cast only for decisions related to sponsored inve
 
 ### Article 1: Application of the Annex
 
-All disputes within the Scope of Article 57 of this Convention shall be settled in accordance with the procedure set out in this Annex, except in the cases where the Agency has entered into an agreement with a member pursuant to Section (b)(ii) of Article 57.
+All disputes within the Scope of Article 57 of this Convention shall be settled in accordance with the procedure set out in this Annex, except in the cases where the Agency has entered into an agreement with a member pursuant to Section (b)﻿(ii) of Article 57.
 
 ### Article 2: Negotiation
 
