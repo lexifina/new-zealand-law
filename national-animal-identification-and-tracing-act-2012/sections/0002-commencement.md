@@ -19,3 +19,4 @@
 ## History
 
 - Section 2: sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the National Animal Identification and Tracing Act Commencement Order 2012 (SR 2012/113).
+- Section 2: Schedule 1 brought into force for all purposes, on 1 March 2013, by section 2(3)(b).
