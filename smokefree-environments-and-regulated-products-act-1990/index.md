@@ -17,7 +17,7 @@
 - [Section 5: Smoking in workplaces prohibited](sections/0005-smoking-in-workplaces-prohibited.md)
 - [Section 5A: Employer may permit smoking in vehicle with consent of users](sections/0005a-employer-may-permit-smoking-in-vehicle-with-consent-of-users.md)
 - [Section 6: Dedicated smoking rooms in hospital care institutions, residential disability care institutions, and rest homes](sections/0006-dedicated-smoking-rooms-in-hospital-care-institutions-residential-disa.md)
-- [Section 6A: Smoking in prison cells](sections/0006a-smoking-in-prison-cells.md)
+- [Section 6A: Smoking in prison cells](sections/0006a-smoking-in-prison-cells.md) *(repealed)*
 - [Section 7: Duties of employer](sections/0007-duties-of-employer.md) *(repealed)*
 - [Section 7A: Smoking prohibited at schools and early childhood education and care centres](sections/0007a-smoking-prohibited-at-schools-and-early-childhood-education-and-care-c.md)
 - [Section 8: Smoking prohibition on aircraft](sections/0008-smoking-prohibition-on-aircraft.md)

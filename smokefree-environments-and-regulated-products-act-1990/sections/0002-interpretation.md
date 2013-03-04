@@ -154,12 +154,6 @@
 
   **prescribed petroleum operations** means petroleum operations prescribed for the purposes of the Health and Safety in Employment Act 1992 by regulations made under that Act
 
-  **prison**—
-
-  - **(a)** means a prison within the meaning of the Corrections Act 2004; and
-
-  - **(b)** includes a facility attached to a prison
-
   **publish** means—
 
   - **(a)** insert in any newspaper or other periodical publication printed, published, or distributed in New Zealand; or
@@ -290,7 +284,7 @@
 
     - **(v)** a sleeping compartment, for the time being assigned to only 1 employee or volunteer, on a train; or
 
-    - **(vi)** a prison cell; or
+    - **(vi)**
 
     - **(vii)** a dwellinghouse occupied by the employer.
 
@@ -367,8 +361,7 @@
 - Section 2(1) *point of sale*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *pouch pack*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *prescribed petroleum operations*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *prison*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *prison*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) *prison*: repealed, on 5 March 2013, by section 48(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(1) *publish* paragraph (ha): inserted, on 29 July 1997, by section 2(2) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) *registered school*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *residential disability care institution*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -388,5 +381,6 @@
 - Section 2(1) *variant*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *volunteer*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *workplace*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *workplace* paragraph (e)(vi): repealed, on 5 March 2013, by section 48(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(2): added, on 11 December 2003, by section 3(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(3): added, on 11 December 2003, by section 3(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

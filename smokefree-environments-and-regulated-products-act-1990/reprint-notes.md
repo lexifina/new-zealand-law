@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Smoke-free Environments Act 1990.
-The reprint incorporates all the amendments to the Act as at 23 July 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 5 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Corrections Amendment Act 2013 (2013 No 5): section 48
+
 New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): section 14
 
 Smoke-free Environments (Controls and Enforcement) Amendment Act 2011
@@ -97,8 +99,6 @@ Education Amendment Act 2006 (2006 No 19): section 60(1)
 Land Transport Amendment Act 2005 (2005 No 77): section 95(6)
 
 Crown Entities Act 2004 (2004 No 115): section 200
-
-Corrections Act 2004 (2004 No 50): section 206
 
 Civil Aviation Amendment Act 2004 (2004 No 8): section 41(3)
 
