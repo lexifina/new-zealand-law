@@ -34,7 +34,7 @@
 
     - **(ii)** the ongoing suitability of persons so appointed or engaged:
 
-  - **(i)** the matters in respect of which the monitor is entitled to receive a report under section 199D(2) or (3).
+  - **(i)** the matters in respect of which the monitor is entitled to receive a report under section 199D(1A), (2), and (3).
 
 - **(2)** Without limiting section 199E(3), a monitor appointed in respect of a contract prison under section 199E(1)(a) may, at the request of the chief executive or on the monitor's own initiative, investigate any matter relating to that prison, or any prisoner in that prison, and report to the chief executive the results of that examination.
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 199G: inserted, on 8 December 2009, by section 5 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199G(1)(i): amended, on 5 March 2013, by section 45 of the Corrections Amendment Act 2013 (2013 No 5).

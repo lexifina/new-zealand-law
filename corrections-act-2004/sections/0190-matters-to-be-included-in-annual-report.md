@@ -48,7 +48,7 @@
 
   - **(a)** a summary of—
 
-    - **(i)** the reports forwarded to the chief executive under section 199D(2) and (3); and
+    - **(i)** the reports forwarded to the chief executive under section 199D(1A), (2), and (3); and
 
     - **(ii)** the reports made to the chief executive under section 199E(3)(b)—
 
@@ -60,5 +60,6 @@
 
 - Section 190(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 190(1)(b)(i): amended, on 15 December 2005, by section 5 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 190(3)(a)(i): amended, on 5 March 2013, by section 41 of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 190(3)(a)(i): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 190(3)(a)(ii): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

@@ -249,7 +249,7 @@
 *Offences against discipline*
 
 - [Section 128: Offences by prisoner](sections/0128-offences-by-prisoner.md)
-- [Section 129: Offences by prisoners relating to drugs and alcohol](sections/0129-offences-by-prisoners-relating-to-drugs-and-alcohol.md)
+- [Section 129: Offences by prisoners relating to drugs, alcohol, and smoking](sections/0129-offences-by-prisoners-relating-to-drugs-alcohol-and-smoking.md)
 - [Section 130: Offences committed by persons while on temporary release from custody under section 62](sections/0130-offences-committed-by-persons-while-on-temporary-release-from-custody.md)
 - [Section 131: Attempting or aiding commission of offence against discipline](sections/0131-attempting-or-aiding-commission-of-offence-against-discipline.md)
 - [Section 132: Minor or unintentional breaches of discipline](sections/0132-minor-or-unintentional-breaches-of-discipline.md)
@@ -293,6 +293,8 @@
 - [Section 160: Protocol between chief executive and Chief Ombudsman](sections/0160-protocol-between-chief-executive-and-chief-ombudsman.md)
 
 #### Subpart 7: Miscellaneous
+
+> Heading: inserted, on 5 March 2013, by section 39 of the Corrections Amendment Act 2013 (2013 No 5).
 
 > Heading: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
 
@@ -344,6 +346,10 @@
 - [Section 177: Application of Public Works Act 1981](sections/0177-application-of-public-works-act-1981.md)
 - [Section 178: Application of Resource Management Act 1991](sections/0178-application-of-resource-management-act-1991.md)
 - [Section 179: Application of certain Acts to various office holders](sections/0179-application-of-certain-acts-to-various-office-holders.md)
+
+*Status of certain rules and regulations relating to smoking in prisons*
+
+- [Section 179AA: Status of certain rules and regulations relating to smoking in prisons](sections/0179aa-status-of-certain-rules-and-regulations-relating-to-smoking-in-prisons.md)
 
 *Emergency management*
 
@@ -424,6 +430,8 @@
 
 - [Section 198: Management of prisons under contract](sections/0198-management-of-prisons-under-contract.md)
 - [Section 199: Requirements of prison management contracts](sections/0199-requirements-of-prison-management-contracts.md)
+- [Section 199AA: Delegation of powers and functions of chief executive to contractor](sections/0199aa-delegation-of-powers-and-functions-of-chief-executive-to-contractor.md)
+- [Section 199AB: Delegation of powers and functions of chief executive to subcontractor](sections/0199ab-delegation-of-powers-and-functions-of-chief-executive-to-subcontractor.md)
 - [Section 199A: Delegation of powers and functions of contractor](sections/0199a-delegation-of-powers-and-functions-of-contractor.md)
 - [Section 199B: Liability of contractor](sections/0199b-liability-of-contractor.md)
 - [Section 199C: Subcontractors](sections/0199c-subcontractors.md)

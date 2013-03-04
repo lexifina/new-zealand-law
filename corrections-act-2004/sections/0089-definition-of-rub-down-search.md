@@ -1,6 +1,6 @@
 # Section 89: Definition of rub-down search
 
-- **(1)** For the purposes of this Act, a *rub-down search* means a search of a clothed person in which the person conducting the search may do all or any of the following:
+- **(1)** For the purposes of this Act, a **rub-down search** means a search of a clothed person in which the person conducting the search may do all or any of the following:
 
   - **(a)** run or pat his or her hand over the body of the person being searched, whether outside or inside the clothing (other than any underclothing) of that person:
 

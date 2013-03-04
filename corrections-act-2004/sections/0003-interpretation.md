@@ -380,13 +380,17 @@
 
   - **(b)** any drug, alcohol, or other intoxicating substance:
 
+  - **(ba)** tobacco:
+
+  - **(bb)** any equipment used for smoking tobacco or any other substance:
+
   - **(c)** any electronic communication device:
 
   - **(d)** any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
 
   - **(e)** in relation to any person, any thing that may not lawfully be retained in the person's possession:
 
-  - **(f)** any article or thing that is in the possession of any person in contravention or intended contravention of section 128, section 129(a), section 141, section 143, or section 144:
+  - **(f)** any article or thing that is in the possession of any person in contravention or intended contravention of section 128, section 129(a), section 129(aa), section 141, section 143, or section 144:
 
   - **(fa)** any thing or substance that could be used to tamper with any sample that a prisoner is required to supply in accordance with a prescribed procedure under section 124:
 
@@ -441,5 +445,8 @@
 - Section 3(1) *prison management contract*: inserted, on 8 December 2009, by section 4 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (a)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (b)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *unauthorised item* paragraph (ba): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) *unauthorised item* paragraph (bb): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (c): substituted, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *unauthorised item* paragraph (f): amended, on 5 March 2013, by section 4(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (fa): inserted, on 3 April 2009, by section 4(7) of the Corrections Amendment Act 2009 (2009 No 3).

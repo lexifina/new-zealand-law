@@ -2,6 +2,14 @@
 
 - **(1)** If there is any variation of the controlling interests in a contractor, that contractor must promptly give notice of that variation to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)(a).
 
+- **(1A)** A contractor must, at any intervals (not exceeding 4 months) that are determined by the chief executive, report in writing to the chief executive on—
+
+  - **(a)** the exercise of any functions, duties, or powers delegated under sections 199AA and 199A to the contractor or an employee of the contractor; and
+
+  - **(b)** the exercise of any functions, powers, or duties by an employee of the contractor who is an approved employee within the meaning of any regulations made under this Act.
+
+- **(1B)** A subcontractor referred to in section 199C must, at any intervals (not exceeding 4 months) that are determined by the chief executive, report in writing on the exercise of any functions, duties, or powers, delegated under section 199AB to the subcontractor or employee of that subcontractor.
+
 - **(2)** The manager of a contract prison must, at any intervals (not exceeding 4 months) that are determined by the chief executive, arrange for written reports on the following matters to be prepared and forwarded to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)(a):
 
   - **(a)** the training provided to staff members of the prison (including the amount and quality of that training), and the level of training achieved by those staff members:
@@ -51,3 +59,5 @@
 ## History
 
 - Section 199D: inserted, on 8 December 2009, by section 5 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199D(1A): inserted, on 5 March 2013, by section 43 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 199D(1B): inserted, on 5 March 2013, by section 43 of the Corrections Amendment Act 2013 (2013 No 5).

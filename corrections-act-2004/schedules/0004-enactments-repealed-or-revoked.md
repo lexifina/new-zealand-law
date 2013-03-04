@@ -48,4 +48,4 @@
 
 ### Part 2: Regulations revoked
 
-### Penal Institutions Regulations 2000 *(SR 2000/81)*
+### Penal Institutions Regulations 2000 (SR 2000/81)

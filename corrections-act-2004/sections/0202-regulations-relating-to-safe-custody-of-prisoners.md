@@ -46,6 +46,8 @@ Regulations made under section 200(1)(c) may include (without limitation) provis
 
   - **(iv)** regulating access to, and the use and disclosure of, information obtained from the analysis of such samples, and providing for the destruction of such information:
 
+- **(ma)** prescribing limitations on when a prisoner may be required to submit to a prescribed procedure under section 124:
+
 - **(n)** providing for random-testing programmes, including (without limitation)—
 
   - **(i)** prescribing the purposes for which random-testing programmes may be established:
@@ -57,3 +59,7 @@ Regulations made under section 200(1)(c) may include (without limitation) provis
   - **(iv)** prescribing specifications for random-testing programmes, including (without limitation) defining the class of prisoners to which the programme applies, and specifying the frequency of testing and the percentage of prisoners to be tested:
 
   - **(v)** providing for the general administration of random-testing programmes.
+
+## History
+
+- Section 202(ma): inserted, on 5 March 2013, by section 46 of the Corrections Amendment Act 2013 (2013 No 5).
