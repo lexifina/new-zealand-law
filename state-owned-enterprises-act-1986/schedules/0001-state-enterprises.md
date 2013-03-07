@@ -24,8 +24,6 @@ Meridian Energy Limited
 
 Meteorological Service of New Zealand Limited
 
-Mighty River Power Limited
-
 New Zealand Post Limited
 
 New Zealand Railways Corporation
@@ -88,7 +86,7 @@ Transpower New Zealand Limited
 
 > Schedule 1 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by clause 2 of the State-Owned Enterprises Order 1992 (SR 1992/181).
 
-> Schedule 1 Mighty River Power Limited: inserted, on 16 April 1999, by clause 2 of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+> Schedule 1 Mighty River Power Limited: repealed, on 8 March 2013, by section 4(3) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 National Provident Management Company Limited: repealed, on 17 April 1992, by section 17(1) of the Finance Act 1991 (1991 No 93).
 
