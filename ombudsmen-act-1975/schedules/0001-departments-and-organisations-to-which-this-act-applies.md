@@ -396,8 +396,6 @@ Meridian Energy Limited
 
 Meteorological Service of New Zealand Limited
 
-Mighty River Power Limited
-
 Mortality review committees
 
 Museum of New Zealand Te Papa Tongarewa Board
@@ -822,7 +820,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by clause 3 of the State-Owned Enterprises Order 1992 (SR 1992/181).
 
-> Schedule 1 Part 2 Mighty River Power Limited: inserted, on 16 April 1999, by clause 3 of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
+> Schedule 1 Part 2 Mighty River Power Limited: repealed, on 8 March 2013, by section 6(4) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 Part 2 Mortality review committees: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -1024,7 +1022,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Soil Conservation and Rivers Control Council: repealed, on 1 April 1984, by section 2(3) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
-> Schedule 1 Part 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+> Schedule 1 Part 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 
 > Schedule 1 Part 2 South Pacific Arts Committee: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 

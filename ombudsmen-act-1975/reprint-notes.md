@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Ombudsmen Act 1975.
-The reprint incorporates all the amendments to the Act as at 1 February 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 8 March 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -89,6 +89,8 @@ Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012
 Biosecurity Law Reform Act 2012 (2012 No 73): section 89
 
 Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012
+
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): section 6
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): section 16(2)
 
