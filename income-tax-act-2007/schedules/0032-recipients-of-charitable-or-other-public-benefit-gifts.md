@@ -245,7 +245,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Ruel Foundation*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(e) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated*: inserted, on 21 December 2010, by section 139(1)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+> Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated*: inserted, on 21 December 2010, by section 139(1)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 32 *Tender Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 

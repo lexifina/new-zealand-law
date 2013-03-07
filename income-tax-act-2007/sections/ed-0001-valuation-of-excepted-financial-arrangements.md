@@ -78,7 +78,7 @@
 
 - **(7B)** Despite subsection (1),—
 
-  - **(a)** an emissions unit transferred under Part 4, subpart 2, of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which section ED 1B does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
+  - **(a)** an emissions unit transferred under Part 4, subpart 2, of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which section ED 1B does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
 
   - **(b)** a forest land emissions unit has a value of zero at the end of each income year:
 
@@ -90,7 +90,7 @@
 
     - **(ii)** zero, if subparagraph (i) does not apply:
 
-  - **(d)** an emissions unit to which section ED 1B applies has the value at the end of each income year that is given by that section.
+  - **(d)** an emissions unit to which section ED 1B applies has the value at the end of each income year that is given by that section.
 
 ### Worthless arrangements
 
@@ -122,9 +122,9 @@
 - Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1(7B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(7B): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ED 1(7B)(a): substituted (with effect on 1 July 2010), on 21 December 2010, by section 47(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section ED 1(7B)(a): substituted (with effect on 1 July 2010), on 21 December 2010, by section 47(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1(7B)(a): amended (with effect on 1 July 2010), on 2 November 2012, by section 31 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section ED 1(7B)(cb): inserted (with effect on 1 July 2010), on 21 December 2010, by section 47(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section ED 1(7B)(cb): inserted (with effect on 1 July 2010), on 21 December 2010, by section 47(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1(8B) heading: repealed (with effect on 1 January 2009), on 6 October 2009, pursuant to section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(8B): repealed (with effect on 1 January 2009), on 6 October 2009, by section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -134,7 +134,7 @@
 - Section ED 1 list of defined terms *forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 28(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1 list of defined terms *NZIAS 8*: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section ED 1 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 21 December 2010, by section 47(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section ED 1 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 21 December 2010, by section 47(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1 list of defined terms *post-1989 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *pre-1990 forest land*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *pre-1990 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

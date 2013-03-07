@@ -21,3 +21,4 @@
 ## History
 
 - Section IT 2: added, on 1 July 2010, by section 307(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IT 2 list of defined terms *tax loss component*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -64,12 +64,12 @@
 ## History
 
 - Section RF 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 531(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 2(1): amended, on 21 December 2010, by section 130(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section RF 2(1): amended, on 21 December 2010, by section 130(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2(2)(b): repealed, on 2 November 2012, by section 149 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 2(2)(c): added (with effect on 1 April 2008), on 6 October 2009, by section 531(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 2(2)(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 130(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section RF 2(2)(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 130(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2(2)(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 531(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 531(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 2 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 130(3)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section RF 2 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 130(3)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2 list of defined terms *excluded income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 531(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 2 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 130(3)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section RF 2 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 130(3)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

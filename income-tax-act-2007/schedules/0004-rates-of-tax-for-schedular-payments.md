@@ -70,9 +70,9 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 
 - **(h)** work described in section DO 1 or DO 2 that is related to land that is used or intended to be used for farming or agriculture.
 
-> Schedule 4 Part C clause 1(b): substituted, on 1 April 2010, by section 579(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part C clause 1(b): substituted, on 1 April 2010, by section 579(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 4 Part C clause 1(e): repealed, on 1 April 2010, by section 579(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part C clause 1(e): repealed, on 1 April 2010, by section 579(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 2
 

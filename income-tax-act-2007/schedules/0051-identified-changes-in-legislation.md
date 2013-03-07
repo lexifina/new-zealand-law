@@ -27,9 +27,9 @@
 | YA 1, definition of **natural resource** | A definition of **natural resource** is inserted for the purposes of section BH 1, and the definitions of **land** and **New Zealand**. |
 | YA 1, definition of **pay** | The provision is simplified and structured so it is to apply generally for the Act. This is consistent with the objectives of plain accessible legislation and is thought highly unlikely to result in any material change in law. However, as this change in drafting could conceivably result in a change in outcome in some circumstances, the change should be identified for readers. |
 
-> Schedule 51: amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 141(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+> Schedule 51: amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 141(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 51: amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 141(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+> Schedule 51: amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 141(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 51: amended (with effect on 1 April 2008), on 7 December 2009, by section 125(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 

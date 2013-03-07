@@ -50,5 +50,4 @@
 
 ## History
 
-- Section FZ 7 heading: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section FZ 7: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -133,7 +133,7 @@
 
   - **(b)** the market value of the recourse property for the secured debt to the extent of the interest that the partner and the partner's associates have in it, net of higher-ranking calls whether actual, future, or contingent, divided by the total number of guarantors described in the definition of **guarantor**, paragraph (a), who have an interest in the recourse property or have a partner's associate with an interest in the recourse property.
 
-*Defined in this Act: amount, capital contribution, deduction, dividends, entering partner, FIF, FIF income, FIF loss, income, income year, limited partnership deduction, loan, net income, net loss, partner, partner’s associate, partnership, secured amounts*
+*Defined in this Act: amount, capital contribution, deduction, dividends, entering partner, FIF, FIF income, FIF loss, guarantor, income, income year, limited partnership deduction, loan, net income, net loss, partner, partner’s associate, partnership, recourse property, secured amounts*
 
 ## History
 

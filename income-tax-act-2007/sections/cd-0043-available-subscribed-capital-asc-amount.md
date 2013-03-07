@@ -222,7 +222,7 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, Maori authority, New Zealand, non-attributing Australian CFC, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, Maori authority, New Zealand, non-attributing Australian CFC, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
 
 ## History
 

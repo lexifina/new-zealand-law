@@ -29,7 +29,7 @@
 
   - **(d)** *days in period* is the number of days in the attribution period.
 
-*Defined in this Act: amount, attribution period, foreign investment PIE, imputation credit, investor, investor class, multi-rate PIE, notified foreign investor, pay, PIE, prescribed investor rate, supplementary dividend, tax credit, transitional resident*
+*Defined in this Act: amount, attribution period, foreign investment PIE, imputation credit, investor, investor class, multi-rate PIE, notified foreign investor, pay, PIE, supplementary dividend, tax credit*
 
 ## History
 

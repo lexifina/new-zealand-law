@@ -72,9 +72,9 @@
 - Section MD 9(2)(d): added (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(3)(c): amended (with effect on 5 January 2010), on 29 August 2011, by section 109 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section MD 9(3)(e): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section MD 9(4)(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section MD 9(4)(c): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section MD 9(3)(e): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MD 9(4)(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MD 9(4)(c): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9 list of defined terms *close company*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 126(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9 list of defined terms *income year*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 126(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 474(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

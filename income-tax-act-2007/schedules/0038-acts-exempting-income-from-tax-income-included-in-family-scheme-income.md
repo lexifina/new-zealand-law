@@ -14,4 +14,4 @@
 
 ## History
 
-- Schedule 38: inserted, on 1 April 2011, by section 140 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Schedule 38: inserted, on 1 April 2011, by section 140 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

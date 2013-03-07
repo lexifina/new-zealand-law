@@ -30,7 +30,7 @@
 
 - **(4)** In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in section EX 21D or EX 21E, an interest holder must not use the result of a test applied to a test group that includes a CFC if the person uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
 
-*Defined in this Act: accounting period, CFC, , non-attributing active CFC*
+*Defined in this Act: accounting period, CFC, group of companies, non-attributing active CFC*
 
 ## History
 

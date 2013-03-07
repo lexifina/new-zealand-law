@@ -16,4 +16,4 @@
 
 - **(3)** Despite subsection (2), if the non-resident investment company and the person by whom the interest is paid are not associated persons, the amount of the non-resident investment company’s income tax liability for that interest must not be more than 15% of the gross amount of the interest.
 
-*Defined in this Act: amount, assessable income, associated person, development investments, gross, income tax, income tax liability, interest, non-resident investment company, pay, resident, tax credit, tax year*
+*Defined in this Act: amount, assessable income, associated person, development investments, gross, income tax, income tax liability, interest, non-resident investment company, pay, tax credit, tax year*

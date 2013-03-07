@@ -551,7 +551,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iv)** is paid, under the express terms and conditions of the agreement, as a contribution for depreciable property owned or to be acquired by the recipient; and
 
-- **(v)** if the agreement is a contract of insurance, indemnity, or compensation, is paid in relation to an interruption or impairment of business activities:
+  - **(v)** if the agreement is a contract of insurance, indemnity, or compensation, is paid in relation to an interruption or impairment of business activities:
 
 - **(b)** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
@@ -3352,9 +3352,9 @@ GST) the sum of the following amounts, as applicable:
 
   - **(viii)** other than for the purposes of section CW 39(4) (Local authorities), Auckland Regional Holdings as established by section 18 of the Local Government (Auckland) Amendment Act 2004:
 
-  - **(ix)** the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002
+  - **(ix)** the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002:
 
-- **(x)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009
+  - **(x)** the Auckland Council Independent Maori Statutory Board established by section 81 of the Local Government (Auckland Council) Act 2009
 
 **logbook term** is defined in section DE 8 (Logbook term)
 
@@ -4218,7 +4218,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** for the ownership of depreciable property, is defined in sections EE 2 to EE 5 (which relate to depreciation)
 
-**ownership interest** is defined in section YC 18(6) (Reverse takeovers) for the purposes of that section , and in sections YC 18B and YC 19B (which relate to corporate reorganisations)
+**ownership interest** is defined in section YC 18(6) (Reverse takeovers) for the purposes of that section, and in sections YC 18B and YC 19B (which relate to corporate reorganisations)
 
 **owner's associate** is defined in section HB 11(12) (Limitation on deductions by persons with interests in look-through companies) for the purposes of that section
 
@@ -5516,9 +5516,9 @@ PIE investments and retirement scheme contributions)
 
 **share-lending right** means, for a share supplier under a share-lending arrangement, a conditional or unconditional right to acquire the original share or an identical share under the share-lending arrangement
 
-**share purchase agreement** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income) , EX 38 (Exemption for employee share purchase scheme of grey list company), HC 27B(3B) (Who is a settlor?), and the definition of **profit distribution plan**
+**share purchase agreement** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income), EX 38 (Exemption for employee share purchase scheme of grey list company), HC 27B(3B) (Who is a settlor?), and the definition of **profit distribution plan**
 
-**share purchase scheme** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income) and section EX 38 (Exemption for employee share purchase scheme of grey list company)
+**share purchase scheme** means a scheme approved for the time being by the Commissioner for the purposes of section DC 12 (Loans to employees under share purchase schemes)
 
 **share reorganisation**, in the FIF rules and for a person and an attributing interest in a FIF, means an action of the FIF that causes an increase or reduction, other than for consideration, of the attributing interests held by persons, including the person, who hold attributing interests in the FIF immediately before the action
 
@@ -6047,7 +6047,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(c)** in the case of a bonus issue made before the enactment of this Act, a bonus issue that the company chose to treat as a dividend under a provision of an earlier Act corresponding to section CD 8:
 
-- **(d)** a bonus issue that is a dividend under section CD 10 (Bonus issue by foreign unit trust instead of money or property)
+- **(d)** a bonus issue that is a dividend under section CD 10 (Bonus issue by foreign unit trust instead of money or property):
 
 - **(e)** a bonus issue that is a share issued under a profit distribution plan
 
@@ -6679,6 +6679,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *employer-sourced superannuation savings* paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(55)(b)(i) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer-sourced superannuation savings* paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(55)(b)(ii) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer sponsored group policy*: repealed, on 1 July 2010, by section 118(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer's superannuation contribution*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employment*: amended, on 23 November 2010, by section 25 of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 *employment* paragraph (b): amended, on 1 April 2008, by section 550(13) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6846,7 +6847,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *loan* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *local authority* paragraph (b)(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *local authority* paragraph (b)(ix): added, on 2 December 2011, by section 14(2) of the Local Government Borrowing Act 2011 (2011 No 77).
-- Section YA 1 *local authority* paragraph (x): inserted (with effect on 1 November 2010), on 2 November 2012, by section 154(22) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 *local authority* paragraph (b)(x): inserted (with effect on 1 November 2010), on 2 November 2012, by section 154(22) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *look-through company*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(24) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *look-through company deduction*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(25) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *look-through counted owner*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(26) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -6927,6 +6928,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *old company tax rate*: inserted, on 1 April 2008, by section 550(36) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *old company tax rate*: amended (with effect on 1 October 2010), on 7 May 2012, by section 132(30)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *old company tax rate*: amended (with effect on 1 October 2010), on 7 May 2012, by section 132(30)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 *old company tax rate*: amended, on 1 October 2010, by section 30(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(16) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *onshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *operating lease*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(140) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

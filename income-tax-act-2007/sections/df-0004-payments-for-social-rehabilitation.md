@@ -30,6 +30,6 @@
 ## History
 
 - Section DF 4: substituted, on 1 July 2008, by section 343 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DF 4(1): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DF 4(1): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 4(3) heading: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DF 4(3)(b): amended (with effect on 1 July 2008), on 6 October 2009, by section 88 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -34,14 +34,14 @@
 
     - **(iii)** if the dividend is paid in relation to shares issued by a company resident in New Zealand, the amount of an FDP credit attached to the dividend.
 
-*Defined in this Act: amount, amount of tax, bonus issue in lieu, Commissioner, company, dividend, FDP credit, foreign withholding tax, ICA company, imputation credit, pay, RWT rules, resident in New Zealand, resident passive income, share*
+*Defined in this Act: amount, amount of tax, bonus issue in lieu, Commissioner, company, dividend, FDP credit, foreign withholding tax, ICA company, imputation credit, pay, profit distribution plan, RWT rules, resident in New Zealand, resident passive income, share*
 
 ## History
 
 - Section RE 15 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15(1): replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RE 15(3)(b): replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RE 15(3)(b) *alternative amount*: replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms *Commissioner*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms *RWT rules*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

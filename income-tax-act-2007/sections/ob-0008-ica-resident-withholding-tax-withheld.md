@@ -12,7 +12,7 @@
 
 - **(3)** The credit date is the day the amount of tax is withheld.
 
-*Defined in this Act: amount, amount of tax, ICA company, imputation credit, policyholder base income, resident passive income, resident withholding tax, RWT*
+*Defined in this Act: amount, amount of tax, ICA company, imputation credit, policyholder base income, resident passive income, RWT*
 
 ## History
 

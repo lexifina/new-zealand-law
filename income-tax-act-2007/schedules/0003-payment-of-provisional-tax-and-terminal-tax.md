@@ -67,6 +67,6 @@ For the purposes of this schedule, **balance date**, in relation to provisional 
 | 17–18 mths | 9 | 3rd, 5th, 7th, 9th, 11th, 13th, 15th, 17th months, month following final month |
 | 19–20 mths | 10 | 3rd, 5th, 7th, 9th, 11th, 13th, 15th, 17th, 19th months, month following final month |
 | 21–22 mths | 11 | 3rd, 5th, 7th, 9th, 11th, 13th, 15th, 17th, 19th, 21st months, month following final month |
-| 23–24 mths | 12 | 3rd, 5th, 7th, 9th, 11th, 13th, 15th, 17th, 19th, 21st , 23rd months, month following final month |
+| 23–24 mths | 12 | 3rd, 5th, 7th, 9th, 11th, 13th, 15th, 17th, 19th, 21st, 23rd months, month following final month |
 
 For the purposes of counting months under this schedule, the number is reckoned as set out in section RC 21(5).

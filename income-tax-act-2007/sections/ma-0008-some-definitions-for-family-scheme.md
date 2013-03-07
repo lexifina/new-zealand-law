@@ -8,17 +8,27 @@ In subparts MB to MF and MZ,—
 
 **child tax credit** means the component of the WFF tax credit that is calculated using the formula in section MZ 2 (Calculation of child tax credit)
 
+**family assistance credit**
+
 **family credit abatement** means the component of the abating WFF tax credit that is calculated using the formula in section MD 13 (Calculation of family credit abatement)
+
+**family plus**
 
 **family scheme** means all the entitlements and tax credits arising under subparts MB to MF and MZ
 
 **family scheme income** means an amount calculated under subpart MB (Adjustment of net income for family scheme) on which an entitlement and a tax credit under the family scheme is based
 
+**family support**
+
 **family tax credit** means the component of the abating WFF tax credit calculated using the formula in section MD 3 (Calculation of family tax credit)
+
+**in-work payment**
 
 **in-work tax credit** means the component of the abating WFF tax credit calculated using the formula in section MD 10 (Calculation of in-work tax credit)
 
 **minimum family tax credit** means a tax credit under section ME 1 (Minimum family tax credit)
+
+**net family scheme income**
 
 **New Zealand resident**—
 

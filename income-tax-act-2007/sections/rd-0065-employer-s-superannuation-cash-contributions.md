@@ -69,6 +69,7 @@
 - Section RD 65(1): replaced (with effect on 1 April 2008), on 2 November 2012, by section 140(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 519(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 519(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 65(3): amended (with effect on 1 April 2008), on 2 November 2012, by section 140(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(3): amended (with effect on 1 April 2012), on 2 November 2012, by section 140(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(4) heading: repealed, on 1 April 2012, pursuant to section 9(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65(4): repealed, on 1 April 2012, by section 9(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).

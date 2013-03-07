@@ -8,7 +8,7 @@
 
 - **(2)** The amount paid by the company to repurchase the share is not a dividend.
 
-*Defined in this Act: amount, company, dividend, pay, share, shareholder*
+*Defined in this Act: amount, company, dividend, pay, profit distribution plan, share, shareholder*
 
 ## History
 

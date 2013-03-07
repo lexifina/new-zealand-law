@@ -52,11 +52,11 @@
 
 ## History
 
-- Section DF 1(1) heading: substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section DF 1(1): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section DF 1(1B) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section DF 1(1B): inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section DF 1(3): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DF 1(1) heading: substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DF 1(1): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DF 1(1B) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DF 1(1B): inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DF 1(3): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(6) heading: repealed (with effect on 1 October 2009), on 6 October 2009, pursuant to section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1(6): repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

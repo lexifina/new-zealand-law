@@ -62,7 +62,7 @@
 
 - **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)(e) and (f) do not include interests held by an associated person who is not a member of the group.
 
-*Defined in this Act: associated person, CFC, company, income interest, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
+*Defined in this Act: associated person, attributable FIF income method, CFC, company, income interest, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
 
 ## History
 
@@ -73,7 +73,7 @@
 - Section FE 2(1)(g)(ib): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1)(g)(ic): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(5) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 2(5) : inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 2(5): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 51(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

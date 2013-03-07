@@ -42,7 +42,7 @@
 - **(5)** The Commissioner may issue a determination under section 104B of the Tax Administration Act 1994 adjusting the amount of a credit or debit, or a credit date or debit date recorded in a memorandum account if the Commissioner considers the amount or date is not correct.
   The determination may be reviewed in challenge proceedings under Part 8A of that Act.
 
-*Defined in this Act: ASC account, branch equivalent tax account, Commissioner, FDP account, imputation credit account, Maori authority credit account, memorandum account, policyholder credit account, tax year*
+*Defined in this Act: ASC account, branch equivalent tax account, Commissioner, CTR account, FDP account, imputation credit account, Maori authority credit account, memorandum account, policyholder credit account, tax year*
 
 ## History
 

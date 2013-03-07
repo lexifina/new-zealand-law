@@ -33,8 +33,10 @@
 ## History
 
 - Section LJ 1(2)(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 100 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LJ 1(2)(a): amended, on 21 December 2010, by section 109(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section LJ 1(3) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 335(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 1(3): repealed (with effect on 1 April 2008), on 6 October 2009, by section 335(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 1(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 335(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 1(6): added (with effect on 1 April 2008), on 6 October 2009, by section 335(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 109(2)(a)of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section LJ 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 109(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section LJ 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 109(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

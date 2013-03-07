@@ -67,9 +67,9 @@
 - Section CF 1(2)(a) *accident compensation payment*: amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2)(b) *accident compensation payment*: amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2)(f) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(f) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CF 1(2)(f) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2)(g) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(g) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CF 1(2)(g) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2)(h) *accident compensation payment*: added (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(h) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CF 1(2)(h) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

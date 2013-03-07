@@ -35,9 +35,9 @@
 ## History
 
 - Section CE 1(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 24(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CE 1(1)(c): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008-09 and later income years), by section 30(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section CE 1(1B) heading: inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008-09 and later income years), by section 30(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section CE 1(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008-09 and later income years), by section 30(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CE 1(1)(c): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 30(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CE 1(1B) heading: inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 30(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CE 1(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 30(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CE 1(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 24(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1(2): added (with effect on 1 April 2008), on 6 October 2009, by section 24(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 24(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

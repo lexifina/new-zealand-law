@@ -104,7 +104,7 @@
 
 ## History
 
-- Section ED 1B: substituted (with effect on 1 July 2010), on 21 December 2010, by section 48 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section ED 1B: substituted (with effect on 1 July 2010), on 21 December 2010, by section 48 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1B(1)(a)(i): replaced (with effect on 1 July 2010), on 2 November 2012, by section 32(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section ED 1B(1)(a)(ii): replaced (with effect on 1 July 2010), on 2 November 2012, by section 32(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section ED 1B(1)(a)(iii): inserted (with effect on 1 July 2010), on 2 November 2012, by section 32(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

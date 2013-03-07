@@ -68,4 +68,4 @@
 
 ## History
 
-- Section OZ 7B: inserted (with effect on 1 October 2010), on 21 December 2010, by section 120 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section OZ 7B: inserted (with effect on 1 October 2010), on 21 December 2010, by section 120 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

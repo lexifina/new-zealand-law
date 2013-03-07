@@ -46,7 +46,7 @@
 
 - **(6)** For the purposes of this section, the refund is treated as received by the person or company, whether it is received by the person or company, a person who paid or withheld the foreign income tax, or a person associated with any of them.
 
-*Defined in this Act: amount, associated person, Commissioner, FDP, foreign income tax, income tax, pay, tax year*
+*Defined in this Act: amount, associated person, Commissioner, FDP, foreign dividend, foreign dividend company, foreign income tax, income tax, pay, tax year*
 
 ## History
 

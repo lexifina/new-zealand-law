@@ -58,8 +58,8 @@
 
 ## History
 
-- Section EF 3(5)(a)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EF 3(5)(a)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EF 3(5)(b): repealed, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section EF 3(5)(c)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EF 3(5)(d)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EF 3(5)(c)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EF 3(5)(d)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EF 3(5)(e): substituted, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).

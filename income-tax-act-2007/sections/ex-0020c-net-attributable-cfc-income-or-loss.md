@@ -87,6 +87,14 @@
 
     - **(ii)** that produces for the CFC an amount included in the item *arrangement* under section EX 20B(4).
 
+### Asset fraction
+
+- **(8)** *Asset fraction* is the amount calculated using the formula—
+
+| attributable CFC's assets – group funding |
+| --- |
+| total CFC's assets – group funding. |
+
 ### Definition of items in formula
 
 - **(9)** In the formula in subsection (8),—

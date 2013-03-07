@@ -57,6 +57,7 @@
 ## History
 
 - Section GB 32(1)(d): amended, on 2 November 2012, by section 74(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section GB 32(2B) heading: inserted, on 2 November 2012, by section 74(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section GB 32(2B): inserted, on 2 November 2012, by section 74(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section GB 32 list of defined terms *limited partnership*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section GB 32 list of defined terms *LTC*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

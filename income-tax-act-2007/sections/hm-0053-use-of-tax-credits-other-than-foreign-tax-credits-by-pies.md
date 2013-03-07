@@ -26,7 +26,7 @@
 
 - **(3)** The amount of the tax credit is the amount attributed.
 
-*Defined in this Act: amount, foreign investment PIE, income tax liability, investor, investor class, imputation credit, multi-rate PIE, notified foreign investor, tax credit, tax year, zero-rated investor*
+*Defined in this Act: amount, foreign investment PIE, income tax liability, investor, investor class, imputation credit, multi-rate PIE, notified foreign investor, prescribed investor rate, tax credit, tax year, transitional resident, zero-rated investor*
 
 ## History
 

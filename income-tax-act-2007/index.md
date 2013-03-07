@@ -1960,6 +1960,8 @@
 
 > Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 163(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: inserted (with effect on 30 June 2009), on 2 November 2012, by section 52(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
 
 *Controlled foreign company (CFC) rules*
 
@@ -2234,13 +2236,13 @@
 
 #### Subpart EZ: Terminating provisions
 
-> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 199(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Life insurance*
@@ -2693,6 +2695,8 @@
 
 #### Subpart FZ: Terminating provisions
 
+> Heading: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
 
 *Debentures*
 
@@ -2974,7 +2978,7 @@
 
 #### Subpart HB: Look-through companies
 
-> Subpart HB: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+> Subpart HB: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 - [Section HB 1: Look-through companies are transparent](sections/hb-0001-look-through-companies-are-transparent.md)
 - [Section HB 2: Previous income and expenditure or loss](sections/hb-0002-previous-income-and-expenditure-or-loss.md)
@@ -3133,7 +3137,7 @@
 *Changing status*
 
 
-**Table HI**Consequences of change in entity status for purposes of Maori authority rules**
+**Table H1**Consequences of change in entity status for purposes of Maori authority rules**
 
 - [Section HF 9: Treatment of companies and trusts that choose to apply this subpart](sections/hf-0009-treatment-of-companies-and-trusts-that-choose-to-apply-this-subpart.md)
 - [Section HF 10: Market value calculations](sections/hf-0010-market-value-calculations.md)
@@ -4255,7 +4259,7 @@
 
 > Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by section 420(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O4 row 8: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 133(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Table O4 row 8: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 133(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Table O4 row 9: substituted, on 1 July 2010, by section 420(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -5018,8 +5022,6 @@
 - [Section RB 4: Using refunds to satisfy tax liabilities](sections/rb-0004-using-refunds-to-satisfy-tax-liabilities.md)
 
 #### Subpart RC: Provisional tax
-
-> Heading: repealed, on 6 October 2009, pursuant to section 501 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*

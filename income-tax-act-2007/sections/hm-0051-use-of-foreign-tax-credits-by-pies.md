@@ -34,7 +34,7 @@
 
 - **(5)** For a multi-rate PIE that calculates its tax liability for a tax year using the quarterly calculation option under section HM 43, the amount may be used only for the relevant calculation period and later periods in the tax year, and in relation to different classes for the same investor.
 
-*Defined in this Act: amount, calculation period, foreign investment PIE, income tax liability, investor, investor class, multi-rate PIE, notified foreign investor, PIE, quarter, tax credit, tax year, zero-rated investor*
+*Defined in this Act: amount, calculation period, foreign investment PIE, income tax liability, investor, investor class, multi-rate PIE, notified foreign investor, PIE, prescribed investor rate, quarter, tax credit, tax year, transitional resident, zero-rated investor*
 
 ## History
 

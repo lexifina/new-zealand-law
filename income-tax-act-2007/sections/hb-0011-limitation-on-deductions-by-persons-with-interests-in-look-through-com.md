@@ -115,11 +115,11 @@
 
   - **(b)** the market value of the recourse property for the secured debt to the extent of the interest that the person and their owner's associates have in it, net of higher-ranking calls whether actual, future or contingent, divided by the total number of guarantors described in paragraph (a) of the definition of **guarantor** who have an interest in the recourse property or have an owner's associate with an interest in the recourse property.
 
-*Defined in this Act: amount, assessable income, associated person, company, deduction, dispose, dividend, effective look-through interest, FIF, FIF income, FIF loss, income, income year, loan, look-through company, look-through company deduction, loss, net income, net loss, owner's interests, pay, secured amounts, share*
+*Defined in this Act: amount, assessable income, associated person, company, deduction, dispose, dividend, effective look-through interest, FIF, FIF income, FIF loss, guarantor, income, income year, loan, look-through company, look-through company deduction, loss, net income, net loss, owner's associate, owner's interests, pay, recourse property, secured amounts, share*
 
 ## History
 
-- Section HB 11: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HB 11: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HB 11(5)(c): amended (with effect on 1 April 2011), on 2 November 2012, by section 80(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7)(ab): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

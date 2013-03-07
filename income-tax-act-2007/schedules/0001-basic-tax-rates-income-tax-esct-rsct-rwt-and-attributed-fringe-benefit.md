@@ -27,7 +27,7 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 | *How to use this table:*Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
-> Schedule 1 part A clause 1: replaced (with effect on 1 April 2011), on 2 November 2012 (applying for the 2011–12 and later income years), by section 162(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Schedule 1 part A clause 1: amended (with effect on 1 April 2011), on 2 November 2012 (applying for the 2011–12 and later income years), by section 162(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 1 part A clause 1: amended (with effect on 1 April 2011), on 2 November 2012, by section 162(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -94,6 +94,8 @@ The basic rate of income tax for a person who is an investor in a PIE on each do
 > Schedule 1 part A clause 9: inserted (with effect on 1 April 2008), on 2 November 2012, by section 162(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 1 part A clause 9: repealed (with effect on 1 April 2011), on 2 November 2012, by section 162(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+> Schedule 1 part A clause 9: inserted (with effect on 1 April 2011), on 1 April 2012, by section 136(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 ## 10: Taxable income: New Zealand Superannuation Fund
 
@@ -178,9 +180,6 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 |  | bhas received a payment rate election from the recipient of the interest–– |  |  |  |
 |  |  |  | ibefore 1 October 2010, choosing the 0.390 or 0.380 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
 |  |  |  | iion or after 1 October 2010, choosing the 0.330 payment rate. | 0.330 |
-| 3B | For a person who chooses the payment rate of 0.390 before 1 April 2010, the payer of the interest— |  |  |  |
-|  | ahas been supplied with the tax file number of the person; and |  |  |  |
-|  | bhas received a payment rate election from the person. | 0.380 |  |  |
 | 4 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid the interest; and |  |  |  |
 |  | bhas received a payment rate election from the recipient of the interest–– |  |  |  |
@@ -236,7 +235,7 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 | 3 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid interest; and |  |  |  |
 |  | bhas received a payment rate election from the recipient of the interest,— |  |  |  |
-|  |  |  | ion or after 1 October 2010, choosing the 0.33 payment rate; or |  |
+|  |  |  | ion or after 1 October 2010, choosing the 0.33 payment rate: |  |
 |  |  |  | iibefore 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.33 |
 | 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.33 |  |  |
 
@@ -246,6 +245,22 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 > Schedule 1 part D clause 4: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 1 part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 part D table 3 row 3: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 part D table 3 row 3: amended (with effect on 1 October 2010), on 29 August 2011, by section 136(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 1 part D table 3 row 3: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+> Schedule 1 part D table 3 row 4: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 part D table 3 row 4: amended (with effect on 1 October 2010), on 29 August 2011, by section 136(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 1 part D table 3 row 4: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 ## 5: Dividends and replacement payments
 

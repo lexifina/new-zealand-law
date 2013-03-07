@@ -154,7 +154,7 @@
 
   - **(b)** applying the average of the close of trading spot exchange rates for the 15th day of each complete month that falls in the accounting period.
 
-*Defined in this Act: accounting period, attributed CFC income, attributed CFC loss, branch equivalent income, branch equivalent loss, CFC, close of trading spot exchange rate, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
+*Defined in this Act: accounting period, attributed CFC income, attributed CFC loss, attributable FIF income method, branch equivalent income, branch equivalent loss, CFC, close of trading spot exchange rate, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
 
 ## History
 

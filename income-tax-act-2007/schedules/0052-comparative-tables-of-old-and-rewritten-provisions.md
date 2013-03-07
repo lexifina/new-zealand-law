@@ -3174,41 +3174,41 @@ Notes
 | Income Tax (Withholding Payments) Regulations 1979, reg 12A |  | TAA 24O |
 | Income Tax (Withholding Payments) Regulations 1979, schedule |  | schedule 4 |
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(10)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(10)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(10)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(10)(d) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(10)(d) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part A: amended, on 1 April 2008, by section 593(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part A: amended, on 1 April 2008, by section 593(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part B: Income Tax Act 2007: corresponding provisions in Income Tax Act 2004 and other legislation or regulation
 
@@ -5889,33 +5889,33 @@ Notes
 | Schedule 51 |  | schedule 22A |
 | Schedule 52 |  | schedule 23 |
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(15) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(15) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(16) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(16) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(18) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(18) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(19) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(19) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(20) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(20) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(21)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(21)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(21)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(21)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(22) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(22) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(23) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(23) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 52 Part B: amended, on 1 April 2008, by section 593(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 52 part B: amended, on 1 April 2008, by section 593(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part C: New TAA provisions
 

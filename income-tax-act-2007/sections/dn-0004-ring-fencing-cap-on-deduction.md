@@ -44,7 +44,7 @@
 
 - **(3)** Any excess not able to be deducted because of subsection (1) or (1B) is an attributed CFC net loss able to be used under sections IQ 2, IQ 4, and IQ 9 (which relate to the use of attributed CFC net losses).
 
-*Defined in this Act: accounting period, amount, attributed CFC income, attributed CFC loss, attributed CFC net loss, attributable FIF income method, CFC, deduction, FIF, FIF income, FIF loss, income year*
+*Defined in this Act: accounting period, amount, attributed CFC income, attributed CFC loss, attributed CFC net loss, attributable FIF income method, CFC, deduction, election commencement year, elective attributing CFC, elective attributing FIF, FIF, FIF income, FIF loss, income year*
 
 ## History
 

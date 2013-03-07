@@ -28,8 +28,6 @@
 
 ## History
 
-- Section LS 2(2) (as it read immediately before substitution on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 90(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section LS 2 list of defined terms *pay* (as it read immediately before substitution on 1 April 2010, relating to the period between 1 April 2008 to 31 March 2010): repealed (with effect on 1 April 2008), on 7 September 2010, by section 90(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LS 2(1)(c): substituted (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 106(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LS 2(1)(c)(ii): amended, on 1 April 2012 (applying for the 2012–13 and later income years), by section 106(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LS 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 348(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

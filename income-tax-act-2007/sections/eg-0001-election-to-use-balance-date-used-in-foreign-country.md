@@ -96,6 +96,6 @@
 
 ## History
 
-- Section EG 1(10) *foreign source income*: amended, on 21 December 2010, by section 55(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EG 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 55(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EG 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 55(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EG 1(10) *foreign source income*: amended, on 21 December 2010, by section 55(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EG 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 55(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EG 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 55(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

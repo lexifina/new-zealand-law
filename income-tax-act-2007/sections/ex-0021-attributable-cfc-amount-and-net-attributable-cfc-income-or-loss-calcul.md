@@ -227,7 +227,7 @@
 
 ### Finance leases and specified leases
 
-- **(30)** A lease entered into by the CFC before the start of the first accounting period in which the CFC is a CFC is neither a finance lease (subject to the financial arrangements rules and sections FA 6 to FA 11 , which relate to finance leases), nor a specified lease (subject to sections FZ 2 to FZ 4, which relate to leases).
+- **(30)** A lease entered into by the CFC before the start of the first accounting period in which the CFC is a CFC is neither a finance lease (subject to the financial arrangements rules and sections FA 6 to FA 11, which relate to finance leases), nor a specified lease (subject to sections FZ 2 to FZ 4, which relate to leases).
 
 ### When subsection (30) does not apply
 

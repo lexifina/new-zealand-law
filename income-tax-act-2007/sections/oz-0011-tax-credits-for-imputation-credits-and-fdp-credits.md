@@ -58,4 +58,4 @@
 - Section OZ 11(4) formula: amended, on 1 October 2010, by section 18(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11 list of defined terms *multi-rate PIE*: inserted, on 1 October 2010, by section 18(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11 list of defined terms *new company tax rate person*: inserted, on 1 October 2010, by section 18(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section OZ 11 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

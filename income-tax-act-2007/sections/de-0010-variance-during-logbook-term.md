@@ -6,4 +6,4 @@ If, in any month during a logbook term, the proportion of business use in that m
 
 ## History
 
-- Section DE 10: amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008-09 and later income years), by section 41(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DE 10: amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 41(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
