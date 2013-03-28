@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, **unpaid amount**, in relation to a borrower, means each of the following to the extent that it, and any late payment interest that has been added to it under section 139(2), has not been paid on or before its due date and has not been decreased, reduced, or written off by the Commissioner:
 
-  - **(a)** a remaining repayment:
+  - **(a)** a terminal payment:
 
   - **(b)** an interim payment default:
 
@@ -34,12 +34,18 @@
 
   - **(a)** the lesser of—
 
-    - **(i)** the difference between 105% of a borrower's pre-taxed repayment obligation or other income repayment obligation for an immediately preceding tax year and the amount of interim payments made for a tax year; and
+    - **(i)** the difference between 105% of a borrower's end-of-year repayment obligation for an immediately preceding tax year and the amount of interim payments made for a tax year; and
 
-    - **(ii)** the difference between a borrower's pre-taxed repayment obligation or other income repayment obligation for a tax year and the amount of interim payments made for that tax year; and
+    - **(ii)** the difference between a borrower's end-of-year repayment obligation for a tax year and the amount of interim payments made for that tax year; and
 
     - **(iii)** the difference between the amount of a borrower's interim payments last notified by the Commissioner as due by the third instalment date for a tax year and the amount of the interim payments made for that tax year:
 
   - **(b)** the amount of any instalment of an interim payment due after the third instalment date that is not paid on or before the due date
 
   **overseas-based instalment default** means an instalment of an overseas-based borrower's repayment obligation for a tax year that must be paid in accordance with section 112 or 115(1)(d).
+
+## History
+
+- Section 5(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) *interim payment default* paragraph (a)(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) *interim payment default* paragraph (a)(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

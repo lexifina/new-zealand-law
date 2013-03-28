@@ -1,9 +1,15 @@
 # Section 72: Application of this subpart
 
-This subpart applies to New Zealand-based borrowers—
+This subpart applies to the following New Zealand-based borrowers, other than new borrowers:
 
-- **(a)** who derive $1,500 or more of net pre-taxed income (as defined in section 73) for a tax year; and
+- **(a)** borrowers who derive $1,500 or more of adjusted net income for a tax year and who have income from adjusted net income and salary or wages (if any) for that tax year of $1,500 or more above the annual repayment threshold:
 
-- **(b)** whose income from net pre-taxed income and salary or wages (if any) for that tax year is $1,500 or more above the annual repayment threshold; and
+- **(b)** borrowers to whom paragraph (a) does not apply in relation to a tax year and who—
 
-- **(c)** who do not derive other income for that tax year.
+  - **(i)** have been required to pay interim payments for that tax year; or
+
+  - **(ii)** have been issued a default assessment for an end-of-year repayment obligation under section 106 of the Tax Administration Act 1994 for that tax year.
+
+## History
+
+- Section 72: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

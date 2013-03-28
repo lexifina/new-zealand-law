@@ -14,7 +14,11 @@
 
 - **(5)** In this section, **loan balance** means,—
 
-  - **(a)** for the first tax year during a period when section 110 applies to a borrower, the borrower's loan balance on the date on which that section first applies to the borrower in that period; and
+  - **(a)** for the first tax year during a period when section 110 applies to a borrower, the sum determined by—
+
+    - **(i)** including the borrower's loan balance on the day on which that section first applies to the borrower in that period; and
+
+    - **(ii)** subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day; and
 
   - **(b)** for each subsequent tax year (**year A**) during that period, the sum determined by—
 
@@ -22,8 +26,13 @@
 
     - **(ii)** including the amount of any annual administration fee charged under section 189 for the previous year; and
 
-    - **(iii)** subtracting any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year.
+    - **(iii)** subtracting any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year; and
+
+    - **(iv)** subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
 ## History
 
+- Section 111(5)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 16(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 111(5)(b)(iii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 16(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 111(5)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by section 32 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 111(5)(b)(iv): inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 16(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

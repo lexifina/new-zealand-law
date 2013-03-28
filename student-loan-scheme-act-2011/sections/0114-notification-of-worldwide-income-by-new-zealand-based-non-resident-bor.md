@@ -6,8 +6,12 @@
 
 - **(3)** The borrower must notify the Commissioner at the time when, if the borrower were a New Zealand resident, he or she would have had to provide—
 
-  - **(a)** a declaration of pre-taxed income; or
+  - **(a)** a declaration of adjusted net income; or
 
   - **(b)** a return of income for a tax year.
 
 - **(4)** The Commissioner may require the borrower to provide evidence of the borrower's annual gross income and annual total deductions.
+
+## History
+
+- Section 114(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 18 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

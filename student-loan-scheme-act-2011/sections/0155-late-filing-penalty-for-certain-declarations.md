@@ -22,13 +22,9 @@
 
 - **(4)** A borrower is not liable to pay a late filing penalty under both this section and under section 139A of the Tax Administration Act 1994 for the same declaration.
 
-- **(5)** In this section and section 156, **declaration** means—
-
-  - **(a)** a declaration of pre-taxed income:
-
-  - **(b)** a notification of a borrower's annual gross income and annual total deductions under section 114.
+- **(5)** In this section, **declaration** means a declaration of adjusted net income.
 
 ## History
 
 - Section 155(3): amended (with effect on 1 April 2012), on 12 April 2012, by section 45(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 155(5): amended (with effect on 1 April 2012), on 12 April 2012, by section 45(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 155(5): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 26 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

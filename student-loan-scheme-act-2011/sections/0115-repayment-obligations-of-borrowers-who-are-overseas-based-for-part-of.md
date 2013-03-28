@@ -2,9 +2,9 @@
 
 - **(1)** If a borrower is both New Zealand-based and overseas-based during a tax year,—
 
-  - **(a)** subparts 1 to 3 apply to the borrower for the period in the tax year during which he or she is New Zealand-based (the *New Zealand-based period*), except that, for the purposes of subparts 2 and 3, the amount of the annual repayment threshold for the tax year must be proportionately decreased to the same proportion as the number of days in the New Zealand-based period bears to the number of days in a year; and
+  - **(a)** subparts 1 and 2 apply to the borrower for the period in the tax year during which he or she is New Zealand-based (the *New Zealand-based period*), except that, for the purposes of subpart 2, the amount of the annual repayment threshold for the tax year must be proportionately decreased to the same proportion as the number of days in the New Zealand-based period bears to the number of days in a year; and
 
-  - **(b)** only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under subparts 1 to 3; and
+  - **(b)** only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under subparts 1 and 2; and
 
   - **(c)** section 110(4) or 111 (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in section 106); and
 
@@ -14,4 +14,6 @@
 
 ## History
 
+- Section 115(1)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 115(1)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(c): replaced (with effect on 1 April 2012), on 12 April 2012, by section 35 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

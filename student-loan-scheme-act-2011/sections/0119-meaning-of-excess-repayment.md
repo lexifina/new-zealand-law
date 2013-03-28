@@ -24,9 +24,9 @@
 
   - **(c)** any Commissioner deductions for the purposes set out in section 49(1)(a) that were deducted in the tax year; and
 
-  - **(d)** any other income repayment obligations for the tax year; and
+  - **(d)** any end-of-year repayment obligation for the tax year; and
 
-  - **(e)** any pre-taxed repayment obligation for the tax year; and
+  - **(e)**
 
   - **(f)** any overseas-based repayment obligation for the tax year; and
 
@@ -62,4 +62,6 @@
 
 - Section 119(2): replaced (with effect on 1 April 2012), on 12 April 2012, by section 38(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 119(3) *total obligations*: replaced (with effect on 1 April 2012), on 12 April 2012, by section 38(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 119(3) *total obligations* paragraph (d): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 119(3) *total obligations* paragraph (e): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 119(3) *total payments* paragraph (a): replaced (with effect on 1 April 2012), on 12 April 2012, by section 38(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

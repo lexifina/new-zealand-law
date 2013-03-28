@@ -57,7 +57,7 @@
 
 - [Section 30: Borrower's liability to repay consolidated loan balance](sections/0030-borrower-s-liability-to-repay-consolidated-loan-balance.md)
 - [Section 31: Repayment obligations that apply to New Zealand-based borrowers and overseas-based borrowers](sections/0031-repayment-obligations-that-apply-to-new-zealand-based-borrowers-and-ov.md)
-- [Section 32: Interrelationship between subparts 1 to 3](sections/0032-interrelationship-between-subparts-1-to-3.md)
+- [Section 32: Interrelationship between subparts 1 and 2](sections/0032-interrelationship-between-subparts-1-and-2.md)
 
 #### Subpart 1: New Zealand-based borrowers' repayment obligations for salary or wages
 
@@ -128,29 +128,23 @@
 - [Section 70: PAYE rules apply to salary or wage deductions](sections/0070-paye-rules-apply-to-salary-or-wage-deductions.md)
 - [Section 71: Salary or wage deductions in addition to income tax withheld](sections/0071-salary-or-wage-deductions-in-addition-to-income-tax-withheld.md)
 
-#### Subpart 2: New Zealand-based borrowers' repayment obligations for pre-taxed income
+#### Subpart 2: Repayment obligations for New Zealand-based borrowers with income other than, or as well as, salary or wages
+
+> Subpart 2: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 - [Section 72: Application of this subpart](sections/0072-application-of-this-subpart.md)
-- [Section 73: Meaning of net pre-taxed income](sections/0073-meaning-of-net-pre-taxed-income.md)
-
-*Declaration of pre-taxed income and assessment of pre-taxed repayment obligation*
-
-- [Section 74: Declaration of pre-taxed income](sections/0074-declaration-of-pre-taxed-income.md)
-- [Section 75: Extension of time for making declaration of pre-taxed income](sections/0075-extension-of-time-for-making-declaration-of-pre-taxed-income.md)
-- [Section 76: Commissioner to assess borrower's pre-taxed repayment obligation](sections/0076-commissioner-to-assess-borrower-s-pre-taxed-repayment-obligation.md)
-
-*Calculation of pre-taxed repayment obligation*
-
-- [Section 77: Calculation of borrower's pre-taxed repayment obligation if salary or wages are less than annual repayment threshold](sections/0077-calculation-of-borrower-s-pre-taxed-repayment-obligation-if-salary-or.md)
-- [Section 78: Calculation of borrower's pre-taxed repayment obligation if salary or wages are equal to or more than annual repayment threshold](sections/0078-calculation-of-borrower-s-pre-taxed-repayment-obligation-if-salary-or.md)
-
-*Payment of pre-taxed repayment obligation*
-
-- [Section 79: Payment of pre-taxed repayment obligation](sections/0079-payment-of-pre-taxed-repayment-obligation.md)
-- [Section 80: Calculation of remaining repayments for tax year](sections/0080-calculation-of-remaining-repayments-for-tax-year.md)
-- [Section 81: Due dates for payment of remaining repayments](sections/0081-due-dates-for-payment-of-remaining-repayments.md)
+- [Section 73: Meaning of adjusted net income](sections/0073-meaning-of-adjusted-net-income.md)
+- [Section 74: Declaration of adjusted net income](sections/0074-declaration-of-adjusted-net-income.md)
+- [Section 75: Extension of time for making declaration of adjusted net income](sections/0075-extension-of-time-for-making-declaration-of-adjusted-net-income.md)
+- [Section 76: Commissioner to assess borrower's end-of-year repayment obligation](sections/0076-commissioner-to-assess-borrower-s-end-of-year-repayment-obligation.md)
+- [Section 76A: Commissioner must assess borrowers to whom section 72(b) applies as having zero repayment obligation](sections/0076a-commissioner-must-assess-borrowers-to-whom-section-72-b-applies-as-hav.md)
+- [Section 77: Calculation of borrower's end-of-year repayment obligation if salary or wages less than annual repayment threshold](sections/0077-calculation-of-borrower-s-end-of-year-repayment-obligation-if-salary-o.md)
+- [Section 78: Calculation of borrower's end-of-year repayment obligation where salary or wages equal to or more than annual repayment threshold](sections/0078-calculation-of-borrower-s-end-of-year-repayment-obligation-where-salar.md)
+- [Section 79: Payment of end-of-year repayment obligation](sections/0079-payment-of-end-of-year-repayment-obligation.md)
+- [Section 80: Calculation of terminal payment for tax year](sections/0080-calculation-of-terminal-payment-for-tax-year.md)
+- [Section 81: Due date for terminal payment](sections/0081-due-date-for-terminal-payment.md)
 - [Section 82: Calculation of interim payments for next tax year](sections/0082-calculation-of-interim-payments-for-next-tax-year.md)
-- [Section 83: Commissioner may assess interim payments if declaration for preceding year not made](sections/0083-commissioner-may-assess-interim-payments-if-declaration-for-preceding.md)
+- [Section 83: Commissioner may assess interim payments if information for preceding year not provided](sections/0083-commissioner-may-assess-interim-payments-if-information-for-preceding.md)
 - [Section 84: Due dates for payment of interim payments](sections/0084-due-dates-for-payment-of-interim-payments.md)
 - [Section 85: Commissioner's powers in relation to due dates](sections/0085-commissioner-s-powers-in-relation-to-due-dates.md)
 - [Section 86: Interim payments to be paid in same manner as provisional tax](sections/0086-interim-payments-to-be-paid-in-same-manner-as-provisional-tax.md)
@@ -158,31 +152,39 @@
 
 #### Subpart 3: New Zealand-based borrowers' repayment obligations for other income
 
+> Subpart 3: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, pursuant to section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+> Heading: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+> Heading: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+> Heading: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
 > Heading: repealed (with effect on 1 April 2012), on 12 April 2012, by section 29 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
-- [Section 88: Application of this subpart](sections/0088-application-of-this-subpart.md)
-- [Section 88A: Meaning of adjusted net income](sections/0088a-meaning-of-adjusted-net-income.md)
+- [Section 88: Application of this subpart](sections/0088-application-of-this-subpart.md) *(repealed)*
+- [Section 88A: Meaning of adjusted net income](sections/0088a-meaning-of-adjusted-net-income.md) *(repealed)*
 
 *Assessment of other income repayment obligation*
 
-- [Section 89: Commissioner to assess borrower's other income repayment obligation](sections/0089-commissioner-to-assess-borrower-s-other-income-repayment-obligation.md)
+- [Section 89: Commissioner to assess borrower's other income repayment obligation](sections/0089-commissioner-to-assess-borrower-s-other-income-repayment-obligation.md) *(repealed)*
 
 *Calculation of other income repayment obligations*
 
-- [Section 90: Calculation of borrower's other income repayment obligation where salary or wages below threshold](sections/0090-calculation-of-borrower-s-other-income-repayment-obligation-where-sala.md)
-- [Section 91: Calculation of borrower's other income repayment obligation where salary or wages equal to or above threshold](sections/0091-calculation-of-borrower-s-other-income-repayment-obligation-where-sala.md)
+- [Section 90: Calculation of borrower's other income repayment obligation where salary or wages below threshold](sections/0090-calculation-of-borrower-s-other-income-repayment-obligation-where-sala.md) *(repealed)*
+- [Section 91: Calculation of borrower's other income repayment obligation where salary or wages equal to or above threshold](sections/0091-calculation-of-borrower-s-other-income-repayment-obligation-where-sala.md) *(repealed)*
 
 *Payment of other income repayment obligations*
 
-- [Section 92: Payment of other income repayment obligations](sections/0092-payment-of-other-income-repayment-obligations.md)
-- [Section 93: Calculation of remaining repayments for tax year](sections/0093-calculation-of-remaining-repayments-for-tax-year.md)
-- [Section 94: Due dates for payment of remaining repayments](sections/0094-due-dates-for-payment-of-remaining-repayments.md)
-- [Section 95: Calculation of interim payments for next tax year](sections/0095-calculation-of-interim-payments-for-next-tax-year.md)
-- [Section 96: Commissioner may assess interim payments if information for preceding year not provided](sections/0096-commissioner-may-assess-interim-payments-if-information-for-preceding.md)
-- [Section 97: Due dates for payment of interim payments](sections/0097-due-dates-for-payment-of-interim-payments.md)
-- [Section 98: Commissioner's powers in relation to due dates](sections/0098-commissioner-s-powers-in-relation-to-due-dates.md)
-- [Section 99: Interim payments to be paid in same manner as provisional tax](sections/0099-interim-payments-to-be-paid-in-same-manner-as-provisional-tax.md)
-- [Section 100: Consequence of failure to meet repayment obligations](sections/0100-consequence-of-failure-to-meet-repayment-obligations.md)
+- [Section 92: Payment of other income repayment obligations](sections/0092-payment-of-other-income-repayment-obligations.md) *(repealed)*
+- [Section 93: Calculation of remaining repayments for tax year](sections/0093-calculation-of-remaining-repayments-for-tax-year.md) *(repealed)*
+- [Section 94: Due dates for payment of remaining repayments](sections/0094-due-dates-for-payment-of-remaining-repayments.md) *(repealed)*
+- [Section 95: Calculation of interim payments for next tax year](sections/0095-calculation-of-interim-payments-for-next-tax-year.md) *(repealed)*
+- [Section 96: Commissioner may assess interim payments if information for preceding year not provided](sections/0096-commissioner-may-assess-interim-payments-if-information-for-preceding.md) *(repealed)*
+- [Section 97: Due dates for payment of interim payments](sections/0097-due-dates-for-payment-of-interim-payments.md) *(repealed)*
+- [Section 98: Commissioner's powers in relation to due dates](sections/0098-commissioner-s-powers-in-relation-to-due-dates.md) *(repealed)*
+- [Section 99: Interim payments to be paid in same manner as provisional tax](sections/0099-interim-payments-to-be-paid-in-same-manner-as-provisional-tax.md) *(repealed)*
+- [Section 100: Consequence of failure to meet repayment obligations](sections/0100-consequence-of-failure-to-meet-repayment-obligations.md) *(repealed)*
 
 *Reduction of deduction rate for borrower with lower repayment obligation*
 
@@ -430,8 +432,8 @@
 
 - [Schedule 1: Conditions to borrower being treated as being physically in New Zealand](schedules/0001-conditions-to-borrower-being-treated-as-being-physically-in-new-zealan/index.md)
 - [Schedule 2: Application of PAYE rules for purposes of section 70](schedules/0002-application-of-paye-rules-for-purposes-of-section-70.md)
-- [Schedule 3: Application of provisional tax rules for purposes of section 86](schedules/0003-application-of-provisional-tax-rules-for-purposes-of-section-86.md)
-- [Schedule 4: Application of provisional tax rules for purposes of section 99](schedules/0004-application-of-provisional-tax-rules-for-purposes-of-section-99.md)
+- [Schedule 3: Application of provisional tax rules for purposes of section 86](schedules/0003-application-of-provisional-tax-rules-for-purposes-of-section-86.md) *(repealed)*
+- [Schedule 4: Application of provisional tax rules for purposes of section 86](schedules/0004-application-of-provisional-tax-rules-for-purposes-of-section-86.md)
 - [Schedule 5: Transitional provisions concerning loan manager and loan advances](schedules/0005-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
 - [Schedule 6: Savings and transitional provisions](schedules/0006-savings-and-transitional-provisions/index.md)
 - [Schedule 7: Amendments to this Act](schedules/0007-amendments-to-this-act/index.md)

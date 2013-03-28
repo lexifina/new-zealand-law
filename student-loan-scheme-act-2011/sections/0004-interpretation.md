@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **adjusted net income** has the meaning given to it in section 88A
+  **adjusted net income** has the meaning given to it in section 73
 
   **annual gross income** has the same meaning as in section BC 2 of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced income as if the borrower were a New Zealand resident
 
@@ -46,11 +46,13 @@
 
   - **(c)** any interest calculated and accrued under section 135(1)
 
-  **declaration of pre-taxed income** means a declaration in accordance with section 74
+  **declaration of adjusted net income** means a declaration in accordance with section 74
 
   **employer** has the same meaning as in paragraphs (a) and (b) of the definition of *employer* in section YA 1 of the Income Tax Act 2007
 
   **employer or PAYE intermediary** means an employer or a person acting as a PAYE intermediary for the employer
+
+  **end-of-year repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, assessed in accordance with sections 76 and 76A and calculated in accordance with section 77 or 78
 
   **excess repayment** has the meaning given to it in section 119
 
@@ -62,11 +64,7 @@
 
   **inform** has the meaning given to it in section 210
 
-  **interim payment** means the amount that a borrower is obliged to pay towards, as applicable,—
-
-  - **(a)** the next tax year's pre-taxed repayment obligation in accordance with section 82 or 83 and section 84 or 85; or
-
-  - **(b)** the next tax year's other income repayment obligation in accordance with section 95 or 96 and section 97 or 98
+  **interim payment** means the amount that a borrower is obliged to pay towards the next tax year's end-of-year repayment obligation in accordance with section 82 or 83 and section 84 or 85
 
   **late filing penalty** means a penalty imposed under section 155
 
@@ -108,7 +106,17 @@
 
   **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
 
-  **net pre-taxed income** has the meaning given to it in section 73
+  **new borrower**, in relation to a tax year, means—
+
+  - **(a)** a person who becomes a borrower for the first time under the student loan scheme in the period starting on 1 January of the tax year and ending on the close of the last day of the tax year; or
+
+  - **(b)** a person to whom all of the following apply:
+
+    - **(i)** the person had been a borrower under the student loan scheme before the tax year; and
+
+    - **(ii)** the person fully repaid his or her loan before the start of the tax year; and
+
+    - **(iii)** in the period starting on 1 January of the tax year and ending on the close of the last day of the tax year, the person again became a borrower under the student loan scheme
 
   **New Zealand-based** has the meaning given to it in section 22
 
@@ -119,14 +127,6 @@
   **notify** has the meaning given to it in section 211
 
   **notify a person in writing** has the meaning given to it in section 212
-
-  **other income**, in relation to a tax year, means,—
-
-  - **(a)** if a borrower is required to file a return of income for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income:
-
-  - **(b)** if a borrower is required to provide details of his or her annual gross income and annual total deductions under section 114 for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income
-
-  **other income repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, calculated in accordance with section 90 or 91
 
   **overseas-based** has the meaning given to it in section 23
 
@@ -150,8 +150,6 @@
 
   - **(e)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
 
-  **pre-taxed repayment obligation** means the repayment obligation of a New Zealand-based borrower for the pre-taxed income the borrower derives for a tax year, calculated in accordance with section 77 or 78
-
   **primary employment earnings** has the same meaning as in section 3(1) of the Tax Administration Act 1994, except that it—
 
   - **(a)** includes an extra pay paid to the borrower in the pay period; but
@@ -168,21 +166,15 @@
 
   **regulations** means regulations made under this Act
 
-  **remaining repayment** means the amount that a borrower is obliged to pay towards, as applicable,—
-
-  - **(a)** a pre-taxed repayment obligation in accordance with section 80 and section 81 or 85:
-
-  - **(b)** an other income repayment obligation in accordance with section 93 and section 94 or 98
-
   **repayment obligation** means the requirements of so much of the following as applies to a borrower for a particular tax year:
 
   - **(a)** standard deductions:
 
   - **(b)** Commissioner deductions for the purposes set out in section 49(1)(a):
 
-  - **(c)** pre-taxed repayment obligation:
+  - **(c)** an end-of-year repayment obligation:
 
-  - **(d)** other income repayment obligation:
+  - **(d)**
 
   - **(e)** overseas-based repayment obligation
 
@@ -254,23 +246,31 @@
 
   **tax year** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **terminal payment** means the amount that a borrower is obliged to pay in relation to an end-of-year repayment obligation in accordance with section 80 and section 81 or 85
+
   **unpaid amount** has the meaning given to it in section 5.
 
-- **(2)** A reference to a borrower—
-
-  - **(a)** **estimating his or her pre-taxed repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her pre-taxed repayment obligation for a tax year in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 3 of this Act; and
-
-  - **(b)** **estimating his or her other income repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her other income repayment obligation for a tax year in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 99 and Schedule 4 of this Act.
+- **(2)** A reference to a borrower estimating his or her end-of-year repayment obligation is a reference to a borrower making a fair and reasonable estimate of his or her end-of-year repayment obligation in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 4 of this Act.
 
 ## History
 
 - Section 4(1) *adjusted net income*: inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(7) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *consolidated loan balance* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *consolidated loan balance* paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *declaration of adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *end-of-year repayment obligation*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *interim payment*: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *net income*: repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) *net pre-taxed income*: inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(7) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) *other income* paragraph (a): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) *other income* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) *other income repayment obligation*: amended (with effect on 1 April 2012), on 12 April 2012, by section 5(4) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *net pre-taxed income*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *new borrower*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *other income*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *other income repayment obligation*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *pre-taxed repayment obligation*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *remaining repayment*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *repayment obligation* paragraph (c): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(6) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *repayment obligation* paragraph (d): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(6) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *significant over-deduction*: amended (with effect on 1 April 2012), on 12 April 2012, by section 5(5) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *special deduction rate* paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(6) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *terminal payment*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(8) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
