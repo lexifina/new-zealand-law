@@ -1,12 +1,12 @@
 # Section 280H: Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 2011
 
-- **(1)** The purpose of this section is to facilitate the exchange of information between the Customs and the Department for the purpose of assisting the Commissioner to verify—
+- **(1)** The purpose of this section is to facilitate the exchange of information between the Customs and the Department for the purposes of assisting the Commissioner to—
 
-  - **(a)** whether borrowers are New Zealand-based or overseas-based for the purposes of the Student Loan Scheme Act 2011:
+  - **(a)** verify whether borrowers are New Zealand-based or overseas-based for the purposes of the Student Loan Scheme Act 2011:
 
-  - **(b)** whether borrowers are New Zealand residents for the purposes of that Act.
+  - **(b)** verify whether borrowers are New Zealand residents for the purposes of that Act:
 
-  - **(c)**
+  - **(c)** locate, when they enter or leave New Zealand, borrowers who are in serious default in relation to a student loan.
 
 - **(2)** For the purpose of this section, the Commissioner may supply any identifying information to the chief executive.
 
@@ -20,7 +20,9 @@
 
   - **(c)** the borrower's tax file number:
 
-  - **(d)** the time and date on which the borrower arrived in, or, as the case may be, departed from, New Zealand.
+  - **(d)** the time and date on which the borrower arrived in, or, as the case may be, departed from, New Zealand:
+
+  - **(e)** information provided by the borrower when arriving in or, as the case may be, departing from New Zealand.
 
 - **(5)** The chief executive and the Commissioner may, for the purpose of this section, determine by written agreement between them—
 
@@ -34,6 +36,5 @@
 
 - Section 280H: inserted, on 28 March 2007, by section 41 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 280H heading: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280H(1)(a): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280H(1)(b): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280H(1)(c): repealed, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1): replaced, on 30 March 2013, by section 48(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 280H(4)(e): inserted, on 30 March 2013, by section 48(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

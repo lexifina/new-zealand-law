@@ -1,14 +1,14 @@
 # Section 280I: Direct access to arrival and departure information for purposes of Student Loan Scheme Act 2011
 
-- **(1)** The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to verify—
+- **(1)** The purpose of this section is to facilitate the Department's access to information stored in a database for the purpose of assisting the Commissioner to—
 
-  - **(a)** whether borrowers are New Zealand-based or overseas-based for the purposes of the Student Loan Scheme Act 2011:
+  - **(a)** verify whether borrowers are New Zealand-based or overseas-based for the purposes of the Student Loan Scheme Act 2011:
 
-  - **(b)** whether borrowers are New Zealand residents for the purposes of that Act:
+  - **(b)** verify whether borrowers are New Zealand residents for the purposes of that Act:
 
-  - **(c)** for the purposes of that Act, whether borrowers are in New Zealand.
+  - **(c)** verify whether borrowers are in New Zealand for the purposes of that Act:
 
-  - **(d)**
+  - **(d)** locate, when they enter or leave New Zealand, borrowers who are in serious default in relation to a student loan.
 
 - **(2)** The chief executive may, for the purpose of this section, allow the Commissioner to access a database in accordance with a written agreement entered into by the chief executive and the Commissioner.
 
@@ -50,7 +50,4 @@
 
 - Section 280I: inserted, on 28 March 2007, by section 41 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 280I heading: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(a): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(b): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 280I(d): repealed, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280I(1): replaced, on 30 March 2013, by section 49 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
