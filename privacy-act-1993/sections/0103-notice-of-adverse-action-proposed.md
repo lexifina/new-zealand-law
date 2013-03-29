@@ -26,7 +26,11 @@
 
   and the other adverse action must not be taken until expiration of those 5 working days.
 
-- **(1C)** Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to financial support under the Child Support Act 1991 owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under section 280K or 280L of the Customs and Excise Act 1996.
+- **(1C)** Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to—
+
+  - **(a)** unpaid amounts owed to the Commissioner by an individual who is in serious default identified in information supplied to the Commissioner under section 280H of the Customs and Excise Act 1996; or
+
+  - **(b)** financial support under the Child Support Act 1991 owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under section 280K or 280L of the Customs and Excise Act 1996.
 
 - **(2)** Nothing in subsection (1) or subsection (1A) or subsection (1B) prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
@@ -81,7 +85,7 @@
 - Section 103(1A): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 103(1B): inserted, on 1 April 2005, by section 24(2) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 103(1C): inserted, on 8 August 2008, by section 297 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 103(1C): replaced, on 30 March 2013, by section 50 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 103(2): amended, on 1 April 2005, by section 24(3) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(2): amended, on 30 June 1993, by section 2(3)(a) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(2A): inserted, on 10 April 2006, by section 4(2) of the Privacy Amendment Act 2006 (2006 No 11).
