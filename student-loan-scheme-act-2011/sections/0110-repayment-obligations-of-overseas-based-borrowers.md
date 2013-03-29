@@ -1,6 +1,10 @@
 # Section 110: Repayment obligations of overseas-based borrowers
 
-- **(1)** This section applies to an overseas-based borrower who is not, or is no longer, entitled to a repayment holiday under section 107B or 108A(2).
+- **(1)** This section applies to an overseas-based borrower who—
+
+  - **(a)** is not or is no longer entitled to a repayment holiday under section 107B or 108A(2); and
+
+  - **(b)** has not had his or her overseas-based repayment obligation reassessed under section 115A.
 
 - **(2)** If the borrower's consolidated loan balance is less than $1,000, the borrower's repayment obligation for a tax year (or, if applicable, part of a tax year) during which this section applies to the borrower is the amount of the borrower's consolidated loan balance.
 
@@ -34,17 +38,18 @@
 
 - **(6)** In this section, **consolidated loan balance** means,—
 
-  - **(a)** for the first tax year during a period when this section applies to a borrower, the borrower's consolidated loan balance on the date on which this section first applies to the borrower in that period; and
+  - **(a)** if a borrower was not overseas-based at the start of the tax year, the borrower's consolidated loan balance on the date on which the borrower became overseas-based; and
 
-  - **(b)** for each subsequent tax year (**year A**) during that period, the sum determined by—
+  - **(b)** if a borrower was overseas-based at the start of the tax year (**year A**), the sum determined by—
 
     - **(i)** including the amount of the borrower's consolidated loan balance on 31 March in the year prior to year A (the **previous year**); and
 
     - **(ii)** including the amount of any annual administration fee charged under section 189 for the previous year; and
 
-    - **(iii)** subtracting any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year.
+    - **(iii)** subtracting any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year.
 
 ## History
 
-- Section 110(1): replaced (with effect on 1 April 2012), on 12 April 2012, by section 31(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 110(6)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by section 31(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 110(1): replaced, on 30 March 2013, by section 15(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 110(6)(a): replaced, on 30 March 2013, by section 15(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 110(6)(b): replaced, on 30 March 2013, by section 15(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

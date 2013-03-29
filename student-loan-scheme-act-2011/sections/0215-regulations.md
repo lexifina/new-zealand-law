@@ -8,7 +8,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(c)** prescribing the repayment percentage, or a means by which it may be calculated or ascertained:
 
-- **(d)** specifying further information requirements in accordance with section 10(2)(d), 13(i), or 16(2)(a)(viii):
+- **(d)** specifying further information requirements in accordance with sections 10(2)(d), 13(i), 16(2)(a)(viii), 16A(1)(e), or 107A(2)(e):
 
 - **(e)** prescribing the amount of a student loan establishment fee charged under section 14, or a means by which it may be calculated or ascertained:
 
@@ -19,3 +19,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - **(h)** prescribing the amount of an annual administration fee charged under section 189, or a means by which it may be calculated or ascertained:
 
 - **(i)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+## History
+
+- Section 215(d): replaced, on 30 March 2013, by section 38 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

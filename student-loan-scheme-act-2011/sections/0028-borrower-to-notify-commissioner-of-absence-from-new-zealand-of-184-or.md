@@ -23,3 +23,9 @@
   - **(a)** the borrower becomes overseas-based:
 
   - **(b)** the borrower becomes aware that he or she will be overseas-based.
+
+- **(3)** *See* section 193C concerning the obligation on a borrower if there is a change in any of the contact details provided to the Commissioner under this section.
+
+## History
+
+- Section 28(3): inserted, on 30 March 2013, by section 10 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

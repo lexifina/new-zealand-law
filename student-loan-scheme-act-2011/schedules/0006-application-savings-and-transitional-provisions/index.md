@@ -1,14 +1,20 @@
-# Schedule 6: Savings and transitional provisions
+# Schedule 6: Application, savings, and transitional provisions
 
-*Made under s 220*
+*Made under ss 8A, 220*
 
 ## Contents
+
+
+### Part 1: Provisions relating to principal Act as enacted
+
+> Schedule 6 Part 1 heading: inserted, on 30 March 2013, by section 43(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 
 *Savings provisions*
 
 - [Clause 1: Schedule applies despite repeal of Student Loan Scheme Act 1992 and anything to contrary](0001-schedule-applies-despite-repeal-of-student-loan-scheme-act-1992-and-an.md)
 - [Clause 2: Student Loan Scheme Act 1992 applies to tax years prior to 1 April 2012](0002-student-loan-scheme-act-1992-applies-to-tax-years-prior-to-1-april-201.md)
+- [Clause 2A: Commissioner must not collect amount assessed as repayment obligation of certain borrowers for 2011–2012 tax year](0002a-commissioner-must-not-collect-amount-assessed-as-repayment-obligation.md)
 
 *Transitional provisions*
 
@@ -25,3 +31,14 @@
 - [Clause 13: No refunds for deductions or payments made before 1 April 2006](0013-no-refunds-for-deductions-or-payments-made-before-1-april-2006.md)
 - [Clause 14: Matters from Student Loan Scheme Act 1992 to be used in this Act when required](0014-matters-from-student-loan-scheme-act-1992-to-be-used-in-this-act-when.md)
 - [Clause 15: Updated references](0015-updated-references.md)
+
+### Part 2: Transitional provision relating to Student Loan Scheme Amendment Act 2013
+
+> Schedule 6 Part 2 heading: inserted, on 30 March 2013, by section 43(6) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
+- [Clause 16: Interpretation](0016-interpretation.md)
+- [Clause 17: Regulations for transitional purposes](0017-regulations-for-transitional-purposes.md)
+
+## History
+
+- Schedule 6 heading: replaced, on 30 March 2013, by section 43(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

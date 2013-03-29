@@ -26,7 +26,7 @@
 
     - **(i)** the last day of the tax year; or
 
-    - **(ii)** if the Commissioner has determined the instalments that must be paid under section 112(3) or 115(1)(d), the dates determined by the Commissioner; and
+    - **(ii)** if the Commissioner has determined the instalments that must be paid under section 112(3), 115(1)(d), or 115A, the final date determined by the Commissioner; and
 
   - **(c)** in all other cases, has its ordinary meaning
 
@@ -42,10 +42,12 @@
 
   - **(b)** the amount of any instalment of an interim payment due after the third instalment date that is not paid on or before the due date
 
-  **overseas-based instalment default** means an instalment of an overseas-based borrower's repayment obligation for a tax year that must be paid in accordance with section 112 or 115(1)(d).
+  **overseas-based instalment default** means the sum of the instalments of an overseas-based borrower's repayment obligations for a tax year that must be paid in accordance with subparts 4 and 5 of Part 2.
 
 ## History
 
 - Section 5(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) *due date* paragraph (b)(ii): replaced, on 30 March 2013, by section 7(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *interim payment default* paragraph (a)(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *interim payment default* paragraph (a)(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) *overseas-based instalment default*: replaced, on 30 March 2013, by section 7(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -10,10 +10,11 @@
 
   - **(d)** the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 
-- **(2)** Subsection (1) applies despite anything to the contrary in this Act.
+- **(2)** Subsection (1) applies despite anything to the contrary in this Act, except as provided in section 115A.
 
 ## History
 
 - Section 115(1)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 115(1)(c): replaced (with effect on 1 April 2012), on 12 April 2012, by section 35 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 115(2): amended, on 30 March 2013, by section 19 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

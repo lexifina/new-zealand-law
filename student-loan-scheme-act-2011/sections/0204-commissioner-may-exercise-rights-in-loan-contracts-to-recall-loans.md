@@ -10,4 +10,8 @@
 
   - **(b)** despite section 203 or anything in the loan contract or any other Act; and
 
-  - **(c)** whether the loan contract was signed before or after the date on which this section comes into force.
+  - **(c)** whether the loan contract was signed before, on, or after the date on which this section comes into force.
+
+## History
+
+- Section 204(3)(c): amended, on 30 March 2013, by section 36 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -6,7 +6,7 @@
 
   - **(b)** determines (in accordance with section 66) that a significant over-deduction has been made in relation to a borrower.
 
-- **(2)** The Commissioner must, as soon as practicable, notify the borrower in writing—
+- **(2)** The Commissioner must, as soon as practicable, notify the borrower—
 
   - **(a)** that a significant over-deduction has been made in relation to the borrower; and
 
@@ -26,5 +26,6 @@
 
 ## History
 
+- Section 67(2): amended, on 30 March 2013, by section 13 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 67(2)(d): amended (with effect on 1 April 2012), on 12 April 2012, by section 24(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 67(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by section 24(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

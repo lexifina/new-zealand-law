@@ -8,6 +8,10 @@
 
 - **(4)** Sections 51 and 52 come into force on 1 April 2013.
 
-- **(5)** Schedule 7 comes into force on 1 April 2013 unless, before that date, the Governor-General by Order in Council appoints a later date; and 1 or more orders may be made bringing different clauses of Schedule 7 into force on different later dates.
+- **(5)**
 
 - **(6)** The rest of this Act comes into force on 1 April 2012.
+
+## History
+
+- Section 2(5): repealed, on 30 March 2013, by section 5 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

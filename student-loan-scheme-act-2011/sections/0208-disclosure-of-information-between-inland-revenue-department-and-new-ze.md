@@ -1,10 +1,12 @@
 # Section 208: Disclosure of information between Inland Revenue Department and New Zealand Customs Service for information-matching purposes
 
-- **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the New Zealand Customs Service for the purpose of establishing an information-matching programme to assist the Commissioner to verify—
+- **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the New Zealand Customs Service for the purpose of establishing an information-matching programme to assist the Commissioner to—
 
-  - **(a)** whether borrowers are New Zealand-based or overseas-based:
+  - **(a)** verify whether borrowers are New Zealand-based or overseas-based; and
 
-  - **(b)** whether borrowers are New Zealand residents for the purposes of this Act.
+  - **(b)** verify whether borrowers are New Zealand residents; and
+
+  - **(c)** locate, when they enter or leave New Zealand, borrowers who are in *serious default* (within the meaning of section 280G of the Customs and Excise Act 1996) in relation to student loans.
 
 - **(2)** For the purpose of this section, the Commissioner may provide to the chief executive of the New Zealand Customs Service any of the following information that is held by the Inland Revenue Department:
 
@@ -23,3 +25,7 @@
   - **(c)** the method by which information may be supplied.
 
 - **(4)** Subsection (2) applies despite any obligation as to secrecy or other restriction imposed by any enactment or otherwise on the disclosure of information.
+
+## History
+
+- Section 208(1): replaced, on 30 March 2013, by section 37 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

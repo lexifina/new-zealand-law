@@ -18,6 +18,7 @@
 - [Section 6: Application of Act](sections/0006-application-of-act.md)
 - [Section 7: Application of Act to bonded scholarships](sections/0007-application-of-act-to-bonded-scholarships.md)
 - [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
+- [Section 8A: Application of provisions of Act](sections/0008a-application-of-provisions-of-act.md)
 
 #### Subpart 2: Establishment of student loan
 
@@ -224,6 +225,7 @@
 - [Section 114: Notification of worldwide income by New Zealand-based non-resident borrowers](sections/0114-notification-of-worldwide-income-by-new-zealand-based-non-resident-bor.md)
 - [Section 114A: Extension of time for making notification of worldwide income](sections/0114a-extension-of-time-for-making-notification-of-worldwide-income.md)
 - [Section 115: Repayment obligations of borrowers who are overseas-based for part of tax year](sections/0115-repayment-obligations-of-borrowers-who-are-overseas-based-for-part-of.md)
+- [Section 115A: Reassessment of borrower's overseas-based repayment obligations in year of return to New Zealand](sections/0115a-reassessment-of-borrower-s-overseas-based-repayment-obligations-in-yea.md)
 - [Section 116: Overseas-based borrowers who derive salary or wages from New Zealand](sections/0116-overseas-based-borrowers-who-derive-salary-or-wages-from-new-zealand.md)
 - [Section 117: Overseas-based borrower's standard and Commissioner deductions satisfy overseas-based repayment obligation](sections/0117-overseas-based-borrower-s-standard-and-commissioner-deductions-satisfy.md)
 
@@ -316,7 +318,7 @@
 - [Section 157: Definitions relating to student loan shortfall penalties](sections/0157-definitions-relating-to-student-loan-shortfall-penalties.md)
 - [Section 158: Student loan shortfall penalties may be imposed on certain borrowers](sections/0158-student-loan-shortfall-penalties-may-be-imposed-on-certain-borrowers.md)
 - [Section 159: Commissioner may impose student loan shortfall penalties](sections/0159-commissioner-may-impose-student-loan-shortfall-penalties.md)
-- [Section 160: Notification of student loan shortfall penalty](sections/0160-notification-of-student-loan-shortfall-penalty.md)
+- [Section 160: Notification and payment obligations if Commissioner imposes student loan shortfall penalty](sections/0160-notification-and-payment-obligations-if-commissioner-imposes-student-l.md)
 - [Section 161: Student loan shortfall penalty reduced or removed to reflect change to shortfall penalty](sections/0161-student-loan-shortfall-penalty-reduced-or-removed-to-reflect-change-to.md)
 
 *Offences*
@@ -338,14 +340,17 @@
 
 #### Subpart 5: Dispute procedures and rights to challenge
 
+> Heading: replaced, on 30 March 2013, by section 30 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
 
 *Dispute procedures*
 
 - [Section 173: Part 4A of Tax Administration Act 1994 applies to disputes under this Act](sections/0173-part-4a-of-tax-administration-act-1994-applies-to-disputes-under-this.md)
 
-*Rights to challenge*
+*Rights to challenge and challenge procedures*
 
 - [Section 174: Dispute process must be completed before challenge is made](sections/0174-dispute-process-must-be-completed-before-challenge-is-made.md)
+- [Section 174A: Part 8A of Tax Administration Act 1994 applies to challenges under this Act](sections/0174a-part-8a-of-tax-administration-act-1994-applies-to-challenges-under-thi.md)
 - [Section 175: Challenge to details of consolidated loan balance](sections/0175-challenge-to-details-of-consolidated-loan-balance.md)
 - [Section 176: Challenge to decision concerning treating borrowers as being physically in New Zealand](sections/0176-challenge-to-decision-concerning-treating-borrowers-as-being-physicall.md)
 - [Section 177: Challenge to special deduction rate certificate for unused repayment threshold](sections/0177-challenge-to-special-deduction-rate-certificate-for-unused-repayment-t.md)
@@ -354,12 +359,13 @@
 - [Section 180: Challenge to decision regarding significant over-deduction](sections/0180-challenge-to-decision-regarding-significant-over-deduction.md)
 - [Section 181: Challenge to prohibition on applications or declarations](sections/0181-challenge-to-prohibition-on-applications-or-declarations.md)
 - [Section 182: Challenge to assessments](sections/0182-challenge-to-assessments.md)
+- [Section 182A: Challenge to decision concerning repayment holiday](sections/0182a-challenge-to-decision-concerning-repayment-holiday.md)
 - [Section 183: Challenge to interest charged](sections/0183-challenge-to-interest-charged.md)
 - [Section 184: Challenge to decision concerning relief](sections/0184-challenge-to-decision-concerning-relief.md)
 - [Section 185: Challenge to late filing penalty](sections/0185-challenge-to-late-filing-penalty.md)
 - [Section 186: Challenge to student loan shortfall penalty](sections/0186-challenge-to-student-loan-shortfall-penalty.md)
 - [Section 187: Person who may make challenge](sections/0187-person-who-may-make-challenge.md)
-- [Section 188: Commissioner's decision on challenges](sections/0188-commissioner-s-decision-on-challenges.md)
+- [Section 188: Commissioner's decision on challenges](sections/0188-commissioner-s-decision-on-challenges.md) *(repealed)*
 
 ### Part 5: Matters of general application and miscellaneous matters
 
@@ -373,6 +379,7 @@
 - [Section 193: Recovery of unpaid amount](sections/0193-recovery-of-unpaid-amount.md)
 - [Section 193A: Contact person may be requested to assist](sections/0193a-contact-person-may-be-requested-to-assist.md)
 - [Section 193B: Changes relating to identity and details of contact person](sections/0193b-changes-relating-to-identity-and-details-of-contact-person.md)
+- [Section 193C: Changes relating to contact details of borrower](sections/0193c-changes-relating-to-contact-details-of-borrower.md)
 - [Section 194: Order in which salary or wage deductions and payments offset against borrower's consolidated loan balance](sections/0194-order-in-which-salary-or-wage-deductions-and-payments-offset-against-b.md)
 - [Section 195: Date on which salary or wage deductions and payments treated as being made and credited](sections/0195-date-on-which-salary-or-wage-deductions-and-payments-treated-as-being.md)
 - [Section 196: Cancellation of interest if consolidated loan balance repaid early](sections/0196-cancellation-of-interest-if-consolidated-loan-balance-repaid-early.md)
@@ -417,11 +424,11 @@
 
 - [Section 218: Transitional provisions concerning loan manager and loan advances](sections/0218-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
 - [Section 219: Early applications and issue of certificates for transition to this Act](sections/0219-early-applications-and-issue-of-certificates-for-transition-to-this-ac.md)
-- [Section 220: Savings and transitional provisions](sections/0220-savings-and-transitional-provisions.md)
+- [Section 220: Application, savings, and transitional provisions](sections/0220-application-savings-and-transitional-provisions.md)
 
 *Consequential amendments and repeals*
 
-- [Section 221: Amendments to this Act](sections/0221-amendments-to-this-act.md)
+- [Section 221: Amendments to this Act](sections/0221-amendments-to-this-act.md) *(repealed)*
 - [Section 222: Amendments to Student Loan Scheme Act 1992 and Credit Contracts and Consumer Finance Act 2003](sections/0222-amendments-to-student-loan-scheme-act-1992-and-credit-contracts-and-co.md)
 - [Section 223: Amendments to other Acts](sections/0223-amendments-to-other-acts.md)
 - [Section 224: Amendments to other enactments](sections/0224-amendments-to-other-enactments.md)
@@ -435,7 +442,7 @@
 - [Schedule 3: Application of provisional tax rules for purposes of section 86](schedules/0003-application-of-provisional-tax-rules-for-purposes-of-section-86.md) *(repealed)*
 - [Schedule 4: Application of provisional tax rules for purposes of section 86](schedules/0004-application-of-provisional-tax-rules-for-purposes-of-section-86.md)
 - [Schedule 5: Transitional provisions concerning loan manager and loan advances](schedules/0005-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
-- [Schedule 6: Savings and transitional provisions](schedules/0006-savings-and-transitional-provisions/index.md)
+- [Schedule 6: Application, savings, and transitional provisions](schedules/0006-application-savings-and-transitional-provisions/index.md)
 - [Schedule 7: Amendments to this Act](schedules/0007-amendments-to-this-act/index.md)
 - [Schedule 8: Amendments to Student Loan Scheme Act 1992 and Credit Contracts and Consumer Finance Act 2003](schedules/0008-amendments-to-student-loan-scheme-act-1992-and-credit-contracts-and-co.md)
 - [Schedule 9: Amendments to other Acts](schedules/0009-amendments-to-other-acts.md)

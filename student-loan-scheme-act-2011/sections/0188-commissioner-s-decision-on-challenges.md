@@ -1,13 +1,7 @@
 # Section 188: Commissioner's decision on challenges
 
-- **(1)** After considering a challenge under this subpart, the Commissioner may—
+*[repealed]*
 
-  - **(a)** allow the challenge in full; or
+## History
 
-  - **(b)** allow the challenge in part; or
-
-  - **(c)** disallow the challenge.
-
-- **(2)** The Commissioner must formally notify the person who made the challenge as soon as practicable after the Commissioner has made a decision about the challenge.
-
-- **(3)** This section applies despite anything to the contrary in Part 8A of the Tax Administration Act 1994.
+- Section 188: repealed, on 30 March 2013, by section 33 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
