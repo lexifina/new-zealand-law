@@ -63,9 +63,11 @@
 - [Section 54: Schedule 2 amended](sections/0054-schedule-2-amended.md)
 - [Section 55: Schedule 5 amended](sections/0055-schedule-5-amended.md)
 - [Section 56: Schedule 6 amended](sections/0056-schedule-6-amended.md)
-- [Section 57: Schedule 7 amended](sections/0057-schedule-7-amended.md)
+- [Section 57: Schedule 7 amended](sections/0057-schedule-7-amended.md) *(repealed)*
 - [Section 58: Schedule 9 amended](sections/0058-schedule-9-amended.md)
 
 ### Part 2: Transitional provision
+
+> Part 2: repealed, on 1 January 2013, pursuant to section 59(2).
 
 - [Section 59: Transitional provision](sections/0059-transitional-provision.md) *(repealed)*

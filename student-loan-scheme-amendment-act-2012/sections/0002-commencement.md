@@ -4,6 +4,10 @@
 
 - **(2)** Section 55 is deemed to have come into force on 1 January 2012.
 
-- **(3)** Section 57 comes into force on 1 April 2013 except that if a clause in Schedule 7 is, under section 2(5) of the principal Act, brought into force on a later date, any provision in section 57 that relates to that clause comes into force on that later date.
+- **(3)**
 
 - **(4)** The rest of the Act is deemed to have come into force on 1 April 2012.
+
+## History
+
+- Section 2(3): repealed, on 30 March 2013, by section 51(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
