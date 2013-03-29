@@ -24,6 +24,7 @@
 - [Section 12: Power of arrest of absconder etc](sections/0012-power-of-arrest-of-absconder-etc.md)
 - [Section 13: Powers if person detained is young person](sections/0013-powers-if-person-detained-is-young-person.md)
 - [Section 14: Determination of applications](sections/0014-determination-of-applications.md)
+- [Section 14A: Application for writ is civil proceeding under Courts (Remote Participation) Act 2010](sections/0014a-application-for-writ-is-civil-proceeding-under-courts-remote-participa.md)
 - [Section 15: Finality of determinations](sections/0015-finality-of-determinations.md)
 
 *Appeals by certain unsuccessful parties*

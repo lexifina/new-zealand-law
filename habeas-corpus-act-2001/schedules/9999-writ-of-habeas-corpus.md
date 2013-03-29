@@ -10,7 +10,7 @@ To: [*name, place of residence, and occupation of the defendant, or other person
 
 *We command you* immediately to discharge and release from custody and detention [*full name*] (who may be called by another name).
 
-Witness the Chief Justice of Our High Court of New Zealand this ______ day of______ 20______
+Witness the Judge of the High Court of New Zealand this ______ day of______ 20______
 
 ### By Order of Court
 
@@ -20,3 +20,5 @@ Witness the Chief Justice of Our High Court of New Zealand this ______ day of___
 ### Warning:
 
 Take notice that if you wilfully fail to comply with this writ of habeas corpus the High Court will be moved as soon as counsel can be heard for an order committing you to prison for your contempt.
+
+> Schedule: amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by section 10 of the Habeas Corpus Amendment Act 2013 (2013 No 9).
