@@ -46,4 +46,4 @@
 - Section 91DE(4A)﻿(b)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91DE(5)﻿(c): substituted, on 17 October 2002 (applying on and after 17 October 2002), by section 84(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 91DE(5)﻿(c)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91DE(5)﻿(c)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91DE(5)﻿(c)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA  2 of the Income Tax Act 2004 (2004 No 35).

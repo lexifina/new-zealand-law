@@ -38,7 +38,7 @@
 
   - **(a)** on the day after the default date for the unpaid tax, if it is imposed under subsection (2)﻿(a)﻿(i):
 
-  - **(b)** at the end of the sixth day after the day referred to in paragraph (a), if it is imposed under subsection (2)﻿(a)﻿(ii).
+  - **(b)** at the end of the sixth day after the day referred to in paragraph (a), if it is imposed under subsection  (2)﻿(a)﻿(ii).
 
 - **(3A)**
 
@@ -94,4 +94,4 @@
 - Section 139B(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(6): amended, on 17 October 2002 (applying on and after 1 December 2002), by section 88(7) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 139B(6)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 139B(6)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section  672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

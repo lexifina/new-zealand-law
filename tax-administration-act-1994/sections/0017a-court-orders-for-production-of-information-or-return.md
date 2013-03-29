@@ -10,7 +10,7 @@
 
 - **(3)** If a taxpayer does not provide a tax return on time, the Commissioner may apply to the District Court for an order requiring the taxpayer to provide the tax return.
 
-- **(4)** The Commissioner may apply in accordance with subsection (2) or subsection (3) as well as or instead of prosecuting the taxpayer.
+- **(4)** The Commissioner may apply in accordance with subsection  (2) or subsection (3) as well as or instead of prosecuting the taxpayer.
 
 - **(5)** Notice of the application must be given by the Commissioner to—
 

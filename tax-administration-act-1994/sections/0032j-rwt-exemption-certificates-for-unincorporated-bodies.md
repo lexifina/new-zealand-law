@@ -1,6 +1,6 @@
 # Section 32J: RWT exemption certificates for unincorporated bodies
 
-- **(1)** This section applies when the Commissioner provides an RWT exemption certificate to an unincorporated body under section RE 30 of the Income Tax Act 2007.
+- **(1)** This section applies when the Commissioner provides an RWT exemption certificate to an unincorporated body under section RE  30 of the Income Tax Act 2007.
 
 - **(2)** The certificate must name the body as the holder.
   If the body is a trustee, the certificate must name the trust as the holder.

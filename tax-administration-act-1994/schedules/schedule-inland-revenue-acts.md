@@ -28,11 +28,15 @@ Stamp and Cheque Duties Act 1971
 
 Stamp Duty Abolition Act 1999
 
+Student Loan Scheme Act 1992
+
 Student Loan Scheme Act 2011
 
 Tax Administration Act 1994
 
 Taxation Review Authorities Act 1994
+
+> Schedule: amended (with effect on 1 April 2012), on 30 March 2013, by section 52(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 > Schedule: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 

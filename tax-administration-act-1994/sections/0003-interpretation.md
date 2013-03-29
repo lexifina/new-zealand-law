@@ -674,7 +674,7 @@
 
     - **(ix)** financial support (as defined in section 2(1) of the Child Support Act 1991):
 
-    - **(x)** a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011):
+    - **(x)** an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011):
 
     - **(xi)** a tax credit under section 41A:
 
@@ -740,7 +740,7 @@
 
     - **(viiib)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
 
-    - **(ix)** a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011)
+    - **(ix)** an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011)
 
   **tax advice document** is defined in section 20B(3)
 
@@ -977,7 +977,7 @@
 - Section 3(1) *due date*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(18) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *duty of the Commissioner*: inserted, on 29 August 2011, by section 142(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section  YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *employer*: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by section 34(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 3(1) *encumbrance*: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *exceptional circumstance*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(20) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1143,6 +1143,7 @@
 - Section 3(1) *tax* paragraph (a)﻿(v)﻿(A): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *tax* paragraph (a)﻿(viii): substituted, on 1 April 2008, by section 14(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) *tax* paragraph (a)﻿(x): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 3(1) *tax* paragraph (a)﻿(x): amended (with effect on 1 April 2012), on 30 March 2013, by section 52(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) *tax* paragraph (a)﻿(xi): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *tax* paragraph (a)﻿(xi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (a)﻿(xii): added, on 8 September 1999 (applying on or after 20 May 1999), by section 58(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
@@ -1165,6 +1166,7 @@
 - Section 3(1) *tax* paragraph (d)﻿(vii): repealed, on 27 March 2001 (applying on first day of 2001–02 income year), by section 44(5)﻿(b) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 3(1) *tax* paragraph (d)﻿(viiib): inserted, on 1 April 2008, by section 14(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) *tax* paragraph (d)﻿(ix): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 3(1) *tax* paragraph (d)﻿(ix): amended (with effect on 1 April 2012), on 30 March 2013, by section 52(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 3(1) *tax advice document*: inserted, on 21 June 2005, by section 120(5) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax advisor*: inserted, on 21 June 2005, by section 120(5) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax agent*: substituted, on 19 December 2007, by section 188(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
