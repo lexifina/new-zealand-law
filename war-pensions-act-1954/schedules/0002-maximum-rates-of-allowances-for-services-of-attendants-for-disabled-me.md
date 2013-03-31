@@ -5,7 +5,7 @@
 |  | *Part 1—Members of forces* |  |
 | --- | --- | --- |
 | 1 | Under section 29— |  |
-|  | in every case | $375.18 a week. |
+|  | in every case | $377.47 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 2 | Under section 62— |  |
 |  | the same rate as that specified in Part 1. |  |
@@ -13,7 +13,7 @@
 | 3 | Under section 65— |  |
 |  | the same rate as that specified in Part 1. |  |
 
-> Schedule 2 item 1: amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
+> Schedule 2 item 1: amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
 
 ## History
 
