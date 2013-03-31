@@ -20,7 +20,7 @@
 
     - **(i)** is relevant to a decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
 
-    - **(ii)** in the Commissioner's opinion, is or would be relevant to a decision referred to in subparagraph  (i).
+    - **(ii)** in the Commissioner's opinion, is or would be relevant to a decision referred to in subparagraph (i).
 
 ## History
 
