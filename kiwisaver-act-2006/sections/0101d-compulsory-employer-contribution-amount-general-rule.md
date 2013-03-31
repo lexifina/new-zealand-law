@@ -12,9 +12,9 @@
 
   - **(a)** 1%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2008:
 
-  - **(b)** 2%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2009.
+  - **(b)** 2%, if the payment of gross salary or wages is made for a pay period that starts on or before 31 March 2013, excluding a pay period to the extent to which paragraph (a) applies to it:
 
-  - **(c)**
+  - **(c)** 3%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2013, excluding a pay period that paragraph (b) applies to.
 
   - **(d)**
 
@@ -63,8 +63,8 @@
 ## History
 
 - Section 101D: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101D(4)(b): substituted, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101D(4)(c): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(b): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 234(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 101D(4)(c): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 234(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 101D(4)(d): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(5)(b)(i): amended, on 1 May 2011, by section 10 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
