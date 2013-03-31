@@ -1,3 +1,7 @@
 # Section 37: Interpretation
 
-The definition of *10% bonus* in section 118 is amended by omitting 124(2), or 125(2) and substituting or 124(2).
+*[repealed]*
+
+## History
+
+- Section 37: repealed, on 1 April 2013, by section 10(3) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).

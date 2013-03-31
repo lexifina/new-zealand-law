@@ -43,10 +43,10 @@
 - [Section 34: New section 114A inserted](sections/0034-new-section-114a-inserted.md)
 - [Section 35: Repayment obligations of borrowers who are overseas-based for part of tax year](sections/0035-repayment-obligations-of-borrowers-who-are-overseas-based-for-part-of.md)
 - [Section 36: Overseas-based borrower's standard and Commissioner deductions satisfy overseas-based repayment obligation](sections/0036-overseas-based-borrower-s-standard-and-commissioner-deductions-satisfy.md)
-- [Section 37: Interpretation](sections/0037-interpretation.md)
+- [Section 37: Interpretation](sections/0037-interpretation.md) *(repealed)*
 - [Section 38: Meaning of excess repayment](sections/0038-meaning-of-excess-repayment.md)
-- [Section 39: Section 125 repealed](sections/0039-section-125-repealed.md)
-- [Section 40: Consequences of refund or credit to next tax year](sections/0040-consequences-of-refund-or-credit-to-next-tax-year.md)
+- [Section 39: Section 125 repealed](sections/0039-section-125-repealed.md) *(repealed)*
+- [Section 40: Consequences of refund or credit to next tax year](sections/0040-consequences-of-refund-or-credit-to-next-tax-year.md) *(repealed)*
 - [Section 41: Loan interest calculated daily and charged and compounded annually](sections/0041-loan-interest-calculated-daily-and-charged-and-compounded-annually.md)
 - [Section 42: Commissioner may grant relief from late payment interest](sections/0042-commissioner-may-grant-relief-from-late-payment-interest.md)
 - [Section 43: Special deduction rate certificate for hardship relief](sections/0043-special-deduction-rate-certificate-for-hardship-relief.md)
