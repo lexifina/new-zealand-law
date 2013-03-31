@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Student Loan Scheme Act 2011.
-The reprint incorporates all the amendments to the Act as at 30 March 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -81,6 +81,10 @@ In outline, the editorial changes made in reprints under the authority of sectio
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
 Student Loan Scheme Amendment Act 2013
+
+Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192): regulation 3
+
+Student Loan Scheme (Budget Measures) Amendment Act 2012
 
 Student Loan Scheme Amendment Act 2012
 

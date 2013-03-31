@@ -4,16 +4,20 @@
 
   - **(a)** the borrower dies; or
 
-  - **(b)** the Commissioner has reasonable grounds for believing that the borrower has died; or
+  - **(b)** the Commissioner has reasonable grounds for believing that the borrower has died.
 
-  - **(c)** the borrower's consolidated loan balance is less than $20 on the last day of a tax year.
+- **(2)** The Commissioner may reduce a borrower's consolidated loan balance to zero if that balance is less than $20.
 
-- **(2)** Subsection (1)(a) has effect from the day on which the borrower died.
+- **(3)** Subsection (1)(a) has effect from the day on which the borrower died.
 
-- **(3)** Subsection (1)(b) has effect from the day on which the borrower is believed to have died.
+- **(4)** Subsection (1)(b) has effect from the day on which the borrower is believed to have died.
 
-- **(4)** Subsection (1)(c) has effect from the close of the last day of the relevant tax year.
+- **(5)** Subsection (2) has effect from the day on which the Commissioner exercises his or her discretion to reduce the consolidated loan balance to zero.
 
-- **(5)** If a borrower's consolidated loan balance is reduced to zero under subsection (1)(a) or (c), that action may not be reversed.
+- **(6)** If a borrower's consolidated loan balance is reduced to zero under subsection (1)(a) or (2), that action may not be reversed.
 
-- **(6)** Subsection (5) applies despite anything to the contrary.
+- **(7)** Subsection (6) applies despite anything to the contrary.
+
+## History
+
+- Section 197: replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 68 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

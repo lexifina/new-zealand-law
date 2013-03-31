@@ -10,17 +10,20 @@
 
 - **(2)** The Commissioner may, having regard to the circumstances of the case and if the Commissioner considers it equitable to do so, grant relief to the borrower by cancelling as much of the late payment interest as the Commissioner considers equitable.
 
-- **(3)** So much of any cancelled late payment interest that has already been paid must be offset as follows:
+- **(3)** If late payment interest is cancelled,—
 
-  - **(a)** first, against any unpaid amount the borrower has; and
+  - **(a)** the borrower's consolidated loan balance is decreased by the amount of the cancelled late payment interest; and
 
-  - **(b)** secondly, any remainder must be offset against the borrower’s current year obligations; and
+  - **(b)** if the late payment interest has been added to the borrower's unpaid amount under section 139 (whether calculated at the full late payment interest rate in accordance with section 139(2) or the reduced late payment interest rate in accordance with section 141), the borrower's unpaid amount is decreased by the amount of the cancelled late payment interest; and
 
-  - **(c)** thirdly, any remainder must be offset against the borrower’s loan balance.
+  - **(c)** any payment made in excess of the remaining amount of late payment interest payable (if any) by the borrower (an **excess payment**) must be offset against the borrower's consolidated loan balance as follows:
 
-- **(4)** Where any amount is, under subsection (3)(c), applied to the loan balance, the borrower may choose to have that amount refunded in whole or in part, and section 132(2) and (3) apply to that choice with all necessary modifications.
+    - **(i)** first, against any unpaid amount; and
+
+    - **(ii)** secondly, against the loan balance; and
+
+  - **(d)** the Commissioner must refund any remaining excess payment to the borrower (*see* sections 199 and 200).
 
 ## History
 
-- Section 146(3): replaced (with effect on 1 April 2012), on 12 April 2012, by section 42 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 146(4): inserted (with effect on 1 April 2012), on 12 April 2012, by section 42 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 146: replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 61 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

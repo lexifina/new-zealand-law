@@ -1,13 +1,7 @@
 # Section 127: Restriction on amount of 10% bonus
 
-- **(1)** The total amount of a 10% bonus that may be credited to a borrower must not exceed an amount equal to one-eleventh of the borrower's loan balance on either—
+*[repealed]*
 
-  - **(a)** the date on which the 10% bonus is credited; or
+## History
 
-  - **(b)** an earlier date determined by the Commissioner, at his or her discretion, that is within the relevant tax year.
-
-- **(2)** The Commissioner may determine a date under subsection (1)(b) for a borrower only if—
-
-  - **(a)** 1 or more excess repayments are made for a tax year; and
-
-  - **(b)** a final excess repayment was made for the same tax year.
+- Section 127: repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 7(1) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).

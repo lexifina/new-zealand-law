@@ -94,6 +94,8 @@
 
     - **(iv)** student loan shortfall penalties; and
 
+    - **(iva)** an underestimation penalty; and
+
     - **(v)** annual administration fees charged under section 63L of the Student Loan Scheme Act 1992 or section 189 of this Act; and
 
     - **(vi)** an amount that is added to the loan balance in accordance with clause 6 of Schedule 6; but
@@ -172,9 +174,9 @@
 
   - **(b)** Commissioner deductions for the purposes set out in section 49(1)(a):
 
-  - **(c)** an end-of-year repayment obligation:
+  - **(c)** any amount that must be paid by a borrower in accordance with a written notification under section 52:
 
-  - **(d)**
+  - **(d)** end-of-year repayment obligation:
 
   - **(e)** overseas-based repayment obligation
 
@@ -248,6 +250,8 @@
 
   **terminal payment** means the amount that a borrower is obliged to pay in relation to an end-of-year repayment obligation in accordance with section 80 and section 81 or 85
 
+  **underestimation penalty** means a penalty that a borrower is liable to pay under section 161A
+
   **unpaid amount** has the meaning given to it in section 5.
 
 - **(2)** A reference to a borrower estimating his or her end-of-year repayment obligation is a reference to a borrower making a fair and reasonable estimate of his or her end-of-year repayment obligation in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 4 of this Act.
@@ -261,6 +265,7 @@
 - Section 4(1) *declaration of adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *end-of-year repayment obligation*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *interim payment*: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *loan balance* paragraph (a)(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *net income*: repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *net pre-taxed income*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *new borrower*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -268,9 +273,11 @@
 - Section 4(1) *other income repayment obligation*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *pre-taxed repayment obligation*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *remaining repayment*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 4(1) *repayment obligation* paragraph (c): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(6) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 4(1) *repayment obligation* paragraph (d): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(6) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *repayment obligation* paragraph (c): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *repayment obligation* paragraph (d): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *repayment percentage*: 12% prescribed as the rate for the purposes of this Act, on 1 April 2013, by regulation 3 of the Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192).
 - Section 4(1) *significant over-deduction*: amended (with effect on 1 April 2012), on 12 April 2012, by section 5(5) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *special deduction rate* paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(6) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *terminal payment*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *underestimation penalty*: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(8) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -227,11 +227,11 @@
 - [Section 115: Repayment obligations of borrowers who are overseas-based for part of tax year](sections/0115-repayment-obligations-of-borrowers-who-are-overseas-based-for-part-of.md)
 - [Section 115A: Reassessment of borrower's overseas-based repayment obligations in year of return to New Zealand](sections/0115a-reassessment-of-borrower-s-overseas-based-repayment-obligations-in-yea.md)
 - [Section 116: Overseas-based borrowers who derive salary or wages from New Zealand](sections/0116-overseas-based-borrowers-who-derive-salary-or-wages-from-new-zealand.md)
-- [Section 117: Overseas-based borrower's standard and Commissioner deductions satisfy overseas-based repayment obligation](sections/0117-overseas-based-borrower-s-standard-and-commissioner-deductions-satisfy.md)
+- [Section 117: Overseas-based borrower's standard and Commissioner deductions satisfy overseas-based repayment obligation](sections/0117-overseas-based-borrower-s-standard-and-commissioner-deductions-satisfy.md) *(repealed)*
 
 ### Part 3: Excess repayments
 
-- [Section 118: Interpretation](sections/0118-interpretation.md)
+- [Section 118: Interpretation](sections/0118-interpretation.md) *(repealed)*
 - [Section 119: Meaning of excess repayment](sections/0119-meaning-of-excess-repayment.md)
 - [Section 120: Commissioner must notify borrower of excess repayment](sections/0120-commissioner-must-notify-borrower-of-excess-repayment.md)
 - [Section 121: Options that apply to excess repayments](sections/0121-options-that-apply-to-excess-repayments.md)
@@ -239,14 +239,16 @@
 
 #### Subpart 1: Excess repayment bonus
 
-- [Section 123: Borrower's entitlement to 10% bonus for excess repayment of $500 or more](sections/0123-borrower-s-entitlement-to-10-bonus-for-excess-repayment-of-500-or-more.md)
-- [Section 124: Borrower's entitlement to bonus if loan balance is less than $550](sections/0124-borrower-s-entitlement-to-bonus-if-loan-balance-is-less-than-550.md)
+> Subpart 1: repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 7(1) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
+
+- [Section 123: Borrower's entitlement to 10% bonus for excess repayment of $500 or more](sections/0123-borrower-s-entitlement-to-10-bonus-for-excess-repayment-of-500-or-more.md) *(repealed)*
+- [Section 124: Borrower's entitlement to bonus if loan balance is less than $550](sections/0124-borrower-s-entitlement-to-bonus-if-loan-balance-is-less-than-550.md) *(repealed)*
 - [Section 125: Borrower may be entitled to 10% bonus if under-deduction is due to PAYE system](sections/0125-borrower-may-be-entitled-to-10-bonus-if-under-deduction-is-due-to-paye.md) *(repealed)*
-- [Section 126: Time at which 10% bonus is credited](sections/0126-time-at-which-10-bonus-is-credited.md)
-- [Section 127: Restriction on amount of 10% bonus](sections/0127-restriction-on-amount-of-10-bonus.md)
-- [Section 128: Application of sections 118 to 122 and this subpart to part years](sections/0128-application-of-sections-118-to-122-and-this-subpart-to-part-years.md)
-- [Section 129: Consequences of refund or credit to next tax year](sections/0129-consequences-of-refund-or-credit-to-next-tax-year.md)
-- [Section 130: Commissioner must advise borrowers to seek financial advice](sections/0130-commissioner-must-advise-borrowers-to-seek-financial-advice.md)
+- [Section 126: Time at which 10% bonus is credited](sections/0126-time-at-which-10-bonus-is-credited.md) *(repealed)*
+- [Section 127: Restriction on amount of 10% bonus](sections/0127-restriction-on-amount-of-10-bonus.md) *(repealed)*
+- [Section 128: Application of sections 118 to 122 and this subpart to part years](sections/0128-application-of-sections-118-to-122-and-this-subpart-to-part-years.md) *(repealed)*
+- [Section 129: Consequences of refund or credit to next tax year](sections/0129-consequences-of-refund-or-credit-to-next-tax-year.md) *(repealed)*
+- [Section 130: Commissioner must advise borrowers to seek financial advice](sections/0130-commissioner-must-advise-borrowers-to-seek-financial-advice.md) *(repealed)*
 
 #### Subpart 2: Refund of excess repayments and satisfaction of future repayment obligation
 
@@ -272,7 +274,7 @@
 
 - [Section 139: Late payment interest charged on unpaid amount](sections/0139-late-payment-interest-charged-on-unpaid-amount.md)
 - [Section 140: Notification of late payment interest](sections/0140-notification-of-late-payment-interest.md)
-- [Section 141: Monthly late payment interest written off if instalment arrangement complied with](sections/0141-monthly-late-payment-interest-written-off-if-instalment-arrangement-co.md)
+- [Section 141: Late payment interest reduced if instalment arrangement complied with](sections/0141-late-payment-interest-reduced-if-instalment-arrangement-complied-with.md)
 
 *Matters of general application to interest*
 
@@ -280,6 +282,8 @@
 - [Section 143: Commissioner's power to correct interest when charged in error](sections/0143-commissioner-s-power-to-correct-interest-when-charged-in-error.md)
 
 #### Subpart 2: Relief
+
+> Heading: inserted, on 1 April 2013, by section 62 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 
 *Different types of relief*
@@ -290,6 +294,10 @@
 *Relief from late payment interest*
 
 - [Section 146: Commissioner may grant relief from late payment interest](sections/0146-commissioner-may-grant-relief-from-late-payment-interest.md)
+
+*Relief from penalties*
+
+- [Section 146A: Commissioner may grant relief from penalties](sections/0146a-commissioner-may-grant-relief-from-penalties.md)
 
 *Hardship relief*
 
@@ -307,6 +315,8 @@
 
 #### Subpart 3: Penalties and offences
 
+> Heading: inserted, on 1 April 2013, by section 65 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+
 
 *Late filing penalties*
 
@@ -320,6 +330,10 @@
 - [Section 159: Commissioner may impose student loan shortfall penalties](sections/0159-commissioner-may-impose-student-loan-shortfall-penalties.md)
 - [Section 160: Notification and payment obligations if Commissioner imposes student loan shortfall penalty](sections/0160-notification-and-payment-obligations-if-commissioner-imposes-student-l.md)
 - [Section 161: Student loan shortfall penalty reduced or removed to reflect change to shortfall penalty](sections/0161-student-loan-shortfall-penalty-reduced-or-removed-to-reflect-change-to.md)
+
+*Underestimation penalty*
+
+- [Section 161A: Underestimation penalty where interim payments underestimated as at last interim payment date](sections/0161a-underestimation-penalty-where-interim-payments-underestimated-as-at-la.md)
 
 *Offences*
 
@@ -423,7 +437,7 @@
 *Savings and transitional provisions*
 
 - [Section 218: Transitional provisions concerning loan manager and loan advances](sections/0218-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
-- [Section 219: Early applications and issue of certificates for transition to this Act](sections/0219-early-applications-and-issue-of-certificates-for-transition-to-this-ac.md)
+- [Section 219: Early applications and issue of certificates for transition to this Act](sections/0219-early-applications-and-issue-of-certificates-for-transition-to-this-ac.md) *(repealed)*
 - [Section 220: Application, savings, and transitional provisions](sections/0220-application-savings-and-transitional-provisions.md)
 
 *Consequential amendments and repeals*
@@ -443,7 +457,7 @@
 - [Schedule 4: Application of provisional tax rules for purposes of section 86](schedules/0004-application-of-provisional-tax-rules-for-purposes-of-section-86.md)
 - [Schedule 5: Transitional provisions concerning loan manager and loan advances](schedules/0005-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
 - [Schedule 6: Application, savings, and transitional provisions](schedules/0006-application-savings-and-transitional-provisions/index.md)
-- [Schedule 7: Amendments to this Act](schedules/0007-amendments-to-this-act/index.md)
+- [Schedule 7: Amendments to this Act](schedules/0007-amendments-to-this-act.md) *(repealed)*
 - [Schedule 8: Amendments to Student Loan Scheme Act 1992 and Credit Contracts and Consumer Finance Act 2003](schedules/0008-amendments-to-student-loan-scheme-act-1992-and-credit-contracts-and-co.md)
 - [Schedule 9: Amendments to other Acts](schedules/0009-amendments-to-other-acts.md)
 - [Schedule 10: Amendments to other enactments](schedules/0010-amendments-to-other-enactments.md)

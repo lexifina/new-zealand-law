@@ -10,7 +10,15 @@
 
   - **(d)** a consolidated loan balance that is payable as a result of a demand made under a loan contract:
 
-  - **(e)** any part of a loan advance or a loan balance that the Commissioner has recalled or demanded repayment of under section 204 of this Act or section 63N of the Student Loan Scheme Act 1992.
+  - **(e)** any part of a loan advance or a loan balance that the Commissioner has recalled or demanded repayment of under section 204 of this Act or section 63N of the Student Loan Scheme Act 1992:
+
+  - **(f)** an amount that must be paid by a borrower in accordance with a written notification under section 52:
+
+  - **(g)** a late filing penalty:
+
+  - **(h)** a student loan shortfall penalty:
+
+  - **(i)** an underestimation penalty.
 
 - **(2)** In this section,—
 
@@ -47,6 +55,11 @@
 ## History
 
 - Section 5(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)(e): amended, on 1 April 2013, by section 55(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)(f): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)(g): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)(h): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)(i): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *due date* paragraph (b)(ii): replaced, on 30 March 2013, by section 7(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *interim payment default* paragraph (a)(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *interim payment default* paragraph (a)(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

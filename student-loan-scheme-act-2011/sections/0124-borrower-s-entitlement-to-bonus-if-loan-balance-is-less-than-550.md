@@ -1,9 +1,7 @@
 # Section 124: Borrower's entitlement to bonus if loan balance is less than $550
 
-- **(1)** Subsection (2) applies to a borrower if—
+*[repealed]*
 
-  - **(a)** the borrower's final excess repayment for a tax year is $500; and
+## History
 
-  - **(b)** at the date on which the final excess repayment was made, the borrower's loan balance was more than $500 but less than $550.
-
-- **(2)** The Commissioner must reduce the borrower's loan balance to zero.
+- Section 124: repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 7(1) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
