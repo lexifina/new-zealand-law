@@ -428,7 +428,7 @@
 
 *Withdrawals*
 
-- [Section CS 1: Withdrawals](sections/cs-0001-withdrawals.md)
+- [Section CS 1: Withdrawals](sections/cs-0001-withdrawals.md) *(repealed)*
 
 *Exclusions*
 
@@ -3406,6 +3406,7 @@
 - [Section HM 55D: Requirements for investors in foreign investment PIEs](sections/hm-0055d-requirements-for-investors-in-foreign-investment-pies.md)
 - [Section HM 55E: Changes in status of investors in foreign investment PIEs](sections/hm-0055e-changes-in-status-of-investors-in-foreign-investment-pies.md)
 - [Section HM 55F: Treatment of income attributed to notified foreign investors](sections/hm-0055f-treatment-of-income-attributed-to-notified-foreign-investors.md)
+- [Section HM 55FB: Notified foreign investors and tax credits for supplementary dividends](sections/hm-0055fb-notified-foreign-investors-and-tax-credits-for-supplementary-dividends.md)
 - [Section HM 55G: Allowable amounts and thresholds for income with New Zealand source](sections/hm-0055g-allowable-amounts-and-thresholds-for-income-with-new-zealand-source.md)
 - [Section HM 55H: Treatment when certain requirements for foreign investment PIEs not met](sections/hm-0055h-treatment-when-certain-requirements-for-foreign-investment-pies-not-me.md)
 
@@ -3608,7 +3609,9 @@
 
 #### Subpart IV: Treatment of certain supplementary dividends
 
-- [Section IV 1: Supplementary dividend holding companies](sections/iv-0001-supplementary-dividend-holding-companies.md)
+> Subpart IV: repealed, on 1 April 2013 (applying for the 2013–14 and later tax years), by section 73(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+- [Section IV 1: Supplementary dividend holding companies](sections/iv-0001-supplementary-dividend-holding-companies.md) *(repealed)*
 
 #### Subpart IW: Use of tax losses to pay shortfall penalties
 
@@ -3865,10 +3868,10 @@
 
 *Supplementary dividend holding companies*
 
-- [Section LP 7: Requirements for supplementary dividend holding companies](sections/lp-0007-requirements-for-supplementary-dividend-holding-companies.md)
-- [Section LP 8: Relationship with exempt income rules](sections/lp-0008-relationship-with-exempt-income-rules.md)
-- [Section LP 9: Relationship with RWT rules](sections/lp-0009-relationship-with-rwt-rules.md)
-- [Section LP 10: Limitation on deductions](sections/lp-0010-limitation-on-deductions.md)
+- [Section LP 7: Requirements for supplementary dividend holding companies](sections/lp-0007-requirements-for-supplementary-dividend-holding-companies.md) *(repealed)*
+- [Section LP 8: Relationship with exempt income rules](sections/lp-0008-relationship-with-exempt-income-rules.md) *(repealed)*
+- [Section LP 9: Relationship with RWT rules](sections/lp-0009-relationship-with-rwt-rules.md) *(repealed)*
+- [Section LP 10: Limitation on deductions](sections/lp-0010-limitation-on-deductions.md) *(repealed)*
 
 #### Subpart LQ: Tax credits of conduit tax relief companies
 
@@ -4018,8 +4021,8 @@
 - [Section MF 2: When person not entitled to payment by instalment](sections/mf-0002-when-person-not-entitled-to-payment-by-instalment.md)
 - [Section MF 3: Calculating amount of interim WFF tax credit](sections/mf-0003-calculating-amount-of-interim-wff-tax-credit.md)
 - [Section MF 4: Requirements for calculating instalment of tax credit](sections/mf-0004-requirements-for-calculating-instalment-of-tax-credit.md)
-- [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md)
-- [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md)
+- [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md) *(repealed)*
+- [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md) *(repealed)*
 - [Section MF 4D: Calculation of instalments: 1 April 2010 to 30 September 2010](sections/mf-0004d-calculation-of-instalments-1-april-2010-to-30-september-2010.md)
 - [Section MF 4E: Calculation of instalments: 1 October 2010 to 31 March 2011](sections/mf-0004e-calculation-of-instalments-1-october-2010-to-31-march-2011.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
@@ -4057,11 +4060,11 @@
 
 #### Subpart ML: Tax credits for redundancy payments
 
-> Subpart ML: inserted, on 1 April 2008, by section 490 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+> Subpart ML: repealed, on 1 April 2013, by section 10 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
-- [Section ML 1: What this subpart does](sections/ml-0001-what-this-subpart-does.md)
-- [Section ML 2: Tax credit for redundancy payments](sections/ml-0002-tax-credit-for-redundancy-payments.md)
-- [Section ML 3: Payment by Commissioner](sections/ml-0003-payment-by-commissioner.md)
+- [Section ML 1: What this subpart does](sections/ml-0001-what-this-subpart-does.md) *(repealed)*
+- [Section ML 2: Tax credit for redundancy payments](sections/ml-0002-tax-credit-for-redundancy-payments.md) *(repealed)*
+- [Section ML 3: Payment by Commissioner](sections/ml-0003-payment-by-commissioner.md) *(repealed)*
 
 #### Subpart MZ: Terminating provisions
 
@@ -5227,7 +5230,7 @@
 
 *Tax on certain withdrawals from superannuation funds*
 
-- [Section RD 72: Recovery of tax paid by superannuation funds](sections/rd-0072-recovery-of-tax-paid-by-superannuation-funds.md)
+- [Section RD 72: Recovery of tax paid by superannuation funds](sections/rd-0072-recovery-of-tax-paid-by-superannuation-funds.md) *(repealed)*
 
 #### Subpart RE: Withholding tax on resident passive income (RWT)
 
@@ -5340,7 +5343,7 @@
 
 *Adjustments to payments*
 
-- [Section RG 5: Credit balance in branch equivalent tax account](sections/rg-0005-credit-balance-in-branch-equivalent-tax-account.md)
+- [Section RG 5: Credit balance in branch equivalent tax account](sections/rg-0005-credit-balance-in-branch-equivalent-tax-account.md) *(repealed)*
 - [Section RG 6: Using loss balances](sections/rg-0006-using-loss-balances.md) *(repealed)*
 - [Section RG 7: Reduction of payments for conduit tax relief](sections/rg-0007-reduction-of-payments-for-conduit-tax-relief.md) *(repealed)*
 
@@ -5651,7 +5654,7 @@
 - [Schedule 21: Expenditure and activities related to research and development](schedules/0021-expenditure-and-activities-related-to-research-and-development.md) *(repealed)*
 - [Schedule 24: International tax rules: grey list countries](schedules/0024-international-tax-rules-grey-list-countries.md)
 - [Schedule 25: Foreign investment funds](schedules/0025-foreign-investment-funds.md)
-- [Schedule 26: Low tax jurisdictions or territories](schedules/0026-low-tax-jurisdictions-or-territories.md)
+- [Schedule 26: Low tax jurisdictions or territories](schedules/0026-low-tax-jurisdictions-or-territories.md) *(repealed)*
 - [Schedule 27: Countries and types of income with unrecognised tax](schedules/0027-countries-and-types-of-income-with-unrecognised-tax.md)
 - [Schedule 28: Requirements for complying fund rules](schedules/0028-requirements-for-complying-fund-rules.md)
 - [Schedule 29: Portfolio investment entities: listed investors](schedules/0029-portfolio-investment-entities-listed-investors.md)

@@ -64,7 +64,7 @@
 
 ### Minimum contributions
 
-- **(7)** The sixth requirement is that the rules require, as a minimum, contributions to be deducted for an employee at the rate of 2% of gross *salary or wages* (as defined in section 4 of the KiwiSaver Act 2006).
+- **(7)** The sixth requirement is that the rules require, as a minimum, contributions to be deducted for an employee at the rate of 3% of gross *salary or wages* (as defined in section 4 of the KiwiSaver Act 2006).
 
 ### Funding benefits
 
@@ -73,6 +73,8 @@
 ### Continuation as member
 
 - **(9)** The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
+
+> Schedule 28: amended, on 1 April 2013 (applying for the payments of salary or wages for pay periods beginning on or after that date), by section 166(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 28: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 

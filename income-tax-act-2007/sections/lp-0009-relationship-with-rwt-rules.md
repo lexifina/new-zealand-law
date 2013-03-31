@@ -1,12 +1,7 @@
 # Section LP 9: Relationship with RWT rules
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies to a supplementary dividend holding company that derives a dividend and related supplementary dividend in an income year.
+## History
 
-### When rules do not apply
-
-- **(2)** The RWT rules do not apply to the dividend or the related supplementary dividend to the extent to which the amount is no more than the amount calculated under section LP 8(2).
-  The RWT rules do not apply to the imputation credit referred to in that section.
-
-*Defined in this Act: amount, dividend, imputation credit, income year, RWT rules, supplementary dividend, supplementary dividend holding company*
+- Section LP 9: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by section 81(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

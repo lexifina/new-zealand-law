@@ -12,6 +12,14 @@
 
   - **(b)**
 
+  - **(c)** a foreign investment PIE if—
+
+    - **(i)** a notified foreign investor (a *qualifying investor*) in the PIE meets the requirements of paragraph (a); and
+
+    - **(ii)** an amount representing the dividend and the related supplementary dividend is attributed to the qualifying investor, or would be attributed to them in the absence of section HM 44B(2) (NRWT calculation option); and
+
+    - **(iii)** the PIE notifies the company under section HM 55FB (Notified foreign investors and tax credits for supplementary dividends), providing the relevant information on those qualifying investors who have an entitlement to the dividend and related supplementary dividend.
+
 ### Amount of credit
 
 - **(2)** For the tax year corresponding to the income year in which the company pays the dividend, the company has a tax credit equal to an amount calculated using the formula—
@@ -24,10 +32,19 @@
 
 - **(3)** In the formula, **attached imputation credit** is the imputation credit that would, in the absence of this subpart, be attached to the dividend.
 
+### When dividends derived by foreign investment PIEs
+
+- **(3B)** For the purposes of subsection (1)(c) and the calculation of the amount of the credit, the following apply in relation to a qualifying investor in a foreign investment PIE:
+
+  - **(a)** the item *attached imputation credit* in the formula is the imputation credit that would, in the absence of this subpart, be attached to the portion of the dividend attributed to the investor:
+
+  - **(b)** the relevant amount of the dividend and related supplementary dividend is treated as if it were paid by the company directly to the investor:
+
+  - **(c)** the investor's voting interest in the company is treated as if it were a direct voting interest.
+
 ### Limitation on use of credit
 
-- **(4)** A company that is a supplementary dividend holding company may choose under section LA 2 or LA 4 (which relate to the satisfaction of the company’s income tax liability) to limit the amount of a tax credit for a tax year.
-  The reduced amount must not be less than the amount of supplementary dividends that the company derives for the income year corresponding to the tax year.
+- **(4)**
 
 ### Meaning of year of payment
 
@@ -45,11 +62,16 @@
 
 - Section LP 2(1)(a): substituted, on 1 February 2010, by section 78(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(1)(b): repealed, on 1 April 2011, by section 78(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(1)(c): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 118(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LP 2(2): amended, on 1 April 2011, by section 78(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(2) formula: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LP 2(2) formula: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 91(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LP 2(2) formula: amended (with effect from 1 April 2008), on 29 May 2008, by section 32(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LP 2(2) formula: amended, on 1 April 2008, by section 450(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 2(3B) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 118(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LP 2(3B): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 118(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LP 2(4) heading: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), pursuant to section 78(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(4): repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by section 78(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(5) heading: repealed, on 1 April 2011, pursuant to section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(5): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6) heading: repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

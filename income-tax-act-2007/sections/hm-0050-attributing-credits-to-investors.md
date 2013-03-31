@@ -29,12 +29,34 @@
 
   - **(d)** *days in period* is the number of days in the attribution period.
 
+### Supplementary dividends and foreign investment PIEs
+
+- **(5)** For the purposes of this section and for a payment of a dividend and related supplementary dividend to a foreign investment PIE, the dividend is treated as if it were divided into separate dividends as follows:
+
+  - **(a)** a dividend of an amount that represents the part to which the notified foreign investors in the PIE who meet the requirements of section LP 2(1)(a) (Tax credits for supplementary dividends) are entitled; and
+
+  - **(b)** a dividend of an amount that represents the remaining part to which all investors other than those referred to in paragraph (a) are entitled.
+
+### Imputation credits: first part
+
+- **(6)** The imputation credits for the dividend referred to in subsection (5)(a) are treated as attached to that part as if it were a separate dividend.
+
+### Imputation credits: second part
+
+- **(7)** The imputation credits for the dividend referred to in subsection (5)(b) are treated as attached to that part as if it were a separate dividend not payable to a non-resident.
+
 *Defined in this Act: amount, attribution period, foreign investment PIE, imputation credit, investor, investor class, multi-rate PIE, notified foreign investor, pay, PIE, supplementary dividend, tax credit*
 
 ## History
 
 - Section HM 50: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 50(1): replaced, on 2 November 2012, by section 104(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(5) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 104(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(5): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 104(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(6) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 104(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(6): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 104(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(7) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 104(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 50(7): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 104(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 50 list of defined terms *foreign investment PIE*: inserted, on 2 November 2012, by section 104(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 50 list of defined terms *notified foreign investor*: inserted, on 2 November 2012, by section 104(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 50 list of defined terms *supplementary dividend*: inserted, on 2 November 2012, by section 104(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

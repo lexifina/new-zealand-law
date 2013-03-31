@@ -4,21 +4,21 @@
 
 ### Part A: Salary or wages
 
-## 1: *M, ME, and ML* tax codes: payments for weekly pay periods
+## 1: M and ME tax codes: payments for weekly pay periods
 
 The basic tax rate amount for a payment of salary or wages is set by applying the Commissioner’s weekly PAYE table to the amount, using the employee’s tax code, if—
 
 - **(a)** the payment is for a weekly pay period (including the case of section RD 3 applying); and
 
-- **(b)** the employee has notified their employer that the employee’s tax code is M, ME, or ML under section 24B(3) of the Tax Administration Act 1994.
+- **(b)** the employee has notified their employer that the employee’s tax code is M or ME under section 24B(3) of the Tax Administration Act 1994.
 
-> Schedule 2 part A clause 1 heading: amended, on 1 April 2009, by section 37(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Schedule 2 part A clause 1 heading: amended, on 1 April 2013, by section 8(1)(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Schedule 2 part A clause 1(b): amended, on 1 April 2009, by section 37(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Schedule 2 part A clause 1(b): amended, on 1 April 2013, by section 8(1)(b) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-## 2: *M, ME, and ML* tax codes: payments for pay periods longer than a week
+## 2: M and ME tax codes: payments for pay periods longer than a week
 
-If an employee has notified their employer that the employee’s tax code is M, ME, or ML under section 24B(3) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
+If an employee has notified their employer that the employee’s tax code is M or ME under section 24B(3) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
 
 | ( | total payment |  | ) |  | × |  | weekly PAYE table amount. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -30,9 +30,9 @@ If an employee has notified their employer that the employee’s tax code is M, 
 
 - **(c)** **weekly PAYE table amount** means the amount that results from applying the Commissioner’s weekly PAYE table to the weekly portion of the payment (described in paragraph (b)) using the employee’s tax code, as if the weekly portion is a payment for a weekly pay period.
 
-> Schedule 2 part A clause 2 heading: amended, on 1 April 2009, by section 37(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Schedule 2 part A clause 2 heading: amended, on 1 April 2013, by section 8(2)(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Schedule 2 part A clause 2: amended, on 1 April 2009, by section 37(4) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Schedule 2 part A clause 2: amended, on 1 April 2013, by section 8(2)(b) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 > Schedule 2 part A clause 2 formula: substituted (with effect on 1 April 2008), on 7 December 2009, by section 123(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 

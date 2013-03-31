@@ -10,6 +10,8 @@ Akha Rescue Ministry Charitable Trust
 
 Alhay Buhay Foundation Trust
 
+Aotearoa Development Cooperative
+
 Amnesty International
 
 Bangladesh Flood Appeal Trust
@@ -41,6 +43,8 @@ Cure Kids
 Cyclone Ofa Relief Fund
 
 Cyclone Val Relief Fund
+
+Deepavali Charitable Trust
 
 DIPS’N Charitable Trust (International)
 
@@ -104,6 +108,8 @@ Operation Restore Hope Charitable Trust
 
 Operation Vanuatu Charitable Trust
 
+Orphans of Nepal
+
 Partners Relief and Development NZ
 
 Plan New Zealand
@@ -121,6 +127,9 @@ Ruel Foundation
 Sampoerna Foundation Limited
 
 Save the Children New Zealand (and its branches)
+
+School Aid:
+Global Partnerships Through Schools
 
 Sport and Recreation New Zealand
 
@@ -201,6 +210,8 @@ World Vision of New Zealand (Incorporated)
 
 Zonta International District 16 (New Zealand) Charitable Trust
 
+> Schedule 32 *Aotearoa Development Cooperative*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
 > Schedule 32 *Bright Hope International Trust*: repealed, on 6 October 2009, by section 589(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Childfund New Zealand Limited*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -208,6 +219,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *Christian Children's Fund of New Zealand Limited (CCFNZ)*: repealed, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 32 *Cure Kids*: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 124(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Schedule 32 *Deepavali Charitable Trust*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *Education Aid for International Development Trust Board*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -237,6 +250,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Schedule 32 *Orphans of Nepal*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)(c) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
 > Schedule 32 *Partners Relief and Development NZ*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Queen Elizabeth II Diamond Jubilee Trust*: inserted (with effect on 31 May 2012), on 2 November 2012, by section 168(1)(d) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -244,6 +259,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *RNZWCS Limited*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(d) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *Ruel Foundation*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(e) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *School Aid: Global Partnerships Through Schools*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 168(1)(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 > Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated*: inserted, on 21 December 2010, by section 139(1)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 

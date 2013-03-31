@@ -1,5 +1,7 @@
 # Schedule 26: Low tax jurisdictions or territories
 
+*[repealed]*
+
 *Made under s LZ 1*
 
 ## History
