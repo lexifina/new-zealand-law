@@ -6,13 +6,11 @@
 
 |  |  | *$* |
 | --- | --- | --- |
-| 1For a single young person without dependent children. |  | 170.80 a week subject to clause 10 |
-| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children. |  | 136.64 a week subject to clause 10 |
-| 3For any other single young person with a dependent child or children. |  | 293.58 a week subject to clause 10 |
-| 4For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. |  | 170.80 a week subject to clause 11 |
-| 5For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or children. |  | 170.80 a week subject to clause 11 |
-
-> Schedule 26 clause 2: amended, on 14 December 2012, by clause 4 of the Social Security (Rate of Young Parent Payment) Order 2012 (SR 2012/418).
+| 1For a single young person without dependent children. |  | 171.84 a week subject to clause 10 |
+| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children. |  | 137.47 a week subject to clause 10 |
+| 3For any other single young person with a dependent child or children. |  | 295.37 a week subject to clause 10 |
+| 4For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. |  | 171.84 a week subject to clause 11 |
+| 5For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or children. |  | 171.84 a week subject to clause 11 |
 
 ### Component
 
@@ -30,10 +28,24 @@
 
 ### Abatement rates and income limits
 
-| 10The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $206.73, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $256.73. |  |
+| 10The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $208.00, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $258.00. |  |
 | --- | --- |
-| 11The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and his or her spouse or partner that exceeds $206.73, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $306.73. |  |
+| 11The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and his or her spouse or partner that exceeds $208.00, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $308.00. |  |
 | 12For the purposes of clause 10 or 11 and a rate of young parent payment, the chief executive may, in his or her discretion, disregard up to $20 a week of the personal earnings of the young person used to meet the costs of child care for any of the person’s dependent children. |  |
+
+> Schedule 26 clause 1: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+
+> Schedule 26 clause 2: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+
+> Schedule 26 clause 3: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+
+> Schedule 26 clause 4: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+
+> Schedule 26 clause 5: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+
+> Schedule 26 clause 10: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+
+> Schedule 26 clause 11: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 ## History
 
