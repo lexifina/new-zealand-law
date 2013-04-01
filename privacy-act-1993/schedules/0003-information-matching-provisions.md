@@ -12,6 +12,7 @@
 | Customs and Excise Act 1996 |  | Sections 280 to 280D, 280K, 280L and 280H |
 | Education Act 1989 |  | Sections 128A, 226A, 238B, and 307D |
 | Electoral Act 1993 |  | Sections 263A and 263B |
+| Electronic Identity Verification Act 2012 |  | Section 39 |
 | Housing Restructuring and Tenancy Matters Act 1992 |  | Section 68 |
 | Immigration Act 2009 |  | Sections 294, 295, 298, 299, and 300 |
 | Motor Vehicle Sales Act 2003 |  | Sections 120 to 123 |
@@ -19,6 +20,8 @@
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Sections 46A, 82, 83, 84, 85, 85A, 85B, 85E, 85G, and 85H |
+
+> Schedule 3: amended, on 2 April 2013, by section 76 of the Electronic Identity Verification Act 2012 (2012 No 123).
 
 > Schedule 3: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 
