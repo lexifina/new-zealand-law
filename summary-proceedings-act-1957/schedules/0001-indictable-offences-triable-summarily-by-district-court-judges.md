@@ -294,6 +294,10 @@
 |  |  | 221A |  | Electoral advertisements |
 |  |  | 222 |  | Procurement of voting by unqualified voters |
 | Electoral Referendum Act 2010 |  | 66(c) |  | Contravening requirement for referendum advertisement to include promoter statement |
+| Electronic Identity Verification Act 2012 |  | 60 |  | Offences relating to Service information and material |
+|  |  | 61 |  | Offence relating to improper issue |
+|  |  | 62 |  | Offences relating to improper access and use |
+|  |  | 63 |  | Offences involving statements or documentation |
 | Films, Videos, and Publications Classification Act 1993 |  | 124(1) |  | Offences involving knowledge in relation to objectionable publications |
 |  |  | 127(4) |  | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
 |  |  | 131A(1) |  | Offences relating to possession of objectionable publications and involving knowledge |
@@ -445,6 +449,8 @@
 | Trade Unions Act 1908 |  | 29 |  | Circulating false copies of rules, etc |
 | Trustee Companies Management Act 1975 |  | 20 |  | Destroying or altering records |
 | Veterinary Surgeons Act 1956 |  | 22 |  | Offences as to registration |
+
+> Schedule 1 Part 2: amended, on 2 April 2013, by section 76 of the Electronic Identity Verification Act 2012 (2012 No 123).
 
 > Schedule 1 Part 2: amended, on 1 October 2012, by section 337(5) of the Search and Surveillance Act 2012 (2012 No 24).
 
