@@ -519,6 +519,7 @@
 *Amendments to Electricity Industry Act 2010*
 
 - [Section 239: Amendments to Electricity Industry Act 2010](sections/0239-amendments-to-electricity-industry-act-2010.md)
+- [Section 239A: Amendments to Electronic Identity Verification Act 2012](sections/0239a-amendments-to-electronic-identity-verification-act-2012.md)
 
 *Amendments to Extradition Act 1999*
 
