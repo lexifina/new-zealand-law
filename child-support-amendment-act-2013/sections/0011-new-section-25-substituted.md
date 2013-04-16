@@ -1,0 +1,45 @@
+# Section 11: New section 25 substituted
+
+Section 25 is repealed and the following section substituted:
+
+## 25: When liability to pay child support ceases
+
+- **(1)** A liable parent ceases to be liable to pay child support in respect of a qualifying child under a formula assessment on the day before the date on which the child—
+
+  - **(a)** ceases to be a qualifying child; or
+
+  - **(b)** is adopted; or
+
+  - **(c)** dies.
+
+- **(2)** A liable parent ceases to be liable to pay child support under a formula assessment on the day the parent ceases to be a liable parent under section 17, or on the day before the date on which the parent—
+
+  - **(a)** becomes a person who is none of the following:
+
+    - **(i)** a New Zealand citizen:
+
+    - **(ii)** a person who is ordinarily resident in New Zealand:
+
+    - **(iii)** a person who is ordinarily resident in a country with which New Zealand has entered into a reciprocal agreement for the enforcement of child support; or
+
+  - **(b)** becomes a person from whom child support may not be sought in respect of the child by reason of section 6(2); or
+
+  - **(c)** dies.
+
+- **(3)** A liable parent ceases to be liable to pay child support in respect of a particular receiving carer of a qualifying child under a formula assessment on the earliest of the following:
+
+  - **(a)** if the receiving carer dies, on the earlier of the following:
+
+    - **(i)** the 28th day after the date of death:
+
+    - **(ii)** the day before the date on which a properly completed application for formula assessment is received by the Commissioner from a carer in place of the carer who has died:
+
+  - **(b)** the day before the date on which the receiving carer ceases to provide at least 35% of ongoing daily care to the child:
+
+  - **(c)** the day before the date on which the receiving carer starts to live, or resumes living, with the liable parent of the child in a marriage, civil union, or de facto relationship:
+
+  - **(d)** in any case to which section 8(2) applies, the day before the date on which the carer ceases to be under a duty to make payments under section 363 of the Children, Young Persons, and Their Families Act 1989 in respect of the child:
+
+  - **(e)** the day specified in a notice of election, given under section 27, to end the liability of the liable parent to the carer (except that this paragraph does not apply in respect of any carer who is in receipt of a social security benefit):
+
+  - **(f)** in a case where a voluntary agreement made in relation to the child between the liable parent and the carer is accepted by the Commissioner, the day before the date on which that voluntary agreement first applies, in accordance with section 59.
