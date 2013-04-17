@@ -1,6 +1,6 @@
 # Section 69C: Disability allowance
 
-- **(1)** Subject to subsections (2) to (4), the chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in Schedule 19, to or on account of—
+- **(1)** The chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in Schedule 19, to or on account of—
 
   - **(a)** any person who is in receipt of an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, a youth payment, or a young parent payment, or a related emergency benefit payable under section 61; or
 
@@ -9,6 +9,8 @@
   - **(c)** any person whose income, including the income of the person's spouse or partner and any New Zealand superannuation or veteran's pension payable to the person or the person's spouse or partner, is less than the appropriate amount in Part 3 of Schedule 31; or
 
   - **(d)** the dependent spouse or partner or dependent child of any person referred to in paragraphs (a) to (c).
+
+- **(1A)** Subsection (1) is subject to subsections (2) to (4) and (7A) to (7E) of this section, and to regulations under section 132AD.
 
 - **(2)** A disability allowance is not payable to or on account of any such person unless the chief executive is satisfied that the disability of the person—
 
@@ -70,6 +72,44 @@
 
   and that the person would otherwise have been entitled to receive a disability allowance since the date of the original application, the chief executive must grant a disability allowance to that person commencing on the date of the original application.
 
+- **(7A)** This subsection applies to a person if—
+
+  - **(a)** any additional expenses arising from a disability relate to the supply of any goods or services to the person or a member of the person's family; and
+
+  - **(b)** all or a specified part of a disability allowance is granted in respect of the supply of the goods or services; and
+
+  - **(c)** those goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the person resides) under a contract entered into with the chief executive under section 125AA.
+
+- **(7B)** If subsection (7A) applies to a person,—
+
+  - **(a)** the person must, for every supply of the goods or services after a nomination given to the person by the chief executive has come into force and while it remains in force, purchase the goods or services from a preferred supplier specified in that nomination and at the price determined by the contract under section 125AA with that supplier; and
+
+  - **(b)** the chief executive must, despite subsections (1) to (7), pay all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services to that supplier in consideration of the supply of the goods or services to the person or the person's family member.
+
+- **(7BA)** A nomination under subsection (7B)(a)—
+
+  - **(a)** may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
+
+  - **(b)** may from time to time be amended, revoked, or revoked and replaced by the chief executive, to recognise changes in preferred suppliers or preferred supply contracts ending without also being replaced.
+
+- **(7BB)** However, if the person’s net total benefit payments due to be paid on a pay day (after deducting any redirection under section 82(3) or reduction or deduction required to be made from the person’s benefit payments for another purpose (for example, under an attachment order or a deduction notice)) are less than the amount required to pay the preferred supplier on that pay day, the chief executive—
+
+  - **(a)** is not required by subsection (7B)(b) to pay to the preferred supplier on that pay day all, or the specified part, of the person’s disability allowance due on that pay day; but
+
+  - **(b)** may pay the amount due to the preferred supplier on 1 or more later pay days from amounts of disability allowance or other benefit payments due to the person on those 1 or more later pay days.
+
+- **(7BC)** Non-payment, or deferred payment, under subsection (7BB) does not reduce any amounts due to the preferred supplier from the person under, or make the chief executive or the Crown liable for breaching, the person's contract of purchase.
+
+- **(7C)** However, if the disability allowance granted to the person to whom subsection (7A) applies is granted at the maximum appropriate rate specified in Schedule 19, the chief executive may, in the chief executive's discretion, determine in writing that, despite subsection (7B),—
+
+  - **(a)** all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services must be paid to the person for use only to purchase any 1 or more of the goods or services that the person chooses and that are goods or services in respect of the supply of which the disability allowance is granted; and
+
+  - **(b)** if the goods or services that the person chooses and purchases under paragraph (a) are goods or services supplied by the nominated preferred supplier under the contract entered into with the chief executive under section 125AA, then the person must purchase them from that supplier at the price determined by that contract.
+
+- **(7D)** No appeal under this Act lies against any chief executive's decision under subsections (7B) to (7C).
+
+- **(7E)** Subsections (7A) to (7D) are subject to (preferred supplier transitional provisions) directions under section 125AA(5).
+
 - **(8)** In this section,—
 
   **disability** has the meaning ascribed to it by section 21(1)(h) of the Human Rights Act 1993
@@ -88,6 +128,7 @@
 
 - Section 69C: inserted, on 10 October 1975, by section 12(1) of the Social Security Amendment Act 1975 (1975 No 123).
 - Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(1): amended, on 17 April 2013, by section 30(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(1): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 69C(1)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -99,6 +140,7 @@
 - Section 69C(1)(c): amended, on 1 April 2005, by section 14 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 69C(1)(c): amended (with effect on 1 July 1995), on 17 September 1997, by section 18(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(1)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69C(1A): inserted, on 17 April 2013, by section 30(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(2): replaced (with effect on 1 July 1995), on 17 September 1997, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(2)(b)(ii): replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -127,6 +169,14 @@
 - Section 69C(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(7): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 69C(7A): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7B): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7BA): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7BB): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7BC): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7C): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7D): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(7E): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(8): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(8) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69C(8) *registered health professional*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

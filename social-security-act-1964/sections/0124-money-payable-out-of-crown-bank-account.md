@@ -34,6 +34,32 @@
 
 - **(1B)** As soon as practicable after approving a welfare programme pursuant to subsection (1)(d), the Minister must publish in the *Gazette* and lay before the House of Representatives a copy of the programme.
 
+- **(1BA)** This subsection applies to an applicant for special assistance under a welfare programme approved by the Minister under subsection (1)(d) if—
+
+  - **(a)** any special assistance under the programme relates to the supply of any goods or services to the applicant or a member of the applicant's family; and
+
+  - **(b)** the goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the applicant resides) under a contract entered into with the chief executive under section 125AA.
+
+- **(1BB)** If subsection (1BA) applies to an applicant for special assistance under a welfare programme approved by the Minister under subsection (1)(d), the applicant must purchase the goods or services from a preferred supplier nominated by the chief executive at the price determined by the contract under section 125AA with that supplier, and—
+
+  - **(a)** the amount of the special assistance granted under subsection (1)(d) for purchasing those goods or services is the lesser of—
+
+    - **(i)** the price so determined; and
+
+    - **(ii)** the maximum amount for purchasing those goods or services available under the welfare programme concerned; and
+
+  - **(b)** the chief executive must pay that special assistance to that supplier in consideration of the supply of the goods or services to the applicant or the applicant's family member.
+
+- **(1BBA)** A nomination under subsection (1BB) of a preferred supplier—
+
+  - **(a)** may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
+
+  - **(b)** may from time to time be amended, revoked, or revoked and replaced by the chief executive, to recognise changes in preferred suppliers or preferred supply contracts ending without also being replaced.
+
+- **(1BC)** No appeal under this Act lies against any chief executive's decision under subsection (1BB)(b).
+
+- **(1BD)** Subsections (1BA) to (1BC) are subject to (preferred supplier transitional provisions) directions under section 125AA(5).
+
 - **(1C)** There must from time to time be paid out of a Crown Bank Account, without further appropriation than this subsection, all money necessary for granting special assistance under section 61CF.
 
 - **(2)** This subsection applies to a payment made to a person out of a Crown Bank Account by way of special assistance pursuant to subsection (1)(d) or subsection (1C) if—
@@ -79,6 +105,11 @@
 - Section 124(1A)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 124(1A)(b): amended, on 1 April 2005, by section 16(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 124(1B): inserted, on 17 September 1997, by section 24(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 124(1BA): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BB): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BBA): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BC): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 124(1BD): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(1C): inserted, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2): replaced, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2A): inserted, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).

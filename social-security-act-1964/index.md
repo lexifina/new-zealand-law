@@ -544,12 +544,17 @@
 
 ### Part 3: General provisions
 
+> Heading: inserted, on 17 April 2013, by section 54 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
 - [Section 123E: Services to encourage young persons to move to education, training, and employment](sections/0123e-services-to-encourage-young-persons-to-move-to-education-training-and.md)
 - [Section 123F: Chief executive may enter into information-sharing agreement with chief executive of Ministry of Education](sections/0123f-chief-executive-may-enter-into-information-sharing-agreement-with-chie.md)
 - [Section 123G: Consultation on proposed agreement](sections/0123g-consultation-on-proposed-agreement.md)
 - [Section 123H: Agreements to be reviewed after 3 years](sections/0123h-agreements-to-be-reviewed-after-3-years.md)
 - [Section 124: Money payable out of Crown Bank Account](sections/0124-money-payable-out-of-crown-bank-account.md)
-- [Section 124A: Payment of supplementary assistance may be deemed an advance](sections/0124a-payment-of-supplementary-assistance-may-be-deemed-an-advance.md) *(repealed)*
+
+*Preferred suppliers of goods or services for beneficiaries or others*
+
+- [Section 125AA: Preferred supply of goods or services for beneficiaries or others](sections/0125aa-preferred-supply-of-goods-or-services-for-beneficiaries-or-others.md)
 - [Section 125: Advances to beneficiaries and war pensioners for repair or maintenance of home, etc](sections/0125-advances-to-beneficiaries-and-war-pensioners-for-repair-or-maintenance.md) *(repealed)*
 - [Section 125A: Chief executive may contract with service providers](sections/0125a-chief-executive-may-contract-with-service-providers.md)
 - [Section 125B: Contracts with service providers: contents and form](sections/0125b-contracts-with-service-providers-contents-and-form.md)
@@ -581,6 +586,7 @@
 - [Section 132AB: Regulations relating to temporary additional support](sections/0132ab-regulations-relating-to-temporary-additional-support.md)
 - [Section 132A: Regulations providing for issue and use of entitlement cards](sections/0132a-regulations-providing-for-issue-and-use-of-entitlement-cards.md)
 - [Section 132AC: Regulations relating to childcare assistance](sections/0132ac-regulations-relating-to-childcare-assistance.md)
+- [Section 132AD: Regulations on use of disability allowance to fund specified expenses](sections/0132ad-regulations-on-use-of-disability-allowance-to-fund-specified-expenses.md)
 - [Section 132B: Regulations providing for assessment of financial means of people requiring disability services](sections/0132b-regulations-providing-for-assessment-of-financial-means-of-people-requ.md) *(repealed)*
 - [Section 132C: Regulations relating to overseas pensions](sections/0132c-regulations-relating-to-overseas-pensions.md)
 - [Section 132D: Regulations exempting income and assets from assessment of financial means of people requiring certain disability services](sections/0132d-regulations-exempting-income-and-assets-from-assessment-of-financial-m.md)
