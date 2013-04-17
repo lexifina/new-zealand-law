@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Transitional and savings provisions relating to amendments to this Act](sections/0003a-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md)
 - [Section 4: Objects](sections/0004-objects.md)
 
 ### Part 1: Liability to pay child support under formula assessment
@@ -149,11 +150,11 @@
 
 ### Part 5: Assessment of child support and domestic maintenance
 
-> Part 5 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+> Part 5 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
-> Heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+> Heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
-> Heading: repealed, on 26 September 2006, by section 15 of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: repealed, on 26 September 2006, by section 15 of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *Minimum rate of child support or domestic maintenance*
@@ -185,29 +186,29 @@
 
 ### Part 5A: Exemptions
 
-> Part 5A: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Part 5A: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 #### Subpart 1: Outline and definitions
 
-> Subpart 1: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Subpart 1: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89A: Outline](sections/0089a-outline.md)
 - [Section 89B: Definitions for this Part](sections/0089b-definitions-for-this-part.md)
 
 #### Subpart 2: Exemptions for hospital patients, prisoners, and persons under 16 years
 
-> Subpart 2: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Subpart 2: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *Exemption for hospital patients*
@@ -235,7 +236,7 @@
 
 #### Subpart 3: Determinations in relation to exemptions for hospital patients, prisoners, and persons under 16 years
 
-> Subpart 3: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Subpart 3: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89K: Commissioner may make determinations in relation to exemptions](sections/0089k-commissioner-may-make-determinations-in-relation-to-exemptions.md)
 - [Section 89L: Application for determination](sections/0089l-application-for-determination.md)
@@ -254,7 +255,7 @@
 
 #### Subpart 4: Exemption for victims of sex offences
 
-> Subpart 4: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Subpart 4: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89Y: Application for exemption on grounds relating to sex offence](sections/0089y-application-for-exemption-on-grounds-relating-to-sex-offence.md)
 - [Section 89Z: Grant of exemption to victim of sex offence](sections/0089z-grant-of-exemption-to-victim-of-sex-offence.md)
@@ -262,7 +263,7 @@
 
 #### Subpart 5: Miscellaneous provisions concerning exemptions
 
-> Subpart 5: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Subpart 5: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 89ZB: Commissioner must give effect to exemption and may take changes into account](sections/0089zb-commissioner-must-give-effect-to-exemption-and-may-take-changes-into-a.md)
 - [Section 89ZC: Exempted person must advise Commissioner of certain matters](sections/0089zc-exempted-person-must-advise-commissioner-of-certain-matters.md)
@@ -281,9 +282,9 @@
 
 ### Part 6A: Departure from formula assessment of child support initiated by liable parent or qualifying custodian
 
-> Part 6A: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
+> Part 6A: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
 
-> Part 6A heading: amended, on 26 September 2006, by section 19 of the Child Support Amendment Act 2006 (2006 No 42).
+> Part 6A heading: amended, on 26 September 2006, by section 19 of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 96A: Commissioner may make determination](sections/0096a-commissioner-may-make-determination.md)
 - [Section 96B: Application for determination](sections/0096b-application-for-determination.md)
@@ -304,7 +305,7 @@
 
 ### Part 6B: Departure from formula assessment of child support initiated by Commissioner
 
-> Part 6B: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
+> Part 6B: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
 
 - [Section 96Q: Commissioner may make determination under this Part](sections/0096q-commissioner-may-make-determination-under-this-part.md)
 - [Section 96R: Matters that Commissioner must be satisfied of before making determination](sections/0096r-matters-that-commissioner-must-be-satisfied-of-before-making-determina.md)
@@ -326,9 +327,9 @@
 
 ### Part 7: Jurisdiction of courts in relation to child support and domestic maintenance
 
-> Part 7 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+> Part 7 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
-> Heading: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *General provisions relating to jurisdiction*
@@ -402,15 +403,15 @@
 
 ### Part 8: Collection of financial support
 
-> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
-> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+> Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 
 *Financial support is debt due to the Crown*
@@ -674,7 +675,7 @@
 
 ### Part 16: Transitional and savings provisions
 
-> Heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+> Heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
 - [Section 253: No liability to pay financial support under this Act until 1 July 1992](sections/0253-no-liability-to-pay-financial-support-under-this-act-until-1-july-1992.md)
 
@@ -719,3 +720,8 @@
 - [Section 272: Transitional date for calculating living allowance](sections/0272-transitional-date-for-calculating-living-allowance.md)
 - [Section 273: Transitional date for departure order and lump sum order applications](sections/0273-transitional-date-for-departure-order-and-lump-sum-order-applications.md)
 - [Section 275: Application of repealed provisions of Tax Administration Act 1994](sections/0275-application-of-repealed-provisions-of-tax-administration-act-1994.md)
+- [Section 276: Transitional and savings provisions relating to amendments to Act](sections/0276-transitional-and-savings-provisions-relating-to-amendments-to-act.md)
+
+### Schedules
+
+- [Schedule 1: Transitional and savings provisions relating to amendments to Act made on or after 1 April 2014](schedules/0001-transitional-and-savings-provisions-relating-to-amendments-to-act-made/index.md)

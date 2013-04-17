@@ -24,5 +24,5 @@ Every person commits an offence against this Act who—
 
 ## History
 
-- Section 208(a): substituted, on 26 September 2006, by section 38 of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 208(d): repealed, on 26 July 1996, by section 8 of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 208(a): substituted, on 26 September 2006, by section 38 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 208(d): repealed, on 26 July 1996, by section 8 of the Child Support Amendment Act 1996 (1996 No 65).

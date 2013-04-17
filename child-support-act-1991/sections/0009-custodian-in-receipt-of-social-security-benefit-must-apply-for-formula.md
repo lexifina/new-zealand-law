@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 9(1A): inserted, on 15 July 1994, by section 2 of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 9(3): substituted (with effect on 18 December 1991), on 1 April 1993, by section 2 of the Child Support Amendment Act 1993 (1993 No 15).
+- Section 9(1A): inserted, on 15 July 1994, by section 2 of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 9(3): substituted (with effect on 18 December 1991), on 1 April 1993, by section 2 of the Child Support Amendment Act 1993 (1993 No 15).

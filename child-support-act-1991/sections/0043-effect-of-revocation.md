@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 43(1): substituted, on 24 July 1999, by section 13(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 43(3): amended, on 24 July 1999, by section 13(2) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 43(4)(aa): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 43(4)(aa): amended, on 26 September 2006, by section 14 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 43(1): substituted, on 24 July 1999, by section 13(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 43(3): amended, on 24 July 1999, by section 13(2) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 43(4)(aa): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 43(4)(aa): amended, on 26 September 2006, by section 14 of the Child Support Amendment Act 2006 (2006 No 42).

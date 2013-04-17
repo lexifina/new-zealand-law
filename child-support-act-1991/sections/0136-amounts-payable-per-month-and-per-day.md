@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 136: substituted, on 24 July 1999, by section 26 of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 136(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 136(2): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 136: substituted, on 24 July 1999, by section 26 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 136(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 136(2): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

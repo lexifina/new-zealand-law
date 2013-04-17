@@ -24,8 +24,8 @@
 
 ## History
 
-- Section 196(1): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 196(8): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 196(9): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 196(10): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 196(11): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 196(1): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 196(8): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 196(9): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 196(10): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 196(11): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

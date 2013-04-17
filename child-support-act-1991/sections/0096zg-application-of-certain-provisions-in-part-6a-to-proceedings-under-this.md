@@ -8,4 +8,4 @@ The following provisions of Part 6A apply to proceedings under this Part, with n
 
 ## History
 
-- Section 96ZG: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96ZG: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).

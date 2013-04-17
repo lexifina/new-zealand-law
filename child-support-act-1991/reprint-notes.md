@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Child Support Act 1991.
-The reprint incorporates all the amendments to the Act as at 20 August 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 17 April 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,108 +80,110 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Child Support Amendment Act 2013
+
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 27
 
 Limitation Act 2010 (2010 No 110): section 58
 
-Child Support Amendment Act 2008 (2008 No 75)
+Child Support Amendment Act 2008 (2008 No 75)
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Policing Act 2008 (2008 No 72): section 130(1)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Child Support Amendment Act 2006
 
 Child Support Amendment Act (No 2) 2005
 
-New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
+New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
 
 Child Support Amendment Act 2005
 
-Status of Children Amendment Act 2004 (2004 No 91): section 16
+Status of Children Amendment Act 2004 (2004 No 91): section 16
 
-Taxation (Working for Families) Act 2004 (2004 No 52): section 22(1)
+Taxation (Working for Families) Act 2004 (2004 No 52): section 22(1)
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
 Child Support Amendment Act (No 2) 2003
 
-Supreme Court Act 2003 (2003 No 53): section 47
+Supreme Court Act 2003 (2003 No 53): section 47
 
-State Sector Amendment Act 2003 (2003 No 41): section 14
+State Sector Amendment Act 2003 (2003 No 41): section 14
 
-War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
+War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
 
 Child Support Amendment Act 2003
 
-District Courts Amendment Act 2002 (2002 No 63): section 4
+District Courts Amendment Act 2002 (2002 No 63): section 4
 
-Sentencing Act 2002 (2002 No 9): section 186
+Sentencing Act 2002 (2002 No 9): section 186
 
-Public Trust Act 2001 (2001 No 100): section 170(1)
+Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Child Support Amendment Act 2001
 
-Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): sections 258(1), 260(1), 261(1)–(3), 262(1), 263(1)
+Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): sections 258(1), 260(1), 261(1)–(3), 262(1), 263(1)
 
-New Zealand Superannuation Act 2001 (2001 No 84): section 77
+New Zealand Superannuation Act 2001 (2001 No 84): section 77
 
-Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 40
+Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 40
 
-Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(2)
+Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(2)
 
-Social Security Amendment Act 2001 (2001 No 1): section 45
+Social Security Amendment Act 2001 (2001 No 1): section 45
 
-Family Courts Amendment Act 2000 (2000 No 65): section 6
+Family Courts Amendment Act 2000 (2000 No 65): section 6
 
-Legal Services Act 2000 (2000 No 42): section 126(1)
+Legal Services Act 2000 (2000 No 42): section 126(1)
 
-Personal Property Securities Act 1999 (1999 No 126): section 191(1)
+Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
-Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
+Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
 
 Child Support Amendment Act 1999
 
-Stamp Duty Abolition Act 1999 (1999 No 61): section 7
+Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
-Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53): section 5
+Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53): section 5
 
 Child Support Amendment Act 1998
 
-Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
-Social Security Amendment Act 1998 (1998 No 19): sections 57, 80
+Social Security Amendment Act 1998 (1998 No 19): sections 57, 80
 
 Student Allowances Regulations 1998 (SR 1998/277): regulation 49
 
-Child Support Amendment Act (No 3) 1997
+Child Support Amendment Act (No 3) 1997
 
 Child Support Amendment Act (No 2) 1997
 
-Child Support Amendment Act 1996 (1996 No 65)
+Child Support Amendment Act 1996 (1996 No 65)
 
-Income Tax Act 1994 Amendment Act 1996 (1996 No 17): section 55(1)
+Income Tax Act 1994 Amendment Act 1996 (1996 No 17): section 55(1)
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(1)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(1)
 
-Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
+Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): section 31
 
-Income Tax Act 1994 (1994 No 164): section YB 1
+Income Tax Act 1994 (1994 No 164): section YB 1
 
-Statistics Amendment Act 1994 (1994 No 159): section 2(7)
+Statistics Amendment Act 1994 (1994 No 159): section 2(7)
 
-Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121): section 49
+Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121): section 49
 
 Child Support Amendment Act 1994
 
-Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134): section 2(2)
+Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134): section 2(2)
 
 Child Support Amendment Act 1993
 
-Child Support Amendment Act 1992 (1992 No 7)
+Child Support Amendment Act 1992 (1992 No 7)
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)

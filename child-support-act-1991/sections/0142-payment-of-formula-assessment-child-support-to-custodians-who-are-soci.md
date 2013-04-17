@@ -58,15 +58,15 @@
 
 ## History
 
-- Section 142(1)(ea): inserted, on 1 December 2006, by section 33(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(1)(e): amended, on 1 December 2006, by section 33(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(1)(f): amended, on 15 July 1994, by section 8(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 142(1)(f)(ii): amended, on 1 December 2006, by section 33(3) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2): added (with effect on 1 July 1992), on 15 July 1994, by section 8(2) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 142(2)(a)(ia): inserted, on 1 December 2006, by section 33(4) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(a)(i): amended, on 1 December 2006, by section 33(5) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(a)(ii)(B): amended, on 1 December 2006, by section 33(6) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(b)(ia): inserted, on 1 December 2006, by section 33(7) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(b)(i): amended, on 1 December 2006, by section 33(8) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(2)(b)(ii)(B): amended, on 1 December 2006, by section 33(9) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 142(3): added, on 1 December 2006, by section 33(10) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(1)(ea): inserted, on 1 December 2006, by section 33(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(1)(e): amended, on 1 December 2006, by section 33(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(1)(f): amended, on 15 July 1994, by section 8(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 142(1)(f)(ii): amended, on 1 December 2006, by section 33(3) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2): added (with effect on 1 July 1992), on 15 July 1994, by section 8(2) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 142(2)(a)(ia): inserted, on 1 December 2006, by section 33(4) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(a)(i): amended, on 1 December 2006, by section 33(5) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(a)(ii)(B): amended, on 1 December 2006, by section 33(6) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(b)(ia): inserted, on 1 December 2006, by section 33(7) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(b)(i): amended, on 1 December 2006, by section 33(8) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(2)(b)(ii)(B): amended, on 1 December 2006, by section 33(9) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 142(3): added, on 1 December 2006, by section 33(10) of the Child Support Amendment Act 2006 (2006 No 42).

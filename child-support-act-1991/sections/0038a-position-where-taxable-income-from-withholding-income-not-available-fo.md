@@ -24,14 +24,14 @@
 
 ## History
 
-- Section 38A: inserted, on 24 July 1999, by section 6(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 38A heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 38A heading: amended (with effect on 1 April 2001), on 7 November 2001, by section 3(3) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 38A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(1): amended (with effect on 1 April 2001), on 7 November 2001, by section 3(4) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 38A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(2)(a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(2)(b): amended, on 7 November 2001, by section 4(3) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 38A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 38A(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38A: inserted, on 24 July 1999, by section 6(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 38A heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38A heading: amended (with effect on 1 April 2001), on 7 November 2001, by section 3(3) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 38A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38A(1): amended (with effect on 1 April 2001), on 7 November 2001, by section 3(4) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 38A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38A(2)(a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38A(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38A(2)(b): amended, on 7 November 2001, by section 4(3) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 38A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38A(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

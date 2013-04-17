@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 151A: inserted, on 24 July 1999, by section 28(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 151A(3): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 151A: inserted, on 24 July 1999, by section 28(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 151A(3): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

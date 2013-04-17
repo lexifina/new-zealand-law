@@ -4,4 +4,4 @@ Subject to this Part, the provisions of this Act and the Tax Administration Act 
 
 ## History
 
-- Section 175: amended, on 26 July 1996, by section 7 of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 175: amended, on 26 July 1996, by section 7 of the Child Support Amendment Act 1996 (1996 No 65).

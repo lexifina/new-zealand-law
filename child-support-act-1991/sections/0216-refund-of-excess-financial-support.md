@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 216: substituted, on 24 July 1999, by section 33 of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 216(5): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 216(6): added, on 26 September 2006, by section 40 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 216: substituted, on 24 July 1999, by section 33 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 216(5): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 216(6): added, on 26 September 2006, by section 40 of the Child Support Amendment Act 2006 (2006 No 42).

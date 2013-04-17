@@ -32,9 +32,9 @@
 
 ## History
 
-- Section 90(1)(ca): inserted, on 24 July 1999, by section 23 of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 90(1)(ca): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 90(1)(d): amended, on 26 July 1996, by section 2 of the Child Support Amendment Act 1996 (1996 No 65).
-- Section 90(1)(e): repealed, on 24 July 1999, by section 17(2) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 90(1)(i): amended, on 26 September 2006, by section 18 of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 90(1)(ja): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 90(1)(ca): inserted, on 24 July 1999, by section 23 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 90(1)(ca): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 90(1)(d): amended, on 26 July 1996, by section 2 of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 90(1)(e): repealed, on 24 July 1999, by section 17(2) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 90(1)(i): amended, on 26 September 2006, by section 18 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 90(1)(ja): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).

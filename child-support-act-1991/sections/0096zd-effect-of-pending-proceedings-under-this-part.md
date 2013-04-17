@@ -10,4 +10,4 @@ The fact that the Commissioner has started proceedings under this Part does not 
 
 ## History
 
-- Section 96ZD: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96ZD: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).

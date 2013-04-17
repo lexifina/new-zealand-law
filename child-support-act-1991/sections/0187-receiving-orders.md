@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 187(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 187(3): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 187(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 187(3): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

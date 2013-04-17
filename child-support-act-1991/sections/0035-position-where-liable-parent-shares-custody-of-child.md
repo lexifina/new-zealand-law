@@ -28,10 +28,10 @@
 
 ## History
 
-- Section 35: substituted, on 15 July 1994, by section 3 of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 35(1): substituted, on 1 November 2006, by section 11(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(2): amended, on 1 November 2006, by section 11(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(2): amended, on 1 November 2006, by section 11(3) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(3): substituted, on 1 November 2006, by section 11(4) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(4): substituted, on 1 November 2006, by section 11(4) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 35(5): repealed, on 1 November 2006, by section 11(4) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 35: substituted, on 15 July 1994, by section 3 of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 35(1): substituted, on 1 November 2006, by section 11(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 35(2): amended, on 1 November 2006, by section 11(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 35(2): amended, on 1 November 2006, by section 11(3) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 35(3): substituted, on 1 November 2006, by section 11(4) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 35(4): substituted, on 1 November 2006, by section 11(4) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 35(5): repealed, on 1 November 2006, by section 11(4) of the Child Support Amendment Act 2006 (2006 No 42).

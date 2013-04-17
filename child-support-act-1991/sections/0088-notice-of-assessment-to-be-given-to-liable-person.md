@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 88: substituted, on 24 July 1999, by section 22 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 88: substituted, on 24 July 1999, by section 22 of the Child Support Amendment Act 1999 (1999 No 81).

@@ -10,4 +10,4 @@ Where the Commissioner accepts a voluntary agreement, the child support or, as t
 
 ## History
 
-- Section 59: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 59: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

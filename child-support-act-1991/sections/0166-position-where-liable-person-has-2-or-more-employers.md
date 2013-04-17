@@ -12,9 +12,9 @@
 
 ## History
 
-- Section 166(2): added, on 24 July 1999, by section 30 of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 166(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 166(2): amended, on 26 March 2003, by section 6(1)(a) of the Child Support Amendment Act 2003 (2003 No 8).
-- Section 166(2): amended, on 26 March 2003, by section 6(1)(b) of the Child Support Amendment Act 2003 (2003 No 8).
-- Section 166(3): added, on 26 March 2003, by section 6(2) of the Child Support Amendment Act 2003 (2003 No 8).
-- Section 166(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 166(2): added, on 24 July 1999, by section 30 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 166(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 166(2): amended, on 26 March 2003, by section 6(1)(a) of the Child Support Amendment Act 2003 (2003 No 8).
+- Section 166(2): amended, on 26 March 2003, by section 6(1)(b) of the Child Support Amendment Act 2003 (2003 No 8).
+- Section 166(3): added, on 26 March 2003, by section 6(2) of the Child Support Amendment Act 2003 (2003 No 8).
+- Section 166(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

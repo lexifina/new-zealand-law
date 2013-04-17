@@ -52,19 +52,19 @@
 
 ## History
 
-- Section 30(2)(a): substituted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 30(3): amended, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 30(3)(a): substituted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 30(4): substituted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by section 22(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 30(4)(b): amended, on 1 April 2006, by section 3(1) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
-- Section 30(4A): inserted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by section 22(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 30(4B): substituted, on 26 September 2006, by section 9(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 30(5) *dependent child* paragraph (c): repealed, on 13 March 1992, by section 2(1) of the Child Support Amendment Act 1992 (1992 No 7).
-- Section 30(5) *dependent child* paragraph (f): substituted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 30(2)(a): substituted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 30(3): amended, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 30(3)(a): substituted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 30(4): substituted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by section 22(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 30(4)(b): amended, on 1 April 2006, by section 3(1) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
+- Section 30(4A): inserted, on 4 June 2004 (applying in respect of 2005–06 and subsequent child support years), by section 22(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 30(4B): substituted, on 26 September 2006, by section 9(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 30(5) *dependent child* paragraph (c): repealed, on 13 March 1992, by section 2(1) of the Child Support Amendment Act 1992 (1992 No 7).
+- Section 30(5) *dependent child* paragraph (f): substituted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 30(5): *gross married rate of community wage*: repealed, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 30(5) *gross married rate of invalid's benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(5) *gross married rate of invalid's benefit*: amended (with effect on 10 May 1996), on 23 September 1996, by section 3(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
-- Section 30(5) *gross married rate of unemployment benefit*: inserted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 30(5) *gross married rate of unemployment benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(5) *gross married rate of unemployment benefit*: amended, on 1 April 2006, by section 3(6) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
-- Section 30(5) *gross single rate of invalid's benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(5) *gross married rate of invalid's benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(5) *gross married rate of invalid's benefit*: amended (with effect on 10 May 1996), on 23 September 1996, by section 3(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
+- Section 30(5) *gross married rate of unemployment benefit*: inserted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 30(5) *gross married rate of unemployment benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(5) *gross married rate of unemployment benefit*: amended, on 1 April 2006, by section 3(6) of the Child Support Amendment Act (No 2) 2005 (2005 No 93).
+- Section 30(5) *gross single rate of invalid's benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

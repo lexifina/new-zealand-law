@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 208A: inserted, on 26 July 1996, by section 9 of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 208A: inserted, on 26 July 1996, by section 9 of the Child Support Amendment Act 1996 (1996 No 65).

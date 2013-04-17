@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 34: substituted, on 1 November 2006, by section 10 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 34: substituted, on 1 November 2006, by section 10 of the Child Support Amendment Act 2006 (2006 No 42).

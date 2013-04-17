@@ -54,25 +54,25 @@
 
 ## History
 
-- Section 29(1)(a): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) *child support income amount*: substituted, on 24 July 1999, by section 4(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) *child support income amount*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *child support income amount*: amended, on 7 November 2001, by section 4(1) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) *child support income amount* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *child support income amount* paragraph (a): amended (with effect on 1 April 2001), on 7 November 2001, by section 3(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) *child support income amount* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *inflation percentage*: substituted, on 24 July 1999, by section 4(2) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) *inflation percentage*: amended, on 7 November 2001, by section 4(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 29(1)(b) *last relevant income year*: repealed, on 24 July 1999, by section 4(3) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) *relevant average weekly earnings amount*: substituted, on 24 July 1999, by section 4(4) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 29(1)(b) *relevant average weekly earnings amount*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *relevant average weekly earnings amount*: amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
-- Section 29(1)(b) *tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *tax year*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)(b) *taxable income*: substituted, on 7 October 1998, by section 2(1) of the Child Support Amendment Act 1998 (1998 No 103).
-- Section 29(1)(b) *taxable income*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)(b) *taxable income* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *taxable income* paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 258(1)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 29(1)(b) *taxable income* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 29(1)(b) *taxable income* paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 258(1)(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 29(1)(a): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 29(1)(b) *child support income amount*: substituted, on 24 July 1999, by section 4(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 29(1)(b) *child support income amount*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *child support income amount*: amended, on 7 November 2001, by section 4(1) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 29(1)(b) *child support income amount* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *child support income amount* paragraph (a): amended (with effect on 1 April 2001), on 7 November 2001, by section 3(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 29(1)(b) *child support income amount* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *inflation percentage*: substituted, on 24 July 1999, by section 4(2) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 29(1)(b) *inflation percentage*: amended, on 7 November 2001, by section 4(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 29(1)(b) *last relevant income year*: repealed, on 24 July 1999, by section 4(3) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 29(1)(b) *relevant average weekly earnings amount*: substituted, on 24 July 1999, by section 4(4) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 29(1)(b) *relevant average weekly earnings amount*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *relevant average weekly earnings amount*: amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
+- Section 29(1)(b) *tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *tax year*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1)(b) *taxable income*: substituted, on 7 October 1998, by section 2(1) of the Child Support Amendment Act 1998 (1998 No 103).
+- Section 29(1)(b) *taxable income*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1)(b) *taxable income* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *taxable income* paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 258(1)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 29(1)(b) *taxable income* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *taxable income* paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 258(1)(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

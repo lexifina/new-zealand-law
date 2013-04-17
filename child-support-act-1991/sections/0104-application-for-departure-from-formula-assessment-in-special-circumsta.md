@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 104(2): substituted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 104(2)(b)(i): amended, on 26 September 2006, by section 26(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 104(2)(b)(ii): amended, on 26 September 2006, by section 26(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 104(2)(b)(iia): inserted, on 26 September 2006, by section 26(3) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 104(2): substituted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 104(2)(b)(i): amended, on 26 September 2006, by section 26(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 104(2)(b)(ii): amended, on 26 September 2006, by section 26(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 104(2)(b)(iia): inserted, on 26 September 2006, by section 26(3) of the Child Support Amendment Act 2006 (2006 No 42).

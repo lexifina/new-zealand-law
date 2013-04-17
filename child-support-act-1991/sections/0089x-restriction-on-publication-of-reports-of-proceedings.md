@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 89X: substituted, on 18 May 2009, by section 4 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 89X: substituted, on 18 May 2009, by section 4 of the Child Support Amendment Act 2008 (2008 No 75).

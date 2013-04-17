@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 81(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 81(1)(b): amended (with effect on 1 April 1995, applying with respect to tax on income derived in 1995–96 and subsequent income years), on 10 May 1996, by section 55(1) of the Income Tax Act 1994 Amendment Act 1996 (1996 No 17).
-- Section 81(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 81(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(1)(b): amended (with effect on 1 April 1995, applying with respect to tax on income derived in 1995–96 and subsequent income years), on 10 May 1996, by section 55(1) of the Income Tax Act 1994 Amendment Act 1996 (1996 No 17).
+- Section 81(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

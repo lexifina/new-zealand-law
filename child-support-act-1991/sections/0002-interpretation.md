@@ -192,48 +192,48 @@
 
 ## History
 
-- Section 2(1) *assessment*: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *Commissioner*: amended, on 23 September 1997, by section 2(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
-- Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) *domestic maintenance*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *employee*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *employee*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *financial support* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *financial support* paragraph (c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *assessment*: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *Commissioner*: amended, on 23 September 1997, by section 2(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
+- Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *domestic maintenance*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *employee*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *employee*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *financial support* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *financial support* paragraph (c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *financially independent* paragraph (b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
-- Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) *financially independent* paragraph (d): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) *income amount order*: amended, on 26 September 2006, by section 4(1)(a) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 2(1) *income from employment*: inserted (with effect on 1 April 2001), on 7 November 2001, by section 3(1)(b) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 2(1) *income from employment*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *last relevant income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *last relevant tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *liable spouse*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *liable spouse or partner*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *married person*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *most recent income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *most recent tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *officer of the Department*: inserted, on 23 September 1997, by section 2(2) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
-- Section 2(1) *overseas jurisdiction*: inserted, on 26 September 2006, by section 4(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 2(1) *payee* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *proceeding*: amended, on 26 September 2006, by section 4(1)(b) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 2(1) *proceeding*: amended (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 2(1) *social security benefit* paragraph (c)(iii): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 2(1) *social security benefit* paragraph (c)(iv): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) *financially independent* paragraph (d): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) *income amount order*: amended, on 26 September 2006, by section 4(1)(a) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 2(1) *income from employment*: inserted (with effect on 1 April 2001), on 7 November 2001, by section 3(1)(b) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 2(1) *income from employment*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *last relevant income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *last relevant tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *liable spouse*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *liable spouse or partner*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *married person*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *most recent income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *most recent tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *officer of the Department*: inserted, on 23 September 1997, by section 2(2) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
+- Section 2(1) *overseas jurisdiction*: inserted, on 26 September 2006, by section 4(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 2(1) *payee* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *proceeding*: amended, on 26 September 2006, by section 4(1)(b) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 2(1) *proceeding*: amended (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 2(1) *social security benefit* paragraph (c)(iii): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 2(1) *social security benefit* paragraph (c)(iv): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 2(1) *social security benefit* paragraph (c)(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)(b) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(3): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 2(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(4): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 2(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(5): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)(b) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(3): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 2(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(4): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 2(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(5): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).

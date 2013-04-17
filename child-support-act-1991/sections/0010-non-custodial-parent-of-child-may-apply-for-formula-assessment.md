@@ -4,4 +4,4 @@ A parent who wishes to pay child support under a formula assessment may apply fo
 
 ## History
 
-- Section 10: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 10: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

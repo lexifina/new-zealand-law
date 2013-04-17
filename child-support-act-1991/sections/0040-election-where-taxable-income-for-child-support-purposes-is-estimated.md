@@ -32,11 +32,11 @@
 
 ## History
 
-- Section 40(1): substituted, on 1 April 2001, by section 10(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 40(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 40(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 40(2): substituted, on 24 July 1999, by section 9(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 40(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 40(3)(ba): inserted, on 24 July 1999, by section 9(2) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 40(3)(ba)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 40(3)(ba)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 40(1): substituted, on 1 April 2001, by section 10(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 40(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 40(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 40(2): substituted, on 24 July 1999, by section 9(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 40(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 40(3)(ba): inserted, on 24 July 1999, by section 9(2) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 40(3)(ba)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 40(3)(ba)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

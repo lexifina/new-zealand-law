@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 42(2A): inserted, on 24 July 1999, by section 12(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 42(2A)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(3): substituted, on 24 July 1999, by section 12(2) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 42(2A): inserted, on 24 July 1999, by section 12(1) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 42(2A)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(3): substituted, on 24 July 1999, by section 12(2) of the Child Support Amendment Act 1999 (1999 No 81).

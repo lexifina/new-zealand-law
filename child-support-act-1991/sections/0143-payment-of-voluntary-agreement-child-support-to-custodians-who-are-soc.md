@@ -66,10 +66,10 @@
 
 ## History
 
-- Section 143(1)(da): inserted, on 1 December 2006, by section 34(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(1)(d): amended, on 1 December 2006, by section 34(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(1)(f): amended, on 15 July 1994, by section 9(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 143(1)(f)(ii): amended, on 1 December 2006, by section 34(3) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(1A): substituted, on 1 December 2006, by section 34(4) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 143(2): amended (with effect on 1 July 1992), on 15 July 1994, by section 9(3) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 143(3): added, on 1 December 2006, by section 34(5) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1)(da): inserted, on 1 December 2006, by section 34(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1)(d): amended, on 1 December 2006, by section 34(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1)(f): amended, on 15 July 1994, by section 9(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 143(1)(f)(ii): amended, on 1 December 2006, by section 34(3) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(1A): substituted, on 1 December 2006, by section 34(4) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 143(2): amended (with effect on 1 July 1992), on 15 July 1994, by section 9(3) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 143(3): added, on 1 December 2006, by section 34(5) of the Child Support Amendment Act 2006 (2006 No 42).

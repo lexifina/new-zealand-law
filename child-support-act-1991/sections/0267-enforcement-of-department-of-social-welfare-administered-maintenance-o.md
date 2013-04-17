@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 267 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 267 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 98(1): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 98(2): amended, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 98(2)(a): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 98(1): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 98(2): amended, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 98(2)(a): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).

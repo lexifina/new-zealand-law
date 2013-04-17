@@ -10,5 +10,5 @@ the amount of that deduction shall, for the purposes of this Part, be deemed to 
 
 ## History
 
-- Section 147 heading: amended, on 26 March 2003, by section 4(1) of the Child Support Amendment Act 2003 (2003 No 8).
-- Section 147: amended, on 15 July 1994, by section 10 of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 147 heading: amended, on 26 March 2003, by section 4(1) of the Child Support Amendment Act 2003 (2003 No 8).
+- Section 147: amended, on 15 July 1994, by section 10 of the Child Support Amendment Act 1994 (1994 No 74).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 230(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 230(2): amended, on 26 September 2006, by section 43 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 230(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 230(2): amended, on 26 September 2006, by section 43 of the Child Support Amendment Act 2006 (2006 No 42).

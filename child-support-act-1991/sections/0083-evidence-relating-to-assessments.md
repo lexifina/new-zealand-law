@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 83(1): amended, on 23 September 1997, by section 4(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
-- Section 83(2): amended, on 23 September 1997, by section 4(2) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
+- Section 83(1): amended, on 23 September 1997, by section 4(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
+- Section 83(2): amended, on 23 September 1997, by section 4(2) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).

@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 110(3)(a): amended, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 110(3)(a): amended, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).

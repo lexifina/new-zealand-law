@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 96B: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 96B: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).

@@ -18,5 +18,5 @@ Where, in any month, an amount is paid to, or to be credited by, the Commissione
 
 ## History
 
-- Section 137(e): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 137(f): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 137(e): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 137(f): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

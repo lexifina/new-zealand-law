@@ -84,4 +84,4 @@
 
 ## History
 
-- Section 105(2)(c)(ii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 105(2)(c)(ii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).

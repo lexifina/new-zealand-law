@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 123(2): substituted, on 18 May 2009, by section 7 of the Child Support Amendment Act 2008 (2008 No 75).
-- Section 123(3): repealed, on 18 May 2009, by section 7 of the Child Support Amendment Act 2008 (2008 No 75).
-- Section 123(4): repealed, on 18 May 2009, by section 7 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 123(2): substituted, on 18 May 2009, by section 7 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 123(3): repealed, on 18 May 2009, by section 7 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 123(4): repealed, on 18 May 2009, by section 7 of the Child Support Amendment Act 2008 (2008 No 75).

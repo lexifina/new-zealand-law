@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 210(1): repealed, on 26 July 1996, by section 11(a) of the Child Support Amendment Act 1996 (1996 No 65).
-- Section 210(2): amended, on 26 July 1996, by section 11(b) of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 210(1): repealed, on 26 July 1996, by section 11(a) of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 210(2): amended, on 26 July 1996, by section 11(b) of the Child Support Amendment Act 1996 (1996 No 65).

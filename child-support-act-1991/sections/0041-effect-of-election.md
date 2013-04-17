@@ -36,9 +36,9 @@
 
 ## History
 
-- Section 41(1): amended, on 24 July 1999, by section 11(1)(a) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 41(1): amended, on 24 July 1999, by section 15(3) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 41(1) formula item a: amended, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 41(1) formula item a: amended, on 24 July 1999, by section 11(1)(b) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 41(6): substituted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 41(6): amended, on 26 September 2006, by section 13 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 41(1): amended, on 24 July 1999, by section 11(1)(a) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 41(1): amended, on 24 July 1999, by section 15(3) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 41(1) formula item a: amended, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 41(1) formula item a: amended, on 24 July 1999, by section 11(1)(b) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 41(6): substituted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 41(6): amended, on 26 September 2006, by section 13 of the Child Support Amendment Act 2006 (2006 No 42).

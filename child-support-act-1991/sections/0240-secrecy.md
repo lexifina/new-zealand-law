@@ -98,27 +98,27 @@
 
 ## History
 
-- Section 240(1) *Inland Revenue Acts*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 240(1) *officer of the Department*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 240(2): amended, on 1  April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 240(2)(a)(ii): amended, of 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 240(2)(ba): inserted, on 1 February 1999, by section 80 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 240(2)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 240(2)(c)(ii): amended, on 1 June 1994, by section 2(2)(a) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
-- Section 240(2)(c)(iii): repealed, on 1 June 1994, by section 2(2)(b) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
-- Section 240(2)(d): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 240(2)(d): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 240(2)(d): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 240(2)(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 240(2)(db): inserted, on 26 September 2006, by section 45(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 240(2)(dc): inserted, on 26 September 2006, by section 45(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 240(2)(dc): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 240(2)(e): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 240(2)(e): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 240(2)(e): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 240(6)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 240(6)(b): amended, on 26 September 2006, by section 45(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 240(6)(b): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 240(6)(bb): inserted, on 26 September 2006, by section 45(3) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 240(10): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 240(1) *Inland Revenue Acts*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 240(1) *officer of the Department*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 240(2): amended, on 1  April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 240(2)(a)(ii): amended, of 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 240(2)(ba): inserted, on 1 February 1999, by section 80 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 240(2)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 240(2)(c)(ii): amended, on 1 June 1994, by section 2(2)(a) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
+- Section 240(2)(c)(iii): repealed, on 1 June 1994, by section 2(2)(b) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
+- Section 240(2)(d): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 240(2)(d): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 240(2)(d): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 240(2)(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 240(2)(db): inserted, on 26 September 2006, by section 45(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 240(2)(dc): inserted, on 26 September 2006, by section 45(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 240(2)(dc): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 240(2)(e): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 240(2)(e): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 240(2)(e): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 240(6)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 240(6)(b): amended, on 26 September 2006, by section 45(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 240(6)(b): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 240(6)(bb): inserted, on 26 September 2006, by section 45(3) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 240(10): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

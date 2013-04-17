@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 149(2): amended, on 15 July 1994, by section 11 of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 149(2): amended, on 15 July 1994, by section 11 of the Child Support Amendment Act 1994 (1994 No 74).

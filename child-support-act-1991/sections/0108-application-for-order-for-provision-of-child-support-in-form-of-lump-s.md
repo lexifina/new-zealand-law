@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 108(3): substituted, on 26 September 2006, by section 27 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 108(3): substituted, on 26 September 2006, by section 27 of the Child Support Amendment Act 2006 (2006 No 42).

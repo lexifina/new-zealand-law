@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 39A: inserted, on 24 July 1999, by section 8 of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 39A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 39A(3)(c): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 262(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 39A: inserted, on 24 July 1999, by section 8 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 39A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39A(3)(c): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 262(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

@@ -4,4 +4,4 @@ If a court makes an order under section 32(2)(d) of the Property (Relationships)
 
 ## History
 
-- Section 66A: inserted, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 66A: inserted, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).

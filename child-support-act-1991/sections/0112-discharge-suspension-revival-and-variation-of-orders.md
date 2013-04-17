@@ -48,6 +48,6 @@
 
 ## History
 
-- Section 112(1): amended, on 26 September 2006, by section 29(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 112(2): amended, on 26 September 2006, by section 29(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 112(2)(d)(ii): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 112(1): amended, on 26 September 2006, by section 29(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 112(2): amended, on 26 September 2006, by section 29(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 112(2)(d)(ii): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).

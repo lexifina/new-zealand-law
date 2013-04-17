@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 198: substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 198: substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

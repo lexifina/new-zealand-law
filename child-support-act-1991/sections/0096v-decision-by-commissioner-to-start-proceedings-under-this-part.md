@@ -8,4 +8,4 @@ As soon as practicable after the expiry of the period referred to in section 96U
 
 ## History
 
-- Section 96V: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96V: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).

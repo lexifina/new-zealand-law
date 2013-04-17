@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 72 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 72(1)(a): substituted, on 7 November 2001, by section 5(1) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 72(1)(c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 72 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 72(1)(a): substituted, on 7 November 2001, by section 5(1) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 72(1)(c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

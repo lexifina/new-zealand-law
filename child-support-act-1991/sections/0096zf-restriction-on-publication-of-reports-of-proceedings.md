@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 96ZF: substituted, on 18 May 2009, by section 6 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 96ZF: substituted, on 18 May 2009, by section 6 of the Child Support Amendment Act 2008 (2008 No 75).

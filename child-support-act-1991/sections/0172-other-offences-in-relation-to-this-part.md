@@ -4,4 +4,4 @@ Without limiting the application of section 208, it is hereby declared that ever
 
 ## History
 
-- Section 172: substituted, on 26 July 1996, by section 4 of the Child Support Amendment Act 1996 (1996 No 65).
+- Section 172: substituted, on 26 July 1996, by section 4 of the Child Support Amendment Act 1996 (1996 No 65).

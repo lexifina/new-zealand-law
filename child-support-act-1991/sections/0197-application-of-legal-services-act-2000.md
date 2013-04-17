@@ -4,5 +4,5 @@ Every liable person who is summoned or brought before a District Court or Family
 
 ## History
 
-- Section 197 heading: amended, on 1 February 2001, pursuant to section 126(1) of the Legal Services Act 2000 (2000 No 42).
-- Section 197: amended, on 1 February 2001, pursuant to section 126(1) of the Legal Services Act 2000 (2000 No 42).
+- Section 197 heading: amended, on 1 February 2001, pursuant to section 126(1) of the Legal Services Act 2000 (2000 No 42).
+- Section 197: amended, on 1 February 2001, pursuant to section 126(1) of the Legal Services Act 2000 (2000 No 42).

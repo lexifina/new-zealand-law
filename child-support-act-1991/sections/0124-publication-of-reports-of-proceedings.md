@@ -8,4 +8,4 @@ Sections 11B to 11D of the Family Courts Act 1980 apply to the publication of a 
 
 ## History
 
-- Section 124: substituted, on 18 May 2009, by section 8 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 124: substituted, on 18 May 2009, by section 8 of the Child Support Amendment Act 2008 (2008 No 75).

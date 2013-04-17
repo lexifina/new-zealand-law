@@ -30,13 +30,13 @@
 
 ## History
 
-- Section 120(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(3): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(3): amended, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
-- Section 120(3A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(4): substituted, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
-- Section 120(6): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
-- Section 120(7): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 120(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(3): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(3): amended, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 120(3A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(4): substituted, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 120(6): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 120(7): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).

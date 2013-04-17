@@ -10,4 +10,4 @@ Despite anything else in this Act, where the balance of any financial support pa
 
 ## History
 
-- Section 219A: inserted, on 24 July 1999, by section 34 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 219A: inserted, on 24 July 1999, by section 34 of the Child Support Amendment Act 1999 (1999 No 81).

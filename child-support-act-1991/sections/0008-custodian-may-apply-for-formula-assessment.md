@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 8(2)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 8(3)(a): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 8(3)(b): substituted, on 8 January 1995, by section 49 of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 8(2)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 8(3)(a): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 8(3)(b): substituted, on 8 January 1995, by section 49 of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
