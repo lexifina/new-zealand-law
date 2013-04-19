@@ -1,0 +1,55 @@
+# Section 24: New section 29A and cross-heading inserted
+
+After section 29, insert:
+
+### Process for dealing with applications for permits
+
+## 29A: Process for considering application
+
+- **(1)** An applicant for a permit must provide to the Minister—
+
+  - **(a)** the name and contact details of the proposed permit participants and the proposed permit operator; and
+
+  - **(b)** a proposed work programme for the proposed permit, which may comprise committed work, or committed and contingent work; and
+
+  - **(c)** in the case of an exploration permit for minerals other than petroleum, an estimate of the expected total work programme expenditure in relation to the permit; and
+
+  - **(d)** any other information prescribed in the regulations.
+
+- **(2)** Before granting a permit, the Minister must be satisfied—
+
+  - **(a)** that the proposed work programme provided by the applicant is consistent with—
+
+    - **(i)** the purpose of this Act; and
+
+    - **(ii)** the purpose of the proposed permit; and
+
+    - **(iii)** good industry practice in respect of the proposed activities; and
+
+  - **(b)** that the applicant is likely to comply with, and give proper effect to, the proposed work programme, taking into account—
+
+    - **(i)** the applicant's technical capability; and
+
+    - **(ii)** the applicant's financial capability; and
+
+    - **(iii)** any relevant information on the applicant’s failure to comply with permits or rights, or conditions in respect of those permits or rights, to prospect, explore, or mine in New Zealand or internationally; and
+
+  - **(c)** that the applicant is likely to comply with the relevant obligations under the Act or the regulations in respect of reporting and the payment of fees and royalties; and
+
+  - **(d)** in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+
+- **(3)** For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)(d), the Minister—
+
+  - **(a)** is only required to undertake a high-level preliminary assessment; and
+
+  - **(b)** must seek the views of the Health and Safety Regulator and may, but is not required to, obtain the views of any other regulatory agency; and
+
+  - **(c)** may, but is not required to, rely on the views of the regulatory agencies; and
+
+  - **(d)** is not required to duplicate any assessment process that a regulatory agency may be required to undertake in accordance with a specified Act.
+
+- **(4)** To avoid doubt, subsection (2)(d) does not limit, have any effect on, or have any bearing on—
+
+  - **(a)** whether the permit holder or permit operator is required to obtain any permit, consent, or other permission under any health and safety or environmental legislation:
+
+  - **(b)** the granting to the permit holder or permit operator of any permit, consent, or other permission necessary under any health and safety or environmental legislation by any government agency, consent authority, or Minister responsible for the administration of that legislation.
