@@ -7,3 +7,4 @@
 ## History
 
 - Section 2(2): sections 18 and 23 brought into force, on 7 October 2011, by the Trade Marks Amendment Act 2011 Commencement Order 2011 (SR 2011/341).
+- Section 2(2): section 11 brought into force, on 29 April 2013, by the Trade Marks Amendment Act 2011 Commencement Order 2013 (SR 2013/48).
