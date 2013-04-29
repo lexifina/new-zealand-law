@@ -34,6 +34,8 @@ The following persons shall not serve on any jury in any court on any occasion:
 
 - **(hb)** a security officer within the meaning of section 3(1) of the Corrections Act 2004:
 
+- **(hc)** a person who, under section 15A, is excused by the Registrar from attending as a juror in any court on any occasion (unless the person's permanent excusal is cancelled under section 15A(3)):
+
 - **(i)**
 
 - **(j)**
@@ -57,6 +59,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(ha): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 8(hb): inserted, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(hb): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 8(hc): inserted, on 29 April 2013, by section 6 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 8(i): repealed, on 10 September 2008, by section 5(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 8(j): repealed, on 30 July 2000, by section 6(3) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(k): added, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

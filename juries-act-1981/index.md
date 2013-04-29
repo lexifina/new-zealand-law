@@ -26,10 +26,14 @@
 - [Section 13: Summoning of jurors](sections/0013-summoning-of-jurors.md)
 - [Section 14: Inspection of jury panel](sections/0014-inspection-of-jury-panel.md)
 - [Section 14A: Restrictions on use of jury panel](sections/0014a-restrictions-on-use-of-jury-panel.md)
+- [Section 14AB: Inspection of protected particulars of jury list information excluded from panel](sections/0014ab-inspection-of-protected-particulars-of-jury-list-information-excluded.md)
+- [Section 14AC: Counsel to inspect protected particulars, and exercise rights of challenge, for litigant in person](sections/0014ac-counsel-to-inspect-protected-particulars-and-exercise-rights-of-challe.md)
 - [Section 14B: Deferral of jury service](sections/0014b-deferral-of-jury-service.md)
 - [Section 14C: Further provisions relating to deferral of jury service](sections/0014c-further-provisions-relating-to-deferral-of-jury-service.md)
-- [Section 15: Registrar may excuse from jury service](sections/0015-registrar-may-excuse-from-jury-service.md)
-- [Section 16: Judge may excuse from jury service](sections/0016-judge-may-excuse-from-jury-service.md)
+- [Section 14D: Deferral of, or excusal from, jury service of person subject to home detention for less than 3 months](sections/0014d-deferral-of-or-excusal-from-jury-service-of-person-subject-to-home-det.md)
+- [Section 15: Registrar's discretion and duty to excuse from jury service on particular occasion](sections/0015-registrar-s-discretion-and-duty-to-excuse-from-jury-service-on-particu.md)
+- [Section 15A: Registrar's discretion and duty to excuse from jury service permanently](sections/0015a-registrar-s-discretion-and-duty-to-excuse-from-jury-service-permanentl.md)
+- [Section 16: Judge's discretion to excuse from jury service on particular occasion](sections/0016-judge-s-discretion-to-excuse-from-jury-service-on-particular-occasion.md)
 - [Section 16AA: Judge may discharge summons of person with disability or language difficulty](sections/0016aa-judge-may-discharge-summons-of-person-with-disability-or-language-diff.md)
 - [Section 16A: Judge may order removal of trial if no courtroom available](sections/0016a-judge-may-order-removal-of-trial-if-no-courtroom-available.md)
 
@@ -79,6 +83,8 @@
 - [Section 34: District from which jury to be summoned for Court of Appeal](sections/0034-district-from-which-jury-to-be-summoned-for-court-of-appeal.md)
 - [Section 35: Jury rules](sections/0035-jury-rules.md)
 - [Section 36: Transitional](sections/0036-transitional.md)
+- [Section 36A: Purpose and application of 2012 amendments on jury service](sections/0036a-purpose-and-application-of-2012-amendments-on-jury-service.md)
+- [Section 36B: Purpose and application of 2012 amendments on protection of particulars of jury list information](sections/0036b-purpose-and-application-of-2012-amendments-on-protection-of-particular.md)
 - [Section 37: Repeals and savings](sections/0037-repeals-and-savings.md)
 
 ### Schedules

@@ -18,6 +18,8 @@
 
     - **(ii)** the powers and duties of registrars and other persons:
 
+    - **(iii)** what jury list information about each person named on a jury list and on a panel must be included on the panel:
+
   - **(c)** in relation to the summoning of jurors, prescribing—
 
     - **(i)** the form or forms to be used to summons jurors:
@@ -26,11 +28,13 @@
 
     - **(iii)** the minimum period of notice that must be given in a summons:
 
-  - **(d)** prescribing the method or methods by which either or both of the following applications can be made:
+  - **(d)** prescribing the method or methods by which any or all of the following applications can be made:
 
     - **(i)** an application under section 14B for deferral of jury service:
 
-    - **(ii)** an application under section 15 or 16 to be excused from jury service:
+    - **(ii)** an application under section 15, 15A, or 16 to be excused from jury service:
+
+    - **(iii)** an application under section 15A(3) for cancellation of an excusal under section 15A(2):
 
   - **(da)** prescribing the method or methods of service for a written notice under section 14C(1)(d):
 
@@ -67,8 +71,12 @@
 - Section 35(1)(a): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(a)(iii): amended, on 1 July 2012, by section 57(7) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 35(1)(b): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(b)(iii): inserted, on 29 April 2013, by section 19 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(c): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(d): substituted, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 35(1)(d): amended, on 29 April 2013, by section 12(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 35(1)(d)(ii): amended, on 29 April 2013, by section 12(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 35(1)(d)(iii): inserted, on 29 April 2013, by section 12(3) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(da): inserted, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 35(1)(e): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(f): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).

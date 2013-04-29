@@ -2,6 +2,8 @@
 
 - **(1)** Where jury trials are to be held in any court, the Registrar must compile a panel from the jury list, using the method determined in accordance with the jury rules, containing a sufficient number of jurors, and must summon those jurors to attend the court for the purposes of the trials.
 
+- **(1A)** The Registrar must ensure that the only jury list information about a person that is included on the panel is the panel information about the person.
+
 - **(2)** The Registrar shall, before issuing any such summons, take all reasonable steps to ensure that the name of any person referred to in section 7 or section 8 is struck off the panel.
 
 - **(3)** Every person who is summoned for jury service shall be liable to serve until the end of the week for which that person was summoned.
@@ -14,9 +16,11 @@
 
     - **(ii)** the Registrar has served on the person a written notice under section 14C(1)(d) (in which case the person is no longer liable to serve as a juror as a result of the summons in respect of which the application under section 14B was made); or
 
-  - **(b)** the Registrar has, under section 15, excused the person from jury service; or
+  - **(b)** the Registrar has, under section 15, excused the person from jury service on a particular occasion; or
 
-  - **(c)** a Judge has, under section 16, excused the person from jury service; or
+  - **(ba)** the Registrar has, under section 15A, excused the person from jury service permanently (unless the person's permanent excusal is cancelled under section 15A(3) before the person is summoned for jury service); or
+
+  - **(c)** a Judge has, under section 16, excused the person from jury service on a particular occasion; or
 
   - **(d)** a Judge has, under section 16AA, discharged the summons of the person.
 
@@ -25,5 +29,9 @@
 ## History
 
 - Section 13(1): substituted, on 30 July 2000, by section 8 of the Juries Amendment Act 2000 (2000 No 2).
+- Section 13(1A): inserted, on 29 April 2013, by section 16 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(3A): inserted, on 4 October 2010, by section 11(2) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 13(3A)(b): amended, on 29 April 2013, by section 7(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 13(3A)(ba): inserted, on 29 April 2013, by section 7(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 13(3A)(c): amended, on 29 April 2013, by section 7(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 13(4): amended, on 4 October 2010, by section 11(3) of the Juries Amendment Act 2008 (2008 No 40).

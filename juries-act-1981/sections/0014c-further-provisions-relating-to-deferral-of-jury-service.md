@@ -16,10 +16,11 @@
 
 - **(2)** If the Registrar declines an application under section 14B, the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
 
-- **(3)** The acceptance of an application under section 14B in respect of a summons does not prevent an application under section 15 or 16 in respect of a replacement summons under subsection (1)(d) of this section.
+- **(3)** The acceptance of an application under section 14B in respect of a summons does not prevent an application under section 15, 15A, or 16 in respect of a replacement summons under subsection (1)(d) of this section.
 
 - **(4)** The Registrar may, if the Registrar thinks fit, treat an application under section 14B as if it were an application for excusal under section 15(1) and, if the Registrar does so, the application must be determined accordingly.
 
 ## History
 
 - Section 14C: inserted, on 4 October 2010, by section 11(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14C(3): amended, on 29 April 2013, by section 8 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
