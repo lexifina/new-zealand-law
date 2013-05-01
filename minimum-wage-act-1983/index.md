@@ -7,7 +7,9 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
-- [Section 4: Prescription of minimum wages](sections/0004-prescription-of-minimum-wages.md)
+- [Section 4: Prescribed minimum adult rate of wages](sections/0004-prescribed-minimum-adult-rate-of-wages.md)
+- [Section 4A: Prescribed minimum starting-out rates of wages](sections/0004a-prescribed-minimum-starting-out-rates-of-wages.md)
+- [Section 4B: Prescribed minimum training rate of wages](sections/0004b-prescribed-minimum-training-rate-of-wages.md)
 - [Section 5: Annual review of minimum wages](sections/0005-annual-review-of-minimum-wages.md)
 - [Section 6: Payment of minimum wages](sections/0006-payment-of-minimum-wages.md)
 - [Section 7: Deductions for board or lodging or time lost](sections/0007-deductions-for-board-or-lodging-or-time-lost.md)
@@ -27,4 +29,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)
+- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md)
