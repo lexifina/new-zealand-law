@@ -12,7 +12,13 @@ In sections 101B and 101C,—
 
 **master** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
 
-**offshore area** means any area within the territorial sea or exclusive economic zone that is on or above the continental shelf
+**offshore area** means any area that is—
+
+- **(a)** within the territorial sea; or
+
+- **(b)** within the exclusive economic zone; or
+
+- **(c)** on or above the continental shelf
 
 **permitted prospecting, exploration, or mining activity** means an activity authorised under a prospecting, exploration, or mining permit
 
@@ -97,3 +103,7 @@ In sections 101B and 101C,—
   - **(b)** every person in command of a ship of the New Zealand Defence Force:
 
   - **(c)** every person acting under the command of a person described in paragraph (b).
+
+## History
+
+- Section 55: amended, on 21 May 2013, by section 14 of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

@@ -62,6 +62,8 @@ Replace section 33 with:
 
   - **(b)** a time by which annual reports must be provided, which may vary for different classes or kinds of Tier 2 permit.
 
+- **(4)** The first report to be provided under subsection (1) must relate to the period of 12 months ending with 31 December 2014.
+
 ## 33D: Annual review meeting for holders of Tier 1 permits
 
 - **(1)** The chief executive may require the holder of a Tier 1 permit to attend, once in each permit year, a review meeting for the purposes of—
@@ -80,3 +82,7 @@ Replace section 33 with:
   - **(b)** attended by at least 1 representative of the permit operator who has sufficient seniority, expertise, and knowledge to enable full discussion of the work programme and conditions of the permit.
 
 - **(4)** Any person other than those referred to in subsections (1) and (2) may attend a review meeting only with the consent of the permit holder.
+
+## History
+
+- Section 26: amended, on 21 May 2013, by section 9 of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

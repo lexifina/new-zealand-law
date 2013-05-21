@@ -48,7 +48,7 @@ After section 105, insert:
 
 - **(1)** Regulations made under section 105 or 105A may incorporate by reference 1 or more of the following:
 
-  - **(a)** financial reporting standards made under the Financial Reporting Act 1993, as those standards are defined in section 2(1) of that Act (*financial reporting standards*):
+  - **(a)** financial reporting standards made under the Financial Reporting Act 1993, as those standards are defined in section 2(1) of that Act (**financial reporting standards**):
 
   - **(b)** a standard, framework, code of practice, recommended practice, or requirement of an international organisation or a national organisation:
 
@@ -68,7 +68,7 @@ After section 105, insert:
 
   - **(b)** forms part of the regulations for all purposes and has legal effect accordingly.
 
-- **(4)** An amendment to, or replacement of, a financial reporting standard in regulations made under section 105 or 105A (the *initial regulations*) has legal effect as part of the initial regulations on and from the date on which the amendment or regulation takes effect and commences to apply under section 28 of the Financial Reporting Act 1993, if—
+- **(4)** An amendment to, or replacement of, a financial reporting standard in regulations made under section 105 or 105A (the **initial regulations**) has legal effect as part of the initial regulations on and from the date on which the amendment or regulation takes effect and commences to apply under section 28 of the Financial Reporting Act 1993, if—
 
   - **(a)** the amendment or replacement is made by the External Reporting Board in accordance with that Act; and
 
@@ -110,7 +110,7 @@ After section 105, insert:
 
 - **(1)** Before regulations incorporating material by reference are made under section 105 or 105A, the chief executive must—
 
-  - **(a)** make copies of the material proposed to be incorporated by reference (the *proposed material*) available for inspection during working hours for a reasonable period, free of charge, at the head office of the department responsible for the administration of this Act (the *administering department*) and at any other place that the chief executive determines is appropriate; and
+  - **(a)** make copies of the material proposed to be incorporated by reference (the **proposed material**) available for inspection during working hours for a reasonable period, free of charge, at the head office of the department responsible for the administration of this Act (the **administering department**) and at any other place that the chief executive determines is appropriate; and
 
   - **(b)** state where copies of the proposed material are available for purchase; and
 
@@ -140,10 +140,14 @@ After section 105, insert:
 
 - **(5)** For the purposes of subsection (1)(c), a chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
 
-- **(6)** Nothing in this section applies to material proposed to be incorporated by reference described in section 105C(1).
+- **(6)** Nothing in this section applies to material proposed to be incorporated by reference described in section 105C(1)(a).
 
 - **(7)** In this section, **proposed material** means—
 
   - **(a)** the material itself:
 
   - **(b)** an accurate translation in an official New Zealand language of the material, if the material is not in an official New Zealand language.
+
+## History
+
+- Section 58: amended, on 21 May 2013, by section 15 of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

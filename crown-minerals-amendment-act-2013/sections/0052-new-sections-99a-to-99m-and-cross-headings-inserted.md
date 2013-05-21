@@ -20,7 +20,7 @@ After section 99, insert:
 
 ## 99B: Powers of enforcement officers
 
-- **(1)** Any enforcement officer, specifically authorised in writing by the Minister to do so, may at all reasonable times go on, into, under, or over any place or structure, except a dwelling house or marae, for the purpose of determining whether a permit, this Act, or the regulations are being complied with.
+- **(1)** Any enforcement officer, specifically authorised in writing by the Minister to do so, may at all reasonable times go on, into, under, or over any place or structure, except a dwellinghouse or marae, for the purpose of determining whether a permit, this Act, or the regulations are being complied with.
 
 - **(2)** If the owner or occupier of a place subject to inspection is not present at the time of the inspection, the enforcement officer must leave in a prominent position at the place, or attached to a structure on the place, a written notice showing the date and time of the inspection and the name of the officer carrying out the inspection.
 
@@ -54,7 +54,7 @@ Part 4 of the Search and Surveillance Act 2012 (other than sections 118 and 119)
 
 - **(1)** A person referred to in subsection (2) may carry out an audit of records, kept by or on behalf of the chief executive or a permit holder, for the purpose of obtaining information about the following matters and reporting that information to the chief executive:
 
-  - **(a)** the calculation of mineral reserves by a permit holder undertaking mining activities:
+  - **(a)** the calculation of mineral resources by a permit holder undertaking mining activities:
 
   - **(b)** the calculation and payment of the correct amount of royalties due by a permit holder:
 
@@ -222,7 +222,7 @@ Every permit holder must—
 
 - **(2)** If the amendment or default assessment results in the permit holder owing money to the Crown,—
 
-  - **(a)** the amendment or default assessment must be treated as correct and final until the permit holder has exhausted those rights or the time period by which the rights must be exercised has expired and a final decision has been given by the chief executive or a court, as the case may be (*final decision*); and
+  - **(a)** the amendment or default assessment must be treated as correct and final until the permit holder has exhausted those rights or the time period by which the rights must be exercised has expired and a final decision has been given by the chief executive or a court, as the case may be (**final decision**); and
 
   - **(b)** the permit holder must pay the money owing in accordance with section 99I(4).
 
@@ -231,3 +231,8 @@ Every permit holder must—
   - **(a)** a refund is required to be paid to the permit holder, section 99I(5) and (6) apply, with any necessary modifications:
 
   - **(b)** a further amount is required to be paid by the permit holder, the permit holder must pay the amount to the chief executive within 20 working days after the date on which the final decision is made, including any interest calculated in accordance with section 99J.
+
+## History
+
+- Section 52: amended, on 21 May 2013, by section 13(1) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 52: amended, on 21 May 2013, by section 13(2) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

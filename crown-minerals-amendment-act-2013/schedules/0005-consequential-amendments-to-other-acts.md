@@ -82,7 +82,7 @@ In section 28(1), replace Secretary with chief executive.
 
 In the Schedule, insert in its appropriate alphabetical order:
 
-| Crown Minerals Amendment Act 2013 |  | 99B |  | Enforcement officer authorised by Minister may inspect place or structure (other than dwelling house or marae) to determine whether permit, Crown Minerals Act 1991, or regulations made under that Act being complied with. |  | All (except sections 118 and 119) |
+| Crown Minerals Amendment Act 2013 |  | 99B |  | Enforcement officer authorised by Minister may inspect place or structure (other than dwellinghouse or marae) to determine whether permit, Crown Minerals Act 1991, or regulations made under that Act being complied with. |  | All (except sections 118 and 119) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 99C |  | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place or vehicle for evidence of offence against Crown Minerals Act 1991 or regulations made under that Act. |  | All (except sections 118 and 119 in the case of an enforcement officer) |  |
 
@@ -93,3 +93,5 @@ In section 20(2), delete Part 1 of.
 ### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 In section 326D(1), delete Part 1 of.
+
+> Schedule 5: amended, on 21 May 2013, by section 19 of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

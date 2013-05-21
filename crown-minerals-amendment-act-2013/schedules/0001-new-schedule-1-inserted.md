@@ -8,7 +8,7 @@
 
 ### Contents
 
-### 1
+### 1: Provisions relating to Crown Minerals Amendment Act 2013
 
 ## 1: Interpretation
 
@@ -28,7 +28,7 @@ In Part 1 of this schedule,—
 
 ## 2: Permit holder must notify Minister of operator
 
-- **(1)** This clause applies to a permit holder that, immediately before the commencement of the Amendment Act*,* comprises 2 or more permit participants.
+- **(1)** This clause applies to a permit holder that, immediately before the commencement of the Amendment Act, comprises 2 or more permit participants.
 
 - **(2)** No later than 5 December 2013, the permit holder must—
 
@@ -40,7 +40,7 @@ In Part 1 of this schedule,—
 
 ## 3: Provisions relating to minerals programmes
 
-- **(1)** Despite section 13, a minerals programme in force immediately before the commencement of the Amendment Act (an *old minerals programme*) continues to have effect subject to this clause and new section 22(2).
+- **(1)** Despite section 13, a minerals programme in force immediately before the commencement of the Amendment Act (an **old minerals programme**) continues to have effect subject to this clause and new section 22(2).
 
 - **(2)** An old minerals programme continues to apply to each relevant existing permit until the earliest of the following events occurs:
 
@@ -62,7 +62,7 @@ In Part 1 of this schedule,—
 
 - **(3)** Once the event occurs, the minerals programme referred to in new section 13 applies to the permit.
 
-- **(4)** If a minerals programme is approved under new Part 1A in place of an old minerals programme, the holder of a relevant existing permit may opt into that minerals programme (the *current minerals programme*) by notice in writing to the Minister, and the current minerals programme applies to the permit from the date on which the Minister approves a revised work programme for the permit that is consistent with the current minerals programme.
+- **(4)** If a minerals programme is approved under new Part 1A in place of an old minerals programme, the holder of a relevant existing permit may opt into that minerals programme (the **current minerals programme**) by notice in writing to the Minister, and the current minerals programme applies to the permit from the date on which the Minister approves a revised work programme for the permit that is consistent with the current minerals programme.
 
 - **(5)** Any valid action taken in anticipation of, or as part of, offering a permit for allocation by public tender under an old minerals programme (including any consultation) must be treated for all purposes as complying with any requirements imposed in relation to those actions by—
 
@@ -132,13 +132,19 @@ In Part 1 of this schedule,—
 
 - **(3)** A permit granted in respect of an application to which this clause applies has effect as if granted under the principal Act (as amended by the Amendment Act).
 
-## 7: Current petroleum exploration permit holders' rights to extension of duration of permit
+## 7: Petroleum exploration permit holders' rights to extension of duration of permit
 
-Despite new section 35(4), an existing exploration permit for petroleum may be extended—
+- **(1)** Despite new section 35(4), a specified permit may be extended—
 
-- **(a)** for a period not exceeding 15 years from the commencement date of the permit in accordance with new section 36(1) to (4); and
+  - **(a)** for a period not exceeding 15 years from the commencement date of the permit in accordance with new section 36(1) to (4); and
 
-- **(b)** under new section 35A.
+  - **(b)** under new section 35A.
+
+- **(2)** In this clause, **specified permit** means—
+
+  - **(a)** a permit granted in respect of an application to which clause 6 applies; and
+
+  - **(b)** an existing exploration permit for petroleum.
 
 ## 8: Relinquishment obligation
 
@@ -190,6 +196,8 @@ This subpart applies to existing privileges in replacement of all provisions con
 
 - **(4)** Despite subclause (1), no extension of the duration of a mining privilege may be granted on an application for a variation of conditions under section 103D of the Mining Act 1971 made after 5 pm on 19 September 2002.
 
+- **(5)** Despite subclause (1), a section of the principal Act (whether a new or an old section) applies to each existing privilege, in the manner provided in the section, if the section in whole or in part expressly relates to or provides for an existing privilege.
+
 ## 13: Operators for existing privileges
 
 - **(1)** New section 27 applies to each existing privilege as if the existing privilege were a permit and the holder or holders of the privilege were permit participants, except that the person designated by the existing privilege holder as the permit operator under that section may be someone other than a holder of the existing privilege.
@@ -200,11 +208,17 @@ This subpart applies to existing privileges in replacement of all provisions con
 
   - **(b)** provide the chief executive with the name and contact details of that person.
 
-- **(3)** For the purposes of the principal Act, the person notified to the Minister is, on and from the date of notification, the permit operator for the existing privilege.
+- **(3)** For the purposes of the principal Act, the person notified to the Minister is, on and from the date of notification, the permit operator for the existing privilege, unless the permit operator is subsequently changed in accordance with new section 41C.
+
+- **(4)** For the purposes of subclause (3), new section 41C applies to each existing privilege—
+
+  - **(a)** as if the existing privilege were a permit and the holder of the privilege a permit holder and, for the purpose of that section, new sections 2B to 2D also apply:
+
+  - **(b)** but the person proposed to become the new operator may be someone other than a holder of the existing privilege.
 
 ## 14: New sections apply to existing privileges
 
-- **(1)** New sections 33A and 33B apply to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder.
+- **(1)** New sections 33A, 33B, 90D, and 90E apply to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder.
 
 - **(2)** New sections 33C, 33D, and 90 apply to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder and, for the purpose of those sections, new sections 2B to 2D also apply.
 
@@ -308,7 +322,9 @@ This subpart applies to existing privileges in replacement of all provisions con
 
   - **(a)** a prospecting licence or mining licence granted under the Petroleum Act 1937:
 
-  - **(b)** a licence granted under the Mining Act 1971 or the Coal Mines Act 1979.
+  - **(b)** a licence granted under the Mining Act 1971 or the Coal Mines Act 1979:
+
+  - **(c)** an authorisation given, an agreement entered into, or a grant of rights under the Iron and Steel Industry Act 1959, or an existing right referred to in section 5 of that Act.
 
 - **(2)** Despite clause 12(1), from the commencement of the Amendment Act, the holder of an existing privilege is only required to comply with the requirements of the principal Act (as amended by the Amendment Act) for the lodging of data and reports in respect of the licence that would apply if the licence were the equivalent kind of prospecting, mining, or exploration permit, as the case may be.
 
@@ -353,3 +369,15 @@ This subpart applies to existing privileges in replacement of all provisions con
   - **(a)** on the date of the commencement of the Amendment Act; and
 
   - **(b)** under and compliant with new section 28A.
+
+> Schedule 1: amended, on 21 May 2013, by section 16(1) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+> Schedule 1: amended, on 21 May 2013, by section 16(2) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+> Schedule 1: amended, on 21 May 2013, by section 16(3) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+> Schedule 1: amended, on 21 May 2013, by section 16(4) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+> Schedule 1: amended, on 21 May 2013, by section 16(5) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+
+> Schedule 1: amended, on 21 May 2013, by section 16(6) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

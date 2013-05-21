@@ -48,7 +48,7 @@ Replace sections 90 and 90A and cross-heading above section 90 with:
 
 ## 90A: Disclosure of information
 
-- **(1)** The Minister, an appropriate Minister, the chief executive, or any enforcement officer must not disclose any information provided under or for the purposes of any of sections 23A, 24, 32, 35, 35A, 36, 41, 41A, 41B, 41C, 61B, 61C, 90, and 99F unless—
+- **(1)** The Minister, an appropriate Minister, the chief executive, or any enforcement officer must not disclose any information provided under or for the purposes of any of sections 23A, 24, 32, 33A to 33D, 35, 35A, 36 to 38, 41 to 41C, 42, 42A, 46, 61, 61B, 61C, 90, 99E, and 99F unless—
 
   - **(a)** the disclosure is for the purposes of, or in connection with, the performance or exercise of any function, duty, or power conferred or imposed by or under this Act on the Minister, the chief executive, or any enforcement officer; or
 
@@ -68,9 +68,9 @@ Replace sections 90 and 90A and cross-heading above section 90 with:
 
 - **(3)** All disclosures that are made under subsection (1)(a) to an external adviser to the Minister must be made on a confidential basis.
 
-## 90B: Disclosure and publication of mineral reserves and mineral production information
+## 90B: Disclosure and publication of mineral resources and mineral production information
 
-- **(1)** Every holder of a permit must provide to the chief executive all information in connection with mineral reserves and mineral production that is prescribed as information that must be provided under this section.
+- **(1)** Every holder of a permit must provide to the chief executive all information in connection with mineral resources and mineral production that is prescribed as information that must be provided under this section.
 
 - **(2)** The information must be provided in accordance with the regulations.
 
@@ -124,7 +124,7 @@ Replace sections 90 and 90A and cross-heading above section 90 with:
 
 - **(3)** The Minister may provide to the Environmental Protection Authority (established by section 7 of the Environmental Protection Authority Act 2011) and to any consent authority any information, or a copy of any document, that the Minister—
 
-  - **(a)** holds in relation to the matters referred to in section 29A(2)(d); and
+  - **(a)** holds in relation to the matters referred to in section 29A(2)(d) (whether obtained under section 24, 29A, or 29B); and
 
   - **(b)** considers may assist—
 
@@ -187,3 +187,10 @@ Replace sections 90 and 90A and cross-heading above section 90 with:
   - **(e)** the disclosure is required by another enactment; or
 
   - **(f)** the disclosure is required by a court of competent jurisdiction.
+
+## History
+
+- Section 43: amended, on 21 May 2013, by section 6 of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 43: amended, on 21 May 2013, by section 12(1) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 43: amended, on 21 May 2013, by section 12(2) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 43: amended, on 21 May 2013, by section 12(3) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

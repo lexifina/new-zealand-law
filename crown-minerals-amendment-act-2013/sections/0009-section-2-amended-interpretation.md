@@ -10,7 +10,7 @@
 
   **continental shelf** has the same meaning as in section 2(1) of the Continental Shelf Act 1964
 
-  **existing privilege** means any of the following that were in force at the close of 30 September 1991:
+  **existing privilege** means any of the following:
 
   - **(a)** any mining privilege granted under Part 4 of the Mining Act 1971:
 
@@ -76,7 +76,7 @@
 
   **Tier 2 permit** has the meaning given by section 2B(2)
 
-  **underground gas storage facility** means a natural reservoir into which petroleum, mined from land outside the area of the permit in which the reservoir is situated, is injected in a gaseous state for subsequent extraction
+  **underground gas storage facility** means a natural reservoir into which petroleum is injected in a gaseous state for subsequent extraction
 
   **work programme** means a programme of work to be undertaken by a permit holder in relation to the holder's permit
 
@@ -193,3 +193,8 @@
 - **(15)** In section 2(1), repeal the definition of **Secretary**.
 
 - **(16)** Repeal section 2(2) and (3).
+
+## History
+
+- Section 9(1): amended, on 21 May 2013, by section 7(1) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 9(1): amended, on 21 May 2013, by section 7(2) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

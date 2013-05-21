@@ -34,9 +34,9 @@ Replace section 41 with:
 
 - **(1)** For the purposes of this section, a corporate body undergoes a **change of control** if—
 
-  - **(a)** a person (*person A*) obtains the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the corporate body; or
+  - **(a)** a person (**person A**) obtains the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the corporate body; or
 
-  - **(b)** a person (*person A*) obtains, together with 1 or more specified persons, the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the corporate body.
+  - **(b)** a person (**person A**) obtains, together with 1 or more specified persons, the power (whether directly or indirectly) to exercise, or control the exercise of, 50% or more of the voting rights in the corporate body.
 
 - **(2)** A permit participant must notify the Minister in accordance with subsection (3) if—
 
@@ -124,7 +124,7 @@ Replace section 41 with:
 
   - **(b)** if the change of operator relates to a Tier 1 permit for exploration or mining, if the Health and Safety Regulator—
 
-    - **(i)** is satisfied that any requirements of the Health and Safety in Employment Act 1992, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been met; and
+    - **(i)** is satisfied that any requirements of the Health and Safety in Employment Act 1992, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
 
     - **(ii)** has advised the chief executive that it is so satisfied.
 
@@ -141,3 +141,7 @@ Replace section 41 with:
   - **(a)** the conditions of the permit; and
 
   - **(b)** the conditions of the Minister's consent on the transfer of the participating interest.
+
+## History
+
+- Section 33: amended, on 21 May 2013, by section 11 of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

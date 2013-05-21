@@ -62,7 +62,7 @@ In section 39(9), replace the commencement of the Crown Minerals Amendment Act 2
 
 ### Section 40
 
-In section 40(2), (8), (9), and (10), replace Secretary with chief executive.
+In section 40(8), (9), and (10), replace Secretary with chief executive.
 
 In section 40(9), replace District Land Registrar with Registrar-General of Land.
 
@@ -161,3 +161,5 @@ In section 100(4), replace Secretary with chief executive.
 ### Section 105
 
 In section 105(1)(gb), replace Secretary with chief executive.
+
+> Schedule 4: amended, on 21 May 2013, by section 18 of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).

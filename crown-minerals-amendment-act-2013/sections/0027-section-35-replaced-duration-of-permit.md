@@ -46,7 +46,7 @@ Replace section 35 with:
 
 ## 35A: Appraisal extension of exploration permits
 
-- **(1)** The holder of an exploration permit may apply to the Minister, in accordance with section 36(1) to (4), for an extension to the duration of the permit (an *appraisal extension*) so as to appraise the extent and characteristics of a discovery and the Minister may grant an extension for that purpose for any period the Minister considers necessary, up to a maximum of 4 years.
+- **(1)** The holder of an exploration permit may apply to the Minister, in accordance with section 36(1) to (4), for an extension to the duration of the permit (an **appraisal extension**) so as to appraise the extent and characteristics of a discovery and the Minister may grant an extension for that purpose for any period the Minister considers necessary, up to a maximum of 4 years.
 
 - **(2)** However, the Minister may grant an appraisal extension under subsection (1) only if the Minister is satisfied that—
 
@@ -68,7 +68,7 @@ Replace section 35 with:
 
   - **(b)** the grant of an application for a change to any prospecting permit other than a prospecting permit for petroleum.
 
-- **(2)** The Minister may impose a condition requiring the permit holder to relinquish a specified amount of the permit area at a specified time or on a specified event (a *relinquishment obligation*).
+- **(2)** The Minister may impose a condition requiring the permit holder to relinquish a specified amount of the permit area at a specified time or on a specified event (a **relinquishment obligation**).
 
 - **(3)** The Minister may impose a relinquishment obligation not more than twice in relation to a permit, and the total area to be relinquished must not exceed 50% of the original area of land to which the permit applied.
 
@@ -84,7 +84,7 @@ Replace section 35 with:
 
   - **(b)** the grant of an application for a change to an exploration permit.
 
-- **(2)** The Minister may impose a condition requiring the permit holder to relinquish a specified amount of the permit area at a specified time or on a specified event (a *relinquishment obligation*).
+- **(2)** The Minister may impose a condition requiring the permit holder to relinquish a specified amount of the permit area at a specified time or on a specified event (a **relinquishment obligation**).
 
 - **(3)** The Minister may impose a relinquishment obligation not more than twice in relation to a permit, and the total area to be relinquished must not exceed,—
 

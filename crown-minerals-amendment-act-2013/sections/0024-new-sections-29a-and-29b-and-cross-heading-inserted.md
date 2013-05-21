@@ -1,4 +1,4 @@
-# Section 24: New section 29A and cross-heading inserted
+# Section 24: New sections 29A and 29B and cross-heading inserted
 
 After section 29, insert:
 
@@ -53,3 +53,45 @@ After section 29, insert:
   - **(a)** whether the permit holder or permit operator is required to obtain any permit, consent, or other permission under any health and safety or environmental legislation:
 
   - **(b)** the granting to the permit holder or permit operator of any permit, consent, or other permission necessary under any health and safety or environmental legislation by any government agency, consent authority, or Minister responsible for the administration of that legislation.
+
+- **(5)** This section is subject to section 29B.
+
+## 29B: Process for considering application under public tender for conditional exploration permit
+
+- **(1)** This section applies if—
+
+  - **(a)** a Tier 1 permit for exploration is offered for allocation by public tender under section 24(1); and
+
+  - **(b)** a tender made in response to the offer under section 24(1) states that it is to be considered in accordance with this section; and
+
+  - **(c)** the proposed work programme provided with the tender contains an exploration drilling committal date.
+
+- **(2)** If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in section 29A(2)(b) and (d) only in relation to work that will be undertaken before the exploration drilling committal date.
+
+- **(3)** If a permit is granted in accordance with this section,—
+
+  - **(a)** work cannot be undertaken after the exploration drilling committal date unless, before that date,—
+
+    - **(i)** the Minister has, upon application by the permit holder, satisfied himself or herself of the matters set out in section 29A(2)(b) and (d) in relation to that work; and
+
+    - **(ii)** the permit holder has committed, in accordance with the permit, to drilling for exploration purposes; and
+
+  - **(b)** the requirements of paragraph (a) are a condition of the permit.
+
+- **(4)** For the purposes of subsection (3),—
+
+  - **(a)** section 29A(3) and (4) apply for the purposes of the Minister satisfying himself or herself; and
+
+  - **(b)** section 29A(2) to (4) must be read with all necessary modifications.
+
+- **(5)** In this section,—
+
+  **exploration drilling committal date** means the point in a work programme at which a permit holder must commit to drilling for exploration purposes or surrender the permit
+
+  **work** means work to be undertaken under a work programme for a permit.
+
+## History
+
+- Section 24 heading: amended, on 21 May 2013, by section 5(1) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 24: amended, on 21 May 2013, by section 5(2) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
+- Section 24: amended, on 21 May 2013, by section 5(3) of the Crown Minerals Amendment Act 2013 Amendment Act 2013 (2013 No 23).
