@@ -30,6 +30,10 @@
 
 - **(8)** In this section, **planned petroleum activity** means an activity involved with the exploration, prospecting, or mining for petroleum if, before the new regulations come into force,—
 
-  - **(a)** the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under section 25 of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under section 107 of that Act; and
+  - **(a)** the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under section 25 of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of Schedule 1 of that Act; and
 
   - **(b)** the activity has not commenced.
+
+## History
+
+- Section 22(8)(a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

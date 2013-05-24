@@ -4,7 +4,7 @@
 
   - **(a)** involves an existing structure or an existing submarine pipeline; and
 
-  - **(b)** is associated with mining for petroleum authorised by a petroleum mining permit granted under section 25 of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under section 107 of that Act.
+  - **(b)** is associated with mining for petroleum authorised by a petroleum mining permit granted under section 25 of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under clause 12 of Schedule 1 of that Act.
 
 - **(2)** However, despite subsection (1), this section does not apply to any of the activities described in subsection (3) unless the Environmental Protection Authority provides a ruling to the effect that the adverse effects on the environment or existing interests of an activity are likely to be minor or less than minor.
 
@@ -19,3 +19,7 @@
 - **(4)** The activity to which this section applies may continue without a marine consent for the term of the permit or privilege as it was on the day before this Act comes into force.
 
 - **(5)** Subsection (4) overrides section 20.
+
+## History
+
+- Section 162(1)(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

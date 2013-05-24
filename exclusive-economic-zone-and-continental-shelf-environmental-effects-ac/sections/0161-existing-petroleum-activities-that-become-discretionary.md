@@ -4,7 +4,7 @@
 
   - **(a)** the activity requires a marine consent as a result of this Act coming into force; and
 
-  - **(b)** the prospecting, exploration, or mining for petroleum is authorised by a permit granted under section 25 of the Crown Minerals Act 1991 before this Act comes into force or authorised by an existing privilege preserved under section 107 of that Act; and
+  - **(b)** the prospecting, exploration, or mining for petroleum is authorised by a permit granted under section 25 of the Crown Minerals Act 1991 before this Act comes into force or authorised by an existing privilege preserved under clause 12 of Schedule 1 of that Act; and
 
   - **(c)** the activity was lawfully established before this Act comes into force.
 
@@ -35,3 +35,7 @@
 - **(6)** If the application for a marine consent described in subsection (5)(b) was returned by the EPA under section 41, subsection (5) applies to any new application that replaces the returned application.
 
 - **(7)** Subsection (5) overrides section 20.
+
+## History
+
+- Section 161(1)(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
