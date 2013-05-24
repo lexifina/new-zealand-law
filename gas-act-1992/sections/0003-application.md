@@ -6,7 +6,7 @@
 
   - **(a)** any gas in circumstances in which any of the following enactments, or any regulations made under any of those enactments, apply:
 
-    - **(i)** Part 1 of the Crown Minerals Act 1991:
+    - **(i)** the Crown Minerals Act 1991:
 
     - **(ii)** the Shipping and Seamen Act 1952:
 
@@ -31,6 +31,7 @@
 ## History
 
 - Section 3(2): amended, on 27 September 2001, by section 3 of the Gas Amendment Act 2001 (2001 No 67).
+- Section 3(2)(a)(i): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 3(2)(a)(iii): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 3(2)(a)(iii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 3(3): added, on 20 April 2010, by section 4 of the Gas Amendment Act 2010 (2010 No 17).
