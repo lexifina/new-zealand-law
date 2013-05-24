@@ -126,6 +126,8 @@
 
 ### Part 4: Specially protected areas
 
+- [Section 18AA: Governor-General may confer additional protection or preservation requirements](sections/0018aa-governor-general-may-confer-additional-protection-or-preservation-requ.md)
+- [Section 18AB: Governor-General may declare that wetland be notified to Ramsar Secretariat](sections/0018ab-governor-general-may-declare-that-wetland-be-notified-to-ramsar-secret.md)
 - [Section 18: Minister may confer additional specific protection or preservation requirements](sections/0018-minister-may-confer-additional-specific-protection-or-preservation-req.md)
 - [Section 19: Conservation parks](sections/0019-conservation-parks.md)
 - [Section 20: Wilderness areas](sections/0020-wilderness-areas.md)

@@ -1,6 +1,6 @@
 # Section 18: Minister may confer additional specific protection or preservation requirements
 
-- **(1)** Subject to subsections (2) to (4), the Minister may, by notice in the *Gazette* describing the land concerned, declare any land or interest in land, held under this Act for conservation purposes to be held for the purpose of a conservation park, an ecological area, a sanctuary area, a wilderness area, for any other specified purpose or purposes, or for 2 or more of those purposes; and, subject to this Act, it shall thereafter so be held.
+- **(1)** Subject to subsections (2) to (4), the Minister may, by notice in the *Gazette* describing the land concerned, declare any land or interest in land, held under this Act for conservation purposes to be held for the purpose of a conservation park, an ecological area, for any other specified purpose or purposes, or for 2 or more of those purposes; and, subject to this Act, it shall thereafter so be held.
 
 - **(2)** The Minister shall give public notice of intention to give a notice under subsection (1); and section 49 shall apply accordingly.
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 18(1): amended, on 24 May 2013, by section 7 of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 18(3): substituted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 18(3A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 18(3B): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).

@@ -280,6 +280,10 @@
 
   - **(b)** its augmentation, enhancement, or expansion
 
+  **Ramsar Administrative Authority** means the administering agency that is the Ramsar Administrative Authority for New Zealand, as from time to time advised by the Government of New Zealand to the Ramsar Secretariat
+
+  **Ramsar Secretariat** means the body responsible for co-ordination of the Convention on Wetlands of International Importance especially as Waterfowl Habitat, done at Ramsar on 2 February 1971
+
   **review**, in relation to any conservation management strategy or management plan, means to consider all objectives and policies of those provisions under review and to approve a new strategy or plan, having regard to increased knowledge or changed circumstances; and, for the purposes of this definition, an **objective** is a statement of intent from which a policy is derived
 
   **sale** includes every method of disposition for valuable consideration, including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and also includes disposal by way of gambling; and **sell** and **sold** have corresponding meanings
@@ -338,7 +342,7 @@
 
   **working day** means a day that is not a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, or a day during a period commencing on any Christmas Day and ending with the 15th day of the following January.
 
-- **(2)** In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under section 18(1).
+- **(2)** In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under section 18AA(1) or 18(1).
 
 - **(3)** For the purposes of this Act, the Governor-General may from time to time, by Order in Council, declare any species to be included in or excluded from the definitions of the terms aquatic life, freshwater fish, or sports fish in subsection (1); and any such declaration may be expressed to apply to any species in any specified areas or waters, or generally throughout New Zealand.
 
@@ -404,6 +408,8 @@
 - Section 2(1) *private land* paragraph (a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) *protected wildlife*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *Ramsar Administrative Authority*: inserted, on 24 May 2013, by section 4(1) of the Conservation Amendment Act 2013 (2013 No 15).
+- Section 2(1) *Ramsar Secretariat*: inserted, on 24 May 2013, by section 4(1) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(1) *review*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *sale*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *sale*: amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
@@ -417,4 +423,5 @@
 - Section 2(1) *walkway*: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 2(1) *warranted officer*: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *wildlife*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(2): amended, on 24 May 2013, by section 4(2) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by section 3(2) of the Conservation Law Reform Act 1990 (1990 No 31).
