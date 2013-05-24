@@ -32,11 +32,11 @@
 
   - **(b)** by leaving it at the usual or last known place of abode in New Zealand of that person; or
 
-  - **(c)** by sending it by post in a registered letter addressed to that person at his usual or last known place of abode in New Zealand.
+  - **(c)** by sending it by post in a registered letter addressed to that person at his usual or last known place of abode in New Zealand; or
 
   - **(d)** by delivering or leaving it at or sending it by registered post to the registered office in the case of a company or the principal office or place of business in the case of a local authority or other body, whether corporate or unincorporate.
 
-- **(7)** Any forestry encouragement agreement which varies supplements or is in substitution for an earlier forestry encouragement agreement (whether that agreement is registered or not) may be registered under this section.
+- **(7)** Any forestry encouragement agreement that varies, supplements, or is in substitution for an earlier forestry encouragement agreement (whether that agreement is registered or not) may be registered under this section.
 
 - **(7A)** For the purpose of section 137 of the Land Transfer Act 1952, every forestry encouragement agreement shall be deemed to create an interest in the land to which it relates.
 
@@ -54,7 +54,7 @@
 
 - **(10)** Forestry encouragement agreements shall be deemed to be mortgages for the purposes of section 102 of the Land Transfer Act 1952 and mortgages to Her Majesty for the purposes of section 461 of the Maori Affairs Act 1953.
 
-- **(10A)** Forestry encouragement agreements, whether entered into before or after the close of 31 December 2007, must be treated as mortgages for the purposes of sections 90 to 92 of the Property Law Act 2007; and the Minister must be treated as a mortgagee of the leasehold estate or interest for the purposes of section 249(1)(a) of that Act.
+- **(10A)** Forestry encouragement agreements, whether entered into before or after the close of 31 December 2007, must be treated as mortgages for the purposes of sections 90 to 92 of the Property Law Act 2007; and the Minister must be treated as a mortgagee of the leasehold estate or interest for the purposes of section 249(1)﻿(a) of that Act.
 
 - **(11)** The provisions of this Act relating to the registration of forestry encouragement agreements shall, so far as they are applicable and with the necessary modifications, apply to the registration of memoranda of variation of those agreements:
 
@@ -69,13 +69,13 @@
 - Section 5(4): amended, on 28 October 1965, by section 6(1) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(5): amended, on 28 October 1965, by section 2(2) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(5): amended, on 28 October 1965, by section 6(1) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
-- Section 5(6)(d): inserted, on 28 October 1965, by section 7 of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
+- Section 5(6)﻿(d): inserted, on 28 October 1965, by section 7 of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(7): amended, on 28 October 1965, by section 6(1) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(7): amended, on 28 October 1965, by section 8(1) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(7A): inserted, on 28 October 1965, by section 6(4) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(8): amended, on 28 October 1965, by section 6(1) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(8A): inserted, on 28 October 1965, by section 8(2) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
-- Section 5(9)(a): amended, on 28 October 1965, by section 6(1) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
+- Section 5(9)﻿(a): amended, on 28 October 1965, by section 6(1) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
 - Section 5(10): inserted, on 19 October 1966, by section 2 of the Forestry Encouragement Amendment Act 1966 (1966 No 62).
 - Section 5(10A): replaced, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 5(11): inserted, on 19 October 1966, by section 2 of the Forestry Encouragement Amendment Act 1966 (1966 No 62).

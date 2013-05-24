@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Forestry Encouragement Act 1962.
-The reprint incorporates all the amendments to the Act as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,11 +80,13 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Crown Minerals Amendment Act 2013 (2013 No 14): section 65
+
 Property Law Act 2007 (2007 No 91): section 364(1)
 
 Local Government Act 2002 (2002 No 84): section 262
 
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(b)
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)﻿(b)
 
 Local Government Amendment Act (No 3) 1996 (1996 No 83): section 16(1)
 

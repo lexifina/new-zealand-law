@@ -6,7 +6,7 @@
 
   **forestry encouragement agreement** includes a farm forestry agreement entered into in accordance with this Act before the passing of the Forestry Encouragement Amendment Act 1965
 
-  **lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment, including a permit within the meaning of Part 1 of the Crown Minerals Act 1991; and **lessee** has a corresponding meaning
+  **lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment, including a permit within the meaning of section 2(1) of the Crown Minerals Act 1991; and **lessee** has a corresponding meaning
 
   **Minister** means the Minister of Forests
 
@@ -17,4 +17,5 @@
 ## History
 
 - Section 2(1) *forestry encouragement agreement*: inserted, on 28 October 1965, by section 6(2) of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
+- Section 2(1) *lease*: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *lease*: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

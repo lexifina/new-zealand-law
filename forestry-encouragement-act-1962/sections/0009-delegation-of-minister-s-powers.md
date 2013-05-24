@@ -14,6 +14,6 @@
 ## History
 
 - Section 9: inserted (with effect on 8 November 1962), on 24 November 1967, by section 6 of the Forestry Encouragement Amendment Act 1967 (1967 No 130).
-- Section 9(1): amended, on 1 March 1998, pursuant to section 5(1)(b) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Section 9(4): amended, on 1 March 1998, pursuant to section 5(1)(b) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Section 9(5): amended, on 1 March 1998, pursuant to section 5(1)(b) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 9(1): amended, on 1 March 1998, pursuant to section 5(1)﻿(b) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 9(4): amended, on 1 March 1998, pursuant to section 5(1)﻿(b) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 9(5): amended, on 1 March 1998, pursuant to section 5(1)﻿(b) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
