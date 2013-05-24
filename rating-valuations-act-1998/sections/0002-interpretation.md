@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** means a territorial authority or regional council
 
-**minerals** includes all minerals, metals, coal, oil, kauri gum, clay, stone, gravel, sand, precious stones, and water; and includes petroleum within the meaning of Part 1 of the Crown Minerals Act 1991
+**minerals** includes all minerals, metals, coal, oil, kauri gum, clay, stone, gravel, sand, precious stones, and water; and includes petroleum within the meaning of section 2(1) of the Crown Minerals Act 1991
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -108,6 +108,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *improvements*: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 *improvements* paragraph (a): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 *local authority*: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *minerals*: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2 *occupier*: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 *owner*: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 *ratepayer*: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
