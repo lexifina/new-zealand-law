@@ -25,3 +25,7 @@
   provided that a person so charged may be arrested or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of proceedings for the offence has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
 
 - **(5)** In this section the term **device** includes any ship or floating platform or aircraft that is used in connection with any installation or device.
+
+## History
+
+- Section 7(1)(e): amended, on 1 January 1967, pursuant to section 311(1) of the Customs Act 1966 (1966 No 19).

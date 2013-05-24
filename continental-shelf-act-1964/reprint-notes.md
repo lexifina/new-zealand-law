@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Continental Shelf Act 1964.
-The reprint incorporates all the amendments to the Act as at 15 December 2005, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Continental Shelf Amendment Act 2013
+
 Continental Shelf Amendment Act 2005
 
 Continental Shelf Amendment Act 1996 (1996 No 71)
@@ -95,6 +97,8 @@ Petroleum Amendment Act 1975 (1975 No 43): section 9
 Niue Amendment Act 1974 (1974 No 43): section 2(2)(c), (d)
 
 Ministry of Transport Amendment Act 1972 (1972 No 4): section 6(1)
+
+Customs Act 1966 (1966 No 19): section 311(1)
 
 Territorial Sea and Fishing Zone Act 1965 (1965 No 11): section 11
 

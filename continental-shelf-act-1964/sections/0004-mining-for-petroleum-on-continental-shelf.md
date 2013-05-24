@@ -6,7 +6,7 @@
 
   - **(b)** every reference in that Act or in those regulations to New Zealand included a reference to the continental shelf; and
 
-  - **(c)** the Minister of Transport were the appropriate Minister for the purposes of section 2(2) of that Act; and
+  - **(c)** the Minister of Transport were the appropriate Minister for the purposes of section 2A of that Act; and
 
   - **(d)**
 
@@ -15,6 +15,7 @@
 ## History
 
 - Section 4(1): amended, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
+- Section 4(1)(c): amended, on 24 May 2013, by section 4 of the Continental Shelf Amendment Act 2013 (2013 No 16).
 - Section 4(1)(c): amended, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
 - Section 4(1)(c): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 4(1)(d): repealed, on 1 October 1975, by section 9 of the Petroleum Amendment Act 1975 (1975 No 43).

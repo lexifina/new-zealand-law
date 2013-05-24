@@ -18,8 +18,15 @@
 
 - **(7)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding £100, who prospects or mines for, or carries on operations for the recovery of, minerals in the seabed or subsoil of the continental shelf otherwise than pursuant to a licence under this section and in accordance with the conditions of the licence (not being a condition relating to the payment of royalties to the Crown).
 
+- **(8)** No licence may be granted under this section after the commencement of section 5AA, regardless of whether an application for the licence is made before that date.
+  Instead, clause 5 of Schedule 1 of the Crown Minerals Act 1991 applies to the application as if it were an application described in subclause (1) of that clause.
+
+- **(9)** A person granted a licence to prospect for minerals under this section before the commencement of section 5AA may apply for a subsequent exploration or mining permit in accordance with section 32 of the Crown Minerals Act 1991 as if the licence to prospect were a prospecting permit or exploration permit granted under that Act by operation of section 5AA.
+
 ## History
 
 - Section 5(2): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 5(3): amended, on 1 August 1996, by section 3 of the Continental Shelf Amendment Act 1996 (1996 No 71).
 - Section 5(4): amended, on 1 April 1978, by section 25 of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 5(8): inserted, on 24 May 2013, by section 5 of the Continental Shelf Amendment Act 2013 (2013 No 16).
+- Section 5(9): inserted, on 24 May 2013, by section 5 of the Continental Shelf Amendment Act 2013 (2013 No 16).
