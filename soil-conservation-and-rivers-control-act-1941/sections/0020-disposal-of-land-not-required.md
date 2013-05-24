@@ -2,7 +2,7 @@
 
 - **(1)** Except as hereinafter provided in this section, every soil conservation reserve under this Act shall be inalienable.
 
-- **(2)** The Board may consent in writing to access onto or over land comprised in a soil conservation reserve for the purpose of exercising a mining permit issued under Part 1 of the Crown Minerals Act 1991.
+- **(2)** The Board may consent in writing to access onto or over land comprised in a soil conservation reserve for the purpose of exercising a mining permit issued under the Crown Minerals Act 1991.
 
 - **(3)** The Board may from time to time upon or subject to such terms and conditions as it thinks fit grant licences to occupy any soil conservation reserve or any part thereof for pastoral purposes or for the purpose of cutting, felling, and removing timber or flax.
 
@@ -15,6 +15,7 @@
 ## History
 
 - Section 20(2): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 20(2): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 20(3): amended, on 1 April 1988, by section 10(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 20(3): amended, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
 - Section 20(4): amended, on 1 April 1988, by section 10(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
