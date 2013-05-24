@@ -22,7 +22,7 @@
 
   - **(b)** as a business; and
 
-  - **(c)** under an exploration permit, prospecting permit, or mining permit granted under the Crown Minerals Act 1991 or under an existing privilege as defined in section 106 of that Act.
+  - **(c)** under an exploration permit, prospecting permit, or mining permit granted under the Crown Minerals Act 1991 or under an existing privilege as defined in section 2(1) of that Act.
 
 ### Service for reward
 
@@ -33,3 +33,7 @@
   - **(b)** arises wholly or mainly through participation in profits from the production of the specified mineral.
 
 *Defined in this Act: business, mining company, New Zealand, petroleum mining company, resident in New Zealand, specified mineral*
+
+## History
+
+- Section CU 27(2)(c): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

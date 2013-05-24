@@ -41,7 +41,7 @@
 
 ### Person's credit
 
-- **(4)** *Person's credit* is, if the person's net income for the tax year is equal to or more than $24,000, $780.
+- **(4)** *Person's credit* is, if the person's net income for the tax year is equal to or more than $24,000, $520.
   Otherwise it is zero.
 
 ### Full year abatement
@@ -57,4 +57,3 @@
 ## History
 
 - Section LC 13: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section LC 13(4): amended, on 1 April 2009, by section 32 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

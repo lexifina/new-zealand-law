@@ -28,10 +28,14 @@
 
   - **(a)** a reference in this section to expenditure in exploring or searching for petroleum in an area that is or is subsequently comprised in an existing privilege that was a mining licence is taken as including a reference to expenditure in exploring or searching for petroleum in an area that is outside but continuous or geologically contiguous with the area, being exploring or searching that was included, whether originally or additionally, in the programme of exploring or searching as a consequence of which application was made for the existing privilege:
 
-  - **(b)** **permit area** means an area, and may include more than 1 area, of an existing privilege referred to paragraph (d) of the definition of **existing privilege** in section 106 of the Crown Minerals Act 1991.
+  - **(b)** **permit area** means an area, and may include more than 1 area, of an existing privilege referred to paragraph (d) of the definition of **existing privilege** in section 2(1) of the Crown Minerals Act 1991.
 
 ### Relationship with section IZ 2
 
 - **(5)** Section IZ 2 overrides this section.
 
 *Defined in this Act: amount, assessable income, company, deduction, existing privilege, loss balance, net income, permit area, petroleum development expenditure, petroleum exploration expenditure, petroleum mining company, tax loss, tax year*
+
+## History
+
+- Section IZ 3(4)(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

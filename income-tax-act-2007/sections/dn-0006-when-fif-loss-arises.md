@@ -112,11 +112,11 @@
 - Section DN 6(1B) heading: inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B): inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DB 6(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 6(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 6(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 6(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 6 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms *FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DB 6 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 91(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 6 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 91(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

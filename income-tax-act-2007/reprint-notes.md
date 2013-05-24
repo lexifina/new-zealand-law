@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Income Tax Act 2007.
-The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Crown Minerals Amendment Act 2013 (2013 No 14): section 65
+
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 5
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88):
@@ -136,7 +138,7 @@ Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 7
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40 59–61, 63–72, 75–94, 96(2)–(5), (7)–(9), 97–99
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40, 59–61, 63–72, 75–94, 96(2)–(5), (7)–(9), 97–99
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
@@ -150,7 +152,7 @@ Part 1
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 4–22, 29–31
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 5–14, 19–22, 29(1), 31 33–36, 52–57
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 5–14, 19–22, 29(1), 31, 33–36, 52–57
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 

@@ -10,7 +10,7 @@
 
     - **(ii)** as a business; and
 
-    - **(iii)** under an exploration permit, prospecting permit, or mining permit granted under the Crown Minerals Act 1991 or under an existing privilege as defined in section 106 of that Act; and
+    - **(iii)** under an exploration permit, prospecting permit, or mining permit granted under the Crown Minerals Act 1991 or under an existing privilege as defined in section 2(1) of that Act; and
 
   - **(b)** consists, or is proposed to consist, wholly or mainly of—
 
@@ -31,3 +31,7 @@
 - **(3)** If 2 or more persons carry on, or propose to carry on, a joint mining venture, but 1 or more of them carries on an activity of the kind described in subsection (1)(b) outside the joint mining venture, the carrying on of the activity is not part of the joint mining venture.
 
 *Defined in this Act: business, mining venture, New Zealand, specified mineral*
+
+## History
+
+- Section CU 26(1)(a)(iii): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

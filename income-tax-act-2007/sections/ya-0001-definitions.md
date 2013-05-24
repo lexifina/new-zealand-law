@@ -1838,7 +1838,7 @@ GST) the sum of the following amounts, as applicable:
 
 **existing farmer** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
-**existing privilege** is defined in section 106 of the Crown Minerals Act 1991, and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
+**existing privilege** is defined in section 2(1) of the Crown Minerals Act 1991, and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
 
 **exit level**, for a multi-rate PIE, means the relationship of the entity’s tax liability to the value of the investor’s interest described in section HM 62 (Exit levels for investors)
 
@@ -3698,13 +3698,13 @@ GST) the sum of the following amounts, as applicable:
 
 **mining outgoing excess** is defined in section DU 7(4) (Limit on deduction)
 
-**mining permit** is defined in section 2 of the Crown Minerals Act 1991 and includes an existing privilege under paragraphs (a) and (b) of the definition of **existing privilege** in section 106 of that Act
+**mining permit** is defined in section 2 of the Crown Minerals Act 1991 and includes an existing privilege under paragraphs (a) and (b) of the definition of **existing privilege** in section 2(1) of that Act
 
 **mining permit area** means an area, and may include more than 1 area, of—
 
 - **(a)** a mining permit; or
 
-- **(b)** an existing privilege referred to in paragraphs (a) and (b) of the definition of **existing privilege** in section 106 of the Crown Minerals Act 1991
+- **(b)** an existing privilege referred to in paragraphs (a) and (b) of the definition of **existing privilege** in section 2(1) of the Crown Minerals Act 1991
 
 **mining prospecting information** is defined in section CU 29 (Other definitions)
 
@@ -6690,6 +6690,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *excluded preference share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(64) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *exempt interest* paragraph (f): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *existing business*: inserted, on 1 July 2010, by section 557(65) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *existing privilege*: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section YA 1 *exit level*: inserted, on 1 April 2010, by section 557(66) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *exit period*: inserted, on 1 April 2010, by section 557(66) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *expected life risk proportion*: inserted, on 1 July 2010, by section 557(67) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6859,6 +6860,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *member credit contribution* paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *member credit contribution* paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *minimum family tax credit*: inserted, on 1 April 2008, by section 550(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *mining permit*: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section YA 1 *mining permit area* paragraph (b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section YA 1 *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 *monthly instalment plan*: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *mortality profit*: repealed, on 1 July 2010, by section 557(120) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
