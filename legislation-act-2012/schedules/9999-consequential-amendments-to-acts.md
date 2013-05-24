@@ -488,13 +488,7 @@ Section 174(5): repeal and substitute:
 
 ### Crown Minerals Act 1991 (1991 No 70)
 
-Section 18: after section 18(2), insert:
-
-- **(3)** An Order in Council made under subsection (1)—
-
-  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012; but
-
-  - **(b)** is not a legislative instrument for the purposes of that Act and section 59(2) of that Act does not apply to it.
+*Item repealed.*
 
 ### Crown Pastoral Land Act 1998 (1998 No 65)
 
@@ -2035,3 +2029,5 @@ Section 96(2)(b): omit the Regulations (Disallowance) Act 1989 and substitute Pa
 Section 120(3): repeal and substitute:
 
 - **(3)** A notice under subsection (1)(o) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+> Schedule: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
