@@ -1,6 +1,6 @@
 # Section 326D: Additional provisions relating to orders under sections 326B or 326C
 
-- **(1)** Any order made under section 326B(5) must be registered as an instrument under the Land Transfer Act 1952, the Deeds Registration Act 1908, or Part 1 of the Crown Minerals Act 1991, as the case may require.
+- **(1)** Any order made under section 326B(5) must be registered as an instrument under the Land Transfer Act 1952, the Deeds Registration Act 1908, or the Crown Minerals Act 1991, as the case may require.
 
 - **(2)** This section and sections 326A to 326C bind the Crown.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 326D: inserted, on 1 July 2002, by section 51 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326D(1): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
