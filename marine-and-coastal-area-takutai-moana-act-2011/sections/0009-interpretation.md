@@ -158,7 +158,7 @@
 
   **privilege**, in relation to any mineral,—
 
-  - **(a)** has the same meaning as the definition of existing privilege in section 106 of the Crown Minerals Act 1991; and
+  - **(a)** has the same meaning as the definition of existing privilege in section 2(1) of the Crown Minerals Act 1991; and
 
   - **(b)** also means prospecting, exploration, and mining permits granted under that Act, and their associated mining operations (within the meaning of section 2(1) of that Act)
 
@@ -245,3 +245,7 @@
   **warden** means a person appointed under section 80.
 
 - **(2)** In Schedule 1 and elsewhere as the context requires, **effect** has the meaning given in section 3 of the Resource Management Act 1991.
+
+## History
+
+- Section 9(1) *privilege* paragraph (a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
