@@ -39,6 +39,7 @@
 *Classification and purpose of reserves*
 
 - [Section 16: Classification of reserves](sections/0016-classification-of-reserves.md)
+- [Section 16A: Application of section 16 to nature and scientific reserves after commencement of Crown Minerals Amendment Act 2013](sections/0016a-application-of-section-16-to-nature-and-scientific-reserves-after-comm.md)
 - [Section 17: Recreation reserves](sections/0017-recreation-reserves.md)
 - [Section 18: Historic reserves](sections/0018-historic-reserves.md)
 - [Section 19: Scenic reserves](sections/0019-scenic-reserves.md)

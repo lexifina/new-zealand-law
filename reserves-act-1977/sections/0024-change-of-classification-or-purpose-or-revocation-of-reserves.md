@@ -32,7 +32,7 @@
 
 - **(3)** No change of classification or purpose of a scenic, nature, or scientific reserve, or any part thereof, to a recreation, historic, government purpose, or local purpose reserve shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
 
-- **(4)** No revocation of the reservation of any land as a nature or scientific reserve, or any part thereof, shall be made except where in the opinion of the Minister the reserve or the part thereof is, by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
+- **(4)**
 
 - **(5)** No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest.
   The Minister shall obtain a report from the New Zealand Historic Places Trust before making his decision.
@@ -43,11 +43,32 @@
 
   provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
 
+- **(8)** The Minister must not change the classification or purpose, or revoke the reservation status, of the whole or a part of a nature reserve or a scientific reserve under subsection (1).
+
+- **(9)** Instead, a change to the classification or purpose, or the revocation of the reservation status, of the whole or a part of a nature reserve or a scientific reserve must be made by the Governor-General by Order in Council, on the recommendation of the Minister.
+
+- **(10)** The Minister must not make a recommendation under subsection (9) to change the classification or purpose, or to revoke the reservation status, of a nature reserve or a scientific reserve unless—
+
+  - **(a)** the Minister is satisfied that the reserve is no longer suitable for the purposes of its classification because of the destruction of its forest, bush, or other vegetation, or of its fauna or natural or scientific features, or for any other similar cause; and
+
+  - **(b)** the Minister has complied with subsection (2), with any necessary modifications.
+
+- **(11)** Subsection (10)(a) does not apply if the intended change of classification is from—
+
+  - **(a)** nature reserve to scientific reserve or scenic reserve:
+
+  - **(b)** scientific reserve to nature reserve or scenic reserve.
+
 ## History
 
 - Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 24(2)(c) proviso: added, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(4): repealed, on 24 May 2013, by section 8(1) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(7): amended, on 17 December 1997, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 24(8): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(9): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(10): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(11): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).

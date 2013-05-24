@@ -130,6 +130,8 @@
 
   - **(e)** all reserves which immediately before the commencement of this Act were set apart for Government railway purposes shall, after the commencement of this Act, and without further notice or gazetting, be held and administered as government purpose reserves for railway purposes under section 22 under the control and management of the Minister of Railways.
 
+- **(12)** This section is subject to section 16A in respect of the classification of nature and scientific reserves.
+
 ## History
 
 - Section 16: substituted (with effect on 1 April 1978), on 1 January 1980, by section 4(1) of the Reserves Amendment Act 1979 (1979 No 63).
@@ -150,3 +152,4 @@
 - Section 16(10): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 16(10A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 16(11)(b): amended, on 27 December 1983, by section 3(3) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 16(12): inserted, on 24 May 2013, by section 6 of the Reserves Amendment Act 2013 (2013 No 17).

@@ -1,14 +1,18 @@
 # Section 47: Wilderness areas
 
-- **(1)** Subject to subsections (2) and (3), the Minister (in the case of a reserve in respect of which there is no administering body) or the administering body with the consent of the Minister (in the case of a reserve in respect of which there is an administering body) may from time to time, by notice in the *Gazette*, set apart the whole or any specified part of a reserve as a wilderness area, and may in like manner revoke or vary any such setting apart.
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+  - **(a)** set apart the whole or any specified part of a reserve as a wilderness area:
+
+  - **(b)** vary or revoke any order made under this subsection.
 
 - **(2)** Before any reserve or any part of a reserve is set apart as a wilderness area,—
 
-  - **(a)** the administering body shall give public notice of the proposal in accordance with section 119,—
+  - **(a)** the Minister (in any case where there is no administering body) or the administering body (if there is one) shall give public notice of the proposal in accordance with section 119,—
 
     - **(i)** stating that a plan of the proposal is available for inspection at a place and at times specified in the notice; and
 
-    - **(ii)** calling upon persons or organisations interested to lodge with the administering body written objections to, or written submissions in support of, or suggestions on, the proposal before a specified date, being not less than 3 months after the date of publication of the notice; and
+    - **(ii)** calling upon persons or organisations interested to lodge with the Minister or the administering body written objections to, or written submissions in support of, or suggestions on, the proposal before a specified date, being not less than 3 months after the date of publication of the notice; and
 
   - **(b)** the Minister shall give full consideration in accordance with section 120 to all objections and submissions in relation to the proposal received pursuant to the said section 120.
 
@@ -41,3 +45,6 @@
 ## History
 
 - Section 47: substituted, on 25 November 1994, by section 3 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 47(1): replaced, on 24 May 2013, by section 9(1) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(2)(a): amended, on 24 May 2013, by section 9(2) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(2)(a)(ii): amended, on 24 May 2013, by section 9(3) of the Reserves Amendment Act 2013 (2013 No 17).
