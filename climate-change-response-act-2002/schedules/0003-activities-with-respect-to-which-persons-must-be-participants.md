@@ -12,7 +12,7 @@ Deforesting pre-1990 forest land other than forest land that under section 179A 
 
 ### Part 1A: Pre-1990 offsetting forest land
 
-### (applies on and after 1 January 2013)
+### (applies on and after 1 January 2013)
 
 > Schedule 3 Part 1A: inserted, on 1 January 2013, by section 101(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
@@ -58,7 +58,7 @@ Refining petroleum where the refining involves the use of intermediate crude oil
 
 ### Subpart 2
 
-### (applies on and after 1 January 2014)
+### (applies on and after 1 January 2014)
 
 > Schedule 3 Part 3 subpart 2: inserted, on 1 January 2013, by section 101(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 

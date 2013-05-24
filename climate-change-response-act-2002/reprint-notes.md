@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Climate Change Response Act 2002.
-The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Crown Minerals Amendment Act 2013 (2013 No 14): section 65
+
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012
 
 Biosecurity Law Reform Act 2012 (2012 No 73): section 93
@@ -92,7 +94,7 @@ Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009
 
 Climate Change Response (Emissions Trading) Amendment Act 2008
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
 Climate Change Response Act Commencement Order 2007
 

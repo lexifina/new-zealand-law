@@ -298,7 +298,7 @@
 
   **landowner**,—
 
-  - **(a)** in relation to Crown land, means the appropriate Minister (as that term is defined in section 2(2) of the Crown Minerals Act 1991); and
+  - **(a)** in relation to Crown land, means the appropriate Minister (as that term is defined in section 2A of the Crown Minerals Act 1991); and
 
   - **(b)** in relation to land other than Crown land, means—
 
@@ -746,6 +746,7 @@
 - Section 4(1) *inventory agency*: substituted, on 5 December 2011, by section 4(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Kyoto units*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *landowner*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *landowner* paragraph (a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 4(1) *leviable goods*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *leviable motor vehicle*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *levy year*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

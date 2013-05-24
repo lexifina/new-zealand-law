@@ -62,7 +62,7 @@ Destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold
 
 ### (applies, subject to sections 218, 219, and 221, on and after 1 January 2008)
 
-Purchasing obligation jet fuel from 1 or more participants who carry out an activity listed in Part 2 of Schedule 3, if the obligation jet fuel purchased exceeds 10 million litres per year.
+Purchasing obligation jet fuel from 1 or more participants who carry out an activity listed in Part 2 of Schedule 3, if the obligation jet fuel purchased exceeds 10 million litres per year.
 
 ### Part 4: Stationary energy
 
