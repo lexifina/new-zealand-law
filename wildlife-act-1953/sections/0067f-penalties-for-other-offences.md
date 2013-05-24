@@ -52,7 +52,7 @@
 
   - **(c)** section 7C(2) (which relates to farming certain unprotected animals without authorisation):
 
-  - **(d)** section 9(4) (which relates to breaching a Proclamation in respect of a wildlife sanctuary):
+  - **(d)** section 9(4) (which relates to breaching an Order in Council in respect of a wildlife sanctuary):
 
   - **(e)** section 14(1C) (which relates to breaching a Proclamation or notice in respect of a wildlife refuge):
 
@@ -65,3 +65,4 @@
 ## History
 
 - Section 67F: inserted, on 15 October 2000, by section 6 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67F(4)(d): amended, on 24 May 2013, by section 7 of the Wildlife Amendment Act 2013 (2013 No 18).

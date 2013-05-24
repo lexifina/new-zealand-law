@@ -12,9 +12,9 @@
 
 - **(2)** For the purposes of this section—
 
-  - **(a)** a bird shall be deemed to be *not in flight* at any time when it is alighting on or rising from any water or land or any vegetation or structure in or on any water or on any land and any part of the bird is in contact with the water or land or vegetation or structure:
+  - **(a)** a bird shall be deemed to be **not in flight** at any time when it is alighting on or rising from any water or land or any vegetation or structure in or on any water or on any land and any part of the bird is in contact with the water or land or vegetation or structure:
 
-  - **(b)** subject to paragraph (a), a bird shall be deemed to be *in flight* at all times when it is airborne, including times when it is soaring or banking or swooping, and whether its wings are in motion or not.
+  - **(b)** subject to paragraph (a), a bird shall be deemed to be **in flight** at all times when it is airborne, including times when it is soaring or banking or swooping, and whether its wings are in motion or not.
 
 ## History
 

@@ -31,6 +31,6 @@
 - Section 16(1): amended, on 13 March 1996, by section 5(1)(a) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 16(1)(bb): inserted, on 17 November 1964, by section 4(1) of the Wildlife Amendment Act 1964 (1964 No 63).
 - Section 16(1)(cc): inserted, on 21 October 1959, by section 5(1) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 16(1)(cc): amended, on 13 March 1996, by section 5(1)(b) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 16(1)(cc): amended, on 13 March 1996, by section 5(1)(b) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 16(2): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 16(3): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

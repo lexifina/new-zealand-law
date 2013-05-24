@@ -197,39 +197,39 @@
 - Section 2(1) *activity*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *animal*: amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *animal*: amended, on 19 September 1980, by section 2(1) of the Wildlife Amendment Act 1980 (1980 No 17).
-- Section 2(1) *aquatic life*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *aquatic life*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *associated products*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *concession* or *concession document*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) *concessionaire*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 2(1) *concessionaire*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *conservation management plan*: inserted, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Department*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2(1) *Director*: inserted, on 25 November 1994, by section 2(1) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 2(1) *Director-General*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2(1) *district*: repealed, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *Director*: inserted, on 25 November 1994, by section 2(1) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 2(1) *Director-General*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *district*: repealed, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *domestic bird*: replaced, on 1 October 1993, by section 168(1) of the Biosecurity Act 1993 (1993 No 95).
-- Section 2(1) *Fish and Game Council*: inserted, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *Fish and Game Council*: inserted, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *fish and game ranger*: inserted, on 25 November 1994, by section 2(1) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 2(1) *fishing*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 2(1) *fishing-related mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *fishing*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *fishing-related mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *game*: amended, on 17 May 1993, by section 2(1) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *game bird habitat stamp*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *human-induced mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *lease*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) *licence* first definition: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 2(1) *licence* first definition: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *licence* second definition: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *marine species*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *marine wildlife*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *New Zealand Fish and Game Council*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 2(1) *New Zealand fisheries waters*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *New Zealand fisheries waters*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *New Zealand Game Bird Habitat Trust Board* or *Board*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *open season*: replaced, on 13 March 1996, by section 2(2) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *permit*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) *population management plan*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *population management plan*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *ranger*: amended, on 25 November 1994, by section 2(2) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 2(1) *Secretary*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *Secretary*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *society*: repealed, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *threatened species*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *wildlife*: replaced, on 19 September 1980, by section 2(2) of the Wildlife Amendment Act 1980 (1980 No 17).

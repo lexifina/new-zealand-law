@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 8(3): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 8(3): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 8(3): amended, on 10 April 1990, by section 66 of the Conservation Law Reform Act 1990 (1990 No 31).

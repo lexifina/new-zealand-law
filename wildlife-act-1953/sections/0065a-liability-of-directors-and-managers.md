@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 65A: inserted, on 15 October 2000, by section 5 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 65A: inserted, on 15 October 2000, by section 5 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

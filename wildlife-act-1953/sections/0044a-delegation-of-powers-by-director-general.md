@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 44A: inserted, on 13 December 1968, by section 2 of the Wildlife Amendment Act 1968 (1968 No 120).
+- Section 44A: inserted, on 13 December 1968, by section 2 of the Wildlife Amendment Act 1968 (1968 No 120).
 - Section 44A heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 44A(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 44A(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

@@ -69,4 +69,4 @@
 
 ## History
 
-- Schedule 7: inserted, on 19 September 1980, by section 3(3) of the Wildlife Amendment Act 1980 (1980 No 17).
+- Schedule 7: inserted, on 19 September 1980, by section 3(3) of the Wildlife Amendment Act 1980 (1980 No 17).

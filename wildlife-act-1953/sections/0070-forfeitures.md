@@ -23,4 +23,4 @@
 - Section 70(4): amended, on 10 April 1990, by section 85(a) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 70(4): amended, on 10 April 1990, by section 85(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 70(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 70(4): amended, on 1 April 1978, pursuant to section 163(1) of the Public Finance Act 1977 (1977 No 65).
+- Section 70(4): amended, on 1 April 1978, pursuant to section 163(1) of the Public Finance Act 1977 (1977 No 65).

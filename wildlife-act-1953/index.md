@@ -13,7 +13,7 @@
 
 > Heading: inserted, on 19 September 1980, by section 6(1) of the Wildlife Amendment Act 1980 (1980 No 17).
 
-> Heading: replaced, on 10 April 1990, by section 68 of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: replaced, on 10 April 1990, by section 68 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 3: Wildlife to be protected](sections/0003-wildlife-to-be-protected.md)
 - [Section 4: Certain wildlife declared to be game](sections/0004-certain-wildlife-declared-to-be-game.md)
@@ -69,9 +69,9 @@
 
 ### Part 3: Administration
 
-> Heading: repealed, on 10 April 1990, by section 73(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 10 April 1990, by section 73(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-> Heading: inserted, on 13 December 1968, by section 2 of the Wildlife Amendment Act 1968 (1968 No 120).
+> Heading: inserted, on 13 December 1968, by section 2 of the Wildlife Amendment Act 1968 (1968 No 120).
 
 > Heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 12: repealed, on 1 April 1980, by section 268(2) of the Coal Mines Act 1979 (1979 No 21).
+- Section 12: repealed, on 1 April 1980, by section 268(2) of the Coal Mines Act 1979 (1979 No 21).

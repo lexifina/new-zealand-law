@@ -85,7 +85,7 @@
 
 > Schedule 5: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
-> Schedule 5: amended, on 17 October 1996, by clause 2(1) of the Wildlife Order (No 2) 1996 (SR 1996/258).
+> Schedule 5: amended, on 17 October 1996, by clause 2(1) of the Wildlife Order (No 2) 1996 (SR 1996/258).
 
 > Schedule 5: amended, on 10 May 1996, by clause 2(2) of the Wildlife Order 1996 (SR 1996/95).
 

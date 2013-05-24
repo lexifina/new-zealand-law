@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 14E: inserted, on 10 April 1990, by section 68 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 14E: inserted, on 10 April 1990, by section 68 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 14E(3): amended, on 25 November 1994, by section 3 of the Wildlife Amendment Act 1994 (1994 No 109).

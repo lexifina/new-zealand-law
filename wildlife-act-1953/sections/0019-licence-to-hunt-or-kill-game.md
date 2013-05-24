@@ -29,10 +29,10 @@
 
 ## History
 
-- Section 19(1): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 19(2): repealed, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 19(1): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 19(2): repealed, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 19(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 19(4)(b): amended, on 10 April 1990, by section 71(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 19(4)(b): amended, on 10 April 1990, by section 71(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 19(4A): inserted, on 10 April 1990, by section 71(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 19(5): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 19(5): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 19(5): amended, on 10 April 1990, by section 71(1)(d) of the Conservation Law Reform Act 1990 (1990 No 31).

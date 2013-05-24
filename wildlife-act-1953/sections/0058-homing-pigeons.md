@@ -14,5 +14,5 @@
 ## History
 
 - Section 58(1): replaced, on 21 October 1959, by section 10(1) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 58(1): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 58(1): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 58(3): amended, on 21 October 1959, by section 10(2) of the Wildlife Amendment Act 1959 (1959 No 49).

@@ -67,7 +67,7 @@
 - Section 14(1B): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1B): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(1C): inserted, on 10 May 1956, by section 3 of the Wildlife Amendment Act 1956 (1956 No 5).
-- Section 14(1C): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 14(1C): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 14(1C): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(2)(d): replaced, on 17 November 1964, by section 3(1) of the Wildlife Amendment Act 1964 (1964 No 63).
 - Section 14(2A): inserted, on 21 October 1959, by section 4(3) of the Wildlife Amendment Act 1959 (1959 No 49).
@@ -75,4 +75,4 @@
 - Section 14(2A): amended, on 17 November 1964, by section 3(2) of the Wildlife Amendment Act 1964 (1964 No 63).
 - Section 14(3): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(3): amended, on 21 October 1959, by section 4(4) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 14(3A): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 14(3A): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

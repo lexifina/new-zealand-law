@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 19A: inserted, on 17 May 1993, by section 3 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 19A: inserted, on 17 May 1993, by section 3 of the Wildlife Amendment Act 1993 (1993 No 39).

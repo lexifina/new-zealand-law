@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 7C: inserted, on 6 December 1983, by section 2(1) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 7C: inserted, on 6 December 1983, by section 2(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 7C(2): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

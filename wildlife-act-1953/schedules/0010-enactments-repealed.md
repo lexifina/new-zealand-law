@@ -22,10 +22,10 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Statutes Amendment Act 1946 (1946 No 40)
+### Statutes Amendment Act 1946 (1946 No 40)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 ## History
 
-- Schedule 10 schedule number: replaced, on 6 December 1983, by section 2(2)(b) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Schedule 10 schedule number: replaced, on 6 December 1983, by section 2(2)(b) of the Wildlife Amendment Act 1983 (1983 No 48).

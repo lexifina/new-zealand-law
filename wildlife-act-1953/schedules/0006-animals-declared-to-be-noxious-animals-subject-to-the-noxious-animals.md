@@ -26,4 +26,4 @@
 
 ## History
 
-- Schedule 6: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(2)(b) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Schedule 6: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(2)(b) of the Wildlife Amendment Act 1956 (1956 No 5).

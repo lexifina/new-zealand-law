@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 68(1): amended, on 1 April 1980, by section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 68(1): amended, on 1 April 1980, by section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 68(2): amended, on 25 November 1994, by section 6 of the Wildlife Amendment Act 1994 (1994 No 109).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 42(2): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).
-- Section 42(3): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).
+- Section 42(2): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).
+- Section 42(3): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).

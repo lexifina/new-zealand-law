@@ -5,5 +5,5 @@ Subject to the Tenancy Act 1955, the Minister may grant tenancies or occupancies
 ## History
 
 - Section 43: amended, on 10 April 1990, by section 78 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 43: amended, on 1 January 1963, pursuant to section 3(10) of the State Services Act 1962 (1962 No 132).
+- Section 43: amended, on 1 January 1963, pursuant to section 3(10) of the State Services Act 1962 (1962 No 132).
 - Section 43: amended, on 21 October 1955, pursuant to section 59(1) of the Tenancy Act 1955 (1955 No 50).

@@ -17,7 +17,7 @@
 ## History
 
 - Section 73(1): amended, on 6 December 1983, by section 2(2)(d) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 73(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
+- Section 73(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
 - Section 73(3): repealed, on 10 April 1990, by section 87 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 73(5): repealed, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
-- Section 73(6): repealed, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
+- Section 73(5): repealed, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).
+- Section 73(6): repealed, on 1 April 1954, by section 107(1) of the Reserves and Domains Act 1953 (1953 No 69).

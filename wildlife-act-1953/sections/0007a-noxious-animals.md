@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 7A: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(1) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 7A: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(1) of the Wildlife Amendment Act 1956 (1956 No 5).
