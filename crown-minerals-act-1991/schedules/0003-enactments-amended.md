@@ -1,7 +1,5 @@
 # Schedule 3: Enactments amended
 
-*Made under s 121*
-
 ### Part 1: Acts amended
 
 ### Conservation Act 1987 (1987 No 65)

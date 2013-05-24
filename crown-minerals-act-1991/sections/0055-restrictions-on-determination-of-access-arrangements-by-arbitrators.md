@@ -1,8 +1,8 @@
 # Section 55: Restrictions on determination of access arrangements by arbitrators
 
-- **(1)** Subject to section 66, or to any agreement between the each owner and occupier of the land and the person desiring access, an arbitrator shall not be entitled to determine an access arrangement in respect of prospecting or exploration for, or mining of, a mineral other than petroleum.
+- **(1)** Subject to section 66, or to any agreement between each owner and occupier of the land and the person desiring access, an arbitrator shall not be entitled to determine an access arrangement in respect of prospecting or exploration for, or mining of, a mineral other than petroleum.
 
-- **(2)** Unless otherwise agreed between the each owner and occupier of the land and the person desiring access, an arbitrator shall not be entitled to determine an access arrangement to enable prospecting or exploration for, or mining of, petroleum in respect of the following classes of land:
+- **(2)** Unless otherwise agreed between each owner and occupier of the land and the person desiring access, an arbitrator shall not be entitled to determine an access arrangement to enable prospecting or exploration for, or mining of, petroleum in respect of the following classes of land:
 
   - **(a)** any land held or managed under the Conservation Act 1987 or any other Act specified in Schedule 1 of the Conservation Act 1987:
 
@@ -22,6 +22,8 @@
 
 ## History
 
+- Section 55(1): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 55(1): amended, on 28 September 1993, by section 11(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 55(2): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 55(2): amended, on 28 September 1993, by section 11(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 55(3): added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

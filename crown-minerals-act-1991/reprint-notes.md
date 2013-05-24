@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Crown Minerals Act 1991.
-The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,19 +80,15 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Ngāti Whare Claims Settlement Act 2012 (2012 No 28): sections 90(5), 105(6)
+Crown Minerals Amendment Act 2013
 
-Crown Minerals Act (Schedule 4) Order 2011
+Ngāti Whare Claims Settlement Act 2012 (2012 No 28): sections 90(5), 105(6)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)(a)
 
-Crown Minerals Act (Schedule 4) Order 2008
-
 Ngāti Awa Claims Settlement Act 2005 (2005 No 28): sections 87, 160
-
-Foreshore and Seabed Act 2004 (2004 No 93): section 103(1)
 
 Crown Minerals Amendment Act 2004
 
@@ -104,15 +100,9 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
-Ministry of Economic Development Act 2000 (2000 No 28): section 8(1)
-
 Crown Minerals Amendment Act (No 2) 1997
 
 Crown Minerals Amendment Act 1997
-
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)(a)
-
-Crown Minerals Amendment Act 1996 (1996 No 77)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
@@ -121,13 +111,5 @@ Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): sections 35, 36
 Crown Minerals Amendment Act 1993 (1993 No 139)
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
-
-Health and Safety in Employment Act 1992 (1992 No 96): section 62(1)
-
-Crown Research Institutes Act 1992 (1992 No 47): section 46(1)
-
-Crown Minerals Amendment Act 1991 (1991 No 102)
-
-Judicature Amendment Act 1991 (1991 No 60): section 3(5)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

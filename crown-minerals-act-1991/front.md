@@ -1,3 +1,5 @@
 # Crown Minerals Act 1991: long title
 
-An Act to restate and reform the law relating to the management of Crown owned minerals
+Title
+
+> Title: repealed, on 24 May 2013, by section 4 of the Crown Minerals Amendment Act 2013 (2013 No 14).

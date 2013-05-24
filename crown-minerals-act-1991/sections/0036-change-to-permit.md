@@ -1,36 +1,60 @@
 # Section 36: Change to permit
 
-- **(1)** Subject to sections 37 and 38, at any time or times during the currency of a permit, the Minister may, on such conditions as he or she thinks fit and—
+- **(1)** The Minister may, on any conditions that he or she thinks fit and at any time or times during the currency of a permit, change a permit by granting a certificate of change to the permit—
 
   - **(a)** with the prior written consent of the permit holder; or
 
   - **(b)** on the written application of the permit holder; or
 
-  - **(c)** in the manner, if any, provided in the permit,—
+  - **(c)** in the manner, if any, provided in the permit.
 
-  amend the conditions of a permit, or extend the minerals or land to which a permit relates, or decrease the minerals to which the permit relates, or extend the duration of a permit, by granting a certificate of change to the permit.
+- **(2)** A change to a permit may do 1 or more of the following:
 
-- **(2)** In considering whether to extend the minerals or land to which a permit relates, the Minister shall have regard to whether or not such an extension will facilitate a more rational carrying out of activities under the permit.
+  - **(a)** amend the conditions of the permit:
 
-- **(3)** Where land is added to a permit under this section, the addition shall be deemed to be the grant of a new permit for the purposes of section 30(8) (which restricts the granting of permits where another permit holder has an exclusive right).
+  - **(b)** extend the land to which the permit relates:
 
-- **(4)** The duration of a prospecting permit may not be changed under this section to any date that is more than 4 years from the commencement date of the permit.
+  - **(c)** change the minerals to which the permit relates:
 
-- **(4A)** The duration of an exploration permit must not be changed under this section and may only be changed under section 37.
+  - **(d)** extend the duration of the permit.
+
+- **(3)** An application under subsection (1)(b) to extend the duration of an exploration permit for petroleum may only be made as provided by section 35A.
+
+- **(4)** An application under subsection (1)(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under section 35A, must be received by the Minister not later than 6 months before the expiry of the permit.
+
+- **(4A)** However, if the Minister is satisfied that there are compelling reasons why a permit holder could not comply with subsection (4), the Minister may receive an application by a later date agreed by the Minister.
+
+- **(4B)** All other applications under subsection (1)(b) must be received by the Minister not later than 90 days before—
+
+  - **(a)** the expiry date of the permit; or
+
+  - **(b)** in the case of an application to change the specified date by which specified work must be carried out, the specified date; or
+
+  - **(c)** in the case of an application to change the specified work that must be carried out by a specified date, the specified date.
+
+- **(4C)** However, if the Minister is satisfied that there are compelling reasons why a permit holder could not comply with subsection (4B), the Minister may receive an application by a later date agreed by the Minister (which date must not be later than the date of expiry of the permit or the specified date by which the specified work must be done).
+
+- **(4D)** If a permit holder makes an application to which subsection (4B)(b) or (c) applies, the permit holder does not contravene the condition that the permit holder has applied to change if the condition—
+
+  - **(a)** must be complied with or fulfilled while the application is being considered by the Minister; and
+
+  - **(b)** is not complied with or fulfilled while the application is being considered by the Minister.
+
+- **(4E)** However, if the application is declined, the permit holder contravenes the condition from the date on which the condition should have been complied with or fulfilled.
 
 - **(5)** The duration of a mining permit may not be extended under this section unless the permit holder—
 
-  - **(a)** satisfies the Minister that the discovery to which the permit relates cannot be economically depleted before the date of expiration of the permit (and in this respect the Minister may consider the extent to which the inability to deplete the discovery during the term of the permit is due to causes or reasons beyond the permit holder's control); and
+  - **(a)** satisfies the Minister that the discovery to which the permit relates cannot be economically depleted before the expiry date of the permit (and in this respect the Minister may consider the extent to which the inability to deplete the discovery during the term of the permit is due to causes or reasons beyond the permit holder's control); and
 
   - **(b)** where required to do so by the Minister, submits a work programme which is approved by the Minister in the same manner, with any necessary modifications, as a work programme is approved under section 43—
 
   and any such extension shall be only for such period as the Minister considers reasonable to enable the permit holder to economically deplete the discovery.
 
-- **(5A)** A permit that is the subject of an application for an extension of duration under this section or section 37 continues in force until the Minister determines the application.
+- **(5A)** A permit that is the subject of an application for an extension of duration under this section or section 35A continues in force until the Minister determines the application.
 
-- **(5B)** On the granting of a certificate of change in relation to a permit, the Secretary must forward 1 copy of the certificate of change to the permit holder.
+- **(5B)** On the granting of a certificate of change in relation to a permit, the chief executive must forward 1 copy of the certificate of change to the permit holder.
 
-- **(5C)** If the certificate of change is for an extension of land to which a permit relates and that extension of land was granted in respect of Māori land, the Secretary must also forward 1 copy of the certificate to the Registrar of the Māori Land Court.
+- **(5C)** If the certificate of change is for an extension of land to which a permit relates and that extension of land was granted in respect of Māori land, the chief executive must also forward 1 copy of the certificate to the Registrar of the Māori Land Court.
 
 - **(5D)** On receiving a copy of a certificate of change under subsection (5C), the Registrar of the Māori Land Court must enter in his or her records the particulars of that certificate.
 
@@ -38,12 +62,20 @@
 
 ## History
 
-- Section 36(1): amended, on 21 August 2003, by section 5(1)(a) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 36(1): amended, on 21 August 2003, by section 5(1)(b) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 36(1): amended, on 21 August 2003, by section 5(1)(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 36(4): substituted, on 21 August 2003, by section 5(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 36(4A): inserted, on 21 August 2003, by section 5(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(1): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(2): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(3): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4A): replaced, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4B): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4C): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4D): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(4E): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(5)(a): amended, on 24 May 2013, by section 29(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5A): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5A): amended, on 24 May 2013, by section 29(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5B): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5B): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5C): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5C): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(5D): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).

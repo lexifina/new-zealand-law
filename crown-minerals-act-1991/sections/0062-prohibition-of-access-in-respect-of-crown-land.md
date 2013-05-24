@@ -10,4 +10,8 @@
 
   - **(a)** any access arrangement entered into before the date of the Order in Council or any rights granted under such an arrangement; or
 
-  - **(b)** the rights of the holder of an existing privilege under Part 2.
+  - **(b)** the rights of the holder of an existing privilege under Schedule 1.
+
+## History
+
+- Section 62(4)(b): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

@@ -1,0 +1,27 @@
+# Section 41C: Change of permit operator
+
+- **(1)** A permit operator may be changed only with the prior consent of the Minister and no change of permit operator has any effect without that consent.
+
+- **(2)** An application for consent must—
+
+  - **(a)** be made by the permit holder; and
+
+  - **(b)** be made jointly with the proposed new operator if that operator is not an existing permit participant.
+
+- **(3)** The Minister may give consent to the change only—
+
+  - **(a)** if the Minister is satisfied that the permit holder, given the change in permit operator, is likely to—
+
+    - **(i)** comply with, and give proper effect to, the work programme for the permit; and
+
+    - **(ii)** comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
+
+  - **(b)** if the change of operator relates to a Tier 1 permit for exploration or mining, if the Health and Safety Regulator—
+
+    - **(i)** is satisfied that any requirements of the Health and Safety in Employment Act 1992, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
+
+    - **(ii)** has advised the chief executive that it is so satisfied.
+
+## History
+
+- Section 41C: inserted, on 24 May 2013, by section 33 of the Crown Minerals Amendment Act 2013 (2013 No 14).

@@ -1,10 +1,30 @@
 # Section 40: Surrender of permit
 
-- **(1)** Subject to subsection (2), a permit holder may surrender a permit or any part of it by lodging for acceptance by the Secretary a notice of surrender in the prescribed form, together with any required accompaniments and the prescribed fee.
+- **(1)** A permit holder may apply to the chief executive to surrender a permit or any part of it by—
 
-- **(2)** The Secretary shall, if everything is in order, accept the surrender, at which time the surrender shall take effect unless the Minister considers it in the interests of the Crown for the Minister to acquire the permit for the purposes of reallocation or otherwise, in which case the permit shall become the property of the Minister.
+  - **(a)** lodging an application; and
 
-- **(3)** Where a permit becomes the property of the Minister under this section then, for the purposes of subsections (5) and (6), the permit shall be deemed to have been surrendered under this section and such surrender shall be deemed to have taken place on the date of the Minister's decision under subsection (2).
+  - **(b)** paying any money the permit holder owes to the Crown under this Act; and
+
+  - **(c)** providing information and records as required by the permit, this Act, or the regulations.
+
+- **(2)** Unless the Minister considers it is in the interests of the Crown to acquire the permit for the purposes of reallocation or otherwise (in which case the permit vests in the Crown as if it were personal property), the surrender—
+
+  - **(a)** must be accepted by the chief executive if everything is in order and, in the case of a partial surrender, the Minister has approved the area to be surrendered under subsection (7A); and
+
+  - **(b)** takes effect when the chief executive accepts it.
+
+- **(2A)** Despite subsection (1)(b) and (c), the chief executive may accept a surrender application even though the permit holder has not paid to the Crown all the money owing to the Crown or has not provided to the chief executive all the information and records required to be provided.
+
+- **(3)** For the purposes of subsections (5) and (6), if a permit vests in the Crown under this section,—
+
+  - **(a)** the permit is deemed to have been surrendered under this section; and
+
+  - **(b)** the date on which the permit is deemed to have been surrendered,—
+
+    - **(i)** for the purposes of subsection (5), is the date that the surrender application was lodged; and
+
+    - **(ii)** for the purposes of subsection (6), is the date of the Minister's decision under subsection (2).
 
 - **(4)** The consent of the Minister under section 41 shall not be required to the transfer of a permit under this section.
 
@@ -22,14 +42,25 @@
 
 - **(7)** If a permit is being surrendered in part only, the form of surrender shall be accompanied by a plan that has the land in respect of which part of the permit is being surrendered clearly delineated and identified on it.
 
-- **(8)** The surrender of only part of a permit shall, on acceptance, be endorsed on the permit by the Secretary.
+- **(7A)** The Minister may approve the area to be surrendered, with or without amendment, as he or she thinks fit.
 
-- **(9)** The Secretary shall, on acceptance, lodge every surrender of a permit (other than a permit in respect of petroleum), whether in whole or in part, with the District Land Registrar.
+- **(8)** The surrender of only part of a permit shall, on acceptance, be endorsed on the permit by the chief executive.
 
-- **(9A)** Subsection (9) applies only to permits granted before the commencement of the Crown Minerals Amendment Act 2003.
+- **(9)** The chief executive shall, on acceptance, lodge every surrender of a permit (other than a permit in respect of petroleum), whether in whole or in part, with the Registrar-General of Land.
 
-- **(10)** Every right, title, and interest held under a permit that has been surrendered under this section shall end in respect of the land to which the permit related, or in respect of that part of the land in relation to which the permit is surrendered, as the case may be, on the date on which the Secretary accepts the surrender.
+- **(9A)** Subsection (9) applies only to permits granted before 21 August 2003.
+
+- **(10)** Every right, title, and interest held under a permit that has been surrendered under this section shall end in respect of the land to which the permit related, or in respect of that part of the land in relation to which the permit is surrendered, as the case may be, on the date on which the chief executive accepts the surrender.
 
 ## History
 
+- Section 40(1): replaced, on 24 May 2013, by section 32(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(2): replaced, on 24 May 2013, by section 32(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(2A): inserted, on 24 May 2013, by section 32(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(3): replaced, on 24 May 2013, by section 32(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(7A): inserted, on 24 May 2013, by section 32(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(8): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(9): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(9A): inserted, on 21 August 2003, by section 7 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 40(9A): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 40(10): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
