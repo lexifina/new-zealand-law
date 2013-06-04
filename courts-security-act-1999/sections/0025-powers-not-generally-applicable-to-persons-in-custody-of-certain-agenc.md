@@ -4,7 +4,7 @@
 
   - **(a)** persons in the custody of the Police:
 
-  - **(b)** persons in the custody of security officers under the Corrections Act 2004:
+  - **(b)** persons in the custody of security officers or officers under the Corrections Act 2004:
 
   - **(c)** persons who—
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 25(1)﻿(b): amended, on 4 June 2013, by section 47 of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 25(1)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

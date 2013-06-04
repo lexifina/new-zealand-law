@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Corrections Amendment Act 2013 (2013 No 5): section 47
+
 Policing Act 2008 (2008 No 72): section 116(a)﻿(vii)
 
 Court Martial Appeals Amendment Act 2007 (2007 No 99): section 35
