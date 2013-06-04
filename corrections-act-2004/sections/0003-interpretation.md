@@ -20,11 +20,7 @@
 
   - **(h)** any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury)
 
-  **authorised property** means any property that is—
-
-  - **(a)** specified in this Act or in regulations made under this Act as property that may be issued to a prisoner; and
-
-  - **(b)** kept by, or retained on behalf of, the prisoner in accordance with this Act and any regulations made under this Act
+  **authorised property** means property that is declared by rules made under section 45A as property that may be issued to a prisoner
 
   **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -158,6 +154,8 @@
 
   **Health and Disability Commissioner** includes any employee of the Commissioner
 
+  **health centre manager** means a person appointed as a health centre manager under section 19A and who is a medical practitioner or a nurse
+
   **hearing adjudicator** means a person designated as a hearing adjudicator under section 15
 
   **Independent Police Conduct Authority** includes any employee of the Authority
@@ -183,6 +181,8 @@
   **Minister** means the Minister of the Crown for the time being responsible for the department
 
   **monitor** means any person appointed under section 199E(1) or (2)
+
+  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
   **offender**—
 
@@ -392,7 +392,7 @@
 
   - **(f)** any article or thing that is in the possession of any person in contravention or intended contravention of section 128, section 129(a), section 129(aa), section 141, section 143, or section 144:
 
-  - **(fa)** any thing or substance that could be used to tamper with any sample that a prisoner is required to supply in accordance with a prescribed procedure under section 124:
+  - **(fa)** any thing or substance that could be used to tamper with or dilute or contaminate any sample that a prisoner is required to supply in accordance with a prescribed procedure under section 124:
 
   - **(g)** any offensive weapon within the meaning of section 202A of the Crimes Act 1961:
 
@@ -424,15 +424,18 @@
 
 - Section 3(1): amended, on 15 December 2005, by section 3 of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 3(1) *attendance for judicial purposes* paragraph (g): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 3(1) *authorised property*: replaced, on 4 June 2013, by section 4(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *contract prison*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) *family* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(1) *health centre manager*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *legal adviser* paragraph (a): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *monitor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) *nurse*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *offender* paragraph (c)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -450,3 +453,4 @@
 - Section 3(1) *unauthorised item* paragraph (c): substituted, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (f): amended, on 5 March 2013, by section 4(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (fa): inserted, on 3 April 2009, by section 4(7) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *unauthorised item* paragraph (fa): amended, on 4 June 2013, by section 4(4) of the Corrections Amendment Act 2013 (2013 No 5).

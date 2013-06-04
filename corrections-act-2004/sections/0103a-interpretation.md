@@ -1,9 +1,11 @@
 # Section 103A: Interpretation
 
-In this section and in sections 104 to 110A, unless the context otherwise requires,—
+In this section and in sections 104 to 110A, unless the context otherwise requires, **authorised person** means—
 
-**authorised officer** means a prison manager or an officer authorised by the manager to open and read mail for the purposes of sections 104 to 110A.
+- **(a)** a prison manager; or
+
+- **(b)** a staff member authorised by the manager, in writing, to read correspondence for the purpose of section 107.
 
 ## History
 
-- Section 103A: inserted, on 3 April 2009, by section 12 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 103A: replaced, on 4 June 2013, by section 24 of the Corrections Amendment Act 2013 (2013 No 5).

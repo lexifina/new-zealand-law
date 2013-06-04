@@ -22,7 +22,7 @@
 
   - **(e)** for any of the purposes of this section, taking evidence on oath or otherwise:
 
-  - **(f)** determining, under section 87(5), whether to authorise the use of a mechanical restraint for more than 24 hours:
+  - **(f)**
 
   - **(g)** dealing with offences against discipline in accordance with this Act and any regulations made under this Act:
 
@@ -52,4 +52,5 @@
 
 ## History
 
+- Section 19(4)(f): repealed, on 4 June 2013, by section 6 of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 19(7)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

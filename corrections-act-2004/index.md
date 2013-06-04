@@ -40,6 +40,7 @@
 - [Section 17: Appointment or engagement of security officers](sections/0017-appointment-or-engagement-of-security-officers.md)
 - [Section 18: Powers and functions of security officers](sections/0018-powers-and-functions-of-security-officers.md)
 - [Section 19: Visiting Justices](sections/0019-visiting-justices.md)
+- [Section 19A: Health centre managers](sections/0019a-health-centre-managers.md)
 - [Section 20: Medical officers](sections/0020-medical-officers.md)
 - [Section 21: Protection of officers in discharge of functions](sections/0021-protection-of-officers-in-discharge-of-functions.md)
 - [Section 22: Protection of members of Armed Forces](sections/0022-protection-of-members-of-armed-forces.md)
@@ -84,6 +85,7 @@
 - [Section 43: Authorised property](sections/0043-authorised-property.md)
 - [Section 44: Standard conditions of issue and transfer of issued items](sections/0044-standard-conditions-of-issue-and-transfer-of-issued-items.md)
 - [Section 45: Disposal and destruction of prisoner property](sections/0045-disposal-and-destruction-of-prisoner-property.md)
+- [Section 45A: Rules about authorised property](sections/0045a-rules-about-authorised-property.md)
 
 *Trust account and purchasing system*
 
@@ -126,6 +128,7 @@
 *Work and earnings*
 
 - [Section 66: Work and earnings](sections/0066-work-and-earnings.md)
+- [Section 66A: Self-employment](sections/0066a-self-employment.md)
 - [Section 67: Earnings of employed prisoner](sections/0067-earnings-of-employed-prisoner.md)
 - [Section 68: Application of money](sections/0068-application-of-money.md)
 
@@ -294,6 +297,8 @@
 
 #### Subpart 7: Miscellaneous
 
+> Heading: replaced, on 4 June 2013, by section 38 of the Corrections Amendment Act 2013 (2013 No 5).
+
 > Heading: inserted, on 5 March 2013, by section 39 of the Corrections Amendment Act 2013 (2013 No 5).
 
 > Heading: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
@@ -307,6 +312,8 @@
 > Heading: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 > Heading: inserted, on 3 April 2009, by section 34 of the Corrections Amendment Act 2009 (2009 No 3).
+
+> Heading: inserted, on 4 June 2013, by section 40 of the Corrections Amendment Act 2013 (2013 No 5).
 
 
 *Other rights of inspection*
@@ -323,9 +330,9 @@
 
 - [Section 164: Provision of information to persons under control or supervision](sections/0164-provision-of-information-to-persons-under-control-or-supervision.md)
 
-*Medical records*
+*Health records*
 
-- [Section 165: Medical records](sections/0165-medical-records.md)
+- [Section 165: Health records](sections/0165-health-records.md)
 
 *Escort services and courtroom custodial services*
 
@@ -405,6 +412,10 @@
 - [Section 189A: Interpretation](sections/0189a-interpretation.md)
 - [Section 189B: Detection, interception, etc, of radiocommunications within prison boundaries](sections/0189b-detection-interception-etc-of-radiocommunications-within-prison-bounda.md)
 - [Section 189C: Recordings of unauthorised communications](sections/0189c-recordings-of-unauthorised-communications.md)
+
+*Information associated with seized electronic communication devices*
+
+- [Section 189D: Chief executive may require electronic communications company to provide information to access contents of seized device](sections/0189d-chief-executive-may-require-electronic-communications-company-to-provi.md)
 
 *Annual report of department*
 

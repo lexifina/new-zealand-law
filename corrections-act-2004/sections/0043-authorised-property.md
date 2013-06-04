@@ -1,12 +1,12 @@
 # Section 43: Authorised property
 
-- **(1)** A prisoner may be issued with, or allowed to keep, any property declared to be authorised property by regulations made under this Act subject to—
+- **(1)** A prisoner may be issued with, or allowed to keep, authorised property subject to—
 
-  - **(a)** the condition described in section 44(1); and
+  - **(a)** any condition set out in rules made under section 45A; and
 
   - **(b)** any special conditions imposed by the prison manager relating to the use of the property; and
 
-  - **(c)** any condition set out in regulations made under this Act.
+  - **(c)** the condition described in section 44(1).
 
 - **(2)** Despite subsection (1), the prison manager may refuse to issue or allow a prisoner to keep an item of property if he or she has reasonable grounds to believe that—
 
@@ -40,4 +40,9 @@
 
   - **(b)** if the prisoner is detained in a Police jail and, in the opinion of the manager, having regard to the facilities available at the Police jail and the resources available, it is not practicable to allow the prisoner to keep the item; or
 
-  - **(c)** in any other circumstances specified in regulations made under this Act.
+  - **(c)** in any other circumstances specified in regulations made under this Act or rules made under section 45A.
+
+## History
+
+- Section 43(1): replaced, on 4 June 2013, by section 11(1) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 43(3)(c): amended, on 4 June 2013, by section 11(2) of the Corrections Amendment Act 2013 (2013 No 5).

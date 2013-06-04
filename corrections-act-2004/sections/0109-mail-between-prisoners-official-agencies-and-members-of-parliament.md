@@ -1,6 +1,6 @@
 # Section 109: Mail between prisoners, official agencies, and members of Parliament
 
-An authorised officer must not open any mail, read any correspondence, or withhold any mail that—
+A staff member must not open any mail and an authorised person must not read any correspondence and a prison manager must not withhold any mail that—
 
 - **(a)** is from a prisoner to an official agency; or
 
@@ -10,4 +10,4 @@ An authorised officer must not open any mail, read any correspondence, or withho
 
 ## History
 
-- Section 109: amended, on 3 April 2009, by section 17 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 109: replaced, on 4 June 2013, by section 28 of the Corrections Amendment Act 2013 (2013 No 5).

@@ -20,14 +20,25 @@
 
   - **(b)** must be used in a manner that minimises harm and discomfort to the prisoner.
 
-- **(5)** No prisoner may be kept under mechanical restraint for more than 24 hours except—
+- **(5)** A prison manager may authorise the use of a mechanical restraint on a prisoner for more than 24 hours only if, in the opinion of a medical officer, continued restraint is necessary to protect the prisoner from self-harm.
 
-  - **(a)** under an order in writing signed by a Visiting Justice specifying the reasons for the restraint and the time during which the prisoner is to be kept under restraint; or
+- **(5A)** An authorisation under subsection (5) must—
 
-  - **(b)** if permitted by regulations made under this Act.
+  - **(a)** be in writing; and
+
+  - **(b)** specify the type of restraint to be used; and
+
+  - **(c)** specify the time during which the prisoner is to be kept under restraint; and
+
+  - **(d)** include a record of the medical officer's opinion that the restraint is necessary to protect the prisoner from self-harm.
 
 - **(6)** Despite subsections (1) to (4), chains and irons may not be fitted or attached—
 
   - **(a)** to a prisoner's neck or torso, in any circumstances; or
 
   - **(b)** to a prisoner's leg unless, for medical reasons, any other form of restraint would be impractical.
+
+## History
+
+- Section 87(5): replaced, on 4 June 2013, by section 21 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 87(5A): inserted, on 4 June 2013, by section 21 of the Corrections Amendment Act 2013 (2013 No 5).

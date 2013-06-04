@@ -1,10 +1,8 @@
 # Section 120: Destruction of recordings
 
-- **(1)** The chief executive must take all practicable steps to ensure that every recording of a prisoner call held by the chief executive is destroyed, or completely erased,—
+- **(1)** The chief executive must take all practicable steps to ensure that every recording of a prisoner call held by the chief executive is destroyed or completely erased,—
 
-  - **(a)** on or before the expiration of the period of 6 months after the call was made; or
-
-  - **(b)** as soon after that expiration as it appears that no information contained in it would be likely to be—
+  - **(a)** not later than 2 years after the call was made unless the chief executive has within that time considered that the information contained in the recording is likely to be—
 
     - **(i)** required for the purposes of an investigation into an offence or possible offence; or
 
@@ -14,7 +12,9 @@
 
     - **(iv)** required to be disclosed under the Privacy Act 1993; or
 
-  - **(c)** despite anything in paragraph (a) or paragraph (b), if required by any regulations made under this Act.
+  - **(b)** within a time prescribed in regulations (being a time not later than 2 years after the call was made) if any circumstances prescribed in regulations apply.
+
+- **(1A)** If a recording of a prisoner call is held by the chief executive for any reason specified in subsection (1)(a), the chief executive must, as soon as he or she is satisfied that the information contained in the recording is no longer likely to be required for that reason, take all practicable steps to ensure the recording is destroyed or completely erased.
 
 - **(2)** Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the Privacy Act 1993 in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
 
@@ -35,3 +35,8 @@
 - **(6)** If this subsection applies, an authorised person may arrange for the recording or recordings that are not required to be destroyed or completely erased to be copied, so that the copy or copies may be retained and all the recordings may be destroyed or completely erased.
 
 - **(7)** Any copy made in accordance with subsection (6) is admissible in evidence to the same extent that the destroyed recording it is a copy of would have been.
+
+## History
+
+- Section 120(1): replaced, on 4 June 2013, by section 31 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(1A): inserted, on 4 June 2013, by section 31 of the Corrections Amendment Act 2013 (2013 No 5).

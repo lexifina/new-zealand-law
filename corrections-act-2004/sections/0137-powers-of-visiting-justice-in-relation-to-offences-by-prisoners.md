@@ -6,11 +6,13 @@
 
 - **(3)** If, at any hearing under this section, the Visiting Justice finds the offence proved, he or she may impose 1 or more of the following penalties:
 
-  - **(a)** forfeiture or postponement of privileges for any period not exceeding 3 months:
+  - **(a)** forfeiture or postponement of all or any privileges for any period not exceeding 3 months:
 
   - **(b)** forfeiture of earnings for any period not exceeding 3 months:
 
   - **(c)** confinement in a cell for any period not exceeding 15 days.
+
+- **(3A)** The Visiting Justice must take into account the prisoner's circumstances before imposing any forfeiture or postponement of privileges under subsection (3)(a).
 
 - **(4)** If the offence proved is—
 
@@ -34,4 +36,6 @@
 
 ## History
 
+- Section 137(3)(a): amended, on 4 June 2013, by section 37(1) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 137(3A): inserted, on 4 June 2013, by section 37(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 137(4)(a): substituted, on 3 April 2009, by section 24 of the Corrections Amendment Act 2009 (2009 No 3).

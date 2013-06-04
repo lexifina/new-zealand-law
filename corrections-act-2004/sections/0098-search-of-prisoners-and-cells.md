@@ -32,7 +32,7 @@
 
   - **(a)** immediately before the prisoner is locked in a cell to undergo a penalty of cell confinement imposed under subpart 5 of Part 2:
 
-  - **(b)** on the return of the prisoner to the prison:
+  - **(b)** on the return of the prisoner to the prison after the prisoner is temporarily released from custody:
 
   - **(c)** on the return of the prisoner from work or from a part of the prison that is not supervised:
 
@@ -62,21 +62,43 @@
 
   - **(a)** on first being admitted to a prison; and
 
-  - **(b)** immediately before being transferred to another prison; and
+  - **(b)** on the return of the prisoner to the prison—
+
+    - **(i)** after the prisoner has been outside the prison in the control of an officer, probation officer, or staff member who is not an officer; but
+
+    - **(ii)** not if the prisoner is returning to the prison from work; and
 
   - **(c)** on being received in a prison on transfer from another prison.
 
+- **(7A)** Every prisoner who is subject to a direction under section 60(1)(b) because of risk of self-harm must be required to undergo a strip search conducted by an officer—
+
+  - **(a)** when the prisoner is first placed in a segregation area pursuant to the direction; and
+
+  - **(b)** each time the prisoner is returned to the segregation area after the prisoner has been in a part of the prison that is used by prisoners who are not subject to a segregation direction.
+
+- **(7B)** In this subsection and subsection (7A),—
+
+  **segregation area** means any confined area of the prison for the accommodation of prisoners who are subject to a segregation direction
+
+  **segregation direction** means any direction under section 60.
+
 - **(8)** A prisoner who is required under section 124 (other than in the situation referred to in section 124(2)(d)) to submit to a prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs or consumed alcohol, or both, may, immediately before the prisoner supplies a sample in accordance with that procedure, be required to undergo a strip search conducted by an officer, but only if—
 
-  - **(a)** the nature of the prescribed procedure is such that there is a risk that the prisoner may tamper with the sample; and
+  - **(a)** the nature of the prescribed procedure is such that there is a risk that the prisoner may dilute, contaminate, or otherwise tamper with the sample; and
 
-  - **(b)** a strip search is necessary to ensure that such tampering does not occur.
+  - **(b)** a strip search is necessary to ensure that such dilution, contamination, or tampering does not occur.
 
 - **(9)** An officer may conduct an x-ray search of a prisoner in the prescribed manner if the officer has reasonable grounds to believe that the prisoner has an unauthorised item concealed in or around the prisoner's body.
 
 ## History
 
+- Section 98(6)(b): amended, on 4 June 2013, by section 23(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(6)(g): amended, on 3 April 2009, by section 10(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)(g)(iv): added, on 3 April 2009, by section 10(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(6)(j): added, on 3 April 2009, by section 10(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(7)(b): replaced, on 4 June 2013, by section 23(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(7A): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(7B): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(8): amended, on 3 April 2009, by section 10(4) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(8)(a): amended, on 4 June 2013, by section 23(4) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(8)(b): amended, on 4 June 2013, by section 23(5) of the Corrections Amendment Act 2013 (2013 No 5).
