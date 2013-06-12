@@ -1,0 +1,8 @@
+# Schedule 4: Ngā pae maunga: Joint cultural redress properties
+
+*Made under s 72*
+
+| *Name of property* |  | *Description* |  | *Encumbrances* |
+| --- | --- | --- | --- | --- |
+| Ōtanewainuku |  | 35.5 hectares, approximately, being Part Section 3 Block XVI Ōtanewainuku Survey District. Part *Gazette* 1947 page 481. Subject to survey.52.5 hectares, approximately, being Part Section 4 Block XVI Ōtanewainuku Survey District. Part *Gazette* 1920 page 2119. Subject to survey.27.0 hectares, approximately, being Part Te Puke Block. Part *Gazette* 1879 page 781. Subject to survey.5.0 hectares, approximately, being Part Waitaha 1. Part *Gazette* 1884 page 238.As shown on deed plan OTS-075-21. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977.Subject to an unregistered guiding permit with concession number PAC 04-06-40 to Golden Fern Trust (dated 22/9/10).Subject to an unregistered guiding permit with concession number PAC 10-06-229 to Black Sheep Touring Company Ltd (dated 19/10/07).Subject to an easement in gross in favour of the Minister of Conservation referred to in section 74.Subject to a memorandum of understanding with the Kokako Trust with number DOCDM 382280 (dated 21/5/09). |
+| Pūwhenua |  | 52.0 hectares, approximately, being Part Lot 4 DPS 85782. Part Computer Freehold Register SA68A/371. Subject to survey.15.5 hectares, approximately, being Part Section 5 Block XIV Ōtanewainuku Survey District. Part *Gazette* 1940 page 1059. Subject to survey.As shown on deed plan OTS-075-22. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977. |
