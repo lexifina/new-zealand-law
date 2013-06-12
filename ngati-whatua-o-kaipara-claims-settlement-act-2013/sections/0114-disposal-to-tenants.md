@@ -1,0 +1,13 @@
+# Section 114: Disposal to tenants
+
+The Crown may dispose of RFR land—
+
+- **(a)** that was held on the RFR date for education purposes to a person who, immediately before the disposal, is a tenant of the land or of all or part of a building on the land; or
+
+- **(b)** under section 67 of the Land Act 1948, if the disposal is to a lessee under a lease of the land granted,—
+
+  - **(i)** before the RFR date; or
+
+  - **(ii)** on or after the RFR date for that land as a renewal of a lease granted before that date; or
+
+- **(c)** under section 93(4) of the Land Act 1948.
