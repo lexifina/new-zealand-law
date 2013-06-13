@@ -6,7 +6,7 @@
 
   - **(b)** a plan or policy of a council under the Local Government Act 2002, except a funding impact statement in an annual plan or a long-term plan:
 
-  - **(c)** a regional land transport strategy or regional land transport programme under the Land Transport Management Act 2003:
+  - **(c)** a regional land transport plan under the Land Transport Management Act 2003:
 
   - **(d)** all or any of the following:
 
@@ -49,3 +49,7 @@
 - **(6)** The Minister may, by public notice, vary or revoke a notice given under subsection (1), (2), or (4).
 
 - **(7)** No compensation is payable under this Act in respect of any action taken under this section.
+
+## History
+
+- Section 27(1)(c): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

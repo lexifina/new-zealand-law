@@ -6,11 +6,11 @@
 
   - **(a)** annual plans, long-term plans, and triennial agreements under the Local Government Act 2002, except a funding impact statement in an annual plan or a long-term plan:
 
-  - **(b)** regional land transport strategies and regional land transport programmes under the Land Transport Management Act 2003:
+  - **(b)** regional land transport plans under the Land Transport Management Act 2003:
 
   - **(c)** the New Zealand Transport Agency's recommendations under section 18I of the Land Transport Management Act 2003:
 
-  - **(d)** regional public transport plans adopted under section 9 of the Public Transport Management Act 2008:
+  - **(d)** regional public transport plans adopted under section 119 of the Land Transport Management Act 2003 or section 9 of the Public Transport Management Act 2008:
 
   - **(e)** all or any of the following:
 
@@ -35,3 +35,8 @@
 - **(4)** If required by a Recovery Plan, the responsible entity must amend the instrument to give effect to the provisions of the Recovery Plan.
 
 - **(5)** A responsible entity must make the amendments referred to in subsection (4) in accordance with a process (if any) determined by the Minister.
+
+## History
+
+- Section 26(2)(b): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 26(2)(d): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
