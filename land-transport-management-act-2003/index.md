@@ -29,13 +29,15 @@
 
 > Heading: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
+> Heading: amended, on 13 June 2013, by section 11 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
 > Heading: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Heading: inserted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 December 2004, by section 17(a) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+> Heading: repealed, on 1 December 2004, by section 17(a) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
-> Heading: repealed, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+> Heading: repealed, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
 
 *National land transport fund*
@@ -48,22 +50,23 @@
 - [Section 10: National land transport fund](sections/0010-national-land-transport-fund.md)
 - [Section 11: Annual report on national land transport fund](sections/0011-annual-report-on-national-land-transport-fund.md)
 
-*Regional land transport programmes*
+*Regional land transport plans*
 
-- [Section 12: Overview of regional land transport programmes](sections/0012-overview-of-regional-land-transport-programmes.md)
+- [Section 12: Overview of regional land transport programmes](sections/0012-overview-of-regional-land-transport-programmes.md) *(repealed)*
 - [Section 12A: Authority's land transport programme](sections/0012a-authority-s-land-transport-programme.md) *(repealed)*
-- [Section 13: Responsibility for preparing and approving regional land transport programmes](sections/0013-responsibility-for-preparing-and-approving-regional-land-transport-pro.md)
-- [Section 14: Core requirements of regional land transport programmes prepared by regional transport committees](sections/0014-core-requirements-of-regional-land-transport-programmes-prepared-by-re.md)
-- [Section 15: Core requirements of regional land transport programmes prepared by Auckland Transport](sections/0015-core-requirements-of-regional-land-transport-programmes-prepared-by-au.md)
-- [Section 16: Form and content of regional land transport programmes (for regions other than Auckland)](sections/0016-form-and-content-of-regional-land-transport-programmes-for-regions-oth.md)
-- [Section 17: Form and content of Auckland Transport's regional land transport programmes](sections/0017-form-and-content-of-auckland-transport-s-regional-land-transport-progr.md)
+- [Section 13: Responsibility for preparing and approving regional land transport plans](sections/0013-responsibility-for-preparing-and-approving-regional-land-transport-pla.md)
+- [Section 14: Core requirements of regional land transport plans](sections/0014-core-requirements-of-regional-land-transport-plans.md)
+- [Section 15: Core requirements of regional land transport programmes prepared by Auckland Transport](sections/0015-core-requirements-of-regional-land-transport-programmes-prepared-by-au.md) *(repealed)*
+- [Section 16: Form and content of regional land transport plans](sections/0016-form-and-content-of-regional-land-transport-plans.md)
+- [Section 17: Form and content of Auckland Transport's regional land transport programmes](sections/0017-form-and-content-of-auckland-transport-s-regional-land-transport-progr.md) *(repealed)*
 - [Section 18: Consultation requirements](sections/0018-consultation-requirements.md)
-- [Section 18A: Consultation principles](sections/0018a-consultation-principles.md)
-- [Section 18B: Process for approving regional land transport programmes prepared by regional transport committees](sections/0018b-process-for-approving-regional-land-transport-programmes-prepared-by-r.md)
-- [Section 18C: Auckland Transport must give Agency reasons for not including in its regional land transport programme activities or combinations of activities proposed by Agency](sections/0018c-auckland-transport-must-give-agency-reasons-for-not-including-in-its-r.md)
-- [Section 18D: Variation of regional land transport programmes](sections/0018d-variation-of-regional-land-transport-programmes.md)
+- [Section 18A: Combining consultation processes](sections/0018a-combining-consultation-processes.md)
+- [Section 18B: Process for approving regional land transport plans prepared for regional councils](sections/0018b-process-for-approving-regional-land-transport-plans-prepared-for-regio.md)
+- [Section 18C: Reasons for not including activities in Auckland's regional land transport plan](sections/0018c-reasons-for-not-including-activities-in-auckland-s-regional-land-trans.md)
+- [Section 18CA: Review of regional land transport plans](sections/0018ca-review-of-regional-land-transport-plans.md)
+- [Section 18D: Variation of regional land transport plans](sections/0018d-variation-of-regional-land-transport-plans.md)
 - [Section 18E: Changes to certain activities or combinations of activities](sections/0018e-changes-to-certain-activities-or-combinations-of-activities.md)
-- [Section 18F: Availability of regional land transport programmes](sections/0018f-availability-of-regional-land-transport-programmes.md)
+- [Section 18F: Availability of regional land transport plans](sections/0018f-availability-of-regional-land-transport-plans.md)
 - [Section 18G: Separate consultation with Māori on particular activities](sections/0018g-separate-consultation-with-maori-on-particular-activities.md)
 - [Section 18H: Māori contribution to decision making](sections/0018h-maori-contribution-to-decision-making.md)
 
@@ -77,7 +80,7 @@
 
 *National land transport programme*
 
-- [Section 19: Overview of national land transport programme](sections/0019-overview-of-national-land-transport-programme.md)
+- [Section 19: Overview of national land transport programme](sections/0019-overview-of-national-land-transport-programme.md) *(repealed)*
 - [Section 19A: Responsibility for preparing and adopting national land transport programme](sections/0019a-responsibility-for-preparing-and-adopting-national-land-transport-prog.md)
 - [Section 19B: Core requirements for national land transport programme](sections/0019b-core-requirements-for-national-land-transport-programme.md)
 - [Section 19C: Content of national land transport programme](sections/0019c-content-of-national-land-transport-programme.md)
@@ -125,12 +128,12 @@
 
 *General provisions*
 
-- [Section 35: Needs of transport disadvantaged must be considered](sections/0035-needs-of-transport-disadvantaged-must-be-considered.md)
+- [Section 35: Needs of transport-disadvantaged must be considered](sections/0035-needs-of-transport-disadvantaged-must-be-considered.md)
 - [Section 36: Agency may reduce, refuse, or withhold payments in certain cases](sections/0036-agency-may-reduce-refuse-or-withhold-payments-in-certain-cases.md)
 - [Section 37: Disputes](sections/0037-disputes.md)
 - [Section 38: Provision of information](sections/0038-provision-of-information.md)
 - [Section 38AA: Duty to co-operate](sections/0038aa-duty-to-co-operate.md)
-- [Section 38A: Good reasons for refusing to supply requested information](sections/0038a-good-reasons-for-refusing-to-supply-requested-information.md)
+- [Section 38A: Good reasons for refusing to supply requested information](sections/0038a-good-reasons-for-refusing-to-supply-requested-information.md) *(repealed)*
 
 *Infrastructure Auckland*
 
@@ -138,14 +141,18 @@
 
 *Diversion of excise duty and excise-equivalent duty to national land transport fund*
 
-- [Section 40: Apportionment of excise duty and excise-equivalent duty](sections/0040-apportionment-of-excise-duty-and-excise-equivalent-duty.md)
+- [Section 40: Apportionment of excise duty and excise-equivalent duty](sections/0040-apportionment-of-excise-duty-and-excise-equivalent-duty.md) *(repealed)*
 - [Section 41: Refund of excise duty, excise-equivalent duty, and GST](sections/0041-refund-of-excise-duty-excise-equivalent-duty-and-gst.md)
 - [Section 42: Procedure for obtaining refund](sections/0042-procedure-for-obtaining-refund.md)
 - [Section 43: Offence and penalty](sections/0043-offence-and-penalty.md)
 - [Section 44: Consequential repeal](sections/0044-consequential-repeal.md)
 - [Section 45: Regulations relating to sections 41 and 42](sections/0045-regulations-relating-to-sections-41-and-42.md)
 
-#### Subpart 2: Road tolling schemes and concession agreements
+#### Subpart 2: Road tolling schemes
+
+> Subpart 2 heading: amended, on 13 June 2013, by section 39 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+> Heading: replaced, on 13 June 2013, by section 48 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 
 *Road tolling schemes*
@@ -153,7 +160,7 @@
 - [Section 46: Authority to establish road tolling scheme](sections/0046-authority-to-establish-road-tolling-scheme.md)
 - [Section 47: When tolling power is exercisable](sections/0047-when-tolling-power-is-exercisable.md)
 - [Section 48: Procedure for recommending making of order under section 46](sections/0048-procedure-for-recommending-making-of-order-under-section-46.md)
-- [Section 49: Consultation requirements](sections/0049-consultation-requirements.md)
+- [Section 49: Consultation requirements](sections/0049-consultation-requirements.md) *(repealed)*
 - [Section 50: Privacy](sections/0050-privacy.md)
 - [Section 51: Payment of tolls](sections/0051-payment-of-tolls.md)
 - [Section 52: Who is liable to pay toll](sections/0052-who-is-liable-to-pay-toll.md)
@@ -161,153 +168,153 @@
 - [Section 54: Offences and penalties](sections/0054-offences-and-penalties.md)
 - [Section 55: Application of Fair Trading Act 1986](sections/0055-application-of-fair-trading-act-1986.md)
 
-*Concession agreements for roads*
+*Delegation*
 
-- [Section 56: Concession agreements](sections/0056-concession-agreements.md)
-- [Section 57: When concession agreement may be entered into](sections/0057-when-concession-agreement-may-be-entered-into.md)
-- [Section 58: Approval process and relationship to national land transport programme](sections/0058-approval-process-and-relationship-to-national-land-transport-programme.md)
-- [Section 59: Consultation requirements](sections/0059-consultation-requirements.md)
-- [Section 60: Terms of concession agreements](sections/0060-terms-of-concession-agreements.md)
-- [Section 61: Delegation of roading functions and powers to concessionaires](sections/0061-delegation-of-roading-functions-and-powers-to-concessionaires.md)
+- [Section 56: Concession agreements](sections/0056-concession-agreements.md) *(repealed)*
+- [Section 57: When concession agreement may be entered into](sections/0057-when-concession-agreement-may-be-entered-into.md) *(repealed)*
+- [Section 58: Approval process and relationship to national land transport programme](sections/0058-approval-process-and-relationship-to-national-land-transport-programme.md) *(repealed)*
+- [Section 59: Consultation requirements](sections/0059-consultation-requirements.md) *(repealed)*
+- [Section 60: Terms of concession agreements](sections/0060-terms-of-concession-agreements.md) *(repealed)*
+- [Section 61: Delegation of roading functions and powers](sections/0061-delegation-of-roading-functions-and-powers.md)
 - [Section 62: Effect of delegation under section 61](sections/0062-effect-of-delegation-under-section-61.md)
 - [Section 63: Leasing](sections/0063-leasing.md)
 - [Section 64: Registration of leases](sections/0064-registration-of-leases.md)
 
 *Enforcement of this Part and other land transport legislation*
 
-- [Section 65: This Part and other land transport legislation enforceable in relation to concession roads and toll roads](sections/0065-this-part-and-other-land-transport-legislation-enforceable-in-relation.md)
+- [Section 65: This Part and other land transport legislation enforceable in relation to toll roads](sections/0065-this-part-and-other-land-transport-legislation-enforceable-in-relation.md)
 
 #### Subpart 3: Regional fuel tax
 
-> Subpart 3: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 3: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 54 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 
 *Preliminary provisions*
 
-- [Section 65A: Overview of subpart](sections/0065a-overview-of-subpart.md)
-- [Section 65B: Purposes of subpart](sections/0065b-purposes-of-subpart.md)
-- [Section 65C: Interpretation](sections/0065c-interpretation.md)
-- [Section 65D: Application of subpart](sections/0065d-application-of-subpart.md)
+- [Section 65A: Overview of subpart](sections/0065a-overview-of-subpart.md) *(repealed)*
+- [Section 65B: Purposes of subpart](sections/0065b-purposes-of-subpart.md) *(repealed)*
+- [Section 65C: Interpretation](sections/0065c-interpretation.md) *(repealed)*
+- [Section 65D: Application of subpart](sections/0065d-application-of-subpart.md) *(repealed)*
 
 *Regional fuel tax schemes*
 
-- [Section 65E: Preparation of proposed regional fuel tax scheme](sections/0065e-preparation-of-proposed-regional-fuel-tax-scheme.md)
-- [Section 65F: Capital projects](sections/0065f-capital-projects.md)
-- [Section 65G: General information about proposed regional fuel tax scheme](sections/0065g-general-information-about-proposed-regional-fuel-tax-scheme.md)
-- [Section 65H: Persons that must be consulted](sections/0065h-persons-that-must-be-consulted.md)
-- [Section 65I: Consultation principles and procedures](sections/0065i-consultation-principles-and-procedures.md)
-- [Section 65J: Proposed regional fuel tax scheme to be lodged with relevant regional council](sections/0065j-proposed-regional-fuel-tax-scheme-to-be-lodged-with-relevant-regional.md)
-- [Section 65K: Relevant regional council’s decision concerning proposed regional fuel tax scheme](sections/0065k-relevant-regional-councils-decision-concerning-proposed-regional-fuel.md)
-- [Section 65L: Functions of Agency under this subpart](sections/0065l-functions-of-agency-under-this-subpart.md)
-- [Section 65M: Additional capital projects may be included in proposed regional fuel tax scheme for Auckland](sections/0065m-additional-capital-projects-may-be-included-in-proposed-regional-fuel.md)
-- [Section 65N: Decisions of Ministers concerning proposed regional fuel tax scheme](sections/0065n-decisions-of-ministers-concerning-proposed-regional-fuel-tax-scheme.md)
-- [Section 65O: Order in Council establishing regional fuel tax scheme](sections/0065o-order-in-council-establishing-regional-fuel-tax-scheme.md)
-- [Section 65P: Procedure for recommending making of Order in Council under section 65O(1)](sections/0065p-procedure-for-recommending-making-of-order-in-council-under-section-65.md)
+- [Section 65E: Preparation of proposed regional fuel tax scheme](sections/0065e-preparation-of-proposed-regional-fuel-tax-scheme.md) *(repealed)*
+- [Section 65F: Capital projects](sections/0065f-capital-projects.md) *(repealed)*
+- [Section 65G: General information about proposed regional fuel tax scheme](sections/0065g-general-information-about-proposed-regional-fuel-tax-scheme.md) *(repealed)*
+- [Section 65H: Persons that must be consulted](sections/0065h-persons-that-must-be-consulted.md) *(repealed)*
+- [Section 65I: Consultation principles and procedures](sections/0065i-consultation-principles-and-procedures.md) *(repealed)*
+- [Section 65J: Proposed regional fuel tax scheme to be lodged with relevant regional council](sections/0065j-proposed-regional-fuel-tax-scheme-to-be-lodged-with-relevant-regional.md) *(repealed)*
+- [Section 65K: Relevant regional council’s decision concerning proposed regional fuel tax scheme](sections/0065k-relevant-regional-councils-decision-concerning-proposed-regional-fuel.md) *(repealed)*
+- [Section 65L: Functions of Agency under this subpart](sections/0065l-functions-of-agency-under-this-subpart.md) *(repealed)*
+- [Section 65M: Additional capital projects may be included in proposed regional fuel tax scheme for Auckland](sections/0065m-additional-capital-projects-may-be-included-in-proposed-regional-fuel.md) *(repealed)*
+- [Section 65N: Decisions of Ministers concerning proposed regional fuel tax scheme](sections/0065n-decisions-of-ministers-concerning-proposed-regional-fuel-tax-scheme.md) *(repealed)*
+- [Section 65O: Order in Council establishing regional fuel tax scheme](sections/0065o-order-in-council-establishing-regional-fuel-tax-scheme.md) *(repealed)*
+- [Section 65P: Procedure for recommending making of Order in Council under section 65O(1)](sections/0065p-procedure-for-recommending-making-of-order-in-council-under-section-65.md) *(repealed)*
 
 *Review of regional fuel tax scheme*
 
-- [Section 65Q: Review of regional fuel tax scheme](sections/0065q-review-of-regional-fuel-tax-scheme.md)
-- [Section 65R: Variation of allocation of regional fuel tax revenue between capital projects](sections/0065r-variation-of-allocation-of-regional-fuel-tax-revenue-between-capital-p.md)
-- [Section 65S: Replacement of regional fuel tax scheme](sections/0065s-replacement-of-regional-fuel-tax-scheme.md)
+- [Section 65Q: Review of regional fuel tax scheme](sections/0065q-review-of-regional-fuel-tax-scheme.md) *(repealed)*
+- [Section 65R: Variation of allocation of regional fuel tax revenue between capital projects](sections/0065r-variation-of-allocation-of-regional-fuel-tax-revenue-between-capital-p.md) *(repealed)*
+- [Section 65S: Replacement of regional fuel tax scheme](sections/0065s-replacement-of-regional-fuel-tax-scheme.md) *(repealed)*
 
 *Collection of regional fuel tax*
 
-- [Section 65T: When power to collect regional fuel tax is exercisable](sections/0065t-when-power-to-collect-regional-fuel-tax-is-exercisable.md)
-- [Section 65U: Persons who must pay regional fuel tax](sections/0065u-persons-who-must-pay-regional-fuel-tax.md)
-- [Section 65V: Returns](sections/0065v-returns.md)
-- [Section 65W: Confirmation of tax](sections/0065w-confirmation-of-tax.md)
-- [Section 65X: Assessment presumed to be correct](sections/0065x-assessment-presumed-to-be-correct.md)
-- [Section 65Y: Appeal against assessment](sections/0065y-appeal-against-assessment.md)
+- [Section 65T: When power to collect regional fuel tax is exercisable](sections/0065t-when-power-to-collect-regional-fuel-tax-is-exercisable.md) *(repealed)*
+- [Section 65U: Persons who must pay regional fuel tax](sections/0065u-persons-who-must-pay-regional-fuel-tax.md) *(repealed)*
+- [Section 65V: Returns](sections/0065v-returns.md) *(repealed)*
+- [Section 65W: Confirmation of tax](sections/0065w-confirmation-of-tax.md) *(repealed)*
+- [Section 65X: Assessment presumed to be correct](sections/0065x-assessment-presumed-to-be-correct.md) *(repealed)*
+- [Section 65Y: Appeal against assessment](sections/0065y-appeal-against-assessment.md) *(repealed)*
 
 *Distribution of proceeds of regional fuel tax*
 
-- [Section 65Z: Accounting for regional fuel tax](sections/0065z-accounting-for-regional-fuel-tax.md)
-- [Section 65ZA: Regional fuel tax disbursement account](sections/0065za-regional-fuel-tax-disbursement-account.md)
+- [Section 65Z: Accounting for regional fuel tax](sections/0065z-accounting-for-regional-fuel-tax.md) *(repealed)*
+- [Section 65ZA: Regional fuel tax disbursement account](sections/0065za-regional-fuel-tax-disbursement-account.md) *(repealed)*
 
 *Refunds*
 
-- [Section 65ZB: Refund of regional fuel tax](sections/0065zb-refund-of-regional-fuel-tax.md)
-- [Section 65ZC: Procedure for obtaining refund](sections/0065zc-procedure-for-obtaining-refund.md)
+- [Section 65ZB: Refund of regional fuel tax](sections/0065zb-refund-of-regional-fuel-tax.md) *(repealed)*
+- [Section 65ZC: Procedure for obtaining refund](sections/0065zc-procedure-for-obtaining-refund.md) *(repealed)*
 
 *Miscellaneous*
 
-- [Section 65ZD: Offences and penalties](sections/0065zd-offences-and-penalties.md)
-- [Section 65ZE: Regulations](sections/0065ze-regulations.md)
+- [Section 65ZD: Offences and penalties](sections/0065zd-offences-and-penalties.md) *(repealed)*
+- [Section 65ZE: Regulations](sections/0065ze-regulations.md) *(repealed)*
 
 ### Part 3: Land transport strategic documents
 
 > Part 3: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: replaced, on 13 June 2013, by section 55(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
-> Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-> Heading: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 13 June 2013, by section 56 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 > Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
+> Heading: repealed, on 13 June 2013, by section 56 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
 > Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
-*National land transport strategy*
+*GPS on land transport*
 
-- [Section 66: Overview of national land transport strategy](sections/0066-overview-of-national-land-transport-strategy.md)
-- [Section 67: Responsibility for completing national land transport strategy](sections/0067-responsibility-for-completing-national-land-transport-strategy.md)
-- [Section 68: Core requirements of national land transport strategy](sections/0068-core-requirements-of-national-land-transport-strategy.md)
-- [Section 69: Form and content of national land transport strategy](sections/0069-form-and-content-of-national-land-transport-strategy.md)
-- [Section 70: Procedure for completing national land transport strategy](sections/0070-procedure-for-completing-national-land-transport-strategy.md)
-- [Section 71: Availability of national land transport strategy](sections/0071-availability-of-national-land-transport-strategy.md)
-- [Section 72: Effect of national land transport strategy](sections/0072-effect-of-national-land-transport-strategy.md)
+- [Section 66: Minister must issue GPS on land transport](sections/0066-minister-must-issue-gps-on-land-transport.md)
+- [Section 67: Preparation or review of GPS on land transport](sections/0067-preparation-or-review-of-gps-on-land-transport.md)
+- [Section 68: Content of GPS on land transport](sections/0068-content-of-gps-on-land-transport.md)
+- [Section 69: Status of GPS on land transport](sections/0069-status-of-gps-on-land-transport.md)
+- [Section 70: Agency to give effect to GPS on land transport in respect of funding of land transport system](sections/0070-agency-to-give-effect-to-gps-on-land-transport-in-respect-of-funding-o.md)
+- [Section 71: Availability of GPS on land transport](sections/0071-availability-of-gps-on-land-transport.md)
+- [Section 72: Effect of national land transport strategy](sections/0072-effect-of-national-land-transport-strategy.md) *(repealed)*
 
 *Regional land transport strategies*
 
-- [Section 73: Overview of regional land transport strategy](sections/0073-overview-of-regional-land-transport-strategy.md)
-- [Section 74: Responsibility for preparing and approving regional land transport strategies](sections/0074-responsibility-for-preparing-and-approving-regional-land-transport-str.md)
+- [Section 73: Overview of regional land transport strategy](sections/0073-overview-of-regional-land-transport-strategy.md) *(repealed)*
+- [Section 74: Responsibility for preparing and approving regional land transport strategies](sections/0074-responsibility-for-preparing-and-approving-regional-land-transport-str.md) *(repealed)*
 
 *Transit*
 
-- [Section 75: Core requirements for regional land transport strategies](sections/0075-core-requirements-for-regional-land-transport-strategies.md)
-- [Section 76: Other matters that must be taken into account](sections/0076-other-matters-that-must-be-taken-into-account.md)
-- [Section 77: Contents of regional land transport strategies](sections/0077-contents-of-regional-land-transport-strategies.md)
-- [Section 78: Consultation requirements](sections/0078-consultation-requirements.md)
-- [Section 79: Process for approving regional land transport strategies](sections/0079-process-for-approving-regional-land-transport-strategies.md)
-- [Section 80: Availability of regional land transport strategy](sections/0080-availability-of-regional-land-transport-strategy.md)
-- [Section 81: Variation of regional land transport strategy](sections/0081-variation-of-regional-land-transport-strategy.md)
-- [Section 82: Effect of regional land transport strategies](sections/0082-effect-of-regional-land-transport-strategies.md)
-- [Section 83: Progress reports on regional land transport strategy](sections/0083-progress-reports-on-regional-land-transport-strategy.md)
+- [Section 75: Core requirements for regional land transport strategies](sections/0075-core-requirements-for-regional-land-transport-strategies.md) *(repealed)*
+- [Section 76: Other matters that must be taken into account](sections/0076-other-matters-that-must-be-taken-into-account.md) *(repealed)*
+- [Section 77: Contents of regional land transport strategies](sections/0077-contents-of-regional-land-transport-strategies.md) *(repealed)*
+- [Section 78: Consultation requirements](sections/0078-consultation-requirements.md) *(repealed)*
+- [Section 79: Process for approving regional land transport strategies](sections/0079-process-for-approving-regional-land-transport-strategies.md) *(repealed)*
+- [Section 80: Availability of regional land transport strategy](sections/0080-availability-of-regional-land-transport-strategy.md) *(repealed)*
+- [Section 81: Variation of regional land transport strategy](sections/0081-variation-of-regional-land-transport-strategy.md) *(repealed)*
+- [Section 82: Effect of regional land transport strategies](sections/0082-effect-of-regional-land-transport-strategies.md) *(repealed)*
+- [Section 83: Progress reports on regional land transport strategy](sections/0083-progress-reports-on-regional-land-transport-strategy.md) *(repealed)*
 
 *GPS*
 
-- [Section 84: Overview of GPS](sections/0084-overview-of-gps.md)
-- [Section 85: Status of GPS](sections/0085-status-of-gps.md)
-- [Section 86: Minister must issue GPS before national land transport programme](sections/0086-minister-must-issue-gps-before-national-land-transport-programme.md)
-- [Section 87: Preparation of GPS](sections/0087-preparation-of-gps.md)
+- [Section 84: Overview of GPS](sections/0084-overview-of-gps.md) *(repealed)*
+- [Section 85: Status of GPS](sections/0085-status-of-gps.md) *(repealed)*
+- [Section 86: Minister must issue GPS before national land transport programme](sections/0086-minister-must-issue-gps-before-national-land-transport-programme.md) *(repealed)*
+- [Section 87: Preparation of GPS](sections/0087-preparation-of-gps.md) *(repealed)*
 
 *Miscellaneous provisions*
 
-- [Section 88: Content of GPS](sections/0088-content-of-gps.md)
-- [Section 89: Agency to give effect to GPS in respect of funding of land transport system](sections/0089-agency-to-give-effect-to-gps-in-respect-of-funding-of-land-transport-s.md)
+- [Section 88: Content of GPS](sections/0088-content-of-gps.md) *(repealed)*
+- [Section 89: Agency to give effect to GPS in respect of funding of land transport system](sections/0089-agency-to-give-effect-to-gps-in-respect-of-funding-of-land-transport-s.md) *(repealed)*
 
 *Amendments and repeals*
 
-- [Section 90: Amending current GPS](sections/0090-amending-current-gps.md)
-- [Section 91: Availability of GPS](sections/0091-availability-of-gps.md)
+- [Section 90: Amending GPS on land transport](sections/0090-amending-gps-on-land-transport.md)
+- [Section 91: Availability of amended GPS on land transport](sections/0091-availability-of-amended-gps-on-land-transport.md)
 
 ### Part 4: New Zealand Transport Agency, regional transport committees, and miscellaneous provisions
 
@@ -332,9 +339,9 @@
 - [Section 98: Agency’s board](sections/0098-agencys-board.md)
 - [Section 99: Use of certain words](sections/0099-use-of-certain-words.md)
 - [Section 100: Statement of intent](sections/0100-statement-of-intent.md)
-- [Section 101: Secretary must monitor and review specified activities and procedures](sections/0101-secretary-must-monitor-and-review-specified-activities-and-procedures.md)
+- [Section 101: Secretary may monitor and review specified activities and procedures](sections/0101-secretary-may-monitor-and-review-specified-activities-and-procedures.md)
 - [Section 102: Monitoring and reporting on delivery of approved Police activities or combinations of Police activities](sections/0102-monitoring-and-reporting-on-delivery-of-approved-police-activities-or.md)
-- [Section 103: Secretary may declare State highways](sections/0103-secretary-may-declare-state-highways.md)
+- [Section 103: Agency may declare State highways](sections/0103-agency-may-declare-state-highways.md)
 - [Section 104: Government Superannuation Fund](sections/0104-government-superannuation-fund.md)
 
 #### Subpart 2: Regional transport committees
@@ -342,7 +349,7 @@
 > Subpart 2 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 - [Section 105: Regional transport committees](sections/0105-regional-transport-committees.md)
-- [Section 106: Functions of regional transport committee](sections/0106-functions-of-regional-transport-committee.md)
+- [Section 106: Functions of regional transport committees](sections/0106-functions-of-regional-transport-committees.md)
 - [Section 107: Procedure of committee](sections/0107-procedure-of-committee.md)
 
 #### Subpart 3: Miscellaneous
@@ -355,6 +362,102 @@
 - [Section 111: Matters continued by this Part have effect until replaced or revoked under this Part](sections/0111-matters-continued-by-this-part-have-effect-until-replaced-or-revoked-u.md) *(repealed)*
 - [Section 112: Transitional regulations](sections/0112-transitional-regulations.md) *(repealed)*
 - [Section 113: Expiry of section 112](sections/0113-expiry-of-section-112.md) *(repealed)*
+
+### Part 5: Regulation of public transport
+
+> Part 5: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+- [Section 114: Application of certain provisions of Local Government Act 2002 to Auckland Transport](sections/0114-application-of-certain-provisions-of-local-government-act-2002-to-auck.md)
+- [Section 115: Principles](sections/0115-principles.md)
+- [Section 116: Public transport services must be provided under contract](sections/0116-public-transport-services-must-be-provided-under-contract.md)
+
+#### Subpart 1: Regional public transport plan
+
+> Subpart 1: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+> Heading: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+- [Section 117: Purpose of regional public transport plans](sections/0117-purpose-of-regional-public-transport-plans.md)
+- [Section 118: Validity of regional public transport plans not affected by certain events](sections/0118-validity-of-regional-public-transport-plans-not-affected-by-certain-ev.md)
+
+*General requirements*
+
+- [Section 119: Adoption of regional public transport plans](sections/0119-adoption-of-regional-public-transport-plans.md)
+- [Section 120: Contents of regional public transport plans](sections/0120-contents-of-regional-public-transport-plans.md)
+- [Section 121: Notification and provision of copies of plans](sections/0121-notification-and-provision-of-copies-of-plans.md)
+- [Section 122: When regional public transport plans take effect](sections/0122-when-regional-public-transport-plans-take-effect.md)
+- [Section 123: Good-faith exclusion of regional councils from liability to pay compensation](sections/0123-good-faith-exclusion-of-regional-councils-from-liability-to-pay-compen.md)
+- [Section 124: Matters to take into account when adopting regional public transport plans](sections/0124-matters-to-take-into-account-when-adopting-regional-public-transport-p.md)
+- [Section 125: Consultation requirements for regional public transport plans](sections/0125-consultation-requirements-for-regional-public-transport-plans.md)
+- [Section 126: Currency and variation of regional public transport plans](sections/0126-currency-and-variation-of-regional-public-transport-plans.md)
+- [Section 127: Power to require information from operators of public transport services](sections/0127-power-to-require-information-from-operators-of-public-transport-servic.md)
+- [Section 128: Power to require information from regional councils and Auckland Transport](sections/0128-power-to-require-information-from-regional-councils-and-auckland-trans.md)
+- [Section 129: Disclosure of information received under sections 127 and 128](sections/0129-disclosure-of-information-received-under-sections-127-and-128.md)
+
+#### Subpart 2: Registration of exempt services
+
+> Subpart 2: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+> Heading: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+
+*Register of exempt services*
+
+- [Section 130: All exempt services to be registered](sections/0130-all-exempt-services-to-be-registered.md)
+- [Section 131: Register of exempt services](sections/0131-register-of-exempt-services.md)
+- [Section 132: Contents of register to be made available to public](sections/0132-contents-of-register-to-be-made-available-to-public.md)
+- [Section 133: Notification of proposal to operate or vary exempt services](sections/0133-notification-of-proposal-to-operate-or-vary-exempt-services.md)
+- [Section 134: Grounds for declining registration or variation of exempt services](sections/0134-grounds-for-declining-registration-or-variation-of-exempt-services.md)
+- [Section 135: Process for declining registrations or variations of exempt services](sections/0135-process-for-declining-registrations-or-variations-of-exempt-services.md)
+- [Section 136: Registration of and variation to exempt services](sections/0136-registration-of-and-variation-to-exempt-services.md)
+- [Section 137: Deregistration of exempt services and removing details of variations](sections/0137-deregistration-of-exempt-services-and-removing-details-of-variations.md)
+- [Section 138: Process for deregistering exempt services or removing details of variations](sections/0138-process-for-deregistering-exempt-services-or-removing-details-of-varia.md)
+- [Section 139: Withdrawal of exempt services](sections/0139-withdrawal-of-exempt-services.md)
+
+#### Subpart 3: Miscellaneous
+
+> Subpart 3: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+> Heading: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+> Heading: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+> Heading: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+
+*Appeals*
+
+- [Section 140: Right to appeal to Environment Court](sections/0140-right-to-appeal-to-environment-court.md)
+- [Section 141: Appeals to District Court](sections/0141-appeals-to-district-court.md)
+- [Section 142: Procedure for appeals to District Court](sections/0142-procedure-for-appeals-to-district-court.md)
+- [Section 143: Decisions of regional councils to continue in force pending appeals, etc](sections/0143-decisions-of-regional-councils-to-continue-in-force-pending-appeals-et.md)
+- [Section 144: Appeals to High Court on questions of law](sections/0144-appeals-to-high-court-on-questions-of-law.md)
+- [Section 145: Further appeals to Court of Appeal](sections/0145-further-appeals-to-court-of-appeal.md)
+
+*Offences*
+
+- [Section 146: Operating unregistered exempt services](sections/0146-operating-unregistered-exempt-services.md)
+- [Section 147: Operating public transport services that are not exempt or contracted](sections/0147-operating-public-transport-services-that-are-not-exempt-or-contracted.md)
+- [Section 148: Varying registered exempt services without giving notice required by section 133](sections/0148-varying-registered-exempt-services-without-giving-notice-required-by-s.md)
+- [Section 149: Power to inspect records](sections/0149-power-to-inspect-records.md)
+
+*Regulations*
+
+- [Section 150: Regulations](sections/0150-regulations.md)
+
+### Part 6: Transitional and savings provisions
+
+> Part 6: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+- [Section 151: Interpretation](sections/0151-interpretation.md)
+- [Section 152: Transitional provisions for certain existing operators](sections/0152-transitional-provisions-for-certain-existing-operators.md)
+- [Section 153: Transitional provisions for existing registered public transport services that will become exempt services](sections/0153-transitional-provisions-for-existing-registered-public-transport-servi.md)
+- [Section 154: Transitional provisions for other existing public transport services that will stop operating](sections/0154-transitional-provisions-for-other-existing-public-transport-services-t.md)
+- [Section 155: Transitional provisions for certain notifications](sections/0155-transitional-provisions-for-certain-notifications.md)
+- [Section 156: Transitional provisions for certain existing documents or activities](sections/0156-transitional-provisions-for-certain-existing-documents-or-activities.md)
+- [Section 157: Transitional provision for existing contracted public transport services](sections/0157-transitional-provision-for-existing-contracted-public-transport-servic.md)
+- [Section 158: Savings provisions](sections/0158-savings-provisions.md)
+- [Section 159: Transitional regulations](sections/0159-transitional-regulations.md)
 
 ### Schedules
 

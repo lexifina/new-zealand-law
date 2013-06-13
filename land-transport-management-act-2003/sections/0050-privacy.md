@@ -9,3 +9,18 @@
 - **(4)** The disclosure of personal information to which this section applies on any of the grounds set out in principle 11 in the Privacy Act 1993 is not prohibited by subsection (2) or subsection (3).
 
 - **(5)** The toll operator and enforcement authority must each outline their privacy policies in a document and make the document available for inspection by the public free of charge during usual working hours or for purchase at a reasonable price.
+
+- **(6)** Personal information to which this section applies may be retained only for as long as is reasonably necessary to—
+
+  - **(a)** collect the tolls that relate to that personal information:
+
+  - **(b)** enforce the provisions of this Act in relation to unpaid tolls that relate to that personal information:
+
+  - **(c)** comply with any information retention requirements specified in any other enactment that relate to that personal information.
+
+- **(7)** For the purposes of this section, **personal information** includes any tolling information linked to registration plates.
+
+## History
+
+- Section 50(6): inserted, on 13 June 2013, by section 44 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 50(7): inserted, on 13 June 2013, by section 44 of the Land Transport Management Amendment Act 2013 (2013 No 35).

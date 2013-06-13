@@ -6,13 +6,13 @@
 
   - **(a)** section 11, which concerns the annual report on the national land transport fund; and
 
-  - **(b)** sections 16 and 17, which concern the form and content of regional land transport programmes, and include procedures for the Agency to propose activities or combinations of activities for inclusion in a programme; and
+  - **(b)** section 16, which concerns the form and content of regional land transport plans, and includes procedures for the Agency to propose activities for inclusion in a plan; and
 
   - **(c)** section 19D, which concerns notification by the Agency about decisions not to include activities or combinations of activities in a national land transport programme; and
 
   - **(d)** section 20D, which concerns the giving of reasons by the Agency for any decision to approve or decline funding for an activity or combination of activities under section 20; and
 
-  - **(e)** section 89, which concerns the requirement for the Agency to give effect to the GPS when exercising its functions under subpart 1 of Part 2; and
+  - **(e)** section 70, which concerns the requirement for the Agency to give effect to the GPS on land transport when exercising its functions under subpart 1 of Part 2; and
 
   - **(f)** section 96, which concerns the Agency’s operating principles, systems, and procedures; and
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section 92: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 92(2)(b): replaced, on 13 June 2013, by section 59(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 92(2)(e): replaced, on 13 June 2013, by section 59(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).

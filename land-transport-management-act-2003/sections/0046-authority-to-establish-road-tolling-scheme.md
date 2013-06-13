@@ -36,7 +36,7 @@
 
   - **(f)** authorise the enforcement authority to have access to law enforcement information held by a holder agency under the Privacy Act 1993, and set out terms and conditions governing that access:
 
-  - **(g)** require the public road controlling authority to prepare a demand management plan in accordance with the order:
+  - **(g)** specify, in relation to a new road, the purposes under subsection (1) for which toll revenue inflow may be used (including reimbursement of the costs related to the new road):
 
   - **(h)** specify civil penalties for breach of conditions referred to in subsection (2)(b)(ii), and establish a procedure for resolving disputes about the application of those penalties:
 
@@ -47,3 +47,7 @@
 - **(5)** Before recommending that an order made under subsection (1) be amended or revoked, the Minister must consult the relevant public road controlling authority about his or her proposal.
 
 - **(6)** This section does not limit any other Act that provides for tolls to be levied or collected in respect of any road.
+
+## History
+
+- Section 46(3)(g): replaced, on 13 June 2013, by section 40 of the Land Transport Management Amendment Act 2013 (2013 No 35).

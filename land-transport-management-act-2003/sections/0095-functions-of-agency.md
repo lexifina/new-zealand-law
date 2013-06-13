@@ -2,17 +2,17 @@
 
 - **(1)** The Agency has the following functions:
 
-  - **(a)** to promote an affordable, integrated, safe, responsive, and sustainable land transport system:
+  - **(a)** to contribute to an effective, efficient, and safe land transport system in the public interest:
 
   - **(b)** to investigate and review accidents and incidents involving transport on land in its capacity as the responsible safety authority, subject to any limitations set out in the Transport Accident Investigation Commission Act 1990:
 
   - **(c)** to manage the State highway system, including planning, funding, design, supervision, construction, and maintenance and operations, in accordance with this Act and the Government Roading Powers Act 1989:
 
-  - **(d)** to deliver or manage the delivery of its other activities and combinations of activities, including (but not limited to) those relating to research, education, training, and coastal shipping:
+  - **(d)** to deliver or manage the delivery of its other activities, including (but not limited to) those relating to research, education, and training:
 
   - **(e)** to manage funding of the land transport system, including (but not limited to)—
 
-    - **(i)** administration of land transport revenue and regional fuel taxes; and
+    - **(i)** administration of land transport revenue; and
 
     - **(ii)** auditing the performance of approved organisations in relation to activities approved by the Agency and the operation of the land transport disbursement accounts of approved organisations:
 
@@ -53,4 +53,7 @@
 ## History
 
 - Section 95: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 95(1)(ia): inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 95(1)(a): replaced, on 13 June 2013, by section 61(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)(d): replaced, on 13 June 2013, by section 61(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)(e)(i): amended, on 13 June 2013, by section 61(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)(ia): inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

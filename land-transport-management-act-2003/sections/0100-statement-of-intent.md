@@ -2,7 +2,7 @@
 
 - **(1)** The Agency must, if so required by the Minister, include 1 or more of the following matters in its statement of intent under section 139 of the Crown Entities Act 2004:
 
-  - **(a)** the basis on which the Agency will prepare the national land transport programme and how that programme will give effect to the GPS:
+  - **(a)** the basis on which the Agency will prepare the national land transport programme and how that programme will give effect to the GPS on land transport:
 
   - **(b)** any requirement to review or revise the national land transport programme and the basis on which that review or revision is to be carried out:
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 100: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 100(1)(a): amended, on 13 June 2013, by section 63 of the Land Transport Management Amendment Act 2013 (2013 No 35).

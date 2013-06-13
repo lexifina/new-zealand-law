@@ -1,11 +1,7 @@
 # Section 72: Effect of national land transport strategy
 
-- **(1)** The Secretary must ensure that the actions of the Ministry take into account any national land transport strategy.
-
-- **(2)** In exercising its powers or performing its functions and duties, the Agency must take into account any national land transport strategy.
-
-- **(3)** The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that in exercising his or her powers or performing his or her functions and duties he or she takes into account any national land transport strategy.
+*[repealed]*
 
 ## History
 
-- Section 72: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 72: repealed, on 13 June 2013, by section 56 of the Land Transport Management Amendment Act 2013 (2013 No 35).

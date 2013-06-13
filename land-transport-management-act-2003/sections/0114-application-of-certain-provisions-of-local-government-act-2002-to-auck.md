@@ -1,0 +1,7 @@
+# Section 114: Application of certain provisions of Local Government Act 2002 to Auckland Transport
+
+For the purposes of this Act, sections 76 to 83A, 87, and 89 of the Local Government Act 2002 apply, with any necessary modifications, to Auckland Transport as if it were a local authority.
+
+## History
+
+- Section 114: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).

@@ -10,7 +10,25 @@
 
   - **(d)** administration by the Secretary in relation to the activities and services described in paragraphs (a) to (c).
 
-- **(2)** The Crown may utilise land transport revenue to fund Police activities or combinations of Police activities up to the amount approved by the responsible Minister under section 18L.
+- **(2)** The Crown may utilise land transport revenue to fund—
+
+  - **(a)** Police activities or combinations of Police activities up to the amount approved by the responsible Minister under section 18L:
+
+  - **(b)** activities carried out by the Ministry or the Agency that are related to the protection of the land transport revenue base and the maintenance of the integrity of the revenue system (up to the amount approved by the responsible Minister and the Minister of Finance), including—
+
+    - **(i)** the management of—
+
+      - **(A)** fuel excise duty refunds under section 41 of this Act:
+
+      - **(B)** road user charges refunds under sections 30 to 33 of the Road User Charges Act 2012:
+
+    - **(ii)** the assessment of unpaid road user charges under Part 3 of the Road User Charges Act 2012 (including administrative and legal work associated with the independent review of, and appeal against, assessments of unpaid road user charges):
+
+    - **(iii)** forecasting of land transport revenue:
+
+    - **(iv)** land transport revenue-related strategy and policy activities:
+
+    - **(v)** monitoring the performance of the land transport revenue system.
 
 - **(3)** The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1) and (2) for—
 
@@ -26,7 +44,7 @@
 
 - **(5)** The amount referred to in subsection (4) is to be calculated in accordance with the following formula:
 
-> a – b = c
+> a − b = c
 
   where—
 
@@ -39,3 +57,4 @@
 ## History
 
 - Section 9: substituted, on 1 August 2008, by section 12 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(2): replaced, on 13 June 2013, by section 8 of the Land Transport Management Amendment Act 2013 (2013 No 35).

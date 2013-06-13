@@ -4,7 +4,7 @@
 
   - **(a)** the inflows specified in subsection (2), less any expenses and capital expenditure and repayment items of the type outlined in subsection (3) that have been accrued at any point in time; and
 
-  - **(b)** the proceeds of any borrowing undertaken for the purpose of managing cashflow for the national land transport programme by—
+  - **(b)** the proceeds of any borrowing undertaken for the purpose of managing the national land transport programme, including (but not limited to) its cashflow, by—
 
     - **(i)** the Agency, in accordance with section 162 of the Crown Entities Act 2004; or
 
@@ -15,6 +15,12 @@
   - **(a)** land transport revenue, less any expenses or capital expenditure incurred under section 9(1):
 
   - **(b)** any revenue received by the Agency for the management of Crown land, including leases and licences:
+
+  - **(ba)** any toll revenue collected in respect of a road tolling scheme if—
+
+    - **(i)** the Minister has approved that toll revenue inflow in writing; and
+
+    - **(ii)** the activities to be funded by that toll revenue inflow are specified, in accordance with section 46(3)(g), in an Order in Council made under section 46(1)(a):
 
   - **(c)** any proceeds from the sale of land held or acquired for the purposes of a State highway or any proposed State highway:
 
@@ -42,11 +48,13 @@
 
 - **(5)**
 
-- **(6)** The Auckland Council may receive funds from the Agency only in respect of activities or combinations of activities approved under section 20 in respect of the preparation (including consultation) and approval of a regional land transport strategy for Auckland.
+- **(6)**
 
 ## History
 
 - Section 10: substituted, on 1 August 2008, by section 14 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 10(1)(b): amended, on 13 June 2013, by section 9(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 10(2)(ba): inserted, on 13 June 2013, by section 9(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(4): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 10(5): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 10(6): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(6): repealed, on 13 June 2013, by section 9(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).

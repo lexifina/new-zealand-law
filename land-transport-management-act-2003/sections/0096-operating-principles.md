@@ -2,19 +2,7 @@
 
 - **(1)** In meeting its objective and undertaking its functions, the Agency must—
 
-  - **(a)** exhibit a sense of social and environmental responsibility, which includes—
-
-    - **(i)** avoiding, to the extent reasonable in the circumstances, adverse effects on the environment; and
-
-    - **(ii)** ensuring, in relation to its functions under section 95, and to the extent practicable, that persons or organisations preparing regional land transport programmes—
-
-      - **(A)** take into account the views of affected communities; and
-
-      - **(B)** give land transport options and alternatives an early and full consideration in a manner that contributes to the matters in subparagraph (i) and subsubparagraph (A); and
-
-      - **(C)** provide early and full opportunities to the persons and organisations who are required to be consulted in order to contribute to the development of regional land transport programmes; and
-
-    - **(iii)** meeting the requirements of section 18H (Māori contribution to decision making); and
+  - **(a)** exhibit a sense of social and environmental responsibility; and
 
   - **(b)** use its revenue in a manner that seeks value for money, and,—
 
@@ -41,3 +29,4 @@
 ## History
 
 - Section 96: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96(1)(a): replaced, on 13 June 2013, by section 62 of the Land Transport Management Amendment Act 2013 (2013 No 35).

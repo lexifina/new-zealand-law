@@ -1,10 +1,7 @@
 # Section 49: Consultation requirements
 
-- **(1)** A public road controlling authority that seeks funding by way of a road tolling scheme must consult in accordance with sections 15 to 18 as if the public road controlling authority were seeking funding from the Agency, and those sections apply with the necessary modifications.
-
-- **(2)** However, a public road controlling authority need not consult any person or organisation referred to in those sections about any matter if it has already consulted them about the matter in the course of carrying out consultation under any provision of this Act, other than this section, or under or for the purposes of any other Act.
+*[repealed]*
 
 ## History
 
-- Section 49(1): amended, on 1 August 2008, by section 37 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 49(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 49: repealed, on 13 June 2013, by section 43 of the Land Transport Management Amendment Act 2013 (2013 No 35).

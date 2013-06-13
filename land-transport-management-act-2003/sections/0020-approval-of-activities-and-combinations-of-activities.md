@@ -8,37 +8,27 @@
 
   - **(b)** the national land transport programme continues to meet the requirements of section 19B; and
 
-  - **(c)** the following objectives have been taken into account in respect of the activity or combination of activities:
+  - **(c)** the activity or combination of activities is—
 
-    - **(i)** assisting economic development; and
+    - **(i)** consistent with the GPS on land transport; and
 
-    - **(ii)** assisting safety and personal security; and
+    - **(ii)** efficient and effective; and
 
-    - **(iii)** improving access and mobility; and
-
-    - **(iv)** protecting and promoting public health; and
-
-    - **(v)** ensuring environmental sustainability; and
-
-  - **(d)** the activity or combination of activities contributes to the Agency’s objective, including its social and environmental responsibility, in an efficient and effective manner; and
+  - **(d)** the activity or combination of activities contributes to the Agency’s objective; and
 
   - **(e)** the activity or combination of activities has, to the extent practicable, been assessed against other land transport options and alternatives; and
 
   - **(f)** the relevant consultation requirements of this Act have been complied with.
 
-- **(3)** In approving a proposed activity or combination of activities, the Agency must take into account—
+- **(3)** In approving a proposed activity or combination of activities, the Agency must—
 
-  - **(a)** the relevant GPS; and
+  - **(a)** take into account—
 
-  - **(b)** any national land transport strategy; and
+    - **(i)** any national energy efficiency and conservation strategy; and
 
-  - **(c)** any relevant regional land transport strategy; and
+    - **(ii)** any relevant national policy statements and relevant regional policy statements that are for the time being in force under the Resource Management Act 1991; and
 
-  - **(d)** any national energy efficiency and conservation strategy; and
-
-  - **(e)** any relevant national policy statement and any relevant regional policy statements that are for the time being in force under the Resource Management Act 1991; and
-
-  - **(f)** any relevant regional public transport plan.
+  - **(b)** act in accordance with its operating principles.
 
 - **(4)** Despite subsections (2) and (3), the Agency may approve for payment under subsection (1) any activity or combination of activities that, in the opinion of the Agency,—
 
@@ -48,7 +38,7 @@
 
 - **(5)** When approving an activity or combination of activities as qualifying for payments from the national land transport fund, the Agency must be satisfied that the expenditure on the national land transport programme and any expenses associated with any borrowing undertaken in accordance with section 10(1)(b) in the relevant financial year will not exceed the lesser of—
 
-  - **(a)** the maximum level of expenditure for the national land transport programme outlined in the relevant GPS for that financial year and the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; or
+  - **(a)** the maximum level of expenditure for the national land transport programme outlined in the GPS on land transport for that financial year and the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; or
 
   - **(b)** the sum of—
 
@@ -56,10 +46,13 @@
 
     - **(ii)** the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; and
 
-    - **(iii)** the allowable variation for that financial year specified in the relevant GPS.
+    - **(iii)** the allowable variation for that financial year specified in the GPS on land transport.
 
 ## History
 
 - Section 20: substituted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 20(3)(e): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 20(3)(f): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 20(2)(c): replaced, on 13 June 2013, by section 33(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(2)(d): replaced, on 13 June 2013, by section 33(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(3): replaced, on 13 June 2013, by section 33(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(5)(a): amended, on 13 June 2013, by section 33(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(5)(b)(iii): amended, on 13 June 2013, by section 33(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 3: repealed, on 1 December 2004, by section 17(d) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Schedule 3: repealed, on 1 December 2004, by section 17(d) of the Land Transport Management Amendment Act 2004 (2004 No 97).

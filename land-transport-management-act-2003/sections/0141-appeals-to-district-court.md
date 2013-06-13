@@ -1,0 +1,17 @@
+# Section 141: Appeals to District Court
+
+- **(1)** A person may appeal to a District Court against an adverse decision relating to that person if the person is an operator of an exempt service or a proposed exempt service that is the subject of the decision.
+
+- **(2)** For the purposes of subsection (1), *adverse decision* means a decision of a regional council to—
+
+  - **(a)** decline to register an exempt service under section 134; or
+
+  - **(b)** decline to record in the register a variation of the route or routes of an exempt service under section 134; or
+
+  - **(c)** deregister an exempt service under section 137; or
+
+  - **(d)** remove the details of a variation of the route or routes of an exempt service from the register under section 137.
+
+## History
+
+- Section 141: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).

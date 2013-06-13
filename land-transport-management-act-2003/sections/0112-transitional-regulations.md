@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 112: expired, on 2 July 2005, by section 113.
+- Section 112: expired, on 2 July 2005, by section 113.

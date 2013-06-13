@@ -2,13 +2,15 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **activity** means a land transport output or capital project, or both
+  **activity**—
+
+  - **(a)** means a land transport output or capital project; and
+
+  - **(b)** includes any combination of activities
 
   **activity class** means a grouping of similar activities
 
   **administration** means the activities or components of activities that in the opinion of the Agency are, or reasonably ought to be, provided in administering the delivery of land transport-related activities
-
-  **affected community**, in relation to a proposed activity, means a group of people who are affected by the proposed activity because of living, studying, or working in close geographical proximity to the proposed activity
 
   **Agency** means the New Zealand Transport Agency established under section 93
 
@@ -28,9 +30,23 @@
 
   **Auckland** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-  **Auckland Council** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
+  **Auckland Council** means the governing body of the Auckland Council
 
   **Auckland Transport** means the entity established under section 38 of the Local Government (Auckland Council) Act 2009
+
+  **bus service** means a service—
+
+  - **(a)** for the carriage of passengers for hire or reward by means of—
+
+    - **(i)** a large passenger service vehicle; or
+
+    - **(ii)** a small passenger service vehicle; and
+
+  - **(b)** that is neither—
+
+    - **(i)** an excluded passenger service; nor
+
+    - **(ii)** a shuttle service
 
   **capital project**—
 
@@ -54,13 +70,15 @@
 
   - **(b)** 2 or more activity classes
 
+  **commercial public transport service**—
+
+  - **(a)** means a public transport service that is not supplied under contract with the regional council; and
+
+  - **(b)** includes, to the extent that the regional council has not contracted for the supply of only a part of the service, only that part
+
   **Commissioner** means the Commissioner of Police
 
-  **concession agreement** means an agreement or a suite of agreements approved under section 56 between a public road controlling authority and 1 or more other persons, being an agreement or agreements in respect of an activity that involves the leasing of land for roading purposes under Part 2 (whether or not the public road controlling authority is the lessor)
-
-  **concession road** means a formed or unformed road to which a concession agreement applies
-
-  **concessionaire** means a person who has a concession agreement with a public road controlling authority
+  **company** has the same meaning as in section 2(1) of the Companies Act 1993
 
   **council-controlled organisation** has the same meaning as in section 6 of the Local Government Act 2002
 
@@ -78,13 +96,27 @@
 
   **enforcement officer** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
+  **event** includes a sporting, cultural, religious, or entertainment event, conference, meeting, convention, or exhibition
+
   **excise duty** means any excise duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the Customs and Excise Act 1996
 
   **excise-equivalent duty** means any excise-equivalent duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the Customs and Excise Act 1996
 
-  **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
+  **excluded passenger service** means a service for the carriage of passengers for hire or reward, and that—
 
-  **GPS** means a government policy statement issued under section 86
+  - **(a)** is contracted or funded by the Ministry of Education for the sole or primary purpose of transporting school children to and from school; or
+
+  - **(b)** is not available to the public generally, and is operated for the sole or primary purpose of transporting to or from a predetermined event all the passengers carried by the service; or
+
+  - **(c)** is not available to the public generally, and is operated for the sole or primary purpose of tourism; or
+
+  - **(d)** does not fall within any of paragraphs (a) to (c), and is not operated to a schedule
+
+  **exempt service** means a public transport service that is exempt under section 130(2) or treated as exempt under section 153(2)
+
+  **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
+
+  **GPS on land transport** means the government policy statement on land transport issued under section 66; and includes any amendments made to the statement under section 90
 
   **impact** means the contribution made to an objective or outcome, including by a specified activity class or activity classes
 
@@ -107,6 +139,10 @@
   **land transport options and alternatives** includes land transport demand management options and alternatives
 
   **land transport revenue** has the meaning given to it by section 6
+
+  **large passenger service vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
+
+  **listed company** means a company whose shares are quoted on an official list of a recognised exchange
 
   **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -134,15 +170,17 @@
 
   **national land transport fund** or **fund** means the fund established under section 10
 
-  **national land transport programme** means a national land transport programme adopted under section 19, as from time to time amended or varied
-
-  **national land transport strategy** means a national land transport strategy prepared under Part 3
+  **national land transport programme** means a national land transport programme adopted under section 19A, as from time to time amended or varied
 
   **new road** includes a lane that is added to an existing road
+
+  **notify** means to notify in writing or electronically; and **notification** has a corresponding meaning
 
   **outcome** has the same meaning as in section 2 of the Public Finance Act 1989
 
   **outputs** means goods or services
+
+  **passenger service** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
   **personal information** has the same meaning as in section 2(1) of the Privacy Act 1993
 
@@ -174,19 +212,31 @@
 
   - **(c)** Auckland Transport
 
-  **public transport service** means the carriage of passengers for hire or reward by means of—
+  **public transport service**—
 
-  - **(a)** a large passenger service vehicle as defined in section 2(1) of the Land Transport Act 1998; or
+  - **(a)** means, subject to paragraph (b), a service for the carriage of passengers for hire or reward by means of—
 
-  - **(b)** a small passenger service vehicle as defined in section 2(1) of the Land Transport Act 1998; or
+    - **(i)** a large passenger service vehicle; or
 
-  - **(c)** a ferry; or
+    - **(ii)** a small passenger service vehicle; or
 
-  - **(d)** a rail vehicle as defined in section 4(1) of the Railways Act 2005; or
+    - **(iii)** a ferry; or
 
-  - **(e)** a hovercraft; or
+    - **(iv)** a hovercraft; or
 
-  - **(f)** any other mode of transport (other than air transport) available to the public generally
+    - **(v)** a rail vehicle; or
+
+    - **(vi)** any other mode of transport (other than air transport) that is available to the public generally; but
+
+  - **(b)** in relation to Part 5, does not include—
+
+    - **(i)** an excluded passenger service; or
+
+    - **(ii)** a shuttle service
+
+  **rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
+
+  **railway line access provider** means a person who controls the use of a railway line by rail operators (including that person if it is also a rail operator), whether or not that person engages rail personnel to exercise or assist in exercising that control on its behalf; but does not include those rail personnel
 
   **regional council**—
 
@@ -194,29 +244,33 @@
 
   - **(b)** when used in—
 
-    - **(i)** subparts 1 and 2 of Part 2, includes a unitary authority except the Auckland Council:
+    - **(i)** Parts 2 and 4, includes a unitary authority except the Auckland Council:
 
-    - **(ii)** subpart 3 of Part 2 and Part 3, includes a unitary authority
+    - **(ii)** Part 3, includes a unitary authority:
 
-  **regional land transport programme** means a regional land transport programme prepared under Part 2, as from time to time amended or varied
+    - **(iii)** Part 5, includes Auckland Transport, a unitary authority except the Auckland Council, and any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
 
-  **regional land transport strategy** means a regional land transport strategy prepared under Part 3
+  **regional land transport plan** means a regional land transport plan prepared under Part 2, as from time to time amended or varied
 
-  **regional public transport plan** has the same meaning as in section 4 of the Public Transport Management Act 2008
+  **regional public transport plan** means a regional public transport plan adopted under section 119, as from time to time varied or renewed
 
-  **regional transport committee** means a regional transport committee established under section 105
+  **regional transport committee** means—
 
-  **registered service** has the same meaning as in section 4 of the Public Transport Management Act 2008
+  - **(a)** a regional transport committee established under section 105; or
+
+  - **(b)** in the case of Auckland,—
+
+    - **(i)** the governing body of Auckland Transport; or
+
+    - **(ii)** a joint regional transport committee that includes Auckland Transport as a member
 
   **road**—
 
   - **(a)** means a road as defined in section 2(1) of the Government Roading Powers Act 1989; and
 
-  - **(b)** despite the terms of that definition, in subpart 2 of Part 2, includes a motorway as defined in that section; and
+  - **(b)** despite the terms of that definition, includes a motorway as defined in that section; and
 
-  - **(c)** includes toll booths and other toll-related infrastructure on a road; and
-
-  - **(d)** includes a motorway
+  - **(c)** includes toll booths and other toll-related infrastructure on a road
 
   **road controlling authority**,—
 
@@ -226,7 +280,21 @@
 
   **road tolling scheme** means a road tolling scheme established by Order in Council under section 46
 
+  **Route K** has the same meaning as in section 3 of the Tauranga District Council (Route K Toll) Empowering Act 2000 (despite the repeal of that Act or any subsequent renaming of the road)
+
   **Secretary** means the chief executive of the Ministry
+
+  **service** includes an operation carried out on 1 occasion only
+
+  **shuttle** means a motor vehicle that—
+
+  - **(a)** is a small passenger vehicle that was originally designed to carry at least 8 persons but not more than 12 persons (including the driver); and
+
+  - **(b)** is used for hire or reward for the carriage of passengers who must begin or end their journey at an airport, a bus or ferry terminal, or a railway station
+
+  **shuttle service** means a passenger service carried on by means of a shuttle or shuttles
+
+  **small passenger service vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
   **State highway** means a road, whether or not constructed or vested in the Crown, that is declared to be a State highway under section 11 of the National Roads Act 1953, section 60 of the Government Roading Powers Act 1989 (formerly known as the Transit New Zealand Act 1989), or under section 103; and includes—
 
@@ -234,7 +302,9 @@
 
   - **(b)** any part of an intersection that is within the route of the State highway; and
 
-  - **(c)** for the purposes of regional land transport programmes, the national land transport programme, and any expenditures approved under section 20 by the Agency, a proposed State highway
+  - **(c)** for the purposes of regional land transport plans, the national land transport programme, and any expenditures approved under section 20 by the Agency, a proposed State highway; and
+
+  - **(d)** land that becomes a State highway under section 88(2) of the Government Roading Powers Act 1989
 
   **statutorily independent function** means,—
 
@@ -242,15 +312,37 @@
 
   - **(b)** a matter in respect of which this Act provides must be carried out independently
 
+  **taxi service** has the same meaning as in section 2(1) of the Land Transport Act 1998
+
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
   **toll** means a toll that is payable under Part 2, and includes different levels of tolls if more than 1 level is set in respect of the same road
 
   **toll operator**, in relation to a toll road, means the public road controlling authority or concessionaire who operates the toll road under a road tolling scheme
 
+  **toll payment point** means the point at which a vehicle enters a tolling area of a road described in an Order in Council made under section 46 or 48A as a road that may be tolled
+
   **toll road** means a road or part of a road that is subject to tolling under a road tolling scheme
 
-  **unitary authority** has the same meaning as in section 5(1) of the Local Government Act 2002.
+  **traffic management**, in relation to a public transport service, includes—
+
+  - **(a)** the capacity of transport infrastructure to accommodate the vehicles or other modes of transport operated as part of the service; and
+
+  - **(b)** the compatibility of the transport infrastructure intended to support the service with vehicles or other modes of transport operated as part of the service
+
+  **transport-disadvantaged** means people who the regional council has reasonable grounds to believe are the least able to travel to basic community activities and services (for example, work, education, health care, welfare, and shopping)
+
+  **unit** means a public transport service, or group of public transport services,—
+
+  - **(a)** that a regional council identifies as integral to the region's public transport network; and
+
+  - **(b)** that operates, or will operate, on the entire length of 1 or more routes specified in the regional council's regional public transport plan; and
+
+  - **(c)** that includes all of the public transport services operating to a timetable that applies to the entire route or routes specified for the unit
+
+  **unitary authority** has the same meaning as in section 5(1) of the Local Government Act 2002
+
+  **working day** has the same meaning as in section 5(1) of the Local Government Act 2002.
 
 - **(2)** Every reference in this Act to a road or a State highway, unless the context otherwise requires, includes the land on which the road or State highway exists, and also includes all bridges, culverts, ferries, fords, signs, signals, barriers, or other structures forming or intended by the territorial authority or the Agency to form part of the road, State highway, or land.
 
@@ -260,17 +352,21 @@
 
 - **(5)** All references to a main highway in any other Act, or in any regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, declaration, or other document are, unless inconsistent with the context or with the provisions of this Act or the Government Roading Powers Act 1989, to be read as references to a State highway.
 
+- **(6)** All references to a regional land transport programme in any other Act, or in any regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, declaration, or other document are, unless inconsistent with the context or with the provisions of this Act, to be read as references to a regional land transport plan.
+
 ## History
 
+- Section 5(1) *activity*: replaced, on 13 June 2013, by section 6(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *activity class*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *administration*: amended, on 1 August 2008, by section 6(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *administration*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *administration*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *affected community*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *Agency*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *approved organisation* paragraph (a): repealed, on 1 August 2008, by section 6(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *approved safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *approved safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *ARTA*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *Auckland*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland Council*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Council*: replaced, on 13 June 2013, by section 6(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *Auckland local authority*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *Auckland Region*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *Auckland Regional Council*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -279,57 +375,86 @@
 - Section 5(1) *Authority*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *board*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *board member*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *bus service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *collecting body*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *combination of activities*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *commercial public transport service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *company*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *concession agreement*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *concession road*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *concessionaire*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *entity*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *event*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *excluded passenger service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *exempt service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *fees and charges*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) *financial year*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *GPS*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *GPS*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *GPS on land transport*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *impact*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *interested*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *interested*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *Minister*or*responsible Minister*: substituted, on 1 December 2004, by section 3 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *large passenger service vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *listed company*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *Minister*or*responsible Minister*: substituted, on 1 December 2004, by section 3 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *minor and ancillary works* paragraph (a): amended, on 1 August 2008, by section 6(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *minor and ancillary works*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *minor and ancillary works*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *motor spirits*: substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 5(1) *national energy efficiency and conservation strategy*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *national land transport account*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *national land transport fund* or *fund*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *national land transport strategy*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *national land transport programme*: amended, on 13 June 2013, by section 6(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *national land transport strategy*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *notify*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *outcome*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *passenger service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *Police*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
-- Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
+- Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *public transport service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *regional council*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *public transport service*: replaced, on 13 June 2013, by section 6(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *rail vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *railway line access provider*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *regional council*: replaced, on 13 June 2013, by section 6(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *regional land transport committee*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional land transport programme*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional land transport strategy*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional public transport plan*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *regional transport committee*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional transport committee*: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *regional land transport plan*: inserted, on 13 June 2013, by section 6(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *regional land transport programme*: repealed, on 13 June 2013, by section 6(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *regional land transport strategy*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *regional public transport plan*: replaced, on 13 June 2013, by section 6(8) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *regional transport committee*: replaced, on 13 June 2013, by section 6(9) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *registered owner*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 5(1) *registered service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *road* paragraph (a): amended, on 1 August 2008, by section 6(8) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *road* paragraph (c): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 5(1) *road* paragraph (d): added, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 5(1) *road* second definition: repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 5(1) *registered service*: repealed, on 13 June 2013, by section 6(11) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *road*: replaced, on 13 June 2013, by section 6(10) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *Route K*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *shuttle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *shuttle service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *small passenger service vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *State highway*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(12) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(13) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *State highway* paragraph (d): inserted, on 13 June 2013, by section 6(14) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(a) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(b) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *statutorily independent function* paragraph (b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *statutorily independent function* paragraph (b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *taxi service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *toll payment point*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *traffic management*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *Transit*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *transport-disadvantaged*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *unit*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *unitary authority*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *working day*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(2): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(3): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(4): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(5): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(6): inserted, on 13 June 2013, by section 6(15) of the Land Transport Management Amendment Act 2013 (2013 No 35).

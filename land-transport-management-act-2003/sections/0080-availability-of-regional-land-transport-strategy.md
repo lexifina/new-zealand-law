@@ -1,19 +1,7 @@
 # Section 80: Availability of regional land transport strategy
 
-As soon as practicable after it has approved a regional land transport strategy, a regional council must—
-
-- **(a)** forward copies of it to—
-
-  - **(i)** the Secretary; and
-
-  - **(ii)** the Agency; and
-
-  - **(iii)** the Commissioner; and
-
-  - **(iv)** the approved organisations in the region; and
-
-- **(b)** make a copy of the approved regional land transport strategy publicly available in accordance with section 108.
+*[repealed]*
 
 ## History
 
-- Section 80: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 80: repealed, on 13 June 2013, by section 56 of the Land Transport Management Amendment Act 2013 (2013 No 35).

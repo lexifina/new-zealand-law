@@ -10,20 +10,40 @@
 
   - **(b)** a statement that the vehicle was a stolen vehicle at the relevant time.
 
+- **(3A)** Notice under subsection (3) may be given by—
+
+  - **(a)** ordinary post delivered to the street address of the registered person's usual or last known place of business or residence:
+
+  - **(b)** electronic means of communication delivered to the registered person's electronic address if the toll operator complies with the Electronic Transactions Act 2002.
+
+- **(3B)** Unless the registered person proves that the registered person did not (through no fault of the registered person) receive the notice given under subsection (3), a notice delivered by—
+
+  - **(a)** ordinary post is to be treated as having been delivered 5 working days after the date on which it was posted:
+
+  - **(b)** electronic means of communication is to be treated as having been delivered on the day after the date on which it was delivered to the person's electronic address.
+
 - **(4)** Tolls (and the associated enforcement costs) are recoverable in a court of competent jurisdiction as a debt due to the toll operator.
 
 - **(5)** Tolls are not payable in respect of any motor vehicle that—
 
-  - **(a)** is a Police vehicle; or
+  - **(a)** is an emergency vehicle; or
 
-  - **(b)** is a fire engine; or
+  - **(b)** is exempt by virtue of an Order in Council made under section 46(1).
 
-  - **(c)** is an ambulance; or
+- **(6)** For the purposes of subsection (5), **emergency vehicle** means a vehicle that is used for attendance at emergencies and operated—
 
-  - **(d)** is exempt by virtue of an Order in Council made under section 46(1).
+  - **(a)** as a Police vehicle:
+
+  - **(b)** as an ambulance service vehicle:
+
+  - **(c)** as a fire service vehicle.
 
 ## History
 
 - Section 52(2): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3)(a): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 52(3A): inserted, on 13 June 2013, by section 46(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(3B): inserted, on 13 June 2013, by section 46(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(5): replaced, on 13 June 2013, by section 46(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(6): inserted, on 13 June 2013, by section 46(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).

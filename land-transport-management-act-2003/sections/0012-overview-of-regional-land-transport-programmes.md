@@ -1,22 +1,7 @@
 # Section 12: Overview of regional land transport programmes
 
-- **(1)** A regional land transport programme allows approved organisations and the Agency to recommend funding for land transport activities or combinations of activities from the national land transport fund that will contribute to—
-
-  - **(a)** a region’s outcomes that are identified in the relevant regional land transport strategy; and
-
-  - **(b)** any outcomes, objectives and impacts identified by the Crown in any national land transport strategy or the relevant GPS.
-
-- **(2)** Regional land transport programmes, which are prepared by regional transport committees (or, in the case of Auckland, Auckland Transport), include—
-
-  - **(a)** proposed activities and combinations of activities for 3 financial years; and
-
-  - **(b)** an indication of significant activities for the following 3 financial years; and
-
-  - **(c)** a 10-year financial forecast.
-
-- **(3)** This section is intended by way of explanation only, and if this section is inconsistent with another provision of this Act or any other Act, then the other provision prevails.
+*[repealed]*
 
 ## History
 
-- Section 12: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 12(2): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 12: repealed, on 13 June 2013, by section 12 of the Land Transport Management Amendment Act 2013 (2013 No 35).

@@ -14,7 +14,7 @@
 
   - **(e)** a statement of performance for each activity class funded by the national land transport fund for the financial year to which the report relates, unless the Minister has approved the inclusion of the information in the Agency's annual report under section 150 of the Crown Entities Act 2004:
 
-  - **(f)** an explanation of how the funding of activities or combinations of activities under the national land transport programme has contributed to the achievement of any outcomes, objectives or impacts set out in any national land transport strategy or the relevant GPS:
+  - **(f)** an explanation of how the funding of activities or combinations of activities under the national land transport programme has contributed to the achievement of any outcomes, objectives or impacts set out in the relevant GPS on land transport:
 
   - **(g)** an explanation of how the national land transport fund has been managed with respect to the closing balance.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 11: substituted, on 1 August 2008, by section 15 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 11(2)(f): amended, on 13 June 2013, by section 10 of the Land Transport Management Amendment Act 2013 (2013 No 35).
