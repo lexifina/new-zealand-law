@@ -22,7 +22,7 @@ Section 19 is repealed and the following sections are substituted:
 
 - **(2)** The Agency must adopt a national land transport programme before the start of the first financial year to which it applies.
 
-- **(3)** Despite subsection (2), the Agency may, with the written agreement of the Minister, adopt a national land transport programme before 1 September of the first financial year to which it applies.
+- **(3)** Despite subsection (2), the Agency may, with the written agreement of the Minister, adopt a national land transport programme before 1 September of the first financial year to which it applies.
 
 - **(4)** A national land transport programme adopted under subsection (3) is to be treated as if it were adopted before the start of the financial year to which it applies.
 

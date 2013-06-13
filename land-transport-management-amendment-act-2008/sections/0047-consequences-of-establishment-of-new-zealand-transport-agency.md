@@ -1,6 +1,6 @@
 # Section 47: Consequences of establishment of New Zealand Transport Agency
 
-- **(1)** On 1 July 2008,—
+- **(1)** On 1 July 2008,—
 
   - **(a)** Land Transport New Zealand and Transit New Zealand are dissolved; and
 

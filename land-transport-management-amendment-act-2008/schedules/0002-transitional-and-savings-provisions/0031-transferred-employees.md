@@ -1,6 +1,6 @@
 # Clause 31: Transferred employees
 
-- **(1)** The terms and conditions of employment of a transferred employee immediately before 1 August 2008 continue to apply in relation to that employee until—
+- **(1)** The terms and conditions of employment of a transferred employee immediately before 1 August 2008 continue to apply in relation to that employee until—
 
   - **(a)** those terms and conditions are varied by agreement between the transferred employee and the new Agency; or
 

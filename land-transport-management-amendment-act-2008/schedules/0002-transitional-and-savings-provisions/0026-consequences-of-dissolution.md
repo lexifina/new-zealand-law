@@ -1,6 +1,6 @@
 # Clause 26: Consequences of dissolution
 
-- **(1)** On 1 August 2008,—
+- **(1)** On 1 August 2008,—
 
   - **(a)** the functions, duties, and powers of the former agencies under any enactment vest in the new Agency; and
 
@@ -12,7 +12,7 @@
 
   - **(e)** all rights, liabilities, contracts, entitlements, and engagements of the former agencies become the rights, liabilities, contracts, entitlements, and engagements of the new Agency; and
 
-  - **(f)** all directions to the former agencies in effect immediately before 1 August 2008 become directions to the new Agency; and
+  - **(f)** all directions to the former agencies in effect immediately before 1 August 2008 become directions to the new Agency; and
 
   - **(g)** any delegation by Transit under section 62 of the Transit New Zealand Act 1989 has effect as if it were a delegation by the new Agency; and
 

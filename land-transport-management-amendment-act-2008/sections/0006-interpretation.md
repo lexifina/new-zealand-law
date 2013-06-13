@@ -10,7 +10,7 @@
 
   **Agency** means the New Zealand Transport Agency established under section 93
 
-  **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
+  **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
 
   **national land transport fund** or **fund** means the fund established under section 10
 

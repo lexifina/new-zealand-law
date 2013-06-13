@@ -30,7 +30,7 @@ Section 9 is repealed and the following section substituted:
 
 - **(5)** The amount referred to in subsection (4) is to be calculated in accordance with the following formula:
 
-> a – b = c
+> a − b = c
 
   where—
 

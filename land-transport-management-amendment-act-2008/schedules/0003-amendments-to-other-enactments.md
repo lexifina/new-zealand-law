@@ -8,11 +8,11 @@
 
 Schedule 1A: omit Land Transport New Zealand and substitute New Zealand Transport Agency.
 
-### Children, Young Persons, and their Families Act 1989 (1989 No 24)
+### Children, Young Persons, and their Families Act 1989 (1989 No 24)
 
 Section 294(b): omit Director of Land Transport and substitute New Zealand Transport Agency.
 
-### Christchurch-Lyttelton Road Tunnel Authority Dissolution Act 1978 (1978 No 51)
+### Christchurch-Lyttelton Road Tunnel Authority Dissolution Act 1978 (1978 No 51)
 
 Definition of **account** in section 2: repeal.
 
@@ -56,11 +56,11 @@ Section 8(3): omit Transit New Zealand in the first and second places where it a
 
 Section 8(3): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-### Coroners Act 2006 (2006 No 38)
+### Coroners Act 2006 (2006 No 38)
 
 Paragraph (i) of the definition of **other investigating authority** in section 9: omit Land Transport New Zealand established by section 66 and substitute the New Zealand Transport Agency established by section 93.
 
-### Crown Entities Act 2004 (2004 No 115)
+### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to Land Transport New Zealand in Part 1 of Schedule 1: omit.
 
@@ -71,13 +71,13 @@ Part 1 of Schedule 1: insert in its appropriate alphabetical order:
 
 Item relating to Transit New Zealand in Part 1 of Schedule 1: omit.
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 Section 263B(3)(c): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
 Section 263B(4)(c): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-### Electricity Act 1992 (1992 No 122)
+### Electricity Act 1992 (1992 No 122)
 
 Definition of **road** in section 2(1): omit Transit New Zealand Act 1989 in each place where it appears and substitute in each case Government Roading Powers Act 1989.
 
@@ -93,21 +93,21 @@ Heading to section 34: omit *Transit New Zealand Act 1989* and substitute *Gover
 
 Section 34: omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-### Environment Act 1986 (1986 No 127)
+### Environment Act 1986 (1986 No 127)
 
 Item relating to Transit New Zealand Act 1989 in the Schedule: omit.
 
 Schedule: insert in its appropriate alphabetical order Government Roading Powers Act 1989.
 
-### Fencing Act 1978 (1978 No 50)
+### Fencing Act 1978 (1978 No 50)
 
 Definition of **road** in section 2: omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-### Foreshore and Seabed Act 2004 (2004 No 93)
+### Foreshore and Seabed Act 2004 (2004 No 93)
 
 Paragraph (b) of the definition of **road** in section 5: omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-### Gas Act 1992 (1992 No 124)
+### Gas Act 1992 (1992 No 124)
 
 Definition of **road** in section 2(1): omit Transit New Zealand Act 1989 in each place where it appears and substitute in each case Government Roading Powers Act 1989.
 
@@ -123,7 +123,7 @@ Heading to section 35: omit *Transit New Zealand Act 1989* and substitute *Gover
 
 Section 35: omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 Section 5(6A): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
@@ -135,15 +135,15 @@ Section 97(c): omit Director of Land Transport and substitute New Zealand Transp
 
 Section 97(d): omit Director of Land Transport and substitute New Zealand Transport Agency.
 
-### Health Act 1956 (1956 No 65)
+### Health Act 1956 (1956 No 65)
 
 Section 22C(2)(i): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-### Health and Safety in Employment Act 1992 (1992 No 96)
+### Health and Safety in Employment Act 1992 (1992 No 96)
 
 Section 54(3): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-### Immigration Act 1987 (1987 No 74)
+### Immigration Act 1987 (1987 No 74)
 
 Item relating to Land Transport New Zealand in Schedule 1: omit.
 
@@ -152,7 +152,7 @@ Schedule 1: insert in its appropriate alphabetical order:
 | New Zealand Transport Agency |
 | --- |
 
-### Land Transport Act 1998 (1998 No 110)
+### Land Transport Act 1998 (1998 No 110)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -644,9 +644,9 @@ New section 168B: insert after section 168A:
 
 - **(2)** An Order in Council made under subsection (1) must,—
 
-  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
 - **(3)** If an Order in Council expires by virtue of subsection (2)(a) or (b), any fees and charges collected under that Order in Council in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
 
@@ -746,21 +746,21 @@ Heading to section 230: omit *Land Transport Safety Authority* and substitute *A
 
 Section 230(1): omit Authority and substitute Agency.
 
-### Land Transport Amendment Act (No 2) 2006 (2006 No 30)
+### Land Transport Amendment Act (No 2) 2006 (2006 No 30)
 
 Section 6(2): omit Transit and substitute the New Zealand Transport Agency.
 
-### Litter Act 1979 (1979 No 41)
+### Litter Act 1979 (1979 No 41)
 
 Paragraph (a) of the definition of **public authority** in section 2(1): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 Section 310: omit power of Transit New Zealand and substitute power of the New Zealand Transport Agency.
 
 Section 310: omit that Act and substitute Government Roading Powers Act 1989.
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66)
 
 Definition of **State highway** in section 2(1): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
@@ -786,7 +786,7 @@ Section 684(1)(41): omit that Authority and substitute the Agency.
 
 Section 684(1)(41A): omit Transit New Zealand in each place where it appears and substitute in each case the New Zealand Transport Agency.
 
-### Local Government Amendment Act 1992 (1992 No 42)
+### Local Government Amendment Act 1992 (1992 No 42)
 
 Section 89(2): omit Transit New Zealand shall and substitute New Zealand Transport Agency must.
 
@@ -798,7 +798,7 @@ Section 89(3)(a): omit Transit New Zealand in each place where it appears and su
 
 Section 89(8): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
-### Local Government (Auckland) Amendment Act 2004 (2004 No 57)
+### Local Government (Auckland) Amendment Act 2004 (2004 No 57)
 
 Section 4(2): insert *balance of the fund*, in its appropriate alphabetical order.
 
@@ -828,15 +828,15 @@ Section 36: repeal.
 
 Section 37(1)(b): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-### Major Events Management Act 2007 (2007 No 35)
+### Major Events Management Act 2007 (2007 No 35)
 
 Section 16(4)(b)(i): omit Transit New Zealand and substitute Government Roading Powers.
 
-### Motor Vehicle Sales Act 2003 (2003 No 12)
+### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 Paragraph (b) of the definition of **motor cycle** in section 6(1): omit Director of Land Transport and substitute New Zealand Transport Agency.
 
-### Ngai Tahu Claims Settlement Act 1998 (1998 No 97)
+### Ngai Tahu Claims Settlement Act 1998 (1998 No 97)
 
 Paragraph (c)(vi) of the definition of **relevant land** in section 48(1): omit Transit New Zealand and substitute New Zealand Transport Agency.
 
@@ -846,17 +846,17 @@ Part B of Schedule 7: omit Transit New Zealand from column 3 of the item relatin
 
 *Item repealed*.
 
-### Oaths and Declarations Act 1957 (1957 No 88)
+### Oaths and Declarations Act 1957 (1957 No 88)
 
 Section 9(1)(i): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 Part 2 of Schedule 1: omit Land Transport New Zealand and substitute in its appropriate alphabetical order New Zealand Transport Agency.
 
 Part 2 of Schedule 1: omit Transit New Zealand.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 Paragraph (gb) of the definition of **specified agency** in section 97: repeal and substitute:
 
@@ -870,7 +870,7 @@ Schedule 5: insert Ministry of Transport after Ministry of Justice in each place
 
 Schedule 5: omit the heading *Ministry of Transport records* and substitute the heading *Registrar of Motor Vehicles records*.
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 Definition of **State highway** in section 2: omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
@@ -890,7 +890,7 @@ Section 116(2)(c): omit Transit New Zealand and substitute the New Zealand Trans
 
 Section 224(18): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-### Railways Act 2005 (2005 No 37)
+### Railways Act 2005 (2005 No 37)
 
 Section 4(1): insert in its appropriate alphabetical order:
 
@@ -1182,13 +1182,13 @@ Section 108(1): omit Director and substitute Agency.
 
 Section 108(2)(a): omit Director and substitute Agency.
 
-### Resource Management Act 1991 (1991 No 69)
+### Resource Management Act 1991 (1991 No 69)
 
 Definition of **road** in section 2(1): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
 Definition of **State highway** in section 2(1): omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
-### Road User Charges Act 1977 (1977 No 124)
+### Road User Charges Act 1977 (1977 No 124)
 
 Section 22: repeal and substitute:
 
@@ -1210,17 +1210,17 @@ Section 23B(2)(a): omit Land Transport New Zealand and substitute New Zealand Tr
 
 Section 23B(2)(a): omit Director of that Authority and substitute Agency.
 
-### Sentencing Act 2002 (2002 No 9)
+### Sentencing Act 2002 (2002 No 9)
 
 Section 126(f): omit Director of Land Transport and substitute New Zealand Transport Agency.
 
-### Te Ture Whenua Maori Act 1993 (1993 No 4)
+### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 Section 317(5): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
 Section 320(4)(a): omit Transit New Zealand and substitute the New Zealand Transport Agency.
 
-### Transit New Zealand Act 1989 (1989 No 75)
+### Transit New Zealand Act 1989 (1989 No 75)
 
 Title: repeal.
 
@@ -1452,7 +1452,7 @@ Section 109(2): omit Authority and substitute Agency.
 
 Section 111: add:
 
-- **(4)** On and from 1 July 2008, the Agency has all the rights and obligations conferred on the Authority by subsection (3).
+- **(4)** On and from 1 July 2008, the Agency has all the rights and obligations conferred on the Authority by subsection (3).
 
 Section 114: repeal.
 
@@ -1460,7 +1460,7 @@ Section 115: repeal.
 
 Section 116(3)(a): omit Authority and substitute Agency.
 
-### Transport Accident Investigation Commission Act 1990 (1990 No 99)
+### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 Definition of **Land Transport Authority** in section 2: omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
@@ -1476,7 +1476,7 @@ Section 13(7): omit Land Transport New Zealand and substitute the New Zealand Tr
 
 Section 14(3): omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 
-### Transport Act 1962 (1962 No 135)
+### Transport Act 1962 (1962 No 135)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -1610,7 +1610,7 @@ Section 199B(6): omit Director in each place where it appears and substitute in 
 
 Part 10 of Schedule 2: omit Transit New Zealand Act 1989 in each place where it appears and substitute in each case Government Roading Powers Act 1989.
 
-### Transport Services Licensing Act 1989 (1989 No 74)
+### Transport Services Licensing Act 1989 (1989 No 74)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -1656,7 +1656,7 @@ Section 65: omit Authority and substitute Agency.
 
 Section 70(6): omit Director and substitute Agency.
 
-### Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6)
+### Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6)
 
 Definition of **Authority** in section 2(1): repeal.
 
@@ -1690,7 +1690,7 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 
 - **(4)** For the purposes of this section, **prescribed recipient** means the person who is specified in regulations made under the Land Transport Act 1998 as the person to whom any fees or charges, or both, are payable.
 
-### Wildlife Act 1953 (1953 No 31)
+### Wildlife Act 1953 (1953 No 31)
 
 Schedule 9: omit Transit New Zealand Act 1989 and substitute Government Roading Powers Act 1989.
 
@@ -2078,7 +2078,7 @@ Clause 2 of Part F of Schedule 6: omit Director and substitute Agency.
 
 Schedule 7: omit Director and substitute Agency.
 
-### Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152)
+### Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152)
 
 Clause 3(c) of Schedule 1: omit Land Transport New Zealand and substitute the New Zealand Transport Agency.
 

@@ -1,3 +1,3 @@
 # Section 2: Commencement
 
-This Act comes into force on 1 August 2008.
+This Act comes into force on 1 August 2008.

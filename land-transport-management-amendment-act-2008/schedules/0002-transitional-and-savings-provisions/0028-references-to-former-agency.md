@@ -2,7 +2,7 @@
 
 - **(1)** This clause applies to—
 
-  - **(a)** things that are in force or existing on 1 August 2008 (whether coming into force, entered into, or created before or after the commencement of this clause); and
+  - **(a)** things that are in force or existing on 1 August 2008 (whether coming into force, entered into, or created before or after the commencement of this clause); and
 
   - **(b)** references in any thing, including (without limitation) enactments, rules, bylaws, deeds, agreements, proceedings, instruments, documents and notices.
 

@@ -1,6 +1,6 @@
 # Section 52: Existing rights under Government Superannuation Fund Act 1956 unaffected
 
-- **(1)** Despite any thing in any other Act or any change in the majority shareholding of the company, any person who, immediately before 30 June 2008, is employed by the company and is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, deemed to be an employee in the Government service so long as that person continues to be an employee of the company.
+- **(1)** Despite any thing in any other Act or any change in the majority shareholding of the company, any person who, immediately before 30 June 2008, is employed by the company and is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, deemed to be an employee in the Government service so long as that person continues to be an employee of the company.
 
 - **(2)** The Government Superannuation Fund Act 1956 applies to that person in all respects as if that person's service as an employee of the company is Government service.
 

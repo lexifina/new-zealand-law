@@ -26,9 +26,9 @@
 
   - **(1A)** An Order in Council to which this section applies must,—
 
-    - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+    - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 
-    - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+    - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
 - **(4)** Section 80(2) is amended by omitting by virtue of subsection (1) and substituting by virtue of subsection (1A).
 

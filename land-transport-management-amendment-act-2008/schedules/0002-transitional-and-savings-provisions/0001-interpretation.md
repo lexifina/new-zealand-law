@@ -2,7 +2,7 @@
 
 - **(1)** In this schedule, unless the context otherwise requires,—
 
-  **Authority** has the same meaning as in section 5 of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
+  **Authority** has the same meaning as in section 5 of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
 
   **board**, in relation to the new Agency, means the board specified in section 98 of the Land Transport Management Act 2003
 
@@ -14,7 +14,7 @@
 
   - **(b)** Transit New Zealand
 
-  **land transport programme** has the same meaning as in section 5 of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
+  **land transport programme** has the same meaning as in section 5 of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
 
   **new Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
@@ -36,7 +36,7 @@
 
   **transferred employee** means a person who,—
 
-  - **(a)** immediately before 1 August 2008, is employed by a former agency; and
+  - **(a)** immediately before 1 August 2008, is employed by a former agency; and
 
   - **(b)** is transferred to the new Agency under clause 26(1)(h).
 

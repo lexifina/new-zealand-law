@@ -1,3 +1,7 @@
 # Clause 30: First members of new Agency
 
-In appointing the first members of the new Agency, the Minister may, but need not, consult in accordance with section 98(2) of the Land Transport Management Act 2003.
+*[repealed]*
+
+## History
+
+- Schedule 2 clause 30: repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
