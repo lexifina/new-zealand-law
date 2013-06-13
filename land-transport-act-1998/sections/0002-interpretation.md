@@ -74,8 +74,6 @@
 
   **certificate of loading** means a certificate of loading issued under the regulations or the rules
 
-  **commercial public transport service** has the same meaning as in section 4 of the Public Transport Management Act 2008
-
   **Commissioner** means the Commissioner of Police
 
   **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
@@ -887,7 +885,7 @@
 - Section 2(1) *blood test fee*: amended, on 1 November 2009, by section 5(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *Board* and *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *certificate of compliance*: inserted, on 29 December 2001, by section 4(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 2(1) *commercial public transport service*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 2(1) *commercial public transport service*: repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *conclusive evidential breath-testing device*: repealed, on 29 December 2001, by section 4(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).

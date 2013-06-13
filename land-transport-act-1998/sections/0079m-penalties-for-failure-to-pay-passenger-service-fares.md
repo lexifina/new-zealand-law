@@ -4,10 +4,11 @@
 
 - **(2)** The maximum penalty, on summary conviction for an offence against subsection (1), is a fine not exceeding $500.
 
-- **(3)** For the purposes of this section, *public transport service* has the same meaning as in section 4 of the Public Transport Management Act 2008.
+- **(3)** For the purposes of this section, *public transport service* has the same meaning as in section 5 of the Land Transport Management Act 2003.
 
 ## History
 
 - Section 79M: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79M(1): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 79M(3): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 79M(3): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
