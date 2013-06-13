@@ -38,6 +38,10 @@
 
   - **(e)** the Maritime Transport Act 1994; and
 
-  - **(f)** the Public Transport Management Act 2008; and
+  - **(f)**
 
   - **(g)** the regulations and rules made under any of those Acts.
+
+## History
+
+- Section 5(4)(f): repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
