@@ -34,6 +34,8 @@
 
   as the case may be.
 
+- **(5)** For the purposes of Part 2 of Schedule 1, a sponsor performs a standing-down, suspension, exclusion, or expulsion function if the sponsor performs a function under any of sections 14, 15, 16(1)(ba), and (5), 17 to 17C, 17D(3A), and (5), 18, 158R(1)(c), (4), and (6), and 158S(1) to (3) of the Education Act 1989 or under rules made under section 18AA of that Act.
+
 ## History
 
 - Section 2: replaced, on 10 April 1992, by section 2 of the Ombudsmen Amendment Act 1992 (1992 No 25).
@@ -41,3 +43,4 @@
 - Section 2(3): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(4): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(4): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(5): inserted, on 13 June 2013, by section 49(2) of the Education Amendment Act 2013 (2013 No 34).
