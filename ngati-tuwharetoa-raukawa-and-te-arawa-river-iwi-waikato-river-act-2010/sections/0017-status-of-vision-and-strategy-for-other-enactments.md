@@ -30,6 +30,10 @@
 
 - **(13)** To the extent to which it affects the Waikato River, a management plan for a foreshore and seabed reserve prepared under section 44 of the Foreshore and Seabed Act 2004 must not be inconsistent with the vision and strategy.
 
-- **(14)** To the extent to which it affects the Waikato River, a national land transport strategy prepared under Part 3 of the Land Transport Management Act 2003 must take into account the vision and strategy.
+- **(14)**
 
 - **(15)** The vision and strategy prevails over any inconsistent provision in a bylaw made by a local authority, if it is more stringent than the bylaw.
+
+## History
+
+- Section 17(14): repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
