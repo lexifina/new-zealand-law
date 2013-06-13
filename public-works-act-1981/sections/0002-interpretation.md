@@ -64,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 **road** means a road as defined in section 121
 
-**State highway** means a State highway declared as such under section 60 of the Government Roading Powers Act 1989
+**State highway** means a State highway declared as such under section 103 of the Land Transport Management Act 2003
 
 **stopping**, in relation to a road, includes diverting
 
@@ -104,8 +104,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *public work* and *work* paragraph (c): amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 *railway* paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 2 *State highway*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2 *State highway*: amended, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
+- Section 2 *State highway*: amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment act 2013 (2013 No 35).
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 *urban area*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
