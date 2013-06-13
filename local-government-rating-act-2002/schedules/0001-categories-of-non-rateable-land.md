@@ -92,9 +92,13 @@ Land owned or used by, and for the purposes of,—
 
   - **(v)** a school under section 35A of the Education Act 1989, excluding any registered schools that operate for profit:
 
+  - **(vi)** a partnership school kura hourua (within the meaning of section 2(1) of the Education Act 1989), excluding any partnership school kura hourua that operates for profit:
+
 - **(c)** an institution under section 159(1) of the Education Act 1989.
 
 > Schedule 1 Part 1 clause 6(b)(iv): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+
+> Schedule 1 Part 1 clause 6(b)(vi): inserted, on 13 June 2013, by section 47 of the Education Amendment Act 2013 (2013 No 34).
 
 ## *7*
 
