@@ -12,7 +12,7 @@
 
   - **(e)** to make rules, not inconsistent with this Act, under any provision of this Part that empowers the Authority to make rules:
 
-  - **(f)** to ensure there are mechanisms in place to guarantee that secondary schools and tertiary education providers that provide programmes or training schemes that, in the view of the Authority, require national consistency have assessment and moderation procedures that are fair, equitable, and consistent, and comply with the appropriate standards:
+  - **(f)** to ensure there are mechanisms in place to guarantee that relevant schools and tertiary education providers that provide programmes or training schemes that, in the view of the Authority, require national consistency have assessment and moderation procedures that are fair, equitable, and consistent, and comply with the appropriate standards:
 
   - **(g)** to assist overseas governments, and agencies of those governments, by—
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 246A: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 246A(1)﻿(f): amended, on 13 June 2013, by section 33 of the Education Amendment Act 2013 (2013 No 34).

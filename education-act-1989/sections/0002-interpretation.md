@@ -64,15 +64,25 @@
 
   - **(d)** a special school that is a relevant school within the meaning of section 246
 
+  **partnership school contract** means a contract for the operation of a partnership school kura hourua entered into under section 158D and, in relation to a sponsor, means the partnership school contract to which the sponsor is a party
+
+  **partnership school kura hourua** means a school in respect of which—
+
+  - **(a)** the Minister has approved a sponsor under section 158B; and
+
+  - **(b)** a partnership school contract is in force
+
+  **primary partnership school kura hourua** means a partnership school kura hourua designated as a primary partnership school kura hourua by notice under section 158B
+
   **primary school** has the same meaning as in section 145(1)
 
-  **principal** means the chief executive of a State school or an institution established under this Act; and, in relation to a school or an institution, a person enrolled at a school or institution, or the enrolment of a person at a school or institution, means the principal of the school or institution
+  **principal** means the chief executive of a State school; and, in relation to a school, a person enrolled at the school, or the enrolment of a person at a school, means the principal of the school
 
   **provider group** means a group of providers of secondary-tertiary programmes that is recognised by the Minister by notice in the *Gazette* under section 31B as a provider group
 
   **registered establishment** has the same meaning as it has in section 159
 
-  **registered school** means a school that is a State school, or a school registered under section 35A
+  **registered school** means a school that is a State school, a partnership school kura hourua, or a school registered under section 35A
 
   **review officer** has the same meaning as it has in section 323
 
@@ -87,6 +97,8 @@
   **serious criminal activity** means any offence involving fraud, violence, or harm to children, any sexual offence, or any crime involving dishonesty
 
   **special education** means education or help from a special school, special class, special clinic, or special service
+
+  **sponsor** means a body approved by the Minister under section 158B to operate a partnership school kura hourua
 
   **State school** means a school that is a primary school, a composite school, a secondary school, or a special school
 
@@ -160,15 +172,20 @@
 - Section 2(1) *Ministry*: substituted, on 1 January 1992, by section 2(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 2(1) *overcrowding*: inserted, on 20 June 1991, by section 6(1) of the Education Amendment Act 1991 (1991 No 43).
 - Section 2(1) *participating student*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) *partnership school contract*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
+- Section 2(1) *partnership school kura hourua*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
+- Section 2(1) *primary partnership school kura hourua*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) *primary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *principal*: replaced, on 13 June 2013, by section 4(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) *provider group*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *registered establishment*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) *registered school*: substituted, on 1 January 1990, by section 9(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *registered school*: replaced, on 13 June 2013, by section 4(3) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) *review officer*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *secondary component*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *secondary school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *secondary-tertiary programme*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *serious criminal activity*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) *sponsor*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) *State school*: amended, on 20 May 2010, by section 4(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(1) *tertiary component*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(2): substituted, on 20 May 2010, by section 4(2) of the Education Amendment Act 2010 (2010 No 25).

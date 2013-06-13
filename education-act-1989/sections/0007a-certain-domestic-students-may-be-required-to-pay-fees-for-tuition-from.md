@@ -4,7 +4,7 @@
 
   - **(a)** domestic student who has turned 16 and is not enrolled full-time at a registered school; or
 
-  - **(ab)** domestic student enrolled at a registered school that is not a State school; or
+  - **(ab)** domestic student enrolled at a school registered under section 35A; or
 
   - **(b)** domestic student for whom a current certificate under section 21(1) is held,—
 
@@ -18,4 +18,4 @@
 - Section 7A heading: amended, on 23 July 1990, by section 4 of the Education Amendment Act 1990 (1990 No 60).
 - Section 7A(1)﻿(a): substituted, on 23 July 1990, by section 4 of the Education Amendment Act 1990 (1990 No 60).
 - Section 7A(1)﻿(a): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 7A(1)﻿(ab): inserted, on 23 July 1990, by section 4 of the Education Amendment Act 1990 (1990 No 60).
+- Section 7A(1)﻿(ab): replaced, on 13 June 2013, by section 6 of the Education Amendment Act 2013 (2013 No 34).

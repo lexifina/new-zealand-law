@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2013
+
 Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012
 
 Education (Extension of Application Period) Order 2012 (SR 2012/204): clause 3

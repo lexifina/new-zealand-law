@@ -245,6 +245,7 @@
 - [Section 65B: Terms](sections/0065b-terms.md)
 - [Section 65C: Holidays](sections/0065c-holidays.md)
 - [Section 65D: Exceptions in particular cases](sections/0065d-exceptions-in-particular-cases.md)
+- [Section 65DA: Multiple timetable arrangements](sections/0065da-multiple-timetable-arrangements.md)
 - [Section 65E: Emergencies](sections/0065e-emergencies.md)
 - [Section 65F: Application of provisions](sections/0065f-application-of-provisions.md)
 - [Section 65G: Minister to act by means of instructions](sections/0065g-minister-to-act-by-means-of-instructions.md)
@@ -265,7 +266,7 @@
 - [Section 72: Bylaws](sections/0072-bylaws.md)
 - [Section 73: Restrictions on acquisition of securities](sections/0073-restrictions-on-acquisition-of-securities.md)
 - [Section 74: Work for other boards](sections/0074-work-for-other-boards.md)
-- [Section 75: Boards to control management of schools](sections/0075-boards-to-control-management-of-schools.md)
+- [Section 75: Functions and powers of boards](sections/0075-functions-and-powers-of-boards.md)
 - [Section 76: Principals](sections/0076-principals.md)
 - [Section 77: Guidance and counselling](sections/0077-guidance-and-counselling.md)
 - [Section 77A: Enrolment records](sections/0077a-enrolment-records.md)
@@ -572,11 +573,78 @@
 - [Section 155F: Protection of term Kura Kaupapa Maori](sections/0155f-protection-of-term-kura-kaupapa-maori.md)
 - [Section 156: Designated character schools](sections/0156-designated-character-schools.md)
 - [Section 156A: Minister may merge schools](sections/0156a-minister-may-merge-schools.md)
+- [Section 156AB: Election or appointment of boards of continuing schools](sections/0156ab-election-or-appointment-of-boards-of-continuing-schools.md)
+- [Section 156AC: Alternative constitutions for continuing schools](sections/0156ac-alternative-constitutions-for-continuing-schools.md)
 - [Section 156B: Restrictions on mergers in certain cases](sections/0156b-restrictions-on-mergers-in-certain-cases.md)
 - [Section 156C: Property held in trust](sections/0156c-property-held-in-trust.md)
 - [Section 157: Consultations](sections/0157-consultations.md)
 - [Section 157A: Community education forums](sections/0157a-community-education-forums.md)
 - [Section 158: Provision by one board of tuition for students enrolled at school administered by another](sections/0158-provision-by-one-board-of-tuition-for-students-enrolled-at-school-admi.md)
+
+### Part 12A: Partnership schools kura hourua
+
+> Part 12A: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+> Heading: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+
+- [Section 158A: Interpretation](sections/0158a-interpretation.md)
+
+*Approval and operation of partnership schools kura hourua*
+
+- [Section 158B: Minister may approve sponsors](sections/0158b-minister-may-approve-sponsors.md)
+- [Section 158C: Minister must appoint advisory group](sections/0158c-minister-must-appoint-advisory-group.md)
+- [Section 158D: Partnership school contracts](sections/0158d-partnership-school-contracts.md)
+- [Section 158E: Complaints](sections/0158e-complaints.md)
+- [Section 158F: Prohibitions on operation of partnership schools kura hourua](sections/0158f-prohibitions-on-operation-of-partnership-schools-kura-hourua.md)
+- [Section 158G: Sponsor's duties](sections/0158g-sponsor-s-duties.md)
+- [Section 158H: Sponsor to control management of partnership school kura hourua](sections/0158h-sponsor-to-control-management-of-partnership-school-kura-hourua.md)
+- [Section 158I: School rules](sections/0158i-school-rules.md)
+- [Section 158J: Sponsor's power to delegate](sections/0158j-sponsor-s-power-to-delegate.md)
+- [Section 158K: Annual financial statements of partnership schools kura hourua](sections/0158k-annual-financial-statements-of-partnership-schools-kura-hourua.md)
+- [Section 158L: Partnership school kura hourua may participate in school risk management scheme](sections/0158l-partnership-school-kura-hourua-may-participate-in-school-risk-manageme.md)
+- [Section 158M: Intervention in partnership school kura hourua by Secretary](sections/0158m-intervention-in-partnership-school-kura-hourua-by-secretary.md)
+
+*Enrolment in partnership schools kura hourua*
+
+- [Section 158N: Enrolment in partnership schools kura hourua](sections/0158n-enrolment-in-partnership-schools-kura-hourua.md)
+- [Section 158O: Equal rights to primary and secondary education in partnership schools kura hourua](sections/0158o-equal-rights-to-primary-and-secondary-education-in-partnership-schools.md)
+- [Section 158P: Special education in partnership schools kura hourua](sections/0158p-special-education-in-partnership-schools-kura-hourua.md)
+
+*Multiple timetable arrangements*
+
+- [Section 158Q: Multiple timetable arrangements in partnership schools kura hourua](sections/0158q-multiple-timetable-arrangements-in-partnership-schools-kura-hourua.md)
+
+*Exclusions*
+
+- [Section 158R: Secretary's powers when student younger than 16 is excluded from partnership school kura hourua](sections/0158r-secretary-s-powers-when-student-younger-than-16-is-excluded-from-partn.md)
+- [Section 158S: Re-enrolment by partnership school kura hourua of student excluded or expelled](sections/0158s-re-enrolment-by-partnership-school-kura-hourua-of-student-excluded-or.md)
+
+*Courses and visits*
+
+- [Section 158T: Courses and visits outside partnership school kura hourua premises](sections/0158t-courses-and-visits-outside-partnership-school-kura-hourua-premises.md)
+
+*Application of Act to partnership schools kura hourua*
+
+- [Section 158U: Application of this Act to partnership schools kura hourua](sections/0158u-application-of-this-act-to-partnership-schools-kura-hourua.md)
+- [Section 158V: Application of Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999 to partnership schools kura hourua](sections/0158v-application-of-education-stand-down-suspension-exclusion-and-expulsion.md)
+
+*Application of other Acts to partnership schools kura hourua*
+
+- [Section 158W: Application of New Zealand Bill of Rights Act 1990 to partnership schools kura hourua](sections/0158w-application-of-new-zealand-bill-of-rights-act-1990-to-partnership-scho.md)
+- [Section 158X: Application of Privacy Act 1993 to partnership schools kura hourua](sections/0158x-application-of-privacy-act-1993-to-partnership-schools-kura-hourua.md)
+- [Section 158Y: Official Information Act 1982 not to apply to partnership schools kura hourua](sections/0158y-official-information-act-1982-not-to-apply-to-partnership-schools-kura.md)
 
 ### Part 13: General provisions relating to tertiary education
 
@@ -1426,7 +1494,7 @@
 - [Section 319G: Offence of insulting, abusing, or intimidating staff](sections/0319g-offence-of-insulting-abusing-or-intimidating-staff.md)
 - [Section 319H: Offence of obstructing power of entry](sections/0319h-offence-of-obstructing-power-of-entry.md)
 - [Section 319I: Payment of fees for attendance of children at kindergartens](sections/0319i-payment-of-fees-for-attendance-of-children-at-kindergartens.md)
-- [Section 319J: Centres situated on property owned by the Crown](sections/0319j-centres-situated-on-property-owned-by-the-crown.md)
+- [Section 319J: Centres situated on property owned by, or leased to, the Crown](sections/0319j-centres-situated-on-property-owned-by-or-leased-to-the-crown.md)
 
 *Transitional provisions*
 
@@ -1498,7 +1566,7 @@
 - [Section 342: Interpretation](sections/0342-interpretation.md)
 - [Section 343: Assigning national student numbers](sections/0343-assigning-national-student-numbers.md)
 - [Section 344: Use of national student numbers](sections/0344-use-of-national-student-numbers.md)
-- [Section 345: Student may use or disclose own national student number](sections/0345-student-may-use-or-disclose-own-national-student-number.md)
+- [Section 345: Person may use or disclose own national student number](sections/0345-person-may-use-or-disclose-own-national-student-number.md)
 - [Section 346: Offences](sections/0346-offences.md)
 - [Section 347: Regulations](sections/0347-regulations.md)
 

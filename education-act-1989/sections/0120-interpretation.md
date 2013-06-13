@@ -16,6 +16,8 @@ In this Part and Schedule 7, unless the context otherwise requires,—
 
 - **(a)** the board of trustees of a State school:
 
+- **(ab)** the sponsor of a partnership school kura hourua:
+
 - **(b)** the managers of a school registered under section 35A:
 
 - **(c)** the person or body who appoints staff at an early childhood education and care service:
@@ -36,11 +38,15 @@ In this Part and Schedule 7, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
+**partnership school kura hourua** has the meaning given by section 2(1)
+
 **practising certificate** means a certificate issued under section 130(1A) or (6)
 
 **professional leader** means,—
 
-- **(a)** in the case of a school, the principal:
+- **(a)** in the case of a school other than a partnership school kura hourua, the principal:
+
+- **(ab)** in the case of a partnership school kura hourua, the person to whom the sponsor has assigned the role of supervising teaching practice:
 
 - **(b)** in the case of an early childhood service, the professional leader of the service:
 
@@ -57,6 +63,8 @@ In this Part and Schedule 7, unless the context otherwise requires,—
 - **(b)** a period of employment of 2 years (or some shorter period or periods approved by the Teachers Council for the person), in a position (or positions) that (or each of which) was in the Teachers Council's opinion equivalent to a teaching position, in an educational institution in New Zealand approved by the Teachers Council for the purposes of this Part—
 
 satisfactorily completed by the person during the 5 years before that time
+
+**sponsor** has the meaning given by section 2(1)
 
 **Teachers Council** means the New Zealand Teachers Council established under Part 10A
 
@@ -77,14 +85,18 @@ satisfactorily completed by the person during the 5 years before that time
 - Section 120 *early childhood education and care service* paragraph (b): substituted, on 17 May 2006, by section 17(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 *early childhood service*: substituted, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 *employer*: inserted, on 1 February 2002, by section 25(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 *employer* paragraph (ab): inserted, on 13 June 2013, by section 23(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 *employer* paragraph (c): substituted, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 *free kindergarten*: inserted, on 1 February 2002, by section 25(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *free kindergarten*: amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 *general education system*: substituted, on 1 February 2002, by section 25(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *list of authorised people*: inserted, on 1 January 1997, by section 10(1) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120 *Minister*: substituted, on 1 January 1992, by section 2(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 120 *partnership school kura hourua*: inserted, on 13 June 2013, by section 23(4) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 *practising certificate*: amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *professional leader*: inserted, on 1 February 2002, by section 25(3) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 *professional leader* paragraph (a): amended, on 13 June 2013, by section 23(2) of the Education Amendment Act 2013 (2013 No 34).
+- Section 120 *professional leader* paragraph (ab): inserted, on 13 June 2013, by section 23(3) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 *registered private school*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *Registration Board*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *satisfactory recent teaching experience*: inserted, on 1 January 1997, by section 3(2) of the Education Amendment Act 1996 (1996 No 98).
@@ -92,6 +104,7 @@ satisfactorily completed by the person during the 5 years before that time
 - Section 120 *satisfactory recent teaching experience* paragraph (b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *school authority*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *school board*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 *sponsor*: inserted, on 13 June 2013, by section 23(4) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 *State school*: repealed, on 1 February 2002, by section 25(6) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *Teachers Council*: inserted, on 1 February 2002, by section 25(5) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *teaching position*: added, on 1 January 1997, by section 3(2) of the Education Amendment Act 1996 (1996 No 98).

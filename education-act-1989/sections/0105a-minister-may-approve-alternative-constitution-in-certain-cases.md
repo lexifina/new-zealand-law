@@ -1,16 +1,28 @@
 # Section 105A: Minister may approve alternative constitution in certain cases
 
-- **(1)** The Minister may from time to time, by notice in the *Gazette*, approve an alternative constitution under this section for the board of a State school, or the combined board of State schools, if—
+- **(1)** The Minister may from time to time, by notice in the *Gazette*, approve an alternative constitution under this section for the board of a State school, or a combined board of State schools.
 
-  - **(a)** the Minister has reasonable cause to believe that an alternative constitution is in the best interests of the school or schools governed by the board, and—
+- **(1A)** The Minister may not approve an alternative constitution for a board unless the Minister has reasonable cause to believe that an alternative constitution is in the best interests of the school or schools governed by the board.
 
-    - **(i)** the Chief Review Officer, in a written report, recommends the Minister consider devising an alternative constitution; or
+- **(1B)** Subject to subsections (1A) and (1C), the Minister may not approve an alternative constitution unless—
+
+  - **(a)** 1 of the following applies:
+
+    - **(i)** the Chief Review Officer, in a written report, recommends that the Minister consider devising an alternative constitution; or
 
     - **(ii)** 20% or more of the parents of children enrolled at the school or schools have requested an alternative constitution; or
 
     - **(iii)** the board has requested an alternative constitution; and
 
-  - **(b)** the Minister has consulted such persons or organisations as the Minister considers appropriate about whether an alternative constitution is in the best interests of the school or schools.
+  - **(b)** the Minister has consulted such persons or organisations as the Minister considers appropriate.
+
+- **(1C)** Subsection (1B) does not apply if—
+
+  - **(a)** the alternative constitution is the successor constitution for a board that was appointed or elected under section 98(1); or
+
+  - **(b)** the alternative constitution is approved for a combined board before the date specified in a notice under section 110(1); or
+
+  - **(c)** the alternative constitution is for the board of a continuing school and the Minister has given notice under section 156A(4)﻿(b).
 
 - **(2)** In the case of an integrated school, the Minister must consult with the proprietor of the school when conducting the consultation required under subsection (1)﻿(b).
 
@@ -33,3 +45,7 @@
 ## History
 
 - Section 105A: inserted, on 8 July 2000, by section 18 of the Education Amendment Act 2000 (2000 No 21).
+- Section 105A(1): replaced, on 13 June 2013, by section 21 of the Education Amendment Act 2013 (2013 No 34).
+- Section 105A(1A): inserted, on 13 June 2013, by section 21 of the Education Amendment Act 2013 (2013 No 34).
+- Section 105A(1B): inserted, on 13 June 2013, by section 21 of the Education Amendment Act 2013 (2013 No 34).
+- Section 105A(1C): inserted, on 13 June 2013, by section 21 of the Education Amendment Act 2013 (2013 No 34).

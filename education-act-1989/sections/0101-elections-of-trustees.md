@@ -34,9 +34,11 @@
 
   no person may both stand or vote in one of the elections and stand or vote in the other.
 
-- **(7)** Subject to subsection (8), the first elections for and first meetings of boards of schools and institutions established or integrated after the commencement of this Act shall be held on days fixed by the Minister by notice in the *Gazette*.
+- **(7)** Subject to subsections (8) and (8A), the first elections for and first meetings of boards of schools and institutions established or integrated after the commencement of this Act shall be held on days fixed by the Minister by notice in the *Gazette*.
 
 - **(8)** The days fixed by the Minister under subsection (7) for the first elections for and first meeting of the board of a school integrated after the commencement of this Act shall be days before the day on which the integration of the school takes effect.
+
+- **(8A)** If the Minister approves an alternative constitution for a newly established school under section 105A, subsection (7) does not apply and the first elections (if any) for, and the first meeting of, the board of such a school must be held in accordance with a notice under section 105A.
 
 - **(9)** The first elections (if any) for and first meeting of the board of a special institution (being a special institution that was established before the commencement of this section but that had not had a first election or meeting before that commencement) shall be held on a day or days specified by the Minister by notice in the *Gazette*.
 
@@ -51,5 +53,7 @@
 - Section 101(4A): inserted, on 20 May 2010, by section 26(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 101(5)﻿(b): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(6): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 101(7): amended, on 13 June 2013, by section 20(1) of the Education Amendment Act 2013 (2013 No 34).
+- Section 101(8A): inserted, on 13 June 2013, by section 20(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 101(10): added, on 8 July 2000, by section 14(2) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(10): amended, on 20 May 2010, by section 26(3) of the Education Amendment Act 2010 (2010 No 25).
