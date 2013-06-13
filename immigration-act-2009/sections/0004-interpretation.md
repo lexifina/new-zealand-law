@@ -94,7 +94,7 @@ In this Act, unless the context otherwise requires,—
 
 **compulsory education** means education that is—
 
-- **(a)** provided at any primary, intermediate, composite, secondary, or special school (within the meaning of the Education Act 1989), whether state, private, or integrated; and
+- **(a)** provided at any primary, intermediate, composite, secondary, or special school (within the meaning of the Education Act 1989), whether state, private, or integrated, or at a partnership school kura hourua (within the meaning of section 2(1) of that Act); and
 
 - **(b)** provided to a person at any time during the period beginning on the person’s fifth birthday and ending on 1 January following the person’s 19th birthday
 
@@ -108,7 +108,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** any course of tuition or instruction for people entitled to free enrolment and education under section 3 of the Education Act 1989, conducted by any primary, intermediate, composite, secondary, or special school, whether state, private, or integrated; and
+  - **(i)** any course of tuition or instruction for people entitled to free enrolment and education under section 3 of the Education Act 1989, conducted by any primary, intermediate, composite, secondary, or special school, whether state, private, or integrated, or by a partnership school kura hourua (within the meaning of section 2(1) of that Act); and
 
   - **(ii)** any other course of tuition or instruction conducted by any school, college, institute, university, or other body or person, and leading to any educational or vocational qualification the attainment of which by any person would be likely to enhance the employment prospects of that person, either generally or in respect of any particular profession or occupation; and
 
@@ -427,3 +427,8 @@ In this Act, unless the context otherwise requires,—
 - **(a)** means any activity undertaken for gain or reward; but
 
 - **(b)** does not include an activity excluded, or excluded for a particular purpose, from this definition by immigration instructions.
+
+## History
+
+- Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *course of study* paragraph (a)(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
