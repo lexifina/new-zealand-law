@@ -15,7 +15,7 @@
 | Government Superannuation Fund Authority |  | Birth information, marriage information, civil union information, name change information, and death information |  | To verify the identity of a member or beneficiary of the Government Superannuation Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
 | Inland Revenue Department |  | Birth information, marriage information, civil union information, and name change information |  | To verify the identity of a person to establish—athe tax file number of the person:bthe details of an applicant for child support |
 |  |  | Death information |  | To identify deceased taxpayers and verify their details |
-| Ministry of Education |  | Birth information, name change information, and death information |  | To verify and update student information on the National Student Index |
+| Ministry of Education |  | Birth information, name change information, and death information |  | To verify and update information on the National Student Index |
 | Ministry of Health |  | Birth information, name change information, and death information |  | To verify and update health information on the National Health Index |
 |  |  | Birth information and death information |  | To compile mortality statistics |
 | Ministry of Justice |  | Marriage information and civil union information |  | To verify a fine defaulter's name change |
@@ -25,6 +25,8 @@
 | New Zealand Transport Agency |  | Birth information and name change information |  | To verify details supplied by an applicant for a driver licence |
 |  |  | Marriage information and civil union information |  | To verify the name change of the holder of a driver licence |
 |  |  | Death information |  | To identify deceased holders of driver licences |
+
+> Schedule 1A : amended, on 13 June 2013, by section 43 of the Education Amendment Act 2013 (2013 No 34).
 
 > Schedule 1A: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 
