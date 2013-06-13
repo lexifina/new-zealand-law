@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2013 (2013 No 34): section 44
+
 Infectious and Notifiable Diseases Order 2012
 
 Search and Surveillance Act 2012 (2012 No 24): section 330
