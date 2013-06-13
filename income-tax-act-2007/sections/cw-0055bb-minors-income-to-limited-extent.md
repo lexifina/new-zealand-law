@@ -10,6 +10,8 @@
 
     - **(i)** a private primary school, state primary school, private secondary school, or state secondary school, in each case as defined in the Education Act 1964:
 
+    - **(ia)** a partnership school kura hourua (within the meaning of section 2(1) of the Education Act 1989):
+
     - **(ii)** an integrated school as defined in section 2 of the Private Schools Conditional Integration Act 1975:
 
     - **(iii)** a school providing special education as defined in the Education Act 1964 and the Education Act 1989:
@@ -45,3 +47,4 @@
 ## History
 
 - Section CW 55BB: inserted, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 4(1) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section CW 55BB(1)(b)(ia): inserted, on 13 June 2013, by section 46 of the Education Amendment Act 2013 (2013 No 34).
