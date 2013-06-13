@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Public Transport Management Act 2008.
-The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Land Transport Management Amendment Act 2013 (2013 No 35): section 71(1)
+
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): section 50
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)

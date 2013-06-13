@@ -2,11 +2,11 @@
 
 *Made under s 63(2)*
 
-### Foreshore and Seabed Act 2004 (2004 No 93)
+### Foreshore and Seabed Act 2004 (2004 No 93)
 
 Paragraph (b)(v) of the definition of **contiguous land** in section 32(6): omit 2(1) of the Transport Services Licensing Act 1989 and substitute 4(1) of the Railways Act 2005.
 
-### Land Transport Act 1998 (1998 No 110)
+### Land Transport Act 1998 (1998 No 110)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -52,7 +52,7 @@ Section 208(3): omit paragraph (a) and substitute the following paragraph:
 
   - **(ii)** the Public Transport Management Act 2008; or
 
-### Land Transport Management Act 2003 (2003 No 118)
+### Land Transport Management Act 2003 (2003 No 118)
 
 Definition of **public transport service** in section 5: repeal and substitute:
 
@@ -152,15 +152,15 @@ Section 4(1): insert in its appropriate alphabetical order:
 
 Section 9(1)(a)(iii): omit Transport Services Licensing Act 1989 and substitute Public Transport Management Act 2008.
 
-### New Zealand Railways Corporation Act 1981 (1981 No 119)
+### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 Section 119A: omit Transport Services Licensing Act 1989 and substitute Public Transport Management Act 2008.
 
-### Sentencing Act 2002 (2002 No 9)
+### Sentencing Act 2002 (2002 No 9)
 
 Definition of **leasing agreement** in section 127(1): omit Transport Services Licensing Act 1989 and substitute Land Transport Act 1998.
 
-### Smoke-free Environments Act 1990 (1990 No 108)
+### Smoke-free Environments Act 1990 (1990 No 108)
 
 Definition of **taxi** in section 2(1): repeal and substitute:
 
@@ -168,6 +168,6 @@ Definition of **taxi** in section 2(1): repeal and substitute:
 
 .
 
-### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
+### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 Schedule 3: omit Transport Services Licensing Act 1989.
