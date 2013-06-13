@@ -2,7 +2,7 @@
 
 *Made under s 96*
 
-### *Amendment to Act*
+### Amendment to Act
 
 ### Treaty of Waitangi Act 1975 (1975 No 114)
 
@@ -10,7 +10,7 @@ Schedule 3: add:
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2).
 
-### *Amendment to regulations*
+### Amendment to regulations
 
 ### Fisheries (Kaimoana Customary Fishing) Regulations 1998 (SR 1998/434)
 
