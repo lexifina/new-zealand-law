@@ -40,6 +40,8 @@ Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, section 15(3) and 
 
 Ngāti Whare Claims Settlement Act 2012, section 13(3) to (6)
 
+Ngāti Whātua o Kaipara Claims Settlement Act 2013, section 14(4) and (5)
+
 Ngāti Whātua Ōrākei Claims Settlement Act 2012, section 13(4) and (5)
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, section 10(4) and (5)
@@ -57,6 +59,12 @@ Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4)
 Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
+
+Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 13 June 2013, by section 13 of the Waitaha Claims Settlement Act 2013 (2013 No 38).
+
+> Schedule 3: amended, on 13 June 2013, by section 15 of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37)
 
 > Schedule 3: amended, on 1 February 2013, by section 14 of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 
