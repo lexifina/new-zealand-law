@@ -6,7 +6,7 @@
 
   - **(b)** at the close of 31 October 2010, held the office to which they were appointed; and
 
-  - **(c)** at the close of 31 October 2010, were not Principal Rural Fire Officers.
+  - **(c)** at the close of 31 October 2010, were not Principal Rural Fire Officers.
 
 - **(2)** On and from 1 November 2010, each officer—
 
@@ -28,7 +28,7 @@
 
   - **(b)** at the close of 31 October 2010, held the office to which they were appointed; and
 
-  - **(c)** at the close of 31 October 2010, were Principal Rural Fire Officers.
+  - **(c)** at the close of 31 October 2010, were Principal Rural Fire Officers.
 
 - **(5)** On and from 1 November 2010, each officer must perform his or her functions within the former district of the existing local authority of which he or she was an appointee on 31 October 2010 as if he or she were an appointee of the Auckland Council.
 

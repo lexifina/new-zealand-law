@@ -1,4 +1,4 @@
-# Section 111: Collective bargaining before 1 November 2010 for variation of collective agreement or for new collective agreement to come into force on that date
+# Section 111: Collective bargaining before 1 November 2010 for variation of collective agreement or for new collective agreement to come into force on that date
 
 - **(1)** Subsection (2) applies if—
 
@@ -6,7 +6,7 @@
 
   - **(b)** the union or unions that are parties to the collective agreement and the chief executive or the chief executive of another new employer enter into bargaining to vary or to replace the collective agreement with 1 or more new collective agreements and the variation or new collective agreement or agreements are intended to come into force on 1 November 2010.
 
-- **(2)** For the purposes of the bargaining in the period from the commencement of this Act to the close of 31 October 2010,—
+- **(2)** For the purposes of the bargaining in the period from the commencement of this Act to the close of 31 October 2010,—
 
   - **(a)** the employees are to be treated as if they were employees of their new employer; and
 
@@ -36,6 +36,6 @@
 
   - **(a)** has declined an offer of a position with a new employer; or
 
-  - **(b)** has been notified that his or her employment is to be terminated on and from 1 November 2010; or
+  - **(b)** has been notified that his or her employment is to be terminated on and from 1 November 2010; or
 
   - **(c)** his or her employment is terminated before that date or he or she resigns before that date.

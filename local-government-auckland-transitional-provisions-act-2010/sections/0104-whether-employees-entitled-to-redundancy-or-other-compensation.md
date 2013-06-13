@@ -12,7 +12,7 @@
 | *Employee offered position that is not same or substantially similar* |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Employee accepts offer |  | aposition is at new location at same remuneration |  | any relocation compensation payable under section 105 |
-|  |  | bposition is at new location at lower remuneration |  | iany relocation compensation payable under section 105iipayment of remuneration during the 6 months beginning on 1 November 2010 (or any later date agreed to) at rate not less than rate payable to employee immediately before close of 31 October 2010 |
+|  |  | bposition is at new location at lower remuneration |  | iany relocation compensation payable under section 105iipayment of remuneration during the 6 months beginning on 1 November 2010 (or any later date agreed to) at rate not less than rate payable to employee immediately before close of 31 October 2010 |
 |  |  | cposition at same location at lower remuneration |  | payment of remuneration during the 6 months beginning on 1 November 2010 (or any later date agreed to) at rate not less than rate payable to employee immediately before close of 31 October 2010 |
 |  |  | dposition at same location at same remuneration |  | no compensation payable |
 | Employee declines offer |  | – |  | contractual compensation (if any) payable |

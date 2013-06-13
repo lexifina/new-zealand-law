@@ -48,7 +48,7 @@
 *Watercare Services Limited*
 
 - [Section 17: Watercare Services Limited treated as local government organisation](sections/0017-watercare-services-limited-treated-as-local-government-organisation.md)
-- [Section 18: Obligations on Watercare Services Limited until 30 June 2012](sections/0018-obligations-on-watercare-services-limited-until-30-june-2012.md)
+- [Section 18: Obligations on Watercare Services Limited until 30 June 2012](sections/0018-obligations-on-watercare-services-limited-until-30-june-2012.md)
 - [Section 19: Official information](sections/0019-official-information.md)
 - [Section 20: Statement of corporate intent](sections/0020-statement-of-corporate-intent.md)
 - [Section 21: Completion of statement of corporate intent](sections/0021-completion-of-statement-of-corporate-intent.md)
@@ -101,7 +101,7 @@
 
 - [Section 45: Planning document treated as satisfying sections 93 and 95 of Local Government Act 2002](sections/0045-planning-document-treated-as-satisfying-sections-93-and-95-of-local-go.md)
 - [Section 46: Policies included in planning document treated as policies of Council](sections/0046-policies-included-in-planning-document-treated-as-policies-of-council.md)
-- [Section 47: Certain policies have effect only in former districts and must be replaced by 30 June 2012](sections/0047-certain-policies-have-effect-only-in-former-districts-and-must-be-repl.md)
+- [Section 47: Certain policies have effect only in former districts and must be replaced by 30 June 2012](sections/0047-certain-policies-have-effect-only-in-former-districts-and-must-be-repl.md)
 - [Section 48: Allocation in planning document of decision-making responsibility for non-regulatory activities of Council](sections/0048-allocation-in-planning-document-of-decision-making-responsibility-for.md)
 
 *First local board plans and agreements*
@@ -252,8 +252,8 @@
 
 #### Subpart 5: Collective bargaining and collective agreements
 
-- [Section 111: Collective bargaining before 1 November 2010 for variation of collective agreement or for new collective agreement to come into force on that date](sections/0111-collective-bargaining-before-1-november-2010-for-variation-of-collecti.md)
-- [Section 112: Application of existing collective agreements on and from 1 November 2010](sections/0112-application-of-existing-collective-agreements-on-and-from-1-november-2.md)
+- [Section 111: Collective bargaining before 1 November 2010 for variation of collective agreement or for new collective agreement to come into force on that date](sections/0111-collective-bargaining-before-1-november-2010-for-variation-of-collecti.md)
+- [Section 112: Application of existing collective agreements on and from 1 November 2010](sections/0112-application-of-existing-collective-agreements-on-and-from-1-november-2.md)
 
 ### Part 3: Amendments and repeals
 

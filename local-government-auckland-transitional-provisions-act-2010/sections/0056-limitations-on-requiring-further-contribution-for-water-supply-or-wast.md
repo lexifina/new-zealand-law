@@ -2,7 +2,7 @@
 
 - **(1)** An Auckland water organisation must not require a payment in respect of a development for the same purpose for which a development contribution for water supply or wastewater services infrastructure—
 
-  - **(a)** has been paid or made, or is required to be paid or made, to the Auckland Council after 1 November 2010 under a policy described in section 46; or
+  - **(a)** has been paid or made, or is required to be paid or made, to the Auckland Council after 1 November 2010 under a policy described in section 46; or
 
   - **(b)** referred to in section 53(2) was paid or made.
 

@@ -1,4 +1,4 @@
-# Section 47: Certain policies have effect only in former districts and must be replaced by 30 June 2012
+# Section 47: Certain policies have effect only in former districts and must be replaced by 30 June 2012
 
 - **(1)** This section applies to—
 
@@ -12,7 +12,7 @@
 
 - **(3)** If there is any inconsistency between a policy made by the Auckland Regional Council and a policy made by any of the other existing local authorities, the policy made by the Auckland Regional Council prevails.
 
-- **(4)** The policies must be replaced by the Council with a single integrated policy no later than 30 June 2012.
+- **(4)** The policies must be replaced by the Council with a single integrated policy no later than 30 June 2012.
 
 - **(5)** Despite subsection (4), the following policies must be replaced by the Council with a single integrated policy no later than 30 June 2011:
 

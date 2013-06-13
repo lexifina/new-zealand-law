@@ -6,7 +6,7 @@
 
   - **(b)** who were appointed by existing local authorities or council-controlled organisations of existing local authorities; and
 
-  - **(c)** who were holding office immediately before 1 November 2010.
+  - **(c)** who were holding office immediately before 1 November 2010.
 
 - **(2)** The directors or board members, including any directors or board members who were elected members of an existing local authority or whose term expired before 31 December 2010, remain in office until new directors or board members are appointed.
 

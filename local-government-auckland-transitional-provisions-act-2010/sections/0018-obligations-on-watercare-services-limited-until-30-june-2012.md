@@ -1,6 +1,6 @@
-# Section 18: Obligations on Watercare Services Limited until 30 June 2012
+# Section 18: Obligations on Watercare Services Limited until 30 June 2012
 
-Until the end of 30 June 2012, Watercare Services Limited—
+Until the end of 30 June 2012, Watercare Services Limited—
 
 - **(a)** may, in accordance with its current statement of corporate intent, fund its business requirements by using 1 or both of the following methods:
 

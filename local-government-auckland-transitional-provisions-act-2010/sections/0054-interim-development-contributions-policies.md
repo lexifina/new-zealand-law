@@ -8,7 +8,7 @@
 
   - **(b)** the amendment is not required to be made as described in section 106(6) of the Local Government Act 2002:
 
-  - **(c)** the amendment must have effect from 1 July 2011.
+  - **(c)** the amendment must have effect from 1 July 2011.
 
 - **(3)** Each policy may be amended by the Auckland Council under section 106(6) of the Local Government Act 2002 at any time.
 

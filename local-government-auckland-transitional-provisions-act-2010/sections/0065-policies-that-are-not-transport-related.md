@@ -20,7 +20,7 @@
 
 - **(2)** On and from 1 November 2010, the policies are deemed to have been made by the Auckland Council.
 
-- **(3)** Each policy remains in force in the area to which it applied at the close of 31 October 2010 until one of the following occurs:
+- **(3)** Subject to section 156 of the Land Transport Management Act 2003, each policy remains in force in the area to which it applied at the close of 31 October 2010 until one of the following occurs:
 
   - **(a)** the Auckland Council confirms it, in which case the confirmed policy becomes a policy made by the Auckland Council and remains in force until it expires or is revoked:
 
@@ -28,4 +28,9 @@
 
   - **(c)** the Auckland Council revokes it.
 
-- **(4)** The Auckland Council must review each policy and confirm, amend, or revoke it before the close of 31 October 2015.
+- **(4)** Subject to section 156 of the Land Transport Management Act 2003, the Auckland Council must review each policy and confirm, amend, or revoke it before the close of 31 October 2015.
+
+## History
+
+- Section 65(3): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 65(4): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

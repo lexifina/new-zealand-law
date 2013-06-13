@@ -14,7 +14,7 @@
 
 - **(2)** On and from 1 November 2010, the bylaws are deemed to have been made by the Auckland Council.
 
-- **(3)** Each bylaw remains in force in the area to which it applied at the close of 31 October 2010 until 31 October 2012, when it is revoked, unless before that date—
+- **(3)** Each bylaw remains in force in the area to which it applied at the close of 31 October 2010 until 31 October 2012, when it is revoked, unless before that date—
 
   - **(a)** the Auckland Council confirms it, in which case the confirmed bylaw becomes a bylaw made by the Auckland Council and remains in force until it expires or is revoked; or
 

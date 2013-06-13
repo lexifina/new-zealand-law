@@ -1,6 +1,6 @@
 # Section 92: Solid waste
 
-- **(1)** On and from 1 November 2010,—
+- **(1)** On and from 1 November 2010,—
 
   - **(a)** the Hauraki District Council's waste management and minimisation plan is deemed to include that part of the former Franklin District included in the Hauraki District as a result of the boundary adjustment Order; and
 

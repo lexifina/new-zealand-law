@@ -1,6 +1,6 @@
 # Section 49: First local board plans
 
-- **(1)** This section applies to the local board plans required to be adopted by each local board by 31 October 2011 in accordance with section 20(1)(a) of the Local Government (Auckland Council) Act 2009.
+- **(1)** This section applies to the local board plans required to be adopted by each local board by 31 October 2011 in accordance with section 20(1)(a) of the Local Government (Auckland Council) Act 2009.
 
 - **(2)** Section 20 of that Act applies to each local board plan as if—
 

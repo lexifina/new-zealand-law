@@ -1,4 +1,4 @@
-# Section 112: Application of existing collective agreements on and from 1 November 2010
+# Section 112: Application of existing collective agreements on and from 1 November 2010
 
 - **(1)** Subsection (2) applies if—
 
@@ -16,7 +16,7 @@
 
   - **(c)** the collective agreement does not expire until after 1 November 2010.
 
-- **(2)** On and from 1 November 2010,—
+- **(2)** On and from 1 November 2010,—
 
   - **(a)** the collective agreement is to be treated as a separate collective agreement in relation to each new employer; and
 

@@ -6,9 +6,9 @@
 
   - **(b)** relates to the Auckland transport system (as defined in section 37 of the Local Government (Auckland Council) Act 2009; and
 
-  - **(c)** was in force at the close of 31 October 2010.
+  - **(c)** was in force at the close of 31 October 2010.
 
-- **(2)** On and from 1 November 2010, the delegation must be treated as a delegation to Auckland Transport.
+- **(2)** On and from 1 November 2010, the delegation must be treated as a delegation to Auckland Transport.
 
 - **(3)** The delegation remains in force until the earlier of the following:
 

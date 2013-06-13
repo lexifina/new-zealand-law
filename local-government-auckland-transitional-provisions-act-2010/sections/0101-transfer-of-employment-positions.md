@@ -6,7 +6,7 @@
 
     - **(i)** accepted an offer of the same or a substantially similar position with a new employer on and from 1 November 2010; or
 
-    - **(ii)** neither accepted nor declined an offer of the same or a substantially similar position with a new employer on and from 1 November 2010; and
+    - **(ii)** neither accepted nor declined an offer of the same or a substantially similar position with a new employer on and from 1 November 2010; and
 
   - **(b)** employees who have been notified in accordance with section 100(4) and accepted an offer of a position that is not the same or a substantially similar position with a new employer on and from 1 November 2010; and
 
@@ -30,8 +30,8 @@
 
 - **(5)** To avoid doubt, subsections (2) and (3) apply,—
 
-  - **(a)** in the case of an employee bound by an applicable collective agreement, subject to section 61(1)(b) of the Employment Relations Act 2000 and, without limiting this paragraph, subject to an applicable collective agreement or variation of an applicable collective agreement that comes into force on 1 November 2010; and
+  - **(a)** in the case of an employee bound by an applicable collective agreement, subject to section 61(1)(b) of the Employment Relations Act 2000 and, without limiting this paragraph, subject to an applicable collective agreement or variation of an applicable collective agreement that comes into force on 1 November 2010; and
 
   - **(b)** in the case of an employee not bound by an applicable collective agreement, subject to any variation in terms and conditions of employment agreed to before 1 November 2010, but to come into force on that date.
 
-- **(6)** This section applies subject to an employee resigning before 1 November 2010 or his or her employment being terminated before 1 November 2010.
+- **(6)** This section applies subject to an employee resigning before 1 November 2010 or his or her employment being terminated before 1 November 2010.

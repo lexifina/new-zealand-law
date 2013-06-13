@@ -6,7 +6,7 @@
 
   - **(b)** was in force at the close of 31 October 2010.
 
-- **(2)** The fee or charge remains in force in the area to which it applied at the close of 31 October 2010 until the Auckland Council—
+- **(2)** The fee or charge remains in force in the area to which it applied at the close of 31 October 2010 until the Auckland Council—
 
   - **(a)** replaces it with a new one; or
 

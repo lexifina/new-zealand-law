@@ -2,7 +2,7 @@
 
 - **(1)** The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must be treated as the Council's long-term plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2012.
 
-- **(2)** The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must also be treated as the Council's annual plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2011.
+- **(2)** The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must also be treated as the Council's annual plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2011.
 
 - **(2A)** Subsections (1) and (2) do not apply to the following policies included in the planning document:
 

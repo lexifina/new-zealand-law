@@ -8,7 +8,7 @@
 
 Repeal.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 Paragraph (b)(vii) of the definition of **local authority** in section 2(1): repeal and substitute:
 
@@ -22,7 +22,7 @@ Section 62: add:
 
 - **(7)** In this section, **territorial authority** includes Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009).
 
-### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
+### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
 Section 16(2): insert after paragraph (c):
 
@@ -54,7 +54,7 @@ Section 27: repeal and substitute:
 
 The Auckland Council must store the Forum's records and make them available when the Forum requires.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 Paragraph (b) of the definition of **council-controlled organisation** in section YA 1: omit the Auckland Regional Transport Authority (as established by section 7 of the Local Government (Auckland) Amendment Act 2004) and substitute Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009).
 
@@ -64,7 +64,7 @@ Paragraph (b)(vii) of the definition of **local authority** in section YA 1: re
 
 .
 
-### Land Transport Management Act 2003 (2003 No 118)
+### Land Transport Management Act 2003 (2003 No 118)
 
 Definitions of **ARTA**, **Auckland local authority**, **Auckland Region**, **Auckland Regional Council**, and **Auckland territorial authority** in section 5(1): repeal.
 
@@ -479,7 +479,7 @@ Part 2 of Schedule 2: insert in its appropriate alphabetical order:
 | Auckland Council | section 6(1) of the Local Government (Auckland Council) Act 2009 |
 | --- | --- |
 
-### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 Part 2 of Schedule 1: insert in their appropriate alphabetical order:
 
@@ -489,21 +489,21 @@ The selection body established under Schedule 2 of the Local Government (Aucklan
 
 .
 
-### Local Legislation Act 1961 (1961 No 127)
+### Local Legislation Act 1961 (1961 No 127)
 
 Section 58: repeal.
 
-### Local Legislation Act 1966 (1966 No 108)
+### Local Legislation Act 1966 (1966 No 108)
 
 Section 39: repeal.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 Part 3 of Schedule 1: omit The Auckland Regional Authority.
 
 Part 3 of Schedule 1: insert Auckland Council in its appropriate alphabetical order.
 
-### Orakei Act 1991 (1991 No 122)
+### Orakei Act 1991 (1991 No 122)
 
 Section 7(2): omit in the Auckland City Council and substitute in the Auckland Council.
 
@@ -527,7 +527,7 @@ Section 30(4): omit City.
 
 Section 34(b): omit Auckland City Council or the Auckland Regional Council and substitute Auckland Council.
 
-### Public Audit Act 2001 (2001 No 10)
+### Public Audit Act 2001 (2001 No 10)
 
 Schedule 2: insert in its appropriate alphabetical order:
 
@@ -655,7 +655,7 @@ Section 34: add:
 
 Repeal.
 
-### Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L))
+### Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L))
 
 Repeal.
 
@@ -667,7 +667,7 @@ Section 12: insert Auckland after “lawful for the”.
 
 Section 13: insert Auckland after The.
 
-### Auckland City and Auckland Museum Empowering Act 1924 (1924 No 1 (L))
+### Auckland City and Auckland Museum Empowering Act 1924 (1924 No 1 (L))
 
 Sections 3 to 7: repeal.
 
@@ -699,7 +699,7 @@ Section 14: omit Corporation in each place where it appears and substitute in ea
 
 Repeal.
 
-### Auckland City Council and Motuihi Island Domain Board Empowering Act 1930 (1930 No 17 (L))
+### Auckland City Council and Motuihi Island Domain Board Empowering Act 1930 (1930 No 17 (L))
 
 Section 2: omit City.
 
@@ -709,7 +709,7 @@ Section 4: omit by it in each place where it appears.
 
 Section 4: omit the City of.
 
-### Auckland City Council (Newmarket Land Vesting) Act 1998 (1998 No 1 (L))
+### Auckland City Council (Newmarket Land Vesting) Act 1998 (1998 No 1 (L))
 
 Section 2(2): omit City.
 
@@ -763,7 +763,7 @@ Definition of **Council** in section 2: omit City.
 
 Repeal.
 
-### Auckland Harbour Board and Birkenhead Borough Empowering Act 1907 (1907 No 19 (L))
+### Auckland Harbour Board and Birkenhead Borough Empowering Act 1907 (1907 No 19 (L))
 
 Section 3: repeal.
 
@@ -775,7 +775,7 @@ Heading to section 7: omit *Borough* and substitute *Auckland Council*.
 
 Section 7: omit borough or boroughs for the time being having control of the said land and substitute Auckland Council.
 
-### Auckland Harbour Board and Devonport Borough Council Empowering Act 1905 (1905 No 18 (L))
+### Auckland Harbour Board and Devonport Borough Council Empowering Act 1905 (1905 No 18 (L))
 
 Section 4: omit Devonport Borough Council and substitute Auckland Council.
 
@@ -785,15 +785,15 @@ Section 5: omit The Council and substitute The Auckland Council.
 
 Section 6: omit the Council and substitute the Auckland Council.
 
-### Auckland Harbour Board (Auckland Regional Authority Pikes Point East Reclamation) Empowering Act 1976 (1976 No 9 (L))
+### Auckland Harbour Board (Auckland Regional Authority Pikes Point East Reclamation) Empowering Act 1976 (1976 No 9 (L))
 
 Repeal.
 
-### Auckland Harbour Board Empowering Act 1894 (1894 No 15 (L))
+### Auckland Harbour Board Empowering Act 1894 (1894 No 15 (L))
 
 Repeal.
 
-### Auckland Harbour Board Empowering Act 1900 (1900 No 19 (L))
+### Auckland Harbour Board Empowering Act 1900 (1900 No 19 (L))
 
 Repeal.
 
@@ -825,15 +825,15 @@ Section 4(2): omit Regional Authority and substitute Council.
 
 Section 5A: omit Regional Authority in each place where it appears and substitute in each case Council.
 
-### Auckland Harbour Board (Tamaki Port Industrial Estate) Vesting and Empowering Act 1967 (1967 No 17 (L))
+### Auckland Harbour Board (Tamaki Port Industrial Estate) Vesting and Empowering Act 1967 (1967 No 17 (L))
 
 Repeal.
 
-### Auckland Improvement Trust Act 1971 (1971 No 9 (L))
+### Auckland Improvement Trust Act 1971 (1971 No 9 (L))
 
 Definition of **Council** in section 2(1): add and, in sections 4 to 9, includes the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009.
 
-### Auckland Metropolitan Drainage Amendment Act 1951 (1951 No 18 (L))
+### Auckland Metropolitan Drainage Amendment Act 1951 (1951 No 18 (L))
 
 Repeal.
 
@@ -1029,7 +1029,7 @@ Section 36: repeal and substitute:
 
   - **(b)** to the Funding Board; and
 
-  - **(c)** on the next 1 July after the notification.
+  - **(c)** on the next 1 July after the notification.
 
 Section 37: repeal.
 
@@ -1077,7 +1077,7 @@ Clause 12(2) in Schedule 4: omit Electoral College and substitute Auckland Counc
 
 Clause 12(2) in Schedule 4: omit one of the contributing authorities and substitute the Auckland Council.
 
-### Auckland Regional Authority Act 1963 (1963 No 18 (L))
+### Auckland Regional Authority Act 1963 (1963 No 18 (L))
 
 Repeal.
 
@@ -1185,7 +1185,7 @@ Definition of **Council** in section 4: add and includes the Auckland Council es
 
 Repeal.
 
-### Devonport Borough Vesting Act 1915 (1915 No 11 (L))
+### Devonport Borough Vesting Act 1915 (1915 No 11 (L))
 
 Repeal.
 
@@ -1243,7 +1243,7 @@ Heading to section 15: omit *Authority* and substitute *Council*.
 
 Section 15: omit Authority and substitute Council.
 
-### Museum of Transport and Technology Act 2000 (2000 No 1 (P))
+### Museum of Transport and Technology Act 2000 (2000 No 1 (P))
 
 Section 3: insert in its appropriate alphabetical order:
 
@@ -1325,7 +1325,7 @@ Section 2: add as subsection (4):
 
 - **((4))** In this section, **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009.
 
-### North Shore Drainage Act 1963 (1963 No 15 (L))
+### North Shore Drainage Act 1963 (1963 No 15 (L))
 
 Repeal.
 
@@ -1339,7 +1339,7 @@ Definition of **Council** in section 2: repeal and substitute:
 
 Section 9(1): omit on behalf of the Corporation.
 
-### Rodney County Council (Mahurangi Harbour) Vesting and Empowering Act 1977 (1977 No 16 (L))
+### Rodney County Council (Mahurangi Harbour) Vesting and Empowering Act 1977 (1977 No 16 (L))
 
 Definition of **Council** in section 2: repeal and substitute:
 
@@ -1351,7 +1351,7 @@ Section 4(3): omit by the Council.
 
 Section 12: omit the Council and substitute the Rodney County Council.
 
-### Tamaki River Reclamation Act 1960 (1960 No 14 (L))
+### Tamaki River Reclamation Act 1960 (1960 No 14 (L))
 
 Section 2: omit Otahuhu Borough Council and substitute the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009.
 
@@ -1359,7 +1359,7 @@ Section 5: omit Mayor, Councillors, and Citizens of the Borough of Otahuhu and s
 
 Section 6: repeal.
 
-### Waitakere Ranges Heritage Area Act 2008 (2008 No 1 (L))
+### Waitakere Ranges Heritage Area Act 2008 (2008 No 1 (L))
 
 Section 3(2)(e): omit Auckland Regional Council, Rodney District Council, Waitakere City Council, and substitute the Auckland Council.
 
@@ -1455,11 +1455,11 @@ Section 34(3): omit local authorities and substitute Council.
 
 Repeal.
 
-### Waitemata City Council (Vehicle-Testing Station) Act 1987 (1987 No 9 (L))
+### Waitemata City Council (Vehicle-Testing Station) Act 1987 (1987 No 9 (L))
 
 Repeal.
 
-### Waitemata City Council (West Harbour) Empowering Act 1979 (1979 No 17 (L))
+### Waitemata City Council (West Harbour) Empowering Act 1979 (1979 No 17 (L))
 
 Long Title: omit *Waitemata City* and substitute *Auckland*.
 

@@ -18,7 +18,7 @@
 
   **existing local authority**—
 
-  - **(a)** means the following local authorities that were dissolved on 1 November 2010 by the Reorganisation Act: the Auckland Regional Council, the Auckland City Council, the Franklin District Council, the Manukau City Council, the North Shore City Council, the Papakura District Council, the Rodney District Council, and the Waitakere City Council; but
+  - **(a)** means the following local authorities that were dissolved on 1 November 2010 by the Reorganisation Act: the Auckland Regional Council, the Auckland City Council, the Franklin District Council, the Manukau City Council, the North Shore City Council, the Papakura District Council, the Rodney District Council, and the Waitakere City Council; but
 
   - **(b)** excludes the assets, liabilities, rights, obligations, and other matters of the Franklin District Council transferred to the Hauraki District Council or the Waikato District Council under the boundary adjustment Order
 

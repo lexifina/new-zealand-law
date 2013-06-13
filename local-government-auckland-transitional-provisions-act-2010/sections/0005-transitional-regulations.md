@@ -10,6 +10,6 @@
 
   - **(d)** make provision for a situation for which no or insufficient provision is made by or under this Act.
 
-- **(2)** This section expires at the close of 31 October 2013.
+- **(2)** This section expires at the close of 31 October 2013.
 
-- **(3)** Any regulations made under this section that are in force on 31 October 2013 expire at the close of that day.
+- **(3)** Any regulations made under this section that are in force on 31 October 2013 expire at the close of that day.

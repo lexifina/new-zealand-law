@@ -1,6 +1,6 @@
 # Section 22: Reports and accounts
 
-- **(1)** This section applies until the end of 30 June 2012.
+- **(1)** This section applies until the end of 30 June 2012.
 
 - **(2)** Within 2 months after the end of the first half of each financial year, the directors of Watercare Services Limited must provide to the Auckland Council a report on Watercare Services Limited's operations during that half-year.
 

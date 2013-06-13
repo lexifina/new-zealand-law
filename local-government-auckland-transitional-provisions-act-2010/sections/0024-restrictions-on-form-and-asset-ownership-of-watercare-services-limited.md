@@ -1,6 +1,6 @@
 # Section 24: Restrictions on form and asset ownership of Watercare Services Limited
 
-- **(1)** The Auckland Council must, until the end of 30 June 2015,—
+- **(1)** The Auckland Council must, until the end of 30 June 2015,—
 
   - **(a)** remain the sole owner of Watercare Services Limited; and
 
@@ -8,4 +8,4 @@
 
   - **(c)** provide integrated water supply and wastewater services in Auckland only through Watercare Services Limited.
 
-- **(2)** The Auckland Council may decide, at its discretion, how it will provide water supply and wastewater services in Auckland on and from 1 July 2015.
+- **(2)** The Auckland Council may decide, at its discretion, how it will provide water supply and wastewater services in Auckland on and from 1 July 2015.

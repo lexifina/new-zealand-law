@@ -10,7 +10,7 @@
 
     - **(ii)** to offer the employee a position with a new employer that is not the same or a substantially similar position; or
 
-    - **(iii)** to terminate the employee's employment as at the close of 31 October 2010.
+    - **(iii)** to terminate the employee's employment as at the close of 31 October 2010.
 
 - **(2)** If the chief executive decides that an employee is to be offered a position with a new employer, the chief executive must also decide—
 

@@ -28,7 +28,7 @@
 
   - **(b)** to advise the mayor, and the Council's governing body and local boards, of the Council processes and mechanisms for engagement with ethnic peoples and communities in Auckland.
 
-- **(4)** On 1 November 2013,—
+- **(4)** On 1 November 2013,—
 
   - **(a)** the requirements of subsection (1) cease to have effect; and
 

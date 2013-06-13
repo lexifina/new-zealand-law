@@ -14,7 +14,7 @@
 
   - **(d)** they are transport-related, but not related to the regional land transport strategy referred to in section 82(3).
 
-- **(2)** On and from 1 November 2010, the policies are deemed to have been made by Auckland Transport.
+- **(2)** On and from 1 November 2010, the policies are deemed to have been made by Auckland Transport.
 
 - **(3)** Each policy remains in force in the area to which it applied at the close of 31 October 2010 until one of the following occurs:
 

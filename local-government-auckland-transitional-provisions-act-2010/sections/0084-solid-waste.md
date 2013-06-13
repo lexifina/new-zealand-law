@@ -6,7 +6,7 @@
 
 - **(3)** Not later than 1 May 2011, the Auckland Council must consider and decide on proposals prepared for it under section 13(1)(cb)(iii) of the Reorganisation Act.
 
-- **(4)** Not later than 1 July 2012, the Auckland Council must review the ACWMMP in the manner required by the Waste Minimisation Act 2008.
+- **(4)** Not later than 1 July 2012, the Auckland Council must review the ACWMMP in the manner required by the Waste Minimisation Act 2008.
 
 - **(5)** For the purposes of the review, the Council may rely on any work carried out by the Transition Agency and the existing local authorities under section 13(1)(cb) of the Reorganisation Act, to the extent that it satisfies the requirements of sections 50(2) and 51 of the Waste Minimisation Act 2008.
 

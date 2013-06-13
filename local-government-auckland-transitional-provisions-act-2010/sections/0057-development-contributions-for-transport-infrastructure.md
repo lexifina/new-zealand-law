@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a development contribution (or any part of a development contribution) that is required for transport infrastructure and that is—
 
-  - **(a)** paid or made to the Council on or after 1 November 2010 under a policy described in section 46; or
+  - **(a)** paid or made to the Council on or after 1 November 2010 under a policy described in section 46; or
 
   - **(b)** referred to in section 53(2).
 

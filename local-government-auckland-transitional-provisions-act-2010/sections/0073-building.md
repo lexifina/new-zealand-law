@@ -1,6 +1,6 @@
 # Section 73: Building
 
-- **(1)** On and from 1 November 2010, the Auckland Council may act as a building consent authority in accordance with the entry of its name in the register of building consent authorities by the chief executive acting under section 52 of the Reorganisation Act.
+- **(1)** On and from 1 November 2010, the Auckland Council may act as a building consent authority in accordance with the entry of its name in the register of building consent authorities by the chief executive acting under section 52 of the Reorganisation Act.
 
 - **(2)** The name of the Auckland Council remains in the register of building consent authorities for the period that—
 
@@ -10,7 +10,7 @@
 
     - **(i)** the date on which the chief executive, having applied sections 191 to 197 of the Building Act 2004, enters the Council's name in the register:
 
-    - **(ii)** 31 October 2011.
+    - **(ii)** 31 October 2011.
 
 - **(3)** The Governor-General may, by Order in Council made on the recommendation of the Minister, extend the date in subsection (2)(b)(ii).
 

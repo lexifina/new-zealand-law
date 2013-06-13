@@ -1,6 +1,6 @@
 # Section 20: Statement of corporate intent
 
-- **(1)** This section applies until the end of 30 June 2012.
+- **(1)** This section applies until the end of 30 June 2012.
 
 - **(2)** The directors of Watercare Services Limited must deliver to the Auckland Council a draft statement of corporate intent not later than 1 month after the commencement of each financial year.
 

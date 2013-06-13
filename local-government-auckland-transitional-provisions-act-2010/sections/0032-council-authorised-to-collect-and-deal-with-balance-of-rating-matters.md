@@ -4,7 +4,7 @@
 
   - **(a)** rates set under section 29B of the Reorganisation Act by each existing local authority; and
 
-  - **(b)** rates set by an existing local authority prior to 1 July 2010.
+  - **(b)** rates set by an existing local authority prior to 1 July 2010.
 
 - **(2)** For the purposes of subsection (1), the Council may deliver separate rates assessments and separate rates invoices in respect of the rates set by each existing local authority.
 

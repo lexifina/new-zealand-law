@@ -6,7 +6,7 @@
 
   - **(b)** for which Auckland Transport has assumed financial responsibility by operation of the Reorganisation Act.
 
-- **(2)** On and from 1 November 2010, the designations are deemed to have been transferred to Auckland Transport for the purposes of section 180 of the Resource Management Act 1991.
+- **(2)** On and from 1 November 2010, the designations are deemed to have been transferred to Auckland Transport for the purposes of section 180 of the Resource Management Act 1991.
 
 - **(3)** In this section,—
 

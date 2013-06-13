@@ -10,7 +10,7 @@
 
 - **(2)** On and from 1 November 2010, the bylaws are deemed to have been made by Auckland Transport.
 
-- **(3)** Each bylaw remains in force in the area to which it applied at the close of 31 October 2010.
+- **(3)** Each bylaw remains in force in the area to which it applied at the close of 31 October 2010.
 
 - **(4)** Each bylaw must be reviewed by Auckland Transport at the time and in accordance with any requirements of the enactment under which it was made, or last reviewed, by the existing local authority.
 

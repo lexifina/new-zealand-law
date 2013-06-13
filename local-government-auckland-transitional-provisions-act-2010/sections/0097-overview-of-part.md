@@ -16,5 +16,5 @@
 - **(5)** Subpart 4 provides for related matters about the continuity of employment of employees who accept positions with a new employer, and about the application of Part 6A of the Employment Relations Act 2000 and the KiwiSaver Act 2006.
 
 - **(6)** Subpart 5 provides transitional provisions about collective bargaining and collective agreements.
-  Certain unions and chief executives are authorised to engage in collective bargaining in advance of the new employers and the new employee positions being established on 1 November 2010.
+  Certain unions and chief executives are authorised to engage in collective bargaining in advance of the new employers and the new employee positions being established on 1 November 2010.
   This subpart also provides for the continuation and separate application of collective agreements that do not expire until after 1 November 2010.

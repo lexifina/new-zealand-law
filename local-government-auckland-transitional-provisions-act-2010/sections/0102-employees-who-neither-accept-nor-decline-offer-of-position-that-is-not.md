@@ -6,6 +6,6 @@
 
   - **(b)** that is at a different location.
 
-- **(2)** The employment of the employees is terminated on and from 1 November 2010.
+- **(2)** The employment of the employees is terminated on and from 1 November 2010.
 
-- **(3)** This section applies subject to an employee resigning before 1 November 2010 or his or her employment being terminated before 1 November 2010.
+- **(3)** This section applies subject to an employee resigning before 1 November 2010 or his or her employment being terminated before 1 November 2010.

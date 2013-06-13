@@ -1,8 +1,8 @@
 # Section 71: Delegations under Resource Management Act 1991
 
-- **(1)** On and from 1 November 2010, the chief executive of the Auckland Council holds all the responsibilities, duties, and powers of the Council that the Resource Management Act 1991 allows a local authority to delegate to an officer of the local authority.
+- **(1)** On and from 1 November 2010, the chief executive of the Auckland Council holds all the responsibilities, duties, and powers of the Council that the Resource Management Act 1991 allows a local authority to delegate to an officer of the local authority.
 
-- **(2)** Despite section 34A(1)(b) of that Act, on and from 1 November 2010, the chief executive may delegate some or all of the responsibilities, duties, and powers to—
+- **(2)** Despite section 34A(1)(b) of that Act, on and from 1 November 2010, the chief executive may delegate some or all of the responsibilities, duties, and powers to—
 
   - **(a)** an officer or employee of the Auckland Council:
 
@@ -14,4 +14,4 @@
 
   - **(a)** the date on which the Auckland Council resolves otherwise (which, for the purposes of this section, includes a resolution delegating the same responsibility, duty, or power):
 
-  - **(b)** 30 June 2011.
+  - **(b)** 30 June 2011.
