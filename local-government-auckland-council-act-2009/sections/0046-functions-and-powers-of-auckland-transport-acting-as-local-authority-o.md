@@ -22,9 +22,9 @@
 
   - **(h)** the functions and powers of a local authority to make and enforce bylaws under subparts 1 and 2 of Part 8 of the Local Government Act 2002 (except the power conferred by section 147 of that Act):
 
-  - **(i)** the functions and powers of a public road controlling authority under Part 2 of the Land Transport Management Act 2003 in relation to road tolling schemes and concession agreements:
+  - **(i)** the functions and powers of a public road controlling authority under Part 2 of the Land Transport Management Act 2003 in relation to road tolling schemes:
 
-  - **(j)** the functions and powers of a regional council under the Public Transport Management Act 2008 in relation to public transport planning and regulation within Auckland.
+  - **(j)** the functions and powers of a regional council under Part 5 of the Land Transport Management Act 2003 in relation to public transport planning and regulation within Auckland.
 
 - **(2)** For the purposes of subsection (1), the enactments referred to in that subsection apply with any necessary modifications.
 
@@ -43,4 +43,6 @@
 - Section 46: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 46(1)(a): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 46(1)(b): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 46(1)(i): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 46(1)(j): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 46(3): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

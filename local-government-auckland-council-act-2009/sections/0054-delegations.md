@@ -2,7 +2,9 @@
 
 - **(1)** Auckland Transport may delegate to a committee or an employee of Auckland Transport, or to the Auckland Council, any of its responsibilities, duties, functions, and powers except—
 
-  - **(a)** the power to approve or adopt any policy, plan, or programme that it is required to consult on using the special consultative procedure (for example, the regional land transport programme under the Land Transport Management Act 2003 and the regional public transport plan under the Public Transport Management Act 2008); and
+  - **(a)** the power to approve or adopt any policy or programme that it is required to consult on using the special consultative procedure; and
+
+  - **(ab)** the power to approve or adopt a regional land transport plan or a regional public transport plan under the Land Transport Management Act 2003; and
 
   - **(b)** the power to make a bylaw under any enactment referred to in section 46(1); and
 
@@ -29,3 +31,5 @@
 ## History
 
 - Section 54: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 54(1)(a): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 54(1)(ab): inserted, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

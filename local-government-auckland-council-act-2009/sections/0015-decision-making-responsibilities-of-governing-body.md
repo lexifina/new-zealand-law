@@ -10,7 +10,7 @@
 
   - **(ca)** the decision making of the Auckland Council in relation to the governance of its council-controlled organisations; and
 
-  - **(cb)** the decision making of the Auckland Council in relation to transport objectives for Auckland and transport funding for Auckland; and
+  - **(cb)**
 
   - **(d)** the decision making of the Auckland Council in relation to compliance with section 101 of the Local Government Act 2002 (which relates to the financial management of a local authority); and
 
@@ -27,4 +27,4 @@
 ## History
 
 - Section 15(1)(ca): inserted, on 1 November 2010, by section 16 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 15(1)(cb): inserted, on 1 November 2010, by section 16 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 15(1)(cb): repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

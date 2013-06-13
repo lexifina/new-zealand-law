@@ -8,7 +8,7 @@
 
     - **(i)** the roads (as defined in section 315 of the Local Government Act 1974) within Auckland; and
 
-    - **(ii)** the public transport services (as defined in section 4 of the Public Transport Management Act 2008) within Auckland; and
+    - **(ii)** the public transport services (as defined in section 5(1) of the Land Transport Management Act 2003) within Auckland; and
 
     - **(iii)** the public transport infrastructure owned by the Council; and
 
@@ -30,8 +30,10 @@
 
   **New Zealand Transport Agency** means the Crown entity established by section 93 of the Land Transport Management Act 2003.
 
-- **(2)** In this Part, unless the context requires another meaning, **land transport**, **regional land transport programme**, and **State highway** have the same meanings as in section 5(1) of the Land Transport Management Act 2003.
+- **(2)** In this Part, unless the context requires another meaning, **land transport**, **regional land transport plan**, and **State highway** have the same meanings as in section 5(1) of the Land Transport Management Act 2003.
 
 ## History
 
 - Section 37: substituted, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 37(1) *Auckland transport system* paragraph (a)(ii): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 37(2): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

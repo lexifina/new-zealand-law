@@ -2,7 +2,7 @@
 
 The functions of Auckland Transport are to—
 
-- **(a)** prepare the regional land transport programme for Auckland in accordance with the Land Transport Management Act 2003; and
+- **(a)** prepare the regional land transport plan for Auckland in accordance with the Land Transport Management Act 2003; and
 
 - **(b)** manage and control the Auckland transport system in accordance with this Act, including by—
 
@@ -23,3 +23,4 @@ The functions of Auckland Transport are to—
 ## History
 
 - Section 45: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 45(a): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
