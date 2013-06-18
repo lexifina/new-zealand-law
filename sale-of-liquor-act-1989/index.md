@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of term evidence of age document](sections/0002a-meaning-of-term-evidence-of-age-document.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
-- [Section 4: Object of Act](sections/0004-object-of-act.md)
+- [Section 4: Object of Act](sections/0004-object-of-act.md) *(repealed)*
 - [Section 5: Application of Act](sections/0005-application-of-act.md)
 - [Section 5A: Exemption for homestays](sections/0005a-exemption-for-homestays.md)
 - [Section 6: Underlying principle of Act](sections/0006-underlying-principle-of-act.md)
@@ -18,17 +18,17 @@
 - [Section 7: On-licences](sections/0007-on-licences.md)
 - [Section 8: Who may hold on-licence](sections/0008-who-may-hold-on-licence.md)
 - [Section 9: Applications for on-licences](sections/0009-applications-for-on-licences.md)
-- [Section 10: Objections](sections/0010-objections.md)
-- [Section 11: Reports](sections/0011-reports.md)
+- [Section 10: Objections](sections/0010-objections.md) *(repealed)*
+- [Section 11: Reports](sections/0011-reports.md) *(repealed)*
 - [Section 12: Unopposed applications may be granted by District Licensing Agency, opposed applications to be forwarded to Licensing Authority](sections/0012-unopposed-applications-may-be-granted-by-district-licensing-agency-opp.md)
-- [Section 13: Criteria for on-licences](sections/0013-criteria-for-on-licences.md)
+- [Section 13: Criteria for on-licences](sections/0013-criteria-for-on-licences.md) *(repealed)*
 - [Section 14: Conditions of on-licences](sections/0014-conditions-of-on-licences.md)
 - [Section 15: No obligation to serve](sections/0015-no-obligation-to-serve.md)
 - [Section 16: Variation of conditions](sections/0016-variation-of-conditions.md)
 - [Section 17: Duration of on-licences](sections/0017-duration-of-on-licences.md)
 - [Section 18: Renewal of on-licences](sections/0018-renewal-of-on-licences.md)
-- [Section 19: Objections to renewal](sections/0019-objections-to-renewal.md)
-- [Section 20: Reports on applications for renewals](sections/0020-reports-on-applications-for-renewals.md)
+- [Section 19: Objections to renewal](sections/0019-objections-to-renewal.md) *(repealed)*
+- [Section 20: Reports on applications for renewals](sections/0020-reports-on-applications-for-renewals.md) *(repealed)*
 - [Section 21: Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority](sections/0021-unopposed-applications-to-be-granted-opposed-applications-to-be-forwar.md)
 - [Section 22: Criteria for renewal](sections/0022-criteria-for-renewal.md)
 - [Section 23: Decision on application for renewal](sections/0023-decision-on-application-for-renewal.md)
@@ -43,18 +43,18 @@
 - [Section 29: Off-licences](sections/0029-off-licences.md)
 - [Section 30: Who may hold off-licence](sections/0030-who-may-hold-off-licence.md)
 - [Section 31: Applications for off-licences](sections/0031-applications-for-off-licences.md)
-- [Section 32: Objections](sections/0032-objections.md)
-- [Section 33: Reports](sections/0033-reports.md)
+- [Section 32: Objections](sections/0032-objections.md) *(repealed)*
+- [Section 33: Reports](sections/0033-reports.md) *(repealed)*
 - [Section 34: Unopposed applications may be granted by District Licensing Agency, opposed applications to be forwarded to Licensing Authority](sections/0034-unopposed-applications-may-be-granted-by-district-licensing-agency-opp.md)
-- [Section 35: Criteria for off-licences](sections/0035-criteria-for-off-licences.md)
+- [Section 35: Criteria for off-licences](sections/0035-criteria-for-off-licences.md) *(repealed)*
 - [Section 36: Types of premises in respect of which off-licences may be granted](sections/0036-types-of-premises-in-respect-of-which-off-licences-may-be-granted.md)
 - [Section 37: Conditions of off-licences](sections/0037-conditions-of-off-licences.md)
 - [Section 38: No obligation to serve](sections/0038-no-obligation-to-serve.md)
 - [Section 39: Variation of conditions](sections/0039-variation-of-conditions.md)
 - [Section 40: Duration of off-licences](sections/0040-duration-of-off-licences.md)
 - [Section 41: Renewal of off-licences](sections/0041-renewal-of-off-licences.md)
-- [Section 42: Objections to renewal](sections/0042-objections-to-renewal.md)
-- [Section 43: Reports on applications for renewals](sections/0043-reports-on-applications-for-renewals.md)
+- [Section 42: Objections to renewal](sections/0042-objections-to-renewal.md) *(repealed)*
+- [Section 43: Reports on applications for renewals](sections/0043-reports-on-applications-for-renewals.md) *(repealed)*
 - [Section 44: Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority](sections/0044-unopposed-applications-to-be-granted-opposed-applications-to-be-forwar.md)
 - [Section 45: Criteria for renewal](sections/0045-criteria-for-renewal.md)
 - [Section 46: Decision on application for renewal](sections/0046-decision-on-application-for-renewal.md)
@@ -70,17 +70,17 @@
 - [Section 53: Club licences](sections/0053-club-licences.md)
 - [Section 54: Who may hold club licence](sections/0054-who-may-hold-club-licence.md)
 - [Section 55: Applications for club licences](sections/0055-applications-for-club-licences.md)
-- [Section 56: Objections](sections/0056-objections.md)
-- [Section 57: Reports](sections/0057-reports.md)
+- [Section 56: Objections](sections/0056-objections.md) *(repealed)*
+- [Section 57: Reports](sections/0057-reports.md) *(repealed)*
 - [Section 58: Unopposed applications may be granted by District Licensing Agency, opposed applications to be forwarded to Licensing Authority](sections/0058-unopposed-applications-may-be-granted-by-district-licensing-agency-opp.md)
-- [Section 59: Criteria for club licences](sections/0059-criteria-for-club-licences.md)
+- [Section 59: Criteria for club licences](sections/0059-criteria-for-club-licences.md) *(repealed)*
 - [Section 60: Conditions of club licences](sections/0060-conditions-of-club-licences.md)
 - [Section 61: No obligation to serve](sections/0061-no-obligation-to-serve.md)
 - [Section 62: Variation of conditions](sections/0062-variation-of-conditions.md)
 - [Section 63: Duration of club licences](sections/0063-duration-of-club-licences.md)
 - [Section 64: Renewal of club licences](sections/0064-renewal-of-club-licences.md)
-- [Section 65: Objections to renewal](sections/0065-objections-to-renewal.md)
-- [Section 66: Reports on applications for renewals](sections/0066-reports-on-applications-for-renewals.md)
+- [Section 65: Objections to renewal](sections/0065-objections-to-renewal.md) *(repealed)*
+- [Section 66: Reports on applications for renewals](sections/0066-reports-on-applications-for-renewals.md) *(repealed)*
 - [Section 67: Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority](sections/0067-unopposed-applications-to-be-granted-opposed-applications-to-be-forwar.md)
 - [Section 68: Criteria for renewal](sections/0068-criteria-for-renewal.md)
 - [Section 69: Decision on application for renewal](sections/0069-decision-on-application-for-renewal.md)
@@ -94,9 +94,9 @@
 - [Section 74: Special licences for social gatherings](sections/0074-special-licences-for-social-gatherings.md)
 - [Section 75: Who may hold special licence](sections/0075-who-may-hold-special-licence.md)
 - [Section 76: Applications for special licences](sections/0076-applications-for-special-licences.md)
-- [Section 77: Objections](sections/0077-objections.md)
-- [Section 78: Reports](sections/0078-reports.md)
-- [Section 79: Criteria for special licences](sections/0079-criteria-for-special-licences.md)
+- [Section 77: Objections](sections/0077-objections.md) *(repealed)*
+- [Section 78: Reports](sections/0078-reports.md) *(repealed)*
+- [Section 79: Criteria for special licences](sections/0079-criteria-for-special-licences.md) *(repealed)*
 - [Section 80: Conditions of special licences](sections/0080-conditions-of-special-licences.md)
 - [Section 81: No obligation to serve](sections/0081-no-obligation-to-serve.md)
 - [Section 82: Duration of special licences](sections/0082-duration-of-special-licences.md)

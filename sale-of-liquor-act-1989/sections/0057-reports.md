@@ -1,22 +1,7 @@
 # Section 57: Reports
 
-- **(1)** On receiving an application for a club licence, the Secretary must send a copy of it, and of each document filed with it, to—
-
-  - **(a)** the constable in charge of the Police station nearest to the premises in respect of which the licence is sought; and
-
-  - **(b)** an inspector; and
-
-  - **(c)** the Medical Officer of Health in whose district the premises are situated.
-
-- **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
-
-- **(3)** The Police and the Medical Officer of Health must each inquire into and, if they have any matters in opposition, file with the District Licensing Agency a report on the application within 15 working days after receiving the application.
-
-- **(4)** The District Licensing Agency may assume that, if no report is received from the Police or Medical Officer of Health within 20 working days after sending the application to them, the Police and the Medical Officer of Health have no matters in opposition to the application.
-
-- **(5)** The Secretary must send to the applicant a copy of any reports filed with the District Licensing Agency under this section.
+*[repealed]*
 
 ## History
 
-- Section 57: substituted, on 1 April 2000, by section 42 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 57(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 57: repealed, on 18 June 2013, by section 418(2) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
