@@ -16,6 +16,7 @@
 - [Section 7: Meaning of classified information and proceedings involving classified information](sections/0007-meaning-of-classified-information-and-proceedings-involving-classified.md)
 - [Section 8: Meaning of granting visa or entry permission as result of administrative error](sections/0008-meaning-of-granting-visa-or-entry-permission-as-result-of-administrati.md)
 - [Section 9: Meaning of unlawfully in New Zealand (in relation to person who is not New Zealand citizen)](sections/0009-meaning-of-unlawfully-in-new-zealand-in-relation-to-person-who-is-not.md)
+- [Section 9A: Meaning of mass arrival group](sections/0009a-meaning-of-mass-arrival-group.md)
 - [Section 10: Meaning of deported](sections/0010-meaning-of-deported.md)
 - [Section 11: Meaning of absolute discretion of the decision maker](sections/0011-meaning-of-absolute-discretion-of-the-decision-maker.md)
 - [Section 12: Act binds the Crown](sections/0012-act-binds-the-crown.md)
@@ -241,6 +242,7 @@
 - [Section 133: How claim made](sections/0133-how-claim-made.md)
 - [Section 134: Whether to accept claim for consideration](sections/0134-whether-to-accept-claim-for-consideration.md)
 - [Section 135: Claimant responsible for establishing claim](sections/0135-claimant-responsible-for-establishing-claim.md)
+- [Section 135A: Suspension of determination of claim](sections/0135a-suspension-of-determination-of-claim.md)
 - [Section 136: How refugee and protection officer to determine claim](sections/0136-how-refugee-and-protection-officer-to-determine-claim.md)
 - [Section 137: Matters to be determined by refugee and protection officer](sections/0137-matters-to-be-determined-by-refugee-and-protection-officer.md)
 - [Section 138: Decision on claim](sections/0138-decision-on-claim.md)
@@ -523,6 +525,11 @@
 
 - [Section 316: Application for warrant of commitment](sections/0316-application-for-warrant-of-commitment.md)
 - [Section 317: Decision on application for warrant of commitment](sections/0317-decision-on-application-for-warrant-of-commitment.md)
+- [Section 317A: Application for mass arrival warrant](sections/0317a-application-for-mass-arrival-warrant.md)
+- [Section 317B: Decision on application for mass arrival warrant](sections/0317b-decision-on-application-for-mass-arrival-warrant.md)
+- [Section 317C: Variation of mass arrival warrant](sections/0317c-variation-of-mass-arrival-warrant.md)
+- [Section 317D: District Court may impose reporting requirements](sections/0317d-district-court-may-impose-reporting-requirements.md)
+- [Section 317E: Application for further warrant of commitment in respect of mass arrival group](sections/0317e-application-for-further-warrant-of-commitment-in-respect-of-mass-arriv.md)
 - [Section 318: Decision on application for warrant if threat or risk to security](sections/0318-decision-on-application-for-warrant-if-threat-or-risk-to-security.md)
 - [Section 319: Warrant of commitment](sections/0319-warrant-of-commitment.md)
 - [Section 320: Court may instead release person on conditions](sections/0320-court-may-instead-release-person-on-conditions.md)
@@ -530,6 +537,7 @@
 - [Section 322: Persons detained under warrant of commitment or released on conditions pending making of deportation order](sections/0322-persons-detained-under-warrant-of-commitment-or-released-on-conditions.md)
 - [Section 323: Decisions on warrants of commitment where detention beyond 6 months](sections/0323-decisions-on-warrants-of-commitment-where-detention-beyond-6-months.md)
 - [Section 324: Review of warrant of commitment or release on conditions](sections/0324-review-of-warrant-of-commitment-or-release-on-conditions.md)
+- [Section 324A: Review of mass arrival warrant](sections/0324a-review-of-mass-arrival-warrant.md)
 
 *Applications under this Part involving classified information*
 

@@ -4,7 +4,7 @@
 
   - **(a)** for a material benefit, aids, abets, incites, counsels, or procures any other person to be or to remain unlawfully in New Zealand or to breach any condition of a visa granted to the other person; or
 
-  - **(b)** whether in or outside New Zealand, and whether or not the other person in fact enters New Zealand, aids, abets, incites, counsels, or procures any other person to unlawfully enter New Zealand (by arriving in New Zealand in a manner that does not comply with section 103 or by arriving in New Zealand without holding a visa where the other person requires a visa to travel to New Zealand),—
+  - **(b)** whether in or outside New Zealand, and whether or not the other person in fact enters New Zealand, aids, abets, incites, counsels, or procures any other person to unlawfully enter New Zealand,—
 
     - **(i)** knowing that the other person’s entry into New Zealand is or would be unlawful; or
 
@@ -23,3 +23,37 @@
   - **(d)** aids, abets, incites, counsels, or procures any other person to be or to remain unlawfully in New Zealand or to breach any condition of a visa granted to the other person under this Act.
 
 - **(2)** In subsection (1)(a), **for a material benefit** has the same meaning as in section 2(1) of the Crimes Act 1961.
+
+- **(3)** For the purposes of subsection (1)(b), a person unlawfully enters New Zealand if the person—
+
+  - **(a)** arrives in New Zealand in a manner that does not comply with section 103; or
+
+  - **(b)** arrives in New Zealand without holding a visa, if the person requires a visa to travel to New Zealand; or
+
+  - **(c)** arrives in New Zealand as the holder of a visa but the visa was—
+
+    - **(i)** granted in a false identity; or
+
+    - **(ii)** procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+
+  - **(d)** is granted a visa on arrival in New Zealand but the visa is—
+
+    - **(i)** granted in a false identity; or
+
+    - **(ii)** procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+
+  - **(e)** is granted entry permission but the entry permission is—
+
+    - **(i)** granted on the basis of a visa granted in a false identity; or
+
+    - **(ii)** procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+
+  - **(f)** enters New Zealand in any other manner and, in doing so, does not comply with the requirements of this Act.
+
+- **(4)** To avoid doubt, a person unlawfully enters New Zealand within the meaning of subsection (3) whether or not any action has been taken under this Act in relation to the visa or entry permission used by the person for the purpose of entering (for example, conviction of the person for procuring a visa by fraud or revocation of the person's entry permission).
+
+## History
+
+- Section 343(1)(b): amended, on 19 June 2013, by section 15(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 343(3): inserted, on 19 June 2013, by section 15(2) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 343(4): inserted, on 19 June 2013, by section 15(2) of the Immigration Amendment Act 2013 (2013 No 39).

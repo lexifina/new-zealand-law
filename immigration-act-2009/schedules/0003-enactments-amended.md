@@ -252,7 +252,7 @@ Section 263A: repeal and substitute:
 
 - **(6)** Where any Registrar receives advice from the Chief Registrar under subsection (5) that, in relation to any person, either of the circumstances referred to in subsection (5) applies, the Registrar must, under section 96, object to the name of that person being on the roll for the district.
 
-### Electronic Transactions Act 2002 (2002 No 35)
+### Electronic Transactions Act 2002 (2002 No 35)
 
 Item (14) in Part 4 of the Schedule: repeal and substitute:
 
@@ -302,7 +302,7 @@ Section 103(5)(a): omit a work permit under the Immigration Act 1987 and substit
 
 Section 4: omit residence permit under the Immigration Act 1987 from the definition of **permanent resident** and substitute residence class visa under the Immigration Act 2009.
 
-### Habeas Corpus Act 2001 (2001 No 31)
+### Habeas Corpus Act 2001 (2001 No 31)
 
 Section 8(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
@@ -913,7 +913,7 @@ Section 2(1): repeal the definition of **foreign student** and substitute:
 
 .
 
-### Victims’ Rights Act 2002 (2002 No 39)
+### Victims’ Rights Act 2002 (2002 No 39)
 
 Section 39: repeal and substitute:
 

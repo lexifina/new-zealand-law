@@ -50,7 +50,7 @@
 
   - **(b)** the refugee and protection appeals associated with any claim made before the person was served with a deportation liability notice or arrested and detained for the purpose of deportation or turnaround.
 
-- **(10)** For the purposes of subsection (2), *exceptional circumstances* do not include—
+- **(10)** For the purposes of subsection (2), **exceptional circumstances** do not include—
 
   - **(a)** the period of time that a person has already been detained under this Part; or
 

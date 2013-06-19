@@ -1,6 +1,6 @@
 # Section 320: Court may instead release person on conditions
 
-- **(1)** Where a District Court Judge orders a person’s release under section 317(1)(b)(ii), 318(3)(b), or 323(3) on conditions, the conditions imposed on release may be any conditions that the Judge thinks fit to impose in the circumstances, including all or any of the following:
+- **(1)** Where a District Court Judge orders a person’s release under section 317(1)(b)(ii), 318(3)(b), 323(3), or 324A(6)(b) on conditions, the conditions imposed on release may be any conditions that the Judge thinks fit to impose in the circumstances, including all or any of the following:
 
   - **(a)** a condition that the released person must reside at a specified place:
 
@@ -47,3 +47,7 @@
   - **(c)** to execute a deportation order or place the person on the first available craft leaving New Zealand.
 
 - **(6)** Conditions imposed under this section lapse, and the person ceases to be bound by them, when the person leaves New Zealand or otherwise ceases to be liable to arrest and detention under this Part.
+
+## History
+
+- Section 320(1): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

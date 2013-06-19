@@ -26,9 +26,9 @@ ______*Noting* that the United Nations High Commissioner for Refugees is charged
 
 ______*Have agreed as follows:*
 
-### CHAPTER I GENERAL PROVISIONS
+### CHAPTER IGENERAL PROVISIONS
 
-### Article 1 Definition of the term Refugee
+### Article 1Definition of the term Refugee
 
 - **(A.)** For the purposes of the present Convention, the term refugee shall apply to any person who:
 
@@ -83,27 +83,27 @@ ______*Have agreed as follows:*
 
   - **((c))** he has been guilty of acts contrary to the purposes and principles of the United Nations.
 
-### Article 2 General obligations
+### Article 2General obligations
 
 Every refugee has duties to the country in which he finds himself, which require in particular that he conform to its laws and regulations as well as to measures taken for the maintenance of public order.
 
-### Article 3 Non-discrimination
+### Article 3Non-discrimination
 
 The Contracting States shall apply the provisions of this Convention to refugees without discrimination as to race, religion or country of origin.
 
-### Article 4 Religion
+### Article 4Religion
 
 The Contracting States shall accord to refugees within their territories treatment at least as favourable as that accorded to their nationals with respect to freedom to practise their religion and freedom as regards the religious education of their children.
 
-### Article 5 Rights granted apart from this Convention
+### Article 5Rights granted apart from this Convention
 
 Nothing in this Convention shall be deemed to impair any rights and benefits granted by a Contracting State to refugees apart from this Convention.
 
-### Article 6 The term in the same circumstances
+### Article 6The term in the same circumstances
 
 For the purpose of this Convention, the term in the same circumstances implies that any requirements (including requirements as to length and conditions of sojourn or residence) which the particular individual would have to fulfil for the enjoyment of the right in question, if he were not a refugee, must be fulfilled by him, with the exception of requirements which by their nature a refugee is incapable of fulfilling.
 
-### Article 7 Exemption from reciprocity
+### Article 7Exemption from reciprocity
 
 - **(1.)** Except where this Convention contains more favourable provisions, a Contracting State shall accord to refugees the same treatment as is accorded to aliens generally.
 
@@ -115,47 +115,47 @@ For the purpose of this Convention, the term in the same circumstances implies t
 
 - **(5.)** The provisions of paragraphs 2 and 3 apply both to the rights and benefits referred to in Articles 13, 18, 19, 21 and 22 of this Convention and to rights and benefits for which this Convention does not provide.
 
-### Article 8 Exemption from exceptional measures
+### Article 8Exemption from exceptional measures
 
 With regard to exceptional measures which may be taken against the person, property or interests of nationals of a foreign State, the Contracting States shall not apply such measures to a refugee who is formally a national of the said State solely on account of such nationality.
 Contracting States which, under their legislation, are prevented from applying the general principle expressed in this Article, shall, in appropriate cases, grant exemptions in favour of such refugees.
 
-### Article 9 Provisional measures
+### Article 9Provisional measures
 
 Nothing in this Convention shall prevent a Contracting State, in time of war or other grave and exceptional circumstances, from taking provisionally measures which it considers to be essential to the national security in the case of a particular person, pending a determination by the Contracting State that that person is in fact a refugee and that the continuance of such measures is necessary in his case in the interests of national security.
 
-### Article 10 Continuity of residence
+### Article 10Continuity of residence
 
 - **(1.)** Where a refugee has been forcibly displaced during the Second World War and removed to the territory of a Contracting State, and is resident there, the period of such enforced sojourn shall be considered to have been lawful residence within that territory.
 
 - **(2.)** Where a refugee has been forcibly displaced during the Second World War from the territory of a Contracting State and has, prior to the date of entry into force of this Convention, returned there for the purpose of taking up residence, the period of residence before and after such enforced displacement shall be regarded as one uninterrupted period for any purposes for which uninterrupted residence is required.
 
-### Article 11 Refugee seamen
+### Article 11Refugee seamen
 
 In the case of refugees regularly serving as crew members on board a ship flying the flag of a Contracting State, that State shall give sympathetic consideration to their establishment on its territory and the issue of travel documents to them or their temporary admission to its territory particularly with a view to facilitating their establishment in another country.
 
 ### CHAPTER IIJURIDICAL STATUS
 
-### Article 12 Personal status
+### Article 12Personal status
 
 - **(1.)** The personal status of a refugee shall be governed by the law of the country of his domicile or, if he has no domicile, by the law of the country of his residence.
 
 - **(2.)** Rights previously acquired by a refugee and dependent on personal status, more particularly rights attaching to marriage, shall be respected by a Contracting State, subject to compliance, if this be necessary, with the formalities required by the law of that State, provided that the right in question is one which would have been recognized by the law of that State had he not become a refugee.
 
-### Article 13 Movable and immovable property
+### Article 13Movable and immovable property
 
 The Contracting States shall accord to a refugee treatment as favourable as possible and, in any event, not less favourable than that accorded to aliens generally in the same circumstances, as regards the acquisition of movable and immovable property and other rights pertaining thereto, and to leases and other contracts relating to movable and immovable property.
 
-### Article 14 Artistic rights and industrial property
+### Article 14Artistic rights and industrial property
 
 In respect of the protection of industrial property, such as inventions, designs or models, trade marks, trade names, and of rights in literary, artistic and scientific works, a refugee shall be accorded in the country in which he has his habitual residence the same protection as is accorded to nationals of that country.
 In the territory of any other Contracting State, he shall be accorded the same protection as is accorded in that territory to nationals of the country in which he has his habitual residence.
 
-### Article 15 Right of association
+### Article 15Right of association
 
 As regards non-political and non-profit-making associations and trade unions the Contracting States shall accord to refugees lawfully staying in their territory the most favourable treatment accorded to nationals of a foreign country, in the same circumstances.
 
-### Article 16 Access to courts
+### Article 16Access to courts
 
 - **(1.)** A refugee shall have free access to the courts of law on the territory of all Contracting States.
 
@@ -163,9 +163,9 @@ As regards non-political and non-profit-making associations and trade unions the
 
 - **(3.)** A refugee shall be accorded in the matters referred to in paragraph 2 in countries other than that in which he has his habitual residence the treatment granted to a national of the country of his habitual residence.
 
-### CHAPTER III GAINFUL EMPLOYMENT
+### CHAPTER IIIGAINFUL EMPLOYMENT
 
-### Article 17 Wage-earning employment
+### Article 17Wage-earning employment
 
 - **(1.)** The Contracting State shall accord to refugees lawfully staying in their territory the most favourable treatment accorded to nationals of a foreign country in the same circumstances, as regards the right to engage in wage-earning employment.
 
@@ -180,37 +180,37 @@ As regards non-political and non-profit-making associations and trade unions the
 
 - **(3.)** The Contracting States shall give sympathetic consideration to assimilating the rights of all refugees with regard to wage-earning employment to those of nationals, and in particular of those refugees who have entered their territory pursuant to programmes of labour recruitment or under immigration schemes.
 
-### Article 18 Self-employment
+### Article 18Self-employment
 
 The Contracting States shall accord to a refugee lawfully in their territory treatment as favourable as possible and, in any event, not less favourable than that accorded to aliens generally in the same circumstances, as regards the right to engage on his own account in agriculture, industry, handicrafts and commerce and to establish commercial and industrial companies.
 
-### Article 19 Liberal professions
+### Article 19Liberal professions
 
 - **(1.)** Each Contracting State shall accord to refugees lawfully staying in their territory who hold diplomas recognized by the competent authorities of that State, and who are desirous of practising a liberal profession, treatment as favourable as possible and, in any event, not less favourable than that accorded to aliens generally in the same circumstances.
 
 - **(2.)** The Contracting States shall use their best endeavours consistently with their laws and constitutions to secure the settlement of such refugees in the territories, other than the metropolitan territory, for whose international relations they are responsible.
 
-### CHAPTER IV WELFARE
+### CHAPTER IVWELFARE
 
-### Article 20 Rationing
+### Article 20Rationing
 
 Where a rationing system exists, which applies to the population at large and regulates the general distribution of products in short supply, refugees shall be accorded the same treatment as nationals.
 
-### Article 21 Housing
+### Article 21Housing
 
 As regards housing, the Contracting States, in so far as the matter is regulated by laws or regulations or is subject to the control of public authorities, shall accord to refugees lawfully staying in their territory treatment as favourable as possible and, in any event, not less favourable than that accorded to aliens generally in the same circumstances.
 
-### Article 22 Public education
+### Article 22Public education
 
 - **(1.)** The Contracting States shall accord to refugees the same treatment as is accorded to nationals with respect to elementary education.
 
 - **(2.)** The Contracting States shall accord to refugees treatment as favourable as possible, and, in any event, not less favourable than that accorded to aliens generally in the same circumstances, with respect to education other than elementary education and, in particular, as regards access to studies, the recognition of foreign school certificates, diplomas and degrees, the remission of fees and charges and the award of scholarships.
 
-### Article 23 Public relief
+### Article 23Public relief
 
 The Contracting States shall accord to refugees lawfully staying in their territory the same treatment with respect to public relief and assistance as is accorded to their nationals.
 
-### Article 24 Labour legislation and social security
+### Article 24Labour legislation and social security
 
 - **(1.)** The Contracting States shall accord to refugees lawfully staying in their territory the same treatment as is accorded to nationals in respect of the following matters:
 
@@ -228,9 +228,9 @@ The Contracting States shall accord to refugees lawfully staying in their territ
 
 - **(4.)** The Contracting States will give sympathetic consideration to extending to refugees so far as possible the benefits of similar agreements which may at any time be in force between such Contracting States and non-contracting States.
 
-### CHAPTER V ADMINISTRATIVE MEASURES
+### CHAPTER VADMINISTRATIVE MEASURES
 
-### Article 25 Administrative assistance
+### Article 25Administrative assistance
 
 - **(1.)** When the exercise of a right by a refugee would normally require the assistance of authorities of a foreign country to whom he cannot have recourse, the Contracting States in whose territory he is residing shall arrange that such assistance be afforded to him by their own authorities or by an international authority.
 
@@ -242,41 +242,41 @@ The Contracting States shall accord to refugees lawfully staying in their territ
 
 - **(5.)** The provisions of this Article shall be without prejudice to Articles 27 and 28.
 
-### Article 26 Freedom of movement
+### Article 26Freedom of movement
 
 Each Contracting State shall accord to refugees lawfully in its territory the right to choose their place of residence and to move freely within its territory, subject to any regulations applicable to aliens generally in the same circumstances.
 
-### Article 27 Identity papers
+### Article 27Identity papers
 
 The Contracting States shall issue identity papers to any refugee in their territory who does not possess a valid travel document.
 
-### Article 28 Travel documents
+### Article 28Travel documents
 
 - **(1.)** The Contracting States shall issue to refugees lawfully staying in their territory travel documents for the purpose of travel outside their territory unless compelling reasons of national security or public order otherwise require, and the provisions of the Schedule to this Convention shall apply with respect to such documents.
   The Contracting States may issue such a travel document to any other refugee in their territory; they shall in particular give sympathetic consideration to the issue of such a travel document to refugees in their territory who are unable to obtain a travel document from the country of their lawful residence.
 
 - **(2.)** Travel documents issued to refugees under previous international agreements by parties thereto shall be recognized and treated by the Contracting States in the same way as if they had been issued pursuant to this article.
 
-### Article 29 Fiscal charges
+### Article 29Fiscal charges
 
 - **(1.)** The Contracting States shall not impose upon refugees duties, charges or taxes, of any description whatsoever, other or higher than those which are or may be levied on their nationals in similar situations.
 
 - **(2.)** Nothing in the above paragraph shall prevent the application to refugees of the laws and regulations concerning charges in respect of the issue to aliens of administrative documents including identity papers.
 
-### Article 30 Transfer of assets
+### Article 30Transfer of assets
 
 - **(1.)** A Contracting State shall, in conformity with its laws and regulations, permit refugees to transfer assets which they have brought into its territory, to another country where they have been admitted for the purposes of resettlement.
 
 - **(2.)** A Contracting State shall give sympathetic consideration to the application of refugees for permission to transfer assets wherever they may be and which are necessary for their resettlement in another country to which they have been admitted.
 
-### Article 31 Refugees unlawfully in the country of refuge
+### Article 31Refugees unlawfully in the country of refuge
 
 - **(1.)** The Contracting States shall not impose penalties, on account of their illegal entry or presence, on refugees who, coming directly from a territory where their life or freedom was threatened in the sense of Article 1, enter or are present in their territory without authorization, provided they present themselves without delay to the authorities and show good cause for their illegal entry or presence.
 
 - **(2.)** The Contracting States shall not apply to the movements of such refugees restrictions other than those which are necessary and such restrictions shall only be applied until their status in the country is regularized or they obtain admission into another country.
   The Contracting States shall allow such refugees a reasonable period and all the necessary facilities to obtain admission into another country.
 
-### Article 32 Expulsion
+### Article 32Expulsion
 
 - **(1.)** The Contracting States shall not expel a refugee lawfully in their territory save on grounds of national security or public order.
 
@@ -286,20 +286,20 @@ The Contracting States shall issue identity papers to any refugee in their terri
 - **(3.)** The Contracting States shall allow such a refugee a reasonable period within which to seek legal admission into another country.
   The Contracting States reserve the right to apply during that period such internal measures as they may deem necessary.
 
-### Article 33 Prohibition of expulsion or return (refoulement)
+### Article 33Prohibition of expulsion or return (refoulement)
 
 - **(1.)** No Contracting State shall expel or return (refouler) a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened on account of his race, religion, nationality, membership of a particular social group or political opinion.
 
 - **(2.)** The benefit of the present provision may not, however, be claimed by a refugee whom there are reasonable grounds for regarding as a danger to the security of the country in which he is, or who, having been convicted by a final judgment of a particularly serious crime, constitutes a danger to the community of that country.
 
-### Article 34 Naturalization
+### Article 34Naturalization
 
 The Contracting States shall as far as possible facilitate the assimilation and naturalization of refugees.
 They shall in particular make every effort to expedite naturalization proceedings and to reduce as far as possible the charges and costs of such proceedings.
 
 ### CHAPTER VIEXECUTORY AND TRANSITORY PROVISIONS
 
-### Article 35 Co-operation of the national authorities with the United Nations
+### Article 35Co-operation of the national authorities with the United Nations
 
 - **(1.)** The Contracting States undertake to co-operate with the Office of the United Nations High Commissioner for Refugees, or any other agency of the United Nations which may succeed it, in the exercise of its functions, and shall in particular facilitate its duty of supervising the application of the provisions of this Convention.
 
@@ -311,21 +311,21 @@ They shall in particular make every effort to expedite naturalization proceeding
 
   - **((c))** laws, regulations and decrees which are, or may hereafter be, in force relating to refugees.
 
-### Article 36 Information on national legislation
+### Article 36Information on national legislation
 
 The Contracting States shall communicate to the Secretary-General of the United Nations the laws and regulations which they may adopt to ensure the application of this Convention.
 
-### Article 37 Relation to previous Conventions
+### Article 37Relation to previous Conventions
 
 Without prejudice to Article 28, paragraph 2, of this Convention, this Convention replaces, as between parties to it, the Arrangements of 5 July 1922, 31 May 1924, 12 May 1926, 30 June 1928 and 30 July 1935, the Conventions of 28 October 1933 and 10 February 1938, the Protocol of 14 September 1939 and the Agreement of 15 October 1946.
 
-### CHAPTER VII FINAL CLAUSES
+### CHAPTER VIIFINAL CLAUSES
 
-### Article 38 Settlement of disputes
+### Article 38Settlement of disputes
 
 Any dispute between parties to this Convention relating to its interpretation or application, which cannot be settled by other means, shall be referred to the International Court of Justice at the request of any one of the parties to the dispute.
 
-### Article 39 Signature, ratification and accession
+### Article 39Signature, ratification and accession
 
 - **(1.)** This Convention shall be opened for signature at Geneva on 28 July 1951 and shall thereafter be deposited with the Secretary-General of the United Nations.
   It shall be open for signature at the European Office of the United Nations from 28 July to 31 August 1951 and shall be re-opened for signature at the Headquarters of the United Nations from 17 September 1951 to 31 December 1952.
@@ -336,7 +336,7 @@ Any dispute between parties to this Convention relating to its interpretation or
 - **(3.)** This Convention shall be open from 28 July 1951 for accession by the States referred to in paragraph 2 of this Article.
   Accession shall be effected by the deposit of an instrument of accession with the Secretary-General of the United Nations.
 
-### Article 40 Territorial application clause
+### Article 40Territorial application clause
 
 - **(1.)** Any State may, at the time of signature, ratification or accession, declare that this Convention shall extend to all or any of the territories for the international relations of which it is responsible.
   Such a declaration shall take effect when the Convention enters into force for the State concerned.
@@ -345,7 +345,7 @@ Any dispute between parties to this Convention relating to its interpretation or
 
 - **(3.)** With respect to those territories to which this Convention is not extended at the time of signature, ratification or accession, each State concerned shall consider the possibility of taking the necessary steps in order to extend the application of this Convention to such territories, subject, where necessary for constitutional reasons, to the consent of the governments of such territories.
 
-### Article 41 Federal clause
+### Article 41Federal clause
 
 In the case of a Federal or non-unitary State, the following provisions shall apply:
 
@@ -355,19 +355,19 @@ In the case of a Federal or non-unitary State, the following provisions shall ap
 
 - **((c))** A Federal State Party to this Convention shall, at the request of any other Contracting State transmitted through the Secretary-General of the United Nations, supply a statement of the law and practice of the Federation and its constituent units in regard to any particular provision of the Convention showing the extent to which effect has been given to that provision by legislative or other action.
 
-### Article 42 Reservations
+### Article 42Reservations
 
 - **(1.)** At the time of signature, ratification or accession, any State may make reservations to articles of the Convention other than to Articles 1, 3, 4, 16 (1), 33, 36–46 inclusive.
 
 - **(2.)** Any State making a reservation in accordance with paragraph 1 of this article may at any time withdraw the reservation by a communication to that effect addressed to the Secretary-General of the United Nations.
 
-### Article 43 Entry into force
+### Article 43Entry into force
 
 - **(1.)** This Convention shall come into force on the ninetieth day following the day of deposit of the sixth instrument of ratification or accession.
 
 - **(2.)** For each State ratifying or acceding to the Convention after the deposit of the sixth instrument of ratification or accession, the Convention shall enter into force on the ninetieth day following the date of deposit by such State of its instrument of ratification or accession.
 
-### Article 44 Denunciation
+### Article 44Denunciation
 
 - **(1.)** Any Contracting State may denounce this Convention at any time by a notification addressed to the Secretary-General of the United Nations.
 
@@ -375,13 +375,13 @@ In the case of a Federal or non-unitary State, the following provisions shall ap
 
 - **(3.)** Any State which has made a declaration or notification under Article 40 may, at any time thereafter, by a notification to the Secretary-General of the United Nations, declare that the Convention shall cease to extend to such territory one year after the date of receipt of the notification by the Secretary-General.
 
-### Article 45 Revision
+### Article 45Revision
 
 - **(1.)** Any Contracting State may request revision of this Convention at any time by a notification addressed to the Secretary-General of the United Nations.
 
 - **(2.)** The General Assembly of the United Nations shall recommend the steps, if any, to be taken in respect of such request.
 
-### Article 46 Notifications by the Secretary-General of the United Nations
+### Article 46Notifications by the Secretary-General of the United Nations
 
 The Secretary-General of the United Nations shall inform all Members of the United Nations and non-member States referred to in Article 39:
 
@@ -419,7 +419,7 @@ ______*Considering* that it is desirable that equal status should be enjoyed by 
 
 ______*Have agreed* as follows:
 
-### Article I General provision
+### Article IGeneral provision
 
 - **(1.)** The States Parties to the present Protocol undertake to apply Articles 2 to 34 inclusive of the Convention to refugees as hereinafter defined.
 
@@ -427,7 +427,7 @@ ______*Have agreed* as follows:
 
 - **(3.)** The present Protocol shall be applied by the States Parties hereto without any geographic limitation, save that existing declarations made by States already Parties to the Convention in accordance with Article 1 B (1) *(a)* of the Convention, shall, unless extended under Article 1 B (2) thereof, apply also under the present Protocol.For New Zealand’s declaration, see footnote to Article 1 B (1) of the Convention as it appears in this schedule.
 
-### Article II Co-operation of the national authorities with the United Nations
+### Article IICo-operation of the national authorities with the United Nations
 
 - **(1.)** The States Parties to the present Protocol undertake to cooperate with the Office of the United Nations High Commissioner for Refugees, or any other agency of the United Nations which may succeed it, in the exercise of its functions, and shall in particular facilitate its duty of supervising the application of the provisions of the present Protocol.
 
@@ -439,20 +439,20 @@ ______*Have agreed* as follows:
 
   - **((c))** Laws, regulations and decrees which are, or may hereafter be, in force relating to refugees.
 
-### Article III Information on national legislation
+### Article IIIInformation on national legislation
 
 The States Parties to the present Protocol shall communicate to the Secretary-General of the United Nations the laws and regulations which they may adopt to ensure the application of the present Protocol.
 
-### Article IV Settlement of disputes
+### Article IVSettlement of disputes
 
 Any dispute between States Parties to the present Protocol which relates to its interpretation or application and which cannot be settled by other means shall be referred to the International Court of Justice at the request of any one of the parties to the dispute.
 
-### Article V Accession
+### Article VAccession
 
 The present Protocol shall be open for accession on behalf of all States Parties to the Convention and of any other State Member of the United Nations or member of any of the specialized agencies or to which an invitation to accede may have been addressed by the General Assembly of the United Nations.
 Accession shall be effected by the deposit of an instrument of accession with the Secretary-General of the United Nations.
 
-### Article VI Federal clause
+### Article VIFederal clause
 
 In the case of a Federal or non-unitary State, the following provisions shall apply:
 
@@ -462,7 +462,7 @@ In the case of a Federal or non-unitary State, the following provisions shall ap
 
 - **((c))** A Federal State Party to the present Protocol shall, at the request of any other State Party hereto transmitted through the Secretary-General of the United Nations, supply a statement of the law and practice of the Federation and its constituent units in regard to any particular provision of the Convention to be applied in accordance with Article I, paragraph 1, of the present Protocol, showing the extent to which effect has been given to that provision by legislative or other action.
 
-### Article VII Reservations and declarations
+### Article VIIReservations and declarations
 
 - **(1.)** At the time of accession, any State may make reservations in respect of Article IV of the present Protocol and in respect of the application in accordance with Article I of the present Protocol of any provisions of the Convention other than those contained in Articles 1, 3, 4, 16 (1) and 33 thereof, provided that in the case of a State Party to the Convention reservations made under this Article shall not extend to refugees in respect of whom the Convention applies.
 
@@ -473,23 +473,23 @@ In the case of a Federal or non-unitary State, the following provisions shall ap
 - **(4.)** Declarations made under Article 40, paragraphs 1 and 2, of the Convention by a State Party thereto which accedes to the present Protocol shall be deemed to apply in respect of the present Protocol, unless upon accession a notification to the contrary is addressed by the State Party concerned to the Secretary-General of the United Nations.
   The provisions of Article 40, paragraphs 2 and 3, and of Article 44, paragraph 3, of the Convention shall be deemed to apply *mutatis mutandis* to the present Protocol.
 
-### Article VIII Entry into force
+### Article VIIIEntry into force
 
 - **(1.)** The present Protocol shall come into force on the day of deposit of the sixth instrument of accession.
 
 - **(2.)** For each State acceding to the Protocol after the deposit of the sixth instrument of accession, the Protocol shall come into force on the date of deposit by such State of its instrument of accession.
 
-### Article IX Denunciation
+### Article IXDenunciation
 
 - **(1.)** Any State Party hereto may denounce this Protocol at any time by a notification addressed to the Secretary-General of the United Nations.
 
 - **(2.)** Such denunciation shall take effect for the State Party concerned one year from the date on which it is received by the Secretary-General of the United Nations.
 
-### Article X Notifications by the Secretary-General of the United Nations
+### Article XNotifications by the Secretary-General of the United Nations
 
 The Secretary-General of the United Nations shall inform the States referred to in Article V above of the date of entry into force, accessions, reservations and withdrawals of reservations to and denunciations of the present Protocol, and of declarations and notifications relating hereto.
 
-### Article XI Deposit in the archives of the Secretariat of the United Nations
+### Article XIDeposit in the archives of the Secretariat of the United Nations
 
 A copy of the present Protocol, of which the Chinese, English, French, Russian and Spanish texts are equally authentic, signed by the President of the General Assembly and by the Secretary-General of the United Nations, shall be deposited in the archives of the Secretariat of the United Nations.
 The Secretary-General will transmit certified copies thereof to all States Members of the United Nations and to the other States referred to in Article V above.

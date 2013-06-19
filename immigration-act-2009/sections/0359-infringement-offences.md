@@ -1,6 +1,6 @@
 # Section 359: Infringement offences
 
-In this Act, *infringement offence* means—
+In this Act, **infringement offence** means—
 
 - **(a)** an offence against section 349(1) or 349(2)(a):
 

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies in the case of a person who was arrested and detained on the suspicion of an immigration officer or a constable that the person constitutes a threat or risk to security and who—
 
-  - **(a)** is being detained pursuant to a warrant of commitment issued under section 317 or 318; or
+  - **(a)** is being detained pursuant to a warrant of commitment; or
 
   - **(b)** has been released on conditions under section 320.
 
@@ -11,3 +11,7 @@
   - **(a)** the person ceases to be liable to arrest and detention under this Part; and
 
   - **(b)** in the case of a person being detained under a warrant of commitment, an immigration officer must notify that fact in writing to the manager or other person in charge of the prison or premises identified in the warrant.
+
+## History
+
+- Section 322(1)(a): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

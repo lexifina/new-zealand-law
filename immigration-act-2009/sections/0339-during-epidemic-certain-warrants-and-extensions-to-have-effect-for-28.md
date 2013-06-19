@@ -4,4 +4,10 @@
 
 - **(2)** Subsection (1) overrides every provision of this Act to the contrary.
 
+- **(3)** In subsection (1), **warrant of commitment** does not include a mass arrival warrant issued under section 317B (in respect of all or specified members of a mass arrival group) for a period of more than 28 days.
+
 - **(3)** If the notice applies to only stated parts of New Zealand, subsections (1) and (2) apply within those parts only.
+
+## History
+
+- Section 339 first subsection (3): inserted, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

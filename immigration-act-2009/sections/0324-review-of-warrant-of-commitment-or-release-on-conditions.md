@@ -1,5 +1,11 @@
 # Section 324: Review of warrant of commitment or release on conditions
 
+- **(1AA)** In this section, **warrant of commitment** does not include—
+
+  - **(a)** a mass arrival warrant issued under section 317B (in respect of all or specified members of a mass arrival group); or
+
+  - **(b)** a further warrant of commitment issued under section 317E(1)(a) (in respect of all or specified members of a mass arrival group).
+
 - **(1)** At any stage during the currency of a warrant of commitment an immigration officer may apply to a District Court Judge for—
 
   - **(a)** a variation of the warrant of commitment; or
@@ -28,4 +34,9 @@
 
   - **(b)** was unavailable at the time the warrant of commitment or the decision to release on conditions was made.
 
-- **(6)** An application for a review of a warrant of commitment or release on conditions must be considered in accordance with section 317, 318, or 323, as appropriate.
+- **(6)** An application for a review of a warrant of commitment or release on conditions must be considered having regard to section 317, 318, or 323, as appropriate.
+
+## History
+
+- Section 324(1AA): inserted, on 19 June 2013, by section 13(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 324(6): amended, on 19 June 2013, by section 13(2) of the Immigration Amendment Act 2013 (2013 No 39).

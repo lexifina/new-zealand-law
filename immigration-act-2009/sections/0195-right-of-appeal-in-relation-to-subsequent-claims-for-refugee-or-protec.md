@@ -2,7 +2,7 @@
 
 - **(1)** A person may appeal to the Tribunal against a decision by a refugee and protection officer—
 
-  - **(a)** under section 140(1) to refuse to consider a subsequent claim by the person to be recognised as a refugee:
+  - **(a)** under section 140(1) to refuse to consider a subsequent claim by the person to be recognised as a refugee or a protected person:
 
   - **(b)** under section 140(3) to refuse to consider a subsequent claim by the person to be recognised as a refugee or a protected person, but only if the person's most recent previous claim was declined under Part 6A of the former Act.
 
@@ -44,3 +44,7 @@
   - **(c)** becomes liable for deportation for any reason at some future date.
 
 - **(10)** In subsection (3), **working day** has the meaning given to it in section 194(9).
+
+## History
+
+- Section 195(1)(a): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

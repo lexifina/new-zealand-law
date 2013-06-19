@@ -6,13 +6,13 @@
 
   - **(b)** knowing the document to be forged or to have been obtained fraudulently.
 
-- **(2)** Every person commits an offence against this Act who, whether in or outside New Zealand, sells, hires, lends, gives, or otherwise disposes of an immigration or identity document relating to the person to any other person (the *receiver*) knowing that the receiver intends to do 1 or more of the following (but without necessarily knowing which of the following the receiver will do):
+- **(2)** Every person commits an offence against this Act who, whether in or outside New Zealand, sells, hires, lends, gives, or otherwise disposes of an immigration or identity document relating to the person to any other person (the **receiver**) knowing that the receiver intends to do 1 or more of the following (but without necessarily knowing which of the following the receiver will do):
 
   - **(a)** produce it or pass it off as relating to the receiver or some other person; or
 
   - **(b)** sell, hire, lend, give, or otherwise dispose of it.
 
-- **(3)** Every person commits an offence against this Act who, whether in or outside New Zealand, sells, hires, lends, gives, or otherwise disposes of an immigration or identity document relating to the person to any other person (the *receiver*) intending the receiver to do 1 or more of the following (but without necessarily intending which of the following the receiver will do):
+- **(3)** Every person commits an offence against this Act who, whether in or outside New Zealand, sells, hires, lends, gives, or otherwise disposes of an immigration or identity document relating to the person to any other person (the **receiver**) intending the receiver to do 1 or more of the following (but without necessarily intending which of the following the receiver will do):
 
   - **(a)** produce it or pass it off as relating to the receiver or some other person; or
 

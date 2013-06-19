@@ -224,6 +224,8 @@ In this Act, unless the context otherwise requires,—
 
 **leave New Zealand** means, except in the circumstances specified in section 121, leave New Zealand for a destination in another country
 
+**mass arrival group** has the meaning given to it by section 9A
+
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **New Zealand** means any land territory within the territorial limits of New Zealand; and includes—
@@ -420,7 +422,15 @@ In this Act, unless the context otherwise requires,—
 
 **visa waiver** means a waiver under section 69 of the requirement to hold a visa permitting travel to New Zealand
 
-**warrant of commitment** means a warrant of commitment issued under section 317 or 318
+**warrant of commitment**—
+
+- **(a)** means a warrant of commitment issued under section 317, 318, or 323; and
+
+- **(b)** includes—
+
+  - **(i)** a mass arrival warrant issued under section 317B (in respect of all or specified members of a mass arrival group); and
+
+  - **(ii)** a further warrant of commitment issued under section 317E(1)(a) (in respect of all or specified members of a mass arrival group)
 
 **work**—
 
@@ -432,3 +442,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 *course of study* paragraph (a)(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 4 *warrant of commitment*: replaced, on 19 June 2013, by section 4(2) of the Immigration Amendment Act 2013 (2013 No 39).

@@ -6,6 +6,8 @@
 
 - **(3)** The order and manner of processing any claim is a matter for the discretion of a refugee and protection officer.
 
+- **(3A)** Subsection (3) applies unless regulations made under section 400 require otherwise.
+
 - **(4)** However, the chief executive may give general instructions to immigration officers and refugee and protection officers on the order and manner of processing any application or claim, or specified classes of application or claim, and, if so, an immigration officer or a refugee and protection officer must process an application or claim in accordance with those instructions.
 
 - **(5)** In giving any instructions, the chief executive may have regard to such matters as the chief executive thinks fit.
@@ -42,4 +44,12 @@
 
   - **(a)** general instructions given under this section; or
 
-  - **(b)** immigration instructions that particularly relate to the order or manner of processing applications for residence class visas, temporary entry class visas, or transit visas.
+  - **(b)** immigration instructions that particularly relate to the order or manner of processing applications for residence class visas, temporary entry class visas, or transit visas; or
+
+  - **(c)** regulations made under section 400.
+
+## History
+
+- Section 26(3A): inserted, on 19 June 2013, by section 6(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 26(10)(b): amended, on 19 June 2013, by section 6(2) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 26(10)(c): inserted, on 19 June 2013, by section 6(3) of the Immigration Amendment Act 2013 (2013 No 39).

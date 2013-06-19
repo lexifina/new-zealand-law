@@ -11,4 +11,4 @@
 
 - **(5)** Despite subsection (1), the Minister must not have regard to any part of the victim’s submissions that is withheld under subsection (4).
 
-- **(6)** In this section, *victim* means a victim of an offence of a kind referred to in section 29 of the Victims’ Rights Act 2002.
+- **(6)** In this section, **victim** means a victim of an offence of a kind referred to in section 29 of the Victims’ Rights Act 2002.
