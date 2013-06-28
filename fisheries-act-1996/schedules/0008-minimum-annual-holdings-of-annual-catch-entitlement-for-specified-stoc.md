@@ -48,7 +48,6 @@
 
 | *Stock* | *Minimum**holding**(oysters)* |
 | --- | --- |
-|  |  |
 | OYU5 | 29 000 |
 
 ## History

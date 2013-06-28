@@ -16,6 +16,8 @@
 
   - **(c)** sections 7 and 8 of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act); and
 
+  - **(ca)** regulations made under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; and
+
   - **(d)** a planning document lodged with the Minister of Fisheries by a customary marine title group under section 91 of the Marine and Coastal Area (Takutai Moana) Act 2011—
 
   that apply to the coastal marine area and are considered by the Minister to be relevant.
@@ -56,6 +58,7 @@
 
 - Section 11(2)(b): amended, on 27 February 2000, by section 12 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
 - Section 11(2)(c): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 11(2)(ca): inserted, on 28 June 2013, by section 175 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 11(2)(d): added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 11(2A): inserted, on 9 September 1999, by section 5(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)(b): substituted, on 9 September 1999, by section 5(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
