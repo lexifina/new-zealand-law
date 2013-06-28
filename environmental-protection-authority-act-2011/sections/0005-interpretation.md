@@ -16,6 +16,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the Climate Change Response Act 2002:
 
+- **(ab)** the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012:
+
 - **(b)** the Hazardous Substances and New Organisms Act 1996:
 
 - **(c)** the Imports and Exports (Restrictions) Act 1988:
@@ -41,3 +43,7 @@ In this Act, unless the context otherwise requires,—
 **Nga Kaihautu Tikanga Taiao** means the committee established by section 24A of the Hazardous Substances and New Organisms Act 1996
 
 **previous employer** has the meaning given to it by section 39(4).
+
+## History
+
+- Section 5 *environmental Act* paragraph (ab): inserted, on 28 June 2013, by section 174 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
