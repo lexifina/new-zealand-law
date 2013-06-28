@@ -20,6 +20,8 @@ Crown Minerals Act 1991
 
 Electricity Act 1992
 
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
+
 Fisheries Act 1983
 
 Fisheries Act 1996
@@ -95,6 +97,8 @@ Wildlife Act 1953
 > Schedule Electricity Act 1968: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 > Schedule Electricity Act 1992: inserted, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+
+> Schedule Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012: inserted, on 28 June 2013, by section 173 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 
 > Schedule Fisheries Act 1996: inserted, on 1 January 2005, by section 21(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
