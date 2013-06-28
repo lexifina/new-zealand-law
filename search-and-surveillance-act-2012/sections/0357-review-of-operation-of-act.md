@@ -1,6 +1,6 @@
 # Section 357: Review of operation of Act
 
-- **(1)** The Minister of Justice must, not later than 30 June 2016, refer to the Law Commission and the Ministry of Justice for consideration the following matters:
+- **(1)** The Minister of Justice must, not later than 30 June 2016, refer to the Law Commission and the Ministry of Justice for consideration the following matters:
 
   - **(a)** the operation of the provisions of this Act since the date of the commencement of this section:
 

@@ -12,7 +12,7 @@
 
   **continuing warrant** means a warrant issued under section 198 of the Summary Proceedings Act 1957—
 
-  - **(a)** before 18 April 2012; or
+  - **(a)** before 18 April 2012; or
 
   - **(b)** on or after that date on an application made before that date
 

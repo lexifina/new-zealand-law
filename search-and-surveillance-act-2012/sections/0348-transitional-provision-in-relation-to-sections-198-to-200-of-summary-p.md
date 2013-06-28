@@ -4,4 +4,4 @@
 
 - **(2)** Subsection (1) does not limit the application of the Interpretation Act 1999.
 
-- **(3)** This section expires on the close of 30 June 2014.
+- **(3)** This section expires on the close of 30 June 2014.
