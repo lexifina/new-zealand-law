@@ -4,11 +4,11 @@
 
 - **(2)** Except—
 
-  - **(a)** to the extent provided in subsections (1), (5), and (6) and section 7A; and
+  - **(a)** to the extent provided in subsections (1), (5), and (6), and sections 7A to 7D; and
 
   - **(b)** to the extent that those enactments are expressly amended by section 168(1),—
 
-  this Act must not be construed so as to affect or derogate in any way from the provisions of the Soil Conservation and Rivers Control Act 1941, the Forests Act 1949, the Wildlife Act 1953, the Health Act 1956, the Animal Welfare Act 1999, the Wild Animal Control Act 1977, the Reserves Act 1977, the National Parks Act 1980, the Fisheries Act 1983, the Conservation Act 1987, the Trade in Endangered Species Act 1989, or the Resource Management Act 1991.
+  this Act must not be construed so as to affect or derogate in any way from the provisions of the Soil Conservation and Rivers Control Act 1941, the Forests Act 1949, the Wildlife Act 1953, the Health Act 1956, the Animal Welfare Act 1999, the Wild Animal Control Act 1977, the Reserves Act 1977, the National Parks Act 1980, the Fisheries Act 1983, the Conservation Act 1987, the Trade in Endangered Species Act 1989, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 - **(3)** This Act must not be construed so as to affect or derogate in any way from the provisions of the Customs and Excise Act 1996 and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 1996 in relation to goods.
 
@@ -31,7 +31,9 @@
 ## History
 
 - Section 7: substituted, on 26 November 1997, by section 4 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 28 June 2013, by section 169(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 7(2)(a): amended, on 28 June 2013, by section 169(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2)(a): amended, on 8 July 2003, by section 4(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(5): amended, on 8 July 2003, by section 4(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(6): added, on 8 July 2003, by section 4(3) of the Biosecurity Amendment Act 2003 (2003 No 38).

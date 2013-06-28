@@ -17,6 +17,9 @@
 - [Section 6: Land may include parts of boundary roads](sections/0006-land-may-include-parts-of-boundary-roads.md)
 - [Section 7: Relationship with other enactments](sections/0007-relationship-with-other-enactments.md)
 - [Section 7A: Relationship with Resource Management Act 1991](sections/0007a-relationship-with-resource-management-act-1991.md)
+- [Section 7B: Relationship with Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](sections/0007b-relationship-with-exclusive-economic-zone-and-continental-shelf-enviro.md)
+- [Section 7C: Public notice of decision to exempt action](sections/0007c-public-notice-of-decision-to-exempt-action.md)
+- [Section 7D: Regulations may continue exemption](sections/0007d-regulations-may-continue-exemption.md)
 
 ### Part 2: Functions, powers, and duties
 
