@@ -4,4 +4,4 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 ## History
 
-- Section 57A: inserted, on 25 December 2002, by section 21 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 57A: inserted, on 25 December 2002, by section 21 of the Local Electoral Amendment Act 2002 (2002 No 85).

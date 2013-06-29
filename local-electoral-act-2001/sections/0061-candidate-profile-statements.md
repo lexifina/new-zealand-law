@@ -10,13 +10,19 @@
 
     - **(ii)** in a language other than English or Māori, must not exceed 150 words, or the equivalent, if the language uses symbols rather than words (including any translation of those words into another language provided by the candidate); and
 
-  - **(b)** must be provided to the electoral officer before 12 noon on nomination day; and
+  - **(b)** must be provided to the electoral officer, together with the nomination paper and other things referred to in section 55(2)(f); and
 
   - **(c)** must be confined to information concerning the candidate (including any group or organisation with which the candidate claims under section 55(4) to be affiliated, or his or her status as an independent candidate, and the candidate's contact details), and the candidate's policies and intentions if elected to office; and
+
+  - **(ca)** must state whether or not the candidate's principal place of residence, being the address in respect of which the candidate is registered as a parliamentary elector, is in the local government area for which the candidate seeks election (for example, either My principal place of residence is in the Lambton Ward or My principal place of residence is not in the Lambton Ward); and
+
+  - **(cb)** if the candidate is seeking election to any other positions in elections to which this Act applies (under section 7), must specify each position and state that the candidate is seeking to be elected to the positions; and
 
   - **(d)** must comply with any prescribed requirements; and
 
   - **(e)** may include a recent photograph of the candidate alone.
+
+- **(2A)** The information required by subsection (2)(ca) and (cb) does not count for the purposes of the word limit under subsection (2)(a).
 
 - **(3)** If a candidate profile statement is submitted in Māori and English, the information contained in each language must be substantially consistent with the information contained in the other language.
 
@@ -46,7 +52,10 @@
 
 ## History
 
-- Section 61(2)(b): substituted, on 25 December 2002, by section 24(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 61(2)(c): amended, on 25 December 2002, by section 24(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 61(4)(b): amended, on 25 December 2002, by section 24(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 61(5): amended, on 25 December 2002, by section 24(4) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(2)(b): replaced, on 29 June 2013, by section 18(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 61(2)(c): amended, on 25 December 2002, by section 24(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(2)(ca): inserted, on 29 June 2013, by section 18(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 61(2)(cb): inserted, on 29 June 2013, by section 18(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 61(2A): inserted, on 29 June 2013, by section 18(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 61(4)(b): amended, on 25 December 2002, by section 24(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(5): amended, on 25 December 2002, by section 24(4) of the Local Electoral Amendment Act 2002 (2002 No 85).

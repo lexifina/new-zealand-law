@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 30(1)(b): substituted, on 25 December 2002, by section 12(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(1)(b): substituted, on 25 December 2002, by section 12(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(2)(b)(i): amended, on 1 July 2012, by section 58(5) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 30(3A): inserted, on 25 December 2002, by section 12(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 30(4): amended, on 25 December 2002, by section 12(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(3A): inserted, on 25 December 2002, by section 12(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(4): amended, on 25 December 2002, by section 12(3) of the Local Electoral Amendment Act 2002 (2002 No 85).

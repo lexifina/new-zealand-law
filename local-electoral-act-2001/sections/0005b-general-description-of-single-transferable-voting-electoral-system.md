@@ -36,4 +36,4 @@ For local electoral purposes, the Single Transferable Voting electoral system,�
 
 ## History
 
-- Section 5B: inserted, on 7 July 2004, by section 4 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5B: inserted, on 7 July 2004, by section 4 of the Local Electoral Amendment Act 2004 (2004 No 62).

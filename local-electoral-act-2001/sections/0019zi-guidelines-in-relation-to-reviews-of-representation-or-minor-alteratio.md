@@ -1,6 +1,6 @@
-# Section 19ZI: Guidelines in relation to reviews of representation
+# Section 19ZI: Guidelines in relation to reviews of representation or minor alterations to boundaries
 
-- **(1)** The Commission must issue guidelines identifying factors and considerations for territorial authorities or regional councils to take into account in making determinations under any of the provisions of sections 19H to 19J and Schedule 1A.
+- **(1)** The Commission must issue guidelines identifying factors and considerations for territorial authorities or regional councils to take into account in making determinations under any of the provisions of sections 19H to 19JB and Schedule 1A.
 
 - **(2)** The Commission may, from time to time, amend or revoke any guidelines issued under subsection (1).
 
@@ -26,4 +26,6 @@
 
 ## History
 
-- Section 19ZI: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZI: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZI heading: amended, on 29 June 2013, by section 15(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19ZI(1): amended, on 29 June 2013, by section 15(2) of the Local Electoral Amendment Act 2013 (2013 No 40).

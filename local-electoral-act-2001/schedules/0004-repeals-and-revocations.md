@@ -4,29 +4,29 @@
 
 ### Part 1: Enactments repealed
 
-### Health Reforms (Transitional Provisions) Act 1993 (1993 No 23)
+### Health Reforms (Transitional Provisions) Act 1993 (1993 No 23)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Local Elections and Polls Act 1976 (1976 No 144)
+### Local Elections and Polls Act 1976 (1976 No 144)
 
-### Local Government Amendment Act 1991 (1991 No 49)
-
-*Amendment(s) incorporated in the Act(s).*
-
-### Local Government Amendment Act 1992 (1992 No 42)
+### Local Government Amendment Act 1991 (1991 No 49)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Local Government Amendment Act (No 3) 1996 (1996 No 83)
+### Local Government Amendment Act 1992 (1992 No 42)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Postal Services Act 1998 (1998 No 2)
+### Local Government Amendment Act (No 3) 1996 (1996 No 83)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Sale of Liquor Amendment Act 1991 (1991 No 52)
+### Postal Services Act 1998 (1998 No 2)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Sale of Liquor Amendment Act 1991 (1991 No 52)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -40,6 +40,6 @@
 
 ### Local Elections and Polls (Postal Voting) Order 1974 (SR 1974/113)
 
-### Local Elections and Polls (Postal Voting) Order (No 2) 1974 (SR 1974/132)
+### Local Elections and Polls (Postal Voting) Order (No 2) 1974 (SR 1974/132)
 
 ### Soil Conservation Combined District Election Regulations 1944 (SR 1944/17)

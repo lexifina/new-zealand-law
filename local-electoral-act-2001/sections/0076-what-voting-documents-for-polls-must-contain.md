@@ -22,10 +22,17 @@
 
   - **(c)** a full statement of the proposal of the poll and whether or not the poll is a binding poll or a non-binding poll; and
 
-  - **(d)** an illustration of how and where the voter indicates his or her choice or preferences, as the case may be.
+  - **(d)** an illustration of how and where the voter indicates his or her choice or preferences, as the case may be; and
+
+  - **(e)** a warning describing the offences that a person may commit under sections 122(1)(a), 123(1)(c), and 124(b).
 
 - **(3)** Voting documents for a poll may contain any other information that the electoral officer considers appropriate to ensure that—
 
   - **(a)** all electors who are qualified to vote have a reasonable and equal opportunity to vote (including, without limitation, information in a language other than English); and
 
   - **(b)** the secrecy of the vote is maintained.
+
+## History
+
+- Section 76(2)(d): amended, on 29 June 2013, by section 26(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 76(2)(e): inserted, on 29 June 2013, by section 26(2) of the Local Electoral Amendment Act 2013 (2013 No 40).

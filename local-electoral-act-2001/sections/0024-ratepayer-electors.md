@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 24(1)(a): amended, on 7 July 2004, by section 8(a) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(i) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(ii) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)(a): amended, on 7 July 2004, by section 8(a) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(i) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(ii) of the Local Electoral Amendment Act 2004 (2004 No 62).

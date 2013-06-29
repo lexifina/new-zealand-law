@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 33(2): substituted, on 25 December 2002, by section 15(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(3A): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(3B): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(4): substituted, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 33(5): added, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(2): substituted, on 25 December 2002, by section 15(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(3A): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(3B): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(4): substituted, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(5): added, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).

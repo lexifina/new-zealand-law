@@ -2,7 +2,13 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **anonymous**, in relation to an electoral donation (as defined in section 104), means a donation that is made in such a way that the candidate concerned does not know who made the donation
+  **allotment** has the meaning given by section 218(2) of the Resource Management Act 1991
+
+  **candidate**—
+
+  - **(a)** means a person who has been nominated as a candidate in any election; and
+
+  - **(b)** includes, in Parts 5 and 5A, a person who has declared his or her intention of becoming a candidate
 
   **census** means the census of population and dwellings carried out by Statistics New Zealand under the Statistics Act 1975
 
@@ -74,7 +80,7 @@
 
   **New Zealand method of counting single transferable votes** means the method of counting votes described in Schedule 1A of the Local Electoral Regulations 2001
 
-  **nomination day** means the 50th day before polling day
+  **nomination day** means the 57th day before polling day
 
   **official document** includes any facsimile, electronic document, or electronic message created or transmitted by or to an electoral officer or other electoral official under this Act or regulations made under this Act
 
@@ -144,30 +150,33 @@
 
 ## History
 
-- Section 5(1) *anonymous*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *census*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *allotment*: inserted, on 29 June 2013, by section 4(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) *anonymous*: repealed, on 29 June 2013, by section 4(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) *candidate*: inserted, on 29 June 2013, by section 4(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) *census*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *Chief Registrar of Electors*: repealed, on 1 July 2012, by section 58(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 5(1) *Commission*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *community*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(1) *community board*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(1) *constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *counting program*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *Commission*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *community*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *community board*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *counting program*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *Electoral Commission*: inserted, on 1 July 2012, by section 58(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 5(1) *electoral system* paragraph (b): amended, on 25 December 2002, by section 4(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *First Past the Post*: inserted, on 7 July 2004, by section 3(1) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 5(1) *general constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *general electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *general ward*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *Māori constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *Māori electoral district*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *Māori electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *Māori ward*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *electoral system* paragraph (b): amended, on 25 December 2002, by section 4(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *First Past the Post*: inserted, on 7 July 2004, by section 3(1) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) *general constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *general electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *general ward*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *Māori constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *Māori electoral district*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *Māori electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *Māori ward*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *Meek's method of counting votes*: repealed, on 25 December 2002, by section 4(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *New Zealand method of counting single transferable votes*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 5(1) *New Zealand method of counting single transferable votes*: amended, on 7 July 2004, by section 3(2) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 5(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(1) *Single Transferable Voting*: inserted, on 7 July 2004, by section 3(3) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 5(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(1) *ward*: added, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *New Zealand method of counting single transferable votes*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) *New Zealand method of counting single transferable votes*: amended, on 7 July 2004, by section 3(2) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) *nomination day*: amended, on 29 June 2013, by section 4(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *Single Transferable Voting*: inserted, on 7 July 2004, by section 3(3) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *ward*: added, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).

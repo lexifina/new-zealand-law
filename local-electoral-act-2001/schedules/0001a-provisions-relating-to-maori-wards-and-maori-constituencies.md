@@ -14,7 +14,7 @@
 
     - **(i)** all of the proposed members of the territorial authority (other than the mayor) are to be separately elected by the electors of 1 or more Māori wards and the electors of 1 or more general wards; or
 
-    - **(ii)** some of the proposed members of the territorial authority (other than the mayor) are to be elected by the electors of the district as a whole and some to be elected separately by the electors of 1 or more Māori wards and 1 or more general wards, and, if so, what number of members are to be elected by electors of the district as a whole, and what number are to be elected separately.
+    - **(ii)** some of the proposed members of the territorial authority (other than the mayor) are to be elected by the electors of the district as a whole and some to be elected separately by the electors of 1 or more Māori wards and 1 or more general wards, and, if so, what number of members are to be elected by electors of the district as a whole, and what number are to be elected separately; and
 
   - **(c)** the proposed number of members of the territorial authority to be elected by the electors of 1 or more Māori wards; and
 
@@ -27,6 +27,8 @@
   - **(g)** the number of members proposed to be elected by the electors of each general ward.
 
 - **(3)** This clause does not limit section 19B(1).
+
+> Schedule 1A clause 1(2)(b)(ii): amended, on 29 June 2013, by section 42 of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 ## 2: Calculation of number of Māori and general ward members
 
@@ -55,7 +57,7 @@
 
   - **(b)** the provisions of clauses 1, 5, and 6 of this schedule must not be applied for the purposes of any determination under section 19H or section 19R.
 
-> Schedule 1A clause 2(5): amended, on 28 June 2006, by section 5(1) of the Local Electoral Amendment Act 2006 (2006 No 25).
+> Schedule 1A clause 2(5): amended, on 28 June 2006, by section 5(1) of the Local Electoral Amendment Act 2006 (2006 No 25).
 
 ## 3: Review of representation arrangements for election of regional council
 
@@ -100,7 +102,7 @@
 
   - **(b)** the provisions of clauses 3, 5, and 6 of this schedule must not be applied for the purposes of any determination under section 19I or section 19R.
 
-> Schedule 1A clause 4(4): amended, on 28 June 2006, by section 5(2) of the Local Electoral Amendment Act 2006 (2006 No 25).
+> Schedule 1A clause 4(4): amended, on 28 June 2006, by section 5(2) of the Local Electoral Amendment Act 2006 (2006 No 25).
 
 ## 5: Relationship with other provisions
 
@@ -150,4 +152,4 @@ In determining the number of wards and the boundaries of Māori wards, and the n
 
 ## History
 
-- Schedule 1A: inserted, on 25 December 2002, by section 49 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Schedule 1A: inserted, on 25 December 2002, by section 49 of the Local Electoral Amendment Act 2002 (2002 No 85).

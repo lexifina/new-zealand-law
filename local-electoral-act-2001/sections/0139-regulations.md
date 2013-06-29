@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 139(1)(ha): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 139(1)(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 139(1)(ha): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 139(1)(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).

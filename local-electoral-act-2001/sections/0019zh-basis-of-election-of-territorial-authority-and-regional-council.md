@@ -10,4 +10,4 @@ the provisions of this Part (other than those of sections 19B, 19G, and 19J, and
 
 ## History
 
-- Section 19ZH: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZH: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).

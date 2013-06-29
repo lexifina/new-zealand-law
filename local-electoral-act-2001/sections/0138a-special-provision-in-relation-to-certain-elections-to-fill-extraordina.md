@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 138A: inserted, on 25 December 2002, by section 44 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 138A: inserted, on 25 December 2002, by section 44 of the Local Electoral Amendment Act 2002 (2002 No 85).

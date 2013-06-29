@@ -46,5 +46,5 @@
 
 ## History
 
-- Section 19ZC: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZC: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 19ZC(2)(c)(i): amended, on 1 July 2012, by section 58(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

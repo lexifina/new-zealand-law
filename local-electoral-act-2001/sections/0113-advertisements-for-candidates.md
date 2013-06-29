@@ -21,3 +21,9 @@
     - **(ii)** the true name of the organisation or body that has endorsed the publication of the advertisement and the address of the place of business of that organisation or body.
 
 - **(5)** This section does not restrict the publication of any news or comments relating to an election in a newspaper or other periodical, or on the Internet, or in any other medium of electronic communication accessible by the public, or in a radio or television broadcast made by a broadcaster within the meaning of section 2 of the Broadcasting Act 1989.
+
+- **(6)** A person who wilfully contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+## History
+
+- Section 113(6): inserted, on 29 June 2013, by section 37 of the Local Electoral Amendment Act 2013 (2013 No 40).

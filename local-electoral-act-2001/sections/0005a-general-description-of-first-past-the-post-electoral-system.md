@@ -14,4 +14,4 @@ For local electoral purposes, the First Past the Post electoral system,—
 
 ## History
 
-- Section 5A: inserted, on 7 July 2004, by section 4 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5A: inserted, on 7 July 2004, by section 4 of the Local Electoral Amendment Act 2004 (2004 No 62).

@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 31(1): substituted, on 25 December 2002, by section 13(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 31(2): substituted, on 25 December 2002, by section 13(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 31(2A): inserted, on 25 December 2002, by section 13(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 31(3): substituted, on 25 December 2002, by section 13(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(1): substituted, on 25 December 2002, by section 13(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(2): substituted, on 25 December 2002, by section 13(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(2A): inserted, on 25 December 2002, by section 13(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(3): substituted, on 25 December 2002, by section 13(2) of the Local Electoral Amendment Act 2002 (2002 No 85).

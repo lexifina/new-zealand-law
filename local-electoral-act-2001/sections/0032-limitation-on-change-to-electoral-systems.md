@@ -8,4 +8,4 @@ Sections 27 to 31 do not apply if—
 
 ## History
 
-- Section 32(a): substituted, on 25 December 2002, by section 14 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 32(a): substituted, on 25 December 2002, by section 14 of the Local Electoral Amendment Act 2002 (2002 No 85).

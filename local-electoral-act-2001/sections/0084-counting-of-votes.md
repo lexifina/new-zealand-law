@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 84(5A): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 84(5B): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 84(5C): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 84(5D): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5A): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5B): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5C): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5D): inserted, on 25 December 2002, by section 30 of the Local Electoral Amendment Act 2002 (2002 No 85).

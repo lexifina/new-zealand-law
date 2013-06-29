@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 88(3)(a)(i): amended, on 25 December 2002, by section 32(a) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 88(3)(b)(i): amended, on 25 December 2002, by section 32(b) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88(3)(a)(i): amended, on 25 December 2002, by section 32(a) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88(3)(b)(i): amended, on 25 December 2002, by section 32(b) of the Local Electoral Amendment Act 2002 (2002 No 85).

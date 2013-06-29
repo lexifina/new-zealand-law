@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 89(1): amended, on 7 July 2004, by section 14 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 89(1): amended, on 7 July 2004, by section 14 of the Local Electoral Amendment Act 2004 (2004 No 62).

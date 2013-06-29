@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 143(1)(b)(x): amended, on 7 July 2004, by section 17 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 143(1)(b)(x): amended, on 7 July 2004, by section 17 of the Local Electoral Amendment Act 2004 (2004 No 62).

@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 28(1): amended, on 25 December 2002, by section 10(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 28(2): amended, on 25 December 2002, by section 10(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 28(2A): inserted, on 25 December 2002, by section 10(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(1): amended, on 25 December 2002, by section 10(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(2): amended, on 25 December 2002, by section 10(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(2A): inserted, on 25 December 2002, by section 10(3) of the Local Electoral Amendment Act 2002 (2002 No 85).

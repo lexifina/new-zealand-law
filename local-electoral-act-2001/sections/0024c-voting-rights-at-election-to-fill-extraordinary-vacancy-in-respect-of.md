@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 24C: inserted, on 25 December 2002, by section 7 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24C: inserted, on 25 December 2002, by section 7 of the Local Electoral Amendment Act 2002 (2002 No 85).

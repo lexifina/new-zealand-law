@@ -10,5 +10,5 @@ In determining the matters specified in paragraphs (a) to (i) of section 19J(2),
 
 ## History
 
-- Section 19W: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19W: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 19W(a): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).

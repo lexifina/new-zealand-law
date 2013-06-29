@@ -1,17 +1,25 @@
 # Section 138: Duty to take action in respect of offences
 
-- **(1)** If the electoral officer at any election or poll—
+- **(1)** Subsection (2) applies if an electoral officer—
 
-  - **(a)** receives a written complaint that an offence under this Part has been committed; or
+  - **(a)** receives a written complaint that an offence has been committed under—
 
-  - **(b)** believes for any other reason that an offence under this Part may have been committed,—
+    - **(i)** Part 5; or
 
-  the electoral officer must report that matter to the Police together with the results of any enquiries made by the electoral officer that he or she considers appropriate.
+    - **(ii)** this Part; or
 
-- **(2)** Subsection (1) does not prevent any person from reporting an alleged offence to the Police.
+  - **(b)** believes for any other reason that an offence has been committed under either of the Parts specified in paragraph (a).
 
-- **(3)** Despite subsection (1), an electoral officer is not required to report the failure by a candidate at an election to file the return required by section 109(1) within the period prescribed in section 109, if the candidate files that return promptly after being required by the electoral officer to file the return.
+- **(2)** If this subsection applies, the electoral officer must—
+
+  - **(a)** report the complaint or belief to the Police; and
+
+  - **(b)** provide the Police with the details of any inquiries that he or she considers may be relevant.
+
+- **(3)** Subsection (2) does not prevent any person from reporting an alleged offence to the Police.
+
+- **(4)** Despite subsection (2), an electoral officer is not required to report the failure by a candidate to file a return under section 112A if the candidate files the return promptly after being required to do so by the electoral officer.
 
 ## History
 
-- Section 138(3): added, on 25 December 2002, by section 43 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 138: replaced, on 29 June 2013, by section 41 of the Local Electoral Amendment Act 2013 (2013 No 40).

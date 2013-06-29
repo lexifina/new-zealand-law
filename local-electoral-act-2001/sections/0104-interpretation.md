@@ -1,6 +1,6 @@
 # Section 104: Interpretation
 
-In this Part,—
+In this subpart and subpart 3,—
 
 **applicable period before the close of polling day** means the period beginning 3 months before the close of polling day and ending with the close of polling day
 
@@ -28,14 +28,6 @@ In this Part,—
 
 - **(e)** that takes place within the applicable period before the close of polling day
 
-**electoral donation**, in relation to a candidate at an election,—
-
-- **(a)** means a donation (whether of money or the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000) made to the candidate, or to any person on the candidate's behalf, for use by or on behalf of the candidate in the campaign for his or her election; and
-
-- **(b)** includes, if goods or services are provided to the candidate, or to any person on the candidate's behalf, under a contract at 90% or less of their reasonable market value, the amount of the difference between the contractual price of the goods or services and the reasonable market value of those goods or services; but
-
-- **(c)** does not include the labour of any person that is provided to the candidate free of charge by that person
-
 **electoral expenses**, in relation to a candidate at an election,—
 
 - **(a)** means expenses that are incurred by or on behalf of the candidate in respect of any electoral activity; and
@@ -50,10 +42,16 @@ In this Part,—
 
 - **(f)** does not include expenses incurred by the candidate in preparing a candidate profile statement; and
 
-- **(g)** does not include the labour of any person that is provided to the candidate free of charge by that person
+- **(g)** does not include the labour of any person that is provided to the candidate free of charge by that person; and
+
+- **(h)** does not include the cost of any framework (other than a commercial framework) that supports a hoarding on which an advertisement is displayed
 
 **population** means the population, as at the day that is 3 months before the close of polling day, of a local government area as specified in a certificate issued in respect of that area by the Government Statistician.
 
 ## History
 
-- Section 104 *population*: amended, on 25 December 2002, by section 34 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 104: amended, on 29 June 2013, by section 31(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 104 *electoral donation*: repealed, on 29 June 2013, by section 31(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 104 *electoral expenses* paragraph (g): amended, on 29 June 2013, by section 31(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 104 *electoral expenses* paragraph (h): inserted, on 29 June 2013, by section 31(4) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 104 *population*: amended, on 25 December 2002, by section 34 of the Local Electoral Amendment Act 2002 (2002 No 85).

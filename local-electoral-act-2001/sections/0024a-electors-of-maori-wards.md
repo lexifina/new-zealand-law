@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 24A: inserted, on 25 December 2002, by section 7 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24A: inserted, on 25 December 2002, by section 7 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 24A(3): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 24A(4): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).

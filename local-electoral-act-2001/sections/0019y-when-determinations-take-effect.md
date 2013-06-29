@@ -12,7 +12,7 @@
 
     - **(iii)** the Government Statistician; and
 
-    - **(iv)** the Higher Salaries Commission or the Remuneration Authority; and
+    - **(iv)** the Remuneration Authority; and
 
     - **(v)** the Secretary for Local Government; and
 
@@ -42,4 +42,5 @@
 
 ## History
 
-- Section 19Y: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19Y: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19Y(2)(a)(iv): amended, on 29 June 2013, by section 14 of the Local Electoral Amendment Act 2013 (2013 No 40).

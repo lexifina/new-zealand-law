@@ -10,8 +10,8 @@
 
 - Section 41 heading: amended, on 1 July 2012, by section 58(7) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 41(1): amended, on 1 July 2012, by section 58(8) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 41(2): added, on 25 December 2002, by section 17 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 41(2): added, on 25 December 2002, by section 17 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 41(2): amended, on 1 July 2012, by section 58(8) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 41(3): added, on 25 December 2002, by section 17 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 41(3): added, on 25 December 2002, by section 17 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 41(3): amended, on 1 July 2012, by section 58(8) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 41(3): amended, on 1 July 2012, by section 58(9) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

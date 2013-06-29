@@ -18,5 +18,5 @@ An electoral officer must not accept the nomination of a candidate if the electo
 
 ## History
 
-- Section 56(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 56(c)(iii): substituted, on 25 December 2002, by section 20 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 56(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 56(c)(iii): substituted, on 25 December 2002, by section 20 of the Local Electoral Amendment Act 2002 (2002 No 85).

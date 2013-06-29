@@ -4,4 +4,4 @@ If a local authority, despite complying with section 120, is unable to fill by e
 
 ## History
 
-- Section 117A: inserted, on 25 December 2002, by section 39 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 117A: inserted, on 25 December 2002, by section 39 of the Local Electoral Amendment Act 2002 (2002 No 85).

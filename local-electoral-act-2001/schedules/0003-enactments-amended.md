@@ -4,7 +4,7 @@
 
 ### Part 1: Acts amended
 
-### Electoral Act 1993 (1993 No 87)
+### Electoral Act 1993 (1993 No 87)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -12,19 +12,19 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Human Rights Act 1993 (1993 No 82)
+### Human Rights Act 1993 (1993 No 82)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Income Tax Act 1994 (1994 No 164)
+### Income Tax Act 1994 (1994 No 164)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Legal Services Act 2000 (2000 No 42)
+### Legal Services Act 2000 (2000 No 42)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -32,19 +32,19 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Sale of Liquor Act 1989 (1989 No 63)
+### Sale of Liquor Act 1989 (1989 No 63)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 *Amendment(s) incorporated in the Act(s).*
 

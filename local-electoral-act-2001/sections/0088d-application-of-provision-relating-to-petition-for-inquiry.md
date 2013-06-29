@@ -4,4 +4,4 @@ In every case to which section 88B or section 88C applies, the period of 21 days
 
 ## History
 
-- Section 88D: inserted, on 25 December 2002, by section 33 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88D: inserted, on 25 December 2002, by section 33 of the Local Electoral Amendment Act 2002 (2002 No 85).

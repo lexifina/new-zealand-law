@@ -4,4 +4,4 @@ A counting program may not be used at an election or poll under this Act, for th
 
 ## History
 
-- Section 19AB: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 19AB: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).

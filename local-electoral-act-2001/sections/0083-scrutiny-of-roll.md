@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 83(1): amended, on 7 July 2004, by section 12 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 83(1): amended, on 7 July 2004, by section 12 of the Local Electoral Amendment Act 2004 (2004 No 62).

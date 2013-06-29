@@ -4,4 +4,4 @@ Every governing body of a territorial authority is to consist of not fewer than 
 
 ## History
 
-- Section 19A: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19A: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).

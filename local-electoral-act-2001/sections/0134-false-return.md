@@ -1,9 +1,7 @@
 # Section 134: False return
 
-- **(1)** Every candidate commits an offence who transmits a return of electoral expenses knowing that it is false in any material particular, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000.
+*[repealed]*
 
-- **(2)** Every candidate commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who transmits a return of electoral expenses that is false in any material particular unless the candidate proves—
+## History
 
-  - **(a)** that he or she had no intention to mis-state or conceal the facts; and
-
-  - **(b)** that he or she took all reasonable steps to ensure that the information was accurate.
+- Section 134: repealed, on 29 June 2013, by section 40 of the Local Electoral Amendment Act 2013 (2013 No 40).

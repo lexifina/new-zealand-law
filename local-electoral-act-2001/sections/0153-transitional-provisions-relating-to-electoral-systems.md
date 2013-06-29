@@ -4,4 +4,4 @@ Sections 27 to 35 (which relate to electoral systems for elections and polls) do
 
 ## History
 
-- Section 153: amended, on 25 December 2002, by section 47 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 153: amended, on 25 December 2002, by section 47 of the Local Electoral Amendment Act 2002 (2002 No 85).

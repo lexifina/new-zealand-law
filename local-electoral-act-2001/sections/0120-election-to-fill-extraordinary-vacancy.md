@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 120(1)(a): amended, on 25 December 2002, by section 41 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 120(1)(a): amended, on 25 December 2002, by section 41 of the Local Electoral Amendment Act 2002 (2002 No 85).

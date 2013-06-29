@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 27(1): amended, on 25 December 2002, by section 9(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 27(2)(a): substituted, on 25 December 2002, by section 9(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 27(2)(b)(ii): amended, on 25 December 2002, by section 9(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 27(4): added, on 25 December 2002, by section 9(4) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(1): amended, on 25 December 2002, by section 9(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(2)(a): substituted, on 25 December 2002, by section 9(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(2)(b)(ii): amended, on 25 December 2002, by section 9(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(4): added, on 25 December 2002, by section 9(4) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 27(4)(b): amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).

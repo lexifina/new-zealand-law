@@ -11,7 +11,7 @@
 
 ### Part 1: Preliminary provisions
 
-> Heading: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).
+> Heading: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 5A: General description of First Past the Post electoral system](sections/0005a-general-description-of-first-past-the-post-electoral-system.md)
@@ -44,11 +44,11 @@
 
 ### Part 1A: Representation arrangements for elections of territorial authorities, regional councils, and community boards
 
-> Part 1A: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+> Part 1A: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 
-> Heading: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+> Heading: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 
-> Heading: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+> Heading: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 - [Section 19A: Membership of territorial authorities](sections/0019a-membership-of-territorial-authorities.md)
 - [Section 19B: Basis of election of mayor of territorial authority](sections/0019b-basis-of-election-of-mayor-of-territorial-authority.md)
@@ -60,6 +60,8 @@
 - [Section 19H: Review of representation arrangements for elections of territorial authorities](sections/0019h-review-of-representation-arrangements-for-elections-of-territorial-aut.md)
 - [Section 19I: Review of representation arrangements for elections of regional councils](sections/0019i-review-of-representation-arrangements-for-elections-of-regional-counci.md)
 - [Section 19J: Review of community boards](sections/0019j-review-of-community-boards.md)
+- [Section 19JA: Minor alterations to boundaries by territorial authority](sections/0019ja-minor-alterations-to-boundaries-by-territorial-authority.md)
+- [Section 19JB: Minor alterations to boundaries by regional council](sections/0019jb-minor-alterations-to-boundaries-by-regional-council.md)
 - [Section 19K: Requirements for resolution](sections/0019k-requirements-for-resolution.md)
 - [Section 19L: Distribution of copies of resolution](sections/0019l-distribution-of-copies-of-resolution.md)
 - [Section 19M: Public notice of proposals and responsibilities in relation to submissions](sections/0019m-public-notice-of-proposals-and-responsibilities-in-relation-to-submiss.md)
@@ -90,7 +92,7 @@
 
 *Guidelines*
 
-- [Section 19ZI: Guidelines in relation to reviews of representation](sections/0019zi-guidelines-in-relation-to-reviews-of-representation.md)
+- [Section 19ZI: Guidelines in relation to reviews of representation or minor alterations to boundaries](sections/0019zi-guidelines-in-relation-to-reviews-of-representation-or-minor-alteratio.md)
 
 ### Part 2: Local elections and polls
 
@@ -150,6 +152,8 @@
 
 ### Part 3: Conduct of elections and polls
 
+> Heading: replaced, on 29 June 2013, by section 20 of the Local Electoral Amendment Act 2013 (2013 No 40).
+
 
 *Notice of election or poll*
 
@@ -189,16 +193,18 @@
 - [Section 67: Scrutineers at poll](sections/0067-scrutineers-at-poll.md)
 - [Section 68: General rules affecting scrutineers](sections/0068-general-rules-affecting-scrutineers.md)
 
-*Retirement of candidates, etc*
+*Death, incapacity, or invalid or cancelled nominations of candidates*
 
-- [Section 69: Candidate may retire after close of nominations](sections/0069-candidate-may-retire-after-close-of-nominations.md)
+- [Section 69: Application for cancellation of nomination if candidate incapacitated after close of nominations](sections/0069-application-for-cancellation-of-nomination-if-candidate-incapacitated.md)
+- [Section 69A: How application for cancellation of nomination dealt with](sections/0069a-how-application-for-cancellation-of-nomination-dealt-with.md)
 - [Section 70: Death, incapacity, or invalid nomination of mayoral candidate after close of nominations](sections/0070-death-incapacity-or-invalid-nomination-of-mayoral-candidate-after-clos.md)
-- [Section 71: Retirement, death, incapacity, or invalid nomination of candidate](sections/0071-retirement-death-incapacity-or-invalid-nomination-of-candidate.md)
+- [Section 71: Death, incapacity, or invalid or cancelled nomination of candidate](sections/0071-death-incapacity-or-invalid-or-cancelled-nomination-of-candidate.md)
 - [Section 72: If election becomes unnecessary](sections/0072-if-election-becomes-unnecessary.md)
 
 *Adjourned elections or polls*
 
 - [Section 73: Adjournment of election or poll](sections/0073-adjournment-of-election-or-poll.md)
+- [Section 73A: Adjournment of electoral processes](sections/0073a-adjournment-of-electoral-processes.md)
 
 *Voting, processing, and counting of votes*
 
@@ -207,7 +213,7 @@
 - [Section 76: What voting documents for polls must contain](sections/0076-what-voting-documents-for-polls-must-contain.md)
 - [Section 77: Approval of voting documents for use at elections and polls](sections/0077-approval-of-voting-documents-for-use-at-elections-and-polls.md)
 - [Section 78: Voting](sections/0078-voting.md)
-- [Section 79: Early processing of votes](sections/0079-early-processing-of-votes.md)
+- [Section 79: Early processing of votes](sections/0079-early-processing-of-votes.md) *(repealed)*
 - [Section 80: Processing before close of voting](sections/0080-processing-before-close-of-voting.md)
 - [Section 81: Scrutineers' presence at processing prohibited before close of voting](sections/0081-scrutineers-presence-at-processing-prohibited-before-close-of-voting.md)
 - [Section 82: Justices of the Peace to observe processing before close of voting](sections/0082-justices-of-the-peace-to-observe-processing-before-close-of-voting.md)
@@ -248,17 +254,58 @@
 - [Section 102: New election or poll if election or poll declared void](sections/0102-new-election-or-poll-if-election-or-poll-declared-void.md)
 - [Section 103: Order to be final](sections/0103-order-to-be-final.md)
 
-### Part 5: Electoral expenses
+### Part 5: Electoral donations and expenses
+
+> Part 5 heading: replaced, on 29 June 2013, by section 29 of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+
+#### Subpart 1: Electoral donations
+
+> Subpart 1: inserted, on 29 June 2013, by section 30 of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+- [Section 103A: Interpretation](sections/0103a-interpretation.md)
+- [Section 103B: Donations and contributions include GST](sections/0103b-donations-and-contributions-include-gst.md)
+- [Section 103C: Donations to be transmitted to candidate](sections/0103c-donations-to-be-transmitted-to-candidate.md)
+- [Section 103D: Contributors to be identified](sections/0103d-contributors-to-be-identified.md)
+- [Section 103E: Offence relating to contravention of section 103D](sections/0103e-offence-relating-to-contravention-of-section-103d.md)
+- [Section 103F: Identity of donor to be disclosed by transmitter, if known](sections/0103f-identity-of-donor-to-be-disclosed-by-transmitter-if-known.md)
+- [Section 103G: Offence relating to contravention of section 103F](sections/0103g-offence-relating-to-contravention-of-section-103f.md)
+- [Section 103H: Disclosure of identity of donor](sections/0103h-disclosure-of-identity-of-donor.md)
+- [Section 103I: Offence relating to contravention of section 103H](sections/0103i-offence-relating-to-contravention-of-section-103h.md)
+- [Section 103J: Anonymous donation may not exceed $1,500](sections/0103j-anonymous-donation-may-not-exceed-1-500.md)
+- [Section 103K: Offence relating to contravention of section 103J](sections/0103k-offence-relating-to-contravention-of-section-103j.md)
+- [Section 103L: Records of electoral donations](sections/0103l-records-of-electoral-donations.md)
+
+#### Subpart 2: Electoral expenses
+
+> Subpart 2 heading: inserted, on 29 June 2013, by section 30 of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 - [Section 104: Interpretation](sections/0104-interpretation.md)
 - [Section 105: Periods for claiming and paying expenses](sections/0105-periods-for-claiming-and-paying-expenses.md)
 - [Section 106: Procedure if claim disputed](sections/0106-procedure-if-claim-disputed.md)
 - [Section 107: Leave to pay claim after time limited](sections/0107-leave-to-pay-claim-after-time-limited.md)
 - [Section 108: Payments to be vouched by bill](sections/0108-payments-to-be-vouched-by-bill.md)
-- [Section 109: Return of electoral expenses](sections/0109-return-of-electoral-expenses.md)
-- [Section 110: Return to be open for public inspection](sections/0110-return-to-be-open-for-public-inspection.md)
+- [Section 109: Return of electoral expenses](sections/0109-return-of-electoral-expenses.md) *(repealed)*
+- [Section 110: Return to be open for public inspection](sections/0110-return-to-be-open-for-public-inspection.md) *(repealed)*
 - [Section 111: Maximum amount of electoral expenses](sections/0111-maximum-amount-of-electoral-expenses.md)
 - [Section 112: Apportionment of electoral expenses](sections/0112-apportionment-of-electoral-expenses.md)
+- [Section 112AA: Offence to pay electoral expenses in excess of relevant prescribed maximum](sections/0112aa-offence-to-pay-electoral-expenses-in-excess-of-relevant-prescribed-max.md)
+
+#### Subpart 3: Return of electoral donations and expenses
+
+> Subpart 3: inserted, on 29 June 2013, by section 35 of the Local Electoral Amendment Act 2013 (2013 No 40).
+
+- [Section 112A: Return of electoral donations and expenses](sections/0112a-return-of-electoral-donations-and-expenses.md)
+- [Section 112B: Nil return](sections/0112b-nil-return.md)
+- [Section 112C: Failure to file return of electoral donations and expenses](sections/0112c-failure-to-file-return-of-electoral-donations-and-expenses.md)
+- [Section 112D: Filing a false return of electoral donations and expenses](sections/0112d-filing-a-false-return-of-electoral-donations-and-expenses.md)
+- [Section 112E: Obligation to retain records necessary to verify return](sections/0112e-obligation-to-retain-records-necessary-to-verify-return.md)
+- [Section 112F: Return of electoral donations and expenses to be open for public inspection](sections/0112f-return-of-electoral-donations-and-expenses-to-be-open-for-public-inspe.md)
+
+### Part 5A: Electoral advertising
+
+> Part 5A heading: inserted, on 29 June 2013, by section 36 of the Local Electoral Amendment Act 2013 (2013 No 40).
+
 - [Section 113: Advertisements for candidates](sections/0113-advertisements-for-candidates.md)
 - [Section 114: Use of public money](sections/0114-use-of-public-money.md)
 
@@ -280,6 +327,8 @@
 
 ### Part 7: Offences
 
+> Heading: repealed, on 29 June 2013, by section 39 of the Local Electoral Amendment Act 2013 (2013 No 40).
+
 - [Section 121: Illegal nomination, etc](sections/0121-illegal-nomination-etc.md)
 - [Section 122: Interfering with or influencing voters](sections/0122-interfering-with-or-influencing-voters.md)
 - [Section 123: Offences in respect of official documents](sections/0123-offences-in-respect-of-official-documents.md)
@@ -294,16 +343,17 @@
 
 *Electoral expenses*
 
-- [Section 132: Payments in breach of section 105](sections/0132-payments-in-breach-of-section-105.md)
-- [Section 133: Failure to transmit return](sections/0133-failure-to-transmit-return.md)
-- [Section 134: False return](sections/0134-false-return.md)
-- [Section 135: Unauthorised advertisements](sections/0135-unauthorised-advertisements.md)
-- [Section 136: Excessive expenditure](sections/0136-excessive-expenditure.md)
+- [Section 132: Payments in breach of section 105](sections/0132-payments-in-breach-of-section-105.md) *(repealed)*
+- [Section 133: Failure to transmit return](sections/0133-failure-to-transmit-return.md) *(repealed)*
+- [Section 134: False return](sections/0134-false-return.md) *(repealed)*
+- [Section 135: Unauthorised advertisements](sections/0135-unauthorised-advertisements.md) *(repealed)*
+- [Section 136: Excessive expenditure](sections/0136-excessive-expenditure.md) *(repealed)*
 
 *General provisions*
 
 - [Section 137: Property may be stated as being in electoral officer](sections/0137-property-may-be-stated-as-being-in-electoral-officer.md)
 - [Section 138: Duty to take action in respect of offences](sections/0138-duty-to-take-action-in-respect-of-offences.md)
+- [Section 138AA: Time limit for prosecutions](sections/0138aa-time-limit-for-prosecutions.md)
 
 ### Part 8: Miscellaneous provisions
 
@@ -333,6 +383,6 @@
 
 - [Schedule 1: New Zealand method of counting single transferable votes](schedules/0001-new-zealand-method-of-counting-single-transferable-votes.md) *(repealed)*
 - [Schedule 1A: Provisions relating to Māori wards and Māori constituencies](schedules/0001a-provisions-relating-to-maori-wards-and-maori-constituencies.md)
-- [Schedule 2: Return of electoral expenses and electoral donations](schedules/0002-return-of-electoral-expenses-and-electoral-donations.md)
+- [Schedule 2: Return of electoral donations and expenses](schedules/0002-return-of-electoral-donations-and-expenses.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Repeals and revocations](schedules/0004-repeals-and-revocations.md)

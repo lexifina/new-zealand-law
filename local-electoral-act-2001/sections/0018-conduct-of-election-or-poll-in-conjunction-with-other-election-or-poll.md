@@ -18,4 +18,4 @@ If section 17 applies, and the election of 1 or more members of a local authorit
 
 ## History
 
-- Section 18(c): substituted, on 7 July 2004, by section 5 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 18(c): substituted, on 7 July 2004, by section 5 of the Local Electoral Amendment Act 2004 (2004 No 62).

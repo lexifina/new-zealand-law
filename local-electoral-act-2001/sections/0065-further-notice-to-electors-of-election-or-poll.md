@@ -12,7 +12,7 @@
 
   - **(d)** state the voting method or voting methods to be used for the election or poll; and
 
-  - **(da)** state whether a resolution has been made under section 79 that voting documents are to be processed during the voting period; and
+  - **(da)**
 
   - **(e)** contain any other information that is required or allowed to be included in the notice by regulations made under this Act.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 65(2)(da): inserted, on 25 December 2002, by section 25 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 65(2)(da): repealed, on 29 June 2013, by section 19 of the Local Electoral Amendment Act 2013 (2013 No 40).

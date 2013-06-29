@@ -18,4 +18,4 @@ If section 88A applies and the elections were conducted using the Single Transfe
 
 ## History
 
-- Section 88C: inserted, on 25 December 2002, by section 33 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88C: inserted, on 25 December 2002, by section 33 of the Local Electoral Amendment Act 2002 (2002 No 85).
