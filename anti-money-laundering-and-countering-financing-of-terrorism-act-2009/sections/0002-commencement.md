@@ -13,3 +13,5 @@
 ## History
 
 - Section 2: subpart 5 of Part 2 brought into force, on 30 June 2011, by clause 2(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
+- Section 2: the rest of this Act (except section 162) not in force immediately after the commencement of subpart 5 of Part 2 brought into force, on 30 June 2013, by clause 2(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
+- Section 2: section 162 brought into force, on 30 June 2013 (immediately after the rest of this Act commenced by clause 2(2) of the order), by clause 2(3) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).

@@ -2,18 +2,20 @@
 
 - **(1)** An enforcement officer may apply for a search warrant in respect of a place.
 
-- **(2)** The application must be made in writing, on oath, by an enforcement officer.
+- **(2)** The application must be made by an enforcement officer in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012.
 
-- **(3)** A District Court Judge, Justice of the Peace, Community Magistrate, or Registrar may issue a search warrant in respect of a place if satisfied that there are reasonable grounds for believing that there is evidential material at that place.
+- **(3)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) may issue a search warrant in respect of a place if satisfied that there are reasonable grounds for believing that there is evidential material at that place.
 
-- **(4)** Every search warrant must be in the form prescribed by regulations and be directed to—
+- **(4)** The provisions of subparts 1, 3, and 9 of Part 4 of the Search and Surveillance Act 2012 apply.
 
-  - **(a)** an enforcement officer by name; or
+- **(5)**
 
-  - **(b)** a constable by name; or
+- **(6)**
 
-  - **(c)** every constable.
+## History
 
-- **(5)** Despite a warrant being directed to another person under subsection (4), it may be executed by any constable.
-
-- **(6)** The Judge, Justice of the Peace, Community Magistrate, or Registrar issuing the warrant may impose reasonable conditions on its execution.
+- Section 117(2): replaced, on 30 June 2013, by section 201(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(3): amended, on 30 June 2013, by section 201(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(4): replaced, on 30 June 2013, by section 201(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(5): repealed, on 30 June 2013, by section 201(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 117(6): repealed, on 30 June 2013, by section 201(5) of the Search and Surveillance Act 2012 (2012 No 24).

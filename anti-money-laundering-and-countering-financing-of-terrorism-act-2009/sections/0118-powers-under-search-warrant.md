@@ -2,15 +2,11 @@
 
 - **(1)** A search warrant issued under section 117 authorises the enforcement officer or constable who is executing it, and any person called on by that officer or constable to assist, to do any of the following:
 
-  - **(a)** enter and search the place at any reasonable time, on 1 occasion within 14 days after the date of the warrant being issued:
+  - **(a)**
 
-  - **(b)** use reasonable force to—
+  - **(b)**
 
-    - **(i)** make entry (for example, by breaking open a door); and
-
-    - **(ii)** open any thing at the place that it is reasonable in the circumstances to open:
-
-  - **(c)** search for and seize any evidential material at the place:
+  - **(c)** search for any evidential material at the place:
 
   - **(d)** inspect and copy any document; and for that purpose also do any of the following:
 
@@ -22,7 +18,7 @@
 
     - **(iv)** remove a document temporarily to another place in order to copy it:
 
-  - **(e)** take into or onto the place whatever equipment and materials the enforcement officer or constable requires for the search:
+  - **(e)**
 
   - **(f)** require the occupier of the place to answer any questions put by the enforcement officer or constable.
 
@@ -32,4 +28,12 @@
 
   - **(b)** provide a copy of particular documents within a specified period (which must be a period that is reasonable in the circumstances).
 
-- **(3)** Nothing in this section limits or affects the privilege against self-incrimination.
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3 and sections 118, 119, and 130) apply.
+
+## History
+
+- Section 118(1)(a): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)(b): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)(c): amended, on 30 June 2013, by section 201(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)(e): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(3): replaced, on 30 June 2013, by section 201(8) of the Search and Surveillance Act 2012 (2012 No 24).

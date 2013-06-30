@@ -1,3 +1,5 @@
 # Section 122: Details of warrant to be given to occupier
 
-If a place is being searched under a warrant, the enforcement officer or constable must give a copy of the warrant to the occupier or, if no person is present at the time, must leave a copy of the warrant in a prominent situation, marked for the attention of the occupier.
+## History
+
+- Section 122: repealed, on 30 June 2013, by section 201(9) of the Search and Surveillance Act 2012 (2012 No 24).

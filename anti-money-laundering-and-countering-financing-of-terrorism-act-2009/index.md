@@ -215,6 +215,8 @@
 
 #### Subpart 4: Search and seizure
 
+> Heading: repealed, on 30 June 2013, pursuant to section 201(9) of the Search and Surveillance Act 2012 (2012 No 24).
+
 - [Section 116: Definitions](sections/0116-definitions.md)
 
 *Search warrants*
@@ -224,20 +226,20 @@
 
 *Conduct of entry, search, and seizure*
 
-- [Section 119: Assistance with searches](sections/0119-assistance-with-searches.md)
-- [Section 120: Enforcement officers to show identity card on request](sections/0120-enforcement-officers-to-show-identity-card-on-request.md)
-- [Section 121: Announcement before entry](sections/0121-announcement-before-entry.md)
+- [Section 119: Assistance with searches](sections/0119-assistance-with-searches.md) *(repealed)*
+- [Section 120: Enforcement officers to show identity card on request](sections/0120-enforcement-officers-to-show-identity-card-on-request.md) *(repealed)*
+- [Section 121: Announcement before entry](sections/0121-announcement-before-entry.md) *(repealed)*
 - [Section 122: Details of warrant to be given to occupier](sections/0122-details-of-warrant-to-be-given-to-occupier.md)
 - [Section 123: Occupier entitled to be present during search](sections/0123-occupier-entitled-to-be-present-during-search.md)
 - [Section 124: Use of electronic equipment](sections/0124-use-of-electronic-equipment.md)
-- [Section 125: Copies of documents seized to be provided](sections/0125-copies-of-documents-seized-to-be-provided.md)
-- [Section 126: Receipts for things seized](sections/0126-receipts-for-things-seized.md)
-- [Section 127: Application of sections 198A and 198B of Summary Proceedings Act 1957](sections/0127-application-of-sections-198a-and-198b-of-summary-proceedings-act-1957.md)
+- [Section 125: Copies of documents seized to be provided](sections/0125-copies-of-documents-seized-to-be-provided.md) *(repealed)*
+- [Section 126: Receipts for things seized](sections/0126-receipts-for-things-seized.md) *(repealed)*
+- [Section 127: Application of sections 198A and 198B of Summary Proceedings Act 1957](sections/0127-application-of-sections-198a-and-198b-of-summary-proceedings-act-1957.md) *(repealed)*
 
 *Return and retention of things seized*
 
-- [Section 128: Return and retention of things seized](sections/0128-return-and-retention-of-things-seized.md)
-- [Section 129: Order to retain things seized](sections/0129-order-to-retain-things-seized.md)
+- [Section 128: Return and retention of things seized](sections/0128-return-and-retention-of-things-seized.md) *(repealed)*
+- [Section 129: Order to retain things seized](sections/0129-order-to-retain-things-seized.md) *(repealed)*
 
 ### Part 4: Institutional arrangements and miscellaneous provisions
 
