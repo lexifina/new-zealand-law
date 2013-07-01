@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Referenda (Postal Voting) Act 2000.
-The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,12 +80,14 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Electoral (Administration) Amendment Act 2011 (2011 No 57): section 60
 
 Electoral (Administration) Amendment Act 2010 (2010 No 26): section 32(2)(b)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
-Relationships (Statutory References) Act 2000 (2005 No 3): section 7
+Relationships (Statutory References) Act 2000 (2005 No 3): section 7
 
-Electoral Amendment Act 2002 (2002 No 1): section 101(3), (5)
+Electoral Amendment Act 2002 (2002 No 1): section 101(3), (5)

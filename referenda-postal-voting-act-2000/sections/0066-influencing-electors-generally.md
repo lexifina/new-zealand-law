@@ -6,7 +6,7 @@
 
   - **(b)** that is or purports to be an imitation of the voting paper and that has on it any matter likely to influence any vote.
 
-- **(2)** Every such person commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- **(2)** Every such person commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 - **(3)** Nothing in this section applies to anything said or done—
 
@@ -19,3 +19,7 @@
     - **(ii)** a person employed or engaged under section 9; or
 
     - **(iii)** a person acting under a delegation under section 11.
+
+## History
+
+- Section 66(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

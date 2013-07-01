@@ -130,6 +130,6 @@
 
 - Section 3(1) *Chief Registrar*: repealed, on 1 July 2012, by section 60(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) *Electoral Commission*: inserted, on 1 July 2012, by section 60(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 3(1) *electoral roll* paragraph (b): amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) *electoral roll* paragraph (b): amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) *Registrar of Births and Deaths*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) *roll identifier number*: amended, on 1 July 2012, by section 60(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
