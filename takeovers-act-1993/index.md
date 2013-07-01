@@ -255,6 +255,7 @@
 
 > Subpart 5 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
+- [Section 44PA: Time limit for commencing proceedings for offence under section 44H, 44J, or 44P](sections/0044pa-time-limit-for-commencing-proceedings-for-offence-under-section-44h-44.md)
 - [Section 44Q: Jurisdiction of courts in New Zealand](sections/0044q-jurisdiction-of-courts-in-new-zealand.md)
 - [Section 44R: Court may order payment of Panel's costs](sections/0044r-court-may-order-payment-of-panel-s-costs.md)
 - [Section 44S: Orders to secure compliance](sections/0044s-orders-to-secure-compliance.md)

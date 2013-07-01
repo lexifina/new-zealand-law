@@ -1,6 +1,6 @@
 # Section 44P: Offence
 
-A person commits an offence who contravenes an order by the court under section 44M or section 44N that is applicable to the person and is liable on conviction on indictment,—
+A person commits an offence who contravenes an order by the court under section 44M or section 44N that is applicable to the person and is liable on conviction,—
 
 - **(a)** in the case of an individual, to imprisonment to a term not exceeding 3 years or to a fine not exceeding $100,000, or both:
 
@@ -9,3 +9,4 @@ A person commits an offence who contravenes an order by the court under section 
 ## History
 
 - Section 44P: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44P: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
