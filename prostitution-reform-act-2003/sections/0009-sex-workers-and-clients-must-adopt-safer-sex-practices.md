@@ -6,4 +6,8 @@
 
 - **(3)** A person who provides or receives commercial sexual services must take all other reasonable steps to minimise the risk of acquiring or transmitting sexually transmissible infections.
 
-- **(4)** Every person who contravenes subsection (1), subsection (2), or subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+- **(4)** Every person who contravenes subsection (1), subsection (2), or subsection (3) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+## History
+
+- Section 9(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
