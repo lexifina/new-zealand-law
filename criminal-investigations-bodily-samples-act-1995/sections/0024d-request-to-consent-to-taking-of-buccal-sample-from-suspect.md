@@ -2,7 +2,7 @@
 
 A constable may request that a suspect give a buccal sample (being a **Part 2A request**) if—
 
-- **(a)** there is good cause to suspect that the suspect has committed or may have committed an indictable offence for which the suspect may not lawfully be prosecuted (because the suspect is a child or was a child at the time the offence was committed); and
+- **(a)** there is good cause to suspect that the suspect has committed or may have committed an offence for which the suspect may not lawfully be prosecuted (because the suspect is a child or was a child at the time the offence was committed); and
 
 - **(b)** the suspect—
 
@@ -16,4 +16,5 @@ A constable may request that a suspect give a buccal sample (being a **Part 2A r
 
 - Section 24D: inserted, on 15 April 2004, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 24D: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 24D(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24D(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

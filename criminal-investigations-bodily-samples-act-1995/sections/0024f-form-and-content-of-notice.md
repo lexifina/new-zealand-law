@@ -6,7 +6,7 @@ A notice given under section 24E(a) must—
 
 - **(b)** contain the following particulars:
 
-  - **(i)** a statement that it is believed that the suspect has or may have committed an indictable offence for which he or she may not be lawfully prosecuted and that the suspect is being requested to consent to the giving of a buccal sample in relation to that offence:
+  - **(i)** a statement that it is believed that the suspect has or may have committed an offence for which he or she may not be lawfully prosecuted and that the suspect is being requested to consent to the giving of a buccal sample in relation to that offence:
 
   - **(ii)** a statement that there are reasonable grounds to believe that analysis of the buccal sample will tend to confirm or disprove the suspect’s involvement in the commission of the offence:
 
@@ -41,4 +41,5 @@ A notice given under section 24E(a) must—
 ## History
 
 - Section 24F: inserted, on 15 April 2004, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 24F(b)﻿(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24F(b)﻿(vii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

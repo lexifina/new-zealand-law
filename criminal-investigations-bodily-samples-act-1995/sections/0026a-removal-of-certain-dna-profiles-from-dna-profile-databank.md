@@ -18,7 +18,7 @@
 
   - **(a)** the person was a young person on the date of the offence; and
 
-  - **(b)** a Youth Court made an order under section 282 of the Children, Young Persons, and Their Families Act 1989 discharging the information relating to the offence after finding that the offence was proved.
+  - **(b)** a Youth Court made an order under section 282 of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
 
 - **(4)** The retention periods and effect of certain subsequent offences are as follows:
 
@@ -62,4 +62,5 @@
 ## History
 
 - Section 26A: inserted, on 6 September 2010, by section 9 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26A(3)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26A(6): added, on 5 December 2011, by section 46 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

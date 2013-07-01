@@ -6,21 +6,7 @@
 
   - **(b)** makes a person of the kind referred to in paragraph (a) capable of consenting to the taking of a bodily sample in response to a request made under that section.
 
-- **(1A)** However, a suspect may, in relation to an indictable offence, consent to the taking of a buccal sample as a result of a Part 2A request if the suspect is a child, or was a child, at the time the offence is alleged to have been committed, and cannot lawfully be prosecuted in relation to the offence because it is not an offence of any of the following kinds:
-
-  - **(a)** the offence of murder or manslaughter:
-
-  - **(b)** an indictable offence (other than murder or manslaughter)—
-
-    - **(i)** that is alleged to have been committed when the suspect was aged 12 or 13 years; and
-
-    - **(ii)** for which the maximum penalty available is or includes imprisonment for life or for at least 14 years:
-
-  - **(c)** an indictable offence (other than murder or manslaughter)—
-
-    - **(i)** that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of section 272(1)﻿(c) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
-
-    - **(ii)** for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years.
+- **(1A)** However, a suspect who is a child, or was a child at the time the offence is alleged to have been committed, may consent to the taking of a buccal sample as a result of a Part 2A request if, in accordance with section 272 of the Children, Young Persons, and Their Families Act 1989, he or she may not be lawfully prosecuted under the Criminal Procedure Act 2011 for that offence.
 
 - **(2)** Where a suspect request is made under section 6 to a suspect who is of or over the age of 14 years but under 17 years, that section and section 7 shall apply subject to the following modifications:
 
@@ -51,7 +37,7 @@
 ## History
 
 - Section 8(1): substituted, on 15 April 2004, by section 11(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 8(1A): substituted, on 1 October 2010, by section 55(2) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 8(1A): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(2)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)﻿(b)﻿(i): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

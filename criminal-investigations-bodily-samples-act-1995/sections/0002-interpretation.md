@@ -16,7 +16,7 @@
 
   **buccal sample** means a sample of epithelial cells from inside the mouth taken by a device, or provided by other means, approved for the purpose under section 4B(1)﻿(b)
 
-  **charged**, in relation to a person, means that an information charging the person with an offence has been filed in a District Court or Youth Court and a summons or warrant to arrest the person has been issued in respect of the offence charged
+  **charged**, in relation to a person, means that a charging document charging the person with an offence has been filed in a District Court (including in relation to proceedings in the Youth Court)
 
   **child** means a person of or over the age of 10 years but under the age of 14 years
 
@@ -30,7 +30,7 @@
 
   - **(b)** an acquittal on account of insanity; and
 
-  - **(c)** the dismissal of an information on account of insanity; and
+  - **(c)** the dismissal of a charge on account of insanity; and
 
   - **(d)** a finding that the person is unfit to stand trial;—
 
@@ -69,8 +69,6 @@
   **imprisonable offence** means an offence punishable by a term of imprisonment; and includes an offence punishable by imprisonment for life
 
   **independent adult** has the meaning given to it in section 2A
-
-  **indictable offence** has the same meaning as it has in the Summary Proceedings Act 1957
 
   **juvenile compulsion order** means an order made under section 23
 
@@ -169,9 +167,10 @@
 - Section 2(1) *blood sample* or *sample*: repealed, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *bodily sample* or *sample*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *buccal sample*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 2(1) *charged*: inserted, on 6 September 2010, by section 4(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *charged*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *child*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *compulsion order*: amended, on 15 April 2004, by section 5(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) *conviction* paragraph (c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *conviction* paragraph (c): amended, on 1 September 2004, by section 50(2) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) *conviction* paragraph (d): added, on 1 September 2004, by section 50(2) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) *databank compulsion notice*: inserted, on 15 April 2004, by section 5(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -182,6 +181,7 @@
 - Section 2(1) *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 2(1) *imprisonable offence*: inserted, on 5 December 2011, by section 32 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *independent adult*: substituted, on 6 September 2010, by section 4(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *indictable offence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
