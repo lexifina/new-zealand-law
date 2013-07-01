@@ -90,5 +90,5 @@
 
 - [Schedule 1: Provisions applying to directors of Board](schedules/0001-provisions-applying-to-directors-of-board/index.md)
 - [Schedule 2: Provisions applying to Board and board of directors](schedules/0002-provisions-applying-to-board-and-board-of-directors/index.md)
-- [Schedule 3: Forms of warrant to search place other than place of business](schedules/0003-forms-of-warrant-to-search-place-other-than-place-of-business.md)
+- [Schedule 3: Forms of warrant to search place other than place of business](schedules/0003-forms-of-warrant-to-search-place-other-than-place-of-business.md) *(repealed)*
 - [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)
