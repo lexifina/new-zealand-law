@@ -29,7 +29,7 @@
 
   - **(c)** the method by which quantities are to be measured for different purposes.
 
-- **(6)** Any person who without reasonable excuse contravenes or fails to comply with a direction given to him under subsection (2) commits an offence against this Act and is liable on summary conviction to a fine not exceeding $10,000.
+- **(6)** Any person who without reasonable excuse contravenes or fails to comply with a direction given to him under subsection (2) commits an offence against this Act and is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
@@ -38,3 +38,4 @@
 - Section 6(2)(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 6(3)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 6(3)(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 6(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
