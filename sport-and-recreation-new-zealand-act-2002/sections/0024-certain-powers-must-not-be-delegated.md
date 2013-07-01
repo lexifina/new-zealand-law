@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 24(1)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 24(1)(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 24(1)(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 24(1)﻿(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 24(1)﻿(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 24(1)﻿(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 24(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

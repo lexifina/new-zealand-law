@@ -1,6 +1,6 @@
 # Section 48: Loans and endowments
 
-- **(1)** In the exercise of its powers the Agency may—
+- **(1)** In the exercise of its powers, the Agency may—
 
   - **(a)** make advances, with or without security, at rates of interest or free of interest, as determined by it; and
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 48(1)(b): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 48(1)﻿(b): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 48(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
