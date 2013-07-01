@@ -107,7 +107,7 @@
 - [Section 58: Offences by other persons](sections/0058-offences-by-other-persons.md)
 - [Section 59: Burden of proof in certain cases on poundkeeper](sections/0059-burden-of-proof-in-certain-cases-on-poundkeeper.md)
 - [Section 60: Person using stock without consent of owner](sections/0060-person-using-stock-without-consent-of-owner.md)
-- [Section 61: Offences punishable on summary conviction](sections/0061-offences-punishable-on-summary-conviction.md)
+- [Section 61: Offences punishable on summary conviction](sections/0061-offences-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 62: Application of fines](sections/0062-application-of-fines.md) *(repealed)*
 
 ### Part 10: Miscellaneous
