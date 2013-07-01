@@ -14,10 +14,14 @@
 
 - **(2)** Subsection (1)(c)(ii) does not affect the Privacy Act 1993.
 
-- **(3)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who discloses any information in contravention of subsection (1).
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who discloses any information in contravention of subsection (1).
 
 - **(4)** No information, statement, or admission that is disclosed or made by any health practitioner in the course of, or for the purposes of satisfying the requirements of, any competence review, competence programme, or recertification programme and that relates to any conduct of that health practitioner (whether that conduct occurred before or during that review or programme)—
 
   - **(a)** may be used or disclosed for any purpose other than the purposes of that review or programme; or
 
   - **(b)** is admissible against that person, or any other person, in any proceedings in any court or before any person acting judicially.
+
+## History
+
+- Section 44(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

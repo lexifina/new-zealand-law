@@ -10,10 +10,14 @@
 
 - **(3)** The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-- **(4)** Part 4 of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+- **(4)** Part 6 of the Criminal Procedure Act 2011 applies to the appeal—
 
   - **(a)** so far as it is applicable and with all necessary modifications; but
 
   - **(b)** only so far as it relates to appeals on questions of law.
 
 - **(5)** Subsection (4) overrides subsection (3).
+
+## History
+
+- Section 113(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

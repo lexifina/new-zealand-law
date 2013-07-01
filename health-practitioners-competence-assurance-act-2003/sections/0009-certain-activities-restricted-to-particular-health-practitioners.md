@@ -20,6 +20,10 @@
 
   - **(c)** in the course of an examination, assessment, or competence review required or ordered by the responsible authority.
 
-- **(6)** Every person commits an offence punishable on summary conviction by a fine not exceeding $30,000 who contravenes subsection (4).
+- **(6)** Every person commits an offence punishable on conviction by a fine not exceeding $30,000 who contravenes subsection (4).
 
 - **(7)** An Order in Council under this section is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+
+## History
+
+- Section 9(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

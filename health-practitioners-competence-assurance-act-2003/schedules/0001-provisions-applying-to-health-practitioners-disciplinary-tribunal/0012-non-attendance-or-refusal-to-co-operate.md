@@ -16,6 +16,10 @@
 
   - **(c)** without sufficient cause, acts in contravention of, or fails to comply with, any order made by the Tribunal under clause 7(3) or any term or condition of the order.
 
-- **(3)** Every person who commits an offence against subclause (1) or subclause (2) is liable on summary conviction to a fine not exceeding $1,500.
+- **(3)** Every person who commits an offence against subclause (1) or subclause (2) is liable on conviction to a fine not exceeding $1,500.
 
 - **(4)** No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless there was tendered or paid to that person travelling expenses in accordance with clause 10.
+
+## History
+
+- Schedule 1 clause 12(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

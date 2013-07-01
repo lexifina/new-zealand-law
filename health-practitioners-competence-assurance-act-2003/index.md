@@ -263,7 +263,7 @@
 - [Section 170: Regulations](sections/0170-regulations.md)
 - [Section 171: Review of operation of Act](sections/0171-review-of-operation-of-act.md)
 - [Section 172: False declarations and representations](sections/0172-false-declarations-and-representations.md)
-- [Section 173: Information for offences against this Act may be laid within 3 years](sections/0173-information-for-offences-against-this-act-may-be-laid-within-3-years.md)
+- [Section 173: Time for filing charging document](sections/0173-time-for-filing-charging-document.md)
 - [Section 174: Duty of health practitioners in respect of reproductive health services](sections/0174-duty-of-health-practitioners-in-respect-of-reproductive-health-service.md)
 
 *Consequential amendments, repeals, and revocations*
