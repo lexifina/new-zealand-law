@@ -8,8 +8,8 @@
 
 - **(2)** Where—
 
-  - **(a)** the insured under any contract of insurance to which subsection (1)(b) applies fails to give notice of any claim in any manner or within any limit of time prescribed by the contract; and
+  - **(a)** the insured under any contract of insurance to which subsection (1)﻿(b) applies fails to give notice of any claim in any manner or within any limit of time prescribed by the contract; and
 
-  - **(b)** the cost of repairing, replacing, or reinstating any property when it falls to be met is greater than that which would have applied if the notice had been given in the manner or within the time so prescribed,—
+  - **(b)** the cost of repairing, replacing, or reinstating any property when it fails to be met is greater than that which would have applied if the notice had been given in the manner or within the time so prescribed,—
 
-  that greater cost shall not constitute prejudice to the insurer for the purposes of subsection (1)(b), but the insurer shall not be obliged to apply or pay in repairing, replacing, or reinstating the property a greater sum than that for which he would have been liable if the notice of claim had been given in the manner or within the time so prescribed.
+  that greater cost shall not constitute prejudice to the insurer for the purposes of subsection (1)﻿(b), but the insurer shall not be obliged to apply or pay in repairing, replacing, or reinstating the property a greater sum than that for which he would have been liable if the notice of claim had been given in the manner or within the time so prescribed.

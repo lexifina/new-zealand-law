@@ -6,9 +6,9 @@
 
 - **(3)** If a company contravenes this section,—
 
-  - **(a)** the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000:
+  - **(a)** the company commits an offence and is liable on conviction to a fine not exceeding $10,000:
 
-  - **(b)** every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if it is proved—
+  - **(b)** every director of the company commits an offence and is liable on conviction to a fine not exceeding $10,000 if it is proved—
 
     - **(i)** that the act that constituted the offence under paragraph (a) took place with his or her authority, permission, or consent; or
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 12A: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 12A(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12A(3)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
