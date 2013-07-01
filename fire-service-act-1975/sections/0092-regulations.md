@@ -50,7 +50,7 @@
 
     - **(ii)** notifications under section 21E:
 
-  - **(o)** prescribing offences for breaches of any such regulations, or for failure to comply with any lawful direction thereunder, and prescribing, on summary conviction, a fine not exceeding $200 in respect of any such offence, and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues:
+  - **(o)** prescribing offences for breaches of any such regulations, or for failure to comply with any lawful direction thereunder, and prescribing, on conviction, a fine not exceeding $200 in respect of any such offence, and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues:
 
   - **(p)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
@@ -82,6 +82,7 @@
 - Section (2)(nd): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(ne): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(nf): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 92(2)(o): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 92(3): repealed, on 1 October 2006, by section 11(2) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section 92(4): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 92(6): repealed, on 10 December 1976, by section 2 of the Fire Service Amendment Act 1976 (1976 No 90).
