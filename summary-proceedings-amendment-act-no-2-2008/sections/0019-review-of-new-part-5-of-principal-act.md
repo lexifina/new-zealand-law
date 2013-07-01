@@ -1,17 +1,7 @@
 # Section 19: Review of new Part 5 of principal Act
 
-- **(1)** The Solicitor-General, or any other person nominated by the Solicitor-General for the purpose, must as soon as practicable after the expiry of 2 years from the commencement of Part 5 of the principal Act (as inserted by section 12 of this Act) conduct a review of the operation of Part 5.
+*[repealed]*
 
-- **(2)** The Solicitor-General or other person conducting the review must—
+## History
 
-  - **(a)** consult with—
-
-    - **(i)** the New Zealand Law Society:
-
-    - **(ii)** the Ministry of Justice:
-
-    - **(iii)** any other person or body he or she considers appropriate to consult with; and
-
-  - **(b)** report on the outcome of that review to the Minister of Justice within 6 months of commencing it; and
-
-  - **(c)** advise in that report whether Part 5 should be retained, amended, or replaced.
+- Section 19: repealed, on 1 July 2013, by section 9 of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

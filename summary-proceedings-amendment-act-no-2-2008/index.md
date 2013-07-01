@@ -25,8 +25,8 @@
 - [Section 16: District Courts Act 1947 amended](sections/0016-district-courts-act-1947-amended.md)
 - [Section 17: Repeals](sections/0017-repeals.md)
 - [Section 18: Consequential amendments](sections/0018-consequential-amendments.md)
-- [Section 19: Review of new Part 5 of principal Act](sections/0019-review-of-new-part-5-of-principal-act.md)
-- [Section 20: Transitional provision](sections/0020-transitional-provision.md)
+- [Section 19: Review of new Part 5 of principal Act](sections/0019-review-of-new-part-5-of-principal-act.md) *(repealed)*
+- [Section 20: Transitional provision](sections/0020-transitional-provision.md) *(repealed)*
 
 ### Schedules
 
