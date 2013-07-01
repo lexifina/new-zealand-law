@@ -4,4 +4,8 @@
 
 - **(2)** Subsection (1) applies only to information that is in the person’s possession or that the person can obtain without unreasonable difficulty or expense.
 
-- **(3)** Every person commits an offence who fails, without reasonable excuse, to comply with a request under subsection (1) and is liable on summary conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to further fines not exceeding $10,000 for every day or part of a day during which the offence is continued.
+- **(3)** Every person commits an offence who fails, without reasonable excuse, to comply with a request under subsection (1) and is liable on conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to further fines not exceeding $10,000 for every day or part of a day during which the offence is continued.
+
+## History
+
+- Section 41(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

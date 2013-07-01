@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Dairy Industry Restructuring Act 2001.
-The reprint incorporates all the amendments to the Act as at 30 November 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Dairy Industry Restructuring (Trading Among Farmers) Order 2012
 Dairy Industry Restructuring Amendment Act 2012
 
 Search and Surveillance Act 2012 (2012 No 24): section 230
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011
 

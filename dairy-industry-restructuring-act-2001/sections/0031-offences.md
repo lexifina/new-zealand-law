@@ -1,8 +1,8 @@
 # Section 31: Offences
 
-- **(1)** Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $200,000 who exports a dairy product contrary to section 23.
+- **(1)** Every person commits an offence against this Act and is liable on conviction to a fine not exceeding $200,000 who exports a dairy product contrary to section 23.
 
-- **(2)** Every person commits an offence against this Act, and is liable on summary conviction to the following fines, who does not provide the information or document required under section 29G:
+- **(2)** Every person commits an offence against this Act, and is liable on conviction to the following fines, who does not provide the information or document required under section 29G:
 
   - **(a)** a fine not exceeding $200,000; and
 
@@ -16,5 +16,7 @@
 
 ## History
 
+- Section 31(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(2): added, on 15 December 2007, by section 15 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 31(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(3): added, on 15 December 2007, by section 15 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
