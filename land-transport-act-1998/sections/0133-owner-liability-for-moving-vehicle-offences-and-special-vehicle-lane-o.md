@@ -16,7 +16,7 @@
 
   - **(b)** the acts or omissions of the driver or person in charge of the vehicle at that time were the acts or omissions of the defendant.
 
-- **(3)** It is a defence to proceedings against a person for a moving vehicle offence or a special vehicle lane offence if another person has, by virtue of an order under the Summary Proceedings Act 1957, become liable to pay a fine or costs, or both, in respect of the offence.
+- **(3)** It is a defence to proceedings against a person for a moving vehicle offence or a special vehicle lane offence if another person has, by virtue of an order under the Criminal Procedure Act 2011 or the Summary Proceedings Act 1957, become liable to pay a fine or costs, or both, in respect of the offence.
 
 - **(4)** It is a defence to proceedings against a person under paragraph (b) or paragraph (c) of subsection (1) if,—
 
@@ -47,6 +47,7 @@
 - Section 133(1)(b): substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 133(2): amended, on 10 May 2011, by section 72(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(2)(a): amended, on 10 May 2011, by section 72(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133(3): amended, on 10 May 2011, by section 72(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(4)(c)(i): replaced, on 1 August 2012, by section 13 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 133(5): amended, on 10 May 2011, by section 72(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

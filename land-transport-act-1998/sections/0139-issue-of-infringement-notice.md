@@ -12,11 +12,11 @@
 
   - **(d)** if the person is a holder of a land transport document, by serving it, or a copy of it, by post on that person at his or her last address for service provided for the purposes of that document.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957,—
+- **(3)** An infringement notice that—
 
-  - **(a)** an infringement notice attached to a vehicle under paragraph (a) of subsection (2) is to be treated as having been served when it is attached to the vehicle:
+  - **(a)** is attached to a vehicle under subsection (2)(a) must be treated as having been served when it is attached to the vehicle:
 
-  - **(b)** an infringement notice sent to a person by post under paragraph (c) or paragraph (d) of that subsection is to be treated as having been served on the person when it would have been delivered in the ordinary course of post.
+  - **(b)** is sent to a person by post under subsection (2)(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
 
 - **(4)**
 
@@ -24,7 +24,7 @@
 
 - **(6)** If a parking warden has reason to believe that the user of a vehicle has committed an infringement offence that may be enforced by a parking warden under section 128E,—
 
-  - **(a)** the user of the vehicle may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+  - **(a)** the user of the vehicle may be proceeded against for the alleged offence under the Criminal Procedure Act 2011; or
 
   - **(b)** the parking warden may issue an infringement notice in respect of the alleged offence.
 
@@ -32,7 +32,9 @@
 
 ## History
 
+- Section 139(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(4): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(6)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(7): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

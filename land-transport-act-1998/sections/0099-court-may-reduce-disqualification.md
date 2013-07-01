@@ -12,7 +12,7 @@
 
     - **(iii)** section 36A(1)(a) or (c):
 
-    - **(iv)** section 36A(2):
+    - **(iv)** section 36A(2) or (3):
 
     - **(v)** section 39(1):
 
@@ -66,6 +66,7 @@
 
 - Section 99 heading: amended, on 16 January 2006, by section 53(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1): substituted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(1)(b)(iv): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 99(1)(b)(via): inserted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 99(1)(b)(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 99(1A): inserted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -12,9 +12,9 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-- **(3)** If a person commits a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 58(1), 60(1), 61(1), and 61(2) (whether or not that offence is of the same kind as the person’s first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+- **(3)** If a person is convicted of a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 58(1), 60(1), 61(1), and 61(2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
-  - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
+  - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
@@ -29,3 +29,4 @@
 - Section 57A: inserted, on 1 November 2009, by section 7 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 57A heading: amended, on 1 November 2009, by section 13(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 57A(1)(b): substituted, on 1 November 2009, by section 13(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 57A(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

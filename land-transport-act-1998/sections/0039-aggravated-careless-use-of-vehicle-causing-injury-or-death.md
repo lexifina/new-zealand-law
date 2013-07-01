@@ -1,6 +1,6 @@
 # Section 39: Aggravated careless use of vehicle causing injury or death
 
-- **(1)** A person commits an indictable offence if the person causes bodily injury to or the death of a person by carelessly using a motor vehicle while—
+- **(1)** A person commits an offence if the person causes bodily injury to or the death of a person by carelessly using a motor vehicle while—
 
   - **(a)** driving the motor vehicle at a speed exceeding the applicable speed limit; or
 
@@ -13,3 +13,7 @@
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
 - **(3)** The imposition of a mandatory disqualification under this section is subject to section 81.
+
+## History
+
+- Section 39(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

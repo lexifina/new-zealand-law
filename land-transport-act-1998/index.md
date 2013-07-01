@@ -494,7 +494,7 @@
 
 *Commencement of proceedings*
 
-- [Section 135: Offences punishable summarily](sections/0135-offences-punishable-summarily.md)
+- [Section 135: Commencing proceedings, and jurisdiction, for offences](sections/0135-commencing-proceedings-and-jurisdiction-for-offences.md)
 - [Section 136: Time for instituting proceedings](sections/0136-time-for-instituting-proceedings.md)
 
 *Certain matters not defences*

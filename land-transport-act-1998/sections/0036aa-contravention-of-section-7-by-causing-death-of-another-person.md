@@ -1,6 +1,6 @@
 # Section 36AA: Contravention of section 7 by causing death of another person
 
-- **(1)** A person commits an indictable offence if the person—
+- **(1)** A person commits an offence if the person—
 
   - **(a)** drives or causes to be driven a motor vehicle recklessly and by that act or omission causes the death of another person; or
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 36AA: inserted, on 10 May 2011, by section 20 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36AA(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

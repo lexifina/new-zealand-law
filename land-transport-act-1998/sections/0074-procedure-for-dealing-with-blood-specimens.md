@@ -34,7 +34,7 @@
 
     - **(i)** the date on which a summons in respect of an offence against this Act (which offence is an offence arising out of the circumstances in respect of which the blood specimen was taken) is served on the defendant; or
 
-    - **(ii)** if the defendant is arrested under a warrant under section 19 or section 150 of the Summary Proceedings Act 1957 in respect of any such offence, the date on which the defendant is so arrested; or
+    - **(ii)** if the defendant is arrested under a warrant under section 34 of the Criminal Procedure Act 2011 in respect of any such offence, the date on which the defendant is so arrested; or
 
     - **(iii)** in any case to which subparagraph (i) or subparagraph (ii) does not apply, the date on which the defendant is first charged in court with any such offence; and
 
@@ -56,5 +56,5 @@
 - Section 74(5)(b)(i): amended, on 5 November 2011, by section 35(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(5)(b)(ii): substituted, on 5 November 2011, by section 35(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(6): amended, on 5 November 2011, by section 35(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 74(7)(a)(ii): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 74(7)(a)(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(8): amended, on 5 November 2011, by section 35(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -476,7 +476,7 @@
 
   **private analyst** means a person qualified by academic or technical training in chemical or biochemical analysis; and includes a body corporate or organisation that employs such a person
 
-  **proceedings**, in relation to an infringement offence, means proceedings under the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139
+  **proceedings**, in relation to an infringement offence, means proceedings under the Criminal Procedure Act 2011 or the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139
 
   **qualifying bylaw** means a bylaw made by a road controlling authority under section 22AB(1)(a) of this Act, or section 145 of the Local Government Act 2002 for the stated purpose of—
 
@@ -968,6 +968,7 @@
 - Section 2(1) *positive evidential breath test*: repealed, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *proceedings*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *qualifying bylaw*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(a) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

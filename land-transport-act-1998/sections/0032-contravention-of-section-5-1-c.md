@@ -24,7 +24,7 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-- **(4)** If a person commits a third or subsequent offence against subsection (1) (whether or not of the same kind of offence as the previous offences), the person commits an indictable offence and on conviction—
+- **(4)** If a person is convicted of a third or subsequent offence against subsection (1) (whether or not of the same kind of offence as the previous offences),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
@@ -43,3 +43,4 @@
 - Section 32(2)(b): amended, on 16 January 2006, by section 21(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b)(i): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b)(ii): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

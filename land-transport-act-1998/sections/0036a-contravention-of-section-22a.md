@@ -12,35 +12,29 @@
 
   - **(c)** without reasonable excuse, operates a motor vehicle on a road in a manner that causes the vehicle to undergo sustained loss of traction in contravention of section 22A(3).
 
-- **(2)** A person commits an indictable offence if the person commits an offence against subsection (1)(a) or (c) and by that act or omission causes—
+- **(2)** A person who commits an offence against subsection (1)(a) or (c) and by that act or omission causes an injury to another person—
 
-  - **(a)** an injury to another person; or
+  - **(a)** is liable on conviction to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
 
-  - **(b)** the death of another person.
+  - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-- **(3)** If a person is convicted of an indictable offence specified—
+- **(3)** A person who commits an offence against subsection (1)(a) or (c) and by the act or omission causes the death of another person—
 
-  - **(a)** under subsection (2)(a),—
+  - **(a)** is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
 
-    - **(i)** the person is liable to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
+  - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-    - **(ii)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more:
+- **(4)** A person who commits an offence against subsection (1)(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in section 35(2), and section 35(2) and (3) apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
 
-  - **(b)** under subsection (2)(b),—
-
-    - **(i)** the person is liable to imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
-
-    - **(ii)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
-
-- **(4)** A person who commits an offence against subsection (1)(a) or (c) that is not an indictable offence is liable to the penalties set out in section 35(2), and section 35(2) and (3) apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
-
-- **(5)** A person who commits an offence against subsection (1)(b) is liable to a fine not exceeding $3,000.
+- **(5)** A person who commits an offence against subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
 
 - **(6)** The imposition of a mandatory disqualification under this section is subject to section 81.
 
 ## History
 
 - Section 36A: inserted, on 2 May 2003, by section 6 of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 36A(2): substituted, on 10 May 2011, by section 21(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 36A(3): substituted, on 10 May 2011, by section 21(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36A(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36A(6): added, on 10 May 2011, by section 21(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

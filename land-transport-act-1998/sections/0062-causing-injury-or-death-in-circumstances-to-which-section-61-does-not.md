@@ -1,6 +1,6 @@
 # Section 62: Causing injury or death in circumstances to which section 61 does not apply
 
-- **(1)** A person commits an indictable offence if the person causes bodily injury to or the death of a person by carelessly driving a motor vehicle (in a manner that is not an offence against section 61)—
+- **(1)** A person commits an offence if the person causes bodily injury to or the death of a person by carelessly driving a motor vehicle (in a manner that is not an offence against section 61)—
 
   - **(a)** while under the influence of drink or a drug, or both; or
 
@@ -8,7 +8,7 @@
 
 - **(1A)** To avoid doubt, subsection (1)(b) does not limit subsection (1)(a).
 
-- **(1B)** A person commits an indictable offence if—
+- **(1B)** A person commits an offence if—
 
   - **(a)** the person causes bodily injury to, or the death of, a person by driving or attempting to drive a motor vehicle; and
 
@@ -27,8 +27,10 @@
 ## History
 
 - Section 62(1): substituted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 62(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(1)(b): amended, on 9 August 2011, by section 12(5) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 62(1A): inserted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(1B): inserted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 62(1B): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(1B)(c): substituted, on 1 November 2009, by section 14 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 62(2): amended, on 1 November 2009, by section 12(2) of the Land Transport Amendment Act 2009 (2009 No 17).

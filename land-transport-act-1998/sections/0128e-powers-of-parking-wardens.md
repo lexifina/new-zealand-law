@@ -22,7 +22,7 @@
 
     - **(ii)** move, or authorise another person to move, the vehicle to any place where it does not constitute a traffic hazard.
 
-- **(2)** Every person commits an offence and is liable to a fine not exceeding $1,000 who—
+- **(2)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
   - **(a)** fails to comply with any direction given under subsection (1)(b); or
 
@@ -32,7 +32,7 @@
 
 - **(4)** A person who is authorised by a parking warden to enter a vehicle for the purpose of moving it or preparing it for movement or to move a vehicle to a place where it does not constitute a traffic hazard may do so, but must do everything reasonably necessary to ensure that the vehicle is not damaged while doing so.
 
-- **(5)** Every person commits an offence and is liable for a fine not exceeding $1,000 if the person—
+- **(5)** Every person commits an offence and is liable on conviction for a fine not exceeding $1,000 if the person—
 
   - **(a)** has possession of a vehicle as a result of its being moved under subsection (1)(d); and
 
@@ -42,3 +42,5 @@
 
 - Section 128E: inserted, on 10 May 2011, by section 71 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 128E(1)(b): replaced, on 1 August 2012, by section 12 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 128E(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 128E(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

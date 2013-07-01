@@ -22,7 +22,7 @@
 
   - **(a)** the date on which the infringement notice was issued is to be treated as the date on which the offence was committed; and
 
-  - **(b)** a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee or the date on which the arrangement to pay was entered into, as the case may be.
+  - **(b)** a conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee or the date on which the arrangement to pay was entered into, as the case may be.
 
 ## History
 
@@ -31,3 +31,4 @@
 - Section 88(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5): substituted, on 23 July 2011, by section 6 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 88(6): added, on 23 July 2011, by section 6 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 88(6)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

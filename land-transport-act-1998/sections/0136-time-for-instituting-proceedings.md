@@ -1,10 +1,10 @@
 # Section 136: Time for instituting proceedings
 
-- **(1)** In proceedings for an offence punishable on summary conviction against this Act, the court may dismiss the information if satisfied that the person charged has been prejudiced in the person's defence by any unreasonable delay in instituting the proceedings or in notifying the person of the time, place, and nature of the offence.
+- **(1)** In proceedings for a category 1 or 2 offence against this Act, the court may dismiss the charge if satisfied that the person charged has been prejudiced in the person's defence by any unreasonable delay in instituting the proceedings or in notifying the person of the time, place, and nature of the offence.
 
 - **(2)** If a delay in instituting the proceedings has been caused by a change in the address of the defendant, the delay is not an unreasonable delay for the purposes of this section.
 
-- **(3)** Section 14 of the Summary Proceedings Act 1957 does not apply to a prosecution for—
+- **(3)** Section 25 of the Criminal Procedure Act 2011 does not apply to a prosecution for—
 
   - **(a)** an offence against—
 
@@ -24,6 +24,8 @@
 
 ## History
 
+- Section 136(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 136(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 136(3)(a): substituted, on 10 May 2011, by section 74(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 136(3)(b): substituted, on 1 October 2007, by section 72 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 136(3)(b)(iia): inserted, on 10 May 2011, by section 74(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

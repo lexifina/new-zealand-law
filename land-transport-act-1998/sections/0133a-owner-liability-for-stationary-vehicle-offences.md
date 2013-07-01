@@ -18,7 +18,7 @@
 
   - **(b)** the acts or omissions of the driver, person in charge, or user of the vehicle at that time were the acts or omissions of the first-mentioned person.
 
-- **(3)** It is a defence to proceedings taken against a person for a stationary vehicle offence if the person proves that another person has, by virtue of an order under the Summary Proceedings Act 1957, become liable to pay a fine or costs, or both, in respect of the offence.
+- **(3)** It is a defence to proceedings taken against a person for a stationary vehicle offence if the person proves that another person has, by virtue of an order under the Criminal Procedure Act 2011 or the Summary Proceedings Act 1957, become liable to pay a fine or costs, or both, in respect of the offence.
 
 - **(4)** It is a defence to proceedings taken against a person under subsection (1)(b) or (c) if—
 
@@ -45,4 +45,5 @@
 ## History
 
 - Section 133A: inserted, on 10 May 2011, by section 73 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133A(4)(c): replaced, on 1 August 2012, by section 14 of the Land Transport Amendment Act 2011 (2011 No 31).
