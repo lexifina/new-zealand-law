@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): Alcoholism and Drug Addiction Act 1966 brought into force, on 1 January 1969, by the Alcoholism and Drug Addiction Act 1966 Commencement Order 1968 (SR 1968/210).
+- Section 1(2): this Act brought into force, on 1 January 1969, by the Alcoholism and Drug Addiction Act Commencement Order 1968 (SR 1968/210).

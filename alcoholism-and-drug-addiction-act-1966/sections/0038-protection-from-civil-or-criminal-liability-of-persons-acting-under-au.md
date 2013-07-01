@@ -4,4 +4,4 @@ A person who does any act in pursuance or intended pursuance of any of the provi
 
 ## History
 
-- Section 38 : amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).
+- Section 38: amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).

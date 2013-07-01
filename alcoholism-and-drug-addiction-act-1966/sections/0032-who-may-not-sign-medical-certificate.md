@@ -42,12 +42,12 @@
 
 ## History
 
-- Section 32(1)(c): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(2): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(4): substituted, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 32(1)(c): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(2): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(4): replaced, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 32(4)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 32(4)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(5): added, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 32(5): inserted, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 32(5)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 32(5)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 32(6): added, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(6): inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

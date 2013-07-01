@@ -32,7 +32,7 @@
 - Section 9(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 9(4): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 9(5): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 9(5): amended, on 27 November 1970, by section 3 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
+- Section 9(5): amended (with effect on 1 January 1969), on 27 November 1970, by section 3 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
 - Section 9(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 9(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 9(8): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 9(8): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

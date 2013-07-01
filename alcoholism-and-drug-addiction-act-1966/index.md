@@ -62,7 +62,7 @@
 - [Section 34: Immaterial errors not to invalidate orders, etc](sections/0034-immaterial-errors-not-to-invalidate-orders-etc.md)
 - [Section 35: Legal proceedings](sections/0035-legal-proceedings.md)
 - [Section 36: General penalty](sections/0036-general-penalty.md)
-- [Section 37: Offences to be punishable on summary conviction](sections/0037-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 37: Offences to be punishable on summary conviction](sections/0037-offences-to-be-punishable-on-summary-conviction.md) *(repealed)*
 
 *Miscellaneous provisions*
 

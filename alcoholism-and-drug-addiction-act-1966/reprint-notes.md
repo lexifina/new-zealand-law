@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Alcoholism and Drug Addiction Act 1966.
-The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -32,16 +33,16 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 A number of editorial conventions are followed in the preparation of reprints.
 For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted.
-For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4: Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
 Section 17C of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in sections 17D and 17E of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice.
 Changes that would alter the effect of the legislation are not permitted.
 
-A new format of legislation was introduced on 1 January 2000.
+A new format of legislation was introduced on 1 January 2000.
 Changes to legislative drafting style have also been made since 1997, and are ongoing.
-To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
 In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
@@ -57,7 +58,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of definitions (eg, the defined term now appears in bold type, without quotation marks)
 
-- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
+- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
 
 - **(•)** position of the date of assent (it now appears on the front page of each Act)
 
@@ -79,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
@@ -93,7 +96,7 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
 
-Health Reforms (Transitional Provisions) Act 1993 (1993 No 23): section 32
+Health Sector (Transfers) Act 1993 (1993 No 23): section 32
 
 Coroners Act 1988 (1988 No 111): section 46
 
@@ -107,6 +110,4 @@ Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47)
 
 Mental Health Act 1969 (1969 No 16): section 129(1), (6)
 
-Alcoholism and Drug Addiction Act 1966 Commencement Order 1968 (SR 1968/210)
-
-Decimal Currency Act 1964 (1964 No 27): section 7(1)
+Alcoholism and Drug Addiction Act Commencement Order 1968 (SR 1968/210)

@@ -27,4 +27,3 @@
 ## History
 
 - Section 39(1)(h): amended, on 9 October 1975, by section 3(2) of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).
-- Section 39(1)(i): amended, on 10 July 1967, pursuant to section 7(1) of the Decimal Currency Act 1964 (1964 No 27).

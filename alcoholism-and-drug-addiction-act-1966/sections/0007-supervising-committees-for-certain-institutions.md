@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 7(1): substituted, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 7(1): replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 7(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(4): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(8): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(10): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 7(12): added, on 1 January 1969, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
+- Section 7(12): inserted (with effect on 1 January 1969), on 27 November 1970, by section 2 of the Alcoholism and Drug Addiction Amendment Act 1970 (1970 No 47).
