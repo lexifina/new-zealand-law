@@ -20,4 +20,8 @@
 
 - **(5)** If, after the passing of the resolution and before the shares are surrendered, the board ceases to be satisfied on reasonable grounds that the company will, immediately after the surrender, satisfy the solvency test, any surrender of the shares is to be treated as a distribution that is deemed not to have been authorised and the provisions of subsections (3) and (5) of section 56 of the Companies Act 1993 shall apply with such modifications as may be necessary.
 
-- **(6)** Every director who fails to comply with subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- **(6)** Every director who fails to comply with subsection (4) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+## History
+
+- Section 18(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

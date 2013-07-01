@@ -28,9 +28,9 @@
 
 - **(7)** Subsections (2) and (3) apply in relation to a resolution referred to in subsection (6)(a).
 
-- **(8)** Every director who, without reasonable excuse, fails to comply with subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- **(8)** Every director who, without reasonable excuse, fails to comply with subsection (3) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-- **(9)** If the board of a company fails to comply with subsection (6), every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(9)** If the board of a company fails to comply with subsection (6), every director of the company commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 - **(10)** It is a defence to a director charged with an offence under subsection (9) if the director proves that—
 
@@ -39,3 +39,8 @@
   - **(b)** he or she took all reasonable and proper steps to ensure that the board complied with the requirements of that subsection; or
 
   - **(c)** in the circumstances he or she could not reasonably have been expected to take steps to ensure that the board complied with the requirements of that subsection.
+
+## History
+
+- Section 10(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 10(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
