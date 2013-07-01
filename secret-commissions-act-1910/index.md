@@ -17,6 +17,6 @@
 - [Section 11: Except as provided in this section, customary nature of gift to be no defence](sections/0011-except-as-provided-in-this-section-customary-nature-of-gift-to-be-no-d.md)
 - [Section 12: Consent of Attorney-General necessary for prosecution](sections/0012-consent-of-attorney-general-necessary-for-prosecution.md)
 - [Section 13: Penalty on conviction](sections/0013-penalty-on-conviction.md)
-- [Section 14: Proceedings to be before District Court Judge only](sections/0014-proceedings-to-be-before-district-court-judge-only.md)
+- [Section 14: Proceedings to be before District Court Judge only](sections/0014-proceedings-to-be-before-district-court-judge-only.md) *(repealed)*
 - [Section 15: Incriminating answers and discovery](sections/0015-incriminating-answers-and-discovery.md)
 - [Section 16: Persons deemed to be agents within the meaning of this Act](sections/0016-persons-deemed-to-be-agents-within-the-meaning-of-this-act.md)
