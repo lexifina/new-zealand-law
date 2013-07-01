@@ -1,9 +1,7 @@
 # Section 205: Proceedings not invalid because defendant should have been dealt with in Youth Court
 
-- **(1)** No conviction or order or other process or proceeding shall be held invalid by reason only that at the time the defendant was convicted the defendant should by reason of his or her age have been dealt with in a Youth Court.
-
-- **(2)** Where subsection (1) applies, on the application of either party a rehearing of the information may be granted under section 75, and, if at the time appointed for the rehearing the defendant is still a child or young person within the meaning of the Children, Young Persons, and Their Families Act 1989, the court shall remit the proceedings to a Youth Court to be reheard in that court.
+*[repealed]*
 
 ## History
 
-- Section 205: replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 205: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

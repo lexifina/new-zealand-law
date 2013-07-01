@@ -1,3 +1,7 @@
 # Section 17: Information to contain sufficient particulars
 
-Every information shall contain such particulars as will fairly inform the defendant of the substance of the offence with which he is charged.
+*[repealed]*
+
+## History
+
+- Section 17: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

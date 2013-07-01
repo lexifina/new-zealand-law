@@ -10,7 +10,7 @@
 
 - **(2)** An endorsement under subsection (1)(b) must be signed by the person who served the document or who made the notification.
 
-- **(3)** Every person who wilfully endorses any false statement of the fact, date, time, or mode of service on a copy of any document or on a computer printout commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 or to both.
+- **(3)** Every person who wilfully endorses any false statement of the fact, date, time, or mode of service on a copy of any document or on a computer printout commits an offence, and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 or to both.
 
 - **(4)** If a document is served by sending it by prepaid post, then, unless the contrary is shown, the document is served when it would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the letter concerned was properly addressed and posted.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 79D: inserted, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 79D(3): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

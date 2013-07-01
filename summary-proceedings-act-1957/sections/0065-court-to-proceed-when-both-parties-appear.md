@@ -1,5 +1,7 @@
 # Section 65: Court to proceed when both parties appear
 
-Where at the hearing of any charge both the informant and the defendant appear, the court shall proceed with the hearing:
+*[repealed]*
 
-provided that, if the defendant is not personally present, the court may, if it thinks fit, adjourn the hearing to such time and place and on such conditions as it thinks fit to enable him to be present, or, if he is liable on conviction to a sentence of imprisonment, may issue a warrant in the prescribed form to arrest him and bring him before the court.
+## History
+
+- Section 65: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

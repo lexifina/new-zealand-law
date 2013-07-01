@@ -1,9 +1,7 @@
 # Section 143: No court fees payable on appeal by person sentenced to detention
 
-Where any party to an appeal has been sentenced to detention under the conviction to which the appeal relates, no court fees shall be payable in respect of the appeal either in a District Court or in the High Court or in the Court of Appeal.
+*[repealed]*
 
 ## History
 
-- Section 143: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 143: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 143: amended, on 1 January 1970, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 143: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

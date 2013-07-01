@@ -1,7 +1,7 @@
 # Section 115DA: Right of appeal against order for costs
 
-An informant may appeal to the High Court against an order for the payment of costs made by a District Court in favour of the defendant.
+*[repealed]*
 
 ## History
 
-- Section 115DA: inserted, on 3 June 1998, by section 3 of the Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 115DA: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

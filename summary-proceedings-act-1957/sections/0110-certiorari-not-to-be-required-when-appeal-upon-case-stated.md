@@ -1,7 +1,7 @@
 # Section 110: Certiorari not to be required when appeal upon case stated
 
-No writ of certiorari or other writ shall be required for the removal of a determination in relation to which a case is stated under the provisions of this Part for obtaining the opinion of the High Court on the case.
+*[repealed]*
 
 ## History
 
-- Section 110: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 110: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

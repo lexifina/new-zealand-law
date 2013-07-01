@@ -1,19 +1,7 @@
 # Section 9B: Jurisdiction of Community Magistrates in respect of summary offences
 
-- **(1)** A court presided over by 1 Community Magistrate has jurisdiction in respect of a summary offence in the following cases, and (except as provided in section 9C) in no other case, namely:
-
-  - **(a)** in any case where, under section 9A(1), a court presided over by 2 or more Justices has jurisdiction in respect of the summary offence:
-
-  - **(b)** in any case where, under section 9A(2), a court presided over by any 1 Justice has jurisdiction in respect of the summary offence:
-
-  - **(c)** in any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a court presided over by 1 Community Magistrate or by 1 or more Community Magistrates:
-
-  - **(d)** in any case where by any enactment jurisdiction is expressly given to 1 Community Magistrate or 1 or more Community Magistrates.
-
-- **(2)** A court presided over by 2 or more Community Magistrates has the same jurisdiction in respect of a summary offence as a court presided over by 1 Community Magistrate.
-
-- **(3)** Nothing in subsection (1) or subsection (2) confers on a court presided over by 1 Community Magistrate or by 2 or more Community Magistrates jurisdiction in respect of any summary offence that is a continuing offence.
+*[repealed]*
 
 ## History
 
-- Section 9B: inserted, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9B: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

@@ -1,8 +1,8 @@
-# Section 21: Summary procedure for infringement offences
+# Section 21: Procedure for infringement offences
 
 - **(1)** Proceedings in respect of an infringement offence may be commenced—
 
-  - **(a)** with the leave of a District Court Judge or a Registrar, by laying an information under this Act, or by filing a notice of prosecution under section 20A; or
+  - **(a)** with the leave of a District Court Judge or a Registrar, by filing a charging document under the Criminal Procedure Act 2011; or
 
   - **(b)** where an infringement notice has been issued in respect of the offence, by providing particulars of a reminder notice in accordance with subsections (4) and (4A), or by filing a notice of hearing in a court, under this section.
 
@@ -86,7 +86,7 @@
 
   - **(b)** those particulars are verified under subsection (4B),—
 
-  then the court in which the reminder notice is deemed, by subsection (4C), to have been filed is also deemed to have made an order (as if on the determination of an information in respect of the offence) that the defendant pay a fine equal to the amount of the infringement fee then remaining unpaid for the offence together with costs of the prescribed amount.
+  then the court in which the reminder notice is deemed, by subsection (4C), to have been filed is also deemed to have made an order (as if on the determination of a charge in respect of the offence) that the defendant pay a fine equal to the amount of the infringement fee then remaining unpaid for the offence together with costs of the prescribed amount.
 
 - **(5A)** If,—
 
@@ -94,7 +94,7 @@
 
   - **(b)** those particulars are verified under subsection (4B),—
 
-  then the court in which the reminder notice is deemed, by subsection (4C), to have been filed is also deemed to have made an order (as if on the determination of an information in respect of the offence) that the defendant pay a fine equal to the amount of the infringement fee then remaining unpaid for the offence together with costs of the prescribed amount.
+  then the court in which the reminder notice is deemed, by subsection (4C), to have been filed is also deemed to have made an order (as if on the determination of a charge in respect of the offence) that the defendant pay a fine equal to the amount of the infringement fee then remaining unpaid for the offence together with costs of the prescribed amount.
 
 - **(5AB)** An order under subsection (5) or subsection (5A) is deemed to have been made on the date that the relevant reminder notice is deemed to have been filed under subsection (4C).
 
@@ -120,13 +120,15 @@
 
   - **(c)** where the defendant does, in the notice requesting a hearing, admit liability in respect of the offence, the informant shall file that notice in the court in which the notice of hearing is filed:
 
-  - **(d)** where a notice of hearing is filed in a court within 6 months from the time when the offence is alleged to have been committed, the provisions of this Act and the Costs in Criminal Cases Act 1967 shall apply, with such modifications as are necessary,—
+  - **(d)** if a notice of hearing is filed in a court within 6 months from the time when the offence is alleged to have been committed,—
 
-    - **(i)** in relation to the notice of hearing, as if it were an information:
+    - **(i)** the Criminal Procedure Act 2011 and the Costs in Criminal Cases Act 1967 apply, with any necessary modifications:
 
-    - **(ii)** in relation to a copy of the notice served on the defendant pursuant to paragraph (b), as if it were a summons to the defendant:
+    - **(ii)** the notice of hearing is to be treated as if it were a charging document:
 
-    - **(iii)** in relation to a notice of the defendant filed in the court pursuant to paragraph (c), as if it were a notice of the defendant pleading guilty to the offence pursuant to section 41.
+    - **(iii)** a copy of the notice served on the defendant under paragraph (b) is to be treated as if it were a summons to the defendant:
+
+    - **(iv)** a notice of the defendant filed in the court under paragraph (c) is to be treated as if it were a notice of the defendant pleading guilty to the offence under section 38 of the Criminal Procedure Act 2011.
 
 - **(9)** Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the court shall order the defendant to pay costs of the prescribed amount in addition to the fine (if any) and other costs (if any) ordered by the court.
 
@@ -151,6 +153,8 @@
 ## History
 
 - Section 21: replaced, on 1 November 1987, by section 5 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 21 heading: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(1)(a): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(1)(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2): amended, on 9 October 2006, by section 5(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2AA): inserted, on 9 October 2006, by section 5(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -170,7 +174,10 @@
 - Section 21(4B): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4C): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5): replaced, on 1 August 2012, by section 5(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 21(5): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(5A): replaced, on 1 August 2012, by section 5(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 21(5A): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(5AB): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5B): inserted, on 1 November 1998, by section 3(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(8)(d): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(13): inserted, on 1 November 1998, by section 3(3) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

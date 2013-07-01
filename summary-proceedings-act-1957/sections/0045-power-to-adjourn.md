@@ -1,12 +1,7 @@
 # Section 45: Power to adjourn
 
-- **(1)** The hearing of any charge may from time to time be adjourned by the court to a time and place then appointed.
-
-- **(2)** If at any time and place appointed for the hearing of any charge, or when a defendant is brought before a court on arrest, the court by reason of its constitution has no jurisdiction to hear the charge, any Justice or Community Magistrate may adjourn the hearing to a time and place then appointed.
-
-- **(3)**
+*[repealed]*
 
 ## History
 
-- Section 45(2): amended, on 30 June 1998, by section 12 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 45(3): repealed, on 29 June 2009, by section 4 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 45: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

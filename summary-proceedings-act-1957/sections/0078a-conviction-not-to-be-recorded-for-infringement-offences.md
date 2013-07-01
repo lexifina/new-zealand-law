@@ -1,15 +1,7 @@
 # Section 78A: Conviction not to be recorded for infringement offences
 
-- **(1)** Notwithstanding any other provision of this or any other Act, where in proceedings for an infringement offence (whether being an offence for which an infringement notice has been issued or not) the defendant is found guilty of, or pleads guilty to, the offence and the court would, but for this subsection, convict the defendant, the court shall not convict the defendant but may order the defendant to pay such fine and costs and may make such other orders as the court would be authorised to order or make on convicting the defendant of the offence.
-
-- **(2)** Every reference in this or any other Act or in any regulation or bylaw to a conviction for an offence shall, in relation to an infringement offence where—
-
-  - **(a)** an order has been made as referred to in subsection (1) that the defendant pay a fine and costs; or
-
-  - **(b)** an order is deemed by virtue of section 21(5) to have been made that the defendant pay a fine and costs,—
-
-  be deemed to be a reference to the making of that order.
+*[repealed]*
 
 ## History
 
-- Section 78A: replaced, on 1 November 1987, by section 10 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 78A: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

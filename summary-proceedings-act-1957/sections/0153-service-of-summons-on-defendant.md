@@ -1,11 +1,7 @@
 # Section 153: Service of summons on defendant
 
-Every summons to a defendant must be served on him or her by a constable, by—
-
-- **(a)** delivering the summons to the defendant personally; or
-
-- **(b)** bringing it to the defendant's notice if he or she refuses to accept it.
+*[repealed]*
 
 ## History
 
-- Section 153: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 153: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

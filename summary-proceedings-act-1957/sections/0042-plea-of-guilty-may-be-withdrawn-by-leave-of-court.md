@@ -1,3 +1,7 @@
 # Section 42: Plea of guilty may be withdrawn by leave of court
 
-A plea of guilty may, by leave of the court, be withdrawn at any time before the defendant has been sentenced or otherwise dealt with.
+*[repealed]*
+
+## History
+
+- Section 42: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

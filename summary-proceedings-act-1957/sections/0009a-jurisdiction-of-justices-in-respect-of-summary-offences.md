@@ -1,19 +1,7 @@
 # Section 9A: Jurisdiction of Justices in respect of summary offences
 
-- **(1)** A court presided over by 2 or more Justices has jurisdiction in respect of a summary offence in the following cases, and in no other case, namely:
-
-  - **(a)** in any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a court presided over by a Justice or Justices:
-
-  - **(b)** in any case where by any enactment jurisdiction is expressly given to a Justice or Justices:
-
-  - **(c)** in any case where the offence is an infringement offence.
-
-- **(2)** A court presided over by 1 Justice has jurisdiction in respect of a summary offence in the following cases, and in no other case, namely:
-
-  - **(a)** in any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a court presided over by 1 Justice; or
-
-  - **(b)** in any case where by any enactment jurisdiction is expressly given to 1 Justice.
+*[repealed]*
 
 ## History
 
-- Section 9A: inserted, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9A: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

@@ -1,15 +1,7 @@
 # Section 44A: Power of court to decline summary jurisdiction in case of certain summary offences
 
-- **(1)** Whenever the court commits a defendant to the High Court for sentence in respect of any offence, the court may also commit the defendant to the High Court for sentence in respect of any other offence—
-
-  - **(a)** that is related to the first-mentioned offence or arises from the same course of conduct as that offence; and
-
-  - **(b)** in relation to which the High Court would not, but for this subsection, have jurisdiction to sentence the defendant.
-
-- **(2)** Except as provided in subsection (3), the sentence that may be imposed by the High Court in any case referred under subsection (1) shall not exceed the sentence that could have been imposed in that case by the District Court.
-
-- **(3)** Where the High Court is satisfied that the District Court would have declined jurisdiction to sentence the defendant, the High Court may impose any sentence that it could impose in that case if the District Court had declined such jurisdiction.
+*[repealed]*
 
 ## History
 
-- Section 44A: inserted, on 1 April 1996, by section 5 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 44A: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

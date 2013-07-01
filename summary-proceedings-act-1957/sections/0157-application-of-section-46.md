@@ -1,7 +1,7 @@
 # Section 157: Application of section 46
 
-Section 46, with the necessary modifications, applies to proceedings to which this Part applies.
+*[repealed]*
 
 ## History
 
-- Section 157: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 157: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

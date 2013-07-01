@@ -1,7 +1,7 @@
 # Section 209: Act not to apply to Youth Court unless provided
 
-Except as expressly provided in the Children, Young Persons, and Their Families Act 1989, nothing in this Act shall apply to proceedings in any Youth Court.
+*[repealed]*
 
 ## History
 
-- Section 209: replaced, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 209: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

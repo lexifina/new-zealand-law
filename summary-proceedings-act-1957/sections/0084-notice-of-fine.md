@@ -1,6 +1,6 @@
 # Section 84: Notice of fine
 
-- **(1)** Where, on the determination of an information or a complaint, the defendant is ordered to pay or becomes liable to pay a fine, the Registrar must promptly give the defendant a notice of the fine.
+- **(1)** Where, on the determination of a charge for an offence, the defendant is ordered to pay or becomes liable to pay a fine, the Registrar must promptly give the defendant a notice of the fine.
 
 - **(2)** Every notice given under subsection (1) must—
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 84: replaced, on 13 February 2012, by section 16 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 84(1): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

@@ -1,7 +1,7 @@
 # Section 47: Warrant for detention of defendant remanded in custody
 
-Where the defendant is remanded in custody under section 46, the court or Justice or Community Magistrate or Registrar must issue a warrant in the prescribed form for the detention of the defendant in custody for the period of the adjournment.
+*[repealed]*
 
 ## History
 
-- Section 47: replaced, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 47: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

@@ -1,13 +1,7 @@
 # Section 150: Issue of summons or warrant
 
-- **(1)** When an information has been laid, any District Court Judge, Justice, or Community Magistrate, or the Registrar (not being a constable),—
-
-  - **(a)** may issue a summons to the defendant in the prescribed form; or
-
-  - **(b)** may issue a warrant, in the prescribed form, to arrest the defendant and bring him or her before a court.
-
-- **(2)** A warrant under subsection (1)(b) may be issued even if a summons has previously been issued and whether or not that summons has been served.
+*[repealed]*
 
 ## History
 
-- Section 150: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 150: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

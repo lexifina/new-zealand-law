@@ -1,3 +1,7 @@
 # Section 213: Consequential amendments
 
-The enactments specified in Schedule 3 are hereby amended in the manner indicated in that schedule.
+*[repealed]*
+
+## History
+
+- Section 213: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

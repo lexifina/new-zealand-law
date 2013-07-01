@@ -46,7 +46,7 @@
 
   - **(b)** the defendant is before a District Court Judge.
 
-- **(4)** Where a court makes an order under subsection (1), or gives a direction under subsection (2), a record of the order or direction and the grounds on which it was made or given shall be entered in the Criminal Records required to be kept under section 71.
+- **(4)** Where a court makes an order under subsection (1), or gives a direction under subsection (2), a record of the order or direction and the grounds on which it was made or given shall be entered in the court record required to be kept under section 184 of the Criminal Procedure Act 2011.
 
 ## History
 
@@ -62,3 +62,4 @@
 - Section 83(2A): inserted, on 13 February 2012, by section 15(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(3A): inserted, on 1 September 1993, by section 13(3) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Section 83(3A)(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 83(4): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

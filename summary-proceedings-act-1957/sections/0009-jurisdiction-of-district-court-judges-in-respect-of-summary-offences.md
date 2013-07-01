@@ -1,9 +1,7 @@
 # Section 9: Jurisdiction of District Court Judges in respect of summary offences
 
-- **(1)** A court presided over by a District Court Judge has jurisdiction in respect of every summary offence.
-
-- **(2)** A court presided over by a District Court Judge has summary jurisdiction in respect of every offence that by any Act is punishable by a fine, penalty, or forfeiture if no other form of procedure is prescribed by that Act for the recovery of the same.
+*[repealed]*
 
 ## History
 
-- Section 9: replaced, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

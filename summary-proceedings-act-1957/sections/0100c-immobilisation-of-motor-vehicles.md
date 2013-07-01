@@ -18,7 +18,7 @@
 
 - **(5)** If, 14 days after the date of the immobilisation of any motor vehicle under subsection (1), the fine remains unpaid or is not resolved, the Registrar must direct a bailiff or constable to seize the vehicle.
 
-- **(6)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
+- **(6)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
   - **(a)** tampers with, removes, or attempts to remove a device attached to a motor vehicle under subsection (1); or
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 100C: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100C(6): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

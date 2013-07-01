@@ -1,13 +1,7 @@
 # Section 68: Decision of court
 
-- **(1)** The court, having heard what each party has to say and the evidence adduced by each, shall consider the matter and may convict the defendant or dismiss the information, either on the merits or without prejudice to its again being laid, or deal with the defendant in any other manner authorised by law.
-
-- **(2)** The court may, if it thinks fit, reserve its decision, and in that case may give it at any adjourned or subsequent sitting of the court or, except where a sentence of imprisonment is being imposed, may draw up the decision in writing, sign it, and send it to the Registrar.
-
-- **(3)** When a written decision is sent to the Registrar as aforesaid, he shall deliver it at a time and place appointed by him.
-
-- **(4)** Every reserved decision delivered by the Registrar shall be entered in the Criminal Records kept pursuant to section 71 and signed by the Registrar, and shall have the same force and effect as if given by the court on that date.
+*[repealed]*
 
 ## History
 
-- Section 68(4): amended, on 17 December 1976, pursuant to section 71(5).
+- Section 68: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

@@ -1,7 +1,7 @@
 # Section 67A: Identification evidence
 
-Where any evidence of identity is given against the defendant and the defendant disputes that evidence, the court shall bear in mind the need for caution before convicting the defendant in reliance on the correctness of any such identification and, in particular, the possibility that the witness may be mistaken.
+*[repealed]*
 
 ## History
 
-- Section 67A: inserted, on 11 December 1982, by section 2 of the Summary Proceedings Amendment Act 1982 (1982 No 47).
+- Section 67A: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

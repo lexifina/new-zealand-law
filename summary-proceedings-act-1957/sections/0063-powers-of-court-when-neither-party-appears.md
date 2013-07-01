@@ -1,3 +1,7 @@
 # Section 63: Powers of court when neither party appears
 
-Where at the hearing of any charge neither the informant nor the defendant appears, the court may dismiss the information for want of prosecution or adjourn the hearing to such time and place and on such conditions as the court thinks fit.
+*[repealed]*
+
+## History
+
+- Section 63: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

@@ -1,3 +1,7 @@
 # Section 76: Proceedings against parties to offences
 
-Every party to an offence (not being the person who actually committed it) may be proceeded against and convicted for that offence, either together with the person who actually committed it or before or after the conviction of that person.
+*[repealed]*
+
+## History
+
+- Section 76: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

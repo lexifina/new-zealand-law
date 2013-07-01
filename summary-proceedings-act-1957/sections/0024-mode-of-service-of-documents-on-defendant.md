@@ -6,9 +6,9 @@
 
   - **(b)** by being left for him at his place of residence with a member of his family living with him and appearing to be of or over the age of 18 years; or
 
-  - **(c)** by being sent to him by registered letter addressed to him at his last known or usual place of residence or at his place of business; or
+  - **(c)** by being sent to him by prepaid post addressed to him at his last known or usual place of residence or at his place of business; or
 
-  - **(d)** in the case of a notice relating to an infringement offence or a minor offence as defined in section 20A(12), by being sent by letter by ordinary post addressed to the defendant at the defendant's last known place of residence or business; or
+  - **(d)** in the case of a notice relating to an infringement offence, by being sent by letter by prepaid post addressed to the defendant at the defendant's last known place of residence or business; or
 
   - **(e)** in the case of a notice relating to an infringement offence required to be served on a defendant who does not have a known place of residence in New Zealand but has a known electronic address, by being sent to the defendant at that address in electronic form:
 
@@ -28,8 +28,10 @@
 
 ## History
 
+- Section 24(1)(c): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 24(1)(c): amended, on 1 April 1985, by section 3(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 24(1)(d): replaced, on 1 August 2012, by section 7 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 24(1)(d): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 24(1)(e): inserted, on 1 August 2012, by section 7 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 24(1) proviso: amended, on 30 June 1998, by section 8 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 24(1) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

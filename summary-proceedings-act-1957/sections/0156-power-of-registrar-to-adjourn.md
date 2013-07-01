@@ -1,16 +1,7 @@
 # Section 156: Power of Registrar to adjourn
 
-- **(1)** A Registrar may, on the application of either party and with the consent of each party, adjourn committal proceedings for any information to a time and place then appointed if—
-
-  - **(a)** the defendant is not, at the time of the application, in custody (including if the defendant has been released on bail under section 21 of the Bail Act 2000); and
-
-  - **(b)** it is necessary or desirable to do so for any reasonable cause.
-
-- **(2)** If an adjournment is granted under subsection (1), the present conditions of bail (if any) continue, subject to section 34 of the Bail Act 2000, to the adjourned date of hearing.
-
-- **(3)** Whenever the Registrar grants an adjournment under this section, the Registrar must notify each party in writing.
+*[repealed]*
 
 ## History
 
-- Section 156: replaced, on 29 June 2009, by section 12 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 156(2): replaced, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 156: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

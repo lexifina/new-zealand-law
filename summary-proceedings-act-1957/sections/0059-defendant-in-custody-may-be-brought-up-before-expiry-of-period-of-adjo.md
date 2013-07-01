@@ -1,3 +1,7 @@
 # Section 59: Defendant in custody may be brought up before expiry of period of adjournment
 
-Any defendant who has been remanded in custody on any charge and has not been released on bail may be brought before a court at any time to be dealt with on that charge, notwithstanding that the period for which he was remanded in custody has not expired.
+*[repealed]*
+
+## History
+
+- Section 59: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

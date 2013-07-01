@@ -16,7 +16,7 @@
 
 - **(5)** Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the Crown, and may be recovered by the Crown by action in any court of competent jurisdiction.
 
-- **(6)** Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1).
+- **(6)** Every employer commits an offence and is liable on conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1).
 
 ## History
 
@@ -24,3 +24,4 @@
 - Section 106(1)(b): amended, on 9 October 2006, by section 23 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 106(4): replaced, on 13 February 2012, by section 37 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 106(4A): inserted, on 13 February 2012, by section 37 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106(6): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

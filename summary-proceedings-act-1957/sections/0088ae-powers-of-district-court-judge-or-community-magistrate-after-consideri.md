@@ -28,7 +28,7 @@
 
   - **(b)** sentence a defendant to a sentence of home detention under subsection (1)(c).
 
-- **(3)** If a Community Magistrate considers that the issue of a warrant of commitment or a sentence of home detention is appropriate in any case, the Community Magistrate must refer the matter to a District Court Judge (in which case sections 45 to 59, to the extent that they are applicable and with the necessary modifications, apply).
+- **(3)** If a Community Magistrate considers that the issue of a warrant of commitment or a sentence of home detention is appropriate in any case, the Community Magistrate must refer the matter to a District Court Judge (in which case sections 167 to 170 of the Criminal Procedure Act 2011, to the extent that they are applicable and with the necessary modifications, apply).
 
 - **(4)** Despite subsection (1), a period of imprisonment or a sentence of home detention must not be imposed on the defendant for a fine if—
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 88AE: inserted, on 13 February 2012, by section 25 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88AE(3): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

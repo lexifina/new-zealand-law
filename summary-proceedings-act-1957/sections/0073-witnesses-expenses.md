@@ -1,5 +1,7 @@
 # Section 73: Witnesses' expenses
 
-- **(1)** The court may order any party at whose instance a witness appears at the court to pay the costs and expenses of that witness, not exceeding the amount provided for in any scale prescribed by regulations under this Act.
+*[repealed]*
 
-- **(2)** Any such order may be enforced in the same manner as a fine.
+## History
+
+- Section 73: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

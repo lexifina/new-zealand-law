@@ -1,5 +1,7 @@
 # Section 40: Witnesses at the hearing
 
-- **(1)** The court may if it thinks fit, of its own motion or at the request of any party at any time during the hearing, order all or any witnesses other than any witness who has given or is giving his evidence to leave the courtroom and to remain out of hearing but within call until required to give evidence.
+*[repealed]*
 
-- **(2)** The court may at any time during the hearing require the parties to state what witnesses they intend to call, and may, if it thinks fit, refuse to allow any witness whose name was not so stated to give evidence.
+## History
+
+- Section 40: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
