@@ -18,8 +18,6 @@
 
   **the Convention** means the Convention Against Torture and Other Cruel, Inhuman, or Degrading Treatment or Punishment, adopted by the General Assembly of the United Nations on 10 December 1984, a copy of the English text of which is set out in Schedule 1
 
-  **conviction on indictment** has the same meaning as in section 3 of the Crimes Act 1961
-
   **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
   **public official** means—
@@ -43,6 +41,7 @@
 ## History
 
 - Section 2(1) *the Convention*: amended, on 5 December 2006, by section 5 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 2(1) *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *Fugitive Offenders Act 1881*: repealed, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
 - Section 2(1) *New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *public official* paragraph (a)(iii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
