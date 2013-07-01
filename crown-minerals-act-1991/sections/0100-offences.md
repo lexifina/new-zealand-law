@@ -16,10 +16,10 @@
 
 - **(3A)** Every person commits an offence against this Act who knowingly provides altered, false, incomplete, or misleading information (including royalty returns) to the chief executive or any other person in respect of a matter or thing under this Act or the regulations.
 
-- **(4)** Notwithstanding anything in the Summary Proceedings Act 1957, any information in respect of any offence against subsection (1) may be laid by any person at any time within 6 months after the time when the contravention giving rise to the information first became known, or should have become known, to the chief executive.
+- **(4)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against subsection (1) ends on the date that is 12 months after the date on which the contravention giving rise to the charge first became known, or should have become known, to the Secretary.
 
 ## History
 
 - Section 100(2)(a): amended, on 24 May 2013, by section 53(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(3A): inserted, on 24 May 2013, by section 53(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 100(4): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 100(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
