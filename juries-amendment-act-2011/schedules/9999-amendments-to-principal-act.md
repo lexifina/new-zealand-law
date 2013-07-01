@@ -32,10 +32,6 @@ Omit accused person or any of the accused persons, or by the accused person or a
 
 Omit indictment and substitute charge.
 
-### Section 29C(4)(b) and (5)
-
-Omit section 339 of the Crimes Act 1961 in each place it appears and substitute in each case section 110 of the Criminal Procedure Act 2011.
-
 ### Section 32(4)
 
 Repeal and substitute:
@@ -53,3 +49,5 @@ Omit summary.
 ### Section 32B(1)
 
 Omit summary.
+
+> Schedule: amended, on 1 July 2013, by section 5 of the Juries Amendment Act 2013 (2013 No 30).

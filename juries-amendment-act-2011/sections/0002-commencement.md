@@ -9,3 +9,4 @@
 ## History
 
 - Section 2(1): sections 4–6 brought into force, on 5 March 2012, by the Juries Amendment Act 2011 Commencement Order 2011 (SR 2011/414).
+- Section 2(2): section 7 brought into force, on 1 July 2013, by the Juries Amendment Act 2011 Commencement Order 2013 (SR 2013/166).
