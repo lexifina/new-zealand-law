@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Imprest Supply (First for 2012/13) Act 2012.
-The reprint incorporates all the amendments to the Act as at 28 August 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,4 +80,4 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Imprest Supply (First for 2012/13) Act 2012 (2012 No 47): section 3(1)
+Imprest Supply (First for 2012/13) Act 2012 (2012 No 47): section 3
