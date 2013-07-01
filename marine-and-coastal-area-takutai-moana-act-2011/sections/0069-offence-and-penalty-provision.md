@@ -2,7 +2,7 @@
 
 - **(1)** In relation to an activity to which an RMA permission right applies, it is an offence to commence the activity in the relevant customary title area unless the relevant customary marine title group has given permission under section 66(2) or is to be treated as having given permission under section 67(4).
 
-- **(2)** Every person who commits an offence against subsection (1) is liable, on summary conviction,—
+- **(2)** Every person who commits an offence against subsection (1) is liable, on conviction,—
 
   - **(a)** in the case of a natural person, to imprisonment for a term not exceeding 2 years or a fine not exceeding $300,000:
 
@@ -31,3 +31,7 @@
   - **(a)** by an Environment Judge sitting alone; or
 
   - **(b)** in the District Court and, unless the Chief District Court Judge directs otherwise, by a District Court Judge who is an Environment Judge.
+
+## History
+
+- Section 69(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

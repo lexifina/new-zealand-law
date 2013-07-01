@@ -2,7 +2,7 @@
 
 - **(1)** A local authority that has statutory functions in the location of a wāhi tapu or wāhi tapu area that is subject to a wāhi tapu protection right must, in consultation with the relevant customary marine title group, take any appropriate action that is reasonably necessary to encourage public compliance with any wāhi tapu conditions.
 
-- **(2)** Every person commits an offence who intentionally fails to comply with a prohibition or restriction notified for that wāhi tapu or wāhi tapu area, and is liable on summary conviction to a fine not exceeding $5,000.
+- **(2)** Every person commits an offence who intentionally fails to comply with a prohibition or restriction notified for that wāhi tapu or wāhi tapu area, and is liable on conviction to a fine not exceeding $5,000.
 
 - **(3)** Despite subsection (2), the offence provisions of the Historic Places Act 1993 apply if a wāhi tapu or wāhi tapu area subject to a wāhi tapu protection right—
 
@@ -15,3 +15,7 @@
   - **(a)** the person is carrying out an emergency activity (within the meaning of section 63); or
 
   - **(b)** the person has an exemption notified under section 79(1)(c).
+
+## History
+
+- Section 81(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

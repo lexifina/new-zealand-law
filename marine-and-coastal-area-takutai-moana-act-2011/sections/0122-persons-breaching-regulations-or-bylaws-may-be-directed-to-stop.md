@@ -8,7 +8,7 @@
 
   - **(b)** move, or authorise another person to move, the vehicle, vessel, or thing to another location.
 
-- **(3)** A person who intentionally fails to comply with a direction given under subsection (1) commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both.
+- **(3)** A person who intentionally fails to comply with a direction given under subsection (1) commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both.
 
 - **(4)** Every person who fails to comply with a direction given under subsection (1) may be arrested without warrant by any constable.
 
@@ -21,3 +21,7 @@
 - **(6)** Subsection (5) does not limit sections 41 and 42 of the State Sector Act 1988, and those sections apply with any necessary modifications to any delegation under subsection (5).
 
 - **(7)** Before a delegate exercises a power under subsection (1) or (2), the delegate must produce his or her warrant of appointment or other evidence of his or her authority.
+
+## History
+
+- Section 122(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

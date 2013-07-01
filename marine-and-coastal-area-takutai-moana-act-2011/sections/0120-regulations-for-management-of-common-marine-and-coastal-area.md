@@ -10,7 +10,7 @@
 
   - **(d)** prohibiting or regulating the placing or deposit of objects in the common marine and coastal area or any specified part of that area, and providing for the removal or destruction of those objects:
 
-  - **(e)** prescribing offences punishable on summary conviction by a fine not exceeding $5,000 in any one case:
+  - **(e)** prescribing offences punishable on conviction by a fine not exceeding $5,000 in any one case:
 
   - **(f)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
@@ -19,3 +19,7 @@
   - **(a)** the proposed regulations are necessary for the proper management of the common marine and coastal area or of the specified part to which the proposed regulations relate; and
 
   - **(b)** the objectives of the proposed regulations cannot be, or are not being, achieved under an existing enactment.
+
+## History
+
+- Section 120(1)(e): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
