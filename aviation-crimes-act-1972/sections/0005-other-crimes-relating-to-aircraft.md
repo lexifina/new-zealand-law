@@ -1,6 +1,6 @@
 # Section 5: Other crimes relating to aircraft
 
-Everyone commits a crime, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who, whether in or outside New Zealand,—
+Everyone commits a crime, and is liable on conviction to imprisonment for a term not exceeding 14 years, who, whether in or outside New Zealand,—
 
 - **(a)** on board an aircraft in flight, commits an act of violence which is likely to endanger the safety of the aircraft; or
 
@@ -16,4 +16,5 @@ Everyone commits a crime, and is liable on conviction on indictment to imprisonm
 
 ## History
 
+- Section 5: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(a): amended, on 1 September 1999, by section 5 of the Aviation Crimes Amendment Act 1999 (1999 No 57).

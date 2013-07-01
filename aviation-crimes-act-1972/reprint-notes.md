@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Aviation Crimes Act 1972.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,6 +82,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Search and Surveillance Act 2012 (2012 No 24): section 202
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Immigration Act 2009 (2009 No 51): section 406(1)
 
 Aviation Crimes Amendment Act 2007
@@ -98,7 +100,7 @@ Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): se
 
 Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
-Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(2)(a)
+Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(2)﻿(a)
 
 Civil Aviation Amendment Act 1976 (1976 No 153): section 6(1)
 

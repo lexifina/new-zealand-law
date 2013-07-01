@@ -16,8 +16,6 @@
 
   **commander**, in relation to an aircraft, means the pilot for the time being in lawful command of the aircraft
 
-  **conviction on indictment** has the same meaning as in section 3 of the Crimes Act 1961
-
   **international airport** means any airport designated as an airport of entry and departure for international air traffic where the formalities incident to customs, immigration, public health, animal and plant quarantine, and similar procedures are carried out
 
   **military service** includes naval and air force service; and a certificate by the Minister of Foreign Affairs that any aircraft is or is not used in military service for the purposes of this Act shall be conclusive evidence of the fact certified
@@ -70,9 +68,10 @@
 - Section 2(1) *aviation security officer*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) *baggage*, *cargo*, *carrier*, *contract*, and *passenger*: repealed, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *carrier and contract*: inserted, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *international airport*: inserted, on 1 September 1999, by section 3 of the Aviation Crimes Amendment Act 1999 (1999 No 57).
 - Section 2(1) *New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *New Zealand*: amended, on 1 October 1977, by section 33(2)(a) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+- Section 2(1) *New Zealand*: amended, on 1 October 1977, by section 33(2)﻿(a) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 - Section 2(1) *New Zealand aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) *passenger*: inserted, on 1 June 2004, by section 41(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).

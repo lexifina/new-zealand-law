@@ -10,7 +10,7 @@
 
 - **(3)** A carrier is not liable to any civil proceeding, other than a proceeding in respect of any right that the passenger may have for the recovery of the fare or any part of the fare, by reason of the fact that the carrier has refused to carry—
 
-  - **(a)** a passenger who has declined to allow himself or her self or his or her baggage to be searched:
+  - **(a)** a passenger who has declined to allow himself or herself or his or her baggage to be searched:
 
   - **(b)** the baggage of a passenger who has declined to allow himself or herself or his or her baggage to be searched.
 
