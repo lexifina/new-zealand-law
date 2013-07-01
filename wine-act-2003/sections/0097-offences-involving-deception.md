@@ -16,10 +16,15 @@
 
   - **(g)** aids, abets, incites, counsels, procures, or conspires with any other person to commit an offence under this section.
 
-- **(2)** A prosecution for an offence against this section may be proceeded with either summarily or on indictment.
+- **(2)**
 
-- **(3)** A person who commits an offence against subsection (1) is liable—
+- **(3)** A person who commits an offence against subsection (1) is liable on conviction—
 
   - **(a)** in the case of a body corporate, to a fine not exceeding $500,000:
 
   - **(b)** in the case of an individual, to imprisonment for a term not exceeding 5 years and a fine not exceeding $100,000.
+
+## History
+
+- Section 97(2): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 97(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

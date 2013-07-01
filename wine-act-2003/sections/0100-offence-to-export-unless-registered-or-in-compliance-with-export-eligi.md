@@ -4,10 +4,15 @@
 
 - **(2)** A person commits an offence who exports any wine that does not comply with any relevant export eligibility requirements.
 
-- **(3)** A prosecution for an offence against this section may be proceeded with either summarily or on indictment.
+- **(3)**
 
-- **(4)** A person who commits an offence against this section is liable to a fine not exceeding—
+- **(4)** A person who commits an offence against this section is liable on conviction to a fine not exceeding—
 
   - **(a)** $250,000, in the case of a body corporate; or
 
   - **(b)** $50,000, in the case of an individual.
+
+## History
+
+- Section 100(3): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 100(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

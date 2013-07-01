@@ -241,7 +241,7 @@
 - [Section 107: Liability of body corporate](sections/0107-liability-of-body-corporate.md)
 - [Section 108: Liability of directors and managers of companies](sections/0108-liability-of-directors-and-managers-of-companies.md)
 - [Section 109: Liability of companies and persons for actions of agent or employee](sections/0109-liability-of-companies-and-persons-for-actions-of-agent-or-employee.md)
-- [Section 110: Offences generally punishable on summary conviction](sections/0110-offences-generally-punishable-on-summary-conviction.md)
+- [Section 110: Time for filing charge for offence against section 102 or 103](sections/0110-time-for-filing-charge-for-offence-against-section-102-or-103.md)
 
 *Industry levies*
 
