@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 5(2): amended, on 1 February 1982, pursuant to section 74 of the Factories and Commercial Premises Act 1981 (1981 No 25).
+- Section 5(2): amended, on 1 February 1982, pursuant to section 74 of the Factories and Commercial Premises Act 1981 (1981 No 25).
 - Section 5(2): amended, on 15 September 1969, by section 3 of the Machinery Amendment Act 1969 (1969 No 33).

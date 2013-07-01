@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 17C: inserted, on 1 January 1981, by section 4(1) of the Machinery Amendment Act 1979 (1979 No 145).
+- Section 17C: inserted, on 1 January 1981, by section 4(1) of the Machinery Amendment Act 1979 (1979 No 145).

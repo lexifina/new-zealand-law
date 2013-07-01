@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 26B: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 26B(2)(a): amended, on 16 October 1989, by section 2(3) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26B: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
+- Section 26B(2)(a): amended, on 16 October 1989, by section 2(3) of the Machinery Amendment Act 1989 (1989 No 88).

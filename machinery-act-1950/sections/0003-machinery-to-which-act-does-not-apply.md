@@ -24,14 +24,14 @@
 
 ## History
 
-- Section 3(1): replaced, on 1 December 1970, by section 3(1) of the Machinery Amendment Act 1970 (1970 No 128).
-- Section 3(1)(a): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 3(1)(aa): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 3(1)(b): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 3(1)(c): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 3(1)(d): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 3(1)(e): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 3(1)(f): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 3(1): replaced, on 1 December 1970, by section 3(1) of the Machinery Amendment Act 1970 (1970 No 128).
+- Section 3(1)(a): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 3(1)(aa): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 3(1)(b): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 3(1)(c): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 3(1)(d): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 3(1)(e): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 3(1)(f): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
 - Section 3(2): amended, on 6 June 1986, by section 3(3) of the Machinery Amendment Act 1986 (1986 No 15).
 - Section 3(2): amended, on 19 October 1956, by section 2(b) of the Machinery Amendment Act 1956 (1956 No 17).
-- Section 3(3): replaced, on 1 January 1981, by section 2(1) of the Machinery Amendment Act 1979 (1979 No 145).
+- Section 3(3): replaced, on 1 January 1981, by section 2(1) of the Machinery Amendment Act 1979 (1979 No 145).

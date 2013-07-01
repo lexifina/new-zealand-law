@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 6(1)(d): replaced, on 20 October 1978, by section 2(1) of the Machinery Amendment Act 1978 (1978 No 105).
-- Section 6(3): replaced, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 6(1)(d): replaced, on 20 October 1978, by section 2(1) of the Machinery Amendment Act 1978 (1978 No 105).
+- Section 6(3): replaced, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Machinery Act 1950.
-The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,42 +80,42 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
-Health and Safety in Employment Act 1992 (1992 No 96): section 62(1), (2)
+Health and Safety in Employment Act 1992 (1992 No 96): section 62(1), (2)
 
-Machinery Amendment Act 1989 (1989 No 88)
+Machinery Amendment Act 1989 (1989 No 88)
 
-Official Information Amendment Act 1987 (1987 No 8): section 25(1)
+Official Information Amendment Act 1987 (1987 No 8): section 25(1)
 
-Machinery Amendment Act 1986 (1986 No 15)
+Machinery Amendment Act 1986 (1986 No 15)
 
-Factories and Commercial Premises Act 1981 (1981 No 25): section 74
+Factories and Commercial Premises Act 1981 (1981 No 25): section 74
 
-Machinery Amendment Act 1979 (1979 No 145)
+Machinery Amendment Act 1979 (1979 No 145)
 
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
+District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
-Judicature Amendment Act 1979 (1979 No 124): section 12
+Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Machinery Amendment Act 1978 (1978 No 105)
+Machinery Amendment Act 1978 (1978 No 105)
 
-Machinery Amendment Act 1977 (1977 No 185)
+Machinery Amendment Act 1977 (1977 No 185)
 
-Machinery Amendment Act 1974 (1974 No 100)
+Machinery Amendment Act 1974 (1974 No 100)
 
-Machinery Amendment Act 1970 (1970 No 128)
+Machinery Amendment Act 1970 (1970 No 128)
 
-Machinery Amendment Act 1969 (1969 No 33)
+Machinery Amendment Act 1969 (1969 No 33)
 
-Machinery Amendment Act 1963 (1963 No 14)
+Machinery Amendment Act 1963 (1963 No 14)
 
-Machinery Amendment Act 1961 (1961 No 69)
+Machinery Amendment Act 1961 (1961 No 69)
 
-Summary Proceedings Act 1957 (1957 No 87): section 214(1)
+Machinery Amendment Act 1956 (1956 No 17)
 
-Machinery Amendment Act 1956 (1956 No 17)
-
-Labour Department Act 1954 (1954 No 71): section 17(1)
+Labour Department Act 1954 (1954 No 71): section 17(1)

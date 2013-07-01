@@ -4,5 +4,5 @@ Without affecting any other method of proof, the production in any proceedings o
 
 ## History
 
-- Section 26C: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 26C: amended, on 16 October 1989, by section 2(4) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26C: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
+- Section 26C: amended, on 16 October 1989, by section 2(4) of the Machinery Amendment Act 1989 (1989 No 88).

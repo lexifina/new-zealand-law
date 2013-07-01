@@ -17,4 +17,4 @@ Every person commits an offence against this Act who without reasonable cause—
 ## History
 
 - Section 18: replaced, on 24 November 1961, by section 3 of the Machinery Amendment Act 1961 (1961 No 69).
-- Section 18: amended, on 20 October 1978, by section 3(3) of the Machinery Amendment Act 1978 (1978 No 105).
+- Section 18: amended, on 20 October 1978, by section 3(3) of the Machinery Amendment Act 1978 (1978 No 105).

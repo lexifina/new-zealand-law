@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 26A: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 26A(1) *Chief Construction Safety Engineer*: repealed, on 16 October 1989, by section 2(1) of the Machinery Amendment Act 1989 (1989 No 88).
-- Section 26A(1) *Chief Inspector of Factories*: repealed, on 16 October 1989, by section 2(1) of the Machinery Amendment Act 1989 (1989 No 88).
-- Section 26A(2): amended, on 16 October 1989, by section 2(2) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26A: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
+- Section 26A(1) *Chief Construction Safety Engineer*: repealed, on 16 October 1989, by section 2(1) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26A(1) *Chief Inspector of Factories*: repealed, on 16 October 1989, by section 2(1) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26A(2): amended, on 16 October 1989, by section 2(2) of the Machinery Amendment Act 1989 (1989 No 88).

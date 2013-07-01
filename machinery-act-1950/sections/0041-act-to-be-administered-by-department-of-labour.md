@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 41(2): repealed, on 1 November 1954, by section 17(1) of the Labour Department Act 1954 (1954 No 71).
+- Section 41(2): repealed, on 1 November 1954, by section 17(1) of the Labour Department Act 1954 (1954 No 71).

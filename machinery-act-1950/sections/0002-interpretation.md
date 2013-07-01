@@ -36,15 +36,15 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *boiler*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *crane*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *hoist*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *lift*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *lifting machine*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *lifting tackle*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *lifting vehicle*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *machinery*: replaced, on 6 June 1986, by section 2(2) of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 2 *noise*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2 *tractor*: inserted, on 6 June 1986, by section 2(3) of the Machinery Amendment Act 1986 (1986 No 15).
+- Section 2 *boiler*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *crane*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *hoist*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *lift*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *lifting machine*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *lifting tackle*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *lifting vehicle*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *machinery*: replaced, on 6 June 1986, by section 2(2) of the Machinery Amendment Act 1986 (1986 No 15).
+- Section 2 *noise*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *tractor*: inserted, on 6 June 1986, by section 2(3) of the Machinery Amendment Act 1986 (1986 No 15).
 - Section 2 *tractor*: amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 2 *winding engine*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 *winding engine*: repealed, on 1 April 1993, by section 62(2) of the Health and Safety in Employment Act 1992 (1992 No 96).
