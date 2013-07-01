@@ -28,8 +28,12 @@
 
   - **(b)** refuses or fails to answer any question or to supply any requested information in his or her possession.
 
-- **(8)** A person who commits an offence under subsection (7) is liable on summary conviction to—
+- **(8)** A person who commits an offence under subsection (7) is liable on conviction to—
 
   - **(a)** a fine not exceeding $5,000, in the case of an individual:
 
   - **(b)** a fine not exceeding $10,000, in the case of a body corporate.
+
+## History
+
+- Section 45(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
