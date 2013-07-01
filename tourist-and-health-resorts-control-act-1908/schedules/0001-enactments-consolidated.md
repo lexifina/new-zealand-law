@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 1(2)*
+*Made under s 1(2)*
 
 ## History
 
-- Shedule 1 was repealed by section 15(1) of the Tourist and Publicity Department Act 1963.
+- Schedule 1: repealed, on 1 April 1964, by section 15(1) of the Tourist and Publicity Department Act 1963 (1963 No 30).

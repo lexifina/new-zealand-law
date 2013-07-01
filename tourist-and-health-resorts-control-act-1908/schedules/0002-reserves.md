@@ -1,6 +1,6 @@
 # Schedule 2: Reserves
 
-*Made under Section 5*
+*Made under s 5*
 
 | Little Barrier Island. | Arikikapakapa Reserve, Rotorua. |
 | --- | --- |
@@ -14,8 +14,8 @@
 
 > Schedule 2: amended, on 18 November 2010, by section 108(3) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
-> The words Piha Domain were omitted by section 13(10) Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916.
+> Schedule 2: amended, on 25 October 1963, by section 17(3) of the Reserves and Other Lands Disposal Act 1963 (1963 No 128).
 
-> The words Pukaki Domain were omitted by section 17(3) Reserves and Other Lands Disposal Act 1963.
+> Schedule 2: amended, on 1 April 1953, by section 62(2) of the National Parks Act 1952 (1952 No 54).
 
-> The words Resolution Island were omitted by section 62(2) National Parks Act 1952.
+> Schedule 2: amended, on 7 August 1916, by section 13(10) of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916 (1916 No 14).

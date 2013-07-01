@@ -6,4 +6,4 @@ Provided that all references therein to the Commissioner of Crown Lands shall be
 
 ## History
 
-- The proviso to section 8 was amended, as from 1 November 1991, by section 18(2) New Zealand Tourism Board Act 1991 (1991 No 110) by substituting the word Secretary for the words General Manager of the Tourist and Publicity Department. The reference to the General Manager of the Tourist and Publicity Department was substituted for a reference to the General Manager of Tourist and Health Resorts by section 15(3) Tourist and Publicity Department Act 1963.
+- Section 8 proviso: amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).

@@ -6,6 +6,6 @@ Provided that no such Order in Council shall affect any reserve vested in any lo
 
 ## History
 
-- The Reserves Act 1977, being the corresponding enactment in force, has been substituted for the repealed Public Reserves and Domains Act 1908 and the repealed Scenery Preservation Act 1908.
-- The Thermal Springs Districts Act 1908 has been repealed, as has its replacement, the Thermal Springs Districts Act 1910, but no enactment corresponding to the relevant portions thereof is currently in force.
-- The Forests Act 1949 and the Land Act 1948, being the corresponding enactments in force, have been substituted for the repealed State Forests Act 1908 and the repealed Land Act 1908.
+- Section 6: amended, on 1 April 1978, pursuant to section 125(1) of the Reserves Act 1977 (1977 No 66).
+- Section 6: amended, on 1 January 1950, pursuant to section 73(1) of the Forests Act 1949 (1949 No 19).
+- Section 6: amended, on 1 April 1949, pursuant to section 185(1) of the Land Act 1948 (1948 No 64).

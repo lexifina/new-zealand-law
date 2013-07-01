@@ -12,7 +12,7 @@
 - [Section 6: Reserves may be brought under Act](sections/0006-reserves-may-be-brought-under-act.md)
 - [Section 7: Money received to be paid into Public Account](sections/0007-money-received-to-be-paid-into-public-account.md)
 - [Section 8: Provisions of Reserves and Domains Act applied](sections/0008-provisions-of-reserves-and-domains-act-applied.md)
-- [Section 9: Minister may grant use of reserve for sports, and regulate games, etc.](sections/0009-minister-may-grant-use-of-reserve-for-sports-and-regulate-games-etc.md)
+- [Section 9: Minister may grant use of reserve for sports, and regulate games, etc](sections/0009-minister-may-grant-use-of-reserve-for-sports-and-regulate-games-etc.md)
 - [Section 10: Recovery of fines](sections/0010-recovery-of-fines.md)
 
 ### Schedules
