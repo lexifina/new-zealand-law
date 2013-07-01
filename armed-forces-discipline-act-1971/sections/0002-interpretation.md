@@ -52,7 +52,7 @@
 
   **Chief of Defence Force** means the officer appointed under section 8 of the Defence Act 1990
 
-  **civil court** in relation to any offence, means a court exercising ordinary criminal jurisdiction in New Zealand; and includes a court of summary jurisdiction
+  **civil court** in relation to any offence, means a court exercising ordinary criminal jurisdiction in New Zealand
 
   **civil custody** means the custody of the Police or other civil authority authorised to retain persons in civil custody; and includes confinement in a civil prison
 
@@ -330,6 +330,7 @@
 - Section 2(1) *cadet forces*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *Chief Judge*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) *Chief of Defence Force*: inserted, on 28 July 1997, by section 2 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *civil court*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *claim of right*: inserted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *commanding officer*: substituted, on 1 July 2009, by section 4(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

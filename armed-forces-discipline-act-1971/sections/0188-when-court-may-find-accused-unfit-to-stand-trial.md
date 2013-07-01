@@ -6,9 +6,9 @@
 
 - **(3)** If the question whether the accused is unfit to stand trial is to be determined before the trial, a special hearing must be held to ascertain whether the Court is satisfied of the matter specified in subsection (2).
 
-- **(4)** If the Court is not satisfied of the matter specified in subsection (2), the Court must record a finding to that effect and discharge the accused.
+- **(4)** If the Court is not satisfied of the matter specified in subsection (2), the Court must record a finding to that effect and dismiss the charge.
 
-- **(5)** A discharge under subsection (4) does not amount to an acquittal.
+- **(5)**
 
 - **(6)** If the Court is satisfied of the matter specified in subsection (2), the Court must record a finding to that effect, and proceed to determine the matters specified in section 188A.
 
@@ -19,5 +19,7 @@
 - Section 188(1): amended, on 1 July 2009, by section 59(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188(2): amended, on 1 July 2009, by section 59(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188(3): amended, on 1 July 2009, by section 59(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 188(4): amended, on 1 July 2009, by section 59(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188(5): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 188(6): amended, on 1 July 2009, by section 59(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

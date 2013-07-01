@@ -10,7 +10,7 @@
 
   - **(a)** any person subject to this Act is charged with having committed an offence against section 74 in relation to any act or omission which would, if the act or omission had taken place in New Zealand, have constituted a civil offence within the meaning of that section; and
 
-  - **(b)** the Act constituting that civil offence or, if that Act does not so provide, any other Act provides for a limited period within which an indictment or information may be laid in respect of that offence—
+  - **(b)** the Act constituting that civil offence or, if that Act does not so provide, any other Act provides for a limited period within which a charging document may be filed in respect of that offence—
 
   that period of limitation shall apply in respect of the person charged with having committed an offence against the said section 74.
 
@@ -75,6 +75,7 @@
 - Section 20(1): substituted, on 1 July 2009, by section 12(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(1A): inserted, on 1 July 2009, by section 12(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(2): amended, on 1 July 2009, by section 12(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 20(3)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20(4): amended, on 1 July 2009, by section 12(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(4)(a): substituted, on 1 July 2009, by section 12(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 20(5): amended, on 1 July 2009, by section 12(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
