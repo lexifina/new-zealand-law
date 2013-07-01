@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Charitable Trusts Act 1957.
-The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Charitable Trusts Amendment Act 2010
 
 Charitable Trusts Amendment Act 2007
@@ -94,11 +96,13 @@ Regulations (Disallowance) Act 1989 (1989 No 143): section 11
 
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
+Constitution Act 1986 (1986 No 114): section 29(2)
+
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
 Finance Act 1978 (1978 No 56): section 8
 
-Stamp and Cheque Duties Act 1971 (1971 No 51): section 101
+Stamp and Cheque Duties Act 1971 (1971 No 51): section 101(1)
 
 Charitable Trusts Amendment Act 1963 (1963 No 21)
 

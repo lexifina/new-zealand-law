@@ -1,8 +1,8 @@
 # Schedule 2: Forms of application for incorporation as a board
 
-*Made under s 7(3)*
-
 ## 1: Application for incorporation of trustees as a board
+
+*Made under s 7(3)*
 
 Charitable Trusts Act 1957
 

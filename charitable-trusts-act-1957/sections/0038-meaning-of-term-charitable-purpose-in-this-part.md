@@ -20,6 +20,6 @@ In this Part, unless the context otherwise requires, the term **charitable purpo
 
 - **(i)** encouragement of skill, industry, and thrift:
 
-- **(j)** rewards for acts of courage and self sacrifice:
+- **(j)** rewards for acts of courage and self-sacrifice:
 
 - **(k)** the erection, laying out, maintenance, or repair of buildings and places for the furtherance of any of the purposes mentioned in this section.
