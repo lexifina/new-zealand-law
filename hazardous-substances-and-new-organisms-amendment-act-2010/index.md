@@ -41,4 +41,4 @@
 - [Section 35: Transitional provision for reassessment of hazardous substance](sections/0035-transitional-provision-for-reassessment-of-hazardous-substance.md)
 - [Section 36: Transitional provision for aerodromes](sections/0036-transitional-provision-for-aerodromes.md)
 - [Section 37: Transitional provision for cost recovery](sections/0037-transitional-provision-for-cost-recovery.md)
-- [Section 38: Transitional provision for laying information](sections/0038-transitional-provision-for-laying-information.md)
+- [Section 38: Transitional provision for filing charging document](sections/0038-transitional-provision-for-filing-charging-document.md)
