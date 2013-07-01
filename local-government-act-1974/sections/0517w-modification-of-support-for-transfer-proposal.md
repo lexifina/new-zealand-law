@@ -12,7 +12,7 @@
 
   - **(d)** states that any scheme user who was entitled under section 517G to sign the transfer petition in respect of the transfer proposal but did not sign that petition may, by written application received by the local authority before the date specified under paragraph (c), have the scheme user's support for the petition recorded; and
 
-  - **(e)** states the local authority's obligations under subsection (3).
+  - **(e)** states the local authority's obligations under subsection (3).
 
 - **(3)** Within 7 days after the date specified under subsection (2)(c), the local authority must determine whether—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 517W: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517W: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

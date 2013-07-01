@@ -8,11 +8,11 @@
 
 ## History
 
-- Section 190: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 190(1): amended, on 1 October 2008, by section 9(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 190(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 190(2): replaced, on 1 July 2001, by section 46 of the Public Audit Act 2001 (2001 No 10).
-- Section 190(2): amended, on 1 October 2008, by section 9(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 190(3): amended, on 1 October 2008, by section 9(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 190(3): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 190(3): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 190: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 190(1): amended, on 1 October 2008, by section 9(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 190(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 190(2): replaced, on 1 July 2001, by section 46 of the Public Audit Act 2001 (2001 No 10).
+- Section 190(2): amended, on 1 October 2008, by section 9(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 190(3): amended, on 1 October 2008, by section 9(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 190(3): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 190(3): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).

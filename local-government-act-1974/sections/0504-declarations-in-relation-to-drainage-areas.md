@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 504: replaced, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 504: replaced, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

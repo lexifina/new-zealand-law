@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 11: expired, on 1 January 1993, by section 325(3).
+- Schedule 11: expired, on 1 January 1993, by section 325(3).

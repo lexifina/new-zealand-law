@@ -4,4 +4,4 @@ No plan, deed, or instrument of any kind whatsoever whereby contrary to the prov
 
 ## History
 
-- Section 351: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 351: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

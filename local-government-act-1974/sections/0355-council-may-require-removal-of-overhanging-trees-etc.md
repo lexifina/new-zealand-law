@@ -12,7 +12,7 @@
 
 - **(3)** On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
-- **(4)** In the case of a notice which is not set aside as aforesaid, if the owner fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the court, he commits an offence and is liable to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers or agents, may enter on the land and do that act and recover the cost from him.
+- **(4)** In the case of a notice which is not set aside as aforesaid, if the owner fails to do any such act in compliance therewith within 1 month from the service thereof, or, where application as aforesaid has been heard, then within 1 month after the giving of the decision of the court, he commits an offence and is liable on conviction to a fine not exceeding $5 for every day during which the failure has continued, and the council, by its officers or agents, may enter on the land and do that act and recover the cost from him.
 
 - **(5)** The said cost shall be a charge upon the land.
 
@@ -29,8 +29,9 @@
 
 ## History
 
-- Section 355: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 355(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 355(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 355(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 355(9): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 355: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 355(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 355(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 355(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 355(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 355(9): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

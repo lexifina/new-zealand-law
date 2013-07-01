@@ -26,13 +26,13 @@
 
 ## History
 
-- Section 185: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 185 heading: amended, on 1 October 2008, by section 7(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(1): amended, on 1 October 2008, by section 7(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(1): amended, on 1 October 2008, by section 7(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(2)(b): amended, on 1 October 2008, by section 7(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(3): amended, on 1 October 2008, by section 7(4) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(3)(a): amended, on 1 October 2008, by section 7(5) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(3)(b): amended, on 1 October 2008, by section 7(5) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(3A): inserted, on 1 October 2008, by section 7(6) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 185(5): inserted, on 1 October 2008, by section 7(7) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 185 heading: amended, on 1 October 2008, by section 7(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(1): amended, on 1 October 2008, by section 7(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(1): amended, on 1 October 2008, by section 7(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(2)(b): amended, on 1 October 2008, by section 7(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3): amended, on 1 October 2008, by section 7(4) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3)(a): amended, on 1 October 2008, by section 7(5) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3)(b): amended, on 1 October 2008, by section 7(5) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(3A): inserted, on 1 October 2008, by section 7(6) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 185(5): inserted, on 1 October 2008, by section 7(7) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

@@ -32,4 +32,4 @@ The council shall publicly notify the level so fixed, and shall in the notice re
 
 ## History
 
-- Schedule 13: inserted, on 1 April 1979, by section 3(1) of the Local Government Amendment Act 1978 (1978 No 43).
+- Schedule 13: inserted, on 1 April 1979, by section 3(1) of the Local Government Amendment Act 1978 (1978 No 43).

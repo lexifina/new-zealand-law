@@ -45,12 +45,12 @@
 
 ## History
 
-- Section 345: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 345(1)(a): amended, on 7 July 2004, by section 11 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 345: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 345(1)(a): amended, on 7 July 2004, by section 11 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 345(1A): replaced, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 345(2A): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
-- Section 345(2B): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
-- Section 345(3): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 345(4): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 345(5): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 345(6): repealed, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 345(2A): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
+- Section 345(2B): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
+- Section 345(3): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 345(4): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 345(5): replaced, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 345(6): repealed, on 7 July 1993, by section 362 of the Resource Management Act 1991 (1991 No 69).

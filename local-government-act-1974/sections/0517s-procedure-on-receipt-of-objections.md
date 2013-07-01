@@ -16,8 +16,8 @@
 
   - **(b)** a copy of every objection received by the local authority under section 517K; and
 
-  - **(c)** such information concerning the characteristics of the land drainage scheme or water race scheme proposed to be transferred as is necessary for the purposes of section 517T.
+  - **(c)** such information concerning the characteristics of the land drainage scheme or water race scheme proposed to be transferred as is necessary for the purposes of section 517T.
 
 ## History
 
-- Section 517S: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517S: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

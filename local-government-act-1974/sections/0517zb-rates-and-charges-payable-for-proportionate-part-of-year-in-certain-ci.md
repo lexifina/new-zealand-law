@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 517ZB: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
-- Section 517ZB(1): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 517ZB(2): replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 517ZB: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZB(1): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 517ZB(2): replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

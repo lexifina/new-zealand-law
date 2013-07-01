@@ -12,5 +12,5 @@ Without limiting the general power to make regulations conferred by section 723,
 
 ## History
 
-- Section 359: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 359: amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 359: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 359: amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).

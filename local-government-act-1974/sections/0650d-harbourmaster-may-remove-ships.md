@@ -8,8 +8,8 @@
 
 - **(2)** A harbourmaster of a regional council may, in relation to any floating, submerged, or stranded object (other than one to which section 650K applies) that the harbourmaster considers is a hazard to navigation, do or cause to be done anything referred to in subsection (1)(b) (as if the object were a ship).
 
-- **(3)** The expenses incurred by a harbourmaster under subsection (1) or subsection (2) are payable by the master and the owner of the ship, or by the owner of the object (as the case may be), and are recoverable as a debt due to the council.
+- **(3)** The expenses incurred by a harbourmaster under subsection (1) or subsection (2) are payable by the master and the owner of the ship, or by the owner of the object (as the case may be), and are recoverable as a debt due to the council.
 
 ## History
 
-- Section 650D: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650D: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).

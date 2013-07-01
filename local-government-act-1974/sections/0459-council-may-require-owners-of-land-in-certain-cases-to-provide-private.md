@@ -1,6 +1,6 @@
 # Section 459: Council may require owners of land in certain cases to provide private drains
 
-- **(1)** In respect of any land or building within the district, the council may, subject to sections 283 and 294(9) and to subsection (7), by notice in writing, require the owner thereof to do all or any of the following things:
+- **(1)** In respect of any land or building within the district, the council may, subject to sections 283 and 294(9) and to subsection (7), by notice in writing, require the owner thereof to do all or any of the following things:
 
   - **(a)** to provide, construct, and lay a private drain from any land or building which is not drained by some drain to the satisfaction of the council, and to connect that private drain with any public drain or watercourse or the sea, as the council thinks fit:
 
@@ -39,6 +39,6 @@
 
 ## History
 
-- Section 459: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 459(6): amended, on 10 September 1999, by section 5 of the Local Government Amendment Act (No 4) 1999 (1999 No 108).
-- Section 459(7): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 459: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 459(6): amended, on 10 September 1999, by section 5 of the Local Government Amendment Act (No 4) 1999 (1999 No 108).
+- Section 459(7): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

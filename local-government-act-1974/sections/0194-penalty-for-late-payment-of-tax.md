@@ -6,5 +6,5 @@ provided that a meeting of representatives of the component authorities, held in
 
 ## History
 
-- Section 194: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 194: amended, on 1 October 2008, by section 12 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 194: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 194: amended, on 1 October 2008, by section 12 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

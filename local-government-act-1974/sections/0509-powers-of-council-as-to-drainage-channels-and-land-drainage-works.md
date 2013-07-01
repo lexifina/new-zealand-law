@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 509: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 509: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).

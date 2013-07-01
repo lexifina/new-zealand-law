@@ -10,5 +10,5 @@ On the making of any alteration to the scale of tax to be levied in any tax area
 
 ## History
 
-- Section 187: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 187: amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 187: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 187: amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).

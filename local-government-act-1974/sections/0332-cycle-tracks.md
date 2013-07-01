@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 332: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 332(1): amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 332: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 332(1): amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).

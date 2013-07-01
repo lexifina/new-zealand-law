@@ -10,6 +10,6 @@ Without limiting the power to make regulations conferred by section 723, regulat
 
 ## History
 
-- Section 200: inserted, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 200 heading: amended, on 1 October 2008, by section 18 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 200: amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 200: inserted, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 200 heading: amended, on 1 October 2008, by section 18 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 200: amended, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).

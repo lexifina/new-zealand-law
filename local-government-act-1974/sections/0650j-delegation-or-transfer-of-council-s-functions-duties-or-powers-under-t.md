@@ -8,7 +8,7 @@
 
 - **(2)** A transferee under subsection (1)(a) may delegate to a port operator any of the functions, duties, and powers transferred under that provision to the transferee that relate to navigation safety.
 
-- **(3)** If any functions, duties, or powers delegated under subsection (1)(b) are exercisable or required to be performed by a harbourmaster, those functions, duties, and powers may be exercised or performed by employees of the port operator, subject to any conditions set out in the instrument of delegation.
+- **(3)** If any functions, duties, or powers delegated under subsection (1)(b) are exercisable or required to be performed by a harbourmaster, those functions, duties, and powers may be exercised or performed by employees of the port operator, subject to any conditions set out in the instrument of delegation.
 
 - **(4)** Section 37SC, with any necessary modifications, applies to transfers under subsection (1)(a), but nothing in this section limits any provision of that section that provides for any matter not provided for in this section.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 650J: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650J: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).

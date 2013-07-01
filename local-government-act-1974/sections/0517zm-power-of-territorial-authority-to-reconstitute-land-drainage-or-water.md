@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 517ZM: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
-- Section 517ZM(1): amended, on 7 July 2004, by section 19 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 517ZM: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZM(1): amended, on 7 July 2004, by section 19 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

@@ -4,4 +4,4 @@ Where a building-line restriction has been imposed under this Act or any former 
 
 ## History
 
-- Section 327A: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 327A: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

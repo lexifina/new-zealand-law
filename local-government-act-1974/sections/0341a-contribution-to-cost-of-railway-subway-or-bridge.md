@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 341A: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 341A: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

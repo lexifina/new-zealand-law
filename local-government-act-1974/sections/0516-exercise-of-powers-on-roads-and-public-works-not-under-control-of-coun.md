@@ -4,4 +4,4 @@ Schedule 14 shall apply with respect to any drainage channels and land drainage 
 
 ## History
 
-- Section 516: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 516: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).

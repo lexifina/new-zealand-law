@@ -34,8 +34,8 @@
 
 ## History
 
-- Section 650I: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 650I(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 650I(5): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 650I(6): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 650I(7): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650I(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I(5): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I(6): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I(7): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

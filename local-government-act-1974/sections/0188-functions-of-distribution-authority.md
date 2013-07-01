@@ -10,5 +10,5 @@ The functions of a distribution authority shall be—
 
 ## History
 
-- Section 188: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 188 proviso: repealed, on 1 July 1992, by section 21 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 188: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 188 proviso: repealed, on 1 July 1992, by section 21 of the Local Government Amendment Act 1992 (1992 No 42).

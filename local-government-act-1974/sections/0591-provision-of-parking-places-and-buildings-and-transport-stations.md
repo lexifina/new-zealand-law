@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 591: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 591(1) proviso: repealed, on 1 July 1992, by section 56 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 591: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 591(1) proviso: repealed, on 1 July 1992, by section 56 of the Local Government Amendment Act 1992 (1992 No 42).

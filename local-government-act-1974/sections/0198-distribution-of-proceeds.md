@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 198: replaced, on 16 December 1989, by section 24(1) of the Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
-- Section 198(2): replaced, on 1 July 1992, by section 23 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 198: replaced, on 16 December 1989, by section 24(1) of the Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
+- Section 198(2): replaced, on 1 July 1992, by section 23 of the Local Government Amendment Act 1992 (1992 No 42).

@@ -4,4 +4,4 @@ From and after the day named in the special notice under section 507, the specia
 
 ## History
 
-- Section 508: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 508: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).

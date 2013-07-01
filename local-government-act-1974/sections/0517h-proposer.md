@@ -12,4 +12,4 @@ Every transfer proposal filed under section 517E must clearly state—
 
 ## History
 
-- Section 517H: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517H: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

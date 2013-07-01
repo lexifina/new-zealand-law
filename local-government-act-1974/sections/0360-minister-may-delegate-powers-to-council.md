@@ -4,4 +4,4 @@ The Minister may from time to time, by notice in the *Gazette*, delegate to the 
 
 ## History
 
-- Section 360: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 360: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

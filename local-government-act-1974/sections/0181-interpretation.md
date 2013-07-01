@@ -48,13 +48,13 @@
 
 ## History
 
-- Section 181: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 181(1) *component authority*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 181(1) *component district*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 181(1) *distribution authority*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 181(1) *engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 181(1) *petroleum*: repealed, on 1 October 2008, by section 5(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 181(1) *specified engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 181(1) *component authority*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 181(1) *component district*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 181(1) *distribution authority*: replaced, on 1 July 1992, by section 18 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 181(1) *engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) *petroleum*: repealed, on 1 October 2008, by section 5(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) *specified engine fuel*: inserted, on 1 October 2008, by section 5(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) *specified engine fuel* paragraph (a): replaced, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 181(1) *wholesale distributor*: replaced, on 1 October 2008, by section 5(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 181(2): inserted, on 1 October 2008, by section 5(4) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(1) *wholesale distributor*: replaced, on 1 October 2008, by section 5(3) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 181(2): inserted, on 1 October 2008, by section 5(4) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

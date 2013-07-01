@@ -10,4 +10,4 @@ Without restricting any provision of any other Act, it is hereby declared that n
 
 ## History
 
-- Section 346F: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 346F: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 512: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 512(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 512: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 512(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

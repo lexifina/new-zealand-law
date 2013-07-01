@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 349: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 349(1): amended, on 7 July 2004, by section 13(1) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 349(2): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 349(3): repealed, on 7 July 2004, by section 13(2) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 349: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 349(1): amended, on 7 July 2004, by section 13(1) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 349(2): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 349(3): repealed, on 7 July 2004, by section 13(2) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

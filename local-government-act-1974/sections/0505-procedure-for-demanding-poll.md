@@ -1,6 +1,6 @@
 # Section 505: Procedure for demanding poll
 
-- **(1)** For the purposes of section 504(3)(a), a demand for a poll is made if—
+- **(1)** For the purposes of section 504(3)(a), a demand for a poll is made if—
 
   - **(a)** the council resolves that a poll be taken; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 505: replaced, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 505: replaced, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

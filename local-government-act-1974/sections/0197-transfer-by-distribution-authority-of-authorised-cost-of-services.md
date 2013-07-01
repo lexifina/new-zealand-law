@@ -8,8 +8,8 @@
 
 ## History
 
-- Section 197: replaced, on 1 July 1992, by section 22 of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 197(1): amended, on 1 October 2008, by section 15(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 197(1): amended, on 1 October 2008, by section 15(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 197(2): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 197(3): amended, on 1 October 2008, by section 15(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 197: replaced, on 1 July 1992, by section 22 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 197(1): amended, on 1 October 2008, by section 15(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 197(1): amended, on 1 October 2008, by section 15(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 197(2): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 197(3): amended, on 1 October 2008, by section 15(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

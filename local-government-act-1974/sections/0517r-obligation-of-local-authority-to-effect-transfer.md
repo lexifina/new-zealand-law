@@ -12,4 +12,4 @@ Where a transfer proposal becomes a transfer plan under section 517Q, the local 
 
 ## History
 
-- Section 517R: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517R: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

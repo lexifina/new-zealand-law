@@ -27,13 +27,13 @@
 
 - **(11)** The power conferred by this section to erect and maintain any swing gate or cattle stop on any road shall be deemed to include power to fence the road up to that gate or cattle stop and to maintain that fence, and every reference in this section to a *swing gate* or *cattle stop* shall be deemed to include a reference to such a fence.
 
-- **(12)** This section shall apply with respect to every gate or cattle stop and fence lawfully erected across any road at the commencement of this Part pursuant to a permit granted under section 141 or section 142 or section 144 of the Public Works Act 1928 or section 11 of the Public Works Amendment Act 1935, as if it had been erected pursuant to a permit granted under this section.
+- **(12)** This section shall apply with respect to every gate or cattle stop and fence lawfully erected across any road at the commencement of this Part pursuant to a permit granted under section 141 or section 142 or section 144 of the Public Works Act 1928 or section 11 of the Public Works Amendment Act 1935, as if it had been erected pursuant to a permit granted under this section.
 
 - **(13)** The Gates and Cattle Stops Order 1955 (SR 1955/67) shall continue in force and have effect after the commencement of this Part as if it were a notice issued under subsection (7).
 
 ## History
 
-- Section 344: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 344(7): replaced, on 1 April 1988, by section 17(1) of the Local Government Amendment Act 1988 (1988 No 71).
-- Section 344(9): amended, on 1 April 1980, by section 10(4) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 344(10): amended, on 1 April 1988, by section 17(2) of the Local Government Amendment Act 1988 (1988 No 71).
+- Section 344: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 344(7): replaced, on 1 April 1988, by section 17(1) of the Local Government Amendment Act 1988 (1988 No 71).
+- Section 344(9): amended, on 1 April 1980, by section 10(4) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 344(10): amended, on 1 April 1988, by section 17(2) of the Local Government Amendment Act 1988 (1988 No 71).

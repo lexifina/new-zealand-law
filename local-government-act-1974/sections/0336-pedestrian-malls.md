@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 336: replaced, on 7 July 2004, by section 9 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 336: replaced, on 7 July 2004, by section 9 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

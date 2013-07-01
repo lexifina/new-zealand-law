@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 189: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 189(1): amended, on 1 October 2008, by section 8(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 189(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 189(1)(a): amended, on 1 October 2008, by section 8(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 189(1)(b): amended, on 1 October 2008, by section 8(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 189: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 189(1): amended, on 1 October 2008, by section 8(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 189(1): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 189(1)(a): amended, on 1 October 2008, by section 8(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 189(1)(b): amended, on 1 October 2008, by section 8(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

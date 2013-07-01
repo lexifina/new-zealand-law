@@ -38,7 +38,7 @@ In this Part, unless the context otherwise requires,—
 
 **scheme user**, in relation to any land drainage scheme or water race scheme proposed to be transferred, means the occupier, whether solely or jointly with others, of any land served by the land drainage scheme or water race scheme; and includes the operator of any other drainage system or water supply system that utilises that land drainage scheme or water race scheme
 
-**water race** has the meaning given to that term by section 422(1)
+**water race** has the meaning given to that term by section 422(1)
 
 **water race area** means a water race area constituted under Part 25
 
@@ -46,4 +46,4 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 517B: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517B: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

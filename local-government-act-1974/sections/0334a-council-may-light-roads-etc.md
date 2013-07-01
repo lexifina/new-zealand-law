@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 334A: inserted, on 7 October 1994, by section 89(1) of the Energy Companies Act 1992 (1992 No 56).
+- Section 334A: inserted, on 7 October 1994, by section 89(1) of the Energy Companies Act 1992 (1992 No 56).

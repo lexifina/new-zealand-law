@@ -10,4 +10,4 @@ The council shall take all sufficient precautions for the general safety of the 
 
 ## History
 
-- Section 353: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 353: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

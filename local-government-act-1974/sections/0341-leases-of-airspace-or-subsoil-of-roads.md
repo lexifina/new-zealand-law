@@ -14,13 +14,13 @@
 
 - **(3)** Nothing in this section shall be construed so as to restrict any right a council may have to permit any person to use for a temporary period any part of the surface or of the airspace above the surface of any road.
 
-- **(4)** The council may grant a lease to any person under subsection (1) for the purpose of the erection or construction and maintenance of a pedestrian or vehicular bridge or tunnel or subway connecting any land or building on one side of the road with any land or building on the other side upon such terms and conditions as it thinks fit.
+- **(4)** The council may grant a lease to any person under subsection (1) for the purpose of the erection or construction and maintenance of a pedestrian or vehicular bridge or tunnel or subway connecting any land or building on one side of the road with any land or building on the other side upon such terms and conditions as it thinks fit.
 
 - **(5)** The Public Bodies Leases Act 1969 shall not apply with respect to any lease granted under this section.
 
 ## History
 
-- Section 341: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 341(1) first proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 341(2): amended, on 1 July 2003, pursuant to section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 341(2): amended, on 1 July 2003, pursuant to section 143(1)(c) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 341: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 341(1) first proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 341(2): amended, on 1 July 2003, pursuant to section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 341(2): amended, on 1 July 2003, pursuant to section 143(1)(c) of the Local Government (Rating) Act 2002 (2002 No 6).

@@ -1,6 +1,6 @@
 # Section 517F: Duty of local authority upon receipt of transfer petition and transfer proposal
 
-- **(1)** No transfer petition or transfer proposal filed under section 517E is of any effect if—
+- **(1)** No transfer petition or transfer proposal filed under section 517E is of any effect if—
 
   - **(a)** the number of valid signatures to the transfer petition, is not greater than 50% of the number of separately rateable properties served by the land drainage scheme or water race scheme; or
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 517F: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517F: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

@@ -4,4 +4,4 @@ Section 11 and Part 10 of the Resource Management Act 1991 and Part 21 of this A
 
 ## History
 
-- Section 517ZH: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZH: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

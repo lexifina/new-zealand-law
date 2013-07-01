@@ -9,8 +9,8 @@
 
 ## History
 
-- Section 331: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 331(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 331(1): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 331(2) proviso: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 331(2) proviso: amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 331: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 331(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 331(1): amended, on 30 March 1985, by section 39(1) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 331(2) proviso: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 331(2) proviso: amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).

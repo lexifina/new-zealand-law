@@ -16,4 +16,4 @@ In sections 504 to 505B, *relevant area*,—
 
 ## History
 
-- Section 505C: inserted, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 505C: inserted, on 7 July 2004, by section 16 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

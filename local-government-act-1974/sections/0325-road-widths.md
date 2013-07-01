@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 235: expired, on 1 January 1993, by section 325(3).
+- Section 235: expired, on 1 January 1993, by section 325(3).

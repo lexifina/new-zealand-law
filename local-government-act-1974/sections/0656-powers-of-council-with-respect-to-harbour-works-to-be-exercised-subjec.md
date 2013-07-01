@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 656: repealed, on 29 April 1999, by section 6(2) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 656: repealed, on 29 April 1999, by section 6(2) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).

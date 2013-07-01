@@ -8,4 +8,4 @@ Every person commits an offence against this Act who—
 
 ## History
 
-- Section 346J: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 346J: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

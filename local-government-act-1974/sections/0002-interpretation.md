@@ -64,9 +64,9 @@
 
   **financial year** means—
 
-  - **(a)** in relation to any period before 1 April 1990, a period of 12 months ending with 31 March:
+  - **(a)** in relation to any period before 1 April 1990, a period of 12 months ending with 31 March:
 
-  - **(b)** in relation to the period commencing on 1 April 1990 and ending with 30 June 1990, that period of 3 months:
+  - **(b)** in relation to the period commencing on 1 April 1990 and ending with 30 June 1990, that period of 3 months:
 
   - **(c)** in relation to any period commencing on or after 1 July 1990, a period of 12 months ending with 30 June
 
@@ -106,7 +106,7 @@
 
   **navigation bylaws** means bylaws made under section 684B
 
-  **navigational aid** has the same meaning as it has in section 2(1) of the Maritime Transport Act 1994
+  **navigational aid** has the same meaning as it has in section 2(1) of the Maritime Transport Act 1994
 
   **net capital value**, in relation to any district, means the total of the capital value of all the rateable property in the district and the value of all property in the district in respect of which the local authority receives grants in lieu of rates
 
@@ -159,7 +159,7 @@
 
   - **(b)** includes, in Part 39A and sections 684B to 684F, the Chatham Islands Council
 
-  **regional planning scheme** has the same meaning as in section 2(1) of the Town and Country Planning Act 1977
+  **regional planning scheme** has the same meaning as in section 2(1) of the Town and Country Planning Act 1977
 
   **reorganisation scheme** means a reorganisation scheme within the meaning of section 37ZZA or section 37ZZZA
 
@@ -173,7 +173,7 @@
 
   **special consultative procedure** means the procedure set out in section 83 of the Local Government Act 2002
 
-  **State highway** means a State highway declared under section 60 of the Government Roading Powers Act 1989
+  **State highway** means a State highway declared under section 60 of the Government Roading Powers Act 1989
 
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -209,123 +209,123 @@
 
 ## History
 
-- Section 2(1) *Act*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 2(1) *adjusted net capital value*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 2(1) *administering authority*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *annual plan*: inserted, on 27 July 1996, by section 2 of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Section 2(1) *annual report*: inserted, on 27 July 1996, by section 2 of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Section 2(1) *borough*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *borough council*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *building consent*: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 2(1) *building consent*: amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 2(1) *capital value*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *capital value*: amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 2(1) *chairman*: repealed, on 1 November 1989, by section 2(1) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *chairperson*: inserted, on 1 November 1989, by section 2(1) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *clerk*: repealed, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *commercial or industrial purpose*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 2(1) *community*: replaced, on 1 November 1989, by section 2(2) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *community board*: inserted, on 1 November 1989, by section 2(3) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *community council*: repealed, on 1 November 1989, by section 2(3) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *constituency*: replaced, on 1 July 1992, by section 2(1) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *constituent district*: replaced, on 1 July 1992, by section 2(2) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *construction*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 2(1) *council*: replaced, on 1 July 1992, by section 2(3) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *county*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *Crown health enterprise*: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Section 2(1) *debt security*: inserted, on 1 November 1989, by section 2(4) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *Director of Maritime New Zealand*: inserted, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) *Director of Maritime Safety*: repealed, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) *District Commissioner of Works*: repealed, on 1 April 1988, by section 2(1)(a) of the Local Government Amendment Act 1988 (1988 No 71).
-- Section 2(1) *district community council*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *district council*: amended, on 1 November 1989, by section 2(15)(a) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2(1) *district plan, operative*: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 2(1) *district scheme, operative*: repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 2(1) *divided district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *elector*: replaced, on 17 June 1986, by section 2(1) of the Local Government Amendment Act 1986 (1986 No 21).
-- Section 2(1) *elector*: amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
-- Section 2(1) *engineer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2(1) *equity security*: inserted, on 1 November 1989, by section 2(5) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *farm land*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 2(1) *final scheme*: replaced, on 6 June 1989, by section 2(6) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *financial year*: replaced, on 1 November 1989, by section 2(7) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *formation*: inserted, on 30 March 1985, by section 2(1) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 2(1) *general election*: replaced, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
-- Section 2(1) *general revenues*: inserted, on 1 July 1992, by section 2(4) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *general revenues*: amended, on 1 July 1998, pursuant to section 17(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Section 2(1) *generally accepted accounting practice*: inserted, on 27 July 1996, by section 2 of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Section 2(1) *government road*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 2(1) *hospital and health service*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2(1) *laying out*: inserted, on 30 March 1985, by section 2(2) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 2(1) *local authority*: replaced, on 7 July 2004, by section 3(1) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 2(1) *maritime facilities*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) *Maritime New Zealand*: inserted, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) *maritime rules*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) *Maritime Safety Authority*: repealed, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *member*: replaced, on 1 November 1989, by section 2(9) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *navigation bylaws*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) *navigational aid*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment (No 2) 1999 (1999 No 24).
-- Section 2(1) *net capital value*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *occupier*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *out-district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *owner*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *parliamentary elector*: inserted, on 17 June 1986, by section 2(2) of the Local Government Amendment Act 1986 (1986 No 21).
-- Section 2(1) *parliamentary elector*: amended, on 1 July 1994, pursuant to section 284 of the Electoral Act 1993 (1993 No 87).
-- Section 2(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2(1) *pleasure craft*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) *polling day*: inserted, on 17 June 1986, by section 2(3) of the Local Government Amendment Act 1986 (1986 No 21).
-- Section 2(1) *pollutant*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 2(1) *principal administrative officer*: replaced, on 1 November 1989, by section 2(10) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *principal authority*: repealed, on 25 November 1976, by section 7(2)(a) of the Local Government Amendment Act 1976 (1976 No 55).
-- Section 2(1) *principal local authority*: inserted, on 1 November 1989, by section 2(10) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *principal officer*: repealed, on 19 January 1981, by section 2(1) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 2(1) *property*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *public notice*: replaced, on 1 July 1992, by section 2(5) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *public office* or *office*: replaced, on 1 November 1989, by section 2(11) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *public work*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *public work*: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 2(1) *rate records*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 2(1) *rate records*: amended, on 1 July 2003, pursuant to section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *rateable value*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 2(1) *rateable value*: amended, on 1 July 2003, pursuant to section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *ratepayer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *rating qualification*: repealed, on 17 June 1986, by section 2(4) of the Local Government Amendment Act 1986 (1986 No 21).
-- Section 2(1) *region*: replaced, on 28 July 1997, by section 2(1) of the Local Government Amendment Act 1997 (1997 No 49).
-- Section 2(1) *regional council*: replaced, on 7 July 2004, by section 3(2) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 2(1) *regional planning scheme*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 2(1) *regional road*: repealed, on 1 July 1992, by section 2(8) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *regional scheme*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *reorganisation scheme*: replaced, on 1 July 1994, by section 2(1) of the Local Government Amendment Act 1994 (1994 No 68).
-- Section 2(1) *residential qualification*: repealed, on 17 June 1986, by section 2(4) of the Local Government Amendment Act 1986 (1986 No 21).
-- Section 2(1) *riding*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *road* first definition: repealed, on 20 November 1981, by section 2 of the Local Government Amendment Act (No 2) 1981 (1981 No 111).
-- Section 2(1) *road*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 2(1) *rural area*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 2(1) *scheme*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *ship*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) *special consultative procedure*: replaced, on 7 July 2004, by section 3(3) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 2(1) *special order*: repealed, on 7 July 2004, by section 3(4) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 2(1) *State highway*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 2(1) *State highway*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *State highway*: amended, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
-- Section 2(1) *subdivision*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *territorial authority*: replaced, on 7 July 2004, by section 3(5) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 2(1) *territorial authority district*: replaced, on 1 July 1992, by section 2(11) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *treasurer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *undivided district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *united council*: repealed, on 1 November 1989, by section 2(17) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *upgrading*: inserted, on 30 March 1985, by section 2(3) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 2(1) *valuation roll*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 2(1) *valuation roll*: amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 2(1) *ward*: replaced, on 1 July 1992, by section 2(12) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 2(1) *working day*: inserted, on 1 November 1989, by section 2(14) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(2): replaced, on 1 November 1989, by section 2(18) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(3): repealed, on 1 November 1989, by section 2(18) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(4): amended, on 25 November 1976, by section 3(1) of the Local Government Amendment Act 1976 (1976 No 55).
-- Section 2(5): inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(5): amended, on 18 June 1986, by section 2(3) of the Local Government Amendment Act (No 2) 1986 (1986 No 24).
-- Section 2(6): inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 2(6): amended, on 1 April 1988, by section 2(2) of the Local Government Amendment Act 1988 (1988 No 71).
+- Section 2(1) *Act*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) *adjusted net capital value*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 2(1) *administering authority*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *annual plan*: inserted, on 27 July 1996, by section 2 of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 2(1) *annual report*: inserted, on 27 July 1996, by section 2 of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 2(1) *borough*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *borough council*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *building consent*: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 2(1) *building consent*: amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 2(1) *capital value*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *capital value*: amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 2(1) *chairman*: repealed, on 1 November 1989, by section 2(1) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *chairperson*: inserted, on 1 November 1989, by section 2(1) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *clerk*: repealed, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *commercial or industrial purpose*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) *community*: replaced, on 1 November 1989, by section 2(2) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *community board*: inserted, on 1 November 1989, by section 2(3) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *community council*: repealed, on 1 November 1989, by section 2(3) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *constituency*: replaced, on 1 July 1992, by section 2(1) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *constituent district*: replaced, on 1 July 1992, by section 2(2) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *construction*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) *council*: replaced, on 1 July 1992, by section 2(3) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *county*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *Crown health enterprise*: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 2(1) *debt security*: inserted, on 1 November 1989, by section 2(4) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *Director of Maritime New Zealand*: inserted, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *Director of Maritime Safety*: repealed, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *District Commissioner of Works*: repealed, on 1 April 1988, by section 2(1)(a) of the Local Government Amendment Act 1988 (1988 No 71).
+- Section 2(1) *district community council*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *district council*: amended, on 1 November 1989, by section 2(15)(a) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *district plan, operative*: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2(1) *district scheme, operative*: repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 2(1) *divided district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *elector*: replaced, on 17 June 1986, by section 2(1) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 2(1) *elector*: amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
+- Section 2(1) *engineer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1) *equity security*: inserted, on 1 November 1989, by section 2(5) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *farm land*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 2(1) *final scheme*: replaced, on 6 June 1989, by section 2(6) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *financial year*: replaced, on 1 November 1989, by section 2(7) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *formation*: inserted, on 30 March 1985, by section 2(1) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 2(1) *general election*: replaced, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
+- Section 2(1) *general revenues*: inserted, on 1 July 1992, by section 2(4) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *general revenues*: amended, on 1 July 1998, pursuant to section 17(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 2(1) *generally accepted accounting practice*: inserted, on 27 July 1996, by section 2 of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 2(1) *government road*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 2(1) *hospital and health service*: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) *laying out*: inserted, on 30 March 1985, by section 2(2) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 2(1) *local authority*: replaced, on 7 July 2004, by section 3(1) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 2(1) *maritime facilities*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 2(1) *Maritime New Zealand*: inserted, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *maritime rules*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 2(1) *Maritime Safety Authority*: repealed, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *member*: replaced, on 1 November 1989, by section 2(9) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *navigation bylaws*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 2(1) *navigational aid*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment (No 2) 1999 (1999 No 24).
+- Section 2(1) *net capital value*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *occupier*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *out-district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *owner*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *parliamentary elector*: inserted, on 17 June 1986, by section 2(2) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 2(1) *parliamentary elector*: amended, on 1 July 1994, pursuant to section 284 of the Electoral Act 1993 (1993 No 87).
+- Section 2(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1) *pleasure craft*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 2(1) *polling day*: inserted, on 17 June 1986, by section 2(3) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 2(1) *pollutant*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) *principal administrative officer*: replaced, on 1 November 1989, by section 2(10) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *principal authority*: repealed, on 25 November 1976, by section 7(2)(a) of the Local Government Amendment Act 1976 (1976 No 55).
+- Section 2(1) *principal local authority*: inserted, on 1 November 1989, by section 2(10) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *principal officer*: repealed, on 19 January 1981, by section 2(1) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 2(1) *property*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *public notice*: replaced, on 1 July 1992, by section 2(5) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *public office* or *office*: replaced, on 1 November 1989, by section 2(11) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *public work*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *public work*: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 2(1) *rate records*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 2(1) *rate records*: amended, on 1 July 2003, pursuant to section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2(1) *rateable value*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 2(1) *rateable value*: amended, on 1 July 2003, pursuant to section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2(1) *ratepayer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *rating qualification*: repealed, on 17 June 1986, by section 2(4) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 2(1) *region*: replaced, on 28 July 1997, by section 2(1) of the Local Government Amendment Act 1997 (1997 No 49).
+- Section 2(1) *regional council*: replaced, on 7 July 2004, by section 3(2) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 2(1) *regional planning scheme*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 2(1) *regional road*: repealed, on 1 July 1992, by section 2(8) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *regional scheme*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *reorganisation scheme*: replaced, on 1 July 1994, by section 2(1) of the Local Government Amendment Act 1994 (1994 No 68).
+- Section 2(1) *residential qualification*: repealed, on 17 June 1986, by section 2(4) of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 2(1) *riding*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *road* first definition: repealed, on 20 November 1981, by section 2 of the Local Government Amendment Act (No 2) 1981 (1981 No 111).
+- Section 2(1) *road*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) *rural area*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 2(1) *scheme*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *ship*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 2(1) *special consultative procedure*: replaced, on 7 July 2004, by section 3(3) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 2(1) *special order*: repealed, on 7 July 2004, by section 3(4) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 2(1) *State highway*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 2(1) *State highway*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *State highway*: amended, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
+- Section 2(1) *subdivision*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *territorial authority*: replaced, on 7 July 2004, by section 3(5) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 2(1) *territorial authority district*: replaced, on 1 July 1992, by section 2(11) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *treasurer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) *undivided district*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *united council*: repealed, on 1 November 1989, by section 2(17) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *upgrading*: inserted, on 30 March 1985, by section 2(3) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 2(1) *valuation roll*: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 2(1) *valuation roll*: amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 2(1) *ward*: replaced, on 1 July 1992, by section 2(12) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 2(1) *working day*: inserted, on 1 November 1989, by section 2(14) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(2): replaced, on 1 November 1989, by section 2(18) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(3): repealed, on 1 November 1989, by section 2(18) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(4): amended, on 25 November 1976, by section 3(1) of the Local Government Amendment Act 1976 (1976 No 55).
+- Section 2(5): inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(5): amended, on 18 June 1986, by section 2(3) of the Local Government Amendment Act (No 2) 1986 (1986 No 24).
+- Section 2(6): inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(6): amended, on 1 April 1988, by section 2(2) of the Local Government Amendment Act 1988 (1988 No 71).

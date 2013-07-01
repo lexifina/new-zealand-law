@@ -30,4 +30,4 @@ Without limiting the powers of the council to make bylaws conferred by section 6
 
 ## History
 
-- Section 517: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 517: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).

@@ -8,7 +8,7 @@
 
 - **(4)** No person may sign any transfer petition more than once.
 
-- **(5)** Every scheme user who signs a petition filed under section 517E must state against the scheme user's signature—
+- **(5)** Every scheme user who signs a petition filed under section 517E must state against the scheme user's signature—
 
   - **(a)** the scheme user's name; and
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 517G: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517G: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

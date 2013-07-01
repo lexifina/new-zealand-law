@@ -18,7 +18,7 @@
 
     - **(ii)** the reasons for the work; and
 
-    - **(iii)** an explanation of the procedure under subsection (7); and
+    - **(iii)** an explanation of the procedure under subsection (7); and
 
     - **(iv)** when and where the council will vote on a motion to undertake the work; and
 
@@ -50,10 +50,10 @@
 
 ## History
 
-- Section 446: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 446(5): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 446(6): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 446(7): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 446(8): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 446(9): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 446(9): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 446: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 446(5): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(6): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(7): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(8): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(9): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(9): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

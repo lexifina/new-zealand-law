@@ -4,6 +4,6 @@ For the purposes of this Act, section 159 of the Customs Act 1966, so far as it 
 
 ## History
 
-- Section 199: inserted, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 199: amended, on 1 October 2008, by section 16(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 199: amended, on 1 October 2008, by section 16(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 199: inserted, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 199: amended, on 1 October 2008, by section 16(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 199: amended, on 1 October 2008, by section 16(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

@@ -14,11 +14,11 @@ Date:
 
 Principal Administrative Officer of [*name of taxing authority*], distribution authority of tax area.
 
-> Schedule 8: amended, on 1 October 2008, by section 21(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+> Schedule 8: amended, on 1 October 2008, by section 21(2) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
-> Schedule 8: amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+> Schedule 8: amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
 
 ## History
 
-- Schedule 8: inserted, on 1 April 1978, by section 7(1)(b) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Schedule 8 heading: amended, on 1 October 2008, by section 21(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Schedule 8: inserted, on 1 April 1978, by section 7(1)(b) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Schedule 8 heading: amended, on 1 October 2008, by section 21(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

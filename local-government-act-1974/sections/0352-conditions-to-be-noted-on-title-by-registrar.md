@@ -4,4 +4,4 @@ The District Land Registrar shall enter upon the certificate of title, memorandu
 
 ## History
 
-- Section 352: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 352: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).

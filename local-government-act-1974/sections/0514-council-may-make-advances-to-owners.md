@@ -15,7 +15,7 @@
 
 ## History
 
-- Section 514: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 514(2): replaced, on 15 October 1999, by section 10 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
-- Section 514(3): amended, on 10 September 1999, by section 6 of the Local Government Amendment Act (No 4) 1999 (1999 No 108).
-- Section 514(4): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 514: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 514(2): replaced, on 15 October 1999, by section 10 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 514(3): amended, on 10 September 1999, by section 6 of the Local Government Amendment Act (No 4) 1999 (1999 No 108).
+- Section 514(4): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

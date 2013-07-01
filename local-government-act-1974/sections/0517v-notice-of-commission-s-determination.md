@@ -1,6 +1,6 @@
 # Section 517V: Notice of Commission's determination
 
-- **(1)** Where the Commission makes a determination under section 517T, the Commission must as soon as practicable after making that determination,—
+- **(1)** Where the Commission makes a determination under section 517T, the Commission must as soon as practicable after making that determination,—
 
   - **(a)** forward a copy of that determination, together with a statement explaining the Commission's reasons for the determination to the local authority concerned and to the proposer or the proposer's representative; and
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 517V: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517V: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

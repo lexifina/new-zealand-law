@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 354: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 354(1): amended, on 31 March 2005, pursuant to section 415(1) of the Building Act 2004 (2004 No 72).
-- Section 354(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 354: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 354(1): amended, on 31 March 2005, pursuant to section 415(1) of the Building Act 2004 (2004 No 72).
+- Section 354(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).

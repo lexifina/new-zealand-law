@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 183: replaced, on 1 July 1992, by section 19 of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 183: replaced, on 1 July 1992, by section 19 of the Local Government Amendment Act 1992 (1992 No 42).

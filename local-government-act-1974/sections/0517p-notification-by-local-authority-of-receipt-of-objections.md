@@ -4,7 +4,7 @@ Within 7 days after the closing date for the lodging of written objections unde
 
 - **(a)** must ascertain whether it has received any written objections from—
 
-  - **(i)** any local authority entitled under section 517K(c) to object to the transfer proposal; or
+  - **(i)** any local authority entitled under section 517K(c) to object to the transfer proposal; or
 
   - **(ii)** the operator of any other drainage system or water supply system that utilises the scheme; or
 
@@ -14,4 +14,4 @@ Within 7 days after the closing date for the lodging of written objections unde
 
 ## History
 
-- Section 517P: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517P: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

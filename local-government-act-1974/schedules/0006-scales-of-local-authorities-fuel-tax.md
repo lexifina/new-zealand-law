@@ -8,11 +8,11 @@
 | B | 0.44 cent |  | 0.22 cent |
 | C | 0.22 cent |  | 0.11 cent |
 
-> Schedule 6: amended, on 1 October 2008, by section 20(2)(a) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+> Schedule 6: amended, on 1 October 2008, by section 20(2)(a) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
-> Schedule 6: amended, on 1 October 2008, by section 20(2)(b) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+> Schedule 6: amended, on 1 October 2008, by section 20(2)(b) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 ## History
 
-- Schedule 6: inserted, on 1 April 1978, by section 7(1)(b) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Schedule 6 heading: amended, on 1 October 2008, by section 20(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Schedule 6: inserted, on 1 April 1978, by section 7(1)(b) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Schedule 6 heading: amended, on 1 October 2008, by section 20(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

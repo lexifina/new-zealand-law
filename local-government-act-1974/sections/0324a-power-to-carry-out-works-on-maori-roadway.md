@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 324A: inserted, on 6 June 1989, by section 31 of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 324A(1)(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 324A(3): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 324A: inserted, on 6 June 1989, by section 31 of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 324A(1)(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 324A(3): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

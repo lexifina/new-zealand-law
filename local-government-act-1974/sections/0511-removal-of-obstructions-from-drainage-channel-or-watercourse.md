@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 511: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 511(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 511(5A): inserted, on 15 October 1999, by section 8(1) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
-- Section 511(6): amended, on 15 October 1999, by section 8(2) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 511: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 511(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 511(5A): inserted, on 15 October 1999, by section 8(1) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 511(6): amended, on 15 October 1999, by section 8(2) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).

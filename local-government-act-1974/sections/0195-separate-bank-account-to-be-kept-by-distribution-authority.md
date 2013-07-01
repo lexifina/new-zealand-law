@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 195: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 195(1): amended, on 1 October 2008, by section 13 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
+- Section 195: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 195(1): amended, on 1 October 2008, by section 13 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

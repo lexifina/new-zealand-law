@@ -16,7 +16,7 @@
 
 - **(7)** Subject to this section, the representatives present at the meeting may regulate their own procedure.
 
-- **(8)** Sections 6, 7, and 8 of the Local Authorities (Members' Interests) Act 1968 shall apply with respect to every meeting to which subsection (1) applies as if the meeting were a meeting of members of a committee of a local authority within the meaning of that Act.
+- **(8)** Sections 6, 7, and 8 of the Local Authorities (Members' Interests) Act 1968 shall apply with respect to every meeting to which subsection (1) applies as if the meeting were a meeting of members of a committee of a local authority within the meaning of that Act.
 
 - **(9)** Every meeting to which subsection (1) applies shall be deemed for the purposes of the Local Government Official Information and Meetings Act 1987 to be a meeting of a public body within the meaning of that Act, and that Act shall apply accordingly.
   For the purposes of section 51 of that Act, the office of the distribution authority shall be deemed to be the office of the component authorities.
@@ -25,8 +25,8 @@
 
 ## History
 
-- Section 186: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 186(1): replaced, on 1 July 1992, by section 20(1) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 186(2): repealed, on 1 July 1992, by section 20(2) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 186(3): replaced, on 1 July 1992, by section 20(3) of the Local Government Amendment Act 1992 (1992 No 42).
-- Section 186(9): amended, on 1 March 1988, pursuant to section 58(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 186: replaced, on 1 April 1978, by section 2 of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 186(1): replaced, on 1 July 1992, by section 20(1) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 186(2): repealed, on 1 July 1992, by section 20(2) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 186(3): replaced, on 1 July 1992, by section 20(3) of the Local Government Amendment Act 1992 (1992 No 42).
+- Section 186(9): amended, on 1 March 1988, pursuant to section 58(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).

@@ -30,7 +30,7 @@
 
   - **(h)** where any motor vehicle is removed under this subsection, the owner shall be liable to pay to the council all expenses incurred by the council in removing and storing the vehicle, and, where the vehicle is claimed by the owner and not sold or otherwise disposed of pursuant to this subsection, those expenses shall be payable before the owner takes delivery of the vehicle.
 
-- **(3)** In the case of a category C vehicle, the provisions of subsection (2) shall apply with the following modifications:
+- **(3)** In the case of a category C vehicle, the provisions of subsection (2) shall apply with the following modifications:
 
   - **(a)** the notice specified in paragraph (d) of that subsection shall not be given unless the vehicle has been stored for a period of 1 month and reasonable efforts to locate the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle have been made by the council:
 
@@ -58,12 +58,12 @@
 
 ## History
 
-- Section 356: replaced, on 1 April 1993, by section 2(1) of the Local Government Amendment Act (No 3) 1992 (1992 No 113).
-- Section 356(2)(a): amended, on 28 June 2006, by section 4(1) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
-- Section 356(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 356(2)(b): amended, on 28 June 2006, by section 4(2) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356: replaced, on 1 April 1993, by section 2(1) of the Local Government Amendment Act (No 3) 1992 (1992 No 113).
+- Section 356(2)(a): amended, on 28 June 2006, by section 4(1) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 356(2)(b): amended, on 28 June 2006, by section 4(2) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
 - Section 356(2)(c): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 356(2)(h): amended, on 28 June 2006, by section 4(3) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356(2)(h): amended, on 28 June 2006, by section 4(3) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
 - Section 356(3)(a): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 356(3)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 356(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 356(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
