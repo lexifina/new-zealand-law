@@ -8,7 +8,7 @@
 
   - **(b)** by sending it, or a copy of it, by post, addressed to the person at the person’s last known place of residence or business.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent under subsection (2)(b) must be treated as having been served on the person on the date it was posted.
+- **(3)** An infringement notice sent under subsection (2)(b) must be treated as having been served on the person on the date it was posted.
 
 - **(4)** An infringement notice must be in the prescribed form and must contain—
 
@@ -35,3 +35,7 @@
   - **(b)** in all other respects, section 21 of the Summary Proceedings Act 1957 applies with all necessary modifications.
 
 - **(6)** Reminder notices must contain the prescribed information.
+
+## History
+
+- Section 130(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

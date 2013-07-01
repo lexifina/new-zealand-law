@@ -223,7 +223,7 @@
 - [Section 124: Offence to fail to comply with condition of employer licence](sections/0124-offence-to-fail-to-comply-with-condition-of-employer-licence.md)
 - [Section 125: Other offences](sections/0125-other-offences.md)
 - [Section 126: Certificate by Registrar to be evidence of various matters](sections/0126-certificate-by-registrar-to-be-evidence-of-various-matters.md)
-- [Section 127: Time for laying information](sections/0127-time-for-laying-information.md)
+- [Section 127: Time for filing charging document](sections/0127-time-for-filing-charging-document.md)
 - [Section 128: Infringement offences](sections/0128-infringement-offences.md)
 - [Section 129: Infringement notices](sections/0129-infringement-notices.md)
 - [Section 130: Procedural requirements for infringement notices](sections/0130-procedural-requirements-for-infringement-notices.md)

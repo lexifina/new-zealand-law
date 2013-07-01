@@ -14,8 +14,13 @@
 
   - **(a)** in relation to the Registrar,—
 
-    - **(i)** the laying of an information under this Part; or
+    - **(i)** the filing of a charging document under this Part; or
 
     - **(ii)** the issuing of an infringement notice under this Part; and
 
-  - **(b)** in relation to a person other than the Registrar, the laying of an information under this Part.
+  - **(b)** in relation to a person other than the Registrar, the filing of a charging document under this Part.
+
+## History
+
+- Section 129(4)(a)(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 129(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -1,6 +1,6 @@
 # Section 122: Unlicensed or unregistered person must not claim to be licensed or registered
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who,—
 
 - **(a)** not being registered or licensed under Part 2 in respect of a particular class of sanitary plumbing, gasfitting, or drainlaying work,—
 
@@ -15,3 +15,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 - **(c)** with intent to deceive, makes use of any certificate of registration or licence issued to that person or any other person under Part 2; or
 
 - **(d)** allows a certificate of registration or a licence to be used by any other person for the purpose of enabling that other person to do any sanitary plumbing, gasfitting, or drainlaying in breach of Part 1.
+
+## History
+
+- Section 122: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
