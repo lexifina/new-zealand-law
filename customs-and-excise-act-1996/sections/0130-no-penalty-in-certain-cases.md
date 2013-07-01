@@ -16,7 +16,7 @@ A person is not liable to the imposition of a penalty under section 128A, if—
 
 - **(d)**
 
-- **(e)** an information for an offence against this Act has been laid in relation to the error or omission; or
+- **(e)** a charging document for an offence against this Act has been filed in relation to the error or omission; or
 
 - **(f)** the period between the date of lodgement of the entry of the goods and the date on which the error or omission was first identified exceeds 4 years; or
 
@@ -27,3 +27,4 @@ A person is not liable to the imposition of a penalty under section 128A, if—
 - Section 130: amended, on 6 April 2012, by section 17(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 130(c): amended, on 8 December 2009, by section 16(7) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 130(d): repealed, on 6 April 2012, by section 17(2) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 130(e): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -16,7 +16,7 @@
 
 - **(5)** Where a person is convicted in proceedings for an offence relating to documents or goods to which this section applies, and an order is made under this section, the operation of the order shall be suspended,—
 
-  - **(a)** in any case until the expiration of the time prescribed by the Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961 for the filing of notice of appeal or of an application for leave to appeal; and
+  - **(a)** in any case until the expiration of the time prescribed by Part 6 of the Criminal Procedure Act 2011 for the filing of notice of appeal or of an application for leave to appeal; and
 
   - **(b)** where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 
@@ -34,3 +34,4 @@
 - Section 166(2): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(4): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 166(4)(b): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 166(5)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

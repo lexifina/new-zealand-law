@@ -14,7 +14,7 @@
 
 - **(3)** However, the Customs need not return the goods as provided in subsection (2), and may continue to detain them until the relevant proceedings or requests (including any resulting applications) are determined if, on or before the expiry of the investigation period,—
 
-  - **(a)** an information is laid in respect of the relevant qualifying instrument forfeiture offence (as defined in section 5(1) of the Criminal Proceeds (Recovery) Act 2009); or
+  - **(a)** a charging document is filed in respect of the relevant qualifying instrument forfeiture offence (as defined in section 5(1) of the Criminal Proceeds (Recovery) Act 2009); or
 
   - **(b)** a foreign country makes a request to the Attorney-General under any of the following sections of the Mutual Assistance in Criminal Matters Act 1992:
 
@@ -26,4 +26,5 @@
 
 - Section 166D: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 166D(3)(a): substituted, on 1 December 2009, by section 182 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 166D(3)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 166D(3)(b): substituted, on 1 December 2009, by section 14 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

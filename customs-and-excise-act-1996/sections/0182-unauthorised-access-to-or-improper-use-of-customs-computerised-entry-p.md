@@ -8,8 +8,12 @@
 
   - **(c)** knowing that he or she is not authorised to do so, receives information obtained from any Customs computerised entry processing system, and uses, discloses, publishes, or otherwise disseminates such information.
 
-- **(2)** Every person who commits an offence against this section is liable on conviction on indictment,—
+- **(2)** Every person who commits an offence against this section is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 2 years or to a fine not exceeding $15,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $50,000.
+
+## History
+
+- Section 182(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

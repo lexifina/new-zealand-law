@@ -1,6 +1,6 @@
 # Section 79A: Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council
 
-- **(1)** At any time during the second financial year, or the third financial year, that follows the financial year in which the current rates of excise duty and excise-equivalent duty on motor spirits came into force, the Governor-General may, by Order in Council, reduce or increase any or all of those rates of excise duty and excise-equivalent duty by amending the Excise and Excise-equivalent Duties Table.
+- **(1)** At any time during the second financial year, or the third financial year, that follows the financial year in which any current rates of excise duty and excise-equivalent duty on motor spirits came into force, the Governor-General may, by Order in Council, reduce or increase any or all of those rates of excise duty and excise-equivalent duty by amending the Excise and Excise-equivalent Duties Table.
 
 - **(2)** In this section,—
 
@@ -12,5 +12,6 @@
 
 - Section 79A: substituted, on 1 August 2008, by section 49(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79A(1): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 79A(1): amended, on 1 July 2013, by section 5 of the Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24).
 - Section 79A(2) *financial year*: amended, on 8 December 2009, by section 13 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 79A(2) *motor spirits*: substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

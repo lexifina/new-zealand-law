@@ -10,7 +10,7 @@
 
   - **(b)** an offence against this Act that is not punishable by imprisonment.
 
-- **(2)** At any time before an information is laid against a person for an offence to which this section applies, the chief executive may accept from the person—
+- **(2)** At any time before a charging document has been filed against a person for an offence to which this section applies, the chief executive may accept from the person—
 
   - **(a)** a written admission that he or she committed the offence; and
 
@@ -31,6 +31,7 @@
 - Section 223: substituted, on 9 October 2002, by section 21 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 223(1): replaced, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 223(2): replaced, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 223(2A): inserted, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 223(2B): inserted, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 223(3): amended, on 6 April 2012, by section 24(2) of the Customs and Excise Amendment Act 2012 (2012 No 25).

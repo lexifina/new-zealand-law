@@ -26,6 +26,10 @@
 
 - **(5)** Every person commits an offence who, with intent to defeat the purposes of this Act, destroys, alters, or conceals any book, document, or record required to be kept under this Act, or sends or attempts to send out of New Zealand any such book, document, or record.
 
-- **(6)** Every person who commits an offence under subsection (5) is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000.
+- **(6)** Every person who commits an offence under subsection (5) is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000.
 
 - **(7)** If, in any prosecution for an offence alleged to have been committed against subsection (5), it is proved that the person charged with the offence has destroyed, altered, or concealed any book, document, or record, or has sent, or attempted to send, out of New Zealand, any such book, document, or record, it shall be presumed in the absence of evidence to the contrary that in so doing that person intended to defeat the purposes of this Act.
+
+## History
+
+- Section 205(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

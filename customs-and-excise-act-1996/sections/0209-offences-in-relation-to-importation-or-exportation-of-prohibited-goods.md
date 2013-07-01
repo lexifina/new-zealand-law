@@ -48,7 +48,7 @@
 
 - **(4A)** However, it is a defence in a prosecution for an offence relating to an export of goods prohibited by or under section 56(1)(c) if the defendant proves that, through no fault of the relevant exporter, the relevant exporter did not actually receive the Secretary's notice of the prohibition sent under section 56(2D).
 
-- **(5)** Every person who commits an offence against subsection (1A) is liable on conviction on indictment,—
+- **(5)** Every person who commits an offence against subsection (1A) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 5 years; or
 
@@ -70,4 +70,5 @@
 - Section 209(3): amended, on 6 March 2007, by section 20(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(4A): inserted, on 6 March 2007, by section 20(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(5): added, on 22 February 2005, by section 42(5) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 209(6): added, on 22 February 2005, by section 42(5) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

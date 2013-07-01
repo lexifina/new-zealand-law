@@ -8,7 +8,7 @@
 
 - **(3)** Where a Customs officer arrests a person under a power conferred by this section, the officer shall, unless the person is sooner released, as soon as practicable call a constable to his or her aid and deliver the arrested person into the custody of that constable.
 
-- **(4)** If the person delivered into custody is released by a constable without bail pursuant to section 19A of the Summary Proceedings Act 1957, the duties under subsections (3) to (5) of that section relating to the laying and filing of an information shall be the duties of a Customs officer and not of a constable.
+- **(4)** If the person so delivered into custody is issued with a summons pursuant to sections 28 and 30 of the Criminal Procedure Act 2011, the duties under section 31 of that Act relating to the filing of a charging document are the duties of a Customs officer and not of a constable.
 
 ## History
 
@@ -17,3 +17,4 @@
 - Section 174(1A): inserted, on 8 December 2009, by section 19(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 174(2): substituted, on 8 December 2009, by section 19(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 174(3): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 174(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
