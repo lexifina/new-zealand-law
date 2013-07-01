@@ -16,8 +16,12 @@
 
   - **(b)** when the recall order has been complied with, give written notice of that fact to the Minister.
 
-- **(4)** Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on summary conviction,—
+- **(4)** Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $5,000; or
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $10,000.
+
+## History
+
+- Section 52(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -42,4 +42,8 @@
 
 - **(4)** Every person who contravenes an order made under subsection (2) commits an offence.
 
-- **(5)** Every person who commits an offence under subsection (4) is liable on summary conviction to a fine not exceeding $2,000.
+- **(5)** Every person who commits an offence under subsection (4) is liable on conviction to a fine not exceeding $2,000.
+
+## History
+
+- Section 54(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

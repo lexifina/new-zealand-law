@@ -119,12 +119,12 @@
 - [Section 56: Entry and inspection for purposes of ensuring compliance with this Part](sections/0056-entry-and-inspection-for-purposes-of-ensuring-compliance-with-this-par.md)
 - [Section 57: Powers of entry and inspection if reasonable grounds to believe offence committed under this Part](sections/0057-powers-of-entry-and-inspection-if-reasonable-grounds-to-believe-offenc.md)
 - [Section 58: Requirement to give identifying information](sections/0058-requirement-to-give-identifying-information.md)
-- [Section 59: Information laid under this Part](sections/0059-information-laid-under-this-part.md)
+- [Section 59: Time for filing charging document under this Part](sections/0059-time-for-filing-charging-document-under-this-part.md)
 
 *Offences relating to enforcement*
 
-- [Section 60: Offence to obstruct enforcement officer or member of police under this Part](sections/0060-offence-to-obstruct-enforcement-officer-or-member-of-police-under-this.md)
-- [Section 61: Offence to make false statement to enforcement officer or member of police under this Part](sections/0061-offence-to-make-false-statement-to-enforcement-officer-or-member-of-po.md)
+- [Section 60: Offence to obstruct enforcement officer or constable under this Part](sections/0060-offence-to-obstruct-enforcement-officer-or-constable-under-this-part.md)
+- [Section 61: Offence to make false statement to enforcement officer or constable under this Part](sections/0061-offence-to-make-false-statement-to-enforcement-officer-or-constable-un.md)
 
 *Regulations*
 
