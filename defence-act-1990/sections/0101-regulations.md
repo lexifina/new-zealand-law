@@ -30,7 +30,7 @@
 
   - **(gb)** authorising the officer in charge of any defence area to regulate the use of vehicles and specify the conditions upon or subject to which they may be used in the area:
 
-  - **(gc)** prescribing offences for the contravention of or non-compliance with any regulations made under paragraph (ga) or paragraph (gb), and providing that the maximum penalty that, on summary conviction, may be imposed for those offences is a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000:
+  - **(gc)** prescribing offences for the contravention of or non-compliance with any regulations made under paragraph (ga) or paragraph (gb), and providing that the maximum penalty that, on conviction, may be imposed for those offences is a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000:
 
   - **(h)** providing that any specified regulations of the Civil Aviation Regulations 1953, being—
 
@@ -54,3 +54,4 @@
 - Section 101(1)(ga): inserted, on 3 June 1998, by section 7 of the Defence Amendment Act 1998 (1998 No 39).
 - Section 101(1)(gb): inserted, on 3 June 1998, by section 7 of the Defence Amendment Act 1998 (1998 No 39).
 - Section 101(1)(gc): inserted, on 15 December 2005, by section 5 of the Defence Amendment Act (No 2) 2005 (2005 No 100).
+- Section 101(1)(gc): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

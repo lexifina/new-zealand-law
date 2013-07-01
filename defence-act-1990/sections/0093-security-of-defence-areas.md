@@ -24,7 +24,7 @@
 
   - **(g)** requiring any member of the Defence Force duly authorised under paragraph (a) to produce such warrant or other evidence of his or her authority as may be prescribed in the regulations when exercising any power under the regulations:
 
-  - **(h)** prescribing offences for breaches in New Zealand of any such regulations, and prescribing, on summary conviction for any offence, a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000.
+  - **(h)** prescribing offences for breaches in New Zealand of any such regulations, and prescribing, on conviction for any offence, a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000.
 
 ## History
 
@@ -41,3 +41,4 @@
 - Section 93(2)(d): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 93(2)(e): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 93(2)(f): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 93(2)(h): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

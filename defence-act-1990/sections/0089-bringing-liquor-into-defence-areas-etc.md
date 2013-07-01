@@ -1,6 +1,6 @@
 # Section 89: Bringing liquor into defence areas, etc
 
-- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, in New Zealand,—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $500 who, in New Zealand,—
 
   - **(a)** intentionally and without authority brings or conveys any alcoholic liquor into any naval ship or defence area, or any other place where members of the Armed Forces are quartered or serving, otherwise than for delivery into any canteen or mess or to any premises occupied as married quarters, with the knowledge that the ship is a naval ship, the area is a defence area, or the place is one where members of the Armed Forces are quartered or serving, as the case may be; or
 
@@ -27,4 +27,5 @@
 
 ## History
 
+- Section 89(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 89(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
