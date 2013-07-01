@@ -1,6 +1,6 @@
 # Section 168: Allowing drunkenness or disorderly conduct on licensed premises
 
-- **(1)** Every person commits an offence and is liable to a fine not exceeding $4,000 who, being the licensee or a manager of any licensed premises,—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $4,000 who, being the licensee or a manager of any licensed premises,—
 
   - **(a)** allows any intoxicated person to be or to remain on the licensed premises; or
 
@@ -10,4 +10,5 @@
 
 ## History
 
+- Section 168(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 168(1): amended, on 1 December 1999, by section 97 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

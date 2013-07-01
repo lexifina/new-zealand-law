@@ -2,7 +2,7 @@
 
 - **(1)** Where a constable observes a person committing an infringement offence, or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
 
-- **(2)** Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case, for the purposes of the Summary Proceedings Act 1957, it (or the copy) is to be treated as having been served on that person when it was posted.
+- **(2)** Any constable (not necessarily the constable who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence; and, in that case, it (or the copy) is to be treated as having been served on that person when it was posted.
 
 - **(3)** Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -28,4 +28,5 @@
 
 - Section 162C: inserted, on 1 December 1999, by section 91 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 162C(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 162C(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 162C(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

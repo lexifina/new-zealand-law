@@ -1,6 +1,6 @@
 # Section 170: Being on licensed premises outside licensing hours
 
-- **(1)** Every person commits an offence and is liable to a fine not exceeding $2,000 who is found in any part of any licensed premises, other than club premises, that is used principally or exclusively for the sale, supply, or consumption of liquor—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who is found in any part of any licensed premises, other than club premises, that is used principally or exclusively for the sale, supply, or consumption of liquor—
 
   - **(a)** at any time later than 30 minutes after the premises are required to close for the sale of liquor; or
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section 170(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 170(1): amended, on 1 December 1999, by section 99(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 170(2)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 170(2)(d)(iv): substituted, on 1 December 1999, by section 99(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

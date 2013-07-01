@@ -269,7 +269,7 @@
 *Miscellaneous provisions*
 
 - [Section 181: Liability of licensee for offences by manager](sections/0181-liability-of-licensee-for-offences-by-manager.md)
-- [Section 182: Offences to be punishable on summary conviction](sections/0182-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 182: Offences to be punishable on summary conviction](sections/0182-offences-to-be-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 183: Court may order forfeiture in certain cases](sections/0183-court-may-order-forfeiture-in-certain-cases.md)
 - [Section 184: Notice of prosecution or conviction of managers and licensees](sections/0184-notice-of-prosecution-or-conviction-of-managers-and-licensees.md)
 

@@ -1,6 +1,6 @@
 # Section 153: Use of unlicensed premises as place of resort for consumption of liquor
 
-- **(1)** Every person commits an offence and is liable to a fine not exceeding $20,000 who, being the occupier or having or taking part in the care, management, or control of any unlicensed premises, allows those premises to be kept or used as a place of resort for the consumption of liquor.
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who, being the occupier or having or taking part in the care, management, or control of any unlicensed premises, allows those premises to be kept or used as a place of resort for the consumption of liquor.
 
 - **(2)** Subsection (1) does not apply to the consumption of liquor—
 
@@ -14,4 +14,5 @@
 
 ## History
 
+- Section 153(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 153(1): amended, on 1 December 1999, by section 80 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

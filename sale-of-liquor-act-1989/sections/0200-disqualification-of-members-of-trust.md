@@ -32,7 +32,7 @@
 
   - **(b)** the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
-- **(4)** Every person commits an offence and is liable to a fine not exceeding $1,000 who does any act as a member of a trust while incapacitated under subsection (1), except—
+- **(4)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who does any act as a member of a trust while incapacitated under subsection (1), except—
 
   - **(a)** where the incapacity arises under paragraph (e) of that subsection; or
 
@@ -47,3 +47,4 @@
 - Section 200(1)(e): substituted, on 10 September 2008, by section 17(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 200(1A): inserted, on 1 July 1994, by section 3(1) of the Sale of Liquor Amendment Act 1994 (1994 No 61).
 - Section 200(1A): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 200(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -1,8 +1,8 @@
 # Section 155: Sale or supply of liquor to minors
 
-- **(1)** Every person commits an offence and is liable to the penalty set out in subsection (2A) who, being the licensee or a manager of any licensed premises, sells or supplies any liquor, or allows any liquor to be sold or supplied, on or from the licensed premises to any person who is under the age of 18 years.
+- **(1)** Every person commits an offence and is liable on conviction to the penalty set out in subsection (2A) who, being the licensee or a manager of any licensed premises, sells or supplies any liquor, or allows any liquor to be sold or supplied, on or from the licensed premises to any person who is under the age of 18 years.
 
-- **(2)** Every person commits an offence and is liable to the penalty set out in subsection (2A) who, not being the licensee or a manager of any licensed premises, sells or supplies any liquor, on or from the licensed premises to any person who is under the age of 18 years.
+- **(2)** Every person commits an offence and is liable on conviction to the penalty set out in subsection (2A) who, not being the licensee or a manager of any licensed premises, sells or supplies any liquor, on or from the licensed premises to any person who is under the age of 18 years.
 
 - **(2A)** The penalty is,—
 
@@ -28,8 +28,10 @@
 
 ## History
 
+- Section 155(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 155(1): amended, on 1 December 1999, by section 83(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 155(1): amended, on 1 December 1999, by section 83(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 155(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 155(2): amended, on 1 December 1999, by section 83(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 155(2): amended, on 1 December 1999, by section 83(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 155(2A): inserted, on 1 December 1999, by section 83(4) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
