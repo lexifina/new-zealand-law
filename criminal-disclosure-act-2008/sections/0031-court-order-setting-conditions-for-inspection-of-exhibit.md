@@ -1,12 +1,12 @@
 # Section 31: Court order setting conditions for inspection of exhibit
 
-- **(1)** The prosecutor or the defendant may apply to the Court or the Registrar for an order as to—
+- **(1)** The prosecutor or the defendant may apply to the court or the Registrar for an order as to—
 
   - **(a)** whether a particular exhibit or exhibits may be inspected by a defendant under this Act or in accordance with an order under this Act:
 
   - **(b)** the conditions that will apply to the inspection of a particular exhibit or exhibits by the defendant under this Act or in accordance with an order made under this Act.
 
-- **(2)** In determining whether to permit inspection or in determining the conditions of inspection, the Court or the Registrar must have regard to—
+- **(2)** In determining whether to permit inspection or in determining the conditions of inspection, the court or the Registrar must have regard to—
 
   - **(a)** the public interest; and
 

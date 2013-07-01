@@ -1,6 +1,6 @@
 # Section 25: Determination of application for non-party disclosure hearing
 
-If a defendant makes an application in accordance with section 24, the Court may grant the application if—
+If a defendant makes an application in accordance with section 24, the court may grant the application if—
 
 - **(a)** it is satisfied that all or part of the information that the defendant seeks—
 
@@ -8,4 +8,4 @@ If a defendant makes an application in accordance with section 24, the Court may
 
   - **(ii)** is likely to be held by another person or agency; and
 
-- **(b)** all or part of the information appears to the Court to be relevant.
+- **(b)** all or part of the information appears to the court to be relevant.

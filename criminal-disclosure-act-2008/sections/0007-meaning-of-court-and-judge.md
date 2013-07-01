@@ -1,15 +1,11 @@
-# Section 7: Meaning of Court and Judge
+# Section 7: Meaning of court and Judge
 
 In this Act, unless the context otherwise requires,—
 
-**Court** means,—
+**court** means the court before which the proceedings are being conducted at a given time
 
-- **(a)** if the defendant has been committed for trial on indictment, the Court before which the defendant is to be tried; and
+**Judge** means a Judge of the court before which the proceedings are being conducted at a given time.
 
-- **(b)** in any other case, the District Court or Youth Court
+## History
 
-**Judge** means,—
-
-- **(a)** if the defendant has been committed for trial on indictment, a Judge of the Court before which the defendant is to be tried; and
-
-- **(b)** in any other case, a District Court Judge or a Youth Court Judge.
+- Section 7: replaced, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).

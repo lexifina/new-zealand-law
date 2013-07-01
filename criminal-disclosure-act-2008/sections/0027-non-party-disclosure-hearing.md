@@ -10,7 +10,7 @@
 
   - **(d)** any person or agency who has been served with a copy of the application under section 26(1) or (2):
 
-  - **(e)** with the leave of the Court, any other person who may be affected by, or have an interest in, any order that the Court may make under section 29.
+  - **(e)** with the leave of the court, any other person who may be affected by, or have an interest in, any order that the court may make under section 29.
 
 - **(2)** The Judge may, if he or she considers it appropriate to do so, examine the information in the possession of—
 
@@ -22,12 +22,12 @@
 
   - **(a)** for the purpose of arguing the application; and
 
-  - **(b)** in order to assist the Court in determining whether the information should be disclosed.
+  - **(b)** in order to assist the court in determining whether the information should be disclosed.
 
 - **(4)** The following persons are not compellable as witnesses at the hearing, and no order for costs may be made against any of them:
 
   - **(a)** the person, or any representative of the agency, from whom information is sought:
 
-  - **(b)** any other person who may be affected by any order that the Court may make under section 29.
+  - **(b)** any other person who may be affected by any order that the court may make under section 29.
 
 - **(5)** The hearing conducted under this section must not be open to the public.

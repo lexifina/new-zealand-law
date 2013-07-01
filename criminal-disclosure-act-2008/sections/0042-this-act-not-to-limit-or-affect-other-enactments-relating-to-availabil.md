@@ -8,4 +8,8 @@
 
   - **(c)** regulates the manner in which any information may be obtained or made available.
 
-- **(2)** Without limiting subsection (1), nothing in this Act applies in respect of any videotape made under the Evidence (Videotaping of Child Complainants) Regulations 1990 or any copy or transcript of such a videotape (as that term is defined in those regulations).
+- **(2)** Without limiting subsection (1), nothing in this Act applies in respect of any video record made under the Evidence Regulations 2007 or any copy or transcript of such a video record.
+
+## History
+
+- Section 42(2): replaced, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).

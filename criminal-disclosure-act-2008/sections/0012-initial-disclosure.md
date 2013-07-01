@@ -2,9 +2,11 @@
 
 - **(1)** At the commencement of criminal proceedings, or as soon as practicable after that time, and in any event not later than the applicable date, the prosecutor must disclose the following information to the defendant:
 
+  - **(aa)** a copy of the charging document; and
+
   - **(a)** a summary that is sufficient to fairly inform the defendant of the facts on which it is alleged that an offence has been committed and the facts alleged against the defendant; and
 
-  - **(b)** a summary of the defendant's right to apply for further information under subsection (2) before entering a plea; and
+  - **(b)** a summary of the defendant's right to apply for further information under subsection (2); and
 
   - **(c)** the maximum penalty, and the minimum penalty (if one is provided for), for the offence; and
 
@@ -40,12 +42,19 @@
 
     - **(ii)** if the defendant so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by section 16, 17, or 18 and (in the case of the interests protected by section 18) there is no overriding public interest.
 
-- **(3)** This section does not apply to a defendant who is charged with a minor offence as defined in section 20A(12) of the Summary Proceedings Act 1957 or with an infringement offence as defined in section 2(1) of that Act.
+- **(3)** This section does not apply to a defendant who is charged with an infringement offence as defined in section 2(1) of the Summary Proceedings Act 1957.
 
 - **(4)** In this section, **applicable date** means—
 
-  - **(a)** the date that is 21 days after the commencement of criminal proceedings:
+  - **(a)** the date that is 15 working days after the commencement of criminal proceedings:
 
-  - **(b)** in the case of a child or young person who is required to appear in a Youth Court in relation to the commission or possible commission of an offence, the date on which that person first appears in that Court:
+  - **(b)** in the case of a child or young person who is required to appear in a Youth Court in relation to the commission or possible commission of an offence, the date on which that person first appears in that court:
 
-  - **(c)** any later date that the Court or Registrar allows, on application by the prosecutor, for the purposes of disclosure under this section.
+  - **(c)** any later date that the court or Registrar allows, on application by the prosecutor, for the purposes of disclosure under this section.
+
+## History
+
+- Section 12(1)(aa): inserted, on 1 July 2013, by section 4 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(1)(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(3): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(4)(a): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).

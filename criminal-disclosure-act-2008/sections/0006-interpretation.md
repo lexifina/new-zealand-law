@@ -12,7 +12,7 @@
 
   **counsel** means a barrister and solicitor as those terms are defined in section 2(1) of the Law Practitioners Act 1982
 
-  **Court** has the meaning given to it in section 7
+  **court** has the meaning given to it in section 7
 
   **criminal proceedings**—
 
@@ -26,11 +26,9 @@
 
   - **(c)** does not include—
 
-    - **(i)** any matter ancillary to proceedings (for example, an application for bail or an application for name suppression or an application under section 344A of the Crimes Act 1961); or
+    - **(i)** any matter ancillary to proceedings (for example, an application for bail or an application for name suppression or an application under section 79 or 101 of the Criminal Procedure Act 2011); or
 
     - **(ii)** any proceedings under the Armed Forces Discipline Act 1971 or any other enactment for any other offence under military law
-
-  **defendant** includes an accused person in proceedings taken by way of indictment
 
   **evidence in support of an alibi** means evidence tending to show that, by reason of the presence of the defendant at a particular place or in a particular area at a particular time, the defendant was not, or was unlikely to have been, at the place where the offence is alleged to have been committed at the time of its alleged commission
 
@@ -48,9 +46,9 @@
 
   - **(a)** any other employee of the person or agency by whom the prosecutor is employed who has responsibilities for any matter directly connected with the proceedings; and
 
-  - **(b)** any counsel representing the person who laid the information in the proceedings; and
+  - **(b)** any counsel representing the person who filed the charging document in the proceedings; and
 
-  - **(c)** in the case of a private prosecution, the person who laid the information and any counsel representing that person
+  - **(c)** in the case of a private prosecution, the person who filed the charging document and any counsel representing that person
 
   **publicly available information** means information that is contained in a publicly available publication
 
@@ -58,11 +56,13 @@
 
   **Registrar**—
 
-  - **(a)** means the Registrar of the Court concerned; and
+  - **(a)** means the Registrar of the court concerned; and
 
-  - **(b)** includes any Deputy Registrar of that Court
+  - **(b)** includes any Deputy Registrar of that court
 
   **relevant** has the meaning given to it in section 8
+
+  **working day** has the same meaning as in section 5 of the Criminal Procedure Act 2011
 
   **young person** means a young person as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989.
 
@@ -72,4 +72,13 @@
 
   - **(b)** in whatever medium it is recorded, for example, in hard copy, electronic form, or as a sound or visual recording.
 
-- **(3)** To avoid doubt, and without limiting section 13(7), in this Act a reference to a defendant who has pleaded not guilty to an offence includes any defendant in respect of whom a plea of not guilty has been entered by the Court on behalf of the defendant.
+- **(3)** To avoid doubt, and without limiting section 13(7), in this Act a reference to a defendant who has pleaded not guilty to an offence includes any defendant in respect of whom a plea of not guilty has been entered by the court on behalf of the defendant or a defendant to whom section 41 of the Criminal Procedure Act 2011 applies.
+
+## History
+
+- Section 6(1) *criminal proceedings* paragraph (c)(i): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) *defendant*: repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) *prosecutor* paragraph (b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) *prosecutor* paragraph (c): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) *working day*: inserted, on 1 July 2013, by section 4 of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
+- Section 6(3): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).

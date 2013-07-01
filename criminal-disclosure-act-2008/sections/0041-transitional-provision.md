@@ -2,7 +2,7 @@
 
 - **(1)** Criminal proceedings commenced before the date on which this Act comes into force continue as if this Act had not been enacted.
 
-- **(2)** Despite subsection (1), if the prosecutor and the defendant agree, by notice in writing lodged with the Court, criminal proceedings commenced before the date on which this Act comes into force continue subject to the requirements of this Act and the enactments specified in Schedules 1 and 2 (as amended by those schedules).
+- **(2)** Despite subsection (1), if the prosecutor and the defendant agree, by notice in writing lodged with the court, criminal proceedings commenced before the date on which this Act comes into force continue subject to the requirements of this Act and the enactments specified in Schedules 1 and 2 (as amended by those schedules).
 
 - **(3)** If there is an agreement under subsection (2), any obligation under this Act that would (had the proceedings been conducted subject to the requirements of this Act from its commencement) already have fallen due before the date of the agreement, falls due at the date of the agreement (if that obligation has not already been complied with).
 

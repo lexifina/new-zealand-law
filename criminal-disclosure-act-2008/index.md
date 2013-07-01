@@ -16,7 +16,7 @@
 *Interpretation provisions*
 
 - [Section 6: Interpretation](sections/0006-interpretation.md)
-- [Section 7: Meaning of Court and Judge](sections/0007-meaning-of-court-and-judge.md)
+- [Section 7: Meaning of court and Judge](sections/0007-meaning-of-court-and-judge.md)
 - [Section 8: Meaning of relevant](sections/0008-meaning-of-relevant.md)
 - [Section 9: Time of commencement of criminal proceedings](sections/0009-time-of-commencement-of-criminal-proceedings.md)
 
@@ -30,6 +30,7 @@
 - [Section 12: Initial disclosure](sections/0012-initial-disclosure.md)
 - [Section 13: Full disclosure](sections/0013-full-disclosure.md)
 - [Section 14: Request for additional disclosure](sections/0014-request-for-additional-disclosure.md)
+- [Section 14A: Information relating to identification witnesses to be supplied to defendant](sections/0014a-information-relating-to-identification-witnesses-to-be-supplied-to-def.md)
 - [Section 15: Prosecutor not required to record information or to obtain information for sole purpose of disclosure](sections/0015-prosecutor-not-required-to-record-information-or-to-obtain-information.md)
 - [Section 16: Reasons for withholding information](sections/0016-reasons-for-withholding-information.md)
 - [Section 17: Restriction on disclosing address of witness or informant](sections/0017-restriction-on-disclosing-address-of-witness-or-informant.md)
@@ -39,7 +40,7 @@
 *Disclosure by defendant*
 
 - [Section 20: Notice to defendant of disclosure requirements in sections 22 and 23](sections/0020-notice-to-defendant-of-disclosure-requirements-in-sections-22-and-23.md)
-- [Section 21: Notice to defendant of disclosure requirement in section 176 of Summary Proceedings Act 1957](sections/0021-notice-to-defendant-of-disclosure-requirement-in-section-176-of-summar.md)
+- [Section 21: Notice to defendant of disclosure requirement in section 176 of Summary Proceedings Act 1957](sections/0021-notice-to-defendant-of-disclosure-requirement-in-section-176-of-summar.md) *(repealed)*
 - [Section 22: Notice of alibi](sections/0022-notice-of-alibi.md)
 - [Section 23: Disclosure by defendant of evidence to be given by expert witness](sections/0023-disclosure-by-defendant-of-evidence-to-be-given-by-expert-witness.md)
 
@@ -50,9 +51,9 @@
 - [Section 26: Service of application and summons if application for hearing granted](sections/0026-service-of-application-and-summons-if-application-for-hearing-granted.md)
 - [Section 27: Non-party disclosure hearing](sections/0027-non-party-disclosure-hearing.md)
 - [Section 28: Procedure if Judge subsequently satisfied that another person holds information sought](sections/0028-procedure-if-judge-subsequently-satisfied-that-another-person-holds-in.md)
-- [Section 29: Determination of Court following non-party disclosure hearing](sections/0029-determination-of-court-following-non-party-disclosure-hearing.md)
+- [Section 29: Determination of court following non-party disclosure hearing](sections/0029-determination-of-court-following-non-party-disclosure-hearing.md)
 
-*General powers of Courts in relation to disclosure*
+*General powers of courts in relation to disclosure*
 
 - [Section 30: Court order for disclosure of information](sections/0030-court-order-for-disclosure-of-information.md)
 - [Section 31: Court order setting conditions for inspection of exhibit](sections/0031-court-order-setting-conditions-for-inspection-of-exhibit.md)
@@ -62,6 +63,7 @@
 - [Section 32: Court may make orders setting out timetable for disclosure](sections/0032-court-may-make-orders-setting-out-timetable-for-disclosure.md)
 - [Section 33: Appeals](sections/0033-appeals.md)
 - [Section 34: Undisclosed information](sections/0034-undisclosed-information.md)
+- [Section 34A: Information disclosed late by defendant](sections/0034a-information-disclosed-late-by-defendant.md)
 
 *Miscellaneous provisions*
 

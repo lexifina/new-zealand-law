@@ -1,12 +1,6 @@
 # Section 13: Full disclosure
 
-- **(1)** The prosecutor must disclose to the defendant the information described in subsection (2) as soon as is reasonably practicable after a defendant has—
-
-  - **(a)** pleaded not guilty to an offence proceeded against summarily; or
-
-  - **(b)** elected trial by jury under section 66 of the Summary Proceedings Act 1957; or
-
-  - **(c)** if the information has been laid indictably, made his or her first appearance in Court in relation to the offence.
+- **(1)** The prosecutor must disclose to the defendant the information described in subsection (2) as soon as is reasonably practicable after a defendant has pleaded not guilty.
 
 - **(2)** The information referred to in subsection (1) is—
 
@@ -48,8 +42,14 @@
 
 - **(7)** To avoid doubt, a reference in subsection (1) to pleading not guilty includes—
 
-  - **(a)** denying the charge under, or in accordance with, section 20A(5) of the Summary Proceedings Act 1957; or
+  - **(a)**
 
-  - **(b)** requesting a hearing in accordance with section 21(6) of that Act (unless the request is accompanied by an admission of liability); or
+  - **(b)** requesting a hearing in accordance with section 21(6) of the Summary Proceedings Act 1957 (unless the request is accompanied by an admission of liability); or
 
   - **(c)** denying the charge during any appearance before the Youth Court under Part 4 of the Children, Young Persons, and Their Families Act 1989.
+
+## History
+
+- Section 13(1): replaced, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 13(7)(a): repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 13(7)(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).

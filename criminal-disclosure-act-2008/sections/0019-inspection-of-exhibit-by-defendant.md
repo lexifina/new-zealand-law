@@ -14,7 +14,7 @@
 
     - **(ii)** in the case of an exhibit needed for use on an ongoing basis for law enforcement purposes, ensuring that the exhibit can continue to be used on an ongoing basis for law enforcement purposes:
 
-  - **(b)** any conditions imposed by the Court under section 31.
+  - **(b)** any conditions imposed by the court under section 31.
 
 - **(3)** The prosecutor may refuse to allow the defendant to inspect an exhibit if—
 

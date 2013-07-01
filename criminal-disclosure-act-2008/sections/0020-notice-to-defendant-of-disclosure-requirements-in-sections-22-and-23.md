@@ -1,11 +1,11 @@
 # Section 20: Notice to defendant of disclosure requirements in sections 22 and 23
 
-The Court or the Registrar must give written notice of the requirements of sections 22 and 23 to a defendant—
+The court or the Registrar must give written notice of the requirements of sections 22 and 23 to a defendant—
 
-- **(a)** if the defendant pleads not guilty to an offence proceeded against summarily; or
+- **(a)** if the defendant pleads not guilty; or
 
-- **(b)** if the defendant elects trial by jury under section 66 of the Summary Proceedings Act 1957; or
+- **(b)** when the defendant, if he or she is a child or young person, makes a first appearance in a Youth Court.
 
-- **(c)** when the defendant, if the information has been laid indictably, makes his or her first appearance in Court in relation to the offence; or
+## History
 
-- **(d)** when the defendant, if he or she is a child or young person, makes a first appearance in a Youth Court.
+- Section 20: replaced, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
