@@ -34,6 +34,8 @@
 
   - **(j)** employer contributions may not be diverted:
 
+  - **(jb)** an amount that was transferred from an Australian complying superannuation scheme may not be diverted:
+
   - **(k)** the facility is available for new mortgages and existing mortgages.
 
 - **(3)** The regulations may specify all or any of the terms and conditions that apply to the mortgage diversion facility, including—
@@ -66,3 +68,4 @@
 - Section 229(2)(i): substituted, on 19 December 2007, by section 99(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(i): amended (with effect on 1 July 2008), on 6 October 2009, by section 732(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 229(2)(ia): inserted (with effect on 1 July 2008), on 6 October 2009, by section 732(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 229(2)(jb): inserted, on 1 July 2013, by section 188 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

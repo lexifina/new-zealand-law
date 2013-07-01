@@ -12,8 +12,9 @@
 
     - **(ii)** 3 months after the mistake is notified to the provider by the Commissioner or another person:
 
-    - **(iii)** the day the provider pays the member’s accumulation for the person to the Commissioner.
+    - **(iii)** the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner.
 
 ## History
 
 - Section 59B: inserted (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59B(2)(b)(iii): amended, on 1 July 2013, by section 183 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

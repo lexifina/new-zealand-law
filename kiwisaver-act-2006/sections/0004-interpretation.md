@@ -14,6 +14,8 @@
 
   - **(b)** in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted some or all of the administration of the scheme
 
+  **Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
+
   **automatic enrolment rules** means sections 10 to 21
 
   **benefit** means a lump sum, allowance, refund, or other payment arising from membership of a KiwiSaver scheme
@@ -188,6 +190,8 @@
 
   - **(a)** the member’s contributions; and
 
+  - **(ab)** an amount that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme; and
+
   - **(b)** any vested employer contributions in respect of the member; and
 
   - **(c)** any fee subsidies paid in respect of the member; and
@@ -319,6 +323,7 @@
 ## History
 
 - Section 4(1) *administration manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *Australian complying superannuation scheme*: inserted, on 1 July 2013, by section 176(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *complying superannuation fund*: inserted, on 1 July 2007, by section 221 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 4(1) *complying superannuation fund*: amended, on 1 April 2008, pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
@@ -349,6 +354,7 @@
 - Section 4(1) *KiwiSaver scheme*: amended, on 1 May 2011, by section 4(3) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *member's accumulation* paragraph (ab): inserted, on 1 July 2013, by section 176(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) *New Zealand resident*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *nominated person*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *nominee*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).

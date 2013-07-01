@@ -1,6 +1,6 @@
 # Section 198: Other offences under this Part
 
-- **(1)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding the amount set out in section 199, who knowingly or recklessly—
+- **(1)** Every person commits an offence, and is liable on conviction to a fine not exceeding the amount set out in section 199, who knowingly or recklessly—
 
   - **(a)** fails to carry out any direction or order of the FMA made under section 169(4)(a) or (b); or
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 198(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 198(1)(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -1,6 +1,6 @@
 # Section 197: Offence to fail to provide information under this Part
 
-- **(1)** Every person commits an offence against this Part, and is liable on summary conviction to a fine not exceeding the amount set out in section 199, who fails without reasonable excuse, as and when required by this Part or any regulations made under section 228,—
+- **(1)** Every person commits an offence against this Part, and is liable on conviction to a fine not exceeding the amount set out in section 199, who fails without reasonable excuse, as and when required by this Part or any regulations made under section 228,—
 
   - **(a)** to deliver any paper, document, record, report, copy, thing, or certificate; or
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 197(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 197(2): amended, on 1 May 2011, by section 50(a) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 197(2)(a): amended, on 1 May 2011, by section 50(b) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 197(2)(b): amended, on 1 May 2011, by section 50(b) of the KiwiSaver Amendment Act 2011 (2011 No 8).
