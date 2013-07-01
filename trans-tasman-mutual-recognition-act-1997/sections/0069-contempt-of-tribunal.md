@@ -1,6 +1,6 @@
 # Section 69: Contempt of Tribunal
 
-- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
   - **(a)** assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 
@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 69(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 69(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
