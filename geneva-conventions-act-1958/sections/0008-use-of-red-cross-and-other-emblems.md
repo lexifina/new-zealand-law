@@ -12,7 +12,7 @@
 
   - **(e)** any design or wording so nearly resembling any of the emblems or designations specified in the foregoing provisions of this subsection as to be capable of being mistaken for, or, as the case may be, understood as referring to, one of those emblems.
 
-- **(2)** If any person contravenes the foregoing provisions of this section he shall be guilty of an offence and be liable on summary conviction to a fine not exceeding $10,000 and to forfeit any goods upon or in connection with which the emblem, designation, design, or wording was used.
+- **(2)** If any person contravenes the foregoing provisions of this section he shall be guilty of an offence and be liable on conviction to a fine not exceeding $10,000 and to forfeit any goods upon or in connection with which the emblem, designation, design, or wording was used.
 
 - **(3)** The Minister of Defence or a person authorised by that Minister to give consents under this section shall not refuse to give such a consent, and shall not withdraw such a consent, except for the purpose of giving effect to the provisions of the Conventions or of the Protocols.
 
@@ -34,5 +34,6 @@
 
 ## History
 
+- Section 8(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(2): amended, on 12 December 2012, by section 10(3)﻿(b) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 8(3): amended, on 10 July 1987, by section 5(2) of the Geneva Conventions Amendment Act 1987 (1987 No 144).

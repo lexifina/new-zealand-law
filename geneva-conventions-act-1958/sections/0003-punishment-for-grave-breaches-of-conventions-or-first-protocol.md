@@ -1,6 +1,6 @@
 # Section 3: Punishment for grave breaches of Conventions or First Protocol
 
-- **(1)** Any person who in New Zealand or elsewhere commits, or aids or abets or procures the commission by another person of, a grave breach of any of the Conventions or of the First Protocol is guilty of an indictable offence.
+- **(1)** Any person who in New Zealand or elsewhere commits, or aids or abets or procures the commission by another person of, a grave breach of any of the Conventions or of the First Protocol is guilty of an offence.
 
 - **(2)** For the purposes of this section—
 
@@ -47,6 +47,7 @@
 ## History
 
 - Section 3: replaced, on 10 July 1987, by section 4 of the Geneva Conventions Amendment Act 1987 (1987 No 144).
+- Section 3(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 3(4)﻿(b): replaced, on 1 October 2000, by section 185 of the International Crimes and International Criminal Court Act 2000 (2000 No 26).
 - Section 3(7): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 3(8): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

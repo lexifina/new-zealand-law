@@ -17,7 +17,6 @@
 - **(4)** The other Ministers specified in this Act may exercise the powers conferred on them by this Act in the Cook Islands, and Tokelau.
 
 - **(5)** All criminal jurisdiction conferred by this Act may be exercised by the High Court of the Cook Islands in the ordinary course of its criminal jurisdiction.
-  For the purposes of this subsection, subsection (1) of section 3 shall apply as if the word indictable were omitted.
 
 - **(6)**
 
@@ -34,5 +33,6 @@
 - Section 10(3)﻿(d): repealed, at 11 pm on 1 January 1962, by section 10(1) of the Western Samoa Act 1961 (1961 No 68).
 - Section 10(4): amended, on 9 December 1976, pursuant to section 3(8) of the Tokelau Amendment Act 1976 (1976 No 122).
 - Section 10(4): amended, at 11 pm on 1 January 1962, by section 9 of the Western Samoa Act 1961 (1961 No 68).
+- Section 10(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(5): amended, at 11 pm on 1 January 1962, by section 9 of the Western Samoa Act 1961 (1961 No 68).
 - Section 10(6): repealed, at 11 pm on 1 January 1962, by section 10(1) of the Western Samoa Act 1961 (1961 No 68).
