@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Lawyers and Conveyancers Act 2006.
-The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,6 +83,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Lawyers and Conveyancers Amendment Act (No 2) 2012
 
 Lawyers and Conveyancers Amendment Act 2012
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Legal Services Act 2011 (2011 No 4): sections 139, 140, 141, 142, 143, 144
 

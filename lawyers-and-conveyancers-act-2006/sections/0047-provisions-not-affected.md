@@ -22,10 +22,11 @@ This Part does not limit or affect—
 
 - **(j)** section 101 of the Patents Act 1953; or
 
-- **(k)** section 37 of the Summary Proceedings Act 1957; or
+- **(k)** section 10 of the Criminal Procedure Act 2011; or
 
 - **(l)** section 190 of the Trade Marks Act 2002.
 
 ## History
 
 - Section 47(b): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 47(k): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

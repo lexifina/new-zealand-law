@@ -394,7 +394,7 @@
 - [Section 262: Obstruction](sections/0262-obstruction.md)
 - [Section 263: Publication](sections/0263-publication.md)
 - [Section 264: Liability of principal for acts of agent, etc](sections/0264-liability-of-principal-for-acts-of-agent-etc.md)
-- [Section 265: Time for laying information](sections/0265-time-for-laying-information.md)
+- [Section 265: Time for filing charging document](sections/0265-time-for-filing-charging-document.md)
 
 *Jurisdiction of High Court and Court of Appeal*
 

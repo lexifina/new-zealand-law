@@ -26,4 +26,8 @@
 
   - **(b)** the practitioner or incorporated firm takes control of money belonging to that person.
 
-- **(4)** A person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1) or subsection (2).
+- **(4)** A person commits an offence against this Act and is liable on conviction to a fine not exceeding $25,000 who knowingly acts in contravention of subsection (1) or subsection (2).
+
+## History
+
+- Section 110(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

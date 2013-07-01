@@ -14,4 +14,8 @@
 
 - **(2)** A person summoned to attend a hearing of the Disciplinary Tribunal is not to be convicted of an offence against subsection (1) unless witnesses' expenses are paid or tendered to that person in accordance with clause 7(4) of Schedule 4.
 
-- **(3)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $25,000.
+- **(3)** Every person who commits an offence against this section is liable on conviction to a fine not exceeding $25,000.
+
+## History
+
+- Section 261(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
