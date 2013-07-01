@@ -9,3 +9,4 @@
 ## History
 
 - Section 2(1): sections 4–7 brought into force, on 5 March 2012, by the Victims' Rights Amendment Act 2011 Commencement Order 2011 (SR 2011/416).
+- Section 2(2): section 8 brought into force, on 1 July 2013, by the Victims' Rights Amendment Act 2011 Commencement Order 2013 (SR 2013/171).
