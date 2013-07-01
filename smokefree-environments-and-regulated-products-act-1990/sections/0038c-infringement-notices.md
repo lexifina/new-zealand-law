@@ -4,7 +4,7 @@
 
 - **(2)** Any enforcement officer (not necessarily the person who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice (or a copy of it) sent to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+- **(3)** An infringement notice (or a copy of it) sent to a person under subsection (2) is to be treated as having been served on that person when it was posted.
 
 - **(4)** Every infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 38C: inserted, on 23 July 2011, by section 16(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 38C(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

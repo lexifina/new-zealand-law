@@ -22,7 +22,7 @@
 
 - **(5)** The person investigating the complaint may, on investigation, try to settle the cause of the complaint and obtain a satisfactory assurance against repetition of the cause of the complaint.
 
-- **(6)** Where no such settlement and assurance can be obtained, or if the cause of complaint is in breach of a previously given assurance, a complaint may be laid under the Summary Proceedings Act 1957 in respect of the relevant offence.
+- **(6)** Where no such settlement and assurance can be obtained, or if the cause of complaint is in breach of a previously given assurance, a charging document may be filed under section 14 of the Criminal Procedure Act 2011 in respect of the relevant offence.
 
 ## History
 
@@ -33,3 +33,4 @@
 - Section 16(2)(a)(ii): amended, on 11 December 2003, by section 11 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 16(2)(a)(iii): amended, on 29 July 1997, by section 4 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 16(3): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 16(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

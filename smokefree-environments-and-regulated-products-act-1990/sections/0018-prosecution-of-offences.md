@@ -1,5 +1,9 @@
 # Section 18: Prosecution of offences
 
-- **(1)** No prosecution for an offence against any provision of this Part shall be commenced except on the information of a person appointed pursuant to section 14.
+- **(1)** Every prosecution for an offence against this Part must be commenced by a person appointed under section 14.
 
-- **(2)** Notwithstanding anything in section 14 of the Summary Proceedings Act 1957, any information in respect of any offence against any provision of this Part may be laid at any time within 1 year after the time when the matter of the information arose.
+- **(2)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Part ends on the date that is 12 months after the date on which the offence was committed.
+
+## History
+
+- Section 18: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
