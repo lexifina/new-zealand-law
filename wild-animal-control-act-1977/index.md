@@ -63,7 +63,7 @@
 - [Section 34A: Owner or hirer of aircraft to give information as to identity of pilot, etc](sections/0034a-owner-or-hirer-of-aircraft-to-give-information-as-to-identity-of-pilot.md)
 - [Section 35: Offenders liable for payment of expenses](sections/0035-offenders-liable-for-payment-of-expenses.md)
 - [Section 36: Offences](sections/0036-offences.md)
-- [Section 37: Offences to be tried summarily](sections/0037-offences-to-be-tried-summarily.md)
+- [Section 37: Proceedings for offences](sections/0037-proceedings-for-offences.md)
 - [Section 38: Presumptions and obligations in connection with hunting and killing](sections/0038-presumptions-and-obligations-in-connection-with-hunting-and-killing.md)
 - [Section 39: Penalties](sections/0039-penalties.md)
 - [Section 40: Regulations](sections/0040-regulations.md)

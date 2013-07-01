@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Wild Animal Control Act 1977.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -88,6 +88,8 @@ Wild Animal Control Amendment Act 2012
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): section 75
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Wild Animal Control Amendment Act 2010
 
 Local Government Act 2002 (2002 No 84): section 262
@@ -127,7 +129,5 @@ Wild Animal Control Amendment Act 1982 (1982 No 26)
 Trespass Act 1980 (1980 No 65): section 14
 
 Wild Animal Control Amendment Act 1979 (1979 No 146)
-
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
 Wild Animal Control Amendment Act 1978 (1978 No 135)
