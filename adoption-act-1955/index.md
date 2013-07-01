@@ -45,7 +45,7 @@
 - [Section 24: Evidence in adoption cases](sections/0024-evidence-in-adoption-cases.md)
 - [Section 25: Prohibition of payments in consideration of adoption](sections/0025-prohibition-of-payments-in-consideration-of-adoption.md)
 - [Section 26: Restriction upon advertisements](sections/0026-restriction-upon-advertisements.md)
-- [Section 27: Summary offences](sections/0027-summary-offences.md)
+- [Section 27: Offences](sections/0027-offences.md)
 - [Section 27A: Offence to induce consent](sections/0027a-offence-to-induce-consent.md)
 - [Section 27B: Safety of child where offence committed](sections/0027b-safety-of-child-where-offence-committed.md)
 - [Section 27C: Extraterritorial jurisdiction in respect of offence under section 27A as required by Optional Protocol](sections/0027c-extraterritorial-jurisdiction-in-respect-of-offence-under-section-27a.md)

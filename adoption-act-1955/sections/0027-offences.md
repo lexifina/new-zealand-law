@@ -1,4 +1,4 @@
-# Section 27: Summary offences
+# Section 27: Offences
 
 - **(1)** Every person commits an offence against this section who,—
 
@@ -14,12 +14,13 @@
 
   - **(f)** makes any false statement for the purpose of obtaining or opposing an interim order or adoption order or any variation or discharge of any such order.
 
-- **(2)** Every person who commits an offence against this section shall be liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $15,000 or to both.
+- **(2)** Every person who commits an offence against this section shall be liable on conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $15,000 or to both.
 
 - **(3)**
 
 ## History
 
-- Section 27 heading: amended, on 17 August 2011, by section 5(1) of the Adoption Amendment Act 2011 (2011 No 60).
+- Section 27 heading: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 27(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 27(2): amended, on 1 January 1999, by section 28 of the Adoption (Intercountry) Act 1997 (1997 No 109).
 - Section 27(3): repealed, on 17 August 2011, by section 5(2) of the Adoption Amendment Act 2011 (2011 No 60).
