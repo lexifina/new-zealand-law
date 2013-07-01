@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Criminal Justice Act 1985.
-The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,21 +80,15 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Criminal Procedure Act 2011 (2011 No 81): section 393
+Criminal Procedure Act 2011 (2011 No 81): sections 393, 411
 
 Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): section 56(2)
-
-Policing Act 2008 (2008 No 72): section 130(1)
 
 Corrections Act 2004 (2004 No 50): sections 206, 208(1)
 
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): sections 48, 51
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
-
-State Sector Amendment Act 2003 (2003 No 41): section 14(1)
-
-Victims' Rights Act 2002 (2002 No 39): section 53
 
 Sentencing Act 2002 (2002 No 9): sections 166, 177–179
 
@@ -103,8 +97,6 @@ Bail Act 2000 (2000 No 38): section 74(2)
 Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
 
 Criminal Justice Amendment Act 1999 (1999 No 9)
-
-Crimes Amendment Act 1995 (1995 No 49): section 12
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
 
