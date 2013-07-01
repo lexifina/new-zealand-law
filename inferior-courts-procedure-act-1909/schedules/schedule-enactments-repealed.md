@@ -1,12 +1,15 @@
 # Schedule: Enactments repealed
 
-*Made under Section 15(1)*
+*Made under s 15(1)*
 
-1908, No 89—The Judicature Act 1908:
-Section 76.
+### Judicature Act 1908 (1908 No 89)
 
-1908, No 91—The Justices of the Peace Act 1908:
-Section 324, and sections 318 to 322.
+*Amendment(s) incorporated in the Act(s).*
 
-1908, No 120—The Mining Act 1908:
-Section 354.
+### Justices of the Peace Act 1908 (1908 No 91)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Mining Act 1908 (1908 No 120)
+
+*Amendment(s) incorporated in the Act(s).*
