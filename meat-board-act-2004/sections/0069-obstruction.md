@@ -16,8 +16,12 @@
 
   - **(b)** fails without reasonable excuse to comply with any reasonable request or requirement of that person.
 
-- **(3)** A person who commits an offence against this section is liable on summary conviction to—
+- **(3)** A person who commits an offence against this section is liable on conviction to—
 
   - **(a)** a fine not exceeding $20,000; and
 
   - **(b)** a further fine not exceeding $1,000 for each day during which the offence continues.
+
+## History
+
+- Section 69(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

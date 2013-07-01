@@ -6,6 +6,10 @@
 
   - **(b)** the director or person knew or should have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
-- **(2)** Every person to whom subsection (1) applies is liable on summary conviction to the fine specified in section 67(1).
+- **(2)** Every person to whom subsection (1) applies is liable on conviction to the fine specified in section 67(1).
 
 - **(3)** A person may be convicted of the offence even though the body corporate has not been charged with that offence or a similar offence.
+
+## History
+
+- Section 74(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

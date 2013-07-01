@@ -112,7 +112,7 @@
 - [Section 73: Liability of companies and persons for actions of agents or employees](sections/0073-liability-of-companies-and-persons-for-actions-of-agents-or-employees.md)
 - [Section 74: Liability of directors and managers](sections/0074-liability-of-directors-and-managers.md)
 - [Section 75: Presumption as to authority](sections/0075-presumption-as-to-authority.md)
-- [Section 76: Proceedings for offences](sections/0076-proceedings-for-offences.md)
+- [Section 76: Time for filing charging document](sections/0076-time-for-filing-charging-document.md)
 
 *Supply of information*
 
