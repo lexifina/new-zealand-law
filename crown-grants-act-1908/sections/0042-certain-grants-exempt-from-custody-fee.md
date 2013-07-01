@@ -4,4 +4,5 @@ No grants issued or to be issued under any order of the Maori Land Court, or any
 
 ## History
 
-- The reference to the Maori Land Court was substituted for a reference to the Native Land Court by section 9(2)(a) of the Maori Purposes Act 1947, and the term Maori was substituted for the term Native by section 2(2) of that Act.
+- Section 42: amended, by section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 42: amended, by section 2(2)of the Maori Purposes Act 1947 (1947 No 59).

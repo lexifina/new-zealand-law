@@ -8,5 +8,6 @@
 
 ## History
 
-- Section 12(2) and (3) were amended by section 81(1) of 1986 No 123.
-- In subsection (3) the reference to the Maori Land Court was substituted for a reference to the Native Land Court by section 9(2)(a) of the Maori Purposes Act 1947
+- Section 12(2): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 12(3): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 12(3): amended, on 27 November 1947, by section 9(2)(a) of the Maori Purposes Act 1947 (1947 No 59).

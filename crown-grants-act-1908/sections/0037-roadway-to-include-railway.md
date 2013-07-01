@@ -4,4 +4,4 @@ Where, by express words in any grant, or by implication from the exercise of any
 
 ## History
 
-- The words Parliament of New Zealand were substituted, as from 1 January 1987, for the words General Assembly by section 29(2) Constitution Act 1986 (1986 No 114).
+- Section 37: amended, on 1 January 1987, by section 29(2) of the Constitution Act 1986 (1986 No 114).

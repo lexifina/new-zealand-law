@@ -4,4 +4,4 @@ Where a correction of the plan on a grant is required under this Act, the expens
 
 ## History
 
-- Section 7 was amended by section 81(1) of 1986 No 123.
+- Section 7: amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).

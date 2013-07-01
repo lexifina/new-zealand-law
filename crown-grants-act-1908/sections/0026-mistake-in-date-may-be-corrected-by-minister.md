@@ -4,4 +4,4 @@ Where the Chief Surveyor makes a statutory declaration to the effect that an err
 
 ## History
 
-- Section 26 was amended by section 81(1) of 1986 No 123.
+- Section 26: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).

@@ -7,7 +7,7 @@
 - [Section 1: Short Title, etc](sections/0001-short-title-etc.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part : Issue of grants
+*Issue of grants*
 
 - [Section 3: Director-General's certificate](sections/0003-director-general-s-certificate.md)
 - [Section 4: Duties of Chief Surveyor](sections/0004-duties-of-chief-surveyor.md)
@@ -17,11 +17,11 @@
 - [Section 8: Governor-General's signature](sections/0008-governor-general-s-signature.md)
 - [Section 9: Date of grant](sections/0009-date-of-grant.md)
 
-### Part : Duplicate grants
+*Duplicate grants*
 
 - [Section 10: Where grant lost or destroyed](sections/0010-where-grant-lost-or-destroyed.md)
 
-### Part : Correction or cancellation of grants
+*Correction or cancellation of grants*
 
 - [Section 11: Where grant to wrong person, land may be reconveyed or grant cancelled](sections/0011-where-grant-to-wrong-person-land-may-be-reconveyed-or-grant-cancelled.md)
 - [Section 12: Erroneous grant may be cancelled and new grant issued](sections/0012-erroneous-grant-may-be-cancelled-and-new-grant-issued.md)
@@ -30,16 +30,16 @@
 - [Section 15: Amended grant to be effectual](sections/0015-amended-grant-to-be-effectual.md)
 - [Section 16: New grant may be issued in certain cases](sections/0016-new-grant-may-be-issued-in-certain-cases.md)
 
-### Part : Effect of cancellation
+*Effect of cancellation*
 
 - [Section 17: Mode and effect of cancellation](sections/0017-mode-and-effect-of-cancellation.md)
 - [Section 18: Certain cancelled grants declared void *ab initio*](sections/0018-certain-cancelled-grants-declared-void-ab-initio.md)
 
-### Part : Repeal of grants
+*Repeal of grants*
 
 - [Section 19: Mode of repeal](sections/0019-mode-of-repeal.md)
 
-### Part : Antevesting of the legal estate
+*Antevesting of the legal estate*
 
 - [Section 20: Deeds of transfer to be valid](sections/0020-deeds-of-transfer-to-be-valid.md)
 - [Section 21: Date when grantee becomes entitled to grant](sections/0021-date-when-grantee-becomes-entitled-to-grant.md)
@@ -51,7 +51,7 @@
 - [Section 27: Authority of Chief Surveyor to correct wrong date](sections/0027-authority-of-chief-surveyor-to-correct-wrong-date.md)
 - [Section 28: Effect of corrections](sections/0028-effect-of-corrections.md)
 
-### Part : Registration and delivery of grants
+*Registration and delivery of grants*
 
 - [Section 29: Registration and delivery of grants](sections/0029-registration-and-delivery-of-grants.md)
 - [Section 30: Grant may be deposited in certain cases](sections/0030-grant-may-be-deposited-in-certain-cases.md)
@@ -60,7 +60,7 @@
 - [Section 33: Entries by Registrar where grant cancelled](sections/0033-entries-by-registrar-where-grant-cancelled.md)
 - [Section 34: Entries may be amended where new grant issued](sections/0034-entries-may-be-amended-where-new-grant-issued.md)
 
-### Part : Effect of grants
+*Effect of grants*
 
 - [Section 35: Seaward boundary of land granted](sections/0035-seaward-boundary-of-land-granted.md)
 - [Section 36: Reservation of land for roads](sections/0036-reservation-of-land-for-roads.md)
@@ -68,11 +68,11 @@
 - [Section 36B: Removal of lapsed reservations from title](sections/0036b-removal-of-lapsed-reservations-from-title.md)
 - [Section 37: Roadway to include railway](sections/0037-roadway-to-include-railway.md)
 
-### Part : Evidence of grants
+*Evidence of grants*
 
 - [Section 38: Copies of grants as evidence](sections/0038-copies-of-grants-as-evidence.md)
 
-### Part : Fees on grants
+*Fees on grants*
 
 - [Section 39: Grant fee and acreage fee](sections/0039-grant-fee-and-acreage-fee.md)
 - [Section 40: Fees to be prepaid](sections/0040-fees-to-be-prepaid.md)
@@ -80,7 +80,7 @@
 - [Section 42: Certain grants exempt from custody fee](sections/0042-certain-grants-exempt-from-custody-fee.md)
 - [Section 43: Fee for certified copy](sections/0043-fee-for-certified-copy.md)
 
-### Part : Recovery of fees and expenses
+*Recovery of fees and expenses*
 
 - [Section 44: Outstanding fees under prior Acts](sections/0044-outstanding-fees-under-prior-acts.md)
 - [Section 45: Liability for and recovery of fees](sections/0045-liability-for-and-recovery-of-fees.md)

@@ -8,4 +8,5 @@
 
 ## History
 
-- Section 22(2) and (3) was amended by section 81(1) of 1986 No 123.
+- Section 22(2): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 22(3): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).

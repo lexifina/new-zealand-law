@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 27 was amended by section 81(1) of 1986 No 123.
+- Section 27: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).

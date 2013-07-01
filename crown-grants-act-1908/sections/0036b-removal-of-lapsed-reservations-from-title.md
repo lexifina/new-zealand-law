@@ -4,4 +4,4 @@ Where any reservation in any Crown grant to take part of the land for roads or r
 
 ## History
 
-- This section was inserted by section 3 of the Crown Grants Amendment Act 1955.
+- Section 36B: inserted, by section 3 of the Crown Grants Amendment Act 1955 (1955 No 69).

@@ -1,7 +1,7 @@
 # Schedule 1: Enactments consolidated
 
-*Made under Section 1(2)*
+*Made under s 1(2)*
 
-1883, No 31—The Crown Grants Act 1883.
+### Crown Grants Act 1883 (1883 No 31)
 
-1903, No 27—The Crown Grants Act Amendment Act 1903.
+### Crown Grants Act Amendment Act 1903 (1903 No 27)

@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 11(2) was amended by section 81(1) of 1986 No 123.
+- Section 11(2): amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).
 - In subsection (1) the reference to Her Majesty has been updated from a reference to His Majesty.

@@ -4,5 +4,5 @@ There shall be paid to the Director-General, or other officer appointed to recei
 
 ## History
 
-- Section 39 was amended by section 81(1) of 1986 No 123.
-- The words 50 hectares, and upon every Crown grant of land exceeding that area an additional fee of 1 cent for every hectare in excess of 50 hectares were substituted for the words 100 acres, and upon every Crown grant of land exceeding that acreage an additional fee of one farthing for every acre in excess of 100 acres by section 2 of the Crown Grants Amendment Act 1972.
+- Section 39: amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
+- Section 39: amended, by section 2 of the Crown Grants Amendment Act 1972 (1972 No 52).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 32(1) was amended by section 81(1) of 1986 No 123.
+- Section 32(1): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 - The Land Transfer Act 1952 has been substituted for the repealed Land Transfer Act 1908.

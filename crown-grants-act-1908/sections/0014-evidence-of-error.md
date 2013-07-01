@@ -4,4 +4,4 @@ In every case under the 3 last preceding sections the Chief Surveyor, or other o
 
 ## History
 
-- Section 14 was amended by section 81(1) of 1986 No 123.
+- Section 14: amended, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 12).

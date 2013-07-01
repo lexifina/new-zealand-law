@@ -8,4 +8,4 @@
 
 ## History
 
-- In subsection (1) the word Public was omitted by section 8 of the Seal of New Zealand Act 1977.
+- Section 10(1): amended, on 28 February 1977, by section 8 of the Seal of New Zealand Act 1977 (1977 No 1).

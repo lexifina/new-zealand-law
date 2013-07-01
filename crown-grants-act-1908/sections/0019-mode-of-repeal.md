@@ -4,4 +4,4 @@ Grants from the Crown under the Seal of New Zealand may be repealed by any proce
 
 ## History
 
-- The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 19: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
