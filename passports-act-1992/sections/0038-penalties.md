@@ -1,17 +1,11 @@
 # Section 38: Penalties
 
-- **(1)** Every person who commits an offence under this Act in respect of which either—
+- **(1)** Every person who commits an offence under this Act in respect of which no penalty is provided elsewhere than in this section is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
-  - **(a)** no penalty is provided elsewhere than in this section; or
+- **(2)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 2 years after the date on which the offence was committed.
 
-  - **(b)** proceedings in respect of that offence have been taken in a summary way in accordance with the Summary Proceedings Act 1957,—
-
-  is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
-
-- **(2)** Notwithstanding section 14 of the Summary Proceedings Act 1957, an information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
-
-- **(3)** Subsection (2) does not limit the time for laying an information for an offence for which a defendant may be proceeded against by indictment.
+- **(3)** Subsection (2) does not limit the time for filing a charging document for an offence against any of sections 29A(1), 30(1), 30A(1), 31(1) or (2), or 32(1).
 
 ## History
 
-- Section 38(3): added, on 21 April 2005, by section 31 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 38: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

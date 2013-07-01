@@ -32,8 +32,9 @@
 
 - **(3)** In subsection (1), **passport database** means a file, register, or device in or on which information is or is to be recorded by officers for the purposes of this Act.
 
-- **(4)** Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
+- **(4)** Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
 
 ## History
 
 - Section 30: substituted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 30(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
