@@ -4,5 +4,5 @@ On the issue of any such warrant for the removal of any person to New Zealand he
 
 ## History
 
-- The words in the first set of square brackets were substituted for the words a Chief Medical Officer by section 5(4) of the Cook Islands Amendment Act 1923.
-- The words in the third set of square brackets were added by section 17 of the Cook Islands Amendment Act 1963.
+- Section 584: amended, on 25 October 1963, by section 17 of the Cook Islands Amendment Act 1963 (1963 No 132).
+- Section 584: amended, on 20 August 1923, by section 5(4) of the Cook Islands Amendment Act 1923 (1923 No 9).

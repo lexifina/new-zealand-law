@@ -6,4 +6,4 @@
 
 ## History
 
-- Subs (2) was substituted for the original subsection (2) (as amended by section 3(1) of the Cook Islands Amendment Act 1965) by section 2(1) of the Cook Islands Amendment Act 1966.
+- Section 593(2): replaced, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).

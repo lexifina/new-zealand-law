@@ -4,4 +4,4 @@ Any person against whom an order of return to the Cook Islands has been so made 
 
 ## History
 
-- Section 346 of the Cook Islands Act 1915 was amended by section 3(1) of 1980 No 107.
+- Section 346: amended, on 22 December 1980, by section 3(1) of the Cook Islands Amendment Act 1980 (1980 No 107).

@@ -10,5 +10,5 @@
 
 ## History
 
-- In subsection (1) the Post Office Act 1959 has been substituted for the repealed Post and Telegraph Act 1908. By the New Zealand Laws Act 1966 of the Cook Islands, the Post Office Amendment Act 1965 was declared to extend to the Cook Islands as part of the law of the Cook Islands.
-- The words District Court Judge have been substituted for the word Magistrate pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 636(1): amended, on 1 January 1960, pursuant to section 250(1) of the Post Office Act 1959 (1959 No 30).
+- Section 636(3): amended, on 1 April 1980, pursuant to section 18 of the District Courts Amendment Act 1979 (1979 No 125).

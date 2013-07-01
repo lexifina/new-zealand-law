@@ -4,5 +4,4 @@ Sections 47 to 49 of the Judicature Act 1908 (relating to Commissioners to admin
 
 ## History
 
-- The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
-- The words Judge of the Supreme Court have been changed to Judge of the High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 175: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

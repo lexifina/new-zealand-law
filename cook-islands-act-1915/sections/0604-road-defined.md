@@ -1,4 +1,4 @@
-# Section 604: *Road* defined
+# Section 604: Road defined
 
 *[repealed]*
 

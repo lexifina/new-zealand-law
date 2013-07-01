@@ -4,4 +4,4 @@ No such warrant shall be issued unless the Court is satisfied, on the certificat
 
 ## History
 
-- This section was substituted for the original section 583 (as amended by section 12(2) of the Cook Islands Amendment Act 1956) by section 2(1) of the Cook Islands Amendment Act 1966.
+- Section 583: replaced, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).

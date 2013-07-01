@@ -8,5 +8,5 @@
 
 ## History
 
-- In subsection (1) the Copyright Act 1962 has been substituted for the repealed Copyright Act 1913.
-- Section 627(2) was repealed by section 2(1) of the Cook Islands Amendment Act 1966.
+- Section 627(1): amended, on 1 April 1963, pursuant to section 68(2)﻿(a) of the Copyright Act 1962 (1962 No 33).
+- Section 627(2): repealed, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).

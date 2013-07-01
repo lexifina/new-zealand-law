@@ -6,4 +6,4 @@
 
 ## History
 
-- In subsection (2) the words in square brackets were inserted by section 11(3) of the Cook Islands Amendment Act 1950.
+- Section 655(2): amended, on 1 December 1950, by section 11(3) of the Cook Islands Amendment Act 1950 (1950 No 92).

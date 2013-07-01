@@ -13,7 +13,7 @@
 - **(3)** Every person required to take the Oath of Allegiance and the Judicial Oath shall be entitled as of right to make his affirmation, instead of taking an oath.
 
 - **(4)** Every such affirmation shall be as follows:
-  I, , sincerely promise and affirm, and shall then proceed with the words of the oaths prescribed by subsections (1) and (2) of this section, omitting any words of imprecation or calling to witness.
+  I, , sincerely promise and affirm, and shall then proceed with the words of the oaths prescribed by subsections (1) and (2), omitting any words of imprecation or calling to witness.
 
 - **(5)** The Oath of Allegiance and the Judicial Oath shall be taken by each of the following officers (being persons appointed to those offices after the commencement of this section) as soon as may be after his acceptance of office:
 
@@ -33,9 +33,9 @@
 
   - **(h)**
 
-  - **(i)** Every person holding an office by virtue of which he is a District Court Judge within the meaning of section 278 of this Act:
+  - **(i)** every person holding an office by virtue of which he is a District Court Judge within the meaning of section 278:
 
-  - **(j)** Sheriffs.
+  - **(j)** sheriffs.
 
 - **(6)** The oaths to be taken under this section may be taken either in the Cook Islands or in New Zealand, and shall be taken before the following persons in such manner as the person administering the oath sees fit to adopt:
 
@@ -45,27 +45,28 @@
 
   - **(c)**
 
-  - **(d)** In the case of any District Court Judge within the meaning of section 278 of this Act or of any Sheriff, before the Chief Judge or any other Judge of the High Court or the High Commissioner, or before any other person specified by the High Commissioner in any particular case.
+  - **(d)** In the case of any District Court Judge within the meaning of section 278 or of any Sheriff, before the Chief Judge or any other Judge of the High Court or the High Commissioner, or before any other person specified by the High Commissioner in any particular case.
 
-  - **(e)** Substituted by s 3(1) of the Cook Islands Amendment Act 1965, and repealed by s 2(1) of the Cook Islands Amendment Act 1966.
+  - **(e)** substituted by s 3(1) of the Cook Islands Amendment Act 1965, and repealed by s 2(1) of the Cook Islands Amendment Act 1966.
 
-- **(7)** If any person mentioned in subsection (5) of this section declines or neglects, when the oaths required to be taken by him under this section are duly tendered, to take those oaths, he shall if he has already entered on his office vacate the same, and if he has not entered on the same be disqualified from entering on the same; but no person shall be compelled in respect of the same appointment to the same office to take any oath more than once:
+- **(7)** If any person mentioned in subsection (5) declines or neglects, when the oaths required to be taken by him under this section are duly tendered, to take those oaths, he shall if he has already entered on his office vacate the same, and if he has not entered on the same be disqualified from entering on the same; but no person shall be compelled in respect of the same appointment to the same office to take any oath more than once:
 
-  Provided that no proceedings before any such person may be questioned in any Court solely on the ground that that person has failed to take the oaths prescribed by this section.
+  provided that no proceedings before any such person may be questioned in any Court solely on the ground that that person has failed to take the oaths prescribed by this section.
 
 ## History
 
-- This section was inserted by section 94 of the Cook Islands Amendment Act 1957.
-- Paragraph (a) of subsection 5 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- Paragraph (b) of subsection 5 was repealed by section 2(1) of the Cook Islands Amendment Act 1966.
-- Paragraph (c) of subsection 5 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- Paragraph (d) of subsection 5 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- Paragraph (e) of subsection 5 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- Paragraph (f) of subsection 5 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- Paragraph (g) of subsection 5 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- Section 657A(5)(h) was repealed by section 2(1) of the Cook Islands Amendment Act 1966.
-- Paragraph (a) of subsection 6 was repealed by section 2(1) of the Cook Islands Amendment Act 1966.
-- Paragraph (b) of subsection 6 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- Paragraph (c) of subsection 6 was repealed by section 3(1) of the Cook Islands Amendment Act 1965.
-- In subsection (6), paragraph (d) was substituted for the former paragraph (d) (as substituted by section 3(1) of the Cook Islands Amendment Act 1965) by section 2(1) of the Cook Islands Amendment Act 1966.
-- The words District Court Judge have been substituted for the word Magistrate pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 657A: inserted, on 25 October 1957, by section 94 of the Cook Islands Amendment Act 1957 (1957 No 103).
+- Section 657A: amended, on 1 April 1980, pursuant to section 18 of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 657A(5)﻿(a) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(5)﻿(b): repealed, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 657A(5)﻿(c) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(5)﻿(d) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(5)﻿(e) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(5)﻿(f) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(5)﻿(g) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(5)﻿(h): repealed, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 657A(6)﻿(a): repealed, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 657A(6)﻿(b) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(6)﻿(c) repealed, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 657A(6)﻿(d): replaced, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 657A(6)﻿(e) inserted, on 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).

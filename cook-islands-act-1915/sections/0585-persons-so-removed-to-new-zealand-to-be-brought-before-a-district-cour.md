@@ -4,5 +4,5 @@ On the arrival in New Zealand of any such person, he shall be forthwith brought 
 
 ## History
 
-- This section was substituted for the former section 585 (as substituted by section 12(3) of the Cook Islands Amendment Act 1956) by section 2(1) of the Cook Islands Amendment Act 1966.
-- The words District Court Judge have been substituted for the word Magistrate pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 585: replaced, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 585: amended, on 1 April 1980, pursuant to section 18 of the District Courts Amendment Act 1979 (1979 No 125).

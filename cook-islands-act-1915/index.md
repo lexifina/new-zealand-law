@@ -11,125 +11,155 @@
 
 ### Part 1: Executive government of the Cook Islands
 
-- [Section 5](sections/0005.md) *(repealed)*
-- [Section 6](sections/0006.md) *(repealed)*
-- [Section 7](sections/0007.md) *(repealed)*
-- [Section 8](sections/0008.md) *(repealed)*
-- [Section 9](sections/0009.md) *(repealed)*
-- [Section 10](sections/0010.md) *(repealed)*
-- [Section 11](sections/0011.md) *(repealed)*
-- [Section 12](sections/0012.md) *(repealed)*
-- [Section 13](sections/0013.md) *(repealed)*
-- [Section 14](sections/0014.md) *(repealed)*
-- [Section 15](sections/0015.md) *(repealed)*
-- [Section 16](sections/0016.md) *(repealed)*
-- [Section 17](sections/0017.md) *(repealed)*
-- [Section 18](sections/0018.md) *(repealed)*
-- [Section 19](sections/0019.md) *(repealed)*
-- [Section 20](sections/0020.md) *(repealed)*
-- [Section 21](sections/0021.md) *(repealed)*
-- [Section 22](sections/0022.md) *(repealed)*
-- [Section 23](sections/0023.md) *(repealed)*
-- [Section 24](sections/0024.md) *(repealed)*
-- [Section 25](sections/0025.md) *(repealed)*
-- [Section 26](sections/0026.md) *(repealed)*
-- [Section 27](sections/0027.md) *(repealed)*
-- [Section 28](sections/0028.md) *(repealed)*
-- [Section 29](sections/0029.md) *(repealed)*
-- [Section 30](sections/0030.md) *(repealed)*
-- [Section 31](sections/0031.md) *(repealed)*
-- [Section 32](sections/0032.md) *(repealed)*
-- [Section 33](sections/0033.md) *(repealed)*
-- [Section 34](sections/0034.md) *(repealed)*
-- [Section 35](sections/0035.md) *(repealed)*
-- [Section 36](sections/0036.md) *(repealed)*
-- [Section 37](sections/0037.md) *(repealed)*
-- [Section 38](sections/0038.md) *(repealed)*
-- [Section 39](sections/0039.md) *(repealed)*
-- [Section 40](sections/0040.md) *(repealed)*
-- [Section 41](sections/0041.md) *(repealed)*
-- [Section 42](sections/0042.md) *(repealed)*
-- [Section 43](sections/0043.md) *(repealed)*
-- [Section 44](sections/0044.md) *(repealed)*
-- [Section 45](sections/0045.md) *(repealed)*
-- [Section 46](sections/0046.md) *(repealed)*
-- [Section 47](sections/0047.md) *(repealed)*
-- [Section 48](sections/0048.md) *(repealed)*
-- [Section 49](sections/0049.md) *(repealed)*
-- [Section 50](sections/0050.md) *(repealed)*
-- [Section 51](sections/0051.md) *(repealed)*
-- [Section 52](sections/0052.md) *(repealed)*
-- [Section 53](sections/0053.md) *(repealed)*
-- [Section 54](sections/0054.md) *(repealed)*
-- [Section 55](sections/0055.md) *(repealed)*
-- [Section 56](sections/0056.md) *(repealed)*
-- [Section 57](sections/0057.md) *(repealed)*
-- [Section 58](sections/0058.md) *(repealed)*
+- [Section 5: Minister for the Cook Islands](sections/0005-minister-for-the-cook-islands.md) *(repealed)*
+- [Section 6: Secretary for the Cook Islands](sections/0006-secretary-for-the-cook-islands.md) *(repealed)*
+- [Section 7: Officers agsisting the Secretary](sections/0007-officers-agsisting-the-secretary.md) *(repealed)*
+- [Section 8: Secretary and other officers belonging to New Zealand Public Service](sections/0008-secretary-and-other-officers-belonging-to-new-zealand-public-service.md) *(repealed)*
+- [Section 9: Resident Commissioner of Rarotonga](sections/0009-resident-commissioner-of-rarotonga.md) *(repealed)*
+- [Section 10: Resident Commissioner of Niue](sections/0010-resident-commissioner-of-niue.md) *(repealed)*
+- [Section 11: Deputy Resident Commissioners](sections/0011-deputy-resident-commissioners.md) *(repealed)*
+- [Section 12: Resident Agents](sections/0012-resident-agents.md) *(repealed)*
+- [Section 13: Cook Islands Public Service](sections/0013-cook-islands-public-service.md) *(repealed)*
+- [Section 14: Concurrent offices](sections/0014-concurrent-offices.md) *(repealed)*
+- [Section 15: Delegation of power of appointment to Resident Commissioners](sections/0015-delegation-of-power-of-appointment-to-resident-commissioners.md) *(repealed)*
+- [Section 16: Regulations as to Cook Islands Public Service](sections/0016-regulations-as-to-cook-islands-public-service.md) *(repealed)*
+- [Section 17: Payment from Publio Aooount and Cook Islands Treasury](sections/0017-payment-from-publio-aooount-and-cook-islands-treasury.md) *(repealed)*
+- [Section 18: Appointment of acting officers by Resident Commissioner](sections/0018-appointment-of-acting-officers-by-resident-commissioner.md) *(repealed)*
+- [Section 19: Suspension of officers](sections/0019-suspension-of-officers.md) *(repealed)*
+- [Section 20: Appointment of New Zealand officers to Cook Islands Public Service.](sections/0020-appointment-of-new-zealand-officers-to-cook-islands-public-service.md) *(repealed)*
+- [Section 21: Concurrent offices in both services](sections/0021-concurrent-offices-in-both-services.md) *(repealed)*
+- [Section 22: Stations of officers belonging to both services](sections/0022-stations-of-officers-belonging-to-both-services.md) *(repealed)*
+- [Section 23: Contributions to superannuation fund](sections/0023-contributions-to-superannuation-fund.md) *(repealed)*
+- [Section 24: Transfer from New Zealand Service to Cook Islands Service. Supernumerary officers](sections/0024-transfer-from-new-zealand-service-to-cook-islands-service-supernumerar.md) *(repealed)*
+- [Section 25: Pay of supernumerary officers](sections/0025-pay-of-supernumerary-officers.md) *(repealed)*
+- [Section 26: Appointment of supernumerary officers to New Zealand Service](sections/0026-appointment-of-supernumerary-officers-to-new-zealand-service.md) *(repealed)*
+- [Section 27: Contributions of supernumerary officers to superannuation fund](sections/0027-contributions-of-supernumerary-officers-to-superannuation-fund.md) *(repealed)*
+- [Section 28: Computation of length of service in Cook Islands](sections/0028-computation-of-length-of-service-in-cook-islands.md) *(repealed)*
+- [Section 29: Public Service Act 1912, not applicable](sections/0029-public-service-act-1912-not-applicable.md) *(repealed)*
+- [Section 30: Superannuation Acts not applicable](sections/0030-superannuation-acts-not-applicable.md) *(repealed)*
+
+*The Public Revenues of the Cook Islands*
+
+- [Section 31: Moneys forming part of Cook Islands revenue](sections/0031-moneys-forming-part-of-cook-islands-revenue.md) *(repealed)*
+- [Section 32: Cook Islands Account and Niue Island Account.](sections/0032-cook-islands-account-and-niue-island-account.md) *(repealed)*
+- [Section 33: Expenditure of Cook Islands](sections/0033-expenditure-of-cook-islands.md) *(repealed)*
+- [Section 34: Regulations as to revenue and expenditure](sections/0034-regulations-as-to-revenue-and-expenditure.md) *(repealed)*
+- [Section 35: Expenditure by Resident Commissioners](sections/0035-expenditure-by-resident-commissioners.md) *(repealed)*
+- [Section 36: Revenues raised by Island Ordinances](sections/0036-revenues-raised-by-island-ordinances.md) *(repealed)*
+
+*The Seal of the Cook Islands*
+
+- [Section 37: The Seal of the Cook Islands](sections/0037-the-seal-of-the-cook-islands.md) *(repealed)*
+
+*Public Health*
+
+- [Section 38: Chief Medical Officer of Rarotonga](sections/0038-chief-medical-officer-of-rarotonga.md) *(repealed)*
+- [Section 39: Chief Medical Officer of Niue](sections/0039-chief-medical-officer-of-niue.md) *(repealed)*
+- [Section 40: Assistant Medical Officers](sections/0040-assistant-medical-officers.md) *(repealed)*
+- [Section 41: Qualification of Medical Officers](sections/0041-qualification-of-medical-officers.md) *(repealed)*
+- [Section 42: Duties of Medical Officers](sections/0042-duties-of-medical-officers.md) *(repealed)*
+- [Section 43: Hospitals and other institutions of public health](sections/0043-hospitals-and-other-institutions-of-public-health.md) *(repealed)*
+
+*Prisons and Police*
+
+- [Section 44: Establishment of prisons](sections/0044-establishment-of-prisons.md) *(repealed)*
+- [Section 45: Island may be appointed as a prison](sections/0045-island-may-be-appointed-as-a-prison.md) *(repealed)*
+- [Section 46: Gaoler to be appointed by the Governor](sections/0046-gaoler-to-be-appointed-by-the-governor.md) *(repealed)*
+- [Section 47: Removal from one prison to another](sections/0047-removal-from-one-prison-to-another.md) *(repealed)*
+- [Section 48: Temporary confinement elsewhere than in prison](sections/0048-temporary-confinement-elsewhere-than-in-prison.md) *(repealed)*
+- [Section 49: Compulsory labour in lieu of imprisonment](sections/0049-compulsory-labour-in-lieu-of-imprisonment.md) *(repealed)*
+- [Section 50: Appointment of police](sections/0050-appointment-of-police.md) *(repealed)*
+
+*Education*
+
+- [Section 51: Establishment of public schools](sections/0051-establishment-of-public-schools.md) *(repealed)*
+
+*Communication between the Islands*
+
+- [Section 52: Acquisition and use of ship for the public service](sections/0052-acquisition-and-use-of-ship-for-the-public-service.md) *(repealed)*
+
+*Regulations*
+
+- [Section 53: Governor in Council may make regulations for the peace, order, and good government of the Cook Islands](sections/0053-governor-in-council-may-make-regulations-for-the-peace-order-and-good.md) *(repealed)*
+- [Section 54: Regulations must be consistent with statute law](sections/0054-regulations-must-be-consistent-with-statute-law.md) *(repealed)*
+- [Section 55: Regulations may impose taxation](sections/0055-regulations-may-impose-taxation.md) *(repealed)*
+- [Section 56: Penalties for breaches of regulations](sections/0056-penalties-for-breaches-of-regulations.md) *(repealed)*
+- [Section 57: Control of imports and exports](sections/0057-control-of-imports-and-exports.md) *(repealed)*
+- [Section 58: Application of regulations](sections/0058-application-of-regulations.md) *(repealed)*
 
 ### Part 2: Island Councils
 
-- [Section 59](sections/0059.md) *(repealed)*
-- [Section 60](sections/0060.md) *(repealed)*
-- [Section 61](sections/0061.md) *(repealed)*
-- [Section 62](sections/0062.md) *(repealed)*
-- [Section 63](sections/0063.md) *(repealed)*
-- [Section 64](sections/0064.md) *(repealed)*
-- [Section 65](sections/0065.md) *(repealed)*
-- [Section 66](sections/0066.md) *(repealed)*
-- [Section 67](sections/0067.md) *(repealed)*
-- [Section 68](sections/0068.md) *(repealed)*
-- [Section 69](sections/0069.md) *(repealed)*
-- [Section 70](sections/0070.md) *(repealed)*
-- [Section 71](sections/0071.md) *(repealed)*
-- [Section 72](sections/0072.md) *(repealed)*
-- [Section 73](sections/0073.md) *(repealed)*
-- [Section 74](sections/0074.md) *(repealed)*
-- [Section 75](sections/0075.md) *(repealed)*
-- [Section 76](sections/0076.md) *(repealed)*
-- [Section 77](sections/0077.md) *(repealed)*
-- [Section 78](sections/0078.md) *(repealed)*
-- [Section 79](sections/0079.md) *(repealed)*
-- [Section 80](sections/0080.md) *(repealed)*
-- [Section 81](sections/0081.md) *(repealed)*
-- [Section 82](sections/0082.md) *(repealed)*
-- [Section 83](sections/0083.md) *(repealed)*
-- [Section 84](sections/0084.md) *(repealed)*
+
+*Constitution of Island councils*
+
+- [Section 59: Island Councils of Rarotonga and Niue](sections/0059-island-councils-of-rarotonga-and-niue.md) *(repealed)*
+- [Section 60: Governor in Council may establish other Island Councils](sections/0060-governor-in-council-may-establish-other-island-councils.md) *(repealed)*
+- [Section 61: Abolition of Island Councils](sections/0061-abolition-of-island-councils.md) *(repealed)*
+- [Section 62: Membership of Island Councils](sections/0062-membership-of-island-councils.md) *(repealed)*
+- [Section 63: Payment of members of Island Councils](sections/0063-payment-of-members-of-island-councils.md) *(repealed)*
+- [Section 64: Regulations as to elective membership.](sections/0064-regulations-as-to-elective-membership.md) *(repealed)*
+- [Section 65: Nominated members of Island Councils](sections/0065-nominated-members-of-island-councils.md) *(repealed)*
+- [Section 66: *Ex officio* members of Island Councils](sections/0066-ex-officio-members-of-island-councils.md) *(repealed)*
+- [Section 67: Qualification for *ex officio* membership](sections/0067-qualification-for-ex-officio-membership.md) *(repealed)*
+- [Section 68: Women may be members or electors of Island Councils](sections/0068-women-may-be-members-or-electors-of-island-councils.md) *(repealed)*
+- [Section 69: Resident Commissioners and Resident Agents to be members of Island Councils](sections/0069-resident-commissioners-and-resident-agents-to-be-members-of-island-cou.md) *(repealed)*
+
+*Island Ordinances*
+
+- [Section 70: Legislative powers of Island Councils](sections/0070-legislative-powers-of-island-councils.md) *(repealed)*
+- [Section 71: Ordinances must not be repugnant to Acts of Parliament](sections/0071-ordinances-must-not-be-repugnant-to-acts-of-parliament.md) *(repealed)*
+- [Section 72: Maximum penalties imposed by Ordinances](sections/0072-maximum-penalties-imposed-by-ordinances.md) *(repealed)*
+- [Section 73: Duties of Customs not to be imposed](sections/0073-duties-of-customs-not-to-be-imposed.md) *(repealed)*
+- [Section 74: Appropriation of revenues](sections/0074-appropriation-of-revenues.md) *(repealed)*
+- [Section 75: Borrowing of money](sections/0075-borrowing-of-money.md) *(repealed)*
+- [Section 76: Saving of rights of Crown](sections/0076-saving-of-rights-of-crown.md) *(repealed)*
+- [Section 77: Courts of justice](sections/0077-courts-of-justice.md) *(repealed)*
+- [Section 78: Ordinances may deal with matters already dealt with by Acts](sections/0078-ordinances-may-deal-with-matters-already-dealt-with-by-acts.md) *(repealed)*
+- [Section 79: Assent to Ordinances.](sections/0079-assent-to-ordinances.md) *(repealed)*
+- [Section 80: Reservation of Ordinances](sections/0080-reservation-of-ordinances.md) *(repealed)*
+- [Section 81: Assent of Resident Commissioner](sections/0081-assent-of-resident-commissioner.md) *(repealed)*
+- [Section 82: Commencement of Ordinances so assented to](sections/0082-commencement-of-ordinances-so-assented-to.md) *(repealed)*
+- [Section 83: Transmission of reserved Ordinances to Minister](sections/0083-transmission-of-reserved-ordinances-to-minister.md) *(repealed)*
+- [Section 84: Assent of Governor](sections/0084-assent-of-governor.md) *(repealed)*
 - [Section 84A](sections/0084a.md) *(repealed)*
 - [Section 84B](sections/0084b.md) *(repealed)*
-- [Section 85](sections/0085.md) *(repealed)*
+- [Section 85: Commencement of Ordinances so assented to](sections/0085-commencement-of-ordinances-so-assented-to.md) *(repealed)*
 - [Section 85A](sections/0085a.md) *(repealed)*
-- [Section 86](sections/0086.md) *(repealed)*
-- [Section 87](sections/0087.md) *(repealed)*
-- [Section 88](sections/0088.md) *(repealed)*
-- [Section 89](sections/0089.md) *(repealed)*
-- [Section 90](sections/0090.md) *(repealed)*
-- [Section 91](sections/0091.md) *(repealed)*
-- [Section 92](sections/0092.md) *(repealed)*
-- [Section 93](sections/0093.md) *(repealed)*
-- [Section 94](sections/0094.md) *(repealed)*
-- [Section 95](sections/0095.md) *(repealed)*
-- [Section 96](sections/0096.md) *(repealed)*
-- [Section 97](sections/0097.md) *(repealed)*
-- [Section 98](sections/0098.md) *(repealed)*
-- [Section 99](sections/0099.md) *(repealed)*
-- [Section 100](sections/0100.md) *(repealed)*
+- [Section 86: Mode of Governor's assent](sections/0086-mode-of-governor-s-assent.md) *(repealed)*
+- [Section 87: Transmission of Ordinances after assent of Resident Commissioner](sections/0087-transmission-of-ordinances-after-assent-of-resident-commissioner.md) *(repealed)*
+- [Section 88: Disallowance of Ordinances](sections/0088-disallowance-of-ordinances.md) *(repealed)*
+- [Section 89: Effect of disallowance](sections/0089-effect-of-disallowance.md) *(repealed)*
+- [Section 90: Language of Ordinances](sections/0090-language-of-ordinances.md) *(repealed)*
+- [Section 91: Validity of Ordinances](sections/0091-validity-of-ordinances.md) *(repealed)*
+
+*Procedure of Island Councils*
+
+- [Section 92: Meetings of Island Councils](sections/0092-meetings-of-island-councils.md) *(repealed)*
+- [Section 93: President of Council](sections/0093-president-of-council.md) *(repealed)*
+- [Section 94: Election of temporary President](sections/0094-election-of-temporary-president.md) *(repealed)*
+- [Section 95: President's right of voting](sections/0095-president-s-right-of-voting.md) *(repealed)*
+- [Section 96: Quorum of Council](sections/0096-quorum-of-council.md) *(repealed)*
+- [Section 97: Presence of President necessary](sections/0097-presence-of-president-necessary.md) *(repealed)*
+- [Section 98: Rules of procedure](sections/0098-rules-of-procedure.md) *(repealed)*
+- [Section 99: Disorderly conduct at meetings](sections/0099-disorderly-conduct-at-meetings.md) *(repealed)*
+- [Section 100: Clerks of Island Councils](sections/0100-clerks-of-island-councils.md) *(repealed)*
 
 ### Part 3: The High Court of the Cook Islands
 
-> The heading Jurisdiction of the High Court was repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).
+> Heading: repealed, on 23 November 1982, by section 2 of the Cook Islands Amendment Act 1982 (1982 No 65).
 
 
 *Constitution of the High Court*
 
-- [Section 101](sections/0101.md) *(repealed)*
-- [Section 102](sections/0102.md) *(repealed)*
-- [Section 103](sections/0103.md) *(repealed)*
-- [Section 104](sections/0104.md) *(repealed)*
-- [Section 105](sections/0105.md) *(repealed)*
-- [Section 106](sections/0106.md) *(repealed)*
+- [Section 101: High Court established](sections/0101-high-court-established.md) *(repealed)*
+- [Section 102: Identity of High Court with former of the same name](sections/0102-identity-of-high-court-with-former-of-the-same-name.md) *(repealed)*
+- [Section 103: Judges of the High Court](sections/0103-judges-of-the-high-court.md) *(repealed)*
+- [Section 104: Tenure and salaries of Judges](sections/0104-tenure-and-salaries-of-judges.md) *(repealed)*
+- [Section 105: Stations of Judges](sections/0105-stations-of-judges.md) *(repealed)*
+- [Section 106: Acting Judges of the High Court](sections/0106-acting-judges-of-the-high-court.md) *(repealed)*
 - [Section 107: Powers of Judges](sections/0107-powers-of-judges.md) *(repealed)*
-- [Section 108](sections/0108.md) *(repealed)*
-- [Section 108A](sections/0108a.md) *(repealed)*
+- [Section 108: Commissioners of the High Court](sections/0108-commissioners-of-the-high-court.md) *(repealed)*
+- [Section 108A: Justices of the Peace](sections/0108a-justices-of-the-peace.md) *(repealed)*
 - [Section 109: Registrars of the High Court](sections/0109-registrars-of-the-high-court.md) *(repealed)*
 - [Section 110: Deputy Registrars](sections/0110-deputy-registrars.md) *(repealed)*
 - [Section 111: Administrative officers](sections/0111-administrative-officers.md) *(repealed)*
@@ -190,9 +220,9 @@
 
 ### Part 4: The High Court of New Zealand
 
-> The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+> Part 4 heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 
-> The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+> Heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 
 
 *Jurisdiction of the High Court in the Cook Islands*
@@ -208,22 +238,22 @@
 
 *Appeals from the High Court and Land Court*
 
-- [Section 157](sections/0157.md) *(repealed)*
+- [Section 157: Jurisdiction of Supreme Court on appeal from the High Court](sections/0157-jurisdiction-of-supreme-court-on-appeal-from-the-high-court.md) *(repealed)*
 - [Section 158: Order granting leave to appeal](sections/0158-order-granting-leave-to-appeal.md) *(repealed)*
 - [Section 159: Transmission of record](sections/0159-transmission-of-record.md) *(repealed)*
 - [Section 160: Dismissal of appeal for non-prosecution](sections/0160-dismissal-of-appeal-for-non-prosecution.md) *(repealed)*
 - [Section 161: Procedure on appeal](sections/0161-procedure-on-appeal.md) *(repealed)*
-- [Section 162](sections/0162.md) *(repealed)*
+- [Section 162: Special leave to appeal may be granted by Supreme Court](sections/0162-special-leave-to-appeal-may-be-granted-by-supreme-court.md) *(repealed)*
 - [Section 163: Powers of the Supreme Court on appeal](sections/0163-powers-of-the-supreme-court-on-appeal.md) *(repealed)*
 - [Section 164: Evidence on appeal](sections/0164-evidence-on-appeal.md) *(repealed)*
 - [Section 165: Stay of execution](sections/0165-stay-of-execution.md) *(repealed)*
 - [Section 166: Release of appellant from custody](sections/0166-release-of-appellant-from-custody.md) *(repealed)*
 - [Section 167: Appeal not to be allowed for irregularities in procedure](sections/0167-appeal-not-to-be-allowed-for-irregularities-in-procedure.md) *(repealed)*
 - [Section 168: Right of audience on appeal](sections/0168-right-of-audience-on-appeal.md) *(repealed)*
-- [Section 169](sections/0169.md) *(repealed)*
-- [Section 170](sections/0170.md) *(repealed)*
+- [Section 169: Transmission of order of Supreme Court on appeal](sections/0169-transmission-of-order-of-supreme-court-on-appeal.md) *(repealed)*
+- [Section 170: No appeal to the Court of Appeal](sections/0170-no-appeal-to-the-court-of-appeal.md) *(repealed)*
 - [Section 171: Certiorari, mandamus, and prohibition taken away](sections/0171-certiorari-mandamus-and-prohibition-taken-away.md) *(repealed)*
-- [Section 172](sections/0172.md) *(repealed)*
+- [Section 172: Appeals to Supreme Court from Native Land Court](sections/0172-appeals-to-supreme-court-from-native-land-court.md) *(repealed)*
 
 *Enforcement in the Cook Islands of judgments of New Zealand courts*
 
@@ -236,145 +266,154 @@
 
 ### Part 5: Criminal offences
 
-- [Section 176](sections/0176.md) *(repealed)*
-- [Section 177](sections/0177.md) *(repealed)*
-- [Section 178](sections/0178.md) *(repealed)*
-- [Section 179](sections/0179.md) *(repealed)*
-- [Section 180](sections/0180.md) *(repealed)*
-- [Section 181](sections/0181.md) *(repealed)*
-- [Section 182](sections/0182.md) *(repealed)*
-- [Section 183](sections/0183.md) *(repealed)*
-- [Section 184](sections/0184.md) *(repealed)*
-- [Section 185](sections/0185.md) *(repealed)*
-- [Section 186](sections/0186.md) *(repealed)*
-- [Section 187](sections/0187.md) *(repealed)*
-- [Section 188](sections/0188.md) *(repealed)*
-- [Section 189](sections/0189.md) *(repealed)*
-- [Section 190](sections/0190.md) *(repealed)*
-- [Section 191](sections/0191.md) *(repealed)*
-- [Section 192](sections/0192.md) *(repealed)*
-- [Section 193](sections/0193.md) *(repealed)*
-- [Section 194](sections/0194.md) *(repealed)*
-- [Section 195](sections/0195.md) *(repealed)*
-- [Section 196](sections/0196.md) *(repealed)*
-- [Section 197](sections/0197.md) *(repealed)*
-- [Section 198](sections/0198.md) *(repealed)*
-- [Section 199](sections/0199.md) *(repealed)*
-- [Section 200](sections/0200.md) *(repealed)*
-- [Section 201](sections/0201.md) *(repealed)*
-- [Section 202](sections/0202.md) *(repealed)*
-- [Section 203](sections/0203.md) *(repealed)*
-- [Section 204](sections/0204.md) *(repealed)*
-- [Section 205](sections/0205.md) *(repealed)*
-- [Section 206](sections/0206.md) *(repealed)*
-- [Section 207](sections/0207.md) *(repealed)*
-- [Section 208](sections/0208.md) *(repealed)*
-- [Section 209](sections/0209.md) *(repealed)*
-- [Section 210](sections/0210.md) *(repealed)*
-- [Section 211](sections/0211.md) *(repealed)*
-- [Section 212](sections/0212.md) *(repealed)*
-- [Section 213](sections/0213.md) *(repealed)*
-- [Section 214](sections/0214.md) *(repealed)*
-- [Section 215](sections/0215.md) *(repealed)*
-- [Section 216](sections/0216.md) *(repealed)*
-- [Section 217](sections/0217.md) *(repealed)*
-- [Section 218](sections/0218.md) *(repealed)*
-- [Section 219](sections/0219.md) *(repealed)*
-- [Section 220](sections/0220.md) *(repealed)*
-- [Section 221](sections/0221.md) *(repealed)*
-- [Section 222](sections/0222.md) *(repealed)*
-- [Section 223](sections/0223.md) *(repealed)*
-- [Section 224](sections/0224.md) *(repealed)*
-- [Section 225](sections/0225.md) *(repealed)*
-- [Section 226](sections/0226.md) *(repealed)*
-- [Section 227](sections/0227.md) *(repealed)*
-- [Section 228](sections/0228.md) *(repealed)*
-- [Section 229](sections/0229.md) *(repealed)*
-- [Section 230](sections/0230.md) *(repealed)*
-- [Section 231](sections/0231.md) *(repealed)*
-- [Section 232](sections/0232.md) *(repealed)*
-- [Section 233](sections/0233.md) *(repealed)*
-- [Section 234](sections/0234.md) *(repealed)*
-- [Section 235](sections/0235.md) *(repealed)*
-- [Section 236](sections/0236.md) *(repealed)*
-- [Section 237](sections/0237.md) *(repealed)*
-- [Section 238](sections/0238.md) *(repealed)*
-- [Section 239](sections/0239.md) *(repealed)*
-- [Section 240](sections/0240.md) *(repealed)*
-- [Section 241](sections/0241.md) *(repealed)*
-- [Section 242](sections/0242.md) *(repealed)*
-- [Section 243](sections/0243.md) *(repealed)*
-- [Section 244](sections/0244.md) *(repealed)*
-- [Section 245](sections/0245.md) *(repealed)*
-- [Section 246](sections/0246.md) *(repealed)*
-- [Section 247](sections/0247.md) *(repealed)*
-- [Section 248](sections/0248.md) *(repealed)*
-- [Section 249](sections/0249.md) *(repealed)*
-- [Section 250](sections/0250.md) *(repealed)*
-- [Section 251](sections/0251.md) *(repealed)*
-- [Section 252](sections/0252.md) *(repealed)*
-- [Section 253](sections/0253.md) *(repealed)*
-- [Section 254](sections/0254.md) *(repealed)*
-- [Section 255](sections/0255.md) *(repealed)*
-- [Section 256](sections/0256.md) *(repealed)*
-- [Section 257](sections/0257.md) *(repealed)*
-- [Section 258](sections/0258.md) *(repealed)*
-- [Section 259](sections/0259.md) *(repealed)*
-- [Section 260](sections/0260.md) *(repealed)*
-- [Section 261](sections/0261.md) *(repealed)*
+- [Section 176: Treason](sections/0176-treason.md) *(repealed)*
+- [Section 177: Inciting to mutiny](sections/0177-inciting-to-mutiny.md) *(repealed)*
+- [Section 178: Murder](sections/0178-murder.md) *(repealed)*
+- [Section 179: Manslaughter](sections/0179-manslaughter.md) *(repealed)*
+- [Section 180: "Omission" defined](sections/0180-omission-defined.md) *(repealed)*
+- [Section 181: Omissions dangerous to life](sections/0181-omissions-dangerous-to-life.md) *(repealed)*
+- [Section 182: Omission to supply the necessaries of life](sections/0182-omission-to-supply-the-necessaries-of-life.md) *(repealed)*
+- [Section 183: Liability of persons having charge of dangerous things](sections/0183-liability-of-persons-having-charge-of-dangerous-things.md) *(repealed)*
+- [Section 184: Hastening death](sections/0184-hastening-death.md) *(repealed)*
+- [Section 185: Indirect cause of death](sections/0185-indirect-cause-of-death.md) *(repealed)*
+- [Section 186: Attempted murder](sections/0186-attempted-murder.md) *(repealed)*
+- [Section 187: Conspiracy and inciting to murder](sections/0187-conspiracy-and-inciting-to-murder.md) *(repealed)*
+- [Section 188: Attempted suicide](sections/0188-attempted-suicide.md) *(repealed)*
+- [Section 189: Counselling suicide](sections/0189-counselling-suicide.md) *(repealed)*
+- [Section 190: Concealment of birth](sections/0190-concealment-of-birth.md) *(repealed)*
+- [Section 191: Grievous bodily harm](sections/0191-grievous-bodily-harm.md) *(repealed)*
+- [Section 192: Actual bodily harm](sections/0192-actual-bodily-harm.md) *(repealed)*
+- [Section 193: Omissions resulting in bodily harm](sections/0193-omissions-resulting-in-bodily-harm.md) *(repealed)*
+- [Section 194: Indecent assault](sections/0194-indecent-assault.md) *(repealed)*
+- [Section 195: Assault](sections/0195-assault.md) *(repealed)*
+- [Section 196: Rape](sections/0196-rape.md) *(repealed)*
+- [Section 197: Carnal knowledge of girls under twelve years of age](sections/0197-carnal-knowledge-of-girls-under-twelve-years-of-age.md) *(repealed)*
+- [Section 198: Carnal knowledge of girls under fifteen years of age](sections/0198-carnal-knowledge-of-girls-under-fifteen-years-of-age.md) *(repealed)*
+- [Section 199: Carnal knowledge of idiots or lunatics](sections/0199-carnal-knowledge-of-idiots-or-lunatics.md) *(repealed)*
+- [Section 200: Adultery by married persons](sections/0200-adultery-by-married-persons.md) *(repealed)*
+- [Section 201: Adultery with married woman](sections/0201-adultery-with-married-woman.md) *(repealed)*
+- [Section 202: Procuring miscarriage of woman or girl](sections/0202-procuring-miscarriage-of-woman-or-girl.md) *(repealed)*
+- [Section 203: Act of woman or girl procuring her own miscarriage](sections/0203-act-of-woman-or-girl-procuring-her-own-miscarriage.md) *(repealed)*
+- [Section 204: Supplying means of miscarriage](sections/0204-supplying-means-of-miscarriage.md) *(repealed)*
+- [Section 205: Bigamy](sections/0205-bigamy.md) *(repealed)*
+- [Section 206: Buggery](sections/0206-buggery.md) *(repealed)*
+- [Section 207: Attempted buggery and indecent assaults on males](sections/0207-attempted-buggery-and-indecent-assaults-on-males.md) *(repealed)*
+- [Section 208: Incest](sections/0208-incest.md) *(repealed)*
+- [Section 209: Indecent acts](sections/0209-indecent-acts.md) *(repealed)*
+- [Section 210: Indecent documents](sections/0210-indecent-documents.md) *(repealed)*
+- [Section 211: Brothels](sections/0211-brothels.md) *(repealed)*
+- [Section 212: Gaming-houses](sections/0212-gaming-houses.md) *(repealed)*
+- [Section 213: Gaming by Natives](sections/0213-gaming-by-natives.md) *(repealed)*
+- [Section 214: Stealing children](sections/0214-stealing-children.md) *(repealed)*
+- [Section 215: Riot](sections/0215-riot.md) *(repealed)*
+- [Section 216: Forcible entry](sections/0216-forcible-entry.md) *(repealed)*
+- [Section 217: Affrays](sections/0217-affrays.md) *(repealed)*
+- [Section 218: Official corruption](sections/0218-official-corruption.md) *(repealed)*
+- [Section 219: Perjury](sections/0219-perjury.md) *(repealed)*
+- [Section 220: Fabricating evidence](sections/0220-fabricating-evidence.md) *(repealed)*
+- [Section 221: Conspiracy to pervert justice](sections/0221-conspiracy-to-pervert-justice.md) *(repealed)*
+- [Section 222: Breaking prison](sections/0222-breaking-prison.md) *(repealed)*
+- [Section 223: Escape](sections/0223-escape.md) *(repealed)*
+- [Section 224: Rescue](sections/0224-rescue.md) *(repealed)*
+- [Section 225: Defamatory libel](sections/0225-defamatory-libel.md) *(repealed)*
+- [Section 226: Punishment of theft](sections/0226-punishment-of-theft.md) *(repealed)*
+- [Section 227: Definition of theft](sections/0227-definition-of-theft.md) *(repealed)*
+- [Section 228: Ineffectual defences to charge of theft](sections/0228-ineffectual-defences-to-charge-of-theft.md) *(repealed)*
+- [Section 229: Extended definition of theft](sections/0229-extended-definition-of-theft.md) *(repealed)*
+- [Section 230: Obtaining money or goods by false pretences to be deemed theft](sections/0230-obtaining-money-or-goods-by-false-pretences-to-be-deemed-theft.md) *(repealed)*
+- [Section 231: Stealing documents](sections/0231-stealing-documents.md) *(repealed)*
+- [Section 232: Receiving stolen goods](sections/0232-receiving-stolen-goods.md) *(repealed)*
+- [Section 233: Robbery](sections/0233-robbery.md) *(repealed)*
+- [Section 234: Breach of trust](sections/0234-breach-of-trust.md) *(repealed)*
+- [Section 235: Menaces](sections/0235-menaces.md) *(repealed)*
+- [Section 236: Witchcraft](sections/0236-witchcraft.md) *(repealed)*
+- [Section 237: Obtaining credit by fraud](sections/0237-obtaining-credit-by-fraud.md) *(repealed)*
+- [Section 238: Accusation of criminal offences](sections/0238-accusation-of-criminal-offences.md) *(repealed)*
+- [Section 239: Conspiracy to defraud](sections/0239-conspiracy-to-defraud.md) *(repealed)*
+- [Section 240: Obtaining execution of valuable securities by fraud](sections/0240-obtaining-execution-of-valuable-securities-by-fraud.md) *(repealed)*
+- [Section 241: Burglary](sections/0241-burglary.md) *(repealed)*
+- [Section 242: Forgery](sections/0242-forgery.md) *(repealed)*
+- [Section 243: Extended definition of forgery](sections/0243-extended-definition-of-forgery.md) *(repealed)*
+- [Section 244: Making counterfeit coin](sections/0244-making-counterfeit-coin.md) *(repealed)*
+- [Section 245: Lightening coin](sections/0245-lightening-coin.md) *(repealed)*
+- [Section 246: Uttering counterfeit coin](sections/0246-uttering-counterfeit-coin.md) *(repealed)*
+- [Section 247: Arson](sections/0247-arson.md) *(repealed)*
+- [Section 248: Wilful mischief to property](sections/0248-wilful-mischief-to-property.md) *(repealed)*
+- [Section 249: Provoking breach of the peace](sections/0249-provoking-breach-of-the-peace.md) *(repealed)*
+- [Section 250: Disorderly conduct in public place](sections/0250-disorderly-conduct-in-public-place.md) *(repealed)*
+- [Section 251: Furious driving](sections/0251-furious-driving.md) *(repealed)*
+- [Section 252: Cattle trespass](sections/0252-cattle-trespass.md) *(repealed)*
+- [Section 253: Obstructing public place](sections/0253-obstructing-public-place.md) *(repealed)*
+- [Section 254: Drunkenness](sections/0254-drunkenness.md) *(repealed)*
+- [Section 255: Prostitution](sections/0255-prostitution.md) *(repealed)*
+- [Section 256: Laying poison](sections/0256-laying-poison.md) *(repealed)*
+- [Section 257: Polluting water](sections/0257-polluting-water.md) *(repealed)*
+- [Section 258: Sale of unwholesome provisions](sections/0258-sale-of-unwholesome-provisions.md) *(repealed)*
+- [Section 259: Insanitary premises](sections/0259-insanitary-premises.md) *(repealed)*
+- [Section 260: Wilful trespass](sections/0260-wilful-trespass.md) *(repealed)*
+- [Section 261: Cruelty to animals](sections/0261-cruelty-to-animals.md) *(repealed)*
 - [Section 262: Falsely trading as an incorporated company](sections/0262-falsely-trading-as-an-incorporated-company.md) *(repealed)*
-- [Section 263](sections/0263.md) *(repealed)*
-- [Section 264](sections/0264.md) *(repealed)*
-- [Section 265](sections/0265.md) *(repealed)*
-- [Section 266](sections/0266.md) *(repealed)*
-- [Section 267](sections/0267.md) *(repealed)*
-- [Section 268](sections/0268.md) *(repealed)*
+- [Section 263: Conspiracy](sections/0263-conspiracy.md) *(repealed)*
+- [Section 264: Attempts](sections/0264-attempts.md) *(repealed)*
+- [Section 265: Inciting](sections/0265-inciting.md) *(repealed)*
+- [Section 266: Parties to offences](sections/0266-parties-to-offences.md) *(repealed)*
+- [Section 267: Common criminal purpose](sections/0267-common-criminal-purpose.md) *(repealed)*
+- [Section 268: Counselling or procuring](sections/0268-counselling-or-procuring.md) *(repealed)*
 - [Section 268A](sections/0268a.md) *(repealed)*
 - [Section 268B](sections/0268b.md) *(repealed)*
-- [Section 269](sections/0269.md) *(repealed)*
-- [Section 270](sections/0270.md) *(repealed)*
-- [Section 271](sections/0271.md) *(repealed)*
+- [Section 269: Common-law defences](sections/0269-common-law-defences.md) *(repealed)*
+- [Section 270: Common-law offences](sections/0270-common-law-offences.md) *(repealed)*
+- [Section 271: Sentence of death](sections/0271-sentence-of-death.md) *(repealed)*
 - [Section 272: Maximum fines and terms of imprisonment](sections/0272-maximum-fines-and-terms-of-imprisonment.md) *(repealed)*
-- [Section 273](sections/0273.md) *(repealed)*
+- [Section 273: Enforcement of fines](sections/0273-enforcement-of-fines.md) *(repealed)*
 - [Section 274: Imprisonment in Cook Islands](sections/0274-imprisonment-in-cook-islands.md) *(repealed)*
 - [Section 275: Transfer of convicted persons to New Zealand](sections/0275-transfer-of-convicted-persons-to-new-zealand.md)
 - [Section 275A: Release of prisoners transferred to New Zealand](sections/0275a-release-of-prisoners-transferred-to-new-zealand.md)
 - [Section 275B: Person conditionally released from imprisonment, or portion of whose sentence is conditionally remitted, may be imprisoned](sections/0275b-person-conditionally-released-from-imprisonment-or-portion-of-whose-se.md)
-- [Section 276](sections/0276.md) *(repealed)*
+- [Section 276: Exile](sections/0276-exile.md) *(repealed)*
 - [Section 277: Cumulative sentences](sections/0277-cumulative-sentences.md) *(repealed)*
 
 ### Part 6: Criminal procedure
 
-- [Section 278: Magistratesm](sections/0278-magistratesm.md) *(repealed)*
+- [Section 278: Magistrates](sections/0278-magistrates.md) *(repealed)*
 - [Section 279: Jurisdiction of High Court](sections/0279-jurisdiction-of-high-court.md) *(repealed)*
 - [Section 280: Felonies and misdemeanours](sections/0280-felonies-and-misdemeanours.md) *(repealed)*
-- [Section 281](sections/0281.md) *(repealed)*
-- [Section 282](sections/0282.md) *(repealed)*
-- [Section 283](sections/0283.md) *(repealed)*
-- [Section 284](sections/0284.md) *(repealed)*
-- [Section 285](sections/0285.md) *(repealed)*
-- [Section 286](sections/0286.md) *(repealed)*
-- [Section 287](sections/0287.md) *(repealed)*
-- [Section 288](sections/0288.md) *(repealed)*
+- [Section 281: Arrest without warrant](sections/0281-arrest-without-warrant.md) *(repealed)*
+- [Section 282: Arrest on warrant of Magistrate](sections/0282-arrest-on-warrant-of-magistrate.md) *(repealed)*
+- [Section 283: Committal by Magistrate for trial](sections/0283-committal-by-magistrate-for-trial.md) *(repealed)*
+
+*Trial by the High Court*
+
+- [Section 284: Information](sections/0284-information.md) *(repealed)*
+- [Section 285: Warrant or summons](sections/0285-warrant-or-summons.md) *(repealed)*
+- [Section 286: Warrant after issue of summons](sections/0286-warrant-after-issue-of-summons.md) *(repealed)*
+- [Section 287: Prisoners brought before Judge of High Court before commencement of prosecution](sections/0287-prisoners-brought-before-judge-of-high-court-before-commencement-of-pr.md) *(repealed)*
+- [Section 288: Remand](sections/0288-remand.md) *(repealed)*
 - [Section 289: Trial of accused in his absence](sections/0289-trial-of-accused-in-his-absence.md) *(repealed)*
-- [Section 290](sections/0290.md) *(repealed)*
-- [Section 291](sections/0291.md) *(repealed)*
-- [Section 292](sections/0292.md) *(repealed)*
-- [Section 293](sections/0293.md) *(repealed)*
-- [Section 294](sections/0294.md) *(repealed)*
-- [Section 295](sections/0295.md) *(repealed)*
-- [Section 296](sections/0296.md) *(repealed)*
-- [Section 297](sections/0297.md) *(repealed)*
-- [Section 298](sections/0298.md) *(repealed)*
-- [Section 299](sections/0299.md) *(repealed)*
+
+*Assessors*
+
+- [Section 290: Constitution of Court on criminal trials](sections/0290-constitution-of-court-on-criminal-trials.md) *(repealed)*
+- [Section 291: Judge with assessors](sections/0291-judge-with-assessors.md) *(repealed)*
+- [Section 292: Judge without assessors](sections/0292-judge-without-assessors.md) *(repealed)*
+- [Section 293: Judge with or without assessors as he thinks fit](sections/0293-judge-with-or-without-assessors-as-he-thinks-fit.md) *(repealed)*
+- [Section 294: Order appointing assessors](sections/0294-order-appointing-assessors.md) *(repealed)*
+- [Section 295: Number and qualifications of assessors](sections/0295-number-and-qualifications-of-assessors.md) *(repealed)*
+- [Section 296: Default of assessors](sections/0296-default-of-assessors.md) *(repealed)*
+- [Section 297: Remuneration of assessors](sections/0297-remuneration-of-assessors.md) *(repealed)*
+- [Section 298: Oath of assessors](sections/0298-oath-of-assessors.md) *(repealed)*
+- [Section 299: Change of assessors](sections/0299-change-of-assessors.md) *(repealed)*
 - [Section 300: Discharge of assessors and new trial](sections/0300-discharge-of-assessors-and-new-trial.md) *(repealed)*
-- [Section 301](sections/0301.md) *(repealed)*
-- [Section 302](sections/0302.md) *(repealed)*
-- [Section 303](sections/0303.md) *(repealed)*
-- [Section 304](sections/0304.md) *(repealed)*
-- [Section 305](sections/0305.md) *(repealed)*
-- [Section 306](sections/0306.md) *(repealed)*
-- [Section 307](sections/0307.md) *(repealed)*
+- [Section 301: Concurrence of assessors](sections/0301-concurrence-of-assessors.md) *(repealed)*
+- [Section 302: Concurrence of Judge](sections/0302-concurrence-of-judge.md) *(repealed)*
+- [Section 303: Sentence](sections/0303-sentence.md) *(repealed)*
+- [Section 304: Concurrence of assessors not necessary except for conviction](sections/0304-concurrence-of-assessors-not-necessary-except-for-conviction.md) *(repealed)*
+
+*Miscellaneous*
+
+- [Section 305: Alternative and cumulative charges](sections/0305-alternative-and-cumulative-charges.md) *(repealed)*
+- [Section 306: Relation between information and conviction](sections/0306-relation-between-information-and-conviction.md) *(repealed)*
+- [Section 307: Withdrawal of information](sections/0307-withdrawal-of-information.md) *(repealed)*
 - [Section 308: Drawing up of conviction](sections/0308-drawing-up-of-conviction.md) *(repealed)*
 - [Section 309: Defects of information, summons, or warrant](sections/0309-defects-of-information-summons-or-warrant.md) *(repealed)*
 - [Section 310: Payment of witnesses](sections/0310-payment-of-witnesses.md) *(repealed)*
@@ -388,17 +427,17 @@
 
 ### Part 7: Law of evidence
 
-- [Section 315](sections/0315.md) *(repealed)*
-- [Section 316](sections/0316.md) *(repealed)*
-- [Section 317](sections/0317.md) *(repealed)*
-- [Section 318](sections/0318.md) *(repealed)*
-- [Section 319](sections/0319.md) *(repealed)*
-- [Section 320](sections/0320.md) *(repealed)*
-- [Section 321](sections/0321.md) *(repealed)*
-- [Section 322](sections/0322.md) *(repealed)*
-- [Section 323](sections/0323.md) *(repealed)*
-- [Section 324](sections/0324.md) *(repealed)*
-- [Section 325](sections/0325.md) *(repealed)*
+- [Section 315: Definitions](sections/0315-definitions.md) *(repealed)*
+- [Section 316: Discretionary power of admitting evidence](sections/0316-discretionary-power-of-admitting-evidence.md) *(repealed)*
+- [Section 317: Discretionary power of rejecting evidence](sections/0317-discretionary-power-of-rejecting-evidence.md) *(repealed)*
+- [Section 318: All witnesses competent](sections/0318-all-witnesses-competent.md) *(repealed)*
+- [Section 319: Evidence of parties and their husbands and wives](sections/0319-evidence-of-parties-and-their-husbands-and-wives.md) *(repealed)*
+- [Section 320: Evidence of accused persons and their husbands and wives](sections/0320-evidence-of-accused-persons-and-their-husbands-and-wives.md) *(repealed)*
+- [Section 321: Cross-examination as to credit](sections/0321-cross-examination-as-to-credit.md) *(repealed)*
+- [Section 322: Criminating questions](sections/0322-criminating-questions.md) *(repealed)*
+- [Section 323: Evidence of prisoners](sections/0323-evidence-of-prisoners.md) *(repealed)*
+- [Section 324: Judicial notice](sections/0324-judicial-notice.md) *(repealed)*
+- [Section 325: Judicial notice](sections/0325-judicial-notice.md) *(repealed)*
 - [Section 326: Power to administer oaths](sections/0326-power-to-administer-oaths.md)
 - [Section 327: Form of oath](sections/0327-form-of-oath.md)
 - [Section 328: Making of oath](sections/0328-making-of-oath.md)
@@ -408,6 +447,8 @@
 - [Section 332: Necessity of oath](sections/0332-necessity-of-oath.md)
 
 ### Part 8: Extradition
+
+> Heading: inserted, on 6 October 1965, by section 18(1) of the Extradition Act 1965 (1965 No 44).
 
 
 *Extradition from the Cook Islands to New Zealand*
@@ -434,7 +475,7 @@
 *Removal from one island to another*
 
 - [Section 348: Prisoners may be removed from one island to another](sections/0348-prisoners-may-be-removed-from-one-island-to-another.md)
-- [Section 349](sections/0349.md) *(repealed)*
+- [Section 349: Place of trial of offenders in the Cook Islands](sections/0349-place-of-trial-of-offenders-in-the-cook-islands.md) *(repealed)*
 
 *Application of Extradition Act to Cook Islands*
 
@@ -445,9 +486,9 @@
 > Part 9: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).
 
 - [Section 350: Crown proceedings in the Cook Islands](sections/0350-crown-proceedings-in-the-cook-islands.md) *(repealed)*
-- [Section 351](sections/0351.md) *(repealed)*
-- [Section 352](sections/0352.md) *(repealed)*
-- [Section 353](sections/0353.md) *(repealed)*
+- [Section 351: Authority of Attorney-General and Solicitor-General](sections/0351-authority-of-attorney-general-and-solicitor-general.md) *(repealed)*
+- [Section 352: Prosecution of claim by His Majesty](sections/0352-prosecution-of-claim-by-his-majesty.md) *(repealed)*
+- [Section 353: Warrant to sue in the name and on behalf of His Majesty](sections/0353-warrant-to-sue-in-the-name-and-on-behalf-of-his-majesty.md) *(repealed)*
 
 ### Part 10: Crown land
 
@@ -486,10 +527,10 @@
 
 *Constitution of the Land Court*
 
-- [Section 367](sections/0367.md) *(repealed)*
-- [Section 368](sections/0368.md) *(repealed)*
-- [Section 369](sections/0369.md) *(repealed)*
-- [Section 370](sections/0370.md) *(repealed)*
+- [Section 367: Native Land Court established](sections/0367-native-land-court-established.md) *(repealed)*
+- [Section 368: Native Land Court identical with Cook Islands Land Titles Court](sections/0368-native-land-court-identical-with-cook-islands-land-titles-court.md) *(repealed)*
+- [Section 369: Judges of Native Land Court](sections/0369-judges-of-native-land-court.md) *(repealed)*
+- [Section 370: Appointment and tenure](sections/0370-appointment-and-tenure.md) *(repealed)*
 - [Section 371: Registrars of the Land Court](sections/0371-registrars-of-the-land-court.md) *(repealed)*
 - [Section 372: Deputy Registrars](sections/0372-deputy-registrars.md) *(repealed)*
 - [Section 373: Offices of Land Court](sections/0373-offices-of-land-court.md) *(repealed)*
@@ -517,11 +558,11 @@
 
 *Orders*
 
-- [Section 394](sections/0394.md) *(repealed)*
+- [Section 394: Drawing up of orders](sections/0394-drawing-up-of-orders.md) *(repealed)*
 - [Section 395: Partition orders](sections/0395-partition-orders.md) *(repealed)*
 - [Section 396: Orders in respect of deceased persons](sections/0396-orders-in-respect-of-deceased-persons.md) *(repealed)*
 - [Section 397: Orders bind all persons interested](sections/0397-orders-bind-all-persons-interested.md) *(repealed)*
-- [Section 398](sections/0398.md) *(repealed)*
+- [Section 398: Orders to be in duplicate](sections/0398-orders-to-be-in-duplicate.md) *(repealed)*
 - [Section 399: Validity of orders](sections/0399-validity-of-orders.md) *(repealed)*
 
 *Contempt of the Land Court*
@@ -718,7 +759,7 @@
 
 - [Section 508: Prohibited degrees of consanguinity](sections/0508-prohibited-degrees-of-consanguinity.md) *(repealed)*
 - [Section 509: Marriages to take place before marriage officer](sections/0509-marriages-to-take-place-before-marriage-officer.md) *(repealed)*
-- [Section 510: *Marriage officer* defined](sections/0510-marriage-officer-defined.md) *(repealed)*
+- [Section 510: Marriage officer defined](sections/0510-marriage-officer-defined.md) *(repealed)*
 - [Section 511: Appointment of marriage officers](sections/0511-appointment-of-marriage-officers.md) *(repealed)*
 - [Section 512: Offence](sections/0512-offence.md) *(repealed)*
 - [Section 513: Notice of marriage](sections/0513-notice-of-marriage.md) *(repealed)*
@@ -738,7 +779,7 @@
 - [Section 524: Jurisdiction of High Court](sections/0524-jurisdiction-of-high-court.md) *(repealed)*
 - [Section 525: Limitation of jurisdiction](sections/0525-limitation-of-jurisdiction.md) *(repealed)*
 - [Section 526: Nullity of marriage](sections/0526-nullity-of-marriage.md) *(repealed)*
-- [Section 527](sections/0527.md) *(repealed)*
+- [Section 527: Grounds of divorce](sections/0527-grounds-of-divorce.md) *(repealed)*
 - [Section 528: Grounds of refusal of divorce](sections/0528-grounds-of-refusal-of-divorce.md) *(repealed)*
 - [Section 529: Domicile of deserted wife](sections/0529-domicile-of-deserted-wife.md) *(repealed)*
 - [Section 530](sections/0530.md) *(repealed)*
@@ -843,25 +884,25 @@
 - [Section 591: Detention of accused persons acquitted on ground of insanity](sections/0591-detention-of-accused-persons-acquitted-on-ground-of-insanity.md) *(repealed)*
 - [Section 592: Discharge](sections/0592-discharge.md) *(repealed)*
 - [Section 593: Orders of medical custody of criminal lunatics](sections/0593-orders-of-medical-custody-of-criminal-lunatics.md)
-- [Section 594](sections/0594.md) *(repealed)*
+- [Section 594: The defence of insanity in criminal prosecutions](sections/0594-the-defence-of-insanity-in-criminal-prosecutions.md) *(repealed)*
 
 ### Part 22: Intoxicating liquor
 
-- [Section 595](sections/0595.md) *(repealed)*
-- [Section 596](sections/0596.md) *(repealed)*
-- [Section 597](sections/0597.md) *(repealed)*
-- [Section 598](sections/0598.md) *(repealed)*
-- [Section 599](sections/0599.md) *(repealed)*
-- [Section 600](sections/0600.md) *(repealed)*
-- [Section 601](sections/0601.md) *(repealed)*
-- [Section 602](sections/0602.md) *(repealed)*
-- [Section 603](sections/0603.md) *(repealed)*
+- [Section 595: Manufacture of intoxicating liquor prohibited](sections/0595-manufacture-of-intoxicating-liquor-prohibited.md) *(repealed)*
+- [Section 596: Importation of intoxicating liquor prohibited](sections/0596-importation-of-intoxicating-liquor-prohibited.md) *(repealed)*
+- [Section 597: Persons in New Zealand concerned in importation of intoxicating liquor into Cook Islands guilty of an offence.](sections/0597-persons-in-new-zealand-concerned-in-importation-of-intoxicating-liquor.md) *(repealed)*
+- [Section 598: Sale of intoxicating liquor prohibited](sections/0598-sale-of-intoxicating-liquor-prohibited.md) *(repealed)*
+- [Section 599: Giving intoxicating liquor to a Native prohibited](sections/0599-giving-intoxicating-liquor-to-a-native-prohibited.md) *(repealed)*
+- [Section 600: Soliciting or receiving orders for intoxicating liquor prohibited](sections/0600-soliciting-or-receiving-orders-for-intoxicating-liquor-prohibited.md) *(repealed)*
+- [Section 601: Packages of intoxicating liquor to be marked as such](sections/0601-packages-of-intoxicating-liquor-to-be-marked-as-such.md) *(repealed)*
+- [Section 602: Resident Commissioner may import liquor for sale or for public purposes](sections/0602-resident-commissioner-may-import-liquor-for-sale-or-for-public-purpose.md) *(repealed)*
+- [Section 603: "Intoxicating liquor" defined](sections/0603-intoxicating-liquor-defined.md) *(repealed)*
 
 ### Part 23: Roads
 
 > Part 23: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).
 
-- [Section 604: *Road* defined](sections/0604-road-defined.md) *(repealed)*
+- [Section 604: Road defined](sections/0604-road-defined.md) *(repealed)*
 - [Section 605: Existing roads](sections/0605-existing-roads.md) *(repealed)*
 - [Section 606: Proclamation of existing roads](sections/0606-proclamation-of-existing-roads.md) *(repealed)*
 - [Section 607: Proclamation of new roads](sections/0607-proclamation-of-new-roads.md) *(repealed)*
@@ -886,7 +927,7 @@
 - [Section 620: Other enactments in force in Cook Islands to be read subject to this Act](sections/0620-other-enactments-in-force-in-cook-islands-to-be-read-subject-to-this-a.md) *(repealed)*
 - [Section 621: Criminal procedure in Cook Islands](sections/0621-criminal-procedure-in-cook-islands.md) *(repealed)*
 - [Section 622: Acts Interpretation Act in force in Cook Islands](sections/0622-acts-interpretation-act-in-force-in-cook-islands.md) *(repealed)*
-- [Section 623](sections/0623.md) *(repealed)*
+- [Section 623: Administration Act 1908, in force in Cook Islands](sections/0623-administration-act-1908-in-force-in-cook-islands.md) *(repealed)*
 - [Section 624: Arbitration Act in force in Cook Islands](sections/0624-arbitration-act-in-force-in-cook-islands.md) *(repealed)*
 - [Section 625: Bills of Exchange Act in force in Cook Islands](sections/0625-bills-of-exchange-act-in-force-in-cook-islands.md) *(repealed)*
 - [Section 626: Chattels Transfer Act in force in Cook Islands](sections/0626-chattels-transfer-act-in-force-in-cook-islands.md) *(repealed)*
@@ -909,9 +950,9 @@
 
 *Miscellaneous rules of law*
 
-- [Section 642](sections/0642.md) *(repealed)*
-- [Section 643](sections/0643.md) *(repealed)*
-- [Section 644](sections/0644.md) *(repealed)*
+- [Section 642: Legal status of married women](sections/0642-legal-status-of-married-women.md) *(repealed)*
+- [Section 643: Joint liability](sections/0643-joint-liability.md) *(repealed)*
+- [Section 644: Contracts of guarantee](sections/0644-contracts-of-guarantee.md) *(repealed)*
 - [Section 645: Contracts by Natives](sections/0645-contracts-by-natives.md) *(repealed)*
 - [Section 646: Securities given by Natives](sections/0646-securities-given-by-natives.md) *(repealed)*
 - [Section 647: Employer's liability](sections/0647-employer-s-liability.md) *(repealed)*

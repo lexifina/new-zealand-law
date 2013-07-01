@@ -4,4 +4,4 @@ Any person against whom an order of return to New Zealand has been so made shall
 
 ## History
 
-- Section 338 of the Cook Islands Act 1915 was substituted, as from 22 December 1980, by section 2 Cook Islands Amendment Act 1980 (1980 No 107).
+- Section 338: replaced, on 22 December 1980, by section 2 of the Cook Islands Amendment Act 1980 (1980 No 107).

@@ -8,17 +8,17 @@
 
 - **(4)** Where, after any person condemned to death has been brought to New Zealand under the foregoing provisions of this section,—
 
-  - **(a)** The sentence of death has been commuted to a sentence of imprisonment; or
+  - **(a)** the sentence of death has been commuted to a sentence of imprisonment; or
 
-  - **(b)** The High Court has on appeal substituted for the conviction for the offence in respect of which that person was condemned to death a conviction for some other offence and has imposed a sentence of imprisonment in respect thereof,—
+  - **(b)** the High Court has on appeal substituted for the conviction for the offence in respect of which that person was condemned to death a conviction for some other offence and has imposed a sentence of imprisonment in respect thereof,—
 
-  the sentence of imprisonment may, by further warrant under the hand of the High Commissioner and the Seal of the Cook Islands, be carried into effect in some prison in New Zealand under the provisions of subsection (5) of this section.
+  the sentence of imprisonment may, by further warrant under the hand of the High Commissioner and the Seal of the Cook Islands, be carried into effect in some prison in New Zealand under the provisions of subsection (5).
 
 - **(5)** Where any person brought to New Zealand under the provisions of this section is imprisoned in New Zealand under any of the foregoing provisions of this section,—
 
-  - **(a)** The period during which he has been in custody since the sentence was imposed in the Cook Islands until his delivery to the Superintendent in New Zealand shall for all purposes be computed as part of the term of his imprisonment:
+  - **(a)** the period during which he has been in custody since the sentence was imposed in the Cook Islands until his delivery to the Superintendent in New Zealand shall for all purposes be computed as part of the term of his imprisonment:
 
-  - **(b)** Subject to the provisions of section 275A of this Act he shall be imprisoned in New Zealand in the same manner in all respects and shall be subject in all respects to the same laws, as far as applicable, as if he had been sentenced by the High Court of New Zealand to imprisonment for the like offence, or committed to prison by that Court on the like grounds.
+  - **(b)** subject to the provisions of section 275A he shall be imprisoned in New Zealand in the same manner in all respects and shall be subject in all respects to the same laws, as far as applicable, as if he had been sentenced by the High Court of New Zealand to imprisonment for the like offence, or committed to prison by that Court on the like grounds.
 
 - **(6)**
 
@@ -26,10 +26,11 @@
 
 ## History
 
-- This section was substituted for the original section 275 by section 7 of the Cook Islands Amendment Act 1956.
-- In subsections (1) and (4) the words in double square brackets were substituted for the words a Resident Commissioner by section 2(1) of the Cook Islands Amendment Act 1966, and the words or the Seal of Niue, as the case may require (as inserted by section 95(1) of the Cook Islands Amendment Act 1957) were omitted by section 2(1) of the Cook Islands Amendment Act 1966.
-- The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
-- In subsection (5)(b) the words in double square brackets were inserted by section 7(2)(a) of the Cook Islands Amendment Act 1962.
-- In subsection (5) a proviso was omitted by section 7(2)(b) of the Cook Islands Amendment Act 1962.
-- Section 275(6) was repealed by section 7(2)(b) of the Cook Islands Amendment Act 1962.
-- Section 275(7) was repealed by section 7(2)(b) of the Cook Islands Amendment Act 1962.
+- Section 275: replaced, on 25 October 1956, by section 7 of the Cook Islands Amendment Act 1956 (1956 No 27).
+- Section 275: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 275(1): amended, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 275(4): amended, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 275(5)﻿(b): amended, on 5 December 1962, by section 7(2)﻿(a) of the Cook Islands Amendment Act 1962 (1962 No 40).
+- Section 275(5)﻿(b): amended, on 5 December 1962, by section 7(2)﻿(b) of the Cook Islands Amendment Act 1962 (1962 No 40).
+- Section 275(6): repealed, on 5 December 1962, by section 7(2)﻿(b) of the Cook Islands Amendment Act 1962 (1962 No 40).
+- Section 275(7): repealed, on 5 December 1962, by section 7(2)﻿(b) of the Cook Islands Amendment Act 1962 (1962 No 40).

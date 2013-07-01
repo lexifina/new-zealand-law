@@ -1,0 +1,7 @@
+# Section 172: Appeals to Supreme Court from Native Land Court
+
+*[repealed]*
+
+## History
+
+- Section 172: repealed, on 12 October 1946, by section 40(1) of the Cook Islands Amendment Act 1946 (1946 No 30).

@@ -4,4 +4,4 @@ Any person in lawful custody on any ground whatever in any island forming part o
 
 ## History
 
-- Section 348 of the Cook Islands Act 1915 was amended by section 3(2) of 1980 No 107.
+- Section 348: amended, on 22 December 1980, by section 3(2) of the Cook Islands Amendment Act 1980 (1980 No 107).

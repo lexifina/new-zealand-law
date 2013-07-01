@@ -12,5 +12,7 @@
 
 ## History
 
-- In subsection (1) the words in the first set of square brackets were substituted for the words The Patents, Designs, and Trade Marks Act 1911 by section 23(2)(a) of the Merchandise Marks Act 1954; and in subsections (1) and (3) the words those Acts were substituted for the words that Act by section 23(2)(b) of that Act.
-- Section 635(2) was repealed by section 2(1) of the Cook Islands Amendment Act 1966.
+- Section 635(1): amended, on 15 July 1955, by section 23(2)﻿(a) of the Merchandise Marks Act 1954 (1954 No 43).
+- Section 635(1): amended, on 15 July 1955, by section 23(2)﻿(b) of the Merchandise Marks Act 1954 (1954 No 43).
+- Section 635(2): repealed, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Section 635(3): amended, on 15 July 1955, by section 23(2)﻿(b) of the Merchandise Marks Act 1954 (1954 No 43).

@@ -4,5 +4,5 @@ The District Court Judge may thereupon, without further application or evidence,
 
 ## History
 
-- The Mental Health Act 1969 has been substituted for the repealed Mental Health Act 1911 (the title of which was amended by section 2(3) of the Mental Health Amendment Act 1954).
-- The words District Court Judge have been substituted for the word Magistrate pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 586: amended, on 1 April 1980, pursuant to section 18 of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 586: amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).

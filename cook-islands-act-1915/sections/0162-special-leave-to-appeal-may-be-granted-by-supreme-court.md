@@ -1,0 +1,7 @@
+# Section 162: Special leave to appeal may be granted by Supreme Court
+
+*[repealed]*
+
+## History
+
+- Section 162: repealed, on 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).

@@ -6,5 +6,5 @@
 
 ## History
 
-- In subsection (1), Part 7 of the Mental Health Act 1969 has been substituted for Part 8 of the repealed Mental Health Act 1911.
-- In subsection (2) the reference to a manager was substituted for a reference to a committee by section 129(7) of the Mental Health Act 1969.
+- Section 587(1): amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).
+- Section 587(2): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).

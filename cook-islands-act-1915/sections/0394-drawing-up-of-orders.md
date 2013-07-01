@@ -1,0 +1,7 @@
+# Section 394: Drawing up of orders
+
+*[repealed]*
+
+## History
+
+- Section 394: repealed, on 12 October 1946, by section 48(10) of the Cook Islands Amendment Act 1946 (1946 No 30).

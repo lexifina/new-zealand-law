@@ -6,5 +6,5 @@
 
 ## History
 
-- In subsections (1) and (2) the Matrimonial Proceedings Act 1963 was substituted for the repealed Divorce and Matrimonial Causes Act 1908.
-- The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 540: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 540: amended, on 1 January 1965, pursuant to section 90(1) of the Matrimonial Proceedings Act 1963 (1963 No 71).

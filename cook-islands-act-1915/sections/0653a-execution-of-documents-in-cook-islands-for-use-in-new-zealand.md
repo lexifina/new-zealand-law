@@ -4,4 +4,4 @@ Where in any enactment (whether in force in the Cook Islands or not) it is provi
 
 ## History
 
-- This section was inserted by section 5 of the Cook Islands Amendment Act 1967.
+- Section 653A: inserted, on 26 October 1967, by section 5 of the Cook Islands Amendment Act 1967 (1967 No 23).

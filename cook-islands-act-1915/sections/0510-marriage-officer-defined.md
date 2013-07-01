@@ -1,4 +1,4 @@
-# Section 510: *Marriage officer* defined
+# Section 510: Marriage officer defined
 
 *[repealed]*
 
