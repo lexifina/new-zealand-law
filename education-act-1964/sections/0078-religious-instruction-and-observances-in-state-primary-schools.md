@@ -4,7 +4,7 @@ Notwithstanding anything to the contrary in section 77, if the school's board fo
 
 ## History
 
-- Section 78: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
+- Section 78: amended, on 18 May 1989, pursuant to section 22(3)﻿(b) of the School Trustees Act 1989 (1989 No 3).
 - Section 78: amended, on 6 December 1983, by section 11(a) of the Education Amendment Act 1983 (1983 No 57).
 - Section 78: amended, on 6 December 1983, by section 11(b) of the Education Amendment Act 1983 (1983 No 57).
 - Section 78: amended, on 1 November 1976, by section 11 of the Education Amendment Act 1976 (1976 No 42).

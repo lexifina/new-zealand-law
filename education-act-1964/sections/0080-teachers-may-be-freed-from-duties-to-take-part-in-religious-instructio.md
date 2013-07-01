@@ -4,4 +4,4 @@ Any teacher at a State primary school shall, if the school's board for the schoo
 
 ## History
 
-- Section 80: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
+- Section 80: amended, on 18 May 1989, pursuant to section 22(3)﻿(b) of the School Trustees Act 1989 (1989 No 3).

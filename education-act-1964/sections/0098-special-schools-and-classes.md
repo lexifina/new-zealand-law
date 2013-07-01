@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 98(1)(b): amended, on 16 August 1976, by section 83(9) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
-- Section 98(1)(b): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 98(1) proviso: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
+- Section 98(1)﻿(b): amended, on 16 August 1976, by section 83(9) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
+- Section 98(1)﻿(b): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 98(1) proviso: amended, on 18 May 1989, pursuant to section 22(3)﻿(b) of the School Trustees Act 1989 (1989 No 3).

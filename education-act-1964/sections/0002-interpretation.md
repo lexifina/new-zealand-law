@@ -161,7 +161,7 @@
 - Section 2(1) *secondary education*: amended, on 24 November 1967, by section 2 of the Education Amendment Act 1967 (1967 No 136).
 - Section 2(1) *secondary school or department*: substituted, on 8 November 1974, by section 2(5) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) *special education*: amended, on 8 November 1974, by section 2(6) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) *State primary school*: amended, on 3 September 1979, by section 2(2)(b) of the Education Amendment Act 1977 (1977 No 91).
+- Section 2(1) *State primary school*: amended, on 3 September 1979, by section 2(2)﻿(b) of the Education Amendment Act 1977 (1977 No 91).
 - Section 2(1) *teacher*: amended, on 20 July 1987, by section 26(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 - Section 2(1) *teacher*: amended, on 8 November 1974, by section 2(7) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) *teacher appointed by the Director-General*: substituted, on 1 April 1988, by section 81(2) of the State Sector Act 1988 (1988 No 20).

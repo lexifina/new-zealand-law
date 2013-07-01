@@ -9,9 +9,9 @@
 
 ### Part 1: Central administration
 
-> Part 1: repealed, on 17 May 2006, by section 61(3)(a) of the Education Amendment Act 2006 (2006 No 19).
+> Part 1: repealed, on 17 May 2006, by section 61(3)﻿(a) of the Education Amendment Act 2006 (2006 No 19).
 
-> Heading: repealed, on 17 May 2006, by section 61(3)(a) of the Education Amendment Act 2006 (2006 No 19).
+> Heading: repealed, on 17 May 2006, by section 61(3)﻿(a) of the Education Amendment Act 2006 (2006 No 19).
 
 
 *Department of Education*
@@ -29,7 +29,7 @@
 
 ### Part 2: Local administration
 
-> Part 2: repealed, on 17 May 2006, by section 61(3)(a) of the Education Amendment Act 2006 (2006 No 19).
+> Part 2: repealed, on 17 May 2006, by section 61(3)﻿(a) of the Education Amendment Act 2006 (2006 No 19).
 
 > Heading: repealed, on 1 October 1989, pursuant to section 142(3) of the Education Act 1989 (1989 No 80).
 
@@ -41,9 +41,9 @@
 
 > Heading: repealed, on 1 October 1989, pursuant to section 142(3) of the Education Act 1989 (1989 No 80).
 
-> Heading: repealed, on 1 January 1991, pursuant to section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
+> Heading: repealed, on 1 January 1991, pursuant to section 2(2)﻿(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
-> Heading: repealed, on 17 May 2006, by section 61(3)(a) of the Education Amendment Act 2006 (2006 No 19).
+> Heading: repealed, on 17 May 2006, by section 61(3)﻿(a) of the Education Amendment Act 2006 (2006 No 19).
 
 
 *Education districts*
@@ -171,23 +171,23 @@
 
 ### Part 3: Establishment of schools
 
-> Heading: repealed, on 17 May 2006, pursuant to section 61(3)(b) of the Education Amendment Act 2006 (2006 No 19).
+> Heading: repealed, on 17 May 2006, pursuant to section 61(3)﻿(b) of the Education Amendment Act 2006 (2006 No 19).
 
-> Heading: repealed, on 19 December 1998, pursuant to section 19(3)(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Heading: repealed, on 19 December 1998, pursuant to section 19(3)﻿(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Heading: repealed, on 1 January 1990, pursuant to section 15(5)(a) of the Education Amendment Act 1989 (1989 No 156).
+> Heading: repealed, on 1 January 1990, pursuant to section 15(5)﻿(a) of the Education Amendment Act 1989 (1989 No 156).
 
 > Heading: repealed, on 3 September 1979, pursuant to section 2(3) of the Education Amendment Act 1977 (1977 No 91).
 
-> Heading: repealed, on 1 January 1990, pursuant to section 15(5)(a) of the Education Amendment Act 1989 (1989 No 156).
+> Heading: repealed, on 1 January 1990, pursuant to section 15(5)﻿(a) of the Education Amendment Act 1989 (1989 No 156).
 
-> Heading: repealed, on 1 January 1990, pursuant to section 15(5)(a) of the Education Amendment Act 1989 (1989 No 156).
+> Heading: repealed, on 1 January 1990, pursuant to section 15(5)﻿(a) of the Education Amendment Act 1989 (1989 No 156).
 
 > Heading: repealed, on 25 October 2001, pursuant to section 13(2) of the Education Standards Act 2001 (2001 No 88).
 
 > Heading: repealed, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: repealed, on 17 May 2006, pursuant to section 61(3)(b) of the Education Amendment Act 2006 (2006 No 19).
+> Heading: repealed, on 17 May 2006, pursuant to section 61(3)﻿(b) of the Education Amendment Act 2006 (2006 No 19).
 
 > Heading: repealed, on 1 October 1989, pursuant to section 142(3) of the Education Act 1989 (1989 No 80).
 
@@ -467,7 +467,7 @@
 
 ### Part 7: Inspection of schools
 
-> Part 7: repealed, on 17 May 2006, by section 61(3)(c) of the Education Amendment Act 2006 (2006 No 19).
+> Part 7: repealed, on 17 May 2006, by section 61(3)﻿(c) of the Education Amendment Act 2006 (2006 No 19).
 
 - [Section 183: Inspection of schools](sections/0183-inspection-of-schools.md) *(repealed)*
 - [Section 184: Inspection of technical institutes, teachers colleges, and community colleges](sections/0184-inspection-of-technical-institutes-teachers-colleges-and-community-col.md) *(repealed)*
