@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 44(2)(ca): inserted, on 8 August 1991, by section 5 of the Valuers Amendment Act 1991 (1991 No 88).
-- Section 44(2)(h): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 44(2)(i): amended, on 23 December 1977, by section 3(c) of the Valuers Amendment Act 1977 (1977 No 181).
+- Section 44(2)﻿(ca): inserted, on 8 August 1991, by section 5 of the Valuers Amendment Act 1991 (1991 No 88).
+- Section 44(2)﻿(h): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 44(2)﻿(i): amended, on 23 December 1977, by section 3(c) of the Valuers Amendment Act 1977 (1977 No 181).
 - Section 44(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 16(1)(k): repealed, on 1 July 1984, by section 2 of the Valuers Amendment Act 1983 (1983 No 99).
-- Section 16(1)(m): amended, on 28 July 1997, by section 4 of the Valuers Amendment Act 1997 (1997 No 55).
+- Section 16(1)﻿(k): repealed, on 1 July 1984, by section 2 of the Valuers Amendment Act 1983 (1983 No 99).
+- Section 16(1)﻿(m): amended, on 28 July 1997, by section 4 of the Valuers Amendment Act 1997 (1997 No 55).

@@ -48,7 +48,7 @@
 
 *Disciplinary powers of the Board*
 
-- [Section 31: Removal of name from register if registered valuer guilty of indictable offence or grave misconduct](sections/0031-removal-of-name-from-register-if-registered-valuer-guilty-of-indictabl.md)
+- [Section 31: Removal of name from register if registered valuer guilty of offence or grave misconduct](sections/0031-removal-of-name-from-register-if-registered-valuer-guilty-of-offence-o.md)
 - [Section 32: Inquiry by Board into charges of misconduct](sections/0032-inquiry-by-board-into-charges-of-misconduct.md)
 - [Section 33: Further disciplinary powers of Board](sections/0033-further-disciplinary-powers-of-board.md)
 - [Section 33A: Costs and expenses](sections/0033a-costs-and-expenses.md)

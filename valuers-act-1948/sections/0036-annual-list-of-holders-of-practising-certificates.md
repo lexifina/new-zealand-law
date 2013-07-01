@@ -7,4 +7,4 @@
 
 ## History
 
-- Section 36(2): amended, on 13 December 1968, by section 2(1)(g) of the Valuers Amendment Act 1968 (1968 No 115).
+- Section 36(2): amended, on 13 December 1968, by section 2(1)﻿(g) of the Valuers Amendment Act 1968 (1968 No 115).

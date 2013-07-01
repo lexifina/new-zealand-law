@@ -4,7 +4,7 @@
 
 - **(2)** Until the prescribed fee has been paid the Registrar may decline to do any act, or to permit any act to be done, or to receive any document in respect of which that fee is payable.
 
-- **(3)** All fees, monetary penalties, and other moneys received on behalf of the Board under this Act shall be forthwith paid into such person carrying on in New Zealand the business of banking as the Board may determine to the credit of an account to be called the Valuers Registration Board Account, and may be applied by the Board as follows:
+- **(3)** All fees, monetary penalties, and other moneys received on behalf of the Board under this Act shall be forthwith paid to such person carrying on in New Zealand the business of banking as the Board may determine to the credit of an account to be called the Valuers Registration Board Account, and may be applied by the Board as follows:
 
   - **(a)** in payment of the expenses incurred by the Board in respect of this Act, including the cost of the audit of its accounts:
 
@@ -31,7 +31,7 @@
 ## History
 
 - Section 37(3): amended, on 30 June 1995, pursuant to section 2(2) of the Banking Act Repeal Act 1995 (1995 No 32).
-- Section 37(3)(bb): inserted, on 24 September 1959, by section 3 of the Valuers Amendment Act 1959 (1959 No 7).
+- Section 37(3)﻿(bb): inserted, on 24 September 1959, by section 3 of the Valuers Amendment Act 1959 (1959 No 7).
 - Section 37(3A): inserted, on 13 December 1968, by section 3 of the Valuers Amendment Act 1968 (1968 No 115).
 - Section 37(6): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 37(7): amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

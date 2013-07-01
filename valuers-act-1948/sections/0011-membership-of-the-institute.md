@@ -18,7 +18,7 @@
 
 - **(5)** Admission to membership of the Institute under subsection (4) may in any particular case be on such terms and conditions as the Council thinks fit.
 
-- **(6)** The Council may admit to membership of the Institute any other person who meets any other qualification for membership from time to time prescribed by rules made by the Institute under section 16(1)(b).
+- **(6)** The Council may admit to membership of the Institute any other person who meets any other qualification for membership from time to time prescribed by rules made by the Institute under section 16(1)﻿(b).
 
 ## History
 

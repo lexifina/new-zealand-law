@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 35(5): amended, on 13 December 1968, by section 2(1)(f) of the Valuers Amendment Act 1968 (1968 No 115).
+- Section 35(5): amended, on 13 December 1968, by section 2(1)﻿(f) of the Valuers Amendment Act 1968 (1968 No 115).
