@@ -81,7 +81,7 @@
 
 ### Part 6: Miscellaneous provisions
 
-- [Section 48: Time within which information may be laid](sections/0048-time-within-which-information-may-be-laid.md)
+- [Section 48: Time for filing charging document](sections/0048-time-for-filing-charging-document.md)
 - [Section 49: Regulations and Orders in Council](sections/0049-regulations-and-orders-in-council.md)
 - [Section 50: Repeal and revocations](sections/0050-repeal-and-revocations.md)
 
