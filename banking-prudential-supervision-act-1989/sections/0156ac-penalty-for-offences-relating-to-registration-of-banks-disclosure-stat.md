@@ -1,6 +1,6 @@
 # Section 156AC: Penalty for offences relating to registration of banks, disclosure statements, prudential supervision of registered banks, etc
 
-- **(1)** A person who commits an offence under any of the provisions listed in subsection (2) is liable, on summary conviction,—
+- **(1)** A person who commits an offence under any of the provisions listed in subsection (2) is liable, on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 18 months or to a fine not exceeding $200,000:
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section 156AC: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 156AC(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -645,7 +645,7 @@
 - [Section 175A: Privilege against self-incrimination no excuse](sections/0175a-privilege-against-self-incrimination-no-excuse.md)
 - [Section 175B: Admissibility of self-incriminating statements](sections/0175b-admissibility-of-self-incriminating-statements.md)
 - [Section 176: Penalties for offences](sections/0176-penalties-for-offences.md)
-- [Section 177: Time limit for prosecutions](sections/0177-time-limit-for-prosecutions.md)
+- [Section 177: Time for filing charging document](sections/0177-time-for-filing-charging-document.md)
 - [Section 178: Evidence](sections/0178-evidence.md)
 - [Section 179: Protection from liability](sections/0179-protection-from-liability.md)
 - [Section 179A: Indemnity](sections/0179a-indemnity.md)

@@ -16,4 +16,8 @@
 
   that bank note.
 
-- **(3)** Every person who contravenes subsection (1) or subsection (2) commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000.
+- **(3)** Every person who contravenes subsection (1) or subsection (2) commits an offence against this Act and is liable on conviction to a fine not exceeding $1,000.
+
+## History
+
+- Section 28(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
