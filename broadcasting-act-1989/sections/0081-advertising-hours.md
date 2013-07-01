@@ -24,7 +24,7 @@
 
   - **(c)** Easter Sunday.
 
-- **(3)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes subsection (1) or subsection (2).
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $100,000 who contravenes subsection (1) or subsection (2).
 
 - **(4)** Nothing in this section prevents the inclusion in any programme broadcast on television or sound radio of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
 
@@ -40,5 +40,6 @@
 
 ## History
 
+- Section 81(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 81(5): added, on 8 July 1993, by section 20 of the Broadcasting Amendment Act 1993 (1993 No 69).
 - Section 81(6): added, on 8 July 1993, by section 20 of the Broadcasting Amendment Act 1993 (1993 No 69).
