@@ -6,8 +6,12 @@
 
   - **(b)** make use of any such information.
 
-- **(2)** Every person commits an offence and shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 or to both who acts in contravention of section 19 or subsection (1).
+- **(2)** Every person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 or to both who acts in contravention of section 19 or subsection (1).
 
 - **(3)** No prosecution for an offence against this section shall be commenced except with the leave of the Attorney-General.
 
 - **(4)** *Amendment(s) incorporated in the Act(s).*
+
+## History
+
+- Section 20(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
