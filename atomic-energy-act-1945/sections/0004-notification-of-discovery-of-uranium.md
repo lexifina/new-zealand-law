@@ -8,6 +8,6 @@
 
 - Section 4(1): amended, on 2 January 1990, by section 5 of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
 - Section 4(1): amended, on 1 April 1978, by section 24 of the Ministry of Energy Act 1977 (1977 No 33).
-- Section 4(1): amended, on 4 October 1957, by section 2(4)(a) of the Atomic Energy Amendment Act 1957 (1957 No 12).
-- Section 4(1): amended, on 4 October 1957, by section 2(4)(b) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 4(1): amended, on 4 October 1957, by section 2(4)﻿(a) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 4(1): amended, on 4 October 1957, by section 2(4)﻿(b) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 - Section 4(2): repealed, on 4 October 1957, by section 3(2) of the Atomic Energy Amendment Act 1957 (1957 No 12).

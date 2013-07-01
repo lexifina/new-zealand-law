@@ -8,4 +8,4 @@
 
 - Section 5(1): replaced, on 4 October 1957, by section 5 of the Atomic Energy Amendment Act 1957 (1957 No 12).
 - Section 5(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 5(2): amended, on 4 October 1957, by section 2(4)(c) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 5(2): amended, on 4 October 1957, by section 2(4)﻿(c) of the Atomic Energy Amendment Act 1957 (1957 No 12).
