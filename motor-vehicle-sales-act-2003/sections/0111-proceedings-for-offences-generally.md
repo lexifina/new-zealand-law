@@ -1,5 +1,7 @@
 # Section 111: Proceedings for offences generally
 
-- **(1)** Every offence against this Act is punishable on summary conviction.
+*[repealed]*
 
-- **(2)** Despite section 14 of the Summary Proceedings Act 1957, any information for an offence against section 99 may be laid at any time within 1 year after the facts alleged in the information have been brought to the knowledge of the informant.
+## History
+
+- Section 111: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -240,6 +240,8 @@
 
 > Heading: substituted, on 1 October 2010, by section 20 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
+> Heading: repealed, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
 
 *Offences relating to requirement to be registered*
 
@@ -281,7 +283,7 @@
 
 *Proceedings for offences generally*
 
-- [Section 111: Proceedings for offences generally](sections/0111-proceedings-for-offences-generally.md)
+- [Section 111: Proceedings for offences generally](sections/0111-proceedings-for-offences-generally.md) *(repealed)*
 
 *Proceedings for infringement offences*
 
