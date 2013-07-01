@@ -8,4 +8,8 @@
 
   - **(b)** in using a telecommunications device, knowingly gives any fictitious order, instruction, or message.
 
-- **(3)** Every person who commits an offence against subsection (1) or subsection (2) is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
+- **(3)** Every person who commits an offence against subsection (1) or subsection (2) is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
+
+## History
+
+- Section 112(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
