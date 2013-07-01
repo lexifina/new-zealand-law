@@ -10,7 +10,7 @@ The principal Act is hereby amended by repealing sections 6 to 16, and substitut
 
 - **(3)** For the purposes of this section, sections 17B(3), 17B(4), and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to such general policies, subject to the following provisions:
 
-  - **(a)** in addition to the consultation required by section 17B(3)(a) of that Act, the Director-General shall also consult the Director-General of Agriculture and Fisheries, the Secretary for Transport, and the Secretary for the Environment before preparing any such policy:
+  - **(a)** in addition to the consultation required by section 17B(3)﻿(a) of that Act, the Director-General shall also consult the Director-General of Agriculture and Fisheries, the Secretary for Transport, and the Secretary for the Environment before preparing any such policy:
 
   - **(b)** as soon as practicable after a draft policy is prepared under section 17B(3) of that Act, the Director-General shall send a copy of it to each of the persons referred to in paragraph (a) of this subsection:
 

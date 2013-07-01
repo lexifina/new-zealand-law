@@ -36,7 +36,7 @@ The principal Act is hereby amended by repealing section 48, and substituting th
 
   - **(o)** providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** Any regulations made under subsection (2)(k) of this section may—
+- **(2)** Any regulations made under subsection (2)﻿(k) of this section may—
 
   - **(a)** specify the person by whom any fees or levies prescribed under this Act are payable:
 
@@ -94,6 +94,6 @@ The principal Act is hereby amended by repealing section 48, and substituting th
 
   - **(b)** may apply special conditions or confer special rights in relation to fishing by specified communities.
 
-- **(3)** Subject to subsection (4) of this section, for the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)(j) of this section, any person authorised in that behalf by the Controller and Auditor-General may, during the usual working hours of the Council, enter upon the premises of any Fish and Game Council and there inspect any books or papers belonging to or in the possession of the Council.
+- **(3)** Subject to subsection (4) of this section, for the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)﻿(j) of this section, any person authorised in that behalf by the Controller and Auditor-General may, during the usual working hours of the Council, enter upon the premises of any Fish and Game Council and there inspect any books or papers belonging to or in the possession of the Council.
 
 - **(4)** Before entering any premises pursuant to subsection (3) of this section, a person referred to in that section shall produce evidence of his or her appointment, if requested to do so by the person appearing to be in charge of those premises.

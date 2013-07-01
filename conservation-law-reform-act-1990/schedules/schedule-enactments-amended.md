@@ -4,11 +4,11 @@
 
 > Schedule *Local Government Act 1974*: repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).
 
-> Schedule *Local Government Official Information and Meetings Act 1987*: repealed, on 1 October 1991, pursuant to section 7(2)(e) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
+> Schedule *Local Government Official Information and Meetings Act 1987*: repealed, on 1 October 1991, pursuant to section 7(2)﻿(e) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 
 > Schedule *Mining Act 1971*: repealed, on 1 October 1991, pursuant to section 121 of the Crown Minerals Act 1991 (1991 No 70).
 
-> Schedule *Ministry of Agriculture and Fisheries Amendment Act 1972*: repealed, on 1 July 1995, by section 4(1)(g) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+> Schedule *Ministry of Agriculture and Fisheries Amendment Act 1972*: repealed, on 1 July 1995, by section 4(1)﻿(g) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
 > Schedule *Petroleum Act 1937*: repealed, on 1 October 1991, pursuant to section 121 of the Crown Minerals Act 1991 (1991 No 70).
 
@@ -32,9 +32,9 @@ By repealing section 14 (as substituted by section 108(5) of the Fisheries Act 1
 
 The operation of the Conservation Act 1987, in its application to the Lake, is hereby modified as follows:
 
-- **(a)** Section 26zo of that Act shall not apply:
+- **(a)** Section 26ZO of that Act shall not apply:
 
-- **(b)** Section 26R(4)(b) of that Act shall apply as if the Trustees were a Fish and Game Council established under that Act, and the words the area in that provision were the words the Lake.
+- **(b)** Section 26R(4)﻿(b) of that Act shall apply as if the Trustees were a Fish and Game Council established under that Act, and the words the area in that provision were the words the Lake.
 
 ### Official Information Act 1982 (1982 No 156)
 
@@ -76,11 +76,11 @@ By adding to the definition of the term *government work* in section 2 (as subst
 
 ### State-Owned Enterprises Act 1986 (1986 No 124)
 
-By omitting from section 24(2)(b) the words section 58 of the Land Act 1948, and substituting the words Part IVA of the Conservation Act 1987.
+By omitting from section 24(2)﻿(b) the words section 58 of the Land Act 1948, and substituting the words Part IVA of the Conservation Act 1987.
 
 ### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
-By repealing so much of Part A of Schedule 1 as relates to section 6(2)(b) of the Fisheries Act 1983.
+By repealing so much of Part A of Schedule 1 as relates to section 6(2)﻿(b) of the Fisheries Act 1983.
 
 By repealing so much of Part A of Schedule 1 as relates to the definition of the term *acclimatisation district* in section 2 of the Fisheries Act 1983.
 
@@ -108,12 +108,12 @@ By inserting, after section 5, the following sections:
 
   - **(b)** any provision in any conservation management strategy.
 
-- **(2)** For the purposes of section 5(1)(ca) of this Act, sections 17B (except subsections (1) and (2)) and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to such general policies.
+- **(2)** For the purposes of section 5(1)﻿(ca) of this Act, sections 17B (except subsections (1) and (2)) and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to such general policies.
 
 ## 5B: Management of wild animals-The Minister shall administer and manage wild animals in accordance with
 
-- **(a)** statements of general policy under section 5(1)(ca) of this Act; and
+- **(a)** statements of general policy under section 5(1)﻿(ca) of this Act; and
 
-- **(b)** wild animal control plans under section 5(1)(d) of this Act; and
+- **(b)** wild animal control plans under section 5(1)﻿(d) of this Act; and
 
 - **(c)** conservation management strategies.

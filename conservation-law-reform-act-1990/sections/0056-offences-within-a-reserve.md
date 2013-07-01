@@ -4,7 +4,7 @@
 
   - **(a)** by omitting from subsection (1) the words management committee for that reserve, and substituting the words Director-General:
 
-  - **(b)** by omitting from subsections (1)(j), (3), (6), and (7) the words management committee, and substituting in each case the words Director-General.
+  - **(b)** by omitting from subsections (1)﻿(j), (3), (6), and (7) the words management committee, and substituting in each case the words Director-General.
 
 - **(2)** Section 19 of the principal Act is hereby further amended by repealing subsection (8), and substituting the following subsection:
 

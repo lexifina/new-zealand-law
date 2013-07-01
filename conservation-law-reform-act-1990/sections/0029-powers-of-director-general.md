@@ -20,4 +20,4 @@ Section 53 of the principal Act is hereby amended by adding the following subsec
 
 - **(4)** In relation to the Taupo Fishery, the Director-General shall have all the powers of a Fish and Game Council under this Act.
 
-- **(5)** Any agreement or arrangement entered into under subsection (3)(a) of this section may permit any person to take freshwater fish that the person would not otherwise be entitled to take and may permit the person to retain those fish or any other fish taken by the person under the agreement or arrangement.
+- **(5)** Any agreement or arrangement entered into under subsection (3)﻿(a) of this section may permit any person to take freshwater fish that the person would not otherwise be entitled to take and may permit the person to retain those fish or any other fish taken by the person under the agreement or arrangement.

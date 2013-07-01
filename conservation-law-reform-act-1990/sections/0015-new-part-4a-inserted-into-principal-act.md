@@ -58,9 +58,9 @@ Notwithstanding section 24 of this Act, in the case of a marginal strip extendin
 
   - **(b)** land that is required in connection with electricity works.
 
-- **(5)** A notice under subsection (4)(a) of this section shall have effect only so long as the core assets concerned remain assets of the Corporation.
+- **(5)** A notice under subsection (4)﻿(a) of this section shall have effect only so long as the core assets concerned remain assets of the Corporation.
 
-- **(6)** For the purposes of subsection (4)(a) of this section, the term **core assets** means—
+- **(6)** For the purposes of subsection (4)﻿(a) of this section, the term **core assets** means—
 
   - **(a)** any aqueduct, bridge, boom anchor, canal, control gate, dam, flume, headrace, penstock, power station, screen, spillway, switching gear, surge chamber, tailrace, transmission tower, tunnel, or weir, used by the Electricity Corporation of New Zealand Limited for or in connection with the generation, transmission, or supply of electricity; or
 
@@ -148,7 +148,7 @@ Notwithstanding any other enactment or rule of law, where the Crown owns part of
 
 - **(1)** The Minister may from time to time appoint suitable persons to be managers of marginal strips.
 
-- **(2)** Subject to subsection (6)(c) of this section, the Minister may appoint one of the following persons to be the manager of any marginal strip:
+- **(2)** Subject to subsection (6)﻿(c) of this section, the Minister may appoint one of the following persons to be the manager of any marginal strip:
 
   - **(a)** the owner for the time being of the land adjoining that strip:
 

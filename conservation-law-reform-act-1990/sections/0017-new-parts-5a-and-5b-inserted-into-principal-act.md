@@ -92,7 +92,7 @@ There is hereby established a council to be called the New Zealand Fish and Game
 
   - **(d)** enter into contracts to provide services.
 
-- **(3)** For the purposes of section 26C(1)(g) of this Act, the New Zealand Fish and Game Council shall be entitled to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Council's functions.
+- **(3)** For the purposes of section 26C(1)﻿(g) of this Act, the New Zealand Fish and Game Council shall be entitled to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Council's functions.
 
 ## 26G: Employment principles
 
@@ -152,7 +152,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
   - **(a)** a Transitional New Zealand Fish and Game Council; and
 
-  - **(b)** a Transitional Fish and Game Council for each region defined under section 26A(1)(c) of this Act.
+  - **(b)** a Transitional Fish and Game Council for each region defined under section 26A(1)﻿(c) of this Act.
 
 - **(2)** Each Transitional Fish and Game Council shall consist of not more than 12 members appointed by the Minister.
 
@@ -182,7 +182,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 ## 26P: Fish and Game Councils established
 
-There is hereby established for the purposes of the management, maintenance, and enhancement of sports fish and game a Fish and Game Council for each region defined by the Minister under section 26A(1)(c) of this Act.
+There is hereby established for the purposes of the management, maintenance, and enhancement of sports fish and game a Fish and Game Council for each region defined by the Minister under section 26A(1)﻿(c) of this Act.
 
 ## 26Q: Functions of Fish and Game Councils
 
@@ -306,7 +306,7 @@ There is hereby established for the purposes of the management, maintenance, and
 
   - **(d)** the land use shall comply with the provisions of this Act and any other Act, and any freshwater fisheries management plan or sports fish and game management plan for the region in which the land is situated.
 
-- **(4)** Subsection (3)(c) of this section shall also apply to any land that is transferred to a Fish and Game Council under any other Act, as if that land had been acquired under this section.
+- **(4)** Subsection (3)﻿(c) of this section shall also apply to any land that is transferred to a Fish and Game Council under any other Act, as if that land had been acquired under this section.
 
 - **(5)** All land held under this section shall be subject to this Act.
 
@@ -328,7 +328,7 @@ There is hereby established for the purposes of the management, maintenance, and
 
 - **(2)** A person shall be qualified to be a member of a Fish and Game Council only if that person holds a current adult whole season licence to hunt game or fish for sports fish.
 
-- **(3)** Each region defined by the Minister under section 26A(1)(c) of this Act shall comprise not more than 6 subregions, which shall be determined by the Fish and Game Council for that region and notified in some newspaper circulating in the areas affected.
+- **(3)** Each region defined by the Minister under section 26A(1)﻿(c) of this Act shall comprise not more than 6 subregions, which shall be determined by the Fish and Game Council for that region and notified in some newspaper circulating in the areas affected.
 
 - **(4)** No person who is a bankrupt or has been convicted of an offence involving sports fish and game (being an offence under this Act or any other Act) shall be eligible to be a member of a Fish and Game Council.
 

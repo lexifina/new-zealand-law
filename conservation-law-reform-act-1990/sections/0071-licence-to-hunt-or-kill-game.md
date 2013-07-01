@@ -6,7 +6,7 @@
 
   - **(b)** by omitting from subsection (1) the words that district, and substituting the words that area:
 
-  - **(c)** by omitting from subsection (4)(b) the words acclimatisation society for the district, and substituting the words Fish and Game Council for the area concerned:
+  - **(c)** by omitting from subsection (4)﻿(b) the words acclimatisation society for the district, and substituting the words Fish and Game Council for the area concerned:
 
   - **(d)** by omitting from subsection (5) the word society, in both places where it occurs, and substituting in each case the words Fish and Game Council.
 

@@ -50,9 +50,9 @@ There is hereby established an authority to be called the New Zealand Conservati
 
 - **(3)** In exercising powers other than advocacy or investigative powers, the Authority shall have regard to any views expressed in writing by the Minister and addressed to the Authority.
 
-- **(4)** Notwithstanding subsection (2)(b) of this section, the Authority shall not release its annual report for public information until it has been laid before the House of Representatives.
+- **(4)** Notwithstanding subsection (2)﻿(b) of this section, the Authority shall not release its annual report for public information until it has been laid before the House of Representatives.
 
-- **(5)** The power conferred by subsection (2)(c) of this section shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Authority's functions.
+- **(5)** The power conferred by subsection (2)﻿(c) of this section shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Authority's functions.
 
 ## 6D: Membership
 
@@ -72,7 +72,7 @@ There is hereby established an authority to be called the New Zealand Conservati
 
   - **(g)** four persons appointed following public notice given in accordance with subsection (2) of this section.
 
-- **(2)** Every notice required by subsection (1)(g) of this section shall—
+- **(2)** Every notice required by subsection (1)﻿(g) of this section shall—
 
   - **(a)** state the number of appointments intended to be made to the Authority:
 
@@ -186,7 +186,7 @@ The Authority shall be serviced by the Department in such manner as the Minister
 
   - **(b)** appoint committees of members and other suitable persons, and delegate to them functions and powers.
 
-- **(3)** The power conferred by subsection (2)(a) of this section shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Board's functions.
+- **(3)** The power conferred by subsection (2)﻿(a) of this section shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Board's functions.
 
 ## 6O: Annual report
 

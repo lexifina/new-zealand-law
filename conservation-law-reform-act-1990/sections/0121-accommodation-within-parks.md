@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 121(1)(b): repealed, on 1 July 1996, by section 5(2)(b) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 121(1)﻿(b): repealed, on 1 July 1996, by section 5(2)﻿(b) of the National Parks Amendment Act 1996 (1996 No 4).

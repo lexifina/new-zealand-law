@@ -74,7 +74,7 @@ Subject to this Act, the Department shall administer and manage all conservation
 
   - **(b)** in any other case, the proposed amendment shall be dealt with under paragraphs (a) to (m) of subsection (3) of this section, which shall apply with any necessary modifications.
 
-- **(5)** All statements of general policy approved under this Act before the commencement of this section shall be deemed to have been approved under subsection (3)(m) of this section.
+- **(5)** All statements of general policy approved under this Act before the commencement of this section shall be deemed to have been approved under subsection (3)﻿(m) of this section.
 
 ## 17C: General policy under more than one Act
 
@@ -402,7 +402,7 @@ The following provisions shall apply to the preparation and approval of draft co
 
 ## 17N: Effect of general policies, conservation management strategies, and management plans
 
-- **(1)** Every statement of general policy approved under section 17B(3)(m) or section 17C of this Act, every conservation management strategy, and every conservation management plan, freshwater fisheries management plan, and sports fish and game management plan shall have effect on and from the date on which it is approved, or on such later date as may be specified in that behalf in the statement or strategy or plan.
+- **(1)** Every statement of general policy approved under section 17B(3)﻿(m) or section 17C of this Act, every conservation management strategy, and every conservation management plan, freshwater fisheries management plan, and sports fish and game management plan shall have effect on and from the date on which it is approved, or on such later date as may be specified in that behalf in the statement or strategy or plan.
 
 - **(2)** No such statement or strategy or plan shall restrict or affect the exercise of any legal right or power by any person other than the Minister or the Director-General or any Fish and Game Council.
 

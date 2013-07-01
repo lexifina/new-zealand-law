@@ -16,7 +16,7 @@ The principal Act is hereby amended by inserting, after Part 2, the following Pa
 
   - **(a)** where the draft policy relates solely to the implementation of this Act in relation to reserves administered by bodies other than the Department, the Minister may approve the draft without consulting the Authority; and, in that case,—
 
-    - **(i)** the Director-General shall send the draft and the summary prepared under section 17B(3)(i) of that Act directly to the Minister; and
+    - **(i)** the Director-General shall send the draft and the summary prepared under section 17B(3)﻿(i) of that Act directly to the Minister; and
 
     - **(ii)** paragraphs (j) to (l) of section 17B(3) of that Act shall not apply:
 

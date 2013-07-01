@@ -2,9 +2,9 @@
 
 - **(1)** Section 46 of the principal Act is hereby amended—
 
-  - **(a)** by inserting in subsection (5)(a), after the word equipment,, the words fishing gear,:
+  - **(a)** by inserting in subsection (5)﻿(a), after the word equipment,, the words fishing gear,:
 
-  - **(b)** by inserting in subsection (5)(b), after the words animal product,, the words freshwater fish, freshwater fish product,.
+  - **(b)** by inserting in subsection (5)﻿(b), after the words animal product,, the words freshwater fish, freshwater fish product,.
 
 - **(2)** Section 46 of the principal Act is hereby further amended by inserting, after subsection (7), the following subsection:
 
