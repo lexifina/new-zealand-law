@@ -30,8 +30,12 @@
 
   - **(b)** does not include a prospectus if no allotments of securities will be made under the prospectus after the date that is 40 working days after the commencement of this subsection.
 
-- **(6)** An issuer commits an offence and is liable on summary conviction to a fine not exceeding $30,000 if the issuer,—
+- **(6)** An issuer commits an offence and is liable on conviction to a fine not exceeding $30,000 if the issuer,—
 
   - **(a)** without reasonable excuse, fails to comply with subsection (3); or
 
   - **(b)** in purported compliance with that subsection, supplies information or a document knowing it to be false or misleading.
+
+## History
+
+- Section 49(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

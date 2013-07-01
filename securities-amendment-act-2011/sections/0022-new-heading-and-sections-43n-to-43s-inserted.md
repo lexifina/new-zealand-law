@@ -152,7 +152,7 @@ The purpose of the register is—
 
     - **(iii)** any other change that is prescribed.
 
-- **(3)** An issuer commits an offence and is liable on summary conviction to a fine not exceeding $300,000 if the issuer,—
+- **(3)** An issuer commits an offence and is liable on conviction to a fine not exceeding $300,000 if the issuer,—
 
   - **(a)** without reasonable excuse, contravenes subsection (1); or
 
@@ -213,3 +213,7 @@ The purpose of the register is—
   - **(c)** a person, for the purpose of advising another person in connection with any of the purposes referred to in this section.
 
 - **(4)** A person who searches the register for personal information in breach of this section must be treated, for the purposes of Part 8 of the Privacy Act 1993, as having breached an information privacy principle under section 66(1)(a)(i) of that Act.
+
+## History
+
+- Section 22: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
