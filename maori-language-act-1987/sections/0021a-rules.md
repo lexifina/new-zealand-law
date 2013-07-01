@@ -4,9 +4,9 @@ The Governor-General may from time to time, by Order in Council made on the advi
 
 - **(a)** prescribing fees in respect of—
 
-  - **(i)** the conducting of examinations for certificates of competency in the Maori language; and
+  - **(i)** the conducting of examinations for certificates of competency in the Māori language; and
 
-  - **(ii)** applications for, and the issuing of, certificates of competency in the Maori language; and
+  - **(ii)** applications for, and the issuing of, certificates of competency in the Māori language; and
 
   - **(iii)** any other service provided by the Commission:
 

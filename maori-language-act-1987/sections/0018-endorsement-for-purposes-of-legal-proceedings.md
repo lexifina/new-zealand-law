@@ -1,14 +1,14 @@
 # Section 18: Endorsement for purposes of legal proceedings
 
-- **(1)** The Commission may endorse any certificate of competency to the effect that the holder is competent to interpret the Maori language or (as the case may require) to translate the Maori language or both for the purposes of any legal proceedings if the Commission is satisfied that the holder of the certificate—
+- **(1)** The Commission may endorse any certificate of competency to the effect that the holder is competent to interpret the Māori language or (as the case may require) to translate the Māori language or both for the purposes of any legal proceedings if the Commission is satisfied that the holder of the certificate—
 
-  - **(a)** has a sufficient degree of competency in the interpretation or (as the case may require) the translation or both of the Maori language; and
+  - **(a)** has a sufficient degree of competency in the interpretation or (as the case may require) the translation or both of the Māori language; and
 
   - **(b)** has undergone an appropriate course of training or instruction in the duties of an interpreter or translator or both in legal proceedings.
 
-- **(2)** Every holder of a certificate of competency endorsed under this section shall, on production of the certificate, be recognised as competent to interpret the Maori language or (as the case may require) to translate the Maori language or both for the purposes of any legal proceedings; but no such holder shall have the right to insist on acting, and no party, witness, or other person shall have the right to insist on that holder acting, as an interpreter or a translator or both in any particular proceedings.
+- **(2)** Every holder of a certificate of competency endorsed under this section shall, on production of the certificate, be recognised as competent to interpret the Māori language or (as the case may require) to translate the Māori language or both for the purposes of any legal proceedings; but no such holder shall have the right to insist on acting, and no party, witness, or other person shall have the right to insist on that holder acting, as an interpreter or a translator or both in any particular proceedings.
 
-- **(3)** Where, in respect of any legal proceedings, the presiding officer considers that the holder of any certificate of competency in the Maori language (whether or not endorsed under this section)—
+- **(3)** Where, in respect of any legal proceedings, the presiding officer considers that the holder of any certificate of competency in the Māori language (whether or not endorsed under this section)—
 
   - **(a)** has failed to interpret or translate adequately for the purposes of the proceedings; or
 

@@ -1,6 +1,6 @@
 # Section 6: Establishment of Commission
 
-- **(1)** There is hereby established a commission, to be called Te Taura Whiri I Te Reo Maori.
+- **(1)** There is hereby established a commission, to be called Te Taura Whiri i te Reo Māori.
 
 - **(2)** The Commission is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
 

@@ -2,11 +2,11 @@
 
 In this Act, unless the context otherwise requires,—
 
-**certificate of competency** means a certificate of competency in the Maori language issued under and in accordance with this Act
+**certificate of competency** means a certificate of competency in the Māori language issued under and in accordance with this Act
 
-**Commission** means Te Taura Whiri I Te Reo Maori established by section 6
+**Commission** means Te Taura Whiri i te Reo Māori established by section 6
 
-**interpretation**, in relation to the Maori language, means the oral expression in English of words spoken in Maori and the oral expression in Maori of words spoken in English
+**interpretation**, in relation to the Māori language, means the oral expression in English of words spoken in Māori and the oral expression in Māori of words spoken in English
 
 **legal proceedings** means—
 
@@ -20,13 +20,13 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any tribunal or other body having, by or pursuant to any enactment, the powers or any of the powers of such a commission of inquiry,—
 
-  that is required to inquire into and report upon any matter of particular interest to the Maori people or to any tribe or group of Maori people
+  that is required to inquire into and report upon any matter of particular interest to the Māori people or to any tribe or group of Māori people
 
-**Minister** means the Minister of Maori Affairs
+**Minister** means the Minister of Māori Affairs
 
 **presiding officer**, in relation to any legal proceedings, means the Judge or other person who is presiding over the proceedings
 
-**translation**, in relation to the Maori language, means the written expression in English of words written in Maori and the written expression in Maori of words written in English.
+**translation**, in relation to the Māori language, means the written expression in English of words written in Māori and the written expression in Māori of words written in English.
 
 > Section 2 *Commission*: substituted, on 20 June 1991, by section 2(3) of the Maori Language Amendment Act 1991 (1991 No 40).
 

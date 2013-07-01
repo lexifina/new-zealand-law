@@ -4,7 +4,7 @@
 
 - **(2)**
 
-- **(3)** In considering the suitability of any person for appointment to the Commission, the Minister shall have regard not only to that person's personal attributes but also to that person's knowledge of and experience in the use of the Maori language and other matters likely to come before the Commission.
+- **(3)** In considering the suitability of any person for appointment to the Commission, the Minister shall have regard not only to that person's personal attributes but also to that person's knowledge of and experience in the use of the Māori language and other matters likely to come before the Commission.
 
 - **(4)** Subsection (3) does not limit section 29 of the Crown Entities Act 2004.
 

@@ -1,4 +1,4 @@
-# Schedule 1: Courts and tribunals before which Maori may be spoken
+# Schedule 1: Courts and tribunals before which Māori may be spoken
 
 *Made under s 2*
 
@@ -20,9 +20,9 @@ Children and Young Persons Courts
 
 Youth Courts
 
-The Maori Land Court
+The Māori Land Court
 
-The Maori Appellate Court
+The Māori Appellate Court
 
 > Schedule 1 Part A: amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
 

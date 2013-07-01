@@ -1,4 +1,4 @@
-# Maori Language Act 1987
+# Māori Language Act 1987
 
 - Act 1987 No 176
 
@@ -7,13 +7,13 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-*Recognition of Maori language*
+*Recognition of Māori language*
 
-- [Section 3: Maori language to be an official language of New Zealand](sections/0003-maori-language-to-be-an-official-language-of-new-zealand.md)
-- [Section 4: Right to speak Maori in legal proceedings](sections/0004-right-to-speak-maori-in-legal-proceedings.md)
+- [Section 3: Māori language to be an official language of New Zealand](sections/0003-maori-language-to-be-an-official-language-of-new-zealand.md)
+- [Section 4: Right to speak Māori in legal proceedings](sections/0004-right-to-speak-maori-in-legal-proceedings.md)
 - [Section 5: Effect of recognition](sections/0005-effect-of-recognition.md)
 
-*Maori Language Commission*
+*Māori Language Commission*
 
 - [Section 6: Establishment of Commission](sections/0006-establishment-of-commission.md)
 - [Section 7: Functions of Commission](sections/0007-functions-of-commission.md)
@@ -27,7 +27,7 @@
 
 *Certificates of competency*
 
-- [Section 15: Commission to grant certificates of competency in the Maori language](sections/0015-commission-to-grant-certificates-of-competency-in-the-maori-language.md)
+- [Section 15: Commission to grant certificates of competency in the Māori language](sections/0015-commission-to-grant-certificates-of-competency-in-the-maori-language.md)
 - [Section 16: Qualifications for certificates of competency](sections/0016-qualifications-for-certificates-of-competency.md)
 - [Section 17: Commission may delegate power to issue certificates of competency](sections/0017-commission-may-delegate-power-to-issue-certificates-of-competency.md)
 - [Section 18: Endorsement for purposes of legal proceedings](sections/0018-endorsement-for-purposes-of-legal-proceedings.md)
@@ -44,5 +44,5 @@
 
 ### Schedules
 
-- [Schedule 1: Courts and tribunals before which Maori may be spoken](schedules/0001-courts-and-tribunals-before-which-maori-may-be-spoken.md)
-- [Schedule 2: Provisions relating to Te Taura Whiri I Te Reo Maori](schedules/0002-provisions-relating-to-te-taura-whiri-i-te-reo-maori.md)
+- [Schedule 1: Courts and tribunals before which Māori may be spoken](schedules/0001-courts-and-tribunals-before-which-maori-may-be-spoken.md)
+- [Schedule 2: Provisions relating to Te Taura Whiri i te Reo Māori](schedules/0002-provisions-relating-to-te-taura-whiri-i-te-reo-maori.md)

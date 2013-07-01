@@ -1,4 +1,4 @@
-# Schedule 2: Provisions relating to Te Taura Whiri I Te Reo Maori
+# Schedule 2: Provisions relating to Te Taura Whiri i te Reo Māori
 
 *Made under s 13*
 
