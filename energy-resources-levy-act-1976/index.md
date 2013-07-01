@@ -41,7 +41,7 @@
 
 - [Section 21: Offences](sections/0021-offences.md)
 - [Section 22: Information may charge several offences](sections/0022-information-may-charge-several-offences.md)
-- [Section 23: Information may be laid within 10 years](sections/0023-information-may-be-laid-within-10-years.md)
+- [Section 23: Charging document may be filed within 10 years](sections/0023-charging-document-may-be-filed-within-10-years.md)
 
 ### Part 6: Agents
 
