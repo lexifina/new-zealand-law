@@ -205,4 +205,4 @@
 
 ## History
 
-- Schedule 1 heading: amended (with effect on 2 June 1978), on 25 August 1978 (applying with respect to advances approved on or after 2 June 1978, whether the application for the advance was made before or on or after that date), by section 2(3)(c) of the Family Benefits (Home Ownership) Amendment Act 1978 (1978 No 18).
+- Schedule 1 heading: amended (with effect on 2 June 1978), on 25 August 1978 (applying with respect to advances approved on or after 2 June 1978, whether the application for the advance was made before or on or after that date), by section 2(3)﻿(c) of the Family Benefits (Home Ownership) Amendment Act 1978 (1978 No 18).

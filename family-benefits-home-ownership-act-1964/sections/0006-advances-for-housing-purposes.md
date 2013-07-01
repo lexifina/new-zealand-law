@@ -1,6 +1,6 @@
 # Section 6: Advances for housing purposes
 
-Subject to the provisions of this Act, and notwithstanding anything in the Social Security Act 1964, on the application of a beneficiary who pursuant to section 10 of this Act is eligible to receive such an advance, the chief executive may, in its discretion, authorise the making of an advance for any housing purpose to the beneficiary of an amount not exceeding the capitalised value of the family benefit or benefits payable to the beneficiary:
+Subject to the provisions of this Act, and notwithstanding anything in the Social Security Act 1964, on the application of a beneficiary who pursuant to section 10 of this Act is eligible to receive such an advance, the chief executive may, in his or her discretion, authorise the making of an advance for any housing purpose to the beneficiary of an amount not exceeding the capitalised value of the family benefit or benefits payable to the beneficiary:
 
 provided that—
 

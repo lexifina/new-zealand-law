@@ -1,6 +1,6 @@
 # Section 5: Delegation of powers of chief executive
 
-- **(1)** With the written consent of the Minister, the chief executive may from time to time, either generally or particularly, delegate to any Registrar or other officer of the department such of its powers under this Act or under any regulations under this Act as the chief executive determines.
+- **(1)** With the written consent of the Minister, the chief executive may from time to time, either generally or particularly, delegate to any Registrar or other officer of the department such of his of her powers under this Act or under any regulations under this Act as the chief executive determines.
 
 - **(2)** Subject to the provisions of this section and to any general or special directions given or conditions attached by the chief executive, the officer to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
 
@@ -12,7 +12,7 @@
 
 - **(6)** Any applicant or beneficiary affected by any decision made by any officer in the exercise of any powers conferred on him by delegation under this section may, within 3 months after the communication of the decision to him, appeal therefrom to the chief executive.
 
-- **(7)** The chief executive shall review every decision appealed from as aforesaid, and may at any time, of its own motion, review any other decision made by any officer in the exercise of any powers conferred on him by delegation under this section, and in any such case the chief executive may confirm, vary, or revoke the decision.
+- **(7)** The chief executive shall review every decision appealed from as aforesaid, and may at any time, of his or her own motion, review any other decision made by any officer in the exercise of any powers conferred on him by delegation under this section, and in any such case the chief executive may confirm, vary, or revoke the decision.
 
 ## History
 

@@ -14,4 +14,4 @@
 - Section 8(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 8(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 8(4): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 8(4): amended, on 1 January 1992, pursuant to section 9(3)(a) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 8(4): amended, on 1 January 1992, pursuant to section 9(3)﻿(a) of the Ministry of Maori Development Act 1991 (1991 No 145).

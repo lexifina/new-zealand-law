@@ -38,8 +38,8 @@
 
 ## History
 
-- Section 13(2)(b): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 13(2)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 13(2)﻿(b): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 13(2)﻿(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 13(6): repealed, on 1 April 1978, by section 126(a) of the Public Finance Act 1977 (1977 No 65).
 - Section 13(7): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 13(7A): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

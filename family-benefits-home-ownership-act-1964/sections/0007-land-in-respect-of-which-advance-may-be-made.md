@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 7(1)(b): amended, on 1 April 1965, pursuant to section 27(1) of the Joint Family Homes Act 1964 (1964 No 45).
+- Section 7(1)﻿(b): amended, on 1 April 1965, pursuant to section 27(1) of the Joint Family Homes Act 1964 (1964 No 45).
 - Section 7(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

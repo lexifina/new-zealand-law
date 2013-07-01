@@ -2,7 +2,7 @@
 
 - **(1)** Where an order is made under paragraph (a) of subsection (2) of section 18 declaring that the unpaid balance of an advance became repayable on the death of the child, the unpaid balance of the advance shall bear interest from that date at the rate of 5 pounds per cent per annum.
 
-- **(2)** In all other cases the chief executive, in its discretion, may determine the rate of interest (if any) payable on the unpaid balance of the advance, but in no case shall that rate be higher than 5 pounds per cent per annum.
+- **(2)** In all other cases the chief executive, in his or her discretion, may determine the rate of interest (if any) payable on the unpaid balance of the advance, but in no case shall that rate be higher than 5 pounds per cent per annum.
 
 ## History
 

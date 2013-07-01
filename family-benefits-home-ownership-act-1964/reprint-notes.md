@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Family Benefits (Home Ownership) Act 1964.
-It incorporates all the amendments to the Act as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+It incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Property Law Act 2007 (2007 No 91): section 364(1)
 
 Housing Corporation Amendment Act 2001 (2001 No 37): section 24(1)
@@ -92,7 +94,7 @@ Employment Services and Income Support (Integrated Administration) Act 1998 (199
 
 Social Security Amendment Act 1998 (1998 No 19): section 57
 
-Ministry of Maori Development Act 1991 (1991 No 145): section 9(3)(a)
+Ministry of Maori Development Act 1991 (1991 No 145): section 9(3)﻿(a)
 
 Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3)
 

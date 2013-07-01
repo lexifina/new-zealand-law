@@ -21,5 +21,5 @@
 ## History
 
 - Section 19(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 19(2)(a): amended, on 1 April 1991, by section 6 of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
-- Section 19(2)(d): amended, on 1 April 1965, pursuant to section 135(1) of the Social Security Act 1964 (1964 No 136).
+- Section 19(2)﻿(a): amended, on 1 April 1991, by section 6 of the Family Benefits (Home Ownership) Amendment Act 1991 (1991 No 3).
+- Section 19(2)﻿(d): amended, on 1 April 1965, pursuant to section 135(1) of the Social Security Act 1964 (1964 No 136).

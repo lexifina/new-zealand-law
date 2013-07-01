@@ -11,4 +11,4 @@ Any declaration required to be made for the purpose of this Act may be made befo
 ## History
 
 - Section 9(a): amended, on 1 April 1965, pursuant to section 135(1) of the Social Security Act 1964 (1964 No 136).
-- Section 9(c): amended, on 1 January 1992, pursuant to section 9(3)(a) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 9(c): amended, on 1 January 1992, pursuant to section 9(3)﻿(a) of the Ministry of Maori Development Act 1991 (1991 No 145).

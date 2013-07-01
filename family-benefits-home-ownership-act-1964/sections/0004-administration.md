@@ -1,8 +1,8 @@
 # Section 4: Administration
 
-- **(1)** This Act shall be administered in the department by the chief executive, and the chief executive shall administer this Act and shall exercise all the powers conferred on it by this Act under the general direction and control of the Minister.
+- **(1)** This Act shall be administered in the department by the chief executive, and the chief executive shall administer this Act and shall exercise all the powers conferred on him or her by this Act under the general direction and control of the Minister.
 
-- **(2)** In the exercise of its powers, functions, and discretions under this Act the chief executive shall comply with any general or special directions given to it in writing by the Minister.
+- **(2)** In the exercise of its powers, functions, and discretions under this Act the chief executive shall comply with any general or special directions given to him or her in writing by the Minister.
   As soon as practicable after giving any such direction, the Minister shall publish in the *Gazette* and lay before Parliament a copy of the direction.
 
 ## History
