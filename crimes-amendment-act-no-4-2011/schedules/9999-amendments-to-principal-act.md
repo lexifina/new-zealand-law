@@ -26,16 +26,6 @@ Subsection (2): repeal.
 
 Repeal.
 
-### Section 8
-
-Subsection (2): repeal and substitute:
-
-- **(2)** If a person does or omits to do any act to which this section applies, and that act or omission would, if it occurred within New Zealand, be an offence, under this Act or any other enactment (whether that enactment was passed before or after the commencement of this Act), punishable by 2 or more years' imprisonment then, subject to the provisions of this Act and that other enactment, the person is liable on conviction as if the act or omission had occurred in New Zealand.
-
-- **(2A)** If any proceedings are taken by virtue of the jurisdiction conferred by this section, it is a defence to prove that the act or omission would not have been an offence under the law of the country of which the person charged was a national or citizen at the time of the act or omission, if it had occurred in that country.
-
-Subsection (3): omit a crime and substitute an offence punishable by 2 or more years' imprisonment.
-
 ### Section 8A
 
 Subsection (3): omit information shall be laid and substitute charging document may be filed.
@@ -194,8 +184,6 @@ Repeal.
 
 ### Section 411
 
-Subsection (2): omit , whether on indictment or on summary prosecution.
-
 Subsection (3): omit read as a reference to an indictment or, as the case may require, to the filing of an indictment in the High Court or in a District Court (as the case may require), or to an indictment filed and substitute read as a reference to a charging document or, as the case may require, to the filing of a charging document in the District Court, or to a charging document filed.
 
 ### Schedule 2
@@ -203,5 +191,7 @@ Subsection (3): omit read as a reference to an indictment or, as the case may re
 Form 3: repeal.
 
 Form 4: repeal.
+
+> Schedule: amended, on 1 July 2013, by section 6 of the Crimes Amendment Act 2013 (2013 No 27).
 
 > Schedule: amended, on 1 October 2012, by section 326(2) of the Search and Surveillance Act 2012 (2012 No 24).

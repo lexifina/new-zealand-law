@@ -8,4 +8,5 @@
 
 ## History
 
-- Section 2(1): sections 4(1) and 5 brought into force, on 5 March 2012, by the Crimes Amendment Act (No 4) 2011 Commencement Order 2011 (SR 2011/412).
+- Section 2(1): sections 4(1) and 5 brought into force, on 5 March 2012, by the Crimes Amendment Act (No 4) 2011 Commencement Order 2011 (SR 2011/412).
+- Section 2(2): sections 4(2) and 6 brought into force, on 1 July 2013, by the Crimes Amendment Act (No 4) 2011 Commencement Order 2013 (SR 2013/160).
