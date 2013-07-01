@@ -46,111 +46,98 @@
 - [Section 25: Effect on bond of attendance or non-attendance of person bailed by constable](sections/0025-effect-on-bond-of-attendance-or-non-attendance-of-person-bailed-by-con.md)
 - [Section 26: Breach of condition of Police bail](sections/0026-breach-of-condition-of-police-bail.md)
 
-### Part 3: Bail in summary proceedings
+### Part 3: Court bail
 
-> Heading: inserted, on 7 July 2004, by section 22 of the Sentencing Amendment Act 2004 (2004 No 68).
+> Part 3: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
 
-*Application of this Part*
+#### Subpart Subpart 1: Granting of bail on adjournment
 
-- [Section 27: Application of this Part](sections/0027-application-of-this-part.md)
+> Subpart 1 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-*Granting of bail*
+> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-- [Section 28: Bail on adjournment](sections/0028-bail-on-adjournment.md)
-- [Section 29: Warrant for detention of defendant remanded on bail](sections/0029-warrant-for-detention-of-defendant-remanded-on-bail.md)
-- [Section 30: Defendant, if bailable as of right, to be brought before court on request](sections/0030-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md)
-- [Section 31: Conditions of bail](sections/0031-conditions-of-bail.md)
+- [Section 27: Bail on adjournment](sections/0027-bail-on-adjournment.md)
+- [Section 28: Warrant for detention of defendant remanded on bail](sections/0028-warrant-for-detention-of-defendant-remanded-on-bail.md)
+- [Section 29: Defendant, if bailable as of right, to be brought before court on request](sections/0029-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md)
+- [Section 30: Conditions of bail](sections/0030-conditions-of-bail.md)
 
-*Procedures after grant of bail*
+*Procedures after defendant granted bail*
 
-- [Section 32: Release of defendant granted bail](sections/0032-release-of-defendant-granted-bail.md)
-- [Section 33: Warrant of deliverance](sections/0033-warrant-of-deliverance.md)
-- [Section 34: Variation of conditions of bail](sections/0034-variation-of-conditions-of-bail.md)
+- [Section 31: Release of defendant granted bail](sections/0031-release-of-defendant-granted-bail.md)
+- [Section 32: Warrant of deliverance](sections/0032-warrant-of-deliverance.md)
+- [Section 33: Variation of conditions of bail imposed by the District Court](sections/0033-variation-of-conditions-of-bail-imposed-by-the-district-court.md)
+- [Section 34: Variation of conditions of bail imposed by the High Court](sections/0034-variation-of-conditions-of-bail-imposed-by-the-high-court.md)
 - [Section 35: Defendant on bail may be arrested without warrant in certain circumstances](sections/0035-defendant-on-bail-may-be-arrested-without-warrant-in-certain-circumsta.md)
-- [Section 36: Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail](sections/0036-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md)
-- [Section 37: Failure to answer bail](sections/0037-failure-to-answer-bail.md)
-- [Section 38: Non-performance of condition of bail may be certified and recorded](sections/0038-non-performance-of-condition-of-bail-may-be-certified-and-recorded.md)
+- [Section 36: Arrest of defendant charged with drug dealing offence](sections/0036-arrest-of-defendant-charged-with-drug-dealing-offence.md)
+- [Section 37: Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail](sections/0037-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md)
+- [Section 38: Failure to answer bail](sections/0038-failure-to-answer-bail.md)
+- [Section 39: Non-performance of condition of bail may be certified and recorded](sections/0039-non-performance-of-condition-of-bail-may-be-certified-and-recorded.md)
 
-*Bail pending sentencing*
+#### Subpart Subpart 2: Bail on deferment of sentence
 
-- [Section 39: Bail pending sentencing](sections/0039-bail-pending-sentencing.md)
+> Subpart 2 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-*Bail on deferment of sentence*
+- [Section 40: Bail on deferment of sentence](sections/0040-bail-on-deferment-of-sentence.md)
 
-- [Section 39A: Bail on deferment of sentence](sections/0039a-bail-on-deferment-of-sentence.md)
+#### Subpart Subpart 3: Appeals on question of bail
 
-*Appeals on question of bail*
+> Subpart 3 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-- [Section 40: Appeals from decisions of Community Magistrates](sections/0040-appeals-from-decisions-of-community-magistrates.md)
-- [Section 41: Appeal from decision of District Court relating to bail](sections/0041-appeal-from-decision-of-district-court-relating-to-bail.md)
-- [Section 42: Procedural provisions relating to appeal under section 41](sections/0042-procedural-provisions-relating-to-appeal-under-section-41.md)
-- [Section 43: Appeal against entry of non-performance of condition of bail in Criminal Records](sections/0043-appeal-against-entry-of-non-performance-of-condition-of-bail-in-crimin.md)
-- [Section 44: Execution of decision of High Court on appeal relating to bail](sections/0044-execution-of-decision-of-high-court-on-appeal-relating-to-bail.md)
+> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-*Bail pending appeal against conviction or sentence*
+> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-- [Section 45: Granting of bail to appellant who is in custody](sections/0045-granting-of-bail-to-appellant-who-is-in-custody.md)
-- [Section 46: Time on bail pending appeal not to be taken as time served](sections/0046-time-on-bail-pending-appeal-not-to-be-taken-as-time-served.md)
-- [Section 47: Surrender of appellant released on bail](sections/0047-surrender-of-appellant-released-on-bail.md)
+> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+
+> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+
+> Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+
+
+*Appeals from decisions of Justices or Community Magistrates*
+
+- [Section 41: Appeals from decisions of Justices or Community Magistrates relating to bail](sections/0041-appeals-from-decisions-of-justices-or-community-magistrates-relating-t.md)
+- [Section 42: Procedure relating to appeal under section 41](sections/0042-procedure-relating-to-appeal-under-section-41.md)
+- [Section 43: Execution of decision of District Court on appeal relating to bail](sections/0043-execution-of-decision-of-district-court-on-appeal-relating-to-bail.md)
+
+*Appeals from decisions of District Court Judges*
+
+- [Section 44: Appeal from decision of District Court Judge relating to bail](sections/0044-appeal-from-decision-of-district-court-judge-relating-to-bail.md)
+- [Section 45: Procedure relating to appeal under section 44](sections/0045-procedure-relating-to-appeal-under-section-44.md)
+- [Section 46: Execution of decision of High Court on appeal relating to bail](sections/0046-execution-of-decision-of-high-court-on-appeal-relating-to-bail.md)
+
+*Appeals from decisions of High Court*
+
+- [Section 47: Appeal from decision of High Court relating to bail](sections/0047-appeal-from-decision-of-high-court-relating-to-bail.md)
+- [Section 48: Procedure relating to appeal under section 47](sections/0048-procedure-relating-to-appeal-under-section-47.md)
+- [Section 49: Execution of decision of Court of Appeal on appeal relating to bail](sections/0049-execution-of-decision-of-court-of-appeal-on-appeal-relating-to-bail.md)
+
+*Appeals from decisions of Court of Appeal on appeal*
+
+- [Section 50: Execution of decision of Supreme Court on appeal relating to bail](sections/0050-execution-of-decision-of-supreme-court-on-appeal-relating-to-bail.md)
+
+*Appeal against entry of non-performance of condition of bail*
+
+- [Section 51: Appeal against entry by Justice or Community Magistrate of non-performance of condition of bail in court record](sections/0051-appeal-against-entry-by-justice-or-community-magistrate-of-non-perform.md)
+- [Section 52: Appeal against entry by District Court Judge or High Court Judge of non-performance of condition of bail in court record](sections/0052-appeal-against-entry-by-district-court-judge-or-high-court-judge-of-no.md)
+
+#### Subpart Subpart 4: Bail pending appeal against conviction or sentence
+
+> Subpart 4 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+
+- [Section 53: Granting of bail to appellant in custody pending appeal to District Court presided over by District Court Judge](sections/0053-granting-of-bail-to-appellant-in-custody-pending-appeal-to-district-co.md)
+- [Section 54: Granting of bail to appellant in custody pending appeal to High Court](sections/0054-granting-of-bail-to-appellant-in-custody-pending-appeal-to-high-court.md)
+- [Section 55: Granting of bail to appellant in custody pending appeal to Court of Appeal or Supreme Court](sections/0055-granting-of-bail-to-appellant-in-custody-pending-appeal-to-court-of-ap.md)
+- [Section 56: Appeals on questions of law](sections/0056-appeals-on-questions-of-law.md)
+- [Section 57: Intermediate effects of appeal](sections/0057-intermediate-effects-of-appeal.md)
+- [Section 58: Time on bail pending appeal not to be taken as time served](sections/0058-time-on-bail-pending-appeal-not-to-be-taken-as-time-served.md)
+- [Section 59: Surrender of appellant released on bail](sections/0059-surrender-of-appellant-released-on-bail.md)
 
 ### Part 4: Bail when proceedings taken by way of indictment
 
-> Heading: amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Part 4: repealed, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-> Heading: inserted, on 7 July 2004, by section 24 of the Sentencing Amendment Act 2004 (2004 No 68).
-
-
-*Application of this Part*
-
-- [Section 48: Application of this Part](sections/0048-application-of-this-part.md)
-
-*Bail and committal proceedings for indictable offences*
-
-- [Section 49: Application of provisions of Part 3](sections/0049-application-of-provisions-of-part-3.md)
-- [Section 50: Additional bail provisions if proceedings brought under section 160 of Summary Proceedings Act 1957](sections/0050-additional-bail-provisions-if-proceedings-brought-under-section-160-of.md)
-- [Section 51: Bail if evidence adduced at standard committal or committal hearing sufficient for defendant to be committed for trial or for sentence, and defendant then pleads guilty](sections/0051-bail-if-evidence-adduced-at-standard-committal-or-committal-hearing-su.md)
-
-*Bail after committal*
-
-- [Section 52: Release on bail of defendant committed for trial](sections/0052-release-on-bail-of-defendant-committed-for-trial.md)
-- [Section 53: Release on bail of defendant committed for sentence](sections/0053-release-on-bail-of-defendant-committed-for-sentence.md)
-- [Section 54: Further provisions applying to defendant committed for trial or sentence](sections/0054-further-provisions-applying-to-defendant-committed-for-trial-or-senten.md)
-- [Section 55: Application of additional provisions if committal is to District Court](sections/0055-application-of-additional-provisions-if-committal-is-to-district-court.md)
-
-*General provisions relating to bail in indictable proceedings*
-
-- [Section 56: Detention while bail bond prepared and signed](sections/0056-detention-while-bail-bond-prepared-and-signed.md)
-- [Section 57: Variation of conditions of bail](sections/0057-variation-of-conditions-of-bail.md)
-- [Section 58: Defendant on bail may be arrested without warrant in certain circumstances](sections/0058-defendant-on-bail-may-be-arrested-without-warrant-in-certain-circumsta.md)
-- [Section 59: Arrest of defendant charged with drug dealing offence](sections/0059-arrest-of-defendant-charged-with-drug-dealing-offence.md)
-- [Section 60: Issue of warrant to arrest defendant absconding or breaching bail condition](sections/0060-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md)
-- [Section 61: Bench warrant](sections/0061-bench-warrant.md)
-- [Section 62: Failure to answer bail](sections/0062-failure-to-answer-bail.md)
-- [Section 63: Non-performance of condition of bail may be certified and recorded](sections/0063-non-performance-of-condition-of-bail-may-be-certified-and-recorded.md)
-- [Section 64: Powers of court of committal as to custody or bail of defendant when order made for trial at substituted court](sections/0064-powers-of-court-of-committal-as-to-custody-or-bail-of-defendant-when-o.md)
-
-*Bail pending sentencing*
-
-- [Section 65: Bail pending sentencing](sections/0065-bail-pending-sentencing.md)
-
-*Bail on deferment of sentence*
-
-- [Section 65A: Bail on deferment of sentence](sections/0065a-bail-on-deferment-of-sentence.md)
-
-*Appeals on question of bail*
-
-- [Section 66: Appeal from decision of High Court relating to bail](sections/0066-appeal-from-decision-of-high-court-relating-to-bail.md)
-- [Section 67: Procedural provisions relating to appeal under section 66](sections/0067-procedural-provisions-relating-to-appeal-under-section-66.md)
-- [Section 68: Appeal against entry of non-performance of condition of bail into Crown Book or other Register](sections/0068-appeal-against-entry-of-non-performance-of-condition-of-bail-into-crow.md)
-- [Section 69: Execution of decision of Court of Appeal on appeal relating to bail](sections/0069-execution-of-decision-of-court-of-appeal-on-appeal-relating-to-bail.md)
-- [Section 69A: Execution of decision of Supreme Court on appeal relating to bail](sections/0069a-execution-of-decision-of-supreme-court-on-appeal-relating-to-bail.md)
-
-*Bail pending appeal against conviction or sentence*
-
-- [Section 70: Granting of bail to appellant and custody pending appeal](sections/0070-granting-of-bail-to-appellant-and-custody-pending-appeal.md)
-- [Section 71: Reserved question of law](sections/0071-reserved-question-of-law.md)
-- [Section 72: Intermediate effects of appeal](sections/0072-intermediate-effects-of-appeal.md)
 
 ### Part 5: Miscellaneous provisions
 
@@ -160,5 +147,5 @@
 
 ### Schedules
 
-- [Schedule 1: Modifications of Part 3 where appeal is from District Court presided over by Community Magistrate or Community Magistrates to District Court presided over by District Court Judge](schedules/0001-modifications-of-part-3-where-appeal-is-from-district-court-presided-o.md)
+- [Schedule 1: Modifications of Part 3 where appeal is from District Court presided over by Community Magistrate or Community Magistrates to District Court presided over by District Court Judge](schedules/0001-modifications-of-part-3-where-appeal-is-from-district-court-presided-o.md) *(repealed)*
 - [Schedule 2: Amendments to other enactments](schedules/0002-amendments-to-other-enactments.md)

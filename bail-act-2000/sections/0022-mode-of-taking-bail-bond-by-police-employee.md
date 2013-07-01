@@ -2,13 +2,17 @@
 
 - **(1)** The Police employee taking a bail bond under section 21 must enter in it—
 
-  - **(a)** the names, residence, and occupation of the defendant; and
+  - **(a)** the particulars of the defendant; and
 
-  - **(b)** the names, residence, and occupation of the defendant's surety or sureties (if any) entering into the bond; and
+  - **(b)** the particulars of the charge; and
 
-  - **(c)** the condition or conditions of the bond; and
+  - **(c)** the particulars of the defendant's surety or sureties (if any) entering into the bond; and
 
-  - **(d)** the sums respectively acknowledged.
+  - **(d)** the condition or conditions of the bond, including the court, date, and time at which the defendant is required to appear; and
+
+  - **(e)** the sums respectively acknowledged; and
+
+  - **(f)** any other information required by rules made under section 386 of the Criminal Procedure Act 2011 to be included in a summons issued under section 28 of that Act for a category 1 offence.
 
 - **(2)** The bond must be signed by the defendant and the defendant's surety or sureties (if any).
 
@@ -25,6 +29,6 @@
 ## History
 
 - Section 22 heading: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 22(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 22(1): replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 22(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 22(5)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
