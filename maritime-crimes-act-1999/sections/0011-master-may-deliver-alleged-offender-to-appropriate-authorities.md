@@ -18,4 +18,8 @@
 
 - **(5)** A master commits an offence who fails, without reasonable excuse, to comply with subsection (2) or subsection (3).
 
-- **(6)** A master who commits an offence against subsection (5) is liable on summary conviction to a fine not exceeding $500.
+- **(6)** A master who commits an offence against subsection (5) is liable on conviction to a fine not exceeding $500.
+
+## History
+
+- Section 11(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
