@@ -1,6 +1,6 @@
 # Section 137: Offences
 
-- **(1)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who—
+- **(1)** Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
 
   - **(a)** makes to the Teachers Council any statement as to any person's qualifications or experience that would amount to perjury if made on oath in judicial proceedings; or
 
@@ -42,10 +42,11 @@
 
     is not less than 20 half-days, or any greater number of half-days the Teachers Council has allowed that person (each being a half-day on which an early childhood education and care service or school at which the person was then employed was open for instruction).
 
-- **(2)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who appoints any person to a position, or continues to employ any person in a position, knowing that the appointment or employment is contrary to section 120A or section 120B.
+- **(2)** Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who appoints any person to a position, or continues to employ any person in a position, knowing that the appointment or employment is contrary to section 120A or section 120B.
 
 ## History
 
+- Section 137(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 137(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)﻿(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)﻿(d): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
@@ -72,4 +73,5 @@
 - Section 137(1)﻿(i)﻿(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)﻿(i)﻿(iii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(2): added, on 1 February 2002, by section 34(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 137 compare note: repealed, on 20 May 2010, by section 36 of the Education Amendment Act 2010 (2010 No 25).

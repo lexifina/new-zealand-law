@@ -34,7 +34,7 @@
 
   - **(i)** provide for transitional matters not dealt with in this Act:
 
-  - **(j)** prescribe offences punishable on summary conviction by a fine not exceeding $500 in respect of the contravention of, or non-compliance with, the regulations.
+  - **(j)** prescribe offences punishable on conviction by a fine not exceeding $500 in respect of the contravention of, or non-compliance with, the regulations.
 
 - **(3)** Regulations made under subsection (1) may (without limitation) prescribe different standards and other requirements—
 
@@ -55,3 +55,4 @@
 ## History
 
 - Section 317: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 317(2)﻿(j): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

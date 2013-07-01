@@ -12,7 +12,7 @@
 
 - **(3)** The person in charge (or apparent charge) of the hostel must, if an authorised person requests it, co-operate in allowing the authorised person access to the premises, facilities, and information relating to the management of the hostel, including assisting the authorised person to copy (in usable form) any information required for the inspection.
 
-- **(4)** The person in charge (or apparent charge) of a hostel commits an offence and is liable upon summary conviction to a fine not exceeding $5,000 if he or she fails, without reasonable excuse, to comply with subsection (3).
+- **(4)** The person in charge (or apparent charge) of a hostel commits an offence and is liable upon conviction to a fine not exceeding $5,000 if he or she fails, without reasonable excuse, to comply with subsection (3).
 
 - **(5)** An authorised person may not enter or inspect the room or sleeping area of a student accommodated at the hostel unless—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 144D: inserted, on 25 October 2001, by section 39 of the Education Standards Act 2001 (2001 No 88).
+- Section 144D(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

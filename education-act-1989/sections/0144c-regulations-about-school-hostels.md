@@ -6,7 +6,7 @@
 
   - **(b)** adopting codes of practice relating to the management of hostels, whether the regulations set out the codes themselves or adopt codes contained in other documents:
 
-  - **(c)** prescribing offences for failing to comply with minimum standards or codes of practice adopted by regulations, and providing for a penalty on summary conviction for any such offence to be a fine not exceeding $10,000:
+  - **(c)** prescribing offences for failing to comply with minimum standards or codes of practice adopted by regulations, and providing for a penalty on conviction for any such offence to be a fine not exceeding $10,000:
 
   - **(d)** providing for exemptions from the application of minimum standards or codes of practice:
 
@@ -24,7 +24,7 @@
 
     - **(vi)** prohibiting the payment of a boarding bursary, or any government subsidy relating to the cost of boarding at a hostel, in respect of a student boarding at an unlicensed hostel:
 
-    - **(vii)** prescribing offences for failure to comply with all or any licence conditions, and providing for a penalty on summary conviction for any such offence to be a fine not exceeding $10,000:
+    - **(vii)** prescribing offences for failure to comply with all or any licence conditions, and providing for a penalty on conviction for any such offence to be a fine not exceeding $10,000:
 
     - **(viii)** providing for the suspension or cancellation of any licence:
 
@@ -41,3 +41,5 @@
 ## History
 
 - Section 144C: inserted, on 25 October 2001, by section 39 of the Education Standards Act 2001 (2001 No 88).
+- Section 144C(1)﻿(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 144C(1)﻿(e)﻿(vii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

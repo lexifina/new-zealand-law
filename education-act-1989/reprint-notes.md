@@ -27,6 +27,8 @@ Education (Extension of Application Period) Order 2012 (SR 2012/204): clause 3
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 28(2)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Education (Freedom of Association) Amendment Act 2011
 
 Education Amendment Act 2011

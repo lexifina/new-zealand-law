@@ -14,8 +14,9 @@
 
   - **(b)** until the student turns 16, or for a shorter period specified in the notice, in every other case.
 
-- **(3)** A parent who fails to comply with a notice under subsection (1) to have a student enrolled at a correspondence school commits an offence, and is liable on summary conviction to a fine not exceeding the maximum fine provided for in section 24(1) (which relates to the failure to enrol at a registered school).
+- **(3)** A parent who fails to comply with a notice under subsection (1) to have a student enrolled at a correspondence school commits an offence, and is liable on conviction to a fine not exceeding the maximum fine provided for in section 24(1) (which relates to the failure to enrol at a registered school).
 
 ## History
 
 - Section 28(2)﻿(b): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 28(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
