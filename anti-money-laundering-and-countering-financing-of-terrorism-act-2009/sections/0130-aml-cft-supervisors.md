@@ -2,7 +2,7 @@
 
 - **(1)** The AML/CFT supervisors are as follows:
 
-  - **(a)** for banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (*Reserve Bank*) is the relevant AML/CFT supervisor:
+  - **(a)** for banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
 
   - **(b)** for issuers of securities, trustee companies, futures dealers, collective investment schemes, brokers, and financial advisers, the Financial Markets Authority is the relevant AML/CFT supervisor:
 

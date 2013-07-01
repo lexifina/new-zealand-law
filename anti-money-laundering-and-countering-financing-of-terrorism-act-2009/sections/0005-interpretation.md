@@ -38,7 +38,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** owns a prescribed threshold of the customer or person on whose behalf a transaction is conducted
 
-**beneficiary institution**, in relation to a wire transfer from an ordering institution, means any person who receives those funds and then makes those funds available to a person (the *payee*) by—
+**beneficiary institution**, in relation to a wire transfer from an ordering institution, means any person who receives those funds and then makes those funds available to a person (the **payee**) by—
 
 - **(a)** crediting it to an account held by the payee; or
 
@@ -258,7 +258,7 @@ In this Act, unless the context otherwise requires,—
 
 **ordering institution**—
 
-- **(a)** means any person who has been instructed by a person (the *payer*) to electronically transfer funds controlled by the payer to a person (the *payee*) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
+- **(a)** means any person who has been instructed by a person (the **payer**) to electronically transfer funds controlled by the payer to a person (the **payee**) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
 
 - **(b)** includes a person declared by regulations to be an ordering institution for the purposes of this Act; but
 

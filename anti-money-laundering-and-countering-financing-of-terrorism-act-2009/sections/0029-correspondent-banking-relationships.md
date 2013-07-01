@@ -22,7 +22,7 @@
 
   - **(g)** meet any other requirements prescribed by regulations and that apply to correspondent banking relationships.
 
-- **(3)** For the purposes of this Act, a **correspondent banking relationship** means a relationship that involves the provision of banking services by a financial institution (the *correspondent*) to another financial institution (the *respondent*) if—
+- **(3)** For the purposes of this Act, a **correspondent banking relationship** means a relationship that involves the provision of banking services by a financial institution (the **correspondent**) to another financial institution (the **respondent**) if—
 
   - **(a)** the correspondent carries on an activity or business at or through a permanent establishment of the correspondent in a particular country; and
 
