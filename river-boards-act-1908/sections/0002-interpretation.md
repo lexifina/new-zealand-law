@@ -32,7 +32,7 @@ In this Act, if not inconsistent with the context,—
 
 **Tidal water** means any part of the sea or of a river within the ebb and flow of the tide at ordinary spring tides
 
-**Town lands** means all lands within a borough or town district or in that part of the district of a territorial authority that immediately before the constitution of the district was or formed part of a borough or town district
+**Town lands** means all lands within a borough or town district or in that part of the district of a territorial authority that immediately before the constitution of the district was or formed part of a borough or town district.
 
 > Town lands: this definition was substituted, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59).
 

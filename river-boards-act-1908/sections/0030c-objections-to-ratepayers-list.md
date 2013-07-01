@@ -6,9 +6,9 @@
 
 - **(3)** The ratepayers list shall come into force—
 
-  - **(a)** Immediately after all objections have been determined and any necessary alterations made; or
+  - **(a)** immediately after all objections have been determined and any necessary alterations made; or
 
-  - **(b)** Where there are no objections, on the day after the last day for objections—
+  - **(b)** where there are no objections, on the day after the last day for objections—
 
   and shall remain in force until another rate-payers list comes into force.
 

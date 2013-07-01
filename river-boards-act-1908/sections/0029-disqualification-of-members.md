@@ -2,7 +2,7 @@
 
 - **(1)** No person who—
 
-  - **(a)** Is convicted of any offence punishable by death or a term of imprisonment of 2 years or more, unless (in the case of a person seeking election) he has obtained a pardon or has served his sentence or otherwise suffered the penalty imposed on him:
+  - **(a)** is convicted of any offence punishable by death or a term of imprisonment of 2 years or more, unless (in the case of a person seeking election) he has obtained a pardon or has served his sentence or otherwise suffered the penalty imposed on him:
 
   - **(b)**
 
@@ -10,9 +10,9 @@
 
 - **(2)** In any case to which subsection (1) of this section applies—
 
-  - **(a)** The disqualification shall not take effect until the expiration of the time for appealing against the conviction and, in the event of an appeal against the conviction, until the appeal is determined; and
+  - **(a)** the disqualification shall not take effect until the expiration of the time for appealing against the conviction and, in the event of an appeal against the conviction, until the appeal is determined; and
 
-  - **(b)** The member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
+  - **(b)** the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
 ## History
 

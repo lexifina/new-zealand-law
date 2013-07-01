@@ -2,15 +2,15 @@
 
 The power given by this Act to do anything by special order shall be exercised by the Board only as follows:
 
-- **(a)** The resolution to do such thing shall be passed at a special meeting:
+- **(a)** the resolution to do such thing shall be passed at a special meeting:
 
-- **(b)** The resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the 28th day after the day of the special meeting, and not later than the 42nd day after that special meeting:
+- **(b)** the resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the 28th day after the day of the special meeting, and not later than the 42nd day after that special meeting:
 
-- **(c)** Public notice of the place and date fixed for the subsequent meeting and of the purport of the resolution shall be given twice during the period of 28 days immediately preceding the date of the subsequent meeting, with an interval of not less than 14 days between the 2 notifications:
+- **(c)** public notice of the place and date fixed for the subsequent meeting and of the purport of the resolution shall be given twice during the period of 28 days immediately preceding the date of the subsequent meeting, with an interval of not less than 14 days between the 2 notifications:
 
-- **(d)** Written notice of the time and place of the subsequent meeting, under the hand of the Secretary, shall be given to each member of the Board one clear day before the subsequent meeting, which notice shall refer to the said resolution:
+- **(d)** written notice of the time and place of the subsequent meeting, under the hand of the Secretary, shall be given to each member of the Board one clear day before the subsequent meeting, which notice shall refer to the said resolution:
 
-- **(e)** The notice directed to be given by paragraph (d) of this section shall suffice, even though the subsequent meeting may be a special meeting.
+- **(e)** the notice directed to be given by paragraph (d) of this section shall suffice, even though the subsequent meeting may be a special meeting.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 114: Audit Office to audit
 
-- **(1)** Before the 1st day of October in every year the Secretary shall balance the accounts of the Board for the year that ended with the preceding 31st day of March, and shall prepare a full and true statement of accounts showing all rates made and levied, and all money received and expended, during that year, and of all debts owing by and to the Board at the end of that year.
+- **(1)** Before the 1st day of October in every year the Secretary shall balance the accounts of the Board for the year that ended with the preceding 31 March, and shall prepare a full and true statement of accounts showing all rates made and levied, and all money received and expended, during that year, and of all debts owing by and to the Board at the end of that year.
 
 - **(2)** Every statement so prepared shall forthwith be signed by the Secretary and submitted to the Audit Office for audit.
 

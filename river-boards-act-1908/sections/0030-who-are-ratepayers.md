@@ -2,9 +2,9 @@
 
 Every person of or over the age of 18 years whose name appears on the valuation roll of a river district, or of any subdivision thereof,—
 
-- **(a)** As the occupier of any property in a district where rates are levied on all property therein:
+- **(a)** as the occupier of any property in a district where rates are levied on all property therein:
 
-- **(b)** As the owner of any lands in a district where rates are levied on lands only—
+- **(b)** as the owner of any lands in a district where rates are levied on lands only—
 
 shall be a ratepayer so long as such roll is in force and his name so appears thereon.
 

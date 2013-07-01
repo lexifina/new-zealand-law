@@ -2,15 +2,15 @@
 
 Every Proclamation issued under the last preceding section shall take effect on a date to be specified therein; and on the coming into effect of such Proclamation—
 
-- **(a)** All provisions of this Act relating to the election of members of River Boards, their number, and their continuance in office or retirement therefrom shall be suspended from operation within the district for the whole time wherein the Proclamation aforesaid remains in force:
+- **(a)** all provisions of this Act relating to the election of members of River Boards, their number, and their continuance in office or retirement therefrom shall be suspended from operation within the district for the whole time wherein the Proclamation aforesaid remains in force:
 
-- **(b)** The County Council or District Council for the time being in office shall be the River Board for the river district, and shall have and may exercise all the functions, powers, and duties granted to River Boards by this Act, subject as follows:
+- **(b)** the County Council or District Council for the time being in office shall be the River Board for the river district, and shall have and may exercise all the functions, powers, and duties granted to River Boards by this Act, subject as follows:
 
-  - **(i)** The Council may exercise all such powers and duties in addition to its ordinary jurisdiction under the Local Government Act 1974, and its proceedings as a River Board shall be regulated under such last-named Act instead of under this Act; excepting that—
+  - **(i)** the Council may exercise all such powers and duties in addition to its ordinary jurisdiction under the Local Government Act 1974, and its proceedings as a River Board shall be regulated under such last-named Act instead of under this Act; excepting that—
 
-  - **(ii)** Any rate required to be made for the purposes of this Act shall be made under the Local Government (Rating) Act 2002:
+  - **(ii)** any rate required to be made for the purposes of this Act shall be made under the Local Government (Rating) Act 2002:
 
-- **(c)** Every County Council or District Council constituted a River Board shall have not only the powers of such Boards under this Act, but also all powers granted to such Boards under any other Act.
+- **(c)** every County Council or District Council constituted a River Board shall have not only the powers of such Boards under this Act, but also all powers granted to such Boards under any other Act.
 
 ## History
 
