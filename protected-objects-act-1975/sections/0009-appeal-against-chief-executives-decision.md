@@ -6,9 +6,9 @@
 
 ## History
 
-- Section 9 heading: amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 9(1): amended, on 1 November 2006, by section 12(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 9(1): amended, on 1 November 2006, by section 12(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 9(1): amended, on 1 November 2006, by section 12(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 9(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 9(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 9 heading: amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 9(1): amended, on 1 November 2006, by section 12(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 9(1): amended, on 1 November 2006, by section 12(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 9(1): amended, on 1 November 2006, by section 12(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 9(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 9(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).

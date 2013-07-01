@@ -4,4 +4,4 @@ An expert examiner must provide the chief executive with a recommendation not to
 
 ## History
 
-- Section 7D: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 7D: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 7: substituted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 7: substituted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).

@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 4 heading: amended, on 1 November 2006, by section 8(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 4(1): amended, on 1 November 2006, by section 8(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 4(2): amended, on 1 November 2006, by section 8(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 4 heading: amended, on 1 November 2006, by section 8(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 4(1): amended, on 1 November 2006, by section 8(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 4(2): amended, on 1 November 2006, by section 8(3) of the Protected Objects Amendment Act 2006 (2006 No 37).

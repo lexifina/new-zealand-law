@@ -34,7 +34,7 @@
 
 - **(8)** For the purposes of this section, **ownership**, whether actual or traditional, includes (but is not limited to) collective or joint ownership.
 
-- **(9)** Every person who finds a taonga tūturu, knowing or having reasonable cause to suspect that it is a taonga tūturu, and who contravenes subsection (3), commits an offence and is liable on summary conviction,—
+- **(9)** Every person who finds a taonga tūturu, knowing or having reasonable cause to suspect that it is a taonga tūturu, and who contravenes subsection (3), commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 
@@ -42,20 +42,21 @@
 
 ## History
 
-- Section 11 heading: amended, on 1 November 2006, by section 16(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(1): amended, on 1 November 2006, by section 16(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(1) proviso: amended, on 1 November 2006, by section 16(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2): amended, on 1 November 2006, by section 16(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2): amended, on 1 November 2006, by section 16(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(3): amended, on 1 November 2006, by section 16(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 11(3) proviso: amended, on 1 November 2006, by section 16(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(3) proviso: amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
-- Section 11(4): substituted, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(5): substituted, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(6): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(7): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(8): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(9): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11 heading: amended, on 1 November 2006, by section 16(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(1): amended, on 1 November 2006, by section 16(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(1) proviso: amended, on 1 November 2006, by section 16(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2): amended, on 1 November 2006, by section 16(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2): amended, on 1 November 2006, by section 16(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(3): amended, on 1 November 2006, by section 16(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 11(3) proviso: amended, on 1 November 2006, by section 16(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(3) proviso: amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
+- Section 11(4): substituted, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(5): substituted, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(6): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(7): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(8): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(9): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 11(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

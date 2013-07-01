@@ -24,19 +24,19 @@
 
 ## History
 
-- Section 12 heading: amended, on 1 November 2006, by section 17(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1): amended, on 1 November 2006, by section 17(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(a): amended, on 1 November 2006, by section 17(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(a): amended, on 1 November 2006, by section 17(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(b): amended, on 1 November 2006, by section 17(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(c): amended, on 1 November 2006, by section 17(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(d): amended, on 1 November 2006, by section 17(6)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(d): amended, on 1 November 2006, by section 17(6)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(e): amended, on 1 November 2006, by section 17(7) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(g): amended, on 1 November 2006, by section 17(8)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(1)(g): amended, on 1 November 2006, by section 17(8)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(2): amended, on 1 November 2006, by section 17(9)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(2): amended, on 1 November 2006, by section 17(9)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(2): amended, on 1 November 2006, by section 17(9)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(3): amended, on 1 November 2006, by section 17(10) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 12(4): added, on 1 November 2006, by section 17(11) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 heading: amended, on 1 November 2006, by section 17(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1): amended, on 1 November 2006, by section 17(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(a): amended, on 1 November 2006, by section 17(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(a): amended, on 1 November 2006, by section 17(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(b): amended, on 1 November 2006, by section 17(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(c): amended, on 1 November 2006, by section 17(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(d): amended, on 1 November 2006, by section 17(6)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(d): amended, on 1 November 2006, by section 17(6)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(e): amended, on 1 November 2006, by section 17(7) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(g): amended, on 1 November 2006, by section 17(8)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(1)(g): amended, on 1 November 2006, by section 17(8)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(2): amended, on 1 November 2006, by section 17(9)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(2): amended, on 1 November 2006, by section 17(9)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(2): amended, on 1 November 2006, by section 17(9)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(3): amended, on 1 November 2006, by section 17(10) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12(4): added, on 1 November 2006, by section 17(11) of the Protected Objects Amendment Act 2006 (2006 No 37).

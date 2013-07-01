@@ -36,8 +36,6 @@ The General Conference of the United Nations Educational, Scientific and Cultura
 
 ### Article 1
 
-##
-
 For the purposes of this Convention, the term cultural property means property which, on religious or secular grounds, is specifically designated by each State as being of importance for archaeology, prehistory, history, literature, art or science and which belongs to the following categories:
 
 - **(a.)** rare collections and specimens of fauna, flora, minerals and anatomy, and objects of palaeontological interest;
@@ -72,21 +70,15 @@ For the purposes of this Convention, the term cultural property means property w
 
 ### Article 2
 
-##
-
 - **(1.)** The States Parties to this Convention recognize that the illicit import, export and transfer of ownership of cultural property is one of the main causes of the impoverishment of the cultural heritage of the countries of origin of such property and that international co-operation constitutes one of the most efficient means of protecting each country’s cultural property against all the dangers resulting therefrom.
 
 - **(2.)** To this end, the States Parties undertake to oppose such practices with the means at their disposal, and particularly by removing their causes, putting a stop to current practices, and by helping to make the necessary reparations.
 
 ### Article 3
 
-##
-
 The import, export or transfer of ownership of cultural property effected contrary to the provisions adopted under this Convention by the States Parties thereto, shall be illicit.
 
 ### Article 4
-
-##
 
 The States Parties to this Convention recognize that for the purpose of the Convention property which belongs to the following categories forms part of the cultural heritage of each State:
 
@@ -101,8 +93,6 @@ The States Parties to this Convention recognize that for the purpose of the Conv
 - **(e.)** cultural property received as a gift or purchased legally with the consent of the competent authorities of the country of origin of such property.
 
 ### Article 5
-
-##
 
 To ensure the protection of their cultural property against illicit import, export and transfer of ownership, the States Parties to this Convention undertake, as appropriate for each country, to set up within their territories one or more national services, where such services do not already exist, for the protection of the cultural heritage, with a qualified staff sufficient in number for the effective carrying out of the following functions:
 
@@ -122,8 +112,6 @@ To ensure the protection of their cultural property against illicit import, expo
 
 ### Article 6
 
-##
-
 The States Parties to this Convention undertake:
 
 - **(a.)** to introduce an appropriate certificate in which the exporting State would specify that the export of the cultural property in question is authorized.
@@ -134,8 +122,6 @@ The States Parties to this Convention undertake:
 - **(c.)** to publicize this prohibition by appropriate means, particularly among persons likely to export or import cultural property.
 
 ### Article 7
-
-##
 
 The States Parties to this Convention undertake:
 
@@ -154,21 +140,15 @@ The States Parties to this Convention undertake:
 
 ### Article 8
 
-##
-
 The States Parties to this Convention undertake to impose penalties or administrative sanctions on any person responsible for infringing the prohibitions referred to under Articles 6(b) and 7(b) above.
 
 ### Article 9
-
-##
 
 Any State Party to this Convention whose cultural patrimony is in jeopardy from pillage of archaeological or ethnological materials may call upon other States Parties who are affected.
 The States Parties to this Convention undertake, in these circumstances, to participate in a concerted international effort to determine and to carry out the necessary concrete measures, including the control of exports and imports and international commerce in the specific materials concerned.
 Pending agreement each State concerned shall take provisional measures to the extent feasible to prevent irremediable injury to the cultural heritage of the requesting State.
 
 ### Article 10
-
-##
 
 The States Parties to this Convention undertake:
 
@@ -178,19 +158,13 @@ The States Parties to this Convention undertake:
 
 ### Article 11
 
-##
-
 The export and transfer of ownership of cultural property under compulsion arising directly or indirectly from the occupation of a country by a foreign power shall be regarded as illicit.
 
 ### Article 12
 
-##
-
 The States Parties to this Convention shall respect the cultural heritage within the territories for the international relations of which they are responsible, and shall take all appropriate measures to prohibit and prevent the illicit import, export and transfer of ownership of cultural property in such territories.
 
 ### Article 13
-
-##
 
 The States Parties to this Convention also undertake, consistent with the laws of each State:
 
@@ -204,25 +178,17 @@ The States Parties to this Convention also undertake, consistent with the laws o
 
 ### Article 14
 
-##
-
 In order to prevent illicit export and to meet the obligations arising from the implementation of this Convention, each State Party to the Convention should, as far as it is able, provide the national services responsible for the protection of its cultural heritage with an adequate budget and, if necessary, should set up a fund for this purpose.
 
 ### Article 15
-
-##
 
 Nothing in this Convention shall prevent States Parties thereto from concluding special agreements among themselves or from continuing to implement agreements already concluded regarding the restitution of cultural property removed, whatever the reason, from its territory of origin, before the entry into force of this Convention for the States concerned.
 
 ### Article 16
 
-##
-
 The States Parties to this Convention shall in their periodic reports submitted to the General Conference of the United Nations Educational, Scientific and Cultural Organization on dates and in a manner to be determined by it, give information on the legislative and administrative provisions which they have adopted and other action which they have taken for the application of this Convention, together with details of the experience acquired in this field.
 
 ### Article 17
-
-##
 
 - **(1.)** The States Parties to this Convention may call on the technical assistance of the United Nations Educational, Scientific and Cultural Organization, particularly as regards:
 
@@ -242,13 +208,9 @@ The States Parties to this Convention shall in their periodic reports submitted 
 
 ### Article 18
 
-##
-
 This Convention is drawn up in English, French, Russian and Spanish, the four texts being equally authoritative.
 
 ### Article 19
-
-##
 
 - **(1.)** This Convention shall be subject to ratification or acceptance by States members of the United Nations Educational, Scientific and Cultural Organization in accordance with their respective constitutional procedures.
 
@@ -256,28 +218,20 @@ This Convention is drawn up in English, French, Russian and Spanish, the four te
 
 ### Article 20
 
-##
-
 - **(1.)** This Convention shall be open to accession by all States not members of the United Nations Educational, Scientific and Cultural Organization which are invited to accede to it by the Executive Board of the Organization.
 
 - **(2.)** Accession shall be effected by the deposit of an instrument of accession with the Director-General of the United Nations Educational, Scientific and Cultural Organization.
 
 ### Article 21
 
-##
-
 This Convention shall enter into force three months after the date of the deposit of the third instrument of ratification, acceptance or accession, but only with respect to those States which have deposited their respective instruments on or before that date.
 It shall enter into force with respect to any other State three months after the deposit of its instrument of ratification, acceptance or accession.
 
 ### Article 22
 
-##
-
 The States Parties to this Convention recognize that the Convention is applicable not only to their metropolitan territories but also to all territories for the international relations of which they are responsible; they undertake to consult, if necessary, the governments or other competent authorities of these territories on or before ratification, acceptance or accession with a view to securing the application of the Convention to those territories, and to notify the Director-General of the United Nations Educational, Scientific and Cultural Organization of the territories to which it is applied, the notification to take effect three months after the date of its receipt.
 
 ### Article 23
-
-##
 
 - **(1.)** Each State Party to this Convention may denounce the Convention on its own behalf or on behalf of any territory for whose international relations it is responsible.
 
@@ -287,13 +241,9 @@ The States Parties to this Convention recognize that the Convention is applicabl
 
 ### Article 24
 
-##
-
 The Director-General of the United Nations Educational, Scientific and Cultural Organization shall inform the States members of the Organization, the States not members of the Organization which are referred to in Article 20, as well as the United Nations, of the deposit of all the instruments of ratification, acceptance and accession provided for in Articles 19 and 20, and of the notifications and denunciations provided for in Articles 22 and 23 respectively.
 
 ### Article 25
-
-##
 
 - **(1.)** This Convention may be revised by the General Conference of the United Nations Educational, Scientific and Cultural Organization.
   Any such revision shall, however, bind only the States which shall become Parties to the revising convention.
@@ -301,8 +251,6 @@ The Director-General of the United Nations Educational, Scientific and Cultural 
 - **(2.)** If the General Conference should adopt a new convention revising this Convention in whole or in part, then, unless the new convention otherwise provides, this Convention shall cease to be open to ratification, acceptance or accession, as from the date on which the new revising convention enters into force.
 
 ### Article 26
-
-##
 
 In conformity with Article 102 of the Charter of the United Nations, this Convention shall be registered with the Secretariat of the United Nations at the request of the Director-General of the United Nations Educational, Scientific and Cultural Organization.
 
@@ -316,4 +264,4 @@ The President of the General Conference The Director-General
 
 ## History
 
-- Schedule 2: added, on 1 November 2006, by section 32 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Schedule 2: added, on 1 November 2006, by section 32 of the Protected Objects Amendment Act 2006 (2006 No 37).

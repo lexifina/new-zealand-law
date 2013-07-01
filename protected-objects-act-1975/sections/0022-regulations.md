@@ -30,4 +30,4 @@ The Governor-General may, by Order in Council, make regulations—
 
 ## History
 
-- Section 22: substituted, on 1 November 2006, by section 30 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 22: substituted, on 1 November 2006, by section 30 of the Protected Objects Amendment Act 2006 (2006 No 37).

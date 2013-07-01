@@ -164,38 +164,38 @@
 
 ## History
 
-- Section 2(1) *antiquity*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *artifact*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *authorised public museum*: substituted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *chief executive*: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 2(1) *collector*: amended, on 1 November 2006, by section 7(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *comparable examples*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *craft*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *expert examiner*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *export*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *foreign cultural institution*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *foreign public collection*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *found*: amended, on 1 November 2006, by section 7(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *import*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *Minister*: substituted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 2(1) *Ministry*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *ngā taonga tūturu*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *protected foreign object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *protected New Zealand object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *reciprocating State*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *relative* paragraph (a): amended, on 1 November 2006, by section 7(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *relative* paragraph (c): amended, on 1 November 2006, by section 7(4)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *replica of a taonga tūturu*: inserted, on 1 November 2006, by section 7(3)(c)(i) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *replica of a taonga tūturu*: amended, on 1 November 2006, by section 7(3)(c)(ii) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *replica of an artifact*: repealed, on 1 November 2006, by section 7(3)(c)(i) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *secondhand dealer*: substituted, on 1 April 2005, by section 89 of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
-- Section 2(1) *Secretary*: repealed, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 2(1) *stolen protected foreign object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *taonga tūturu*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *UNESCO Convention*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *UNIDROIT Convention*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *unique*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *unlawfully exported protected foreign object*: added, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(1) *work of art*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 2(2): added, on 1 November 2006, by section 7(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *antiquity*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *artifact*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *authorised public museum*: substituted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *chief executive*: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2(1) *collector*: amended, on 1 November 2006, by section 7(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *comparable examples*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *craft*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *expert examiner*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *export*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *foreign cultural institution*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *foreign public collection*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *found*: amended, on 1 November 2006, by section 7(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *import*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *Minister*: substituted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2(1) *Ministry*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *ngā taonga tūturu*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *protected foreign object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *protected New Zealand object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *reciprocating State*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *relative* paragraph (a): amended, on 1 November 2006, by section 7(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *relative* paragraph (c): amended, on 1 November 2006, by section 7(4)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *replica of a taonga tūturu*: inserted, on 1 November 2006, by section 7(3)(c)(i) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *replica of a taonga tūturu*: amended, on 1 November 2006, by section 7(3)(c)(ii) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *replica of an artifact*: repealed, on 1 November 2006, by section 7(3)(c)(i) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *secondhand dealer*: substituted, on 1 April 2005, by section 89 of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
+- Section 2(1) *Secretary*: repealed, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2(1) *stolen protected foreign object*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *taonga tūturu*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *UNESCO Convention*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *UNIDROIT Convention*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *unique*: inserted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *unlawfully exported protected foreign object*: added, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *work of art*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(2): added, on 1 November 2006, by section 7(5) of the Protected Objects Amendment Act 2006 (2006 No 37).

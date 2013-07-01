@@ -16,7 +16,7 @@
 
   - **(b)** unless the chief executive, by notice in the *Gazette*, exempts any category or categories of protected New Zealand objects from the provisions of this section if he or she is satisfied that sufficient examples of that category or those categories are held in public ownership in New Zealand.
 
-- **(2)** Every person who exports, or attempts to export, a protected New Zealand object, other than in accordance with subsection (1) or without reasonable excuse in the circumstances, commits an offence and is liable on summary conviction,—
+- **(2)** Every person who exports, or attempts to export, a protected New Zealand object, other than in accordance with subsection (1) or without reasonable excuse in the circumstances, commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $100,000 or a term of imprisonment not exceeding 5 years, or to both:
 
@@ -24,4 +24,5 @@
 
 ## History
 
-- Section 5: substituted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 5: substituted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 5(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

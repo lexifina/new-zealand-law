@@ -30,8 +30,6 @@ HAVE AGREED as follows:
 
 ### Article 1
 
-##
-
 This Convention applies to claims of an international character for:
 
 - **(a)** the restitution of stolen cultural objects;
@@ -40,15 +38,11 @@ This Convention applies to claims of an international character for:
 
 ### Article 2
 
-##
-
 For the purposes of this Convention, cultural objects are those which, on religious or secular grounds, are of importance for archaeology, prehistory, history, literature, art or science and belong to one of the categories listed in the Annex to this Convention.
 
 ### Chapter II: Restitution of stolen cultural objects
 
 ### Article 3
-
-##
 
 - **(1)** The possessor of a cultural object which has been stolen shall return it.
 
@@ -77,8 +71,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 4
 
-##
-
 - **(1)** The possessor of a stolen cultural object required to return it shall be entitled, at the time of its restitution, to payment of fair and reasonable compensation provided that the possessor neither knew nor ought reasonably to have known that the object was stolen and can prove that it exercised due diligence when acquiring the object.
 
 - **(2)** Without prejudice to the right of the possessor to compensation referred to in the preceding paragraph, reasonable efforts shall be made to have the person who transferred the cultural object to the possessor, or any prior transferor, pay the compensation where to do so would be consistent with the law of the State in which the claim is brought.
@@ -92,8 +84,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 ### Chapter III: Return of illegally exported cultural objects
 
 ### Article 5
-
-##
 
 - **(1)** A Contracting State may request the court or other competent authority of another Contracting State to order the return of a cultural object illegally exported from the territory of the requesting State.
 
@@ -117,8 +107,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 6
 
-##
-
 - **(1)** The possessor of a cultural object who acquired the object after it was illegally exported shall be entitled, at the time of its return, to payment by the requesting State of fair and reasonable compensation, provided that the possessor neither knew nor ought reasonably to have known at the time of acquisition that the object had been illegally exported.
 
 - **(2)** In determining whether the possessor knew or ought reasonably to have known that the cultural object had been illegally exported, regard shall be had to the circumstances of the acquisition, including the absence of an export certificate required under the law of the requesting State.
@@ -135,8 +123,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 7
 
-##
-
 - **(1)** The provisions of this Chapter shall not apply where:
 
   - **(a)** the export of a cultural object is no longer illegal at the time at which the return is requested; or
@@ -149,8 +135,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 8
 
-##
-
 - **(1)** A claim under Chapter II and a request under Chapter III may be brought before the courts or other competent authorities of the Contracting State where the cultural object is located, in addition to the courts or other competent authorities otherwise having jurisdiction under the rules in force in Contracting States.
 
 - **(2)** The parties may agree to submit the dispute to any court or other competent authority or to arbitration.
@@ -159,15 +143,11 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 9
 
-##
-
 - **(1)** Nothing in this Convention shall prevent a Contracting State from applying any rules more favourable to the restitution or the return of stolen or illegally exported cultural objects than provided for by this Convention.
 
 - **(2)** This Article shall not be interpreted as creating an obligation to recognise or enforce a decision of a court or other competent authority of another Contracting State that departs from the provisions of this Convention.
 
 ### Article 10
-
-##
 
 - **(1)** The provisions of Chapter II shall apply only in respect of a cultural object that is stolen after this Convention enters into force in respect of the State where the claim is brought, provided that:
 
@@ -183,8 +163,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 11
 
-##
-
 - **(1)** This Convention is open for signature at the concluding meeting of the Diplomatic Conference for the adoption of the draft Unidroit Convention on the International Return of Stolen or Illegally Exported Cultural Objects and will remain open for signature by all States at Rome until June 1996.
 
 - **(2)** This Convention is subject to ratification, acceptance or approval by States which have signed it.
@@ -195,15 +173,11 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 12
 
-##
-
 - **(1)** This Convention shall enter into force on the first day of the sixth month following the date of deposit of the fifth instrument of ratification, acceptance, approval or accession.
 
 - **(2)** For each State that ratifies, accepts, approves or accedes to this Convention after the deposit of the fifth instrument of ratification, acceptance, approval or accession, this Convention shall enter into force in respect of that State on the first day of the sixth month following the date of deposit of its instrument of ratification, acceptance, approval or accession.
 
 ### Article 13
-
-##
 
 - **(1)** This Convention does not affect any international instrument by which any Contracting State is legally bound and which contains provisions on matters governed by this Convention, unless a contrary declaration is made by the States bound by such instrument.
 
@@ -213,8 +187,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 - **(3)** In their relations with each other, Contracting States which are Members of organisations of economic integration or regional bodies may declare that they will apply. the internal rules of these organisations or bodies and will not therefore apply as between these States the provisions of this Convention the scope of application of which coincides with that of those rules.
 
 ### Article 14
-
-##
 
 - **(1)** If a Contracting State has two or more territorial units, whether or not possessing different systems of law applicable in relation to the matters dealt with in this Convention, it may, at the time of signature or of the deposit of its instrument of ratification, acceptance, approval or accession, declare that this Convention is to extend to all its territorial units or only to one or more of them, and may substitute for its declaration another declaration at any time.
 
@@ -236,8 +208,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 15
 
-##
-
 - **(1)** Declarations made under this Convention at the time of signature are subject to confirmation upon ratification, acceptance or approval.
 
 - **(2)** Declarations and confirmations of declarations are to be in writing and to be formally notified to the depositary.
@@ -249,8 +219,6 @@ For the purposes of this Convention, cultural objects are those which, on religi
   Such withdrawal shall take effect on the first day of the sixth month following the date of the deposit of the notification.
 
 ### Article 16
-
-##
 
 - **(1)** Each Contracting State shall at the time of signature, ratification, acceptance, approval or accession, declare that claims for the restitution, or requests for the return, of cultural objects brought by a State under Article 8 may be submitted to it under one or more of the following procedures:
 
@@ -268,20 +236,14 @@ For the purposes of this Convention, cultural objects are those which, on religi
 
 ### Article 17
 
-##
-
 Each Contracting State shall, no later than six months following the date of deposit of its instrument of ratification, acceptance, approval or accession, provide the depositary with written information in one of the official languages of the Convention concerning the legislation regulating the export of its cultural objects.
 This information shall be updated from time to time as appropriate.
 
 ### Article 18
 
-##
-
 No reservations are permitted except those expressly authorised in this Convention.
 
 ### Article 19
-
-##
 
 - **(1)** This Convention may be denounced by any State Party, at any time after the date on which it enters into force for that State, by the deposit of an instrument to that effect with the depositary.
 
@@ -292,13 +254,9 @@ No reservations are permitted except those expressly authorised in this Conventi
 
 ### Article 20
 
-##
-
 The President of the International Institute for the Unification of Private Law (Unidroit) may at regular intervals, or at any time at the request of five Contracting States, convene a special committee in order to review the practical operation of this Convention.
 
 ### Article 21
-
-##
 
 - **(1)** This Convention shall be deposited with the Government of the Italian Republic.
 
@@ -360,4 +318,4 @@ DONE at Rome, this twenty-fourth day of June, one thousand nine hundred and nine
 
 ## History
 
-- Schedule 3: added, on 1 November 2006, by section 32 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Schedule 3: added, on 1 November 2006, by section 32 of the Protected Objects Amendment Act 2006 (2006 No 37).

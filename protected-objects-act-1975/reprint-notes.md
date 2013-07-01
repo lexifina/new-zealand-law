@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Protected Objects Act 1975.
-The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,24 +80,26 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
 
 Limitation Act 2010 (2010 No 110): section 58
 
-Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): section 19
+Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): section 19
 
-Protected Objects Amendment Act 2006 (2006 No 37)
+Protected Objects Amendment Act 2006 (2006 No 37)
 
-Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
+Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
 
-Archives, Culture, and Heritage Reform Act 2000 (2000 No 32): section 12
+Archives, Culture, and Heritage Reform Act 2000 (2000 No 32): section 12
 
-Auckland War Memorial Museum Act 1996 (1996 No 4 (L)): section 32(3)
+Auckland War Memorial Museum Act 1996 (1996 No 4 (L)): section 32(3)
 
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
+Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
-Copyright Act 1994 (1994 No 143): section 236(1)
+Copyright Act 1994 (1994 No 143): section 236(1)
 
-Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 34
+Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 34
 
-Historic Places Act 1980 (1980 No 16): section 61
+Historic Places Act 1980 (1980 No 16): section 61

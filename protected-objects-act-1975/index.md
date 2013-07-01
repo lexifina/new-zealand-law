@@ -12,21 +12,21 @@
 
 ### Part 1: Protected New Zealand objects, unlawfully exported protected foreign objects, and stolen protected foreign objects
 
-> Part 1 heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Part 1 heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Heading: inserted, on 1 November 2006, by section 10 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Heading: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Heading: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Heading: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Heading: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Heading: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Heading: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
 
 *Protected New Zealand objects*
@@ -72,7 +72,7 @@
 
 ### Part 2: Ngā taonga tūturu ownership and Maori Land Court
 
-> Part 2 heading: inserted, on 1 November 2006, by section 15 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Part 2 heading: inserted, on 1 November 2006, by section 15 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
 - [Section 11: Establishing the ownership and custody of ngā taonga tūturu](sections/0011-establishing-the-ownership-and-custody-of-nga-taonga-tuturu.md)
 - [Section 11A: Taonga tūturu found in customary marine title area](sections/0011a-taonga-tuturu-found-in-customary-marine-title-area.md)
@@ -80,7 +80,7 @@
 
 ### Part 3: Miscellaneous
 
-> Part 3 heading: inserted, on 1 November 2006, by section 18 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Part 3 heading: inserted, on 1 November 2006, by section 18 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
 - [Section 13: Disposal of ngā taonga tūturu](sections/0013-disposal-of-nga-taonga-tuturu.md)
 - [Section 14: Registration of collectors](sections/0014-registration-of-collectors.md)

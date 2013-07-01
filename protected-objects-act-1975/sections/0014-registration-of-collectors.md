@@ -32,7 +32,7 @@
 
   - **(b)** being a registered collector, fails to comply with any of the conditions of registration specified in subsection (3).
 
-- **(7)** Every person who commits an offence under subsection (6) is liable on summary conviction,—
+- **(7)** Every person who commits an offence under subsection (6) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu:
 
@@ -40,24 +40,25 @@
 
 ## History
 
-- Section 14(1): amended, on 1 November 2006, by section 20(1)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(1): amended, on 1 November 2006, by section 20(1)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(1): amended, on 1 November 2006, by section 20(1)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(2): amended, on 1 November 2006, by section 20(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(2)(b): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
-- Section 14(3)(a): amended, on 1 November 2006, by section 20(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(b): amended, on 1 November 2006, by section 20(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(b): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(3)(c): amended, on 1 November 2006, by section 20(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(c): amended, on 1 November 2006, by section 20(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(c): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(3)(d): amended, on 1 November 2006, by section 20(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(3)(d): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(4): amended, on 1 November 2006, by section 20(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(4): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(5): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(5): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
-- Section 14(6): substituted, on 1 November 2006, by section 20(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 14(7): added, on 1 November 2006, by section 20(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(1): amended, on 1 November 2006, by section 20(1)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(1): amended, on 1 November 2006, by section 20(1)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(1): amended, on 1 November 2006, by section 20(1)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(2): amended, on 1 November 2006, by section 20(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(2)(b): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
+- Section 14(3)(a): amended, on 1 November 2006, by section 20(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)(b): amended, on 1 November 2006, by section 20(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)(b): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(3)(c): amended, on 1 November 2006, by section 20(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)(c): amended, on 1 November 2006, by section 20(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)(c): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(3)(d): amended, on 1 November 2006, by section 20(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(3)(d): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(4): amended, on 1 November 2006, by section 20(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(4): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(5): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(5): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
+- Section 14(6): substituted, on 1 November 2006, by section 20(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(7): added, on 1 November 2006, by section 20(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 14(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

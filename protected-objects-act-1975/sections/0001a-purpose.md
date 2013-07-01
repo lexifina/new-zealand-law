@@ -22,4 +22,4 @@ The purpose of this Act is to provide for the better protection of certain objec
 
 ## History
 
-- Section 1A: inserted, on 1 November 2006, by section 6 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 1A: inserted, on 1 November 2006, by section 6 of the Protected Objects Amendment Act 2006 (2006 No 37).

@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 10B: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10B: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).

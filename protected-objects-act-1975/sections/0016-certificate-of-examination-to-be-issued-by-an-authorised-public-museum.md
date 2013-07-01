@@ -14,14 +14,15 @@
 
   - **(c)** who makes or causes to be made any certificate of examination purporting to be issued by an authorised public museum without the authority of that museum—
 
-  commits an offence, and shall be liable on summary conviction, in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu or, in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
+  commits an offence, and shall be liable on conviction, in the case of an individual, to a fine not exceeding $10,000 for each taonga tūturu or, in the case of a body corporate, to a fine not exceeding $20,000 for each taonga tūturu.
 
 ## History
 
-- Section 16(1): amended, on 1 November 2006, by section 23(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 16(2): amended, on 1 November 2006, by section 23(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 16(3): amended, on 1 November 2006, by section 23(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 16(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 16(4): amended, on 1 November 2006, by section 23(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 16(4)(a): amended, on 1 November 2006, by section 23(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 16(4)(b): amended, on 1 November 2006, by section 23(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 16(1): amended, on 1 November 2006, by section 23(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 16(2): amended, on 1 November 2006, by section 23(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 16(3): amended, on 1 November 2006, by section 23(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 16(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 16(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(4): amended, on 1 November 2006, by section 23(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 16(4)(a): amended, on 1 November 2006, by section 23(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 16(4)(b): amended, on 1 November 2006, by section 23(4) of the Protected Objects Amendment Act 2006 (2006 No 37).

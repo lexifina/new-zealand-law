@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 10E: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10E: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10E(5): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

@@ -5,4 +5,4 @@ Compliance with the provisions of any other enactment shall not confer any relie
 
 ## History
 
-- Section 21: amended, on 1 November 2006, by section 29 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 21: amended, on 1 November 2006, by section 29 of the Protected Objects Amendment Act 2006 (2006 No 37).

@@ -34,20 +34,20 @@
 
 ## History
 
-- Section 10: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 10(1): amended, on 24 September 2009, by section 19 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 10(1): amended, on 1 November 2006, by section 13(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(1): amended, on 1 November 2006, by section 13(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(1A): inserted, on 1 November 2006, by section 13(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(1A): amended, on 24 September 2009, by section 19 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 10(1B): inserted, on 1 November 2006, by section 13(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(2): amended, on 1 November 2006, by section 13(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(2): amended, on 1 November 2006, by section 13(4)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(2): amended, on 1 November 2006, by section 13(4)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(2): amended, on 1 November 2006, by section 13(4)(d) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(2) proviso: amended, on 1 November 2006, by section 13(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(2) proviso: amended, on 1 November 2006, by section 13(4)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(3): added, on 1 November 2006, by section 13(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(3)(a): amended, on 24 September 2009, by section 19 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 10(4): added, on 1 November 2006, by section 13(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 10(5): added, on 1 November 2006, by section 13(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 10(1): amended, on 24 September 2009, by section 19 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 10(1): amended, on 1 November 2006, by section 13(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(1): amended, on 1 November 2006, by section 13(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(1A): inserted, on 1 November 2006, by section 13(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(1A): amended, on 24 September 2009, by section 19 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 10(1B): inserted, on 1 November 2006, by section 13(3) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(2): amended, on 1 November 2006, by section 13(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(2): amended, on 1 November 2006, by section 13(4)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(2): amended, on 1 November 2006, by section 13(4)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(2): amended, on 1 November 2006, by section 13(4)(d) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(2) proviso: amended, on 1 November 2006, by section 13(4)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(2) proviso: amended, on 1 November 2006, by section 13(4)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(3): added, on 1 November 2006, by section 13(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(3)(a): amended, on 24 September 2009, by section 19 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 10(4): added, on 1 November 2006, by section 13(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(5): added, on 1 November 2006, by section 13(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
