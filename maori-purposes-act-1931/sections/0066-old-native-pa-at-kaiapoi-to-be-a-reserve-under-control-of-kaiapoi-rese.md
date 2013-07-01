@@ -38,7 +38,7 @@
 
 - **(6)** Any person offending against any such bylaw shall be liable on conviction to a penalty not exceeding 5 pounds.
 
-- **(7)** All such penalties may be recovered in a summary manner, and shall be paid to the said Board and be applied as other moneys are hereinafter directed to be applied.
+- **(7)** All such penalties may be recovered in accordance with Part 3 of the Summary Proceedings Act 1957, and shall be paid to the said Board and be applied as other moneys are hereinafter directed to be applied.
 
 - **(8)** The Board is hereby empowered to lease any portion of the said reserves for such period not exceeding 21 years and subject to such rents or conditions and in such manner or form as it may think fit.
 
@@ -54,4 +54,5 @@
 - Section 66(1): amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).
 - Section 66(3)(c): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
 - Section 66(4): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 66(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 66(10): amended, on 27 November 1947, pursuant to section 3(2) of the Maori Purposes Act 1947 (1947 No 59).
