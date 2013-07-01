@@ -12,7 +12,7 @@
 
   - **(b)** by post addressed to the person’s last known place of residence or business.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person under subsection (2)(b) must be treated as having been served on the person when it was posted.
+- **(3)** An infringement notice sent to a person under subsection (2)(b) must be treated as having been served on the person when it was posted.
 
 - **(4)** An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -37,3 +37,7 @@
   - **(a)** proceedings in respect of the offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957; and
 
   - **(b)** the provisions of that section apply with all necessary modifications.
+
+## History
+
+- Section 74(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

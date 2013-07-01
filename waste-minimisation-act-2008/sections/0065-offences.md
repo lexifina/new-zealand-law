@@ -1,6 +1,6 @@
 # Section 65: Offences
 
-- **(1)** The following persons commit an offence and are liable on summary conviction to a fine not exceeding $100,000:
+- **(1)** The following persons commit an offence and are liable on conviction to a fine not exceeding $100,000:
 
   - **(a)** a producer who contravenes regulations made under section 22(1)(a):
 
@@ -18,9 +18,9 @@
 
     - **(ii)** makes any material omission.
 
-- **(2)** A territorial authority that fails to comply with section 55(3) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+- **(2)** A territorial authority that fails to comply with section 55(3) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-- **(3)** The following persons commit an offence and are liable on summary conviction to a fine not exceeding $5,000:
+- **(3)** The following persons commit an offence and are liable on conviction to a fine not exceeding $5,000:
 
   - **(a)** a person who intentionally prevents an enforcement officer or auditor from carrying out his or her statutory functions or duties; or
 
@@ -38,5 +38,8 @@
 
 ## History
 
+- Section 65(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65(3)(b)(i): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 65(3)(b)(ii): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).

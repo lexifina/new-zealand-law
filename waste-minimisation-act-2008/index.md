@@ -137,6 +137,8 @@
 
 ### Part 5: Offences and enforcement
 
+> Heading: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
 
 *Offences*
 
@@ -153,9 +155,9 @@
 
 - [Section 70: Liability of principals for acts of agents](sections/0070-liability-of-principals-for-acts-of-agents.md)
 
-*Time for laying informations*
+*Time for filing charge*
 
-- [Section 71: Time for laying informations](sections/0071-time-for-laying-informations.md)
+- [Section 71: Time for filing charge](sections/0071-time-for-filing-charge.md)
 
 *Injunctions*
 
