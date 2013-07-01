@@ -10,4 +10,4 @@ Nothing in this Act shall derogate from anything that any person is authorised t
 
 ## History
 
-- Section 13: amended (with effect on 1 January 1981), on 22 October 1981, by section 2 of the Trespass Amendment Act 1981 (1981 No 99).
+- Section 13: amended (with effect on 1 January 1981), on 22 October 1981, by section 2 of the Trespass Amendment Act 1981 (1981 No 99).

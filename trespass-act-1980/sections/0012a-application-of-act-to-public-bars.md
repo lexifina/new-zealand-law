@@ -8,4 +8,4 @@ Notwithstanding anything in sections 187 and 188 of the Sale of Liquor Act 1962 
 
 ## History
 
-- Section 12A: inserted, on 10 July 1987, by section 2 of the Trespass Amendment Act 1987 (1987 No 164).
+- Section 12A: inserted, on 10 July 1987, by section 2 of the Trespass Amendment Act 1987 (1987 No 164).

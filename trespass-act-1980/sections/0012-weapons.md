@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 12: substituted, on 1 June 1984, by section 76(2) of the Arms Act 1983 (1983 No 44).
+- Section 12: substituted, on 1 June 1984, by section 76(2) of the Arms Act 1983 (1983 No 44).

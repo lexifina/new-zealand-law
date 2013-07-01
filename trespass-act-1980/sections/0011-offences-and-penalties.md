@@ -1,6 +1,6 @@
 # Section 11: Offences and penalties
 
-- **(1)** Every offence against this Act shall be punishable on summary conviction.
+- **(1)**
 
 - **(2)** Every person who commits an offence against this Act shall be liable on conviction—
 
@@ -13,3 +13,7 @@
   - **(d)** in the case of an offence against section 8, to a fine not exceeding $200:
 
   - **(e)** in the case of an offence against section 9, to a fine not exceeding $500.
+
+## History
+
+- Section 11(1): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -13,7 +13,7 @@
 - [Section 7: Laying of poison or setting of traps on private land](sections/0007-laying-of-poison-or-setting-of-traps-on-private-land.md)
 - [Section 8: Gates](sections/0008-gates.md)
 - [Section 9: Obligation to give name and other particulars](sections/0009-obligation-to-give-name-and-other-particulars.md)
-- [Section 10: Informations](sections/0010-informations.md)
+- [Section 10: Charges](sections/0010-charges.md)
 - [Section 11: Offences and penalties](sections/0011-offences-and-penalties.md)
 - [Section 12: Weapons](sections/0012-weapons.md)
 - [Section 12A: Application of Act to public bars](sections/0012a-application-of-act-to-public-bars.md)

@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 9(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 9(1)(b): substituted, on 1 June 1984, by section 76(1) of the Arms Act 1983 (1983 No 44).
-- Section 9(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 9(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 9(1)(b): substituted, on 1 June 1984, by section 76(1) of the Arms Act 1983 (1983 No 44).
+- Section 9(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
