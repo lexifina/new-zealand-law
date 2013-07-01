@@ -1,6 +1,6 @@
 # Section 104: Other offences
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,500 who, without the authority of the Trust or any person or body authorised by the Trust in that behalf,—
+Every person commits an offence and is liable on conviction to a fine not exceeding $2,500 who, without the authority of the Trust or any person or body authorised by the Trust in that behalf,—
 
 - **(a)** intentionally enters upon any land or historic place vested in or under the control of the Trust otherwise than in accordance with any bylaw made by the Trust in respect of such land; or
 
@@ -24,4 +24,5 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 ## History
 
+- Section 104: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 104(d): amended, on 27 March 2008, by section 5 of the Historic Places Amendment Act 2008 (2008 No 12).

@@ -168,7 +168,7 @@
 - [Section 105: Court may stay exercise of rights under resource consent](sections/0105-court-may-stay-exercise-of-rights-under-resource-consent.md)
 - [Section 106: Strict liability and defences](sections/0106-strict-liability-and-defences.md)
 - [Section 107: Offender to give name and address](sections/0107-offender-to-give-name-and-address.md)
-- [Section 108: Time within which information may be laid](sections/0108-time-within-which-information-may-be-laid.md)
+- [Section 108: Time for filing charging document](sections/0108-time-for-filing-charging-document.md)
 
 ### Part 6: Miscellaneous provisions
 
