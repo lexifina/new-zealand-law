@@ -4,7 +4,7 @@
 
   - **(a)** the person was born in New Zealand on or after l January 1949 and before 1 January 2006; or
 
-  - **(b)** the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least 1 of the person's parents was—
+  - **(b)** the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least one of the person's parents was—
 
     - **(i)** a New Zealand citizen; or
 
@@ -24,7 +24,7 @@
 
     - **(i)** the person, having recently been born, has been found abandoned in New Zealand; and
 
-    - **(ii)** investigations have failed to establish the identity of at least 1 of the person's parents.
+    - **(ii)** investigations have failed to establish the identity of at least one of the person's parents.
 
 - **(4)** Notwithstanding section 7, a person born outside New Zealand shall be deemed to be a New Zealand citizen otherwise than by descent if that person's father or mother is then—
 
@@ -58,13 +58,13 @@
 
 ## History
 
-- Section 6(1): substituted, on 21 April 2005, by section 5(1) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(1): replaced, on 21 April 2005, by section 5(1) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 6(1)(b)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 6(3): substituted, on 21 April 2005, by section 5(2) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 6(4): substituted, on 18 November 1992, by section 4(1) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 6(3): replaced, on 21 April 2005, by section 5(2) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(4): replaced, on 18 November 1992, by section 4(1) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 6(4)(b)(i): amended, on 1 July 1993, pursuant to section 2(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 6(4)(b)(iia): inserted, on 10 December 2001, by section 4 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Section 6(4)(b)(iii): substituted, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
-- Sections 6(5): added, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
-- Sections 6(6): added, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(4)(b)(iii): replaced, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- Sections 6(5): inserted, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Sections 6(6): inserted, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 6(6)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

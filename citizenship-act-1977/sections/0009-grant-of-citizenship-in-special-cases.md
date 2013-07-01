@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 9: substituted, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 9: replaced, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).

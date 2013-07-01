@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 23(2)(c): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 23(2)(c): replaced, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).

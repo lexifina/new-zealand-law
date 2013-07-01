@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 7(1): substituted, on 21 April 2005, by section 6 of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 7(2): substituted, on 10 December 2001, by section 5 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Section 7(3): added, on 18 November 1992, by section 5 of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 7(4): added, on 8 April 2000, by section 3(2) of the Citizenship Amendment Act 2000 (2000 No 9).
+- Section 7(1): replaced, on 21 April 2005, by section 6 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 7(2): replaced, on 10 December 2001, by section 5 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 7(3): inserted, on 18 November 1992, by section 5 of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 7(4): inserted, on 8 April 2000, by section 3(2) of the Citizenship Amendment Act 2000 (2000 No 9).

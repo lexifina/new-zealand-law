@@ -1,6 +1,6 @@
 # Section 27: Offences and penalties
 
-- **(1)** Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years or a fine not exceeding $15,000, or both, who—
+- **(1)** Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 5 years or a fine not exceeding $15,000, or both, who—
 
   - **(a)** for the purpose of procuring anything to be done or not to be done under this Act,—
 
@@ -20,7 +20,7 @@
 
   - **(e)** knowingly resists, obstructs, or deceives any person who is exercising or attempting to exercise any function or power imposed or conferred under this Act.
 
-- **(2)** Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 10 years or a fine not exceeding $50,000, or both, who, knowingly and without reasonable excuse,—
+- **(2)** Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $50,000, or both, who, knowingly and without reasonable excuse,—
 
   - **(a)** records, deletes, or alters any entry in a citizenship register or database; or
 
@@ -30,4 +30,6 @@
 
 ## History
 
-- Section 27: substituted, on 21 April 2005, by section 14 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 27: replaced, on 21 April 2005, by section 14 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 27(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 27(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

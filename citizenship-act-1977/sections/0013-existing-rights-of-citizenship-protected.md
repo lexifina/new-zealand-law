@@ -12,7 +12,7 @@
 
 - **(4)** A person shall not be a New Zealand citizen by virtue of subsection (3) if that person's relevant parent was a New Zealand citizen by descent only, unless—
 
-  - **(a)** that person or his relevant parent was born in a protectorate, protected state, mandated territory, or trust territory, or any place in a foreign country where by treaty, capitulation, grant, usage, sufferance, or other lawful means Her Majesty then had jurisdiction over British subjects; or
+  - **(a)** that person or his relevant parent was born in a protectorate, protected State, mandated territory, or trust territory, or any place in a foreign country where by treaty, capitulation, grant, usage, sufferance, or other lawful means Her Majesty then had jurisdiction over British subjects; or
 
   - **(b)** in the case of a person born in a place other than a place mentioned in paragraph (a), his birth or citizenship by descent is registered, in accordance with regulations made under this Act, before that person has attained the age of 16 years; or
 

@@ -14,9 +14,9 @@
 
   - **(f)** providing for the registration, by officers in the service of the New Zealand Government,—
 
-    - **(i)** of the births and deaths of persons of any class or description born or dying in any Commonwealth country, or in a protected state, or in any foreign country:
+    - **(i)** of the births and deaths of persons of any class or description born or dying in any Commonwealth country, or in a protected State, or in any foreign country:
 
-    - **(ii)** of citizenship by descent of persons born in any Commonwealth country, or in a protected state, or in any foreign country:
+    - **(ii)** of citizenship by descent of persons born in any Commonwealth country, or in a protected State, or in any foreign country:
 
   - **(g)** enabling the births and deaths, and the citizenship by descent, of New Zealand citizens and British protected persons to be registered in any country in which the New Zealand Government has for the time being no overseas representatives—
 
@@ -64,11 +64,11 @@
 
 ## History
 
-- Section 28(1)(f): substituted, on 18 November 1992, by section 12(1) of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 28(1)(g): substituted, on 18 November 1992, by section 12(1) of the Citizenship Amendment Act 1992 (1992 No 104).
-- Section 28(1)(h): substituted, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 28(1)(f): replaced, on 18 November 1992, by section 12(1) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 28(1)(g): replaced, on 18 November 1992, by section 12(1) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 28(1)(h): replaced, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 28(1)(i): amended, on 18 November 1992, by section 12(2) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 28(1)(i)(viia): inserted, on 18 November 1992, by section 12(3) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 28(1)(i)(viib): inserted, on 18 November 1992, by section 12(3) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 28(1)(j): repealed, on 1 September 1995, by section 96 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
-- Section 28(2): added, on 18 November 1992, by section 12(4) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 28(2): inserted, on 18 November 1992, by section 12(4) of the Citizenship Amendment Act 1992 (1992 No 104).

@@ -88,11 +88,11 @@
 
 ## History
 
-- Section 8: substituted, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 8: replaced, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 8(2)(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - 
-- Section 8(2)(b)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(2)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - 
-- Section 8(3)(a): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(3)(a): replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 8(3)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 8(7)(a)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

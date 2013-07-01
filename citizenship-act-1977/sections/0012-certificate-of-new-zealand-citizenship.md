@@ -6,7 +6,7 @@
 
 - **(3)** Where a certificate of New Zealand citizenship is issued to a person who is a New Zealand citizen by descent, he shall cease to have that status as from the specified date.
 
-- **(4)** For the purposes of subsections (2) and (3) the specified date shall be—
+- **(4)** For the purposes of subsections (2) and (3) the **specified date** shall be—
 
   - **(a)** in the case of a person required under section 11 to take an oath of allegiance, the date on which he takes that oath or makes an affirmation to the same effect:
 

@@ -10,7 +10,7 @@
 
   **employee** has the meaning given to it by section 2 of the State Sector Act 1988, except that it includes—
 
-  - **(a)** any chief executive; and
+  - **(a)** any chief executive
 
   - **(b)**
 
@@ -22,7 +22,7 @@
 
   **prescribed** means prescribed by regulations made under this Act or by the Minister
 
-  **protected state** means a State or territory that is declared by Her Majesty by Order in Council to be a protected state for the purposes of the British Nationality Act 1948 (UK); and includes the New Hebrides and Canton Island
+  **protected State** means a State or territory that is declared by Her Majesty by Order in Council to be a protected State for the purposes of the British Nationality Act 1948 (UK); and includes the New Hebrides and Canton Island
 
   **protectorate** means a State or territory that is declared by Her Majesty by Order in Council to be a protectorate for the purposes of the British Nationality Act 1948 (UK)
 

@@ -15,12 +15,12 @@
 
 > Schedule 4: amended, on 21 April 2005, by section 15 of the Citizenship Amendment Act 2005 (2005 No 43).
 
+> Schedule 4: amended (with effect on 1 October 2001), on 2 August 2003, pursuant to section 13(1) of the State Sector Amendment Act 2003 (2003 No 41).
+
 > Schedule 4: amended, on 19 December 2002, by section 3(1) of the Citizenship Amendment Act 2002 (2002 No 62).
 
 > Schedule 4: amended, on 19 December 2002, by section 3(2) of the Citizenship Amendment Act 2002 (2002 No 62).
 
-> Schedule 4: amended, on 1 October 2001, pursuant to section 13(1) of the State Sector Amendment Act 2003 (2003 No 41).
-
 ## History
 
-- Schedule 4: added, on 27 September 2001, by section 4 of the Citizenship Amendment Act 2001 (2001 No 58).
+- Schedule 4: inserted, on 27 September 2001, by section 4 of the Citizenship Amendment Act 2001 (2001 No 58).

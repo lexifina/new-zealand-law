@@ -9,4 +9,4 @@ So help me God.
 
 ## History
 
-- Schedule 1: substituted, on 14 December 1979, by section 2 of the Citizenship Amendment Act 1979 (1979 No 80).
+- Schedule 1: replaced, on 14 December 1979, by section 2 of the Citizenship Amendment Act 1979 (1979 No 80).
