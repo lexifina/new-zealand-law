@@ -17,4 +17,4 @@
 ## History
 
 - Section 30: added, on 22 May 1998, by section 7 of the Farm and Fishing Vessel Ownership Savings Schemes (Closure) Act 1998 (1998 No 22).
-- Section 30(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 30(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -1,4 +1,4 @@
-# Schedule 1: Charge under section 25(1)(a) of the Fishing Vessel Ownership Savings Act 1977
+# Schedule 1: Charge under section 25(1)﻿(a) of the Fishing Vessel Ownership Savings Act 1977
 
 ### *To secure money*
 
@@ -32,7 +32,6 @@ Date:
 
 | Signed by the Rural Banking and Finance Corporation of New Zealand by |  | The Rural Banking and Finance Corporation of New Zealand by: |
 | --- | --- | --- |
-|  |  |  |
 | acting for the said Corporation pursuant to section 16 of the Rural Banking and Finance Corporation Act 1974 in the presence of: |  |  |
 | Witness: |  |  |
 | Occupation: |  |  |

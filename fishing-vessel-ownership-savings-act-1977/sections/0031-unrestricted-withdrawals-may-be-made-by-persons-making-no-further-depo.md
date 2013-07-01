@@ -16,11 +16,11 @@
 
 - **(4)** If a person with a Special Fishing Vessel Ownership Account makes any deposit into that Account during the period 15 May 1998 to 30 June 1998 (both dates inclusive), the amount of the deposit, to the extent that it is not subsequently withdrawn in accordance with section 18(2) before the closure of the Account under this section,—
 
-  - **(a)** is to be excluded from the withdrawal certificate given under subsection (3)(a); and
+  - **(a)** is to be excluded from the withdrawal certificate given under subsection (3)﻿(a); and
 
-  - **(b)** falls to be treated as withdrawal income subject to withdrawal tax in accordance with Part IZ of the Income Tax Act 1996.
+  - **(b)** falls to be treated as withdrawal income subject to withdrawal tax in accordance with Part IZ of the Income Tax Act 1994.
 
 ## History
 
 - Section 31: added, on 22 May 1998, by section 7 of the Farm and Fishing Vessel Ownership Savings Schemes (Closure) Act 1998 (1998 No 22).
-- Section 31(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 31(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

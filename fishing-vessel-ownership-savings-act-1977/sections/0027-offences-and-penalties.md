@@ -12,8 +12,12 @@
 
     - **(ii)** supplies any information knowing it to be false in any material particular.
 
-- **(2)** Any person who commits an offence under subsection (1) is liable on summary conviction—
+- **(2)** Any person who commits an offence under subsection (1) is liable on conviction—
 
   - **(a)** to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,000; and
 
   - **(b)** to repay in full to the Corporation any purchase grant wrongfully obtained.
+
+## History
+
+- Section 27(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

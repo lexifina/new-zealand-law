@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 3(1)(b)(ii): amended, on 18 September 1980, by section 3(1) of the Fishing Vessel Ownership Savings Amendment Act 1980 (1980 No 13).
+- Section 3(1)﻿(b)﻿(ii): amended, on 18 September 1980, by section 3(1) of the Fishing Vessel Ownership Savings Amendment Act 1980 (1980 No 13).
 - Section 3(2): amended, on 18 September 1980, by section 3(2) of the Fishing Vessel Ownership Savings Amendment Act 1980 (1980 No 13).
 - Section 3(3): repealed, on 18 September 1980, by section 3(3) of the Fishing Vessel Ownership Savings Amendment Act 1980 (1980 No 13).

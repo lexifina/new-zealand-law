@@ -21,6 +21,6 @@
 ## History
 
 - Section 25(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 25(1)(a): amended, on 1 February 1995, pursuant to section 202(1) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 25(1)﻿(a): amended, on 1 February 1995, pursuant to section 202(1) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 25(5): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 25(6): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

@@ -1,6 +1,6 @@
 # Section 7: Purchase grants
 
-- **(1)** Subject to this Act, where the Corporation is satisfied that the grant is to be used by a depositor in the acquisition of a fishing vessel, there shall, to the extent to which the Corporation is satisfied that the eligible savings of the depositor are to be used by the depositor in the acquisiton of the vessel, be paid by the Corporation to the depositor:
+- **(1)** Subject to this Act, where the Corporation is satisfied that the grant is to be used by a depositor in the acquisition of a fishing vessel, there shall, to the extent to which the Corporation is satisfied that the eligible savings of the depositor are to be used by the depositor in the acquisition of the vessel, be paid by the Corporation to the depositor:
 
   - **(a)** where the terminating date is not less than 3 years but less than 6 years from the qualifying date, a purchase grant equal to 25% of the depositor's eligible savings:
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 7(1)(a): amended, on 18 September 1980, by section 6 of the Fishing Vessel Ownership Savings Amendment Act 1980 (1980 No 13).
+- Section 7(1)﻿(a): amended, on 18 September 1980, by section 6 of the Fishing Vessel Ownership Savings Amendment Act 1980 (1980 No 13).

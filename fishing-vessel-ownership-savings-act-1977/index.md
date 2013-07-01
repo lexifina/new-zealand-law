@@ -52,5 +52,5 @@
 
 ### Schedules
 
-- [Schedule 1: Charge under section 25(1)(a) of the Fishing Vessel Ownership Savings Act 1977](schedules/0001-charge-under-section-25-1-a-of-the-fishing-vessel-ownership-savings-ac.md)
+- [Schedule 1: Charge under section 25(1)﻿(a) of the Fishing Vessel Ownership Savings Act 1977](schedules/0001-charge-under-section-25-1-a-of-the-fishing-vessel-ownership-savings-ac.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)

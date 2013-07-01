@@ -18,7 +18,7 @@
 
   **depositor** means any individual or, in the case of a joint Account, any 2 individuals for whose benefit a Fishing Vessel Ownership Account has been opened and maintained
 
-  **Farm Ownership Account** means a Farm Ownership Account as defined in section 2(1) of the Farm Ownership Saving's Act 1974
+  **Farm Ownership Account** means a Farm Ownership Account as defined in section 2(1) of the Farm Ownership Savings Act 1974
 
   **fishing vessel** or **vessel**, in relation to any depositor, means a ship that has a length of not less than 6 metres and that is suitable, in the opinion of the Corporation, for use solely or principally for catching or taking at sea, fish, crustaceans, shellfish, or other living resources of the sea for profit; and includes a share or interest in a fishing vessel
 
