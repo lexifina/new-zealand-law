@@ -71,6 +71,7 @@
 *Detention and custody of prisoners*
 
 - [Section 34: Detention of prisoners](sections/0034-detention-of-prisoners.md)
+- [Section 34A: Detention of child or young person serving sentence of imprisonment](sections/0034a-detention-of-child-or-young-person-serving-sentence-of-imprisonment.md)
 - [Section 35: Detention during transit](sections/0035-detention-during-transit.md)
 - [Section 36: Police station deemed Police jail for certain purposes](sections/0036-police-station-deemed-police-jail-for-certain-purposes.md)
 - [Section 37: Effect of warrant, etc, for specified prisons](sections/0037-effect-of-warrant-etc-for-specified-prisons.md)
@@ -420,6 +421,7 @@
 *Annual report of department*
 
 - [Section 190: Matters to be included in annual report](sections/0190-matters-to-be-included-in-annual-report.md)
+- [Section 190A: Minister may approve subsidies for voluntary groups](sections/0190a-minister-may-approve-subsidies-for-voluntary-groups.md)
 
 *Requisitioning of land and buildings for use as temporary corrections prisons*
 

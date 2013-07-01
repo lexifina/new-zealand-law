@@ -2,7 +2,7 @@
 
 - **(1)** A prisoner may be—
 
-  - **(a)** brought up for trial, summary hearing, or sentence (or for any bail application, remand, adjournment, or other ancillary proceeding); and
+  - **(a)** brought up for trial or sentence (or for any bail application, remand, adjournment, or other ancillary proceeding); and
 
   - **(b)** removed by or under the direction of the prison manager from one prison to another or from one place of confinement to another for any of these purposes or for the purpose of undergoing sentence.
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 65(1)(a): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 65(2)(ab): inserted, on 7 July 2004, by section 14(4) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

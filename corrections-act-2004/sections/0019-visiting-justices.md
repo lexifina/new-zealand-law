@@ -48,9 +48,10 @@
 
   - **(d)** may, at any time, be removed from the office by the Governor-General for inability to perform the functions of office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General:
 
-  - **(e)** has and enjoys, in the performance of his or her duties under this Act, the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under Part 7 of the Summary Proceedings Act 1957.
+  - **(e)** has and enjoys, in the performance of his or her duties under this Act, the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under sections 4A to 4F of the Justices of the Peace Act 1957.
 
 ## History
 
 - Section 19(4)(f): repealed, on 4 June 2013, by section 6 of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 19(7)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 19(7)(e): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).

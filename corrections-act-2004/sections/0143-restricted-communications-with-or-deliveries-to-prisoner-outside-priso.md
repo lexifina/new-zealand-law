@@ -8,9 +8,9 @@
 
 - **(2)** Subsection (1)(a) does not apply to any thing done by an officer, staff member, or probation officer in the course of his or her duties.
 
-- **(2A)** A person who commits an offence against subsection (1)(a) or (b) is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
+- **(2A)** A person who commits an offence against subsection (1)(a) or (b) is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both.
 
-- **(2B)** Despite subsection (2A), an officer, staff member, or probation officer who commits an offence against subsection (1)(b) is liable to imprisonment for a term not exceeding 12 months, to a fine not exceeding $5,000, or to both.
+- **(2B)** Despite subsection (2A), an officer, staff member, or probation officer who commits an offence against subsection (1)(b) is liable on conviction to imprisonment for a term not exceeding 12 months, to a fine not exceeding $5,000, or to both.
 
 - **(3)** In this section **restricted communication** means—
 
@@ -22,5 +22,7 @@
 
 - Section 143(1): amended, on 3 April 2009, by section 27(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 143(2A): inserted, on 3 April 2009, by section 27(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(2A): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 143(2B): inserted, on 3 April 2009, by section 27(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 143(2B): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 143(3)(a): amended, on 3 April 2009, by section 27(3) of the Corrections Amendment Act 2009 (2009 No 3).
