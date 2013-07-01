@@ -70,6 +70,6 @@
 
 ## History
 
-- Section 20: substituted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 20: replaced, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Section 20(3)(r): added, on 7 July 2010, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
 - Section 20(3)(s): added, on 7 July 2010, by section 4 of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).

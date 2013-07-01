@@ -10,4 +10,4 @@ Subject to section 8, nothing in this Part shall derogate from the use ascribed 
 
 ## History
 
-- Section 6(b): substituted, on 29 October 1992, by section 88(2) of the Ship Registration Act 1992 (1992 No 89).
+- Section 6(b): replaced, on 29 October 1992, by section 88(2) of the Ship Registration Act 1992 (1992 No 89).

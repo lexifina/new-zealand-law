@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 14(4)(a)(v): substituted, on 22 October 2003, by section 7 of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 14(4)(a)(v): replaced, on 22 October 2003, by section 7 of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).

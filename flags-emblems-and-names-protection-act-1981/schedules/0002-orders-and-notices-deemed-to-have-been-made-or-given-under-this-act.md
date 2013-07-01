@@ -36,6 +36,6 @@ Prohibiting the Use of the Word Anzac (*Gazette* 1916, p 2893)
 
 *Made under s 19(2), (3)*
 
-Protection of Names, Badges, & c, of Girl Guides Association (*Gazette* 1931, p 1542)
+Protection of Names, Badges, etc, of Girl Guides Association (*Gazette* 1931, p 1542)
 
 Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)

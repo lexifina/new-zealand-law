@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 12(4)(b): substituted, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
+- Section 12(4)(b): replaced, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).

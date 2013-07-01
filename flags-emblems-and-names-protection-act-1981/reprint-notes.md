@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Flags, Emblems, and Names Protection Act 1981.
-The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,10 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 46
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Flags, Emblems, and Names Protection Amendment Act 2010
 
 Policing Act 2008 (2008 No 72): section 130(1)
@@ -117,8 +121,6 @@ Crown Research Institutes Act 1992 (1992 No 47): section 46(1)
 National War Memorial Act 1992 (1992 No 20): section 16
 
 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 33(1)
-
-Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18): section 2(5)
 
 Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81): section 21(1)
 

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 9(2): substituted, on 22 October 2003, by section 5 of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 9(2): replaced, on 22 October 2003, by section 5 of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
