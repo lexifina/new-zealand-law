@@ -16,6 +16,10 @@
 
   - **(c)** without reasonable excuse, acts in contravention of, or fails to comply with, any order made by the Tribunal under clause 7(3) or any term or condition of such an order.
 
-- **(4)** Every person who commits an offence against this clause is liable on summary conviction to a fine not exceeding $1,500.
+- **(4)** Every person who commits an offence against this clause is liable on conviction to a fine not exceeding $1,500.
 
 - **(5)** No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless travelling expenses were tendered or paid to him or her in accordance with clause 10.
+
+## History
+
+- Schedule 2 clause 12(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
