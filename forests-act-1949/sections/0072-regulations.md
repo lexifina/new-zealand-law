@@ -12,7 +12,7 @@
 
   - **(bc)** providing for the establishment and functions of advisory committees, consisting of persons to be appointed by the Minister, to advise the Minister on phytosanitary matters arising in relation to forestry:
 
-  - **(c)** prescribing offences for the breach of any regulations under this Act, or of the conditions of any licence, lease, permit, or other authority under this Act, and prescribing, on summary conviction,—
+  - **(c)** prescribing offences for the breach of any regulations under this Act, or of the conditions of any licence, lease, permit, or other authority under this Act, and prescribing, on conviction,—
 
     - **(i)** in the case of an individual, a term of imprisonment not exceeding 1 month, or a fine not exceeding $2,000, and, if the offence is a continuing one, a further fine not exceeding $200 for every day during which the offence continues, or to both such imprisonment and fine:
 
@@ -36,6 +36,7 @@
 - Section 72(1)(ba): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1)(bb): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1)(bc): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 72(1)(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 72(1)(d): replaced, on 1 July 1993, by section 5(2) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1A): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 72(2): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
