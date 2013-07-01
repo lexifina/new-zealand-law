@@ -2,7 +2,7 @@
 
 *Made under s 82*
 
-### Building Societies Act 1965 (1965 No 22)
+### Building Societies Act 1965 (1965 No 22)
 
 Section 2(1): insert in their appropriate alphabetical order:
 
@@ -223,7 +223,7 @@ Section 2C(1): repeal and substitute:
 
 - **(1B)** The appointment of a registered audit firm by the firm name to be the qualified auditor for the purposes of this Act is deemed to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
 
-### Superannuation Schemes Act 1989 (1989 No 10)
+### Superannuation Schemes Act 1989 (1989 No 10)
 
 Definition of **auditor** in section 2(1): repeal and substitute:
 

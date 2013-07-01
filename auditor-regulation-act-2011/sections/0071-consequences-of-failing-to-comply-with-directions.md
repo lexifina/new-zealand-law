@@ -2,7 +2,7 @@
 
 - **(1)** If an audit firm fails to comply with a direction given to it under section 70,—
 
-  - **(a)** every partner or director of the firm commits an offence and is liable on summary conviction to a fine not exceeding $25,000 if—
+  - **(a)** every partner or director of the firm commits an offence and is liable on conviction to a fine not exceeding $25,000 if—
 
     - **(i)** the failure to comply took place with his or her authority, permission, or consent; or
 
@@ -18,7 +18,7 @@
 
 - **(2)** If a licensed auditor fails to comply with a direction given to him or her under section 70,—
 
-  - **(a)** he or she commits an offence and is liable on summary conviction to a fine not exceeding $25,000; and
+  - **(a)** he or she commits an offence and is liable on conviction to a fine not exceeding $25,000; and
 
   - **(b)** the FMA may make an order that his or her licence be—
 
@@ -27,3 +27,8 @@
     - **(ii)** cancelled.
 
 - **(3)** If the FMA orders the cancellation of a licence, it may also make an order that the person whose licence is cancelled may not apply to be relicensed, whether with the same or a different accredited body, before the expiry of a specified period.
+
+## History
+
+- Section 71(1)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 71(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

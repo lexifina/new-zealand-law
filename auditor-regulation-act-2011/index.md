@@ -6,7 +6,6 @@
 
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
-- [Section ](sections/9999.md)
 
 ### Part 1: Preliminary and key provisions
 
