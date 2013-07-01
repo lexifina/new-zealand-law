@@ -1,6 +1,6 @@
 # Section 50: Taking weapons on to ships or into port security areas
 
-- **(1)** A person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the written permission of the ship security officer (with respect to boarding a ship) or the port facility security officer (with respect to entering a port security area), intentionally takes, or attempts to take, on board a ship or into a port security area—
+- **(1)** A person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the written permission of the ship security officer (with respect to boarding a ship) or the port facility security officer (with respect to entering a port security area), intentionally takes, or attempts to take, on board a ship or into a port security area—
 
   - **(a)** a firearm, or any other dangerous or offensive weapon or instrument of any kind; or
 
@@ -23,3 +23,7 @@
   - **(a)** is not capable of discharging any shot, bullet, or other missile, but that by its completion or by the replacement of any component part or parts or by the correction or repair of any defect or defects, would be so capable; or
 
   - **(b)** is dismantled.
+
+## History
+
+- Section 50(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
