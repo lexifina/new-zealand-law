@@ -6,7 +6,7 @@
 
   - **(b)** to designate any existing flag as a flag which may be flown by a particular New Zealand ship or any class of New Zealand ship authorised for the purpose by the Sovereign or the Governor-General.
 
-- **(2)** Where any New Zealand ship is entitled to fly any flag in accordance with an authority given by the Sovereign or the Governor-General, that flag is the appropriate national colour for that ship and subsections (3), (4), and (5)(a) of section 58 apply with any necessary modifications.
+- **(2)** Where any New Zealand ship is entitled to fly any flag in accordance with an authority given by the Sovereign or the Governor-General, that flag is the appropriate national colour for that ship and subsections (3), (4), and (5)﻿(a) of section 58 apply with any necessary modifications.
 
 ## History
 

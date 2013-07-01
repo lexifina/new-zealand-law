@@ -8,7 +8,7 @@
 
   - **(c)** it is owned by 2 or more persons as owners in common, and more than half of the shares in the ship are owned by 1 or more New Zealand nationals.
 
-- **(2)** For the purposes of subsection (1)(c), where 2 or more persons are joint owners of any number of shares in the ship the following provisions shall apply:
+- **(2)** For the purposes of subsection (1)﻿(c), where 2 or more persons are joint owners of any number of shares in the ship the following provisions shall apply:
 
   - **(a)** in the case of 2 or more particular shares that are owned by the same persons, the interest of each owner in those shares shall be ascertained by dividing the number of shares by the number of owners of the shares:
 

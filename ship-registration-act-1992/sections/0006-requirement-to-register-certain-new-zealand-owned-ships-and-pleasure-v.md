@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 6(2)(c): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 6(2)﻿(c): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 6(3): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 6(3)(c): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 6(3)﻿(c): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

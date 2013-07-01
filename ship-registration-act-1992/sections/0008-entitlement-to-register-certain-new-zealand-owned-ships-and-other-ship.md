@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 8(2)(ba): inserted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 8(2)(ba): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 8(2)(c): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(2)﻿(ba): inserted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 8(2)﻿(ba): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(2)﻿(c): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 8(3): added, on 15 December 2005, by section 3 of the Ship Registration Amendment Act 2005 (2005 No 114).

@@ -14,9 +14,9 @@
 
   the Director may, by notice in writing to the Registrar, direct that the registration relating to the ship be closed.
 
-- **(3)** Upon receipt by the Registrar of such a notice, the provisions of section 32 shall apply as if the ship had ceased to be entitled to be registered and the notice were a notice under section 32(1)(b) stating that fact.
+- **(3)** Upon receipt by the Registrar of such a notice, the provisions of section 32 shall apply as if the ship had ceased to be entitled to be registered and the notice were a notice under section 32(1)﻿(b) stating that fact.
 
 ## History
 
 - Section 91(2): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 91(2)(b): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 91(2)﻿(b): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

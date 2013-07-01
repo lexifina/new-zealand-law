@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 65(5)(b): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 65(5)(c): added, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 65(5)﻿(b): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 65(5)﻿(c): added, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

@@ -1,6 +1,6 @@
 # Section 17: Appeals from decisions under section 16
 
-- **(1)** Any person who is dissatisfied with a decision of the Registrar under subsection (1) or subsection (2) or subsection (5)(a) of section 16 may appeal to a District Court within 21 days after being notified of that decision, or within such further time as the court may allow.
+- **(1)** Any person who is dissatisfied with a decision of the Registrar under subsection (1) or subsection (2) or subsection (5)﻿(a) of section 16 may appeal to a District Court within 21 days after being notified of that decision, or within such further time as the court may allow.
 
 - **(2)** On hearing the appeal, the court may, subject to subsection (3), confirm the decision or give such directions or make such other determination in the matter as the court thinks fit.
 

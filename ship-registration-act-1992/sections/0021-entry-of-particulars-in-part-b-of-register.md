@@ -48,7 +48,7 @@
 
 - **(5)** The registration of any ship in Part B of the Register shall have no effect unless the ship is either required or entitled under this Act to be registered in that Part.
 
-- **(6)** For the purposes of subsection (1)(e), a body corporate must state its address as follows:
+- **(6)** For the purposes of subsection (1)﻿(e), a body corporate must state its address as follows:
 
   - **(a)** if the corporation has a registered office in New Zealand, it must state the address of that office:
 

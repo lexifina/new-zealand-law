@@ -22,10 +22,11 @@
 
   - **(b)** the proper officer shall send the ship's certificate of registry to the Registrar to enable a new certificate of registry to be issued.
 
-- **(4)** Every owner and every representative person commits an offence and is liable to a fine not exceeding $5,000 who fails to comply with subsection (1).
+- **(4)** Every owner and every representative person commits an offence and is liable on conviction to a fine not exceeding $5,000 who fails to comply with subsection (1).
 
 - **(5)** In this section, **surveyor** means a surveyor of ships recognised by the Director.
 
 ## History
 
+- Section 30(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30(5): added, on 9 June 1999, by section 5 of the Ship Registration Amendment Act 1999 (1999 No 67).

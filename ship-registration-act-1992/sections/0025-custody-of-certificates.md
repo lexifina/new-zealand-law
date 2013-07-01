@@ -14,7 +14,7 @@
 
   - **(b)** the Registrar, a Deputy Registrar, a Customs officer, a proper officer, or any other person entitled by law to require its delivery.
 
-- **(3)** Every person commits an offence and is liable to a fine not exceeding $5,000 who—
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
   - **(a)** fails to comply with subsection (2); or
 
@@ -24,4 +24,5 @@
 
 ## History
 
-- Section 25(2)(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 25(2)﻿(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 25(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

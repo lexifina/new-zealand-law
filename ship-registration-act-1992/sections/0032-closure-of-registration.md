@@ -22,8 +22,9 @@
 
 - **(4)** For the purposes of subsection (1), a ship shall be deemed to be constructively lost if there is in respect of that ship a constructive total loss within the meaning of section 60 of the Marine Insurance Act 1908.
 
-- **(5)** Every owner of a registered ship commits an offence and is liable to a fine not exceeding $5,000 who fails to comply with subsection (1).
+- **(5)** Every owner of a registered ship commits an offence and is liable on conviction to a fine not exceeding $5,000 who fails to comply with subsection (1).
 
 ## History
 
 - Section 32(3A): inserted, on 9 June 1999, by section 6 of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 32(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Ship Registration Act 1992.
-The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,22 +80,24 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Immigration Act 2009 (2009 No 51): section 406(1)
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): section 116(a)(iii)
+Immigration Act 2009 (2009 No 51): section 406(1)
 
-Insolvency Act 2006 (2006 No 55): section 445
+Policing Act 2008 (2008 No 72): section 116(a)﻿(iii)
 
-Ship Registration Amendment Act 2005
+Insolvency Act 2006 (2006 No 55): section 445
 
-Maritime Transport Amendment Act 2004 (2004 No 98): section 11(3)
+Ship Registration Amendment Act 2005
 
-Ship Registration Amendment Act 1999 (1999 No 67)
+Maritime Transport Amendment Act 2004 (2004 No 98): section 11(3)
 
-Ship Registration Amendment Act 1999
+Ship Registration Amendment Act 1999 (1999 No 67)
 
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
+Ship Registration Amendment Act 1999
 
-Maritime Transport Act 1994 (1994 No 104): section 203
+Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
-Maritime Transport Act 1993 (1993 No 89): section 20(1)
+Maritime Transport Act 1994 (1994 No 104): section 203
+
+Maritime Transport Act 1993 (1993 No 89): section 20(1)

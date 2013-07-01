@@ -42,7 +42,7 @@
 
 - **(9)** Every owner or master of a ship commits an offence who, in relation to any marking that is on a registered ship in the manner prescribed, fails to maintain any such marking.
 
-- **(10)** Every person who commits an offence against subsection (8) or subsection (9) is liable,—
+- **(10)** Every person who commits an offence against subsection (8) or subsection (9) is liable on conviction,—
 
   - **(a)** in the case of a natural person, to a fine not exceeding $2,000; or
 
@@ -56,3 +56,4 @@
 
 - Section 19(6): repealed, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 19(7): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 19(10): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -123,7 +123,7 @@
 - [Section 74: False statements](sections/0074-false-statements.md)
 - [Section 75: Making false documents, etc](sections/0075-making-false-documents-etc.md)
 - [Section 76: Liability of directors and officers of bodies corporate](sections/0076-liability-of-directors-and-officers-of-bodies-corporate.md)
-- [Section 77: Offences to be punishable on summary conviction](sections/0077-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 77: Offences to be punishable on summary conviction](sections/0077-offences-to-be-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 78: Proceedings for offences](sections/0078-proceedings-for-offences.md)
 - [Section 79: Service of documents](sections/0079-service-of-documents.md)
 - [Section 80: Admissibility of documents in evidence](sections/0080-admissibility-of-documents-in-evidence.md)

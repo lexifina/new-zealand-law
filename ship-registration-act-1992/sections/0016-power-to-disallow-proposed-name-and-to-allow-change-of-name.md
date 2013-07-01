@@ -50,8 +50,13 @@
 
   - **(b)** the owner of the ship shall alter the ship's markings so that it is marked with its new name or port of registry, as the case may be, as if it were being marked for registration under this Act.
 
-- **(7)** Every person commits an offence and is liable to a fine not exceeding $2,000 who fails to comply with subsection (6)(b).
+- **(7)** Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails to comply with subsection (6)﻿(b).
 
-- **(8)** Every person commits an offence and is liable to a fine not exceeding $2,000 who describes a registered ship by any name other than the name by which the ship is for the time being registered, if the name is likely to mislead or deceive any person who has official business in relation to the ship under the provisions of this Act or any other enactment.
+- **(8)** Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who describes a registered ship by any name other than the name by which the ship is for the time being registered, if the name is likely to mislead or deceive any person who has official business in relation to the ship under the provisions of this Act or any other enactment.
 
 - **(9)** Nothing in subsection (1) applies in relation to the name under which any ship is deemed by section 90 to be registered.
+
+## History
+
+- Section 16(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

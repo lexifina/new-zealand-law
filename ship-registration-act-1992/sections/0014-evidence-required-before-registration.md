@@ -22,9 +22,9 @@
 
 - **(2)** Where an applicant is for any reason unable to furnish any document or particulars required by subsection (1), it shall be sufficient compliance with the requirements of that subsection if the applicant furnishes to the Registrar's satisfaction the missing information in the form of a statutory declaration together with those documents that are available.
 
-- **(3)** Every person who constructs in New Zealand a ship that is required to be registered in Part A of the Register or any part of such a ship shall, within 21 days after the date on which the construction of the ship has been completed, deliver to the person for whom it has been constructed or any agent of that person a certificate specifying the particulars required by subsection (1)(a).
+- **(3)** Every person who constructs in New Zealand a ship that is required to be registered in Part A of the Register or any part of such a ship shall, within 21 days after the date on which the construction of the ship has been completed, deliver to the person for whom it has been constructed or any agent of that person a certificate specifying the particulars required by subsection (1)﻿(a).
 
-- **(4)** Every person commits an offence and is liable to a fine not exceeding $2,000 who constructs in New Zealand a ship that is required to be registered in Part A of the Register or any part of such a ship, and—
+- **(4)** Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who constructs in New Zealand a ship that is required to be registered in Part A of the Register or any part of such a ship, and—
 
   - **(a)** fails to comply with the requirements of subsection (3); or
 
@@ -32,4 +32,5 @@
 
 ## History
 
-- Section 14(1)(b): amended, on 9 June 1999, by section 3 of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 14(1)﻿(b): amended, on 9 June 1999, by section 3 of the Ship Registration Amendment Act 1999 (1999 No 67).
+- Section 14(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

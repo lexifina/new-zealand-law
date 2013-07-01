@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 24(1)(b): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 24(1)﻿(b): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 24(2): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

@@ -22,11 +22,11 @@
 
     - **(iii)** an organisation approved for the purposes of this section by the Director.
 
-- **(3)** Where none of the matters required by subsection (1)(a) to be specified in a tonnage certificate have altered since the ship was previously registered, whether under Part 12 of the Shipping and Seamen Act 1952 or in Part A of the Register, the Registrar may accept in place of a tonnage certificate, a statutory declaration to that effect made by the owner or any owner of a share in the ship.
+- **(3)** Where none of the matters required by subsection (1)﻿(a) to be specified in a tonnage certificate have altered since the ship was previously registered, whether under Part 12 of the Shipping and Seamen Act 1952 or in Part A of the Register, the Registrar may accept in place of a tonnage certificate, a statutory declaration to that effect made by the owner or any owner of a share in the ship.
 
 ## History
 
-- Section 15(1)(a): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 15(1)(b): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 15(2)(b)(iii): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 15(1)﻿(a): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 15(1)﻿(b): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 15(2)﻿(b)﻿(iii): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 15(3): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

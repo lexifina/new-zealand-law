@@ -18,7 +18,7 @@
 
 - **(4)** Except where the Registrar grants a dispensation under section 82, the Registrar shall not register a ship if no such declaration has been supplied in respect of that ship.
 
-- **(5)** For the purposes of subsection (2)(a), a body corporate shall state its address as follows:
+- **(5)** For the purposes of subsection (2)﻿(a), a body corporate shall state its address as follows:
 
   - **(a)** if the corporation has a registered office in New Zealand, it shall state the address of that office:
 

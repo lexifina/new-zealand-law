@@ -14,6 +14,6 @@
 
   - **(f)** a body corporate shall be registered as owner in its corporate name.
 
-- **(2)** Where a share in a ship is jointly owned, or where 2 or more shares are jointly owned by the same persons, the joint owners of the relevant share or shares shall, for the purposes of subsection (1)(b), be treated as constituting 1 person.
+- **(2)** Where a share in a ship is jointly owned, or where 2 or more shares are jointly owned by the same persons, the joint owners of the relevant share or shares shall, for the purposes of subsection (1)﻿(b), be treated as constituting 1 person.
 
 - **(3)** Nothing in subsection (1) affects the beneficial interests of any person or of any body corporate represented by or claiming under or through a registered owner (including a registered joint owner).
