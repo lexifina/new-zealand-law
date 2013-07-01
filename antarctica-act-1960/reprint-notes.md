@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Antarctica Act 1960.
-The reprint incorporates all the amendments to the Act as at 23 January 1998, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -79,6 +79,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Antarctica (Environmental Protection) Act 1994 (1994 No 119): section 56(1)
 
