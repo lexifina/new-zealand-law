@@ -32,7 +32,7 @@
 
   - **(b)** the interim trustee concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as an interim trustee during the period of that leave of absence.
 
-- **(4)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who does any act as an interim trustee while incapacitated under subsection (1), except—
+- **(4)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who does any act as an interim trustee while incapacitated under subsection (1), except—
 
   - **(a)** where the incapacity arises under paragraph (a) of that subsection; or
 
@@ -43,3 +43,4 @@
 - Section 6(1)(a): amended, on 1 November 1992, pursuant to section 137(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 6(1)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 6(1)(h): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 6(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
