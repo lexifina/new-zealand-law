@@ -18,7 +18,7 @@
 
   - **(b)** if the licensee gives such notice on or after the expiry of that period of 5 years, the purchase price shall be the market value of the land, exclusive of improvements, on the date of such notice.
 
-- **(2B)** The provisions of section 122 of the Land Act 1948, so far as they are applicable and with the necessary modifications, shall apply in respect of the fixing of the purchase price under subsection (2A)(b).
+- **(2B)** The provisions of section 122 of the Land Act 1948, so far as they are applicable and with the necessary modifications, shall apply in respect of the fixing of the purchase price under subsection (2A)﻿(b).
 
 - **(3)** In fixing the purchase price of any land in any case where no rent, licence fees, or other money are payable annually under the licence, the Director-General of Lands shall—
 
@@ -41,9 +41,9 @@
 ## History
 
 - Section 18(2): amended, on 7 October 1983, by section 2(1) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
-- Section 18(2)(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 18(2)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 18(2A): inserted, on 7 October 1983, by section 2(2) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
-- Section 18(2A)(a)(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 18(2A)﻿(a)﻿(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 18(2B): inserted, on 7 October 1983, by section 2(2) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
 - Section 18(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 18(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

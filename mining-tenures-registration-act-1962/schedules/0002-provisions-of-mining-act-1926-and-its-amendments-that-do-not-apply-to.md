@@ -1,6 +1,6 @@
 # Schedule 2: Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 1952
 
-*Made under s 14(1)(a)*
+*Made under s 14(1)﻿(a)*
 
 | *Number of section* | *Subject matter* |
 | --- | --- |

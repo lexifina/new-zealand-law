@@ -1,10 +1,10 @@
 # Schedule 3: Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 1952
 
-*Made under s 14(1)(b)*
+*Made under s 14(1)﻿(b)*
 
 | *Number of section* | *Subject matter* |
 | --- | --- |
-| 15 | Director-General of Lands may delegate its powers |
+| 15 | Director-General of Lands may delegate his or her powers |
 | 18 | Appeals to High Court against decisions of Director-General of Lands |
 | 19 | Questions of law may be submitted to Judge |
 | 20 | Procedure on appeals and on questions submitted to High Court |

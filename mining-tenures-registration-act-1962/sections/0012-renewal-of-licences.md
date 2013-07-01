@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 12(1)(c): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 12(1)﻿(c): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
