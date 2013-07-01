@@ -12,7 +12,7 @@
 
   - **(da)** prescribing the particulars of permits and exemptions to be shown in the Ozone Layer Protection Register:
 
-  - **(e)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this Act, and prescribing fines, not exceeding $5,000, that may, on summary conviction, be imposed in respect of any such offence:
+  - **(e)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this Act, and prescribing fines, not exceeding $5,000, that may, on conviction, be imposed in respect of any such offence:
 
   - **(f)** providing for such other matters as are contemplated by or are necessary for giving full effect to this Act and its due administration.
 
@@ -34,3 +34,4 @@
 
 - Section 16(1): amended, on 1 July 2011, by section 12(a) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
 - Section 16(1)(da): inserted, on 1 July 2011, by section 12(b) of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+- Section 16(1)(e): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

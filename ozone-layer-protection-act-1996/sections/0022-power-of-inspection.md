@@ -12,6 +12,10 @@
 
   - **(b)** evidence of that person's identity.
 
-- **(5)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who refuses or fails to comply with any requirement of an officer under this section.
+- **(5)** Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who refuses or fails to comply with any requirement of an officer under this section.
 
 - **(6)** Nothing in this section shall limit or affect the privilege against self-incrimination.
+
+## History
+
+- Section 22(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
