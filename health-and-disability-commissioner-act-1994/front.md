@@ -8,6 +8,6 @@ An Act to promote and protect the rights of health consumers and disability serv
 
 - **(c)** to provide for the establishment of a Health and Disability Services Consumer Advocacy Service; and
 
-- **(d)** to provide for the promulgation of a Code of Health and Disability Services Consumers’s Rights; and
+- **(d)** to provide for the promulgation of a Code of Health and Disability Services Consumers’ Rights; and
 
 - **(e)** to provide for matters incidental thereto

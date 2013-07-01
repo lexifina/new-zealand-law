@@ -8,6 +8,10 @@
 
 - **(4)** Where the attendance of any person is required by the Commissioner under section 62, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
 
-  - **(a)** the provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
+  - **(a)** the provisions of any regulations in that behalf under the Criminal Procedure Act 2011 shall apply accordingly; and
 
   - **(b)** the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
+
+## History
+
+- Section 63(4)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

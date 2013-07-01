@@ -14,7 +14,7 @@
 
   fees, allowances, and expenses as if the parties or their representatives and those persons were witnesses in a court, and, for that purpose,—
 
-  - **(c)** the provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
+  - **(c)** the provisions of any regulations in that behalf under the Criminal Procedure Act 2011 shall apply accordingly; and
 
   - **(d)** the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 61(1): amended, on 18 September 2004, by section 17 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 61(4)(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
