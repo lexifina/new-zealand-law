@@ -22,8 +22,6 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the department
 
-**conviction on indictment** has the same meaning as convicted on indictment in section 3 of the Crimes Act 1961
-
 **core identity information** means the information specified in section 9(1)
 
 **current**, in relation to an electronic identity credential, means that the electronic identity credential has been issued and has not expired and is not cancelled, suspended, or revoked
@@ -133,3 +131,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** in relation to the use of an electronic identity credential by an individual, means to use the credential as described in section 17; or
 
 - **(b)** in relation to the use of an electronic identity credential by a participating agency, means to use the credential to obtain or verify information about the identity of an individual by electronic means.
+
+## History
+
+- Section 7 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

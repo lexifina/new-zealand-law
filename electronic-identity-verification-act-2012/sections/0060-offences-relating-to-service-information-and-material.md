@@ -24,7 +24,7 @@
 
   - **(b)** the copying of information recorded in the Service database (whether it is achieved directly from the database, by means of another device, by the interception or copying of an electronic message, or from any form of electronic storage).
 
-- **(3)** A person who commits an offence against this section is liable on conviction on indictment to,—
+- **(3)** A person who commits an offence against this section is liable on conviction to,—
 
   - **(a)** if an individual,—
 
@@ -35,3 +35,7 @@
     - **(iii)** both:
 
   - **(b)** if an organisation, a fine not exceeding $1,000,000.
+
+## History
+
+- Section 60(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

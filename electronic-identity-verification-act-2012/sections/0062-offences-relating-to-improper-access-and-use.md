@@ -16,7 +16,7 @@
 
 - **(3)** A person commits an offence who knowingly uses an electronic identity credential that has not been issued to him or her.
 
-- **(4)** A person who commits an offence against this section is liable on conviction on indictment to,—
+- **(4)** A person who commits an offence against this section is liable on conviction to,—
 
   - **(a)** if an individual,—
 
@@ -27,3 +27,7 @@
     - **(iii)** both:
 
   - **(b)** if an organisation, a fine not exceeding $200,000.
+
+## History
+
+- Section 62(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
