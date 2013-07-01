@@ -1,8 +1,8 @@
-# Schedule 2: Provisions of lease granted under section 7(1)(f)
+# Schedule 2: Provisions of lease granted under section 7(1)﻿(f)
 
-*Made under s 7(1)(f)*
+*Made under s 7(1)﻿(f)*
 
-A lease granted under section 7(1)(f) may contain the following provisions, or any provisions substantially to the same effect:
+A lease granted under section 7(1)﻿(f) may contain the following provisions, or any provisions substantially to the same effect:
 
 ## 1
 
@@ -84,11 +84,11 @@ The outgoing lessee shall have a right to bid for and to become the purchaser of
 
 ## 20
 
-The lessor shall be bound in all cases to accept at any such auction the highest bid made thereat for the new lease, if that bid is not less than the upset annual ground rent as determined in manner aforesaid.
+The lessor shall be bound in all cases to accept at any such auction the highest bid made thereat for the new lease, if that bid is not less than the upset annual ground rent as determined in the manner aforesaid.
 
 ## 21
 
-If at any auction there is no bid equal to or greater than the upset annual ground rent as determined in manner aforesaid, then, at or (as the case may be) as from the expiry of the term hereby granted, the land hereby leased, with all buildings and improvements thereon (other than fixtures removable by the outgoing lessee before the expiration of the term), shall absolutely revert to the lessor free from any payment or compensation whatever.
+If at any auction there is no bid equal to or greater than the upset annual ground rent as determined in the manner aforesaid, then, at or (as the case may be) as from the expiry of the term hereby granted, the land hereby leased, with all buildings and improvements thereon (other than fixtures removable by the outgoing lessee before the expiration of the term), shall absolutely revert to the lessor free from any payment or compensation whatever.
 
 ## 22
 

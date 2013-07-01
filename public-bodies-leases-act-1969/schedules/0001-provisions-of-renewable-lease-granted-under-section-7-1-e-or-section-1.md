@@ -1,8 +1,8 @@
-# Schedule 1: Provisions of renewable lease granted under section 7(1)(e) or section 11(b)
+# Schedule 1: Provisions of renewable lease granted under section 7(1)﻿(e) or section 11(b)
 
-*Made under ss 7(1)(e), 11(b)*
+*Made under ss 7(1)﻿(e), 11(b)*
 
-A renewable lease granted under section 7(1)(e) may contain the following provisions, or any provisions substantially to the same effect, and a renewable lease of farm land granted under section 11(b) shall contain the following provisions as far as they are applicable, namely:
+A renewable lease granted under section 7(1)﻿(e) may contain the following provisions, or any provisions substantially to the same effect, and a renewable lease of farm land granted under section 11(b) shall contain the following provisions as far as they are applicable, namely:
 
 ## 1
 
@@ -82,7 +82,7 @@ The term of any renewal lease shall run from the date of the expiry of the prior
 
 ## 17
 
-[*In the case of a lease under section 7(1)(e)*] If the lease hereby granted is not renewed in accordance with the foregoing provisions, or if it is determined by forfeiture, re-entry, or otherwise, all buildings, and improvements on the land demised shall absolutely revert to the lessor free from any payment or compensation whatever.
+[*In the case of a lease under section 7(1)﻿(e)*] If the lease hereby granted is not renewed in accordance with the foregoing provisions, or if it is determined by forfeiture, re-entry, or otherwise, all buildings, and improvements on the land demised shall absolutely revert to the lessor free from any payment or compensation whatever.
 
 **or**
 

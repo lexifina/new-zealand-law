@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Public Bodies Leases Act 1969.
-The reprint incorporates all the amendments to the Act as at 7 July 2004, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Local Government Act 1974 Amendment Act 2004 (2004 No 64): section 22
 
 Local Government Act 2002 (2002 No 84): section 262
@@ -90,7 +92,7 @@ Resource Management Act 1991 (1991 No 69): section 362
 
 Public Bodies Leases Amendment Act 1980 (1980 No 132)
 
-Local Government Amendment Act 1979 (1979 No 59): section 10(7)(a)
+Local Government Amendment Act 1979 (1979 No 59): section 10(7)﻿(a)
 
 Local Government Amendment Act (No 3) 1977 (1977 No 122): section 7(3)
 

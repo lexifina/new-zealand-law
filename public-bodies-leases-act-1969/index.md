@@ -47,6 +47,6 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions of renewable lease granted under section 7(1)(e) or section 11(b)](schedules/0001-provisions-of-renewable-lease-granted-under-section-7-1-e-or-section-1.md)
-- [Schedule 2: Provisions of lease granted under section 7(1)(f)](schedules/0002-provisions-of-lease-granted-under-section-7-1-f.md)
+- [Schedule 1: Provisions of renewable lease granted under section 7(1)﻿(e) or section 11(b)](schedules/0001-provisions-of-renewable-lease-granted-under-section-7-1-e-or-section-1.md)
+- [Schedule 2: Provisions of lease granted under section 7(1)﻿(f)](schedules/0002-provisions-of-lease-granted-under-section-7-1-f.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
