@@ -2,7 +2,7 @@
 
 - **(1)** Where on the determination of any appeal either party is ordered to pay costs,—
 
-  - **(a)** the order as to costs shall, in the case of an appeal under Part 4 of the Summary Proceedings Act 1957, be included in the certificate of the decision transmitted in accordance with section 134 of that Act, and, except where the party ordered to pay costs is the Crown, or a person acting for or on behalf of the Crown, be enforceable as if it were a fine imposed by the District Court:
+  - **(a)** the order as to costs shall, in the case of an appeal under Part 6 of the Criminal Procedure Act 2011, be included in the notice of the decision sent in accordance with section 342 of that Act, and, except where the party ordered to pay costs is the Crown, or a person acting for or on behalf of the Crown, be enforceable as if it were a fine imposed by the District Court:
 
   - **(b)** the amount of the costs shall be recoverable from the Crown where the party ordered to pay costs is the Crown or a person acting for or on behalf of the Crown.
 
@@ -10,6 +10,7 @@
 
 ## History
 
+- Section 10(1)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(1)(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 10(2): inserted, on 18 October 2002, by section 22 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 10(2): amended, on 1 October 2009, by section 162(4) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).

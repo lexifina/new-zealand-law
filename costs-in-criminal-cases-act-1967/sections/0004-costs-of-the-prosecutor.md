@@ -4,7 +4,7 @@
 
 - **(2)** Where on the arrest of that person any money was taken from him the court may in its discretion order the whole or any part of the money to be applied to any such payment.
 
-- **(3)** Where the court convicts any person and the informant or prosecutor has not prepaid any fees of court, the court may order the person convicted to pay the fees of court.
+- **(3)** Where the court convicts any person and the prosecutor has not prepaid any fees of court, the court may order the person convicted to pay the fees of court.
 
 - **(4)** Any costs allowed under this section shall be specified in the conviction and may be recovered in the same manner as a fine.
 
@@ -12,6 +12,7 @@
 
 ## History
 
+- Section 4(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4(5): inserted, on 18 October 2002, by section 20 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 4(5): amended, on 1 October 2009, by section 162(2) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(5): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
