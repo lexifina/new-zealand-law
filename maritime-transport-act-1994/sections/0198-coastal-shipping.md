@@ -26,7 +26,7 @@
 
   - **(b)** contravenes or fails to comply with any condition imposed under subsection (2).
 
-- **(4)** Every person who commits an offence against subsection (3) is liable,—
+- **(4)** Every person who commits an offence against subsection (3) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $10,000:
 
@@ -51,3 +51,4 @@
 - Section 198(1): substituted, on 15 December 2005, by section 9(1) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 198(2): amended, on 15 December 2005, by section 9(2) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 198(2): amended, on 5 May 2003, by section 35(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 198(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

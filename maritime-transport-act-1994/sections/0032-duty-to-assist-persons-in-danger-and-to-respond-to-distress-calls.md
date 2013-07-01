@@ -24,10 +24,14 @@
 
 - **(5)** The master of a New Zealand ship that is required to carry a logbook shall enter in the logbook a record of every distress signal received and any reason for failing to go to the assistance of persons in distress in accordance with subsection (3)(a).
 
-- **(6)** Every person commits an offence who fails to comply with this section and is liable to—
+- **(6)** Every person commits an offence who fails to comply with this section and is liable on conviction to—
 
   - **(a)** imprisonment to a term not exceeding 12 months; or
 
   - **(b)** a fine not exceeding $100,000; or
 
   - **(c)** both.
+
+## History
+
+- Section 32(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

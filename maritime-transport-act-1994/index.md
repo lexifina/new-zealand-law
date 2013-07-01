@@ -820,7 +820,7 @@
 
 *General provisions in respect of offences*
 
-- [Section 408: Offences to be punishable on summary conviction](sections/0408-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 408: Offences to be punishable on summary conviction](sections/0408-offences-to-be-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 409: Additional penalty for offence involving commercial gain](sections/0409-additional-penalty-for-offence-involving-commercial-gain.md)
 - [Section 410: Liability of principal for acts of agents](sections/0410-liability-of-principal-for-acts-of-agents.md)
 - [Section 411: Limitation of proceedings](sections/0411-limitation-of-proceedings.md)

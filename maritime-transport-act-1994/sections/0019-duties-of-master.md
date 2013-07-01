@@ -28,4 +28,8 @@
 
   - **(c)** the operation of a ship by a person who does not have authority to operate that ship.
 
-- **(4)** Every master commits an offence and is liable to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with subsection (1)(d).
+- **(4)** Every master commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with subsection (1)(d).
+
+## History
+
+- Section 19(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

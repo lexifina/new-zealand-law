@@ -12,7 +12,7 @@
 
   - **(c)** where the person is a holder of a maritime document or marine protection document, by serving it by post on that person at his or her last address for service provided under section 35 or section 269.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+- **(3)** An infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
 
 - **(4)** Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
@@ -40,3 +40,4 @@
 
 - Section 423(1A): inserted, on 19 December 1998, by section 6 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 - Section 423(1A): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 423(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
