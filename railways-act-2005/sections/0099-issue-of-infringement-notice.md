@@ -10,7 +10,7 @@
 
   - **(c)** if that person is a holder of a rail document, by serving it, or a copy of it, by post on that person at that person's last address for service provided with respect to that rail document.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
+- **(3)** An infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
 
 - **(4)**
 
@@ -18,5 +18,6 @@
 
 ## History
 
+- Section 99(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 99(4): repealed, on 23 July 2011, by section 4 of the Railways Amendment Act 2011 (2011 No 45).
 - Section 99(5): repealed, on 23 July 2011, by section 4 of the Railways Amendment Act 2011 (2011 No 45).

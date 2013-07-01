@@ -169,7 +169,7 @@
 ### Part 4: Miscellaneous
 
 - [Section 94: Notices](sections/0094-notices.md)
-- [Section 95: Information for offences](sections/0095-information-for-offences.md)
+- [Section 95: Who may file charging document for offence](sections/0095-who-may-file-charging-document-for-offence.md)
 - [Section 96: Evidence and proof](sections/0096-evidence-and-proof.md)
 - [Section 97: Application of fees](sections/0097-application-of-fees.md)
 
