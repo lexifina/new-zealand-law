@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Canterbury Earthquake Recovery Act 2011.
-The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,5 +83,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
 
 Road User Charges Act 2012 (2012 No 1): section 94
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Canterbury Earthquake (Building Act) Order 2011 (SR 2011/311): clause 20
