@@ -18,5 +18,5 @@ In addition to the functions specified elsewhere in this Act or in any other Act
 
 ## History
 
-- Section 18(b): amended, on 10 April 1990, by section 111(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 18(f): repealed, on 10 April 1990, by section 111(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 18(b): amended, on 10 April 1990, by section 111(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 18(f): repealed, on 10 April 1990, by section 111(b) of the Conservation Law Reform Act 1990 (1990 No 31).

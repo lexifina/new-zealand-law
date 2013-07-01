@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 14A: inserted, on 13 March 1996, by section 3 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 14A: inserted, on 13 March 1996, by section 3 of the National Parks Amendment Act 1996 (1996 No 4).

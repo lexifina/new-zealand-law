@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the National Parks Act 1980.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,62 +82,64 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Search and Surveillance Act 2012 (2012 No 24): section 285
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 National Parks Amendment Act 2010
 
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
-Policing Act 2008 (2008 No 72): section 130(1)
+Policing Act 2008 (2008 No 72): section 130(1)
 
-New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 
 National Parks Amendment Act 2008
 
-Protected Objects Amendment Act 2006 (2006 No 37): section 35
+Protected Objects Amendment Act 2006 (2006 No 37): section 35
 
 National Parks Amendment Act 2005
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
-Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
+Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
 
-Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
+Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
 
 National Parks Amendment Act 2001
 
-Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
+Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
-Animal Welfare Act 1999 (1999 No 142): section 194
+Animal Welfare Act 1999 (1999 No 142): section 194
 
-Land Transport Act 1998 (1998 No 110): section 215(1)
+Land Transport Act 1998 (1998 No 110): section 215(1)
 
-Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): section 162(3)
+Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): section 162(3)
 
-National Parks Amendment Act (No 2) 1996 (1996 No 15)
+National Parks Amendment Act (No 2) 1996 (1996 No 15)
 
-National Parks Amendment Act 1996 (1996 No 4)
+National Parks Amendment Act 1996 (1996 No 4)
 
-National Parks Amendment Act 1994 (1994 No 112)
+National Parks Amendment Act 1994 (1994 No 112)
 
-Historic Places Act 1993 (1993 No 38): section 118(1)
+Historic Places Act 1993 (1993 No 38): section 118(1)
 
-Crown Minerals Act 1991 (1991 No 70): section 121
+Crown Minerals Act 1991 (1991 No 70): section 121
 
-Resource Management Act 1991 (1991 No 69): section 362
+Resource Management Act 1991 (1991 No 69): section 362
 
-Civil Aviation Act 1990 (1990 No 98): section 101(1)
+Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
-Conservation Law Reform Act 1990 (1990 No 31): sections 109, 111, 112(2), 113, 114(2), 115, 116, 117, 118, 119, 121(1)(a), (2), 124, 125, 126
+Conservation Law Reform Act 1990 (1990 No 31): sections 109, 111, 112(2), 113, 114(2), 115–119, 121(1)(a), (2), 124–126
 
-Ministry of Energy (Abolition) Act 1989 (1989 No 140): section 4(a)
+Ministry of Energy (Abolition) Act 1989 (1989 No 140): section 4(a)
 
-Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130): section 21(2)
+Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130): section 21(2)
 
-Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
+Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
 
-State Sector Act 1988 (1988 No 20): section 90(a)
+State Sector Act 1988 (1988 No 20): section 90(a)
 
-Local Government Official Information and Meetings Act 1987 (1987 No 174): section 58(1)
+Local Government Official Information and Meetings Act 1987 (1987 No 174): section 58(1)
 
-Conservation Act 1987 (1987 No 65): section 65(1)
+Conservation Act 1987 (1987 No 65): section 65(1)
 
-National Parks Amendment Act 1982 (1982 No 86)
+National Parks Amendment Act 1982 (1982 No 86)

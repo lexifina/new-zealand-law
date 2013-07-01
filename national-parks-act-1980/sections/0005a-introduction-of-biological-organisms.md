@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 5A: inserted, on 25 November 1994, by section 3 of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 5A: inserted, on 25 November 1994, by section 3 of the National Parks Amendment Act 1994 (1994 No 112).

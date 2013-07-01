@@ -182,36 +182,36 @@ and **permit holder** has a corresponding meaning
 
 ## History
 
-- Section 2 *activity*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2 *Authority*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 *Board*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 *certified aerodrome*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *Commissioner*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2 *companion dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 *concession* or *concession document*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *concessionaire*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *conservation area*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2 *conservation management strategy*: inserted, on 1 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 *day*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 *Department*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2 *Director-General*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *activity*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 *Authority*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *Board*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *certified aerodrome*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *Commissioner*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *companion dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *concession* or *concession document*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *concessionaire*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *conservation area*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *conservation management strategy*: inserted, on 1 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *day*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *Department*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *Director-General*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2 *foreshore*: replaced, on 7 July 2010, by section 4 of the National Parks Amendment Act 2010 (2010 No 73).
-- Section 2 *guide dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
-- Section 2 *indigenous animal*: inserted, on 25 November 1994, by section 2(1) of the National Parks Amendment Act 1994 (1994 No 112).
-- Section 2 *lease*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *licence*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2 *motor vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 2 *National Parks and Reserves Authority* or *Authority*: repealed, on 10 April 1990, by section 109(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 *National parks and reserves board* or *board*: repealed, on 10 April 1990, by section 109(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 *native plants and animals*: inserted, on 25 November 1994, by section 2(2) of the National Parks Amendment Act 1994 (1994 No 112).
-- Section 2 *owner*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
-- Section 2 *permit*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *protected wildlife*: replaced, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 *ranger*: replaced, on 2 May 1996, by section 2(2) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2 *guide dog*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
+- Section 2 *indigenous animal*: inserted, on 25 November 1994, by section 2(1) of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 2 *lease*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *licence*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2 *motor vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2 *National Parks and Reserves Authority* or *Authority*: repealed, on 10 April 1990, by section 109(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *National parks and reserves board* or *board*: repealed, on 10 April 1990, by section 109(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *native plants and animals*: inserted, on 25 November 1994, by section 2(2) of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 2 *owner*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 2 *permit*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 *protected wildlife*: replaced, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *ranger*: replaced, on 2 May 1996, by section 2(2) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

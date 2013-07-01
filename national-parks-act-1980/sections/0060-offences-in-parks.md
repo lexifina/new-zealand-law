@@ -52,13 +52,14 @@
 
 - **(7)** Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence and in addition to any costs for which he may be liable under subsection (6), be liable to pay twice the full market value of any animal or substance removed from the park if the District Court Judge is satisfied that the animal or substance was so removed in the course of committing such an offence for commercial or other gain.
 
-- **(8)** For the purposes of subsections (6) and (7), the cost or value shall be assessed by a District Court Judge, and shall be recoverable summarily in like manner as a fine.
+- **(8)** For the purposes of subsections (6) and (7), the cost or value shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
 
 ## History
 
-- Section 60(1)(d): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 60(1)(j): replaced, on 1 July 1996, by section 10(1) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 60(1)(l): inserted, on 1 July 1996, by section 10(2) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 60(2)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 60(2)(c): amended, on 1 July 1996, by section 10(3)(a) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 60(2)(d): amended, on 1 July 1996, by section 10(3)(b) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(1)(d): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 60(1)(j): replaced, on 1 July 1996, by section 10(1) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(1)(l): inserted, on 1 July 1996, by section 10(2) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(2)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 60(2)(c): amended, on 1 July 1996, by section 10(3)(a) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(2)(d): amended, on 1 July 1996, by section 10(3)(b) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

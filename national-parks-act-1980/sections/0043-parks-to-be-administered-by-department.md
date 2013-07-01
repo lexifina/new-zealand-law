@@ -12,4 +12,4 @@ administer and manage all national parks in such a manner as to secure to the pu
 
 ## History
 
-- Section 43(aa): inserted, on 10 April 1990, by section 116 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 43(aa): inserted, on 10 April 1990, by section 116 of the Conservation Law Reform Act 1990 (1990 No 31).

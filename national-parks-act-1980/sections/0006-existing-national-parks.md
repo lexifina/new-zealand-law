@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 6(3): inserted, on 1 October 1998, by section 162(3) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 6(4): inserted, on 27 September 2001, by section 3 of the National Parks Amendment Act 2001 (2001 No 73).
+- Section 6(3): inserted, on 1 October 1998, by section 162(3) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6(4): inserted, on 27 September 2001, by section 3 of the National Parks Amendment Act 2001 (2001 No 73).

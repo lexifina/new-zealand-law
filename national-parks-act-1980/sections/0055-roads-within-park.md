@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 55(2): amended, on 1 July 1996, by section 9 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 55(2): amended, on 1 July 1996, by section 9 of the National Parks Amendment Act 1996 (1996 No 4).

@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 40(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 40(7): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 40(8): amended, on 10 April 1990, by section 115 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 40(7): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 40(8): amended, on 10 April 1990, by section 115 of the Conservation Law Reform Act 1990 (1990 No 31).

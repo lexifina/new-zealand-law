@@ -1,6 +1,6 @@
 # Section 56I: Offences
 
-- **(1)** Every person commits an offence against this Act and is liable on summary conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000 or to both who,—
+- **(1)** Every person commits an offence against this Act and is liable on conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000 or to both who,—
 
   - **(a)** being the owner of a dog or a person in charge of a dog, allows that dog, in contravention of section 56A, to be in a national park; or
 
@@ -12,4 +12,5 @@
 
 ## History
 
-- Section 56I: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56I: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56I(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

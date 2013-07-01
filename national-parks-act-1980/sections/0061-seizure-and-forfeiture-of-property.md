@@ -4,7 +4,7 @@
 
 - **(2)**
 
-- **(3)** If, in any case to which paragraph (a) or (b) applies, no proceedings are taken in respect of that offence within 6 months after that seizure, or in proceedings taken within that period the information is dismissed, then, despite subpart 6 of Part 4 of the Search and Surveillance Act 2012,—
+- **(3)** If, in any case to which paragraph (a) or (b) applies, no proceedings are taken in respect of that offence within 6 months after that seizure, or in proceedings taken within that period the charge is dismissed, then, despite subpart 6 of Part 4 of the Search and Surveillance Act 2012,—
 
   - **(a)** in any case where the item seized is protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, it shall be dealt with under the Wildlife Act 1953:
 
@@ -43,17 +43,18 @@
 ## History
 
 - Section 61(2): repealed, on 1 October 2012, by section 285(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 61(3): amended, on 1 October 2012, by section 285(3)(a) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(3): amended, on 1 October 2012, by section 285(3)(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(3): amended, on 1 October 2012, by section 285(3)(c) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(3)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 61(3)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(3)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(3)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 61(3)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(3)(c): repealed, on 1 October 2012, by section 285(3)(d) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(4)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(4)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(4)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(6): amended, on 1 October 2012, by section 285(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(7): replaced, on 1 October 2012, by section 285(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(8): repealed, on 1 October 2012, by section 285(5) of the Search and Surveillance Act 2012 (2012 No 24).

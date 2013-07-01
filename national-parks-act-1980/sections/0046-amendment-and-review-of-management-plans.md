@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 46: replaced, on 10 April 1990, by section 118 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46: replaced, on 10 April 1990, by section 118 of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -34,7 +34,7 @@
 
 ### Part 2: National Parks and Reserves Authority
 
-> Heading: repealed, on 25 May 1990, by section 112(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 25 May 1990, by section 112(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 17: National Parks and Reserves Authority](sections/0017-national-parks-and-reserves-authority.md) *(repealed)*
 - [Section 18: Functions of Authority](sections/0018-functions-of-authority.md)
@@ -52,7 +52,7 @@
 
 ### Part 3: National parks and reserves boards
 
-> Heading: repealed, on 19 July 1990, by section 114(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 19 July 1990, by section 114(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 29: National parks and reserves boards](sections/0029-national-parks-and-reserves-boards.md) *(repealed)*
 - [Section 30: Functions of Boards](sections/0030-functions-of-boards.md)
@@ -74,7 +74,7 @@
 
 ### Part 5: Control and management of national parks
 
-> Heading: inserted, on 10 April 1990, by section 117 of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: inserted, on 10 April 1990, by section 117 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 
 *Administration of parks*
@@ -110,7 +110,7 @@
 
 ### Part 5A: Control of dogs
 
-> Part 5A: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+> Part 5A: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 
 - [Section 56A: Restrictions in relation to dogs](sections/0056a-restrictions-in-relation-to-dogs.md)
 - [Section 56B: Dog control permits](sections/0056b-dog-control-permits.md)
@@ -141,7 +141,7 @@
 - [Section 65: Ranger may stop and search boats, vehicles, premises, and possessions in park](sections/0065-ranger-may-stop-and-search-boats-vehicles-premises-and-possessions-in.md)
 - [Section 66: Stopping and searching boats outside parks](sections/0066-stopping-and-searching-boats-outside-parks.md)
 - [Section 67: Proceedings in respect of offences](sections/0067-proceedings-in-respect-of-offences.md)
-- [Section 68: Time within which information may be laid](sections/0068-time-within-which-information-may-be-laid.md)
+- [Section 68: Time for filing charging document](sections/0068-time-for-filing-charging-document.md)
 - [Section 69: Presumptions relating to offences](sections/0069-presumptions-relating-to-offences.md)
 - [Section 70: Penalty for offences](sections/0070-penalty-for-offences.md)
 - [Section 71: Removal and disposal of abandoned boats and vehicles, and vehicles parked in prohibited places](sections/0071-removal-and-disposal-of-abandoned-boats-and-vehicles-and-vehicles-park.md)

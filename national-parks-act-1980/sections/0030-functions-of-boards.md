@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 30(1)(a): replaced, on 10 April 1990, by section 113(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(1)(d): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987(1987 No 65).
-- Section 30(1)(e): repealed, on 10 April 1990, by section 113(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 30(1)(f): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 30(2): inserted, on 10 April 1990, by section 113(3) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(a): replaced, on 10 April 1990, by section 113(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(d): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987(1987 No 65).
+- Section 30(1)(e): repealed, on 10 April 1990, by section 113(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(f): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 30(2): inserted, on 10 April 1990, by section 113(3) of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 48(1): amended, on 27 March 2008, by section 4 of the National Parks Amendment Act 2008 (2008 No 14).
-- Section 48(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 48(1): amended, on 27 March 2008, by section 4 of the National Parks Amendment Act 2008 (2008 No 14).
+- Section 48(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

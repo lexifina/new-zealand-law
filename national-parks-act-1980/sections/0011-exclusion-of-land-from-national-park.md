@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 11(2): amended, on 25 November 1994, by section 4(1) of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 11(2): amended, on 25 November 1994, by section 4(1) of the National Parks Amendment Act 1994 (1994 No 112).

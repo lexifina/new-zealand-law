@@ -36,9 +36,9 @@
 
 ## History
 
-- Section 7(1)(a)(i): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 7(1)(a)(ii): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 7(2A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
-- Section 7(3): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 7(5): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 7(6): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 7(1)(a)(i): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 7(1)(a)(ii): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 7(2A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Section 7(3): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 7(5): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 7(6): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

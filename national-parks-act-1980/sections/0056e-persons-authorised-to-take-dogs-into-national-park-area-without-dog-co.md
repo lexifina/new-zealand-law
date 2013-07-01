@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 56E: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 56E(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 56E: inserted, on 2 May 1996, by section 3 of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 56E(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 49: replaced, on 1 July 1996, by section 5(1) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 49(7): inserted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 49: replaced, on 1 July 1996, by section 5(1) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 49(7): inserted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
