@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Chartered Professional Engineers of New Zealand Act 2002.
-The reprint incorporates all the amendments to the Act as at 25 October 2006, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -78,6 +78,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Securities Amendment Act 2006 (2006 No 46): section 25
 
