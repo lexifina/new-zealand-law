@@ -10,6 +10,11 @@
 
 - **(2)** Every person commits an offence who knowingly or recklessly provides the regulator with a document that is false or misleading.
 
-- **(3)** A person who commits an offence under subsection (1) or subsection (2) is liable on summary conviction to a fine not exceeding $300,000.
+- **(3)** A person who commits an offence under subsection (1) or subsection (2) is liable on conviction to a fine not exceeding $300,000.
 
-- **(4)** Section 14 of the Summary Proceedings Act 1957 does not apply to an offence committed under subsection (1) or subsection (2).
+- **(4)**
+
+## History
+
+- Section 46(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46(4): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
