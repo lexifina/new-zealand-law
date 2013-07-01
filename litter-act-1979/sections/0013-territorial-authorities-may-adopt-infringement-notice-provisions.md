@@ -12,7 +12,7 @@
 
 - **(5)** Where any person is alleged to have committed an infringement offence, that person may either—
 
-  - **(a)** be proceeded against summarily for the offence; or
+  - **(a)** be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
   - **(b)** be served with an infringement notice as provided in section 14.
 
@@ -24,3 +24,4 @@
 - Section 13(2A): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 13(3): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 13(4): amended, on 28 June 2006, by section 6 of the Litter Amendment Act 2006 (2006 No 24).
+- Section 13(5)(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

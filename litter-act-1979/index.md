@@ -35,7 +35,7 @@
 - [Section 16: Wilful breaking of bottles or glass](sections/0016-wilful-breaking-of-bottles-or-glass.md)
 - [Section 17: Offences in respect of Officers](sections/0017-offences-in-respect-of-officers.md)
 - [Section 18: Liability of officers of body corporate](sections/0018-liability-of-officers-of-body-corporate.md)
-- [Section 19: Offences punishable on summary conviction](sections/0019-offences-punishable-on-summary-conviction.md)
+- [Section 19: Offences punishable on summary conviction](sections/0019-offences-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 19A: Strict liability for certain offences](sections/0019a-strict-liability-for-certain-offences.md)
 - [Section 19B: Defences to strict liability offences](sections/0019b-defences-to-strict-liability-offences.md)
 
