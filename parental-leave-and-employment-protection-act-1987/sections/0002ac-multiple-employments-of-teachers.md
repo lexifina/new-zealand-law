@@ -1,6 +1,6 @@
 # Section 2AC: Multiple employments of teachers
 
-- **(1)** For the purposes of determining the entitlement of a teacher to rights and benefits in respect of parental leave and parental leave payment, if, during a 12-month period (or 6-month period as the case may be), the teacher is employed by more than 1 Board of Trustees to work in more than 1 State school or integrated school (whether concurrently or consecutively), those employments must be treated as 1 employment.
+- **(1)** For the purposes of determining the entitlement of a teacher to rights and benefits in respect of parental leave and parental leave payment, if, during a 12-month period (or 6-month period as the case may be), the teacher is employed by more than 1 board of trustees to work in more than 1 State school or integrated school (whether concurrently or consecutively), those employments must be treated as 1 employment.
 
 - **(2)** In subsection (1),—
 

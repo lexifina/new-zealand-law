@@ -242,7 +242,6 @@
 - [Section 73: Regulations](sections/0073-regulations.md)
 - [Section 74: Repeal](sections/0074-repeal.md)
 - [Section 75: Consequential amendments](sections/0075-consequential-amendments.md) *(repealed)*
-- [Section ](sections/9999.md)
 - [Section 76: Transitional provisions](sections/0076-transitional-provisions.md)
 - [Section 77: Savings provisions](sections/0077-savings-provisions.md)
 

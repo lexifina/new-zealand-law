@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Parental Leave and Employment Protection Act 1987.
-The reprint incorporates all the amendments to the Act as at 1 July 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,6 +82,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012 (SR 2012/104): regulations 3, 4
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Holidays Amendment Act 2010 (2010 No 126): section 18
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
@@ -109,7 +111,5 @@ Employment Relations Act 2000 (2000 No 24): section 240
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28)
-
-Labour Department Act Repeal Act 1989 (1989 No 82): section 2(2)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
