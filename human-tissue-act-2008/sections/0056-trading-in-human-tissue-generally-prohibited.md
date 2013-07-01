@@ -2,7 +2,7 @@
 
 - **(1)** No person may, except under an exemption under section 60, require or accept, or offer or provide, financial or other consideration for human tissue.
 
-- **(2)** A person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $50,000, if—
+- **(2)** A person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $50,000, if—
 
   - **(a)** the person intentionally or knowingly does an act; and
 
@@ -25,3 +25,7 @@
 - **(6)** **Use**, in this section, includes import and export.
 
 - **(7)** This section does not limit or affect section 59.
+
+## History
+
+- Section 56(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

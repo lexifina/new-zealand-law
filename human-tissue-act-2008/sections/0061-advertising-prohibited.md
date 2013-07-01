@@ -2,7 +2,7 @@
 
 - **(1)** No person may, except under an exemption under section 60, distribute an advertisement relating to the purchase or sale in New Zealand of human tissue.
 
-- **(2)** A person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $20,000, if—
+- **(2)** A person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $20,000, if—
 
   - **(a)** the person intentionally or knowingly does an act; and
 
@@ -25,3 +25,7 @@
   - **(b)** to exhibit to public view in any premises or place; or
 
   - **(c)** to deposit in any area, yard, garden, or enclosure comprising part of or appurtenant to any premises.
+
+## History
+
+- Section 61(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
