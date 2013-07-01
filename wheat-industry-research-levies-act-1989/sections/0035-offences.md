@@ -1,6 +1,6 @@
 # Section 35: Offences
 
-- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
   - **(a)** fraudulently avoids or attempts to avoid paying any levy payable by that person under section 4; or
 
@@ -22,7 +22,7 @@
 
   - **(g)** refuses or fails, without reasonable excuse, to comply with any requirement made under paragraph (a) or paragraph (b) of section 22(1).
 
-- **(2)** Every person commits an offence and is liable on summary conviction—
+- **(2)** Every person commits an offence and is liable on conviction—
 
   - **(a)** in the case of an individual, to a fine not exceeding $1,000; or
 
@@ -31,3 +31,8 @@
   who acts in contravention of section 14(2) or section 24(1) or of subclause (1) or subclause (2) of clause 17 of the Schedule.
 
 - **(3)** Any offence against this section committed by any employee or agent in the course of employment or agency shall be deemed to have been also committed by the employee's or agent's employer or principal if it is proved that the act or omission constituting the offence occurred with that employer's or principal's authority, permission, or consent.
+
+## History
+
+- Section 35(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
