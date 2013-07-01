@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Environment Act 1986.
-The reprint incorporates all the amendments to the Act as at 28 June 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -81,6 +81,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): section 173
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
