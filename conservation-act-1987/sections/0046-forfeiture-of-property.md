@@ -26,7 +26,7 @@
 
 - **(7)** Any person whose property has been forfeited to the Crown under this section or any person having a legal or equitable interest in any such property (being, in neither case, a person convicted of an offence out of which the forfeiture arose) may apply to the Minister within 30 days of the conviction concerned for the release of the property forfeited; and the Minister may order the release of the property on payment to the Crown of any amount the Minister thinks appropriate, being an amount not exceeding the amount the items forfeited are estimated by the Director-General to be likely to realise if sold by public auction in New Zealand.
 
-- **(7A)** Notwithstanding anything in this section, the following provisions shall apply where a prosecution is commenced on the information of an officer of a Fish and Game Council:
+- **(7A)** Notwithstanding anything in this section, the following provisions shall apply where a prosecution is commenced by an officer of a Fish and Game Council:
 
   - **(a)** the forfeited property shall be disposed of by the Minister to that Council for the purposes of sale and may be sold by that Council, and the proceeds of sale shall be paid into its funds and applied for the purposes of the Council:
 
@@ -45,4 +45,5 @@
 - Section 46(6)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 46(6)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 46(7A): inserted, on 10 April 1990, by section 26(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(7A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(7A)(b): amended, on 13 March 1996, by section 35 of the Conservation Amendment Act 1996 (1996 No 1).

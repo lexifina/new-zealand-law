@@ -1,8 +1,8 @@
 # Section 43: Proceedings for offences
 
-- **(1)** Subject to subsection (2), all proceedings in respect of offences against this Act shall be under the Summary Proceedings Act 1957.
+- **(1)** Subject to subsection (2), all proceedings in respect of offences against this Act shall be under the Criminal Procedure Act 2011.
 
-- **(2)** Notwithstanding section 14 of the Summary Proceedings Act 1957, an information in respect of an offence against this Act may be laid at any time within 1 year of the time when the alleged offence was committed.
+- **(2)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
 - **(3)** Prosecutions and proceedings in respect of offences under this Act may be commenced and taken in the name of the Director-General.
 
@@ -20,4 +20,6 @@
 
 ## History
 
+- Section 43(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(3): amended, on 10 April 1990, by section 24 of the Conservation Law Reform Act 1990 (1990 No 31).
