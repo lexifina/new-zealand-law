@@ -16,4 +16,8 @@
 
     - **(ii)** bring criminal proceedings against the person in that place.
 
-- **(3)** No information may be laid against any person over whom jurisdiction is claimed by virtue of subsection (2) without the consent of the Attorney-General.
+- **(3)** No charging document may be filed against any person over whom jurisdiction is claimed by virtue of subsection (2) without the consent of the Attorney-General.
+
+## History
+
+- Section 87(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

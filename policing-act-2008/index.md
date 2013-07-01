@@ -109,7 +109,7 @@
 - [Section 51: Failing to help Police employee](sections/0051-failing-to-help-police-employee.md)
 - [Section 52: Unlawful dealings with prisoners](sections/0052-unlawful-dealings-with-prisoners.md)
 - [Section 53: Killing or injuring Police dogs](sections/0053-killing-or-injuring-police-dogs.md)
-- [Section 54: Offences triable summarily](sections/0054-offences-triable-summarily.md)
+- [Section 54: Offences triable summarily](sections/0054-offences-triable-summarily.md) *(repealed)*
 
 ### Part 4: Provisions relating to employment of Police employees
 

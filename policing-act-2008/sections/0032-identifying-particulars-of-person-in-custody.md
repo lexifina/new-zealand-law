@@ -18,7 +18,7 @@
 
   - **(a)** commits an offence; and
 
-  - **(b)** is liable to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
+  - **(b)** is liable on conviction to imprisonment for a term not exceeding 6 months, to a fine not exceeding $5,000, or to both.
 
 - **(5)** In this section and section 33,—
 
@@ -31,3 +31,7 @@
   - **(c)** impressions of the person's fingerprints, palm-prints, or footprints
 
   **place** includes any land, building, premises, or vehicle.
+
+## History
+
+- Section 32(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

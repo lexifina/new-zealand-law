@@ -6,7 +6,7 @@
 
   - **(b)** danger to a member of the public exists or may reasonably be expected at or near that place; or
 
-  - **(c)** an indictable offence not triable summarily under section 6 of the Summary Proceedings Act 1957 has been committed or discovered at or near that place.
+  - **(c)** an offence punishable by 10 or more years' imprisonment has been committed or discovered at or near that place.
 
 - **(2)** In this section,—
 
@@ -21,3 +21,7 @@
   **temporarily** means for a period that is reasonably necessary in the circumstances
 
   **traffic** means all or any specified type of traffic (including pedestrian traffic).
+
+## History
+
+- Section 35(1)(c): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
