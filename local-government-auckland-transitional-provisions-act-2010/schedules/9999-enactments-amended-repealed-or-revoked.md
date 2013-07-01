@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to and repeals of Public Acts
 
-### Franklin-Manukau Pests Destruction Act 1971 (1971 No 39)
+### Franklin-Manukau Pests Destruction Act 1971 (1971 No 39)
 
 Repeal.
 
@@ -16,7 +16,7 @@ Paragraph (b)(vii) of the definition of **local authority** in section 2(1): rep
 
 .
 
-### Government Roading Powers Act 1989 (1989 No 75)
+### Government Roading Powers Act 1989 (1989 No 75)
 
 Section 62: add:
 
@@ -376,11 +376,11 @@ Section 108(4): omit , ARTA, or the Auckland regional transport committee (as th
 
 Schedule 7: repeal.
 
-### Litter Act 1979 (1979 No 41)
+### Litter Act 1979 (1979 No 41)
 
 Definition of **public authority** in section 2(1): omit the Auckland Regional Authority,.
 
-### Local Electoral Act 2001 (2001 No 35)
+### Local Electoral Act 2001 (2001 No 35)
 
 Section 111(1)(j): repeal and substitute:
 
@@ -402,7 +402,7 @@ Section 139(1): insert after paragraph (h):
 
 .
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66)
 
 Heading above section 37SE: repeal.
 
@@ -418,7 +418,7 @@ Section 707ZZZU: repeal.
 
 Item relating to Auckland in Schedule 7: omit Rodney District, Waitakere City, North Shore City, Auckland City (D), Manukau City, Papakura District, and Franklin District and substitute Auckland.
 
-### Local Government Amendment Act 1992 (1992 No 42)
+### Local Government Amendment Act 1992 (1992 No 42)
 
 Section 67(2): repeal.
 
@@ -426,7 +426,7 @@ Section 77: repeal.
 
 Section 89: repeal.
 
-### Local Government Amendment Act 1998 (1998 No 89)
+### Local Government Amendment Act 1998 (1998 No 89)
 
 Repeal.
 
@@ -434,7 +434,7 @@ Repeal.
 
 Repeal.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 Definition of **network assets of Watercare Services Limited** in section 5(1): repeal.
 
@@ -533,7 +533,7 @@ Schedule 2: insert in its appropriate alphabetical order:
 
 The board established under Part 7 of the Local Government (Auckland Council) Act 2009.
 
-### Public Transport Management Act 2008 (2008 No 87)
+### Public Transport Management Act 2008 (2008 No 87)
 
 Definitions of **ARTA**, **Auckland region**, and **Auckland Regional Council** in section 4: repeal.
 
@@ -611,15 +611,15 @@ Section 66(6): omit the Auckland region and substitute Auckland.
 
 Section 68: repeal.
 
-### Rating Valuations Act 1998 (1998 No 69)
+### Rating Valuations Act 1998 (1998 No 69)
 
 Sections 60(2)(b) and 61(2): repeal.
 
-### Reserves and Other Lands Disposal Act 1952 (1952 No 69)
+### Reserves and Other Lands Disposal Act 1952 (1952 No 69)
 
 Section 38: repeal.
 
-### Resource Management Act 1991 (1991 No 69)
+### Resource Management Act 1991 (1991 No 69)
 
 Section 33(2): repeal and substitute:
 
@@ -651,7 +651,7 @@ Section 34: add:
 
 ### Part 2: Amendments to and repeals of Local, Private, and Provincial Acts
 
-### Auckland and Manukau Canal Act 1908 (1908 No 24 (L))
+### Auckland and Manukau Canal Act 1908 (1908 No 24 (L))
 
 Repeal.
 
@@ -659,7 +659,7 @@ Repeal.
 
 Repeal.
 
-### Auckland City and Auckland Harbour Board Empowering Act 1914 (1914 No 7 (L))
+### Auckland City and Auckland Harbour Board Empowering Act 1914 (1914 No 7 (L))
 
 Sections 6, 8, 9, 10, and 11: repeal.
 
@@ -695,7 +695,7 @@ Heading to section 14: omit *Corporation* and substitute *Auckland Council*.
 
 Section 14: omit Corporation in each place where it appears and substitute in each case Auckland Council.
 
-### Auckland City Council and Auckland Harbour Board Empowering Act 1950 (1950 No 7 (L))
+### Auckland City Council and Auckland Harbour Board Empowering Act 1950 (1950 No 7 (L))
 
 Repeal.
 
@@ -713,29 +713,29 @@ Section 4: omit the City of.
 
 Section 2(2): omit City.
 
-### Auckland City Council (Remuera Shopping Development) Empowering Act 1975 (1975 No 4 (L))
+### Auckland City Council (Remuera Shopping Development) Empowering Act 1975 (1975 No 4 (L))
 
 Heading to section 2: omit *the Corporation's* and substitute *Auckland Council's*.
 
 Section 2: omit Corporation in each place where it appears and substitute in each case Auckland Council.
 
-### Auckland City Council (Reserves Disposal) Empowering Act 1982 (1982 No 8 (L))
+### Auckland City Council (Reserves Disposal) Empowering Act 1982 (1982 No 8 (L))
 
 Repeal.
 
-### Auckland City Council (St Heliers Bay Reserve) Act 1995 (1995 No 4 (L))
+### Auckland City Council (St Heliers Bay Reserve) Act 1995 (1995 No 4 (L))
 
 Section 6: add as subsection (2):
 
 - **(2)** In this section, **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009.
 
-### Auckland City Council (Workers' Homes) Vesting and Empowering Act 1991 (1991 No 6 (L))
+### Auckland City Council (Workers' Homes) Vesting and Empowering Act 1991 (1991 No 6 (L))
 
 Section 6: add:
 
 - **(3)** In this section, **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009.
 
-### Auckland City Empowering Act 1932–33 (1932–33 No 8 (L))
+### Auckland City Empowering Act 1932–33 (1932–33 No 8 (L))
 
 Section 2: repeal.
 
@@ -753,13 +753,13 @@ Section 7: insert Auckland after be lawful for the.
 
 Section 7: omit the City of in each place where it appears.
 
-### Auckland Domain Act 1987 (1987 No 7 (L))
+### Auckland Domain Act 1987 (1987 No 7 (L))
 
 Long Title: omit *City*.
 
 Definition of **Council** in section 2: omit City.
 
-### Auckland Harbour Board Act 1885 (1885 No 2 (L))
+### Auckland Harbour Board Act 1885 (1885 No 2 (L))
 
 Repeal.
 
@@ -779,7 +779,7 @@ Section 7: omit borough or boroughs for the time being having control of the sai
 
 Section 4: omit Devonport Borough Council and substitute Auckland Council.
 
-### Auckland Harbour Board and Takapuna Borough Council Empowering Act 1923 (1923 No 7 (L))
+### Auckland Harbour Board and Takapuna Borough Council Empowering Act 1923 (1923 No 7 (L))
 
 Section 5: omit The Council and substitute The Auckland Council.
 
@@ -797,7 +797,7 @@ Repeal.
 
 Repeal.
 
-### Auckland Harbour Board (Half Moon Bay) Vesting and Empowering Act 1968 (1968 No 6 (L))
+### Auckland Harbour Board (Half Moon Bay) Vesting and Empowering Act 1968 (1968 No 6 (L))
 
 Definition of **Council** in section 2: omit Manukau City and substitute Auckland.
 
@@ -805,13 +805,13 @@ Heading to section 15: omit *Manukau City* and substitute *Auckland*.
 
 Section 15(1): omit the Manukau City and any such alteration of the boundary or boundaries of the City and substitute Auckland.
 
-### Auckland Harbour Board (Princes Wharf) Empowering Act 1989 (1989 No 8 (L))
+### Auckland Harbour Board (Princes Wharf) Empowering Act 1989 (1989 No 8 (L))
 
 Section 6(1): omit the district of the City of.
 
 Section 6(3): omit City.
 
-### Auckland Harbour Board (Reclamation) Empowering Act 1967 (1967 No 8 (L))
+### Auckland Harbour Board (Reclamation) Empowering Act 1967 (1967 No 8 (L))
 
 Definition of **Auckland Regional Authority** in section 2: repeal.
 
@@ -837,7 +837,7 @@ Definition of **Council** in section 2(1): add and, in sections 4 to 9, includes
 
 Repeal.
 
-### Auckland Regional Amenities Funding Act 2008 (2008 No 3 (P))
+### Auckland Regional Amenities Funding Act 2008 (2008 No 3 (P))
 
 Section 3(2): omit all the territorial authorities in the Auckland region are and substitute the Auckland Council is.
 
@@ -1081,11 +1081,11 @@ Clause 12(2) in Schedule 4: omit one of the contributing authorities and substit
 
 Repeal.
 
-### Auckland Reserves Exchange and Change of Trust Act 1881 (1881 No 6 (L))
+### Auckland Reserves Exchange and Change of Trust Act 1881 (1881 No 6 (L))
 
 Repeal.
 
-### Auckland Transport Board Empowering Act 1932–33 (1932–33 No 5 (L))
+### Auckland Transport Board Empowering Act 1932–33 (1932–33 No 5 (L))
 
 Repeal.
 
@@ -1093,7 +1093,7 @@ Repeal.
 
 Repeal.
 
-### Auckland War Memorial Museum Act 1996 (1996 No 4 (L))
+### Auckland War Memorial Museum Act 1996 (1996 No 4 (L))
 
 Section 2: insert in its appropriate alphabetical order:
 
@@ -1177,11 +1177,11 @@ Section 29: omit Each contributing authority shall include in its annual report 
 
 Schedule: repeal.
 
-### Auckland War Memorial Museum Site Empowering Act 2003 (2003 No 3 (L))
+### Auckland War Memorial Museum Site Empowering Act 2003 (2003 No 3 (L))
 
 Definition of **Council** in section 4: add and includes the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009.
 
-### Cities of Takapuna and Waitemata (Upper Harbour Bridge) Empowering Act 1976 (1976 No 5 (L))
+### Cities of Takapuna and Waitemata (Upper Harbour Bridge) Empowering Act 1976 (1976 No 5 (L))
 
 Repeal.
 
@@ -1189,7 +1189,7 @@ Repeal.
 
 Repeal.
 
-### Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994 (1994 No 5 (L))
+### Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994 (1994 No 5 (L))
 
 Repeal.
 
@@ -1319,7 +1319,7 @@ Section 26: omit Each contributing authority must include in its annual report p
 
 Schedule: repeal.
 
-### Newmarket Borough Council (Car Park Development) Empowering Act 1981 (1981 No 2 (L))
+### Newmarket Borough Council (Car Park Development) Empowering Act 1981 (1981 No 2 (L))
 
 Section 2: add as subsection (4):
 
@@ -1329,7 +1329,7 @@ Section 2: add as subsection (4):
 
 Repeal.
 
-### Rodney County Council (Gulf Harbour) Vesting and Empowering Act 1977 (1977 No 6 (L))
+### Rodney County Council (Gulf Harbour) Vesting and Empowering Act 1977 (1977 No 6 (L))
 
 Definition of **Council** in section 2: repeal and substitute:
 
@@ -1451,7 +1451,7 @@ Section 34(2): omit authorities must jointly produce, and each and substitute Co
 
 Section 34(3): omit local authorities and substitute Council.
 
-### Waitemata City Council (Lincoln Road) Revesting Act 1987 (1987 No 2 (L))
+### Waitemata City Council (Lincoln Road) Revesting Act 1987 (1987 No 2 (L))
 
 Repeal.
 
@@ -1483,7 +1483,7 @@ Section 16: omit the district of the Council in each place where it appears and 
 
 Repeal.
 
-### Waitemata County Council Empowering Act 1971 (1971 No 7 (L))
+### Waitemata County Council Empowering Act 1971 (1971 No 7 (L))
 
 Definition of **Corporation** in section 2: repeal and substitute:
 
