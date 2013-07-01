@@ -14,7 +14,7 @@
 
   - **(b)** uses any vehicle, vessel, aircraft, or hovercraft to herd or harass any marine mammal.
 
-- **(3)** Every person who commits an offence against this Act for which no penalty is provided otherwise than in this section is liable, on summary conviction before a District Court Judge, to a fine not exceeding—
+- **(3)** Every person who commits an offence against this Act for which no penalty is provided otherwise than in this section is liable, on conviction before a District Court Judge, to a fine not exceeding—
 
   - **(a)** in the case of an offence against section 17 or subsection (2) of this section, $30,000; and
 
@@ -24,6 +24,7 @@
 
 - Section 23(1)(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 23(1)(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 23(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 23(3)(a): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 23(3)(b): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
