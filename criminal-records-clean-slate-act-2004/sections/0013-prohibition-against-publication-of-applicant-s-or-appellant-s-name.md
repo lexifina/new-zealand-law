@@ -14,8 +14,12 @@
 
   - **(b)** the public interest.
 
-- **(4)** Every person commits an offence if the person contravenes subsection (1) and is liable on summary conviction,—
+- **(4)** Every person commits an offence if the person contravenes subsection (1) and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a term of imprisonment not exceeding 3 months or a fine not exceeding $1,000, or both; or
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $5,000.
+
+## History
+
+- Section 13(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

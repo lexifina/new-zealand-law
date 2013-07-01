@@ -76,8 +76,6 @@ In this Act, unless the context otherwise requires,—
 
 **non-custodial sentence** includes, but is not limited to, a community-based sentence, a sentence of home detention, a sentence of a fine or reparation, a suspended sentence of imprisonment, and a specified order
 
-**offence** means any act or omission for which a person may be punished under the Crimes Act 1961 or any other enactment, whether on conviction on indictment or on summary conviction
-
 **prison officer** means a person who is an officer as defined in section 3(1) of the Corrections Act 2004
 
 **probation officer** has the same meaning as in section 4(1) of the Sentencing Act 2002
@@ -222,6 +220,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *criminal record* paragraph (b)(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 *criminal record* paragraph (b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 *offence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4 *security officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4 *specified offence*: substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
