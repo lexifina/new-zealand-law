@@ -17,8 +17,8 @@
 ## History
 
 - Section 24(1): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 24(2): amended, on 1 October 2012, by section 294(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 24(2): amended, on 1 October 2012, by section 294(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 24(2): amended, on 1 October 2012, by section 294(2)(c) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 24(2): amended, on 1 October 2012, by section 294(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 24(2): amended, on 1 October 2012, by section 294(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 24(2): amended, on 1 October 2012, by section 294(2)﻿(c) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 24(3): replaced, on 1 October 2012, by section 294(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 24(4): inserted, on 1 October 2012, by section 294(3) of the Search and Surveillance Act 2012 (2012 No 24).

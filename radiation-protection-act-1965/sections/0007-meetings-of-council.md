@@ -17,4 +17,4 @@
 
 ## History
 
-- Section 7(5): amended, on 1 July 1993, pursuant to section 38(3)(a) of the Health Amendment Act 1993 (1993 No 24).
+- Section 7(5): amended, on 1 July 1993, pursuant to section 38(3)﻿(a) of the Health Amendment Act 1993 (1993 No 24).

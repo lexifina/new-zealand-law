@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **chiropractor** means a health practitioner who is, or is deemed to be, registered with the Chiropractic Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of chiropractic
+  **chiropractor** means a health practitioner who is, or is deemed to be, registered with the Chiropractic Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of chiropractic
 
   **Council** means the Radiation Protection Advisory Council constituted under this Act
 
@@ -12,7 +12,7 @@
 
   **irradiating apparatus** means any apparatus that can be used for the production of X-rays or gamma rays or for the acceleration of atomic particles in such a way that it produces a dose equivalent rate of or exceeding 2.5 microsieverts per hour at a point which could be reached by a living human being
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **Minister** means the Minister of Health
 

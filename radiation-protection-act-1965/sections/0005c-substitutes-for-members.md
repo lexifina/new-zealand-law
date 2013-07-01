@@ -1,6 +1,6 @@
 # Section 5C: Substitutes for members
 
-- **(1)** If the member specified in section 5(2)(b) is unable to attend any meeting of the Council, that member may appoint another person employed in the National Radiation Laboratory to attend the meeting in that member's place.
+- **(1)** If the member specified in section 5(2)﻿(b) is unable to attend any meeting of the Council, that member may appoint another person employed in the National Radiation Laboratory to attend the meeting in that member's place.
 
 - **(2)**
 

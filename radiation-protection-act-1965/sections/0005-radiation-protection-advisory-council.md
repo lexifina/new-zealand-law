@@ -21,6 +21,6 @@
 ## History
 
 - Section 5: replaced, on 6 November 1986, by section 2 of the Radiation Protection Amendment Act 1986 (1986 No 107).
-- Section 5(2)(b): amended, on 1 July 1993, pursuant to section 38(3)(a) of the Health Amendment Act 1993 (1993 No 24).
-- Section 5(2)(c): repealed, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
-- Section 5(2)(f): replaced, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 5(2)﻿(b): amended, on 1 July 1993, pursuant to section 38(3)﻿(a) of the Health Amendment Act 1993 (1993 No 24).
+- Section 5(2)﻿(c): repealed, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 5(2)﻿(f): replaced, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
