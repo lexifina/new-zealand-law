@@ -9,3 +9,4 @@
 ## History
 
 - Section 2(1): sections 4, 5, and 7–14 brought into force, on 5 March 2012, by the Bail Amendment Act 2011 Commencement Order 2011 (SR 2011/411).
+- Section 2(2): sections 6, 15, and 16 brought into force, on 1 July 2013, by the Bail Amendment Act 2011 Commencement Order 2013 (SR 2013/157).

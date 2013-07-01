@@ -1,5 +1,7 @@
 # Section 9: Issue of warrant to arrest defendant absconding or breaching bail condition
 
-- **(1)** Section 60(4)(a) is amended by inserting , or a copy of it, after warrant.
+*[expired]*
 
-- **(2)** Section 60(4)(b) is amended by inserting , or a copy of it after it.
+## History
+
+- Section 9: expired, on 1 July 2013, by section 14.

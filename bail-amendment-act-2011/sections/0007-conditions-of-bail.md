@@ -1,7 +1,7 @@
 # Section 7: Conditions of bail
 
-- **(1)** Section 31 is amended by inserting the following subsection after subsection (2):
+*[expired]*
 
-  - **(2A)** When considering bail pending sentencing, the District Court or Registrar may impose any condition that the court or the Registrar considers reasonably necessary to ensure that the defendant takes the steps necessary for the proceedings to be progressed within a reasonable time frame.
+## History
 
-- **(2)** Section 31(3) is amended by inserting or (2A) after subsection (2).
+- Section 7: expired, on 1 July 2013, by section 14.

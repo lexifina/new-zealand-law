@@ -10,9 +10,9 @@
 - [Section 4: Exercise of discretion when considering bail pending sentencing](sections/0004-exercise-of-discretion-when-considering-bail-pending-sentencing.md)
 - [Section 5: Section 19 substituted](sections/0005-section-19-substituted.md)
 - [Section 6: Defendant admitted to bail by Police employee](sections/0006-defendant-admitted-to-bail-by-police-employee.md)
-- [Section 7: Conditions of bail](sections/0007-conditions-of-bail.md)
-- [Section 8: Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail](sections/0008-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md)
-- [Section 9: Issue of warrant to arrest defendant absconding or breaching bail condition](sections/0009-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md)
+- [Section 7: Conditions of bail](sections/0007-conditions-of-bail.md) *(repealed)*
+- [Section 8: Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail](sections/0008-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md) *(repealed)*
+- [Section 9: Issue of warrant to arrest defendant absconding or breaching bail condition](sections/0009-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md) *(repealed)*
 - [Section 10: Transitional provision regarding offence provision under new section 19 of principal Act](sections/0010-transitional-provision-regarding-offence-provision-under-new-section-1.md)
 - [Section 11: Transitional provision regarding section 5](sections/0011-transitional-provision-regarding-section-5.md)
 - [Section 12: Transitional provision regarding sections 4 and 7](sections/0012-transitional-provision-regarding-sections-4-and-7.md)
