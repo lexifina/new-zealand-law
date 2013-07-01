@@ -30,7 +30,7 @@
 
 - Section 6(1A): inserted, on 18 September 1980, by section 5(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
 - Section 6(2): amended, on 18 September 1980, by section 5(2) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 6(2): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
-- Section 6(2)(f): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
-- Section 6(2)(f) proviso: inserted, on 18 October 1978, by section 3 of the Farm Ownership Savings Amendment Act 1978 (1978 No 62).
+- Section 6(2): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 6(2)﻿(f): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 6(2)﻿(f) proviso: inserted, on 18 October 1978, by section 3 of the Farm Ownership Savings Amendment Act 1978 (1978 No 62).
 - Section 6(3): inserted, on 18 September 1980, by section 5(3) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).

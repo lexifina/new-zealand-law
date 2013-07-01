@@ -10,7 +10,7 @@
 
 - **(5)** Any withdrawal certificate shall cease to have any force or effect on or after any date that may be specified therein in that behalf or, if no such date is specified therein, on the expiration of 6 months after the date of the certificate.
 
-- **(6)** Subject to section 14D(3)(b), every withdrawal certificate shall require the authorised savings institution to close the Special Farm Ownership Account of the depositor.
+- **(6)** Subject to section 14D(3)﻿(b), every withdrawal certificate shall require the authorised savings institution to close the Special Farm Ownership Account of the depositor.
 
 ## History
 

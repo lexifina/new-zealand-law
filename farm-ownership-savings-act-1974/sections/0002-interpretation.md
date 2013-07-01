@@ -20,7 +20,7 @@
 
   **depositor** means any individual or, in the case of a joint Account, any 2 individuals for whose benefit a Farm Ownership Account has been opened and maintained
 
-  **farm**, in relation to any depositor, means any agricultural, pastoral, or horticultural land or any acquacultural land or aquacultural area suitable, in the opinion of the Corporation, as an agricultural, pastoral, horticultural, or acquacultural holding for the depositor
+  **farm**, in relation to any depositor, means any agricultural, pastoral, or horticultural land or any aquacultural land or aquacultural area suitable, in the opinion of the Corporation, as an agricultural, pastoral, horticultural, or aquacultural holding for the depositor
 
   **Farm Ownership Account** means an Ordinary Farm Ownership Account and a Special Farm Ownership Account
 
@@ -90,5 +90,5 @@
 - Section 2(1) *Special Fishing Vessel Ownership Account*: inserted, on 25 November 1977, by section 29 of the Fishing Vessel Ownership Savings Act 1977 (1977 No 62).
 - Section 2(1) *Special Home Ownership Account*: inserted, on 25 November 1976, by section 2(1) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
 - Section 2(1) *withdrawal certificate*: inserted, on 25 November 1976, by section 2(1) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
-- Section 2(2)(b): amended, on 22 October 1981, by section 2(3) of the Farm Ownership Savings Amendment Act 1981 (1981 No 65).
-- Section 2(2)(c): inserted, on 22 October 1981, by section 2(4) of the Farm Ownership Savings Amendment Act 1981 (1981 No 65).
+- Section 2(2)﻿(b): amended, on 22 October 1981, by section 2(3) of the Farm Ownership Savings Amendment Act 1981 (1981 No 65).
+- Section 2(2)﻿(c): inserted, on 22 October 1981, by section 2(4) of the Farm Ownership Savings Amendment Act 1981 (1981 No 65).

@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 7(1)(a): amended, on 18 September 1980, by section 6(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
+- Section 7(1)﻿(a): amended, on 18 September 1980, by section 6(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
 - Section 7(3): amended, on 18 September 1980, by section 6(2) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 7(3): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
-- Section 7(5): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 7(3): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 7(5): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).

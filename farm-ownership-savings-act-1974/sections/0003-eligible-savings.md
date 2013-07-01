@@ -22,11 +22,11 @@
 
 ## History
 
-- Section 3(1): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
-- Section 3(1)(b)(ii): amended, on 18 September 1980, by section 3(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
+- Section 3(1): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 3(1)﻿(b)﻿(ii): amended, on 18 September 1980, by section 3(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
 - Section 3(2): amended, on 18 September 1980, by section 3(2) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 3(2): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 3(2): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
 - Section 3(3): repealed, on 18 September 1980, by section 3(3) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 3(4): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
-- Section 3(5): amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 3(4): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 3(5): amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
 - Section 3(5): amended, on 25 November 1976, by section 4 of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).

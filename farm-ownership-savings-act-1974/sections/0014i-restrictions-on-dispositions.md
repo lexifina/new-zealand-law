@@ -21,8 +21,8 @@
 ## History
 
 - Section 14I: inserted, on 25 November 1976, by section 8(1) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
-- Section 14I(1)(a): amended, on 18 September 1980, by section 9(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 14I(1)(b): amended, on 18 September 1980, by section 9(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 14I(1)(c): inserted, on 18 September 1980, by section 9(2) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 14I(1)(d): inserted, on 18 September 1980, by section 9(2) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
-- Section 14I(2)(a): amended, on 1 July 2001, pursuant to section 49A of the Housing Corporation Act 1974 (1974 No 19).
+- Section 14I(1)﻿(a): amended, on 18 September 1980, by section 9(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
+- Section 14I(1)﻿(b): amended, on 18 September 1980, by section 9(1) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
+- Section 14I(1)﻿(c): inserted, on 18 September 1980, by section 9(2) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
+- Section 14I(1)﻿(d): inserted, on 18 September 1980, by section 9(2) of the Farm Ownership Savings Amendment Act 1980 (1980 No 14).
+- Section 14I(2)﻿(a): amended, on 1 July 2001, pursuant to section 49A of the Housing Corporation Act 1974 (1974 No 19).

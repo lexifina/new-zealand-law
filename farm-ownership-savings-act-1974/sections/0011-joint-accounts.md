@@ -4,4 +4,4 @@ Where 2 depositors have a joint Ordinary Farm Ownership Account and the Corporat
 
 ## History
 
-- Section 11: amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 11: amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).

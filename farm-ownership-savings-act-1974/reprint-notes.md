@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Farm Ownership Savings Act 1974.
-The reprint incorporates all the amendments to the Act as at 1 April 2005, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Income Tax Act 2004
 
 Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
@@ -116,7 +118,7 @@ Farm Ownership Savings Amendment Act 1978 (1978 No 62)
 
 Fishing Vessel Ownership Savings Act 1977 (1977 No 62): section 29
 
-Trustee Savings Banks Amendment Act 1977 (1977 No 23): section 2(2)(c)
+Trustee Savings Banks Amendment Act 1977 (1977 No 23): section 2(2)﻿(c)
 
 Farm Ownership Savings Amendment Act 1976 (1976 No 51)
 

@@ -6,7 +6,7 @@
 
   - **(b)** where the terminating date is not less than 6 years after the qualifying date, a purchase grant calculated in accordance with paragraphs (b) to (f) of section 7(1).
 
-- **(2)** Notwithstanding subsection (1), the percentage specified in subsection (1)(a) may, from time to time, be varied by the Governor-General by Order in Council.
+- **(2)** Notwithstanding subsection (1), the percentage specified in subsection (1)﻿(a) may, from time to time, be varied by the Governor-General by Order in Council.
 
 - **(3)** No purchase grant, pursuant to this section, shall be paid to any depositor in respect of any eligible savings which are, earlier than 3 years after the qualifying date of his Ordinary Farm Ownership Account, withdrawn from that Account.
 

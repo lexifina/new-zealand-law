@@ -4,4 +4,4 @@ The purchase grant payable under this Act may be aggregated when 2 depositors wh
 
 ## History
 
-- Section 10: amended, on 25 November 1976, by section 3(2)(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
+- Section 10: amended, on 25 November 1976, by section 3(2)﻿(a) of the Farm Ownership Savings Amendment Act 1976 (1976 No 51).
