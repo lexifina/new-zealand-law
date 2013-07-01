@@ -22,7 +22,7 @@
 
   - **(i)** providing for the taxation or review by the Board or the Investigation Committee or a District Court Judge of charges made by persons registered under this Act:
 
-  - **(j)** prescribing fines, not exceeding 50 pounds, and in the case of a continuing offence a further fine not exceeding 5 pounds for every day during which the offence has continued, for the breach of any regulation made under this section.
+  - **(j)** prescribing fines, not exceeding $100, and in the case of a continuing offence a further fine not exceeding $10 for every day during which the offence has continued, for the breach of any regulation made under this section.
 
 - **(3)**
 
