@@ -19,5 +19,5 @@
 ## History
 
 - Section 64: substituted, on 1 January 1991, by section 32(1) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Section 64(4)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 64(4)(b): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 64(4)﻿(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 64(4)﻿(b): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).

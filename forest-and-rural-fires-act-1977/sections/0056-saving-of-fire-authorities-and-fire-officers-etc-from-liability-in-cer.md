@@ -12,7 +12,7 @@
 
     - **(i)** a fire plan approved by the Crown or by the Fire Authority; or
 
-    - **(ii)** an operational instruction issued pursuant to section 27A of the Fire Service Act 1975; or
+    - **(ii)** an operational instruction issued pursuant to section 27A of the Fire Service Act 1975; and
 
     - **(iii)**
 
@@ -22,5 +22,5 @@
 
 - Section 56: substituted, on 1 January 1991, by section 28 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
 - Section 56(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 56(2)(a)(iii): repealed, on 17 May 2005, by section 12 of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 56(2)(b): amended, on 2 September 1996, by section 18 of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 56(2)﻿(a)﻿(iii): repealed, on 17 May 2005, by section 12 of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 56(2)﻿(b): amended, on 2 September 1996, by section 18 of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).

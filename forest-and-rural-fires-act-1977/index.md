@@ -110,7 +110,7 @@
 - [Section 60E: Penalty for late payment](sections/0060e-penalty-for-late-payment.md) *(repealed)*
 - [Section 60F: Amount of goods and services tax included](sections/0060f-amount-of-goods-and-services-tax-included.md) *(repealed)*
 - [Section 61: Offences](sections/0061-offences.md)
-- [Section 62: Time within which information may be laid](sections/0062-time-within-which-information-may-be-laid.md)
+- [Section 62: Time within which charging document must be filed](sections/0062-time-within-which-charging-document-must-be-filed.md)
 - [Section 63: Notices](sections/0063-notices.md)
 - [Section 64: Panel of persons who may be appointed as Rural Fire Mediators](sections/0064-panel-of-persons-who-may-be-appointed-as-rural-fire-mediators.md)
 - [Section 64A: Rural Fire Mediators](sections/0064a-rural-fire-mediators.md)

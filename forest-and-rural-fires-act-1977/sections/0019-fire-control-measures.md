@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 19(1)(a): amended, on 1 January 1991, by section 14 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 19(1)﻿(a): amended, on 1 January 1991, by section 14 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
 - Section 19(3): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

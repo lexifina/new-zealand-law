@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 43(1A): repealed, on 1 January 2008, by section 365(4)(b) of the Property Law Act 2007 (2007 No 91).
+- Section 43(1A): repealed, on 1 January 2008, by section 365(4)﻿(b) of the Property Law Act 2007 (2007 No 91).
 - Section 43(4): amended, on 2 September 1996, by section 11 of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 43(4): amended, on 1 July 1986, by section 18(b) of the Fire Service Amendment Act 1986 (1986 No 18).

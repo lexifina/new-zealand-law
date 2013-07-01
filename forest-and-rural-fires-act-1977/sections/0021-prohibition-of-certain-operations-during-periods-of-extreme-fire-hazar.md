@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 21(1)(c): amended, on 1 January 1991, by section 16 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 21(1)﻿(c): amended, on 1 January 1991, by section 16 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
 - Section 21(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

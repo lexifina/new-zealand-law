@@ -73,5 +73,5 @@
 ## History
 
 - Section 17(2): amended, on 1 January 1991, by section 12(1) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Section 17(3)(c): amended, on 1 December 1989, by section 4 of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 17(3)﻿(c): amended, on 1 December 1989, by section 4 of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
 - Section 17(11): amended, on 1 January 1991, by section 12(2) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).

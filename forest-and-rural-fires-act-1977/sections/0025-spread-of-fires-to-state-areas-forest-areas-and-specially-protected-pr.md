@@ -27,9 +27,9 @@
 
 - Section 25(2): amended (with effect on 1 April 1987), on 1 July 1987, by section 8 of the Forest and Rural Fires Amendment 1987 (1987 No 119).
 - Section 25(2): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 25(2)(a): amended, on 17 May 2005, by section 5(2) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-- Section 25(2)(a): amended, on 2 September 1996, by section 8(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 25(2)(a): amended (with effect on 1 April 1987), on 1 July 1987, by section 8 of the Forest and Rural Fires Amendment 1987 (1987 No 119).
-- Section 25(2)(b): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 25(2)(c): amended, on 2 September 1996, by section 8(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 25(2)﻿(a): amended, on 17 May 2005, by section 5(2) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 25(2)﻿(a): amended, on 2 September 1996, by section 8(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 25(2)﻿(a): amended (with effect on 1 April 1987), on 1 July 1987, by section 8 of the Forest and Rural Fires Amendment 1987 (1987 No 119).
+- Section 25(2)﻿(b): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+- Section 25(2)﻿(c): amended, on 2 September 1996, by section 8(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 25(3): amended, on 2 September 1996, by section 8(2) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).

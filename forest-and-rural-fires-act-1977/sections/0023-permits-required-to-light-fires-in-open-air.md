@@ -44,10 +44,10 @@
 
 ## History
 
-- Section 23(1)(a): substituted, on 2 September 1996, by section 7(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 23(1)(a)(iii): amended, on 17 May 2005, by section 5(1)(a) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-- Section 23(1)(b): substituted, on 2 September 1996, by section 7(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 23(1)(b)(i): amended, on 17 May 2005, by section 5(1)(b) of the Forest and Rural Fires Amendment Act 2005 (2005 No  53).
-- Section 23(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 23(3)(c): amended, on 2 September 1996, by section 7(2) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 23(1)﻿(a): substituted, on 2 September 1996, by section 7(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 23(1)﻿(a)﻿(iii): amended, on 17 May 2005, by section 5(1)﻿(a) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 23(1)﻿(b): substituted, on 2 September 1996, by section 7(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 23(1)﻿(b)﻿(i): amended, on 17 May 2005, by section 5(1)﻿(b) of the Forest and Rural Fires Amendment Act 2005 (2005 No  53).
+- Section 23(2)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 23(3)﻿(c): amended, on 2 September 1996, by section 7(2) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 23(4): amended, on 2 September 1996, by section 7(2) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).

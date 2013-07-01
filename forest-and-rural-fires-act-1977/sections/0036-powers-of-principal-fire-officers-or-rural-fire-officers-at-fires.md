@@ -24,17 +24,17 @@
 
   - **(j)** he may, at the time of the fire or afterwards, pull down or shore up any wall or building which is in his opinion so damaged by fire as to be or to be likely to become dangerous to life or property, and the expense of any such operation shall be borne by the owner of the building, and shall be paid by him to the Fire Authority.
 
-- **(2)** The person who is appointed as a deputy of a Principal Fire Officer under subsection (1)(a) shall be a Fire Officer or a brigade officer or a person who (in the opinion of the Principal Fire Officer) is otherwise competent in the circumstances to exercise the powers and perform the duties of a Principal Fire Officer under this section.
+- **(2)** The person who is appointed as a deputy of a Principal Fire Officer under subsection (1)﻿(a) shall be a Fire Officer or a brigade officer or a person who (in the opinion of the Principal Fire Officer) is otherwise competent in the circumstances to exercise the powers and perform the duties of a Principal Fire Officer under this section.
 
-- **(3)** While a deputy of a Principal Fire Officer is acting in the place of a Principal Fire Officer under subsection (1)(a), the deputy shall have all the powers and duties conferred and imposed on the Principal Fire Officer by this section.
+- **(3)** While a deputy of a Principal Fire Officer is acting in the place of a Principal Fire Officer under subsection (1)﻿(a), the deputy shall have all the powers and duties conferred and imposed on the Principal Fire Officer by this section.
 
-- **(4)** Every person commits an offence against this Act who resists, deceives, harasses, or knowingly obstructs any Principal Fire Officer or Rural Fire Officer, or any person appointed as a deputy under subsection (1)(a), or any Fire Officer, member of a brigade, or other person acting under the instructions or control of such Principal Fire Officer or Rural Fire Officer or deputy, in the exercise or attempted exercise of any power, or the performance or attempted performance of any function or duty, conferred or imposed by this section.
+- **(4)** Every person commits an offence against this Act who resists, deceives, harasses, or knowingly obstructs any Principal Fire Officer or Rural Fire Officer, or any person appointed as a deputy under subsection (1)﻿(a), or any Fire Officer, member of a brigade, or other person acting under the instructions or control of such Principal Fire Officer or Rural Fire Officer or deputy, in the exercise or attempted exercise of any power, or the performance or attempted performance of any function or duty, conferred or imposed by this section.
 
 ## History
 
 - Section 36 heading: substituted, on 1 December 1989, by section 5 of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
 - Section 36(1): amended, on 1 December 1989, by section 5(1) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
-- Section 36(1)(a): amended, on 1 December 1989, by section 5(2) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
-- Section 36(1)(b) proviso: amended, on 1 December 1989, by section 5(1) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
-- Section 36(1)(f): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 36(1)﻿(a): amended, on 1 December 1989, by section 5(2) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 36(1)﻿(b) proviso: amended, on 1 December 1989, by section 5(1) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 36(1)﻿(f): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 36(4): amended, on 1 December 1989, by section 5(1) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).

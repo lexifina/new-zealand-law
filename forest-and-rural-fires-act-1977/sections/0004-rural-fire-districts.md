@@ -21,4 +21,4 @@
 ## History
 
 - Section 4: substituted, on 1 January 1991, by section 4 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Section 4(2)(b): amended, on 2 September 1996, by section 3 of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 4(2)﻿(b): amended, on 2 September 1996, by section 3 of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).

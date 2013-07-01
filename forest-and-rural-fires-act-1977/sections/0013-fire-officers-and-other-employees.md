@@ -15,7 +15,7 @@
 
 - **(3B)** Where no Principal Rural Fire Officer has been appointed for a State area,—
 
-  - **(a)** any Rural Fire Officer appointed for that area under subsection (3)(a); and
+  - **(a)** any Rural Fire Officer appointed for that area under subsection (3)﻿(a); and
 
   - **(b)** any warranted officer referred to in subsection (3A),—
 

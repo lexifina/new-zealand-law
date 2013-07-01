@@ -16,25 +16,25 @@
 
   - **(g)** provides any information or makes any return pursuant to this Act which to that person's knowledge is false in any material particular.
 
-- **(2)** Every person who commits an offence against section 20 or section 21 shall be liable on summary conviction—
+- **(2)** Every person who commits an offence against section 20 or section 21 shall be liable on conviction—
 
   - **(a)** in the case of an individual, to imprisonment for a period not exceeding 6 months, or to a fine not exceeding $2,000; and, if the offence is a continuing one, to a further fine not exceeding $200 for every day during which the offence continues:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day during which the offence continues.
 
-- **(3)** Every person who commits an offence against any of sections 23, 25, 26 and 40 shall be liable on summary conviction—
+- **(3)** Every person who commits an offence against any of sections 23, 25, 26 and 40 shall be liable on conviction—
 
   - **(a)** in the case of an individual, to imprisonment for a period not exceeding 2 months, or to a fine not exceeding $1,500; and, if the offence is a continuing one, to a further fine not exceeding $150 for every day during which the offence continues:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $7,500, and, if the offence is a continuing one, to a further fine not exceeding $750 for every day during which the offence continues.
 
-- **(4)** Every person who commits an offence under any other provision of this Act, being a provision in respect of which no penalty is otherwise provided for, shall be liable on summary conviction—
+- **(4)** Every person who commits an offence under any other provision of this Act, being a provision in respect of which no penalty is otherwise provided for, shall be liable on conviction—
 
   - **(a)** in the case of an individual, to imprisonment for a period not exceeding 1 month, or to a fine not exceeding $400, or to both such imprisonment and such fine; and, if the offence is a continuing one, to a further fine not exceeding $40 for every day during which the offence continues:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $2,000, and, if the offence is a continuing one, to a further fine not exceeding $200 for every day during which the offence continues.
 
-- **(5)** Every person who is convicted of any offence against this Act shall be liable for any costs, loss, damage or expense that is incurred or suffered by any Fire Authority and is caused by the act constituting the offence in addition to the penalty for the offence, and the amount payable in respect of that liability may, on application to the court by the informant or Fire Authority, be awarded by the court in fixing the penalty and may be recovered as a fine.
+- **(5)** Every person who is convicted of any offence against this Act shall be liable for any costs, loss, damage or expense that is incurred or suffered by any Fire Authority and is caused by the act constituting the offence in addition to the penalty for the offence, and the amount payable in respect of that liability may, on application to the court by the prosecutor or Fire Authority, be awarded by the court in fixing the penalty and may be recovered as a fine.
   In assessing the amount so payable the court may take into account the costs and other expenses incurred in the investigation of the act constituting the offence and in remedying the damage caused by that act and all other relevant factors.
 
 - **(6)** Where any money is recovered under section 58 of the National Parks Act 1952 or under section 105 of the Reserves Act 1977 or under any other enactment in respect of any costs, loss, damage or expense incurred or suffered by a Fire Authority in extinguishing or attempting to extinguish any fire, the money so recovered shall be paid to the Fire Authority.
@@ -45,11 +45,15 @@
 
 ## History
 
-- Section 61(1)(a): amended, on 2 September 1996, by section 19(a) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 61(1)(c): amended, on 2 September 1996, by section 19(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 61(1)(c): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 61(1)(f): added, on 1 December 1989, by section 8 of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
-- Section 61(1)(f): amended, on 2 September 1996, by section 19(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 61(1)(g): added, on 1 December 1989, by section 8 of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 61(1)﻿(a): amended, on 2 September 1996, by section 19(a) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 61(1)﻿(c): amended, on 2 September 1996, by section 19(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 61(1)﻿(c): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+- Section 61(1)﻿(f): added, on 1 December 1989, by section 8 of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 61(1)﻿(f): amended, on 2 September 1996, by section 19(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 61(1)﻿(g): added, on 1 December 1989, by section 8 of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 61(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 61(6): amended, on 1 April 1978, pursuant to section 125(1) of the Reserves Act 1977 (1977 No 66).
 - Section 61(7): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).

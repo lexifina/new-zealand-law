@@ -4,4 +4,4 @@ Every constable present at any fire is empowered to support and assist the Fire 
 
 ## History
 
-- Section 37: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 37: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

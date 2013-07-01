@@ -21,7 +21,7 @@
 
 - Section 38(2): amended, on 1 January 1991, by section 21(a) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
 - Section 38(3): amended, on 1 January 1991, by section 21(a) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Section 38(6): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 38(6): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 38(6): amended, on 1 January 1991, by section 21(b) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
 - Section 38(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 38(7): amended, on 1 January 1991, by section 21(c) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).

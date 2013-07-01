@@ -22,7 +22,7 @@
 
   - **(d)** any land declared to be protected private land under section 76 of the Reserves Act 1977:
 
-  - **(e)** any land held under an open space covenant pursuant to section 22 of the Queen Elizabeth the Second National Trust Act 1977, or any land which is acquired by the Queen Elizabeth the Second National Trust for the purpose of open space as provided by sections 20(2)(i) and 21(2)(a) of that Act.
+  - **(e)** any land held under an open space covenant pursuant to section 22 of the Queen Elizabeth the Second National Trust Act 1977, or any land which is acquired by the Queen Elizabeth the Second National Trust for the purpose of open space as provided by sections 20(2)﻿(i) and 21(2)﻿(a) of that Act.
 
 - **(4)** In determining whether a levy is to be imposed under this section and the amount of any such levy, the Fire Authority shall have regard to the following matters:
 
@@ -41,4 +41,4 @@
 - Section 46A: inserted, on 2 September 1996, by section 14 of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 46A heading: amended, on 17 May 2005, by section 5(4) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
 - Section 46A(1): amended, on 17 May 2005, by section 5(5) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-- Section 46A(1)(b)(i): amended, on 17 May 2005, by section 5(5) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 46A(1)﻿(b)﻿(i): amended, on 17 May 2005, by section 5(5) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).

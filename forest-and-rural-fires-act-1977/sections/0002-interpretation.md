@@ -234,7 +234,7 @@
 
   - **(b)**
 
-  - **(c)** unless declared to be a State area by notice in the *Gazette* under paragraph (a)(vi), does not include—
+  - **(c)** unless declared to be a State area by notice in the *Gazette* under paragraph (a)﻿(vi), does not include—
 
     - **(i)** any area included in a rural fire district:
 
@@ -318,20 +318,20 @@
 - Section 2(1) *open air* paragraph (b): substituted, on 2 September 1996, by section 2(4) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 2(1) *open season* or *open fire season*: substituted, on 2 September 1996, by section 2(5) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 2(1) *prescribed*: repealed, on 1 January 1991, by section 2(7) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Section 2(1) *Principal Fire Officer* paragraph (a): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(1)(b) of the Forest and Rural Fires Amendment 1987 (1987 No 119).
-- Section 2(1) *Principal Fire Officer* paragraph (c): amended, on 2 September 1996, by section 2(6)(a) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 2(1) *Principal Fire Officer* paragraph (c): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(1)(b) of the Forest and Rural Fires Amendment 1987 (1987 No 119).
+- Section 2(1) *Principal Fire Officer* paragraph (a): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(1)﻿(b) of the Forest and Rural Fires Amendment 1987 (1987 No 119).
+- Section 2(1) *Principal Fire Officer* paragraph (c): amended, on 2 September 1996, by section 2(6)﻿(a) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *Principal Fire Officer* paragraph (c): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(1)﻿(b) of the Forest and Rural Fires Amendment 1987 (1987 No 119).
 - Section 2(1) *property*: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *Rural Fire Mediator* or *mediator*: substituted, on 1 January 1991, by section 2(9) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Section 2(1) *Secretary*: repealed, on 2 September 1996, by section 2(6)(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *Secretary*: repealed, on 2 September 1996, by section 2(6)﻿(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
 - Section 2(1) *specially protected property*: substituted, on 1 January 1991, by section 2(10) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
 - Section 2(1) *State area*: substituted, on 2 September 1996, by section 2(7) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-- Section 2(1) *State area* paragraph (a)(v): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) *State area* paragraph (a)(va): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) *State area* paragraph (a)(vi): amended, on 17 May 2005, by section 3(3)(a) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-- Section 2(1) *State area* paragraph (b): repealed, on 17 May 2005, by section 3(3)(b) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-- Section 2(1) *State area* paragraph (c)(viii): added, on 15 November 2000, by section 3 of the Forest and Rural Fires Amendment Act 2000 (2000 No 68).
-- Section 2(1) *State area* paragraph (c)(ix): added, on 15 November 2000, by section 3 of the Forest and Rural Fires Amendment Act 2000 (2000 No 68).
-- Section 2(1) *State area* paragraph (c)(x): added, on 17 May 2005, by section 3(4) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *State area* paragraph (a)﻿(v): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *State area* paragraph (a)﻿(va): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *State area* paragraph (a)﻿(vi): amended, on 17 May 2005, by section 3(3)﻿(a) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *State area* paragraph (b): repealed, on 17 May 2005, by section 3(3)﻿(b) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *State area* paragraph (c)﻿(viii): added, on 15 November 2000, by section 3 of the Forest and Rural Fires Amendment Act 2000 (2000 No 68).
+- Section 2(1) *State area* paragraph (c)﻿(ix): added, on 15 November 2000, by section 3 of the Forest and Rural Fires Amendment Act 2000 (2000 No 68).
+- Section 2(1) *State area* paragraph (c)﻿(x): added, on 17 May 2005, by section 3(4) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
 - Section 2(1) *territorial area*: substituted, on 17 May 2005, by section 3(5) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).

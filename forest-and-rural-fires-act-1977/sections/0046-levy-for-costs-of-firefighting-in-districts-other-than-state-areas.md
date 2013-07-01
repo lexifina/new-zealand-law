@@ -22,7 +22,7 @@
 
   - **(d)** any land declared to be protected private land under section 76 of the Reserves Act 1977:
 
-  - **(e)** any land held under an open space covenant pursuant to section 22 of the Queen Elizabeth the Second National Trust Act 1977, or any land which is acquired by the Queen Elizabeth the Second National Trust for the purpose of open space as provided by sections 20(2)(i) and 21(2)(a) of that Act.
+  - **(e)** any land held under an open space covenant pursuant to section 22 of the Queen Elizabeth the Second National Trust Act 1977, or any land which is acquired by the Queen Elizabeth the Second National Trust for the purpose of open space as provided by sections 20(2)﻿(i) and 21(2)﻿(a) of that Act.
 
 - **(4)** In determining whether a levy is to be imposed under this section and the amount of any such levy, the Fire Authority shall have regard to the following matters:
 

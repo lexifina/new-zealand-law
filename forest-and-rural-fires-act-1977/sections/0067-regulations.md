@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for any purpose for which regulations are contemplated by this Act, and may make all such other regulations as may be necessary or expedient for giving effect to this Act and for the due administration thereof:
 
-  provided that where no such regulations have been made, and in cases where any such regulations do not apply, the National Rural Fire Authority may give such directions by way of fire control measures as he considers necessary and appropriate, and such directions shall have the force of regulations under this Act.
+  provided that where no such regulations have been made, and in cases where any such regulations do not apply, the National Rural Fire Authority may give such directions by way of fire control measures as it considers necessary and appropriate, and such directions shall have the force of regulations under this Act.
 
 - **(2)** Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:
 
@@ -31,5 +31,5 @@
 ## History
 
 - Section 67(1) proviso: amended, on 1 January 1991, by section 34 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Section 67(2)(g): substituted, on 17 May 2005, by section 9 of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-- Section 67(2)(j): repealed, on 1 December 1989, by section 7(2) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 67(2)﻿(g): substituted, on 17 May 2005, by section 9 of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 67(2)﻿(j): repealed, on 1 December 1989, by section 7(2) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
