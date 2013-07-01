@@ -22,4 +22,8 @@
 
   - **(b)** under a name, knowing that it so resembles a name listed in subsection (1) as to be likely to mislead a person.
 
-- **(3)** A person who breaches subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $2,500.
+- **(3)** A person who breaches subsection (2) commits an offence and is liable on conviction to a fine not exceeding $2,500.
+
+## History
+
+- Section 28(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
