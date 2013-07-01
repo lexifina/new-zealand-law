@@ -53,7 +53,7 @@
 - [Section 24: Protection from civil or criminal liability of persons acting under authority of this Act](sections/0024-protection-from-civil-or-criminal-liability-of-persons-acting-under-au.md)
 - [Section 25: Obstruction of officers and authorised persons](sections/0025-obstruction-of-officers-and-authorised-persons.md)
 - [Section 26: General penalty for offences](sections/0026-general-penalty-for-offences.md)
-- [Section 27: Offences punishable summarily](sections/0027-offences-punishable-summarily.md)
+- [Section 27: Offences punishable summarily](sections/0027-offences-punishable-summarily.md) *(repealed)*
 - [Section 28: Service of notices](sections/0028-service-of-notices.md)
 - [Section 29: Moneys to be appropriated by Parliament for purposes of this Act](sections/0029-moneys-to-be-appropriated-by-parliament-for-purposes-of-this-act.md)
 - [Section 30: Regulations](sections/0030-regulations.md)

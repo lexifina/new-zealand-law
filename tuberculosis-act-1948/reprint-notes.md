@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Tuberculosis Act 1948.
-The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
@@ -109,8 +111,6 @@ Tuberculosis Amendment Act 1973 (1973 No 97)
 State Services Act 1962 (1962 No 132): section 3(10)
 
 Tuberculosis Amendment Act 1958 (1958 No 98)
-
-Summary Proceedings Act 1957 (1957 No 87): section 214(1)
 
 Tuberculosis Amendment Act 1957 (1957 No 75)
 
