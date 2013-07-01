@@ -12,4 +12,8 @@
 
   - **(c)** the copying, returning, or disposing of copies of documents provided.
 
-- **(4)** A person who refuses or fails, without reasonable excuse, to comply with any conditions commits an offence and is liable on summary conviction to a fine not exceeding $200,000.
+- **(4)** A person who refuses or fails, without reasonable excuse, to comply with any conditions commits an offence and is liable on conviction to a fine not exceeding $200,000.
+
+## History
+
+- Section 60(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -8,4 +8,8 @@
 
   - **(b)** refuses or fails, without reasonable excuse, to comply with the order.
 
-- **(3)** Every person who commits an offence against subsection (1) or (2) is liable on summary conviction to a fine not exceeding $300,000.
+- **(3)** Every person who commits an offence against subsection (1) or (2) is liable on conviction to a fine not exceeding $300,000.
+
+## History
+
+- Section 51(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
