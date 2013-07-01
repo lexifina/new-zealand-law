@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Health and Disability Services (Safety) Act 2001.
-The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -78,6 +78,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
