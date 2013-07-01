@@ -1,3 +1,7 @@
 # Section 25: Offences to be punishable on summary conviction
 
-Subject to section 22, every offence against any petroleum demand restraint regulations shall be punishable on summary conviction.
+*[repealed]*
+
+## History
+
+- Section 25: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

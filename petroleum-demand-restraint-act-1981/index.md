@@ -35,9 +35,9 @@
 
 - [Section 21: Offences](sections/0021-offences.md)
 - [Section 22: Infringement offences and owner liability](sections/0022-infringement-offences-and-owner-liability.md)
-- [Section 23: Information may charge several offences](sections/0023-information-may-charge-several-offences.md)
+- [Section 23: Information may charge several offences](sections/0023-information-may-charge-several-offences.md) *(repealed)*
 - [Section 24: Liability of principal for acts of agents, etc](sections/0024-liability-of-principal-for-acts-of-agents-etc.md)
-- [Section 25: Offences to be punishable on summary conviction](sections/0025-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 25: Offences to be punishable on summary conviction](sections/0025-offences-to-be-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 26: Act not to derogate from certain other Acts](sections/0026-act-not-to-derogate-from-certain-other-acts.md)
 
 ### Schedules
