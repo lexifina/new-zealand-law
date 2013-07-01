@@ -256,7 +256,7 @@
 
 > Heading: repealed, on 1 October 2001, pursuant to section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).
 
-> Heading: repealed, on 1 October 2001, pursuant to section 314(1)(w) of the Fisheries Act 1996 (1996 No 88).
+> Heading: repealed, on 1 October 2000, pursuant to section 314(1)(w) of the Fisheries Act 1996 (1996 No 88).
 
 - [Section 55: Provisions of this Part to apply](sections/0055-provisions-of-this-part-to-apply.md) *(repealed)*
 - [Section 56: Registration offices and Registrars](sections/0056-registration-offices-and-registrars.md) *(repealed)*

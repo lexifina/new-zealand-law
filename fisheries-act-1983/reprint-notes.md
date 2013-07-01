@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Fisheries Act 1983.
-The reprint incorporates all the amendments to the Act as at 1 January 2005, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,13 +80,15 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109): section 19(1)
 
 Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5): section 15
 
 Fisheries Amendment Act 2000 (2000 No 20): section 31(1)
 
-Fisheries Act 1993 Amendment Act (No 2) 1999
+Fisheries Act 1983 Amendment Act (No 2) 1999
 
 Fisheries Act 1983 Amendment Act 1999
 

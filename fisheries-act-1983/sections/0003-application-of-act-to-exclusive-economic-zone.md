@@ -12,7 +12,7 @@
 
 - **(2)** Nothing in Part 3 or section 60 shall apply to fishing by foreign fishing craft within the exclusive economic zone.
 
-- **(3)** Where, but for the provisions of subsection (1), a person would be liable to suffer imprisonment for the commission of any offence, he shall instead of such imprisonment be liable on summary conviction to a fine not exceeding in the case of any licensee, owner, or master of the foreign fishing craft $10,000, and not exceeding in the case of any other crew member of the foreign fishing craft $1,000.
+- **(3)** Where, but for the provisions of subsection (1), a person would be liable to suffer imprisonment for the commission of any offence, he shall instead of such imprisonment be liable on conviction to a fine not exceeding in the case of any licensee, owner, or master of the foreign fishing craft $10,000, and not exceeding in the case of any other crew member of the foreign fishing craft $1,000.
 
 - **(4)** Any offence against this Act that is committed within the exclusive economic zone of New Zealand shall be deemed to have been committed in New Zealand.
 
@@ -20,3 +20,4 @@
 
 - Section 3(1)(b): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 3(2): amended, on 1 August 1986, by section 13(3) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 3(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

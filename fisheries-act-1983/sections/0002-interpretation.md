@@ -200,9 +200,9 @@
 
 > Section 2(1) *annual allowable catch*: inserted, on 1 October 1992, by section 2(1) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
 
-> Section 2(1) *area within the jurisdiction of the local Fish and Game Council*: inserted, on 10 April 1990, pursuant to section 3(3) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Section 2(1) *area within the jurisdiction of the local Fish and Game Council*: inserted, on 10 April 1990, pursuant to section 3(4) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-> Section 2(1) *area within the jurisdiction of the local Fish and Game Council*: amended, on 10 April 1990, pursuant to section 3(4) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Section 2(1) *area within the jurisdiction of the local Fish and Game Council*: amended, on 10 April 1990, pursuant to section 3(3) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 > Section 2(1) *beach cast seaweed*: inserted, on 9 September 1999, by section 2 of the Fisheries Act 1983 Amendment Act 1999 (1999 No 102).
 
@@ -210,7 +210,7 @@
 
 > Section 2(1) *Commission*: inserted, on 23 December 1992, by section 22 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
 
-> Section 2(1) *Director General*: amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+> Section 2(1) *Director-General*: amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
 > Section 2(1) *district anglers notice*: repealed, on 10 April 1990, by section 129(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -238,7 +238,7 @@
 
 > Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 16 of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
-> Section 2(1) *freshwater eel*: inserted, on 9 September 1999, by section 2 of the Fisheries Act 1993 Amendment Act (No 2) 1999 (1999 No 105).
+> Section 2(1) *freshwater eel*: inserted, on 9 September 1999, by section 2 of the Fisheries Act 1983 Amendment Act (No 2) 1999 (1999 No 105).
 
 > Section 2(1) *internal waters*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 
