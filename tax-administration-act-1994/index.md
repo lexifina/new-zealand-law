@@ -821,10 +821,10 @@
 - [Section 149: Imposition of civil and criminal penalties](sections/0149-imposition-of-civil-and-criminal-penalties.md)
 - [Section 149A: Standard of proof and onus of proof](sections/0149a-standard-of-proof-and-onus-of-proof.md)
 - [Section 149B: Proceedings for offences](sections/0149b-proceedings-for-offences.md)
-- [Section 150: Information may charge several offences](sections/0150-information-may-charge-several-offences.md)
-- [Section 150A: Information may be laid within 10 years for income tax and GST offences](sections/0150a-information-may-be-laid-within-10-years-for-income-tax-and-gst-offence.md)
-- [Section 150B: Information may be laid within 4 years for stamp duty and gaming duty offences](sections/0150b-information-may-be-laid-within-4-years-for-stamp-duty-and-gaming-duty.md)
-- [Section 150C: Authority to lay information](sections/0150c-authority-to-lay-information.md)
+- [Section 150: Charging document may charge several offences](sections/0150-charging-document-may-charge-several-offences.md)
+- [Section 150A: Charging document may be filed within 10 years for income tax and GST offences](sections/0150a-charging-document-may-be-filed-within-10-years-for-income-tax-and-gst.md)
+- [Section 150B: Charging document may be filed within 4 years for stamp duty and gaming duty offences](sections/0150b-charging-document-may-be-filed-within-4-years-for-stamp-duty-and-gamin.md)
+- [Section 150C: Authority to file charging document](sections/0150c-authority-to-file-charging-document.md)
 - [Section 150D: Evidence in proceedings for failure to furnish returns or information](sections/0150d-evidence-in-proceedings-for-failure-to-furnish-returns-or-information.md)
 - [Section 150E: Evidence inconsistent with instrument not admissible to reduce stamp duty](sections/0150e-evidence-inconsistent-with-instrument-not-admissible-to-reduce-stamp-d.md) *(repealed)*
 - [Section 151: Non-presentation of instrument for stamping](sections/0151-non-presentation-of-instrument-for-stamping.md) *(repealed)*

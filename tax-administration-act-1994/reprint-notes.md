@@ -35,6 +35,8 @@ Part 2
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): section 58
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 141–190
 
 Student Loan Scheme Act 2011 (2011 No 62): section 223
