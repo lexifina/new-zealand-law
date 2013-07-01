@@ -38,4 +38,8 @@
 
 - **(8)** A summons that is posted shall be treated as having been served when it would have been served in the ordinary course of post.
 
-- **(9)** There shall be paid or tendered to the witness by the person requiring the attendance of the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scales for the time being prescribed by regulations under the Summary Proceedings Act 1957.
+- **(9)** There shall be paid or tendered to the witness by the person requiring the attendance of the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scales for the time being prescribed by regulations under the Criminal Procedure Act 2011.
+
+## History
+
+- Section 11(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

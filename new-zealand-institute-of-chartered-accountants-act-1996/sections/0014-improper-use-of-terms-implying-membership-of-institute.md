@@ -10,4 +10,8 @@
 
   - **(d)** not being entitled to do so under the rules, uses in connection with his or her name, or with the name under which he or she carries on business, the initials CA, ACA, FCA, FACA, CA (PP), ACA (PP), or AT or an abbreviation of the words chartered accountant, associate chartered accountant, registered accountant, or accounting technician, or any combination of any such initials or abbreviations, unless it is proved that the manner and circumstances in which the initials or abbreviations were used were such as to raise no reasonable inference that they were referring to membership of the Institute.
 
-- **(2)** Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $5,000.
+
+## History
+
+- Section 14(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
