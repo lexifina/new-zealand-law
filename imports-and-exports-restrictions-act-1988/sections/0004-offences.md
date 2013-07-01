@@ -38,11 +38,11 @@
 
 - **(6)** Any Order in Council made under section 3 or section 3A may prescribe fines, in the case of an individual, not exceeding $5,000, and in the case of a body corporate, not exceeding $25,000, for the breach of any provision of any such Order in Council not being a breach which is an offence against any of the foregoing provisions of this section.
 
-- **(7)** Every offence against this section or against any Order in Council made under section 3 or section 3A shall be punishable on summary conviction.
+- **(7)**
 
-- **(8)** Every information under the Summary Proceedings Act 1957 for an offence against this section or against any Order in Council made under section 3 or section 3A shall be laid by the chief executive.
+- **(8)** Proceedings for an offence against this section or against any Order in Council made under section 3 or 3A of this Act must be commenced by the chief executive.
 
-- **(9)** Notwithstanding anything in the Summary Proceedings Act 1957, any information for an offence against this section or against any Order in Council made under section 3 or section 3A may be laid within 3 years after the date of the offence.
+- **(9)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this section or against any Order in Council made under section 3 or 3A ends on the date that is 3 years after the date on which the offence was committed.
 
 - **(10)** When the amount of a fine under this section is to be determined by reference to the value of any goods, their value shall be estimated according to the price for which goods of the like kind and of the best quality, on which duties (if any) have been paid, are available in New Zealand at the time of the offence.
 
@@ -56,7 +56,6 @@
 - Section 4(3): substituted, on 8 July 2003, by section 10(4) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
 - Section 4(3A): inserted, on 8 July 2003, by section 10(4) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
 - Section 4(6): amended, on 8 July 2003, by section 10(5) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(7): amended, on 8 July 2003, by section 10(5) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(8): amended, on 8 July 2003, by section 10(5) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
-- Section 4(8): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 4(9): amended, on 8 July 2003, by section 10(5) of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 4(7): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4(8): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4(9): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
