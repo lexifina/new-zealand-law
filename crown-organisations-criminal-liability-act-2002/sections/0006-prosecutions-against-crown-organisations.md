@@ -1,6 +1,6 @@
 # Section 6: Prosecutions against Crown organisations
 
-- **(1)** A Crown organisation may be prosecuted (by the bringing of proceedings in the manner provided for in the Summary Proceedings Act 1957) for any of the following offences:
+- **(1)** A Crown organisation may be prosecuted (by the bringing of proceedings in the manner provided for in the Criminal Procedure Act 2011) for any of the following offences:
 
   - **(a)** an offence against the Building Act 2004:
 
@@ -14,6 +14,7 @@
 
 ## History
 
+- Section 6(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(1)(a): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 6(1)(c): added, on 1 October 2009, by section 163(3) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 6(1)(d): inserted, on 28 June 2013, by section 172(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
