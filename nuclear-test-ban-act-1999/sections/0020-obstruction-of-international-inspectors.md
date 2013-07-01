@@ -4,4 +4,8 @@
 
 - **(2)** Nothing in subsection (1) applies to a refusal to give consent to entry by an international inspector who is not acting pursuant to section 18 or a search warrant (whether issued under section 17 or otherwise).
 
-- **(3)** Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000.
+- **(3)** Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $20,000.
+
+## History
+
+- Section 20(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
