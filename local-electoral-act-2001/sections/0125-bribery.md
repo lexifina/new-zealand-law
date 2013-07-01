@@ -22,4 +22,8 @@
 
   - **(b)** after the voting period at the election or poll, he or she directly or indirectly, on his or her own or by another person, receives any money or valuable consideration on account of any person having voted or refrained from voting or having induced any other person to vote or refrain from voting.
 
-- **(3)** Every person who commits bribery is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+- **(3)** Every person who commits the offence of bribery is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+## History
+
+- Section 125(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

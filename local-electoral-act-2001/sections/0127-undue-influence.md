@@ -14,4 +14,8 @@
 
     - **(ii)** compels, induces, or prevails upon any elector either to vote or to refrain from voting.
 
-- **(2)** Every person who commits the offence of undue influence is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+- **(2)** Every person who commits the offence of undue influence is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+## History
+
+- Section 127(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

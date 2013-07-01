@@ -1,6 +1,6 @@
 # Section 122: Interfering with or influencing voters
 
-- **(1)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who—
+- **(1)** Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who—
 
   - **(a)** interferes in any way with any person who is about to vote with the intention of influencing or advising that person as to how he or she should vote:
 
@@ -25,3 +25,7 @@
   - **(a)** any official statement or announcement made or exhibited under the authority of this Act or regulations made under this Act; or
 
   - **(b)** any candidate profile statement, published, displayed, or distributed under the authority of this Act or regulations made under this Act.
+
+## History
+
+- Section 122(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

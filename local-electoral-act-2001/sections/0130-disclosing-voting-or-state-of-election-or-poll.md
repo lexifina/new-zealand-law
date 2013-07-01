@@ -8,8 +8,12 @@
 
 - **(2)** Subsection (1)(b) does not prevent an electoral officer from disclosing the total number of voting documents so far returned at an election or poll at any time during the voting period.
 
-- **(3)** A person who commits an offence against subsection (1) is liable on summary conviction to a fine—
+- **(3)** A person who commits an offence against subsection (1) is liable on conviction to a fine—
 
   - **(a)** not exceeding $5,000 for an electoral officer or deputy electoral officer:
 
   - **(b)** not exceeding $2,000 for any other person.
+
+## History
+
+- Section 130(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

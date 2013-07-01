@@ -14,8 +14,12 @@
 
   - **(f)** intentionally destroys, opens, or otherwise interferes with any ballot box or box or parcel of voting documents without authority.
 
-- **(2)** Every person who commits an offence against subsection (1) is liable on conviction on indictment,—
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an electoral officer or other electoral official, to imprisonment for a term not exceeding 2 years:
 
   - **(b)** in the case of any other person, to imprisonment for a term not exceeding 6 months.
+
+## History
+
+- Section 123(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

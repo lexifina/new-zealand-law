@@ -18,4 +18,8 @@
 
 - **(4)** Despite subsections (1) to (3), the provision of light refreshments after any meeting relating to an election or poll does not constitute the offence of treating.
 
-- **(5)** Every person who commits the offence of treating is liable on conviction or indictment to imprisonment for a term not exceeding 2 years.
+- **(5)** Every person who commits the offence of treating is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+## History
+
+- Section 126(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
