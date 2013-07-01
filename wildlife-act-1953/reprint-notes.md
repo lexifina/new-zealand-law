@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Wildlife Act 1953.
-The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -88,6 +88,8 @@ Biosecurity Law Reform Act 2012 (2012 No 73): section 91
 
 Search and Surveillance Act 2012 (2012 No 24): section 309
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Wildlife (Canada Goose) Order 2011
 
 Wildlife (Basking Shark) Order 2010
@@ -154,8 +156,6 @@ Public Works Act 1981 (1981 No 35): section 248(1)
 National Parks Act 1980 (1980 No 66): section 80(2)
 
 Wildlife Amendment Act 1980 (1980 No 17)
-
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
 Coal Mines Act 1979 (1979 No 21): section 268(2)
 
