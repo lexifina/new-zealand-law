@@ -1,0 +1,7 @@
+# Section 90: Slip as evidence
+
+*[repealed]*
+
+## History
+
+- Section 90: repealed, on 16 September 1960, by section 3(2)﻿(e) of the Stamp Duties Amendment Act 1960 (1960 No 11).

@@ -4,15 +4,15 @@
 
 ## Contents
 
-- [Section 1: Short Title, etc](sections/0001-short-title-etc.md)
-- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Interpretation of terms](sections/0002-interpretation-of-terms.md)
 
-### Part : Marine insurance
+*Marine insurance*
 
-- [Section 3: Marine insurance defined. Mixed sea and land risks](sections/0003-marine-insurance-defined-mixed-sea-and-land-risks.md)
+- [Section 3: Marine insurance defined](sections/0003-marine-insurance-defined.md)
 - [Section 4: Marine adventure and maritime perils defined](sections/0004-marine-adventure-and-maritime-perils-defined.md)
 
-### Part : Insurable interest
+*Insurable interest*
 
 - [Section 5: Avoidance of wagering or gaming contracts](sections/0005-avoidance-of-wagering-or-gaming-contracts.md)
 - [Section 6: Insurable interest defined](sections/0006-insurable-interest-defined.md)
@@ -27,23 +27,23 @@
 - [Section 15: Quantum of interest](sections/0015-quantum-of-interest.md)
 - [Section 16: Assignment of interest](sections/0016-assignment-of-interest.md)
 
-### Part : Insurable value
+*Insurable value*
 
 - [Section 17: Measure of insurable value](sections/0017-measure-of-insurable-value.md)
 
-### Part : Disclosure and representations
+*Disclosure and representations*
 
 - [Section 18: Disclosure by assured](sections/0018-disclosure-by-assured.md)
 - [Section 19: Disclosure by agent effecting insurance](sections/0019-disclosure-by-agent-effecting-insurance.md)
 - [Section 20: Representations pending negotiation of contract](sections/0020-representations-pending-negotiation-of-contract.md)
 - [Section 21: When contract is deemed to be concluded](sections/0021-when-contract-is-deemed-to-be-concluded.md)
 
-### Part : The policy
+*The policy*
 
-- [Section 22](sections/0022.md) *(repealed)*
+- [Section 22: Contract must be embodied in policy](sections/0022-contract-must-be-embodied-in-policy.md) *(repealed)*
 - [Section 23: What policy must specify](sections/0023-what-policy-must-specify.md)
 - [Section 24: Signature of insurer](sections/0024-signature-of-insurer.md)
-- [Section 25: Designation of subject-matter](sections/0025-designation-of-subject-matter.md)
+- [Section 25: Designation of subject matter](sections/0025-designation-of-subject-matter.md)
 - [Section 26: Failure to execute policy](sections/0026-failure-to-execute-policy.md)
 - [Section 27: Voyage and time policies](sections/0027-voyage-and-time-policies.md)
 - [Section 28: Valued policy](sections/0028-valued-policy.md)
@@ -52,11 +52,11 @@
 - [Section 31: Premium to be arranged](sections/0031-premium-to-be-arranged.md)
 - [Section 32: Construction of terms in policy](sections/0032-construction-of-terms-in-policy.md)
 
-### Part : Double insurance
+*Double insurance*
 
 - [Section 33: Double insurance](sections/0033-double-insurance.md)
 
-### Part : Warranties, etc
+*Warranties, etc*
 
 - [Section 34: Nature of warranty](sections/0034-nature-of-warranty.md)
 - [Section 35: When breach of warranty excused](sections/0035-when-breach-of-warranty-excused.md)
@@ -68,7 +68,7 @@
 - [Section 41: No implied warranty that goods are seaworthy](sections/0041-no-implied-warranty-that-goods-are-seaworthy.md)
 - [Section 42: Warranty of legality](sections/0042-warranty-of-legality.md)
 
-### Part : The voyage
+*The voyage*
 
 - [Section 43: Implied condition as to commencement of risk](sections/0043-implied-condition-as-to-commencement-of-risk.md)
 - [Section 44: Alteration of port of departure](sections/0044-alteration-of-port-of-departure.md)
@@ -79,17 +79,17 @@
 - [Section 49: Delay in voyage](sections/0049-delay-in-voyage.md)
 - [Section 50: Excuses for deviation or delay](sections/0050-excuses-for-deviation-or-delay.md)
 
-### Part : Assignment of policy
+*Assignment of policy*
 
 - [Section 51: When and how policy is assignable](sections/0051-when-and-how-policy-is-assignable.md)
 - [Section 52: Assured who has no interest cannot assign](sections/0052-assured-who-has-no-interest-cannot-assign.md)
 
-### Part : The premium
+*The premium*
 
 - [Section 53: Policy effected through broker](sections/0053-policy-effected-through-broker.md)
 - [Section 54: Effect of receipt on policy](sections/0054-effect-of-receipt-on-policy.md)
 
-### Part : Loss and abandonment
+*Loss and abandonment*
 
 - [Section 55: Included and excluded losses](sections/0055-included-and-excluded-losses.md)
 - [Section 56: Partial and total loss](sections/0056-partial-and-total-loss.md)
@@ -101,13 +101,13 @@
 - [Section 62: Notice of abandonment](sections/0062-notice-of-abandonment.md)
 - [Section 63: Effect of abandonment](sections/0063-effect-of-abandonment.md)
 
-### Part : Partial losses (including salvage and general average and particular charges)
+*Partial losses (including salvage and general average and particular charges)*
 
 - [Section 64: Particular average loss](sections/0064-particular-average-loss.md)
 - [Section 65: Salvage charges](sections/0065-salvage-charges.md)
 - [Section 66: General average loss](sections/0066-general-average-loss.md)
 
-### Part : Measure of indemnity
+*Measure of indemnity*
 
 - [Section 67: Extent of liability of insurer for loss](sections/0067-extent-of-liability-of-insurer-for-loss.md)
 - [Section 68: Total loss](sections/0068-total-loss.md)
@@ -122,29 +122,29 @@
 - [Section 77: Successive losses](sections/0077-successive-losses.md)
 - [Section 78: Suing and labouring clause](sections/0078-suing-and-labouring-clause.md)
 
-### Part : Rights of insurer on payment
+*Rights of insurer on payment*
 
 - [Section 79: Right of subrogation](sections/0079-right-of-subrogation.md)
 - [Section 80: Right of contribution](sections/0080-right-of-contribution.md)
 - [Section 81: Effect of under-insurance](sections/0081-effect-of-under-insurance.md)
 
-### Part : Return of premium
+*Return of premium*
 
 - [Section 82: Enforcement of return](sections/0082-enforcement-of-return.md)
 - [Section 83: Return by agreement](sections/0083-return-by-agreement.md)
 - [Section 84: Return for failure of consideration](sections/0084-return-for-failure-of-consideration.md)
 
-### Part : Mutual insurance
+*Mutual insurance*
 
 - [Section 85: Modification of Act in case of mutual insurance](sections/0085-modification-of-act-in-case-of-mutual-insurance.md)
 
-### Part : Supplemental
+*Supplemental*
 
 - [Section 86: Ratification by assured](sections/0086-ratification-by-assured.md)
 - [Section 87: Implied obligations varied by agreement or usage](sections/0087-implied-obligations-varied-by-agreement-or-usage.md)
 - [Section 88: Reasonable time, etc, a question of fact](sections/0088-reasonable-time-etc-a-question-of-fact.md)
-- [Section 89: Application of rules of common law](sections/0089-application-of-rules-of-common-law.md)
-- [Section 90](sections/0090.md) *(repealed)*
+- [Section 89: Rules of common law, if not inconsistent, to apply](sections/0089-rules-of-common-law-if-not-inconsistent-to-apply.md)
+- [Section 90: Slip as evidence](sections/0090-slip-as-evidence.md) *(repealed)*
 
 ### Schedules
 

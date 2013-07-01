@@ -2,12 +2,12 @@
 
 A marine policy must specify—
 
-- **(a)** The name of the assured, or of some person who effects the insurance on his behalf:
+- **(a)** the name of the assured, or of some person who effects the insurance on his or her behalf:
 
-- **(b)** The subject-matter insured and the risk insured against:
+- **(b)** the subject matter insured and the risk insured against:
 
-- **(c)** The voyage or period of time, or both, as the case may be, covered by the insurance:
+- **(c)** the voyage or period of time, or both, as the case may be, covered by the insurance:
 
-- **(d)** The sum or sums insured:
+- **(d)** the sum or sums insured:
 
-- **(e)** The name or names of the insurers.
+- **(e)** the name or names of the insurers.

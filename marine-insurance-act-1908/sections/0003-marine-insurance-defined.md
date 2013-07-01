@@ -1,4 +1,4 @@
-# Section 3: Marine insurance defined. Mixed sea and land risks
+# Section 3: Marine insurance defined
 
 - **(1)** A contract of marine insurance is a contract whereby the insurer undertakes to indemnify the assured, in manner and to the extent thereby agreed, against marine losses—that is to say, the losses incident to marine adventure.
 
