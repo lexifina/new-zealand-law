@@ -6,14 +6,12 @@
 
   - **(b)** exports from New Zealand any precursor substance knowing that it will be used to commit an offence under a provision of the law of the country to which the precursor substance is being exported that corresponds to an offence under section 6(1)(b).
 
-- **(2)** A person who commits an offence under subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+- **(2)** A person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
 
-- **(3)** If a person is summarily convicted of an offence under subsection (1),—
-
-  - **(a)** a court may sentence the person to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both; and
-
-  - **(b)** the sentencing limits contained in section 7 of the Summary Proceedings Act 1957 do not apply.
+- **(3)**
 
 ## History
 
 - Section 12AB: inserted, on 22 June 2005, by section 10 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12AB(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12AB(3): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

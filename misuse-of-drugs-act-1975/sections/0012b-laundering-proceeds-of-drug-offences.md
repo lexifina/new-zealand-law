@@ -1,6 +1,6 @@
 # Section 12B: Laundering proceeds of drug offences
 
-- **(1)** In this section,—
+- **(1)** In this section and section 12BA,—
 
   **conceal**, in relation to property,—
 
@@ -48,9 +48,9 @@
 
   - **(b)** includes any act, wherever committed, which if committed in New Zealand would constitute an offence against any of those sections.
 
-- **(2)** Subject to subsections (6) to (8), every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who, in respect of any property that is the proceeds of a specified drug offence, engages in a money laundering transaction, knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
+- **(2)** Subject to subsections (6) to (8), every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, in respect of any property that is the proceeds of a specified drug offence, engages in a money laundering transaction, knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
 
-- **(3)** Subject to subsections (6) to (8), every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years who obtains or has in his or her possession any property (which property is the proceeds of a specified drug offence committed by another person)—
+- **(3)** Subject to subsections (6) to (8), every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who obtains or has in his or her possession any property (which property is the proceeds of a specified drug offence committed by another person)—
 
   - **(a)** with intent to engage in a money laundering transaction concerning that property; and
 
@@ -70,9 +70,9 @@
 
 - **(5)** In any prosecution for an offence against subsection (2) or subsection (3),—
 
-  - **(a)** it is not necessary for the prosecution to prove that the accused knew or believed that the property was the proceeds of a particular specified drug offence or a particular class of specified drug offence:
+  - **(a)** it is not necessary for the prosecution to prove that the defendant knew or believed that the property was the proceeds of a particular specified drug offence or a particular class of specified drug offence:
 
-  - **(b)** it is no defence that the accused believed any property to be the proceeds of a particular specified drug offence, when in fact the property was the proceeds of another specified drug offence.
+  - **(b)** it is no defence that the defendant believed any property to be the proceeds of a particular specified drug offence, when in fact the property was the proceeds of another specified drug offence.
 
 - **(6)** It is a defence to a charge under this section if the act to which the charge relates was done by that person, in good faith, for the purpose of or in connection with—
 
@@ -99,9 +99,14 @@
 ## History
 
 - Section 12B: inserted, on 12 May 1998, by section 5 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 12B(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(1) *serious offence*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(1) *specified drug offence* paragraph (a): amended, on 22 June 2005, by section 11 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12B(2): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(3): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12B(5)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12B(5)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(6)(b): amended, on 1 December 2009, by section 212 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 12B(6)(ba): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).

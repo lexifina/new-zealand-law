@@ -100,8 +100,8 @@
 - Section 2(1) *registered health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered midwife*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *standing order*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(1) *temporary class drug*: inserted, on 9 August 2011, by section 4 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 2(1) *temporary class drug notice*: inserted, on 9 August 2011, by section 4 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 2(1) *temporary class drug*: inserted, on 9 August 2011, by section 4 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 2(1) *temporary class drug notice*: inserted, on 9 August 2011, by section 4 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 2(1) *veterinarian*: inserted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *veterinary surgeon*: repealed, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *Vienna Convention*: added, on 12 May 1998, by section 2 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).

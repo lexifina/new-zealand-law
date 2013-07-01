@@ -16,18 +16,16 @@
 
   with the intention that the equipment, material, or substance is to be used in, or for, the commission of an offence against that provision.
 
-- **(3)** Every person who commits an offence against this section is liable on conviction on indictment,—
+- **(3)** Every person who commits an offence against this section is liable on conviction,—
 
   - **(a)** in the case of an offence against subsection (1), to imprisonment for a term not exceeding 7 years:
 
   - **(b)** in the case of an offence against subsection (2), to imprisonment for a term not exceeding 5 years.
 
-- **(4)** If a person is summarily convicted of an offence against this section,—
-
-  - **(a)** the court may sentence the person to imprisonment for a term not exceeding 1 year or to a fine not exceeding $1,000, or to both; and
-
-  - **(b)** the sentencing limits contained in section 7 of the Summary Proceedings Act 1957 do not apply.
+- **(4)**
 
 ## History
 
 - Section 12A: inserted, on 12 May 1998, by section 5 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 12A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12A(4): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

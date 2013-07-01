@@ -8,7 +8,7 @@
 
 - **(4)** If, on the conviction of any person for an offence against section 6, the court is satisfied that any motor vehicle, aircraft, or ship or boat or other vessel owned by the convicted person (whether solely or as joint tenant or tenant in common with any other person or persons) or in which he has any interest (whether pursuant to a hire purchase agreement, leasing agreement, or otherwise) at the time of his conviction was used by the convicted person in the commission of that offence (whether or not he was the driver or person in charge), the court shall, unless in the circumstances of the case the court considers that it would be unjust to do so, order, in addition to any other penalty imposed under this Act, that the motor vehicle, aircraft, or ship or boat or other vessel be forfeited to Her Majesty.
 
-- **(5)** If the Court is considering whether to make an order for forfeiture under subsection (4), sections 128(5), 130, and 131 of the Sentencing Act 2002 apply to the extent that they are applicable and subject to any necessary modifications.
+- **(5)** If the court is considering whether to make an order for forfeiture under subsection (4), sections 128(5), 130, and 131 of the Sentencing Act 2002 apply to the extent that they are applicable and subject to any necessary modifications.
 
 - **(6)** If an order for forfeiture is made under subsection (4), the following provisions of the Sentencing Act 2002 apply to the extent that they are applicable and subject to any necessary modifications and the exception in paragraph (b):
 

@@ -22,7 +22,7 @@
 
   - **(c)** imports a pipe, other utensil, or identifiable component of a pipe or other utensil otherwise than in accordance with any condition under which that pipe, other utensil, or identifiable component of a pipe or other utensil may, under a notice issued under subsection (1A), be imported.
 
-- **(4)** Subject to subsection (5), every person who commits an offence against subsection (3) is liable,—
+- **(4)** Subject to subsection (5), every person who commits an offence against subsection (3) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, or to both; or
 
@@ -34,7 +34,7 @@
 
   - **(b)** under section 17(2), a person (being a director or person concerned in the management of that body corporate) is also guilty of that offence,—
 
-  that person is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
+  that person is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
 
 - **(6)** Every notice issued under subsection (1A) is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
 
@@ -47,5 +47,7 @@
 - Section 22(2): substituted, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(3): substituted, on 9 August 2011, by section 6(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(4): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(5): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(6): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).

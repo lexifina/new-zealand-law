@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Misuse of Drugs Act 1975.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,11 +80,15 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Misuse of Drugs Amendment Act 2013
+
 Search and Surveillance Act 2012 (2012 No 24): sections 332, 333
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): clause 3
 
-Misuse of Drugs Amendment Act (No 2) 2011
+Misuse of Drugs Amendment Act (No 2) 2011
 
 Misuse of Drugs Amendment Act 2011
 
@@ -94,21 +98,21 @@ Misuse of Drugs (Classification of Ketamine) Order 2009
 
 Misuse of Drugs Amendment Act 2010
 
-Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): section 161(2)
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): section 161(2)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): section 212
 
-Policing Act 2008 (2008 No 72): sections 116(a)(i), (ii), (iv), (b), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)(i), (ii), (iv), (b), 130(1)
 
 Misuse of Drugs Amendment Act 2008
 
 Misuse of Drugs (Classification of BZP) Amendment Act 2008
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Misuse of Drugs Amendment Act 2006
 
-Veterinarians Act 2005 (2005 No 126): section 105
+Veterinarians Act 2005 (2005 No 126): section 105
 
 Misuse of Drugs (Changes to Controlled Drugs) Order 2005
 
@@ -116,81 +120,81 @@ Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005
 
 Misuse of Drugs Amendment Act 2005
 
-Sentencing Amendment Act 2004 (2004 No 68): section 19
+Sentencing Amendment Act 2004 (2004 No 68): section 19
 
-Corrections Act 2004 (2004 No 50): section 206
+Corrections Act 2004 (2004 No 50): section 206
 
 Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003
 
-Misuse of Drugs Amendment Act (No 2) 2003
+Misuse of Drugs Amendment Act (No 2) 2003
 
 Misuse of Drugs Amendment Act 2003
 
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
-Crimes Amendment Act 2003 (2003 No 39): sections 34, 35
+Crimes Amendment Act 2003 (2003 No 39): sections 34, 35
 
 Misuse of Drugs (Changes to Controlled Drugs) Order 2003
 
-Sentencing Act 2002 (2002 No 9): section 186
+Sentencing Act 2002 (2002 No 9): section 186
 
 Misuse of Drugs (Classification of Fantasy) Order 2001
 
-Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
+Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
-New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
+New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
 Misuse of Drugs Amendment Act 2000
 
-Medicines Amendment Act 1999 (1999 No 117): section 16
+Medicines Amendment Act 1999 (1999 No 117): section 16
 
-Interpretation Act 1999 (1999 No 85): section 38(1)
+Interpretation Act 1999 (1999 No 85): section 38(1)
 
-Extradition Act 1999 (1999 No 55): section 111
+Extradition Act 1999 (1999 No 55): section 111
 
-Health and Disability Services Amendment Act 1998 (1998 No 74): section 5
+Health and Disability Services Amendment Act 1998 (1998 No 74): section 5
 
 Misuse of Drugs Order 1998
 
 Misuse of Drugs Amendment Act 1998
 
-Postal Services Act 1998 (1998 No 2): section 62(1)
+Postal Services Act 1998 (1998 No 2): section 62(1)
 
-Misuse of Drugs Amendment Act (No 2) 1997
+Misuse of Drugs Amendment Act (No 2) 1997
 
-Crimes Amendment Act (No 2) 1997 (1997 No 93): section 25
+Crimes Amendment Act (No 2) 1997 (1997 No 93): section 25
 
 Misuse of Drugs Amendment Act 1997
 
-Misuse of Drugs Amendment Act 1996 (1996 No 133)
+Misuse of Drugs Amendment Act 1996 (1996 No 133)
 
-Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 149
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 149
 
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
+Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Misuse of Drugs Amendment Act 1995
 
-Crimes Amendment Act 1995 (1995 No 49): section 4(3)
+Crimes Amendment Act 1995 (1995 No 49): section 4(3)
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
 
-Health Amendment Act 1993 (1993 No 24): section 38(3)
+Health Amendment Act 1993 (1993 No 24): section 38(3)
 
-Health Reforms (Transitional Provisions) Act 1993 (1993 No 23): section 32
+Health Reforms (Transitional Provisions) Act 1993 (1993 No 23): section 32
 
 Misuse of Drugs Amendment Act 1992
 
-Nurses Amendment Act 1990 (1990 No 107): sections 14–18
+Nurses Amendment Act 1990 (1990 No 107): sections 14–18
 
-Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193)
+Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193)
 
-Misuse of Drugs Amendment Act 1987 (1987 No 170)
+Misuse of Drugs Amendment Act 1987 (1987 No 170)
 
-Official Information Amendment Act 1987 (1987 No 8): section 25(1)
+Official Information Amendment Act 1987 (1987 No 8): section 25(1)
 
-Misuse of Drugs Amendment Act 1986 (1986 No 102)
+Misuse of Drugs Amendment Act 1986 (1986 No 102)
 
-Misuse of Drugs Amendment Act 1985 (1985 No 130)
+Misuse of Drugs Amendment Act 1985 (1985 No 130)
 
 Criminal Justice Act 1985 (1985 No 120): section 150(1)
 
@@ -206,7 +210,7 @@ Misuse of Drugs Order 1981
 
 Misuse of Drugs Amendment Act 1980 (1980 No 64)
 
-Misuse of Drugs Amendment Act (No 2) 1979 (1979 No 132)
+Misuse of Drugs Amendment Act (No 2) 1979 (1979 No 132)
 
 District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 

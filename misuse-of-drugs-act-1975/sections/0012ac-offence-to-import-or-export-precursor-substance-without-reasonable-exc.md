@@ -16,12 +16,15 @@
 
   - **(c)** he or she exports a precursor substance from New Zealand in order that the precursor substance be used for a purpose that is authorised or lawful under the law of the country to which it is being exported.
 
-- **(3)** The requirements in section 67(8) of the Summary Proceedings Act 1957 relating to proof of any exception, excuse, or qualification do not apply to an offence under subsection (1).
+- **(3)**
 
-- **(4)** By way of explanation, the effect of subsection (3) is that, in order for a prosecution to be successful, the prosecution must negate beyond a reasonable doubt any reasonable excuse in dispute (being any matter raised as a reasonable excuse by the defendant).
+- **(4)**
 
-- **(5)** A person who commits an offence under subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both.
+- **(5)** A person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $1,000, or both.
 
 ## History
 
 - Section 12AC: inserted, on 22 June 2005, by section 10 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12AC(3): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12AC(4): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12AC(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

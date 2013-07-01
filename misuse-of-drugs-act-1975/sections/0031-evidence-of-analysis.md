@@ -40,7 +40,7 @@
 
   - **(d)** an officer of the Air Security specialisation of the Operational Support Branch of the Royal New Zealand Air Force
 
-  **served** means served in accordance with sections 24 to 29 of the Summary Proceedings Act 1957.
+  **served** means served as if the certificate were a document required to be served in accordance with rules made under the Criminal Procedure Act 2011.
 
 - **(6)** Any notice given by the Minister in the *Gazette* for the purposes of subsection (1) shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Interpretation Act 1999.
 
@@ -57,5 +57,6 @@
 - Section 31(5) *member of the Police*: substituted, on 22 October 2003, by section 5 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 31(5) *member of the Police* paragraph (c): substituted, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) *member of the Police* paragraph (d): substituted, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5) *served*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 31(6): added, on 1 July 1992, by section 5(4) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(6): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

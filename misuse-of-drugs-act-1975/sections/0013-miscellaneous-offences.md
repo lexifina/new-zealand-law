@@ -20,7 +20,7 @@
 
 - **(2A)** No pharmacist, pharmacy employee, approved medical practitioner, or authorised representative commits an offence by selling or supplying any needle or syringe in accordance with any regulations made under section 37 that regulate the sale, exchange, or supply of needles or syringes.
 
-- **(3)** Every person who commits an offence against this section is liable to imprisonment for a term not exceeding 1 year or to a fine not exceeding $500 or to both.
+- **(3)** Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $500 or to both.
 
 - **(4)** For the purposes of this section, unless the context otherwise requires,—
 
@@ -37,4 +37,5 @@
 - Section 13(1)(a): substituted, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 13(1)(aa): substituted, on 22 June 2005, by section 13(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(2A): inserted, on 22 June 2005, by section 13(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(4): added, on 22 June 2005, by section 13(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
