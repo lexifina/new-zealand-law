@@ -1,6 +1,6 @@
 # Section 7: Recruiting person to be mercenary
 
-- **(1)** Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in hostilities in an armed conflict—
+- **(1)** Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in hostilities in an armed conflict—
 
   - **(a)** with the intention that the person being recruited make private gain from taking part in hostilities in the armed conflict; and
 
@@ -14,7 +14,7 @@
 
   - **(c)** will be sent by a State that is not a party to the armed conflict on official duty as a member of its armed forces.
 
-- **(3)** Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in a concerted act of violence—
+- **(3)** Every person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 14 years, who recruits, within New Zealand or elsewhere, a person for the purpose of taking part in a concerted act of violence—
 
   - **(a)** with the intention that the person being recruited make significant private gain from taking part in the concerted act of violence; and
 
@@ -27,3 +27,8 @@
   - **(b)** will be sent by a State on the official duty of that State; or
 
   - **(c)** is, or once recruited will be, a member of the armed forces of the State on whose territory the concerted act of violence is undertaken.
+
+## History
+
+- Section 7(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
