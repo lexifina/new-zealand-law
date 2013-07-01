@@ -12,6 +12,6 @@
 
   - **(b)** that person has used the symbol for any other purpose, or has used the symbol without complying with each such condition,—
 
-  that person shall, for the purposes of subsection (1) of section 3, be deemed to have used the symbol without the consent of the Minister.
+  that person shall, for the purposes of subsection (1) of section 3, be deemed to have used the symbol without the consent of the Minister.
 
 - **(5)** Where under subsection (2) the Minister requires any person to pay any sum to the Association, neither the Minister nor that person shall be concerned to see to the application of that sum by the Association.
