@@ -10,10 +10,11 @@
 
 - **(5)** On hearing the appeal the court may confirm, cancel, or vary the notice as it thinks fit.
 
-- **(6)** Any person who fails to comply with the requirements of a notice given under this section commits an offence and is liable on summary conviction to a fine not exceeding $500.
+- **(6)** Any person who fails to comply with the requirements of a notice given under this section commits an offence and is liable on conviction to a fine not exceeding $500.
 
 ## History
 
 - Section 50(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(2): substituted, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
 - Section 50(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 50(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

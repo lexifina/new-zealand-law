@@ -44,8 +44,13 @@
 
   - **(c)** the date on which any application to the court has been withdrawn by the applicant—
 
-  whichever is the later, and shall be liable on summary conviction to a fine not exceeding $500; and the responsible authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
+  whichever is the later, and shall be liable on conviction to a fine not exceeding $500; and the responsible authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
 
 - **(8)** All costs and expenses incurred by a responsible authority in carrying out any work under subsection (7) may be recovered from the person who failed to comply with the requirement as a debt due to the responsible authority.
 
-- **(9)** The power of entry conferred by subsection (7) may be exercised in addition to or instead of the laying of an information for an offence under that subsection.
+- **(9)** The power of entry conferred by subsection (7) may be exercised in addition to or instead of the filing of a charging document for an offence under that subsection.
+
+## History
+
+- Section 55(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

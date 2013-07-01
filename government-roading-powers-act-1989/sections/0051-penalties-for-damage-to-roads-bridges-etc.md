@@ -30,11 +30,11 @@
 
   - **(m)** does or causes or permits to be done any act whatever by which any damage or obstruction is caused to a road,—
 
-  and is liable on summary conviction to a fine not exceeding $1,000 and to a further fine not exceeding $50 for each day or part of a day during which the offence is continued.
+  and is liable on conviction to a fine not exceeding $1,000 and to a further fine not exceeding $50 for each day or part of a day during which the offence is continued.
 
 - **(3)** Every person who commits an offence against this section may, in addition to any penalty for the offence, be ordered by the court to pay the cost incurred by the Agency or the Minister in removing any such encroachment, obstruction, hazard, disfigurement, or matter, or in repairing any such damage.
 
-- **(4)** A fine shall not be imposed, and an order for payment of costs incurred shall not be made, under this section unless the information or complaint is laid—
+- **(4)** A fine shall not be imposed, and an order for payment of costs incurred shall not be made, under this section unless the charging document is filed—
 
   - **(a)** by authority of the Agency or of the Minister or of the Commissioner; or
 
@@ -44,10 +44,12 @@
 
 ## History
 
+- Section 51(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(2): amended, on 29 July 1995, by section 6(1) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 51(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(4): substituted, on 29 July 1995, by section 6(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 51(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(4)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 51(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
