@@ -6,4 +6,8 @@
 
   - **(b)** Require owners and occupiers of land on which any trees, hedges, or other plants are planted or structures are erected in breach of the special order to remove the same.
 
-- **(2)** Every person who commits a breach of any such special order commits an offence, and shall be liable on summary conviction to a fine not exceeding $20.
+- **(2)** Every person who commits a breach of any such special order commits an offence, and shall be liable on conviction to a fine not exceeding $20.
+
+## History
+
+- Section 5(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
