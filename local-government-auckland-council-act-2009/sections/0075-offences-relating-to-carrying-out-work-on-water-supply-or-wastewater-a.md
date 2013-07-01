@@ -1,6 +1,6 @@
 # Section 75: Offences relating to carrying out work on water supply or wastewater assets of Auckland water organisation without notice
 
-- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who wilfully or negligently carries out work on, or in relation to, a water supply or wastewater asset of an Auckland water organisation that is not a local authority without first—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who wilfully or negligently carries out work on, or in relation to, a water supply or wastewater asset of an Auckland water organisation that is not a local authority without first—
 
   - **(a)** notifying the organisation of the intention to carry out the work; and
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 75: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 75(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
