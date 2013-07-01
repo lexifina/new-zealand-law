@@ -22,7 +22,7 @@
 
   - **(f)** uses, sells, or otherwise disposes of any wood, timber, bark, flax, mineral, gravel, guano, or other substance whatever knowing the same to have been removed unlawfully from lands of the Crown.
 
-- **(3)** No person shall be convicted under this section except on the information of the Commissioner or of some person appointed in writing by him.
+- **(3)** Only the Commissioner, or some person appointed in writing by the Commissioner, may file a charging document for an offence under this section.
 
 - **(4)** If any person is found on any lands of the Crown having in his possession any live or dead timber, trees, bark, flax, mineral, gravel, guano, or other substance, he shall for the purposes of this section be deemed, in the absence of proof to the contrary, to have cut, stripped, dug, or removed the same from the lands of the Crown, and the onus shall lie on him of proving that he did not do so or that he had authority to do so.
 
@@ -43,5 +43,5 @@
 
 - Section 176(1): amended, on 1 January 1950, pursuant to section 73(1) of the Forests Act 1949 (1949 No 19).
 - Section 176(2)(e): repealed, on 20 October 1955, by section 62(1) of the Forest and Rural Fires Act 1955 (1955 No 44).
-- Section 176(3): amended, on 21 November 1977, by section 8(2) of the Land Amendment Act 1977 (1977 No 51).
+- Section 176(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 176(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
