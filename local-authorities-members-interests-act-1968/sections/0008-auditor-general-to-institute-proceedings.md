@@ -4,5 +4,5 @@ The Auditor-General shall, either on investigation following receipt of a compla
 
 ## History
 
-- Section 8 heading: amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 8: amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 8 heading: amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 8: amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).

@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 2(1) *incorporated company*: amended, on 1 July 1997, pursuant to section 2(1) of the Companies Act Repeal Act 1993 (1993 No 126).
-- Section 2(1) *partner*: inserted, on 13 October 2007, by section 4(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *incorporated company*: amended, on 1 July 1997, pursuant to section 2(1) of the Companies Act Repeal Act 1993 (1993 No 126).
+- Section 2(1) *partner*: inserted, on 13 October 2007, by section 4(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
