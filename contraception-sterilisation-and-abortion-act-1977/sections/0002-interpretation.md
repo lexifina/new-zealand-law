@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **holder**, in relation to a licence issued under this Act, means,—
 
-- **(a)** in the case of a hospital the person who is for the time being in charge of the hospital, whether or not that person was in charge of it when the licence was issued:
+- **(a)** in the case of a hospital, the person who is for the time being in charge of the hospital, whether or not that person was in charge of it when the licence was issued:
 
 - **(b)** in the case of any other institution, the person who is for the time being in charge of the institution, whether or not that person was in charge of it when the licence was issued
 
@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 **licensed institution** means an institution in respect of which a licence is for the time being in force under this Act
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **practising obstetrician** or **gynaecologist** means a medical practitioner—
 

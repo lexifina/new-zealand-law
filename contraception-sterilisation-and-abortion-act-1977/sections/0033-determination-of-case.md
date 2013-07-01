@@ -10,7 +10,7 @@
 
 - **(5)** Where 2 certifying consultants determine that they should authorise an abortion, they shall forward the said certificate to the holder of the licence in respect of the licensed institution in which the abortion is to be performed.
 
-- **(5A)** Where the operating surgeon is not one of the certifying consultants issuing the certificate, he shall endorse on the certificate a statement that he is willing to perform an abortion on the patient to whom the certificate relates, but a failure to comply with this requirement shall not invalidate the certificate for the purposes of section 37(1)(b) of this Act or section 187A(4) of the Crimes Act 1961.
+- **(5A)** Where the operating surgeon is not one of the certifying consultants issuing the certificate, he shall endorse on the certificate a statement that he is willing to perform an abortion on the patient to whom the certificate relates, but a failure to comply with this requirement shall not invalidate the certificate for the purposes of section 37(1)﻿(b) of this Act or section 187A(4) of the Crimes Act 1961.
 
 - **(6)** If, in respect of any case, any certifying consultant has not reached a decision within 14 days after it was referred to him, he shall advise the Supervisory Committee in writing of the matter, and of the reasons for the delay.
 

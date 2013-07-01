@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 20(1)(a): substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 20(1)(b): repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 20(1)﻿(a): substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 20(1)﻿(b): repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

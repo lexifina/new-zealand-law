@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 14(1)(j): substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 14(1)﻿(j): substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

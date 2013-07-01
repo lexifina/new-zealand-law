@@ -12,7 +12,7 @@
 
     - **(ii)** if he is not himself a certifying consultant, refer the case to 2 certifying consultants (of whom at least 1 shall be a practising obstetrician or gynaecologist) with a request that they determine, in accordance with section 33, whether or not to authorise the performance of an abortion.
 
-- **(3)** Where an operating surgeon to whom a case is referred under subsection (2)(a) is satisfied, after considering the case, that it is one to which any of paragraphs (a) to (d) of subsection (1), or (as the case may require) subsection (3), of section 187A of the Crimes Act 1961 applies, he shall, if he is willing to perform the abortion, either—
+- **(3)** Where an operating surgeon to whom a case is referred under subsection (2)﻿(a) is satisfied, after considering the case, that it is one to which any of paragraphs (a) to (d) of subsection (1), or (as the case may require) subsection (3), of section 187A of the Crimes Act 1961 applies, he shall, if he is willing to perform the abortion, either—
 
   - **(a)** if he is himself a certifying consultant, refer the case to 1 other certifying consultant (who shall be a practising obstetrician or gynaecologist if the operating surgeon is not, and who shall not be the woman's own doctor) with a request that he, together with the operating surgeon, determine, in accordance with section 33, whether or not to authorise an abortion; or
 
@@ -32,6 +32,6 @@
 
 - Section 32: substituted, on 10 July 1978, by section 2(1) of the Contraception, Sterilisation, and Abortion Amendment Act 1978 (1978 No 5).
 - Section 32(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 32(2)(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 32(2)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 32(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 32(7): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
