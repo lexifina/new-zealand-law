@@ -10,4 +10,8 @@
 
   - **(b)** provides the statement to the Authority knowing that it is false or misleading in a material particular.
 
-- **(4)** Every person who commits an offence under subsection (3) is liable on summary conviction to a fine not exceeding $200,000.
+- **(4)** Every person who commits an offence under subsection (3) is liable on conviction to a fine not exceeding $200,000.
+
+## History
+
+- Section 89(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

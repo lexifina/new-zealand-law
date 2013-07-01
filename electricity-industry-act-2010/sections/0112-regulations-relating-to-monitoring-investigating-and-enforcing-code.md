@@ -22,10 +22,14 @@
 
   - **(j)** identifying regulations the breach of which are to be treated as a breach of the Code:
 
-  - **(k)** providing for offences, punishable on summary conviction by a fine not exceeding $20,000, for breaching any regulation made under this section or breaching any order made by the Rulings Panel under the regulations.
+  - **(k)** providing for offences, punishable on conviction by a fine not exceeding $20,000, for breaching any regulation made under this section or breaching any order made by the Rulings Panel under the regulations.
 
 - **(2)** The requirement in subsection (1) to consult with the Authority does not apply to the first regulations made under this section if—
 
   - **(a)** the regulations largely correspond to Parts 4 to 8 of the Electricity Governance Regulations 2003, adapted as necessary for consistency with this Act; and
 
   - **(b)** the Minister or the Electricity Commission has consulted with interested parties on any material changes.
+
+## History
+
+- Section 112(1)(k): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

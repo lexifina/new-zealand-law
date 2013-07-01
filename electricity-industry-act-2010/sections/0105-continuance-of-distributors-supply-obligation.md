@@ -14,7 +14,7 @@
 
 - **(3)** The obligation in subsection (2) is subject to anything to the contrary in the Electricity Act 1992, any regulations made under section 169 of that Act, or any written agreement, entered into before this section comes into force, between the distributor and a landowner who is, or would be but for the agreement, affected by the obligation.
 
-- **(4)** A distributor who is obliged under subsection (2) to supply line function services or electricity from an alternative source to a place commits an offence, and is liable on summary conviction to a fine not exceeding $10,000 and to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues, if the distributor,—
+- **(4)** A distributor who is obliged under subsection (2) to supply line function services or electricity from an alternative source to a place commits an offence, and is liable on conviction to a fine not exceeding $10,000 and to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues, if the distributor,—
 
   - **(a)** having been made aware that supply to the place has ceased in the circumstances described in section 106(2)(a), fails to resume supply as soon as is reasonable in the circumstances; or
 
@@ -25,3 +25,7 @@
   **landowner**, in relation to a place, means a person who owns the lines or electrical installations at the place, being lines or electrical installations to which a distributor's lines are connected
 
   **supplying electricity from an alternative source** means supplying a place with electricity from a source other than a distributor's network, and includes, if necessary, supplying the associated line function services to deliver that electricity.
+
+## History
+
+- Section 105(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

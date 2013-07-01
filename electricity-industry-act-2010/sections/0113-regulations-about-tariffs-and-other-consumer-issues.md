@@ -22,7 +22,7 @@
 
   - **(f)** regulate the rate of change in the prices charged to consumers supplied with electricity from an alternative source under section 105:
 
-  - **(g)** provide for offences, punishable on summary conviction by a fine prescribed by the regulations but not exceeding $100,000, for breaching any regulation made under this section.
+  - **(g)** provide for offences, punishable on conviction by a fine prescribed by the regulations but not exceeding $100,000, for breaching any regulation made under this section.
 
 - **(3)** Regulations made under this section may include any other provisions necessary or desirable for monitoring and enforcing compliance with the regulations.
 
@@ -41,3 +41,7 @@
 - **(6)** If any material is incorporated by reference in the regulations, Schedule 1 applies.
 
 - **(7)** The Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004 are deemed to have been made under this section.
+
+## History
+
+- Section 113(2)(g): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

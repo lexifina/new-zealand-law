@@ -2,7 +2,7 @@
 
 - **(1)** Transpower (other than in its capacity as system operator), and every distributor and retailer, must be a member of the dispute resolution scheme, unless exempt under subsection (3).
 
-- **(2)** A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person knowingly refuses or fails to become a member of the dispute resolution scheme.
+- **(2)** A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person knowingly refuses or fails to become a member of the dispute resolution scheme.
 
 - **(3)** A person need not be a member of a dispute resolution scheme if—
 
@@ -25,3 +25,7 @@
 - **(6)** To avoid doubt, an individual exemption notice issued under subsection (3)(b) is not a regulation for any purpose.
 
 - **(7)** The Ministry must publicise a list of all current class and individual exemptions.
+
+## History
+
+- Section 96(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

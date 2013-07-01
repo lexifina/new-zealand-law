@@ -14,4 +14,8 @@
 
   - **(b)** provides the statement to the Authority knowing that it is false or misleading in a material particular.
 
-- **(6)** Every director who commits an offence under subsection (5) is liable on summary conviction to a fine not exceeding $200,000.
+- **(6)** Every director who commits an offence under subsection (5) is liable on conviction to a fine not exceeding $200,000.
+
+## History
+
+- Section 88(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
