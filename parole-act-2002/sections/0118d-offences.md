@@ -8,8 +8,9 @@
 
   - **(c)** fails to produce any such book, paper, document, record, or thing.
 
-- **(2)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+- **(2)** Every person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
 - Section 118D: inserted, on 1 October 2007, by section 71 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 118D(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

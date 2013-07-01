@@ -24,7 +24,7 @@
 
 - **(7)** The Board must give a written copy of every order or determination to the offender who is the subject of the order or determination, along with information about how the offender may exercise any review or appeal rights that he or she has in relation to the order or determination.
 
-- **(8)** Any person who publishes information provided under this section in a form that identifies, or enables the identification of, a victim (as defined in section 4 of the Victims' Rights Act 2002) commits an offence and is liable on summary conviction to,—
+- **(8)** Any person who publishes information provided under this section in a form that identifies, or enables the identification of, a victim (as defined in section 4 of the Victims' Rights Act 2002) commits an offence and is liable on conviction to,—
 
   - **(a)** in the case of an individual, a term of imprisonment not exceeding 3 months or a fine not exceeding $2,000; and
 
@@ -35,4 +35,5 @@
 - Section 13(2)(a): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
 - Section 13(2)(b): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
 - Section 13(5A): inserted, on 1 October 2007, by section 8 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 13(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(8): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

@@ -14,7 +14,7 @@
 
   - **(b)** the manner in which the record is amended.
 
-- **(4)** If the offender is dissatisfied with the outcome of the review, he or she may appeal the review to the court that imposed the sentence, in which case Part 4 of the Summary Proceedings Act 1957, or (as the case may require) Part 13 of the Crimes Act 1961, applies so far as it is applicable and with any necessary modifications, to the appeal.
+- **(4)** If the offender is dissatisfied with the outcome of the review, he or she may appeal the review to the court that imposed the sentence, in which case subpart 4 of Part 6 of the Criminal Procedure Act 2011 applies so far as it is applicable and with any necessary modifications, to the appeal.
 
 - **(5)** An extradition offender or an ICC offender or a MACM offender (as defined in section 93) may exercise the rights in this section to review and appeal a record of pre-sentence detention (as recorded on their relevant certificates) in the same way as any other offender may seek a review and appeal against a determination of the record of pre-sentence detention.
 
@@ -22,4 +22,5 @@
 
 - Section 92(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 92(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 92(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 92(5): amended, on 30 June 2002, by section 18(2) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).

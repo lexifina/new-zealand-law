@@ -16,7 +16,11 @@
 
   - **(c)** in a hospital or secure facility under any of sections 23, 35, 38(2), and 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003:
 
-  - **(d)** in a hospital or secure facility pursuant to an order under section 171(2) of the Summary Proceedings Act 1957:
+  - **(d)** in a hospital or secure facility pursuant to an order under—
+
+    - **(i)** section 171(2) or 184T(3) or (4) of the Summary Proceedings Act 1957; or
+
+    - **(ii)** section 169 of the Criminal Procedure Act 2011:
 
   - **(e)** in a hospital following an application under section 45(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 
@@ -47,7 +51,7 @@
 - Section 91(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(2)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 91(2)(c): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 91(2)(d): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 91(2)(d): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 91(2)(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(4A): inserted, on 30 June 2002, by section 18(1) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Section 91(5)(a): substituted, on 1 October 2007, by section 50(1) of the Parole Amendment Act 2007 (2007 No 28).
