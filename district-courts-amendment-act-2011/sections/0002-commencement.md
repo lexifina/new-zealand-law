@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(2): sections 9, 40, 41, and 44(1) brought into force, on 13 February 2012, by the District Courts Amendment Act 2011 Commencement Order 2011 (SR 2011/386).
+- Section 2(2): sections 9, 40, 41, and 44(1) brought into force, on 13 February 2012, by the District Courts Amendment Act 2011 Commencement Order 2011 (SR 2011/386).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the District Courts Amendment Act 2011.
-The reprint incorporates all the amendments to the Act as at 13 February 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -81,3 +81,5 @@ In outline, the editorial changes made in reprints under the authority of sectio
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
 District Courts Amendment Act 2011 Commencement Order 2011
+
+District Courts Amendment Act (No 2) 2011 (2011 No 88): sections 6(1)(b), 9(1)(b), 11(1)(c)

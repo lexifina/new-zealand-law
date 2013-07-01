@@ -2,7 +2,7 @@
 
 *Made under s 43*
 
-### Child Support Act 1991 (1991 No 142)
+### Child Support Act 1991 (1991 No 142)
 
 Heading to section 183: omit and substitute: *Warrant to seize property*.
 
@@ -26,6 +26,6 @@ Heading to section 10: omit *distress warrant* and substitute *warrant to seize 
 
 Section 10: omit distress warrant and substitute warrant to seize property.
 
-### Sale of Goods Act 1908 (1908 No 168)
+### Sale of Goods Act 1908 (1908 No 168)
 
 Definition of **writ of execution** in section 2(1): omit warrant of distress and substitute warrant to seize property.

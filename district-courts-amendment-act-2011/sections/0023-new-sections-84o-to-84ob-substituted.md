@@ -24,7 +24,7 @@ Section 84O is repealed and the following sections are substituted:
 
 - **(5)** An order made under subsection (3) has effect as if it were a sentence of community work, and the relevant provisions of Part 2 of the Sentencing Act 2002, with any necessary modifications, apply accordingly.
 
-- **(6)** If a District Court, acting under this section, orders a respondent to do community work, the judgment debtor has the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court on an information.
+- **(6)** If a District Court, acting under this section, orders a respondent to do community work, the judgment debtor has the same right of appeal to the High Court against the order as the judgment debtor would have had if the judgment debtor had been convicted and sentenced by the District Court before a Judge alone in relation to a charge.
 
 - **(7)** An order made under subsection (3) does not operate to extinguish or affect the liability of the judgment debtor to pay the judgment debt.
 
@@ -66,6 +66,11 @@ Section 84O is repealed and the following sections are substituted:
 
   - **(c)** the judgment debtor is bailable as of right:
 
-  - **(d)** section 46 of the Summary Proceedings Act 1957 and Parts 1 to 3 of the Bail Act 2000 apply, with any modifications that may be necessary, as if the hearing of the application referred to in subsection (1) were the hearing of a charge:
+  - **(d)** section 168 of the Criminal Procedure Act 2011 and Parts 1 to 3 of the Bail Act 2000 apply, with any modifications that may be necessary, as if the hearing of the application referred to in subsection (1) were the hearing of a charge:
 
   - **(e)** if the judgment debtor cannot practicably be brought immediately before a Judge or Registrar, then any Police employee or any bailiff may take the bail bond of the judgment debtor, and Parts 1 to 3 of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under section 21(1) of that Act.
+
+## History
+
+- Section 23: amended, on 1 July 2013, by section 9(1)(b) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 23: amended, on 1 July 2013, by section 11(1)(c) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).

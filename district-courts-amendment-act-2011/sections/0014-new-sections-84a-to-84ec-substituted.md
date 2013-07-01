@@ -134,7 +134,7 @@ Sections 84A to 84E are repealed and the following sections substituted:
 
   - **(b)** the judgment debtor or relevant officer is bailable as of right:
 
-  - **(c)** section 46 of the Summary Proceedings Act 1957 and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if an appearance at the hearing before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
+  - **(c)** section 168 of the Criminal Procedure Act 2011 and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if an appearance at the hearing before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
 
   - **(d)** if the judgment debtor or relevant officer cannot practicably be brought before a Judge or Registrar, then a Police employee or bailiff may take the bail bond of the judgment debtor or relevant officer, and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if the bail bond were taken by a Police employee under section 21(1) of that Act.
 
@@ -193,3 +193,7 @@ Sections 84A to 84E are repealed and the following sections substituted:
   - **(d)** in a case where a financial statement is filed in the court by 1 party, the other party has not had the opportunity to make representations to the court about the financial statement.
 
 - **(4)** The jurisdiction of the court under this section may be exercised by the Registrar.
+
+## History
+
+- Section 14: amended, on 1 July 2013, by section 6(1)(b) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
