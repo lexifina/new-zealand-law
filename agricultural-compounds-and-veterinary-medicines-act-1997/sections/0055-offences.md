@@ -62,7 +62,7 @@
 
   - **(b)** contravenes any provision of sections 98, 99, 100, 102, 114, 116, and 117.
 
-- **(5)** Notwithstanding anything in the Summary Proceedings Act 1957, any information in respect of any offence against this section may be laid by any person at any time within 4 years after the time when the matter of the information arose.
+- **(5)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this section ends on the date that is 4 years after the date on which the offence was committed.
 
 ## History
 
@@ -86,4 +86,4 @@
 - Section 55(2)(d): amended, on 31 August 2012, by section 12(2)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)(d): amended, on 18 October 2007, by section 30(5)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(3): amended, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
-- Section 55(5): amended, on 18 October 2007, by section 30(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(5): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

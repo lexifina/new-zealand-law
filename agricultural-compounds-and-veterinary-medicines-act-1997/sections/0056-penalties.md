@@ -1,20 +1,20 @@
 # Section 56: Penalties
 
-- **(1)** Every person who commits an offence against subsection (1) of section 55 is liable on summary conviction,—
+- **(1)** Every person who commits an offence against subsection (1) of section 55 is liable on conviction,—
 
   - **(a)** in the case of a natural person, to a term of imprisonment not exceeding 2 years or a fine not exceeding $30,000, or both:
 
   - **(b)** in the case of a corporation, to a fine not exceeding $150,000.
 
-- **(1A)** Every person who commits an offence against section 55(1A) is liable on summary conviction to a term of imprisonment not exceeding 2 years or a fine not exceeding $60,000, or both.
+- **(1A)** Every person who commits an offence against section 55(1A) is liable on conviction to a term of imprisonment not exceeding 2 years or a fine not exceeding $60,000, or both.
 
-- **(2)** Every person who commits an offence against any provision of subsections (2) and (3) of section 55 is liable on summary conviction,—
+- **(2)** Every person who commits an offence against any provision of subsections (2) and (3) of section 55 is liable on conviction,—
 
   - **(a)** in the case of a natural person, to a fine not exceeding $15,000:
 
   - **(b)** in the case of a corporation, to a fine not exceeding $75,000.
 
-- **(3)** Subject to subsection (4), every person who commits an offence against subsection (4) of section 55 is liable on summary conviction to a fine not exceeding $5,000.
+- **(3)** Subject to subsection (4), every person who commits an offence against subsection (4) of section 55 is liable on conviction to a fine not exceeding $5,000.
 
 - **(4)** Where a fine is prescribed by any regulations continued in force by section 110 or section 122 as the penalty that may be imposed for any offence, the fine so prescribed and not the fine prescribed by subsection (3) is the penalty that may be imposed for the offence.
 
@@ -22,5 +22,9 @@
 
 ## History
 
+- Section 56(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(1)(a): substituted, on 18 October 2007, by section 31(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 56(1A): inserted, on 18 October 2007, by section 31(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 56(1A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
