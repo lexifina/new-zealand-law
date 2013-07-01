@@ -168,7 +168,7 @@
 - [Section 96: Trespassing animals](sections/0096-trespassing-animals.md)
 - [Section 97: Damage by fire](sections/0097-damage-by-fire.md)
 - [Section 98: Offences with respect to officers or rangers](sections/0098-offences-with-respect-to-officers-or-rangers.md)
-- [Section 99: Time within which information may be laid](sections/0099-time-within-which-information-may-be-laid.md)
+- [Section 99: Time for filing charging document](sections/0099-time-for-filing-charging-document.md)
 - [Section 100: Stopping and searching of boats](sections/0100-stopping-and-searching-of-boats.md)
 - [Section 100A: Removal of boats in certain circumstances](sections/0100a-removal-of-boats-in-certain-circumstances.md)
 - [Section 101: Proceedings in respect of offences](sections/0101-proceedings-in-respect-of-offences.md)

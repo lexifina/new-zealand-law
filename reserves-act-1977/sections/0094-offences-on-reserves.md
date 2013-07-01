@@ -70,10 +70,10 @@
 
   provided that nothing in any such authorisation shall be deemed to authorise any person to do any act in contravention of the Wildlife Act 1953 or any regulations or Proclamation or notification under that Act.
 
-- **(5)** Where any person commits an offence against subsection (1)(j), the Minister or the Commissioner or the administering body, as the case may be, may cause the removal of any objects deposited or thrown in breach of that subsection, and the cost of that removal shall be assessed by a District Court Judge and shall be recoverable summarily from that person in like manner as a fine.
+- **(5)** Where any person commits an offence against subsection (1)(j), the Minister or the Commissioner or the administering body, as the case may be, may cause the removal of any objects deposited or thrown in breach of that subsection, and the cost of that removal shall be assessed by a District Court Judge and shall be recoverable from that person in like manner as a fine.
 
 - **(6)** Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence, pay twice the full market value of any substance removed from the reserve or pay for the damage done to the reserve, or to any forest, wood, timber, flax, or scrub growing or being thereon; and, in the case of an offence against subsection (1)(a), for the cost of extinguishing the fire and the expenses incurred in investigating the origin of the fire.
-  That value or damage or cost shall be assessed by a District Court Judge, and shall be recoverable summarily in like manner as a fine.
+  That value or damage or cost shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
   The full market value shall be deemed to be that amount which the Crown would have received by way of purchase price if the Crown had removed the substance from the reserve and offered it for sale on reasonable terms.
 
 ## History
@@ -88,5 +88,7 @@
 - Section 94(2)(da): inserted, on 27 December 1983, by section 11 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 94(2)(f): amended, on 1 July 1996, by section 15(3)(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(3): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 94(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 94(5): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 94(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 94(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
