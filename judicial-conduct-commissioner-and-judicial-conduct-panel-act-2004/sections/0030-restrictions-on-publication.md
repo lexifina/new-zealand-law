@@ -20,8 +20,12 @@
 
 - **(5)** A person commits an offence if he or she acts in contravention of any order made under this section by a Panel.
 
-- **(6)** A person who commits an offence against subsection (5) is liable on summary conviction,—
+- **(6)** A person who commits an offence against subsection (5) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $3,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $10,000.
+
+## History
+
+- Section 30(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
