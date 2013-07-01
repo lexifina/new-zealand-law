@@ -4,7 +4,7 @@ The following sections and heading are inserted after section 46B:
 
 ## 46C: Certain children may seek review of parent's or guardian's decision or refusal to give consent
 
-- **(1)** A child of or over the age of 16 years who is affected by a decision or by a refusal of consent by a parent or guardian in an important matter may (unless the child is under the guardianship of the Court) apply to a Family Court Judge who may, if he or she thinks it reasonable in all the circumstances to do so, review the decision or refusal and make any order in respect of it that he or she thinks fit.
+- **(1)** A child of or over the age of 16 years who is affected by a decision or by a refusal of consent by a parent or guardian in an important matter may (unless the child is under the guardianship of the court) apply to a Family Court Judge who may, if he or she thinks it reasonable in all the circumstances to do so, review the decision or refusal and make any order in respect of it that he or she thinks fit.
 
 - **(2)** A consent given by a Family Court Judge under this section has the same effect as if it had been given by the parent or guardian.
 
@@ -21,11 +21,11 @@ The following sections and heading are inserted after section 46B:
 
   - **(b)** take such further steps as in the opinion of the lawyer may assist in promoting reconciliation or, if reconciliation is not possible, conciliation.
 
-- **(2)** Every lawyer who is acting for a spouse, civil union partner, or de facto partner, and who applies to the Court to have set down for hearing any matter in issue between the spouses, civil union partners, or de facto partners under this Act, must certify on the application that he or she has carried out his or her responsibilities under subsection (1).
+- **(2)** Every lawyer who is acting for a spouse, civil union partner, or de facto partner, and who applies to the court to have set down for hearing any matter in issue between the spouses, civil union partners, or de facto partners under this Act, must certify on the application that he or she has carried out his or her responsibilities under subsection (1).
 
-## 46E: Duty of Courts as to reconciliation and conciliation
+## 46E: Duty of courts as to reconciliation and conciliation
 
-In all proceedings under this Act between spouses, civil union partners, or de facto partners for a parenting order, the Court must—
+In all proceedings under this Act between spouses, civil union partners, or de facto partners for a parenting order, the court must—
 
 - **(a)** consider the possibility of a reconciliation between the spouses, civil union partners, or de facto partners, or of conciliation between them on any matter in issue; and
 
@@ -39,7 +39,7 @@ In all proceedings under this Act between spouses, civil union partners, or de f
 
   - **(b)** request a Registrar of a Family Court to arrange mediation in respect of their dispute; or
 
-  - **(c)** apply to a Court for its direction.
+  - **(c)** apply to a court for its direction.
 
 - **(2)** Where a request has been made to a Registrar under subsection (1)(a), the Registrar must, on the completion of the prescribed form by the person making the request, arrange for the matter to be referred to a counsellor.
 
@@ -53,7 +53,7 @@ In all proceedings under this Act between spouses, civil union partners, or de f
 
   - **(b)** the child is under the guardianship of the High Court.
 
-- **(6)** On an application under subsection (1)(c), the Court may make any order relating to the matter it thinks proper.
+- **(6)** On an application under subsection (1)(c), the court may make any order relating to the matter it thinks proper.
 
 ## 46G: Request for counselling by party to agreement or person proposing to enter agreement
 
@@ -75,7 +75,7 @@ In all proceedings under this Act between spouses, civil union partners, or de f
 
 - **(1)** This section applies on the filing of—
 
-  - **(a)** an application under section 46F(1)(c) for a direction of the Court on a guardianship matter:
+  - **(a)** an application under section 46F(1)(c) for a direction of the court on a guardianship matter:
 
   - **(b)** an application under section 48 for a parenting order.
 
@@ -83,15 +83,15 @@ In all proceedings under this Act between spouses, civil union partners, or de f
 
 - **(3)** On receipt of a direction under subsection (2), the Registrar must arrange for the matter to be referred accordingly.
 
-- **(4)** If, not less than 28 days after the date on which the Registrar has arranged for the matter to be referred to a counsellor under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the Court otherwise directs.
+- **(4)** If, not less than 28 days after the date on which the Registrar has arranged for the matter to be referred to a counsellor under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the court otherwise directs.
 
-- **(5)** Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 28 days if the Court, upon application to it, so directs.
+- **(5)** Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 28 days if the court, upon application to it, so directs.
 
 ## 46J: Mediation where proceedings commenced
 
 - **(1)** This section applies on the filing of—
 
-  - **(a)** an application under section 46F(1)(c) for a direction of the Court on a guardianship matter:
+  - **(a)** an application under section 46F(1)(c) for a direction of the court on a guardianship matter:
 
   - **(b)** an application under section 48 for a parenting order.
 
@@ -99,19 +99,19 @@ In all proceedings under this Act between spouses, civil union partners, or de f
 
 - **(3)** On receipt of a direction under subsection (2), the Registrar must arrange for the matter to be referred accordingly.
 
-- **(4)** If, not less than 42 days after the date on which the Registrar has arranged for the matter to be referred to a mediator under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the Court otherwise directs.
+- **(4)** If, not less than 42 days after the date on which the Registrar has arranged for the matter to be referred to a mediator under subsection (3), either party requests that the application proceed, the proceedings must be continued unless the court otherwise directs.
 
-- **(5)** Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 42 days if the Court, upon application to it, so directs.
+- **(5)** Nothing in subsection (4) prevents the continuation of the proceedings before the expiry of 42 days if the court, upon application to it, so directs.
 
 ## 46K: Mediation conference
 
 - **(1)** This section applies where—
 
-  - **(a)** an application is made under section 46F(1)(c) for a direction of the Court on a guardianship matter:
+  - **(a)** an application is made under section 46F(1)(c) for a direction of the court on a guardianship matter:
 
   - **(b)** an application is made under section 48 for a parenting order.
 
-- **(2)** Any party to the proceedings, or a Family Court Judge, may request the Registrar of the Court to arrange for a mediation conference to be convened.
+- **(2)** Any party to the proceedings, or a Family Court Judge, may request the Registrar of the court to arrange for a mediation conference to be convened.
 
 - **(3)** On receiving a request under subsection (2), the Registrar must—
 
@@ -177,13 +177,13 @@ The Family Court Judge who presides over a mediation conference between the part
 
 ## 46P: Counselling for child on making of parenting order or order relating to guardianship matter
 
-- **(1)** The Court may direct a child to attend counselling if the circumstances in subsection (2) exist.
+- **(1)** The court may direct a child to attend counselling if the circumstances in subsection (2) exist.
 
 - **(2)** The circumstances are that—
 
-  - **(a)** the Court is making an order under section 46F(6) or 48(1); and
+  - **(a)** the court is making an order under section 46F(6) or 48(1); and
 
-  - **(b)** the Court considers that the child is in exceptional need of assistance in accepting the terms of the order or in adjusting to any changes resulting from the terms of the order.
+  - **(b)** the court considers that the child is in exceptional need of assistance in accepting the terms of the order or in adjusting to any changes resulting from the terms of the order.
 
 - **(3)** Where a direction is made under this section, the Registrar must arrange for the matter to be referred to a counsellor.
 
@@ -257,11 +257,11 @@ The Family Court Judge who presides over a mediation conference between the part
 
 - **(4)** The Registrar must give a copy of the counsellor's report to each party or to each party's lawyer.
 
-- **(5)** A recommendation made by a counsellor under subsection (3)(c) is not binding on the parties or on the Court.
+- **(5)** A recommendation made by a counsellor under subsection (3)(c) is not binding on the parties or on the court.
 
 ## 46V: Number of sessions of counselling
 
-The number of sessions of counselling to be carried out in respect of a referral under section 46F(2), 46G(3), 46I(3), 46P(3), 46Q(2), or 46ZA(4) must be determined in accordance with such regulations as may be made under this Act, or if no regulations apply, by the Registrar of the Court.
+The number of sessions of counselling to be carried out in respect of a referral under section 46F(2), 46G(3), 46I(3), 46P(3), 46Q(2), or 46ZA(4) must be determined in accordance with such regulations as may be made under this Act, or if no regulations apply, by the Registrar of the court.
 
 ## 46W: Counselling fees and expenses
 
@@ -325,7 +325,7 @@ Fees in respect of counselling services carried out under section 46F(2), 46G(3)
 
 - **(4)** The Registrar must give a copy of the mediator's report to each party or to each party's lawyer.
 
-- **(5)** A recommendation made by a mediator under subsection (3)(c) is not binding on the parties or on the Court.
+- **(5)** A recommendation made by a mediator under subsection (3)(c) is not binding on the parties or on the court.
 
 ## 46Z: Mediation must be held in private
 
@@ -357,7 +357,7 @@ The mediator may from time to time adjourn the mediation.
 
 ## 46ZC: Duration of mediation
 
-The duration of mediation to be carried out under section 46F(3), 46H(3), 46J(3), or 46R(2) must be determined in accordance with such regulations as may be made under this Act or, if no regulations apply, by the Registrar of the Court.
+The duration of mediation to be carried out under section 46F(3), 46H(3), 46J(3), or 46R(2) must be determined in accordance with such regulations as may be made under this Act or, if no regulations apply, by the Registrar of the court.
 
 ## 46ZD: Mediation fees and expenses
 
@@ -379,9 +379,9 @@ Fees in respect of mediation carried out under section 46F(3), 46H(3), 46J(3), o
 
   - **(d)** a request under section 68(4)(b) to attend the hearing of an application under section 68.
 
-- **(2)** On an application for the purpose or on its own initiative, the Court may issue a summons requiring the person to attend before the counsellor or the mediator, or to attend a mediation conference, at a time and place to be specified in the summons.
+- **(2)** On an application for the purpose or on its own initiative, the court may issue a summons requiring the person to attend before the counsellor or the mediator, or to attend a mediation conference, at a time and place to be specified in the summons.
 
-- **(3)** Section 20(1) to (3) and (5) of the Summary Proceedings Act 1957 apply to a summons under this section as if it were a witness summons issued under that section.
+- **(3)** Section 159 of the Criminal Procedure Act 2011 apply to a summons under this section as if it were a witness summons issued under that section.
 
 ## 46ZF: Privilege
 
@@ -401,4 +401,8 @@ Fees in respect of mediation carried out under section 46F(3), 46H(3), 46J(3), o
 
   - **(d)** a consent order made under section 46N(1), or to any proceedings for the review of such an order.
 
-- **(3)** Except to the extent that it is necessary for a counsellor or mediator to do so in the proper discharge of his or her functions, every counsellor and every mediator commits an offence and is liable on summary conviction to a fine not exceeding $500 who discloses to any other person any information, statement, or admission received by or made to him or her in the exercise of his or her functions under this Part.
+- **(3)** Except to the extent that it is necessary for a counsellor or mediator to do so in the proper discharge of his or her functions, every counsellor and every mediator commits an offence and is liable on conviction to a fine not exceeding $500 who discloses to any other person any information, statement, or admission received by or made to him or her in the exercise of his or her functions under this Part.
+
+## History
+
+- Section 8: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2: sections 1–4, 9, and 14–17 brought into force, on 18 May 2009, by the Care of Children Amendment Act 2008 Commencement Order 2009 (SR 2009/77).
+- Section 2: sections 1–4, 9, and 14–17 brought into force, on 18 May 2009, by the Care of Children Amendment Act 2008 Commencement Order 2009 (SR 2009/77).

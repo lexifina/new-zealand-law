@@ -17,7 +17,7 @@
 - [Section 11: Guiding consideration and principles](sections/0011-guiding-consideration-and-principles.md)
 - [Section 12: Sections 65 to 67 repealed](sections/0012-sections-65-to-67-repealed.md)
 - [Section 13: Section 69 repealed](sections/0013-section-69-repealed.md)
-- [Section 14: Counsel to assist Court](sections/0014-counsel-to-assist-court.md)
+- [Section 14: Counsel to assist court](sections/0014-counsel-to-assist-court.md)
 - [Section 15: Reports from other persons](sections/0015-reports-from-other-persons.md)
 - [Section 16: Attendance at hearings generally](sections/0016-attendance-at-hearings-generally.md)
 - [Section 17: New section 139 substituted](sections/0017-new-section-139-substituted.md)
