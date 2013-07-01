@@ -10,9 +10,10 @@
 
 - **(2)** In this section **New Zealand** does not include the harbours and other territorial waters of New Zealand.
 
-- **(3)** Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000 or to both who acts in contravention of subsection (1).
+- **(3)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000 or to both who acts in contravention of subsection (1).
 
 ## History
 
 - Section 16 heading: substituted, on 1 November 1992, by section 5 of the Arms Amendment Act 1992 (1992 No 95).
 - Section 16(1): substituted, on 1 November 1992, by section 5 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 16(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

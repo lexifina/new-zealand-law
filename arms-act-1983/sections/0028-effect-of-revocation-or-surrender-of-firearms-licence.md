@@ -8,8 +8,9 @@
 
 - **(4)** The Minister of Finance shall pay out of a Crown Bank Account compensation for the value of all firearms, pistols, or restricted weapons delivered to a member of the Police under this section and which have become the property of the Crown as hereinbefore provided.
 
-- **(5)** Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
+- **(5)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who contravenes subsection (1).
 
 ## History
 
 - Section 28(4): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 28(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -1,6 +1,6 @@
 # Section 43B: Restriction on sales of ammunition
 
-- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who sells or supplies ammunition for any firearm or restricted weapon to a person who is not—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who sells or supplies ammunition for any firearm or restricted weapon to a person who is not—
 
   - **(a)** the holder of a firearms licence; or
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 43B: inserted, on 1 November 1992, by section 21 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 43B(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

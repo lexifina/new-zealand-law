@@ -1,6 +1,6 @@
 # Section 44: Selling or supplying pistol, military style semi-automatic firearm, or restricted weapon to person who does not hold permit to import or to procure
 
-- **(1)** Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who sells or supplies a pistol, military style semi-automatic firearm, or restricted weapon to any person other than a person who is authorised—
+- **(1)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who sells or supplies a pistol, military style semi-automatic firearm, or restricted weapon to any person other than a person who is authorised—
 
   - **(a)** by a permit issued for the purposes of section 16(1) to bring or cause to be brought or sent into New Zealand that pistol, military style semi-automatic firearm, or restricted weapon; or
 
@@ -30,5 +30,6 @@
 
 - Section 44 heading: substituted, on 1 November 1992, by section 22 of the Arms Amendment Act 1992 (1992 No 95).
 - Section 44(1): substituted, on 1 November 1992, by section 22(1) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 44(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 44(2): substituted, on 1 November 1992, by section 22(1) of the Arms Amendment Act 1992 (1992 No 95).
 - Regulation 44(4): amended, on 1 November 1992, by section 22(2) of the Arms Amendment Act 1992 (1992 No 95).

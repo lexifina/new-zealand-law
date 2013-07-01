@@ -12,6 +12,10 @@
 
   may appeal under section 62 against the requirement, and that section shall apply accordingly with all necessary modifications.
 
-- **(4)** Every owner of a firearm or pistol commits an offence and is liable on summary conviction to a fine not exceeding $500 who fails to comply with a notice given to him under subsection (2) in respect of that firearm or pistol.
+- **(4)** Every owner of a firearm or pistol commits an offence and is liable on conviction to a fine not exceeding $500 who fails to comply with a notice given to him under subsection (2) in respect of that firearm or pistol.
 
 - **(5)** Nothing in this section applies in respect of an antique firearm.
+
+## History
+
+- Section 59(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

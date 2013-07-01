@@ -1,6 +1,6 @@
 # Section 50: Unlawful possession of pistol, military style semi-automatic firearm, or restricted weapon
 
-- **(1)** Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who—
+- **(1)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $4,000 or to both who—
 
   - **(a)** is in possession of a pistol and is not a person authorised or permitted, expressly or by implication, by or pursuant to this Act, to be in possession of that pistol; or
 
@@ -35,5 +35,6 @@
 ## History
 
 - Section 50 heading: substituted, on 1 November 1992, by section 27 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 50(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 50(1)(c): added, on 1 November 1992, by section 27(1) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 50(3): substituted, on 1 November 1992, by section 27(2) of the Arms Amendment Act 1992 (1992 No 95).

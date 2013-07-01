@@ -6,4 +6,8 @@
 
 - **(3)** Any person required, under this section, to surrender an airgun or antique firearm may appeal under section 62 against the requirement, and that section shall apply accordingly with all necessary modifications.
 
-- **(4)** Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who fails to comply with a notice given to him pursuant to subsection (1).
+- **(4)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who fails to comply with a notice given to him pursuant to subsection (1).
+
+## History
+
+- Section 41(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

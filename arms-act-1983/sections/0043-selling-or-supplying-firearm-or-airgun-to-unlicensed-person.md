@@ -1,6 +1,6 @@
 # Section 43: Selling or supplying firearm or airgun to unlicensed person
 
-- **(1)** Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
+- **(1)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000 or to both who—
 
   - **(a)** sells or supplies a firearm (other than a pistol, military style semi-automatic firearm, or restricted weapon) to any person who is not the holder of a firearms licence or a dealer's licence or a permit issued for the purposes of section 16(1); or
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 43(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(1)(a): amended, on 1 November 1992, by section 20(a) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 43(3)(a): amended, on 1 November 1992, by section 20(b) of the Arms Amendment Act 1992 (1992 No 95).
