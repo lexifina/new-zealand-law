@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Oaths and Declarations Act 1957.
-The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Policing Act 2008 (2008 No 72): section 130(4)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
@@ -122,7 +124,7 @@ Judicature Amendment Act 1986 (1986 No 93): section 7(1)
 
 Acts Interpretation Amendment Act 1983 (1983 No 22): section 5(b)
 
-Maori Purposes Act 1982 (1982 No 124): section 5
+Maori Purposes Act 1982 (1982 No 124): section 5(6)
 
 District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 

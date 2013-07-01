@@ -2,7 +2,7 @@
 
 *Made under s 9*
 
-I, AB, of [*insert place of abode and occupation*], solemnly and sincerely declare that [*insert facts*].
+I, AB, of [*place of abode and occupation*], solemnly and sincerely declare that [*insert facts*].
 
 And I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957.
 
