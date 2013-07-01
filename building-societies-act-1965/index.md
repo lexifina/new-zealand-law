@@ -335,8 +335,8 @@
 - [Section 131: Exemptions from stamp duties](sections/0131-exemptions-from-stamp-duties.md) *(repealed)*
 - [Section 132: Offences in relation to property of societies](sections/0132-offences-in-relation-to-property-of-societies.md)
 - [Section 133: False statements in documents](sections/0133-false-statements-in-documents.md)
-- [Section 134: Summary jurisdiction in respect of indictable offences](sections/0134-summary-jurisdiction-in-respect-of-indictable-offences.md)
-- [Section 135: Offences punishable on summary conviction](sections/0135-offences-punishable-on-summary-conviction.md)
+- [Section 134: Summary jurisdiction in respect of indictable offences](sections/0134-summary-jurisdiction-in-respect-of-indictable-offences.md) *(repealed)*
+- [Section 135: Time for filing charging document](sections/0135-time-for-filing-charging-document.md)
 - [Section 136: General penalty for offences](sections/0136-general-penalty-for-offences.md)
 - [Section 137: Regulations](sections/0137-regulations.md)
 - [Section 138: Filing of rules of existing societies with District Registrars of Companies](sections/0138-filing-of-rules-of-existing-societies-with-district-registrars-of-comp.md)

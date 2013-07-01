@@ -30,11 +30,11 @@
 
 - **(6)** The Minister or the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act may, by written notice to that person, require a person for the time being holding the office of Registrar or Deputy Registrar to give a direction under subsection (5); and that person shall comply with any such requirement.
 
-- **(7)** If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable to a fine not exceeding $1,000.
+- **(7)** If any society refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document that the Registrar or authorised person has under that subsection required it to produce, the society commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
-- **(8)** If any officer of a society or other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required that officer or person to produce, that officer or person commits an offence and shall be liable to a fine not exceeding $1,000.
+- **(8)** If any officer of a society or other person refuses or fails to produce for inspection to the Registrar, or to any person authorised by the Registrar for the purposes of subsection (1), any document within the power or control of that officer or person that the Registrar or authorised person has under that subsection required that officer or person to produce, that officer or person commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
-- **(9)** Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1), while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable to a fine not exceeding $1,000.
+- **(9)** Any person who wilfully obstructs or hinders the Registrar, or any person authorised by the Registrar for the purposes of subsection (1), while the Registrar or authorised person is making an inspection, or a record, or taking possession of, or removing any documents pursuant to that subsection, commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
 - **(10)** Nothing in this section limits or affects legal professional privilege.
 
@@ -45,3 +45,6 @@
 - Section 122A(4)(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 122A(5)(b): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 122A(6): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 122A(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 122A(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 122A(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
