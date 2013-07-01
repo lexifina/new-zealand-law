@@ -1,6 +1,6 @@
 # Section 11: When person provides investment planning service
 
-- **(1)** A person (*A*) provides an investment planning service if A designs, or offers to design, a plan for an individual that—
+- **(1)** A person (**A**) provides an investment planning service if A designs, or offers to design, a plan for an individual that—
 
   - **(a)** is based on, or purports to be based on, an analysis of the individual's current and future overall financial situation (which must include his or her investment needs) and identification of the individual's investment goals; and
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 11: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 11: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).

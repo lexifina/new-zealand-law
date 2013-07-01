@@ -8,4 +8,4 @@ A broker must disclose prescribed information to a retail client, in accordance 
 
 ## History
 
-- Section 77E: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 77E: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).

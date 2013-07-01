@@ -8,10 +8,10 @@
 
   - **(b)** a reasonable person in the position of the client would consider that the change would materially affect any of the following decisions by the client:
 
-    - **(i)** to proceed with the broking service by the broker in question (*B*):
+    - **(i)** to proceed with the broking service by the broker in question (**B**):
 
     - **(ii)** to postpone or countermand the performance of a broking service by B.
 
 ## History
 
-- Section 77I: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 77I: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).

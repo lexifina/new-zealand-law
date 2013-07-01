@@ -42,9 +42,9 @@
 
   - **(q)** prescribing the procedure of the disciplinary committee:
 
-  - **(r)** providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of this Act or the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (in addition to any other transitional provisions in those Acts) apply during the whole or any part of the transitional implementation period ending on 30 June 2013:
+  - **(r)**
 
-  - **(s)** providing that, subject to any conditions stated in the regulations, specified provisions of this Act or the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (including definitions), or provisions of other Acts amended by this Act or the Financial Service Providers (Registration and Dispute Resolution) Act 2008, do not apply, or apply with modifications or additions, or both, during the whole or any part of the transitional implementation period ending on 30 June 2013:
+  - **(s)**
 
   - **(t)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
@@ -74,5 +74,7 @@
 
 ## History
 
-- Section 154: substituted, on 1 July 2010, by section 46 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 154: substituted, on 1 July 2010, by section 46 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 154(1)(r): repealed, on 1 July 2013, by section 154(7).
+- Section 154(1)(s): repealed, on 1 July 2013, by section 154(7).
 - Section 154(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -23,4 +23,4 @@
 - Section 88 heading: amended, on 1 May 2011, by section 12(2) of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 88(1): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 88(2): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
-- Section 88(3): amended, on 28 July 2009, by section 9 of the Financial Advisers Amendment Act 2009 (2009 No 24).
+- Section 88(3): amended, on 28 July 2009, by section 9 of the Financial Advisers Amendment Act 2009 (2009 No 24).

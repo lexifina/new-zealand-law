@@ -1,6 +1,6 @@
 # Section 54: Eligibility to be authorised
 
-A person (*A*) is eligible to be authorised if—
+A person (**A**) is eligible to be authorised if—
 
 - **(a)** the FMA is satisfied that—
 
@@ -22,5 +22,5 @@ A person (*A*) is eligible to be authorised if—
 
 - Section 54(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 54(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 54(b)(i): amended, on 1 July 2010, by section 20 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 54(b)(i): amended, on 1 July 2010, by section 20 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 54(b)(ii): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 75D: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 75D: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 75D heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75D(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75D(1)(d): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -1,6 +1,6 @@
 # Section 20F: Who is responsible for financial adviser obligations
 
-- **(1)** If a financial adviser service is provided by a person (*A*) on behalf of the business of another person (*B*), the following persons are treated as the financial adviser having the financial adviser obligation under this Act:
+- **(1)** If a financial adviser service is provided by a person (**A**) on behalf of the business of another person (**B**), the following persons are treated as the financial adviser having the financial adviser obligation under this Act:
 
   - **(a)** if it is a personalised service provided to a retail client (unless paragraph (b) applies), both A and B:
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 20F: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 20F: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).

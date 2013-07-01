@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 137K: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137K: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 137K(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -1,6 +1,6 @@
 # Section 77U: Who is responsible for broker obligations
 
-- **(1)** If a broking service is provided by a person (*A*) on behalf of the business of another person (*B*), B (and not A) is treated as the broker having the broker obligations under this Act.
+- **(1)** If a broking service is provided by a person (**A**) on behalf of the business of another person (**B**), B (and not A) is treated as the broker having the broker obligations under this Act.
 
 - **(2)** If B has a broker obligation under subsection (1)—
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 77U: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 77U: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).

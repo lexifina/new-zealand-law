@@ -29,11 +29,11 @@
 
 #### Subpart 1: Key definitions for financial adviser services
 
-> Subpart 1: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Subpart 1: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 
 *What are financial adviser services*
@@ -52,13 +52,13 @@
 
 #### Subpart 1A: Restrictions on providing financial adviser services
 
-> Subpart 1A: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Subpart 1A: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 - [Section 16: Types of financial adviser](sections/0016-types-of-financial-adviser.md)
 
@@ -83,11 +83,11 @@
 
 #### Subpart 2: Financial advisers’ disclosure and conduct obligations
 
-> Heading: substituted, on 1 July 2010, by section 11 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: substituted, on 1 July 2010, by section 11 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: repealed, on 1 July 2010, by section 13 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: repealed, on 1 July 2010, by section 13 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: substituted, on 1 July 2010, by section 19 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: substituted, on 1 July 2010, by section 19 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -167,11 +167,11 @@
 
 #### Subpart 2: Qualifying financial entities
 
-> Heading: repealed, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: repealed, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: repealed, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: repealed, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -213,19 +213,19 @@
 
 ### Part 3A: Brokers' disclosure and conduct obligations
 
-> Part 3A: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Part 3A: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -272,7 +272,7 @@
 
 ### Part 4: How financial advisers and brokers are regulated
 
-> Part 4 heading: amended, on 1 July 2010, by section 25 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Part 4 heading: amended, on 1 July 2010, by section 25 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 - [Section 78: Outline of this Part](sections/0078-outline-of-this-part.md)
 
@@ -346,19 +346,19 @@
 
 #### Subpart 3: Offences
 
-> Heading: substituted, on 1 July 2010, by section 29 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: substituted, on 1 July 2010, by section 29 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: amended, on 1 July 2010, by section 30 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: amended, on 1 July 2010, by section 30 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: amended, on 1 July 2010, by section 32 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: amended, on 1 July 2010, by section 32 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: substituted, on 1 July 2010, by section 36 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: substituted, on 1 July 2010, by section 36 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 37 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 37 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 38(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 38(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: repealed, on 1 July 2010, by section 38(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: repealed, on 1 July 2010, by section 38(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 
 *Offences: Restrictions on providing services and holding out*
@@ -418,17 +418,17 @@
 
 #### Subpart 4: Injunctions, banning orders, and other remedies
 
-> Subpart 4: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Subpart 4: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -471,7 +471,7 @@
 
 > Heading: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
-> Heading: inserted, on 1 July 2010, by section 41 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: inserted, on 1 July 2010, by section 41 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Heading: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -528,7 +528,7 @@
 - [Section 157: Territorial scope](sections/0157-territorial-scope.md)
 - [Section 158: Breach of exemption conditions](sections/0158-breach-of-exemption-conditions.md)
 - [Section 159: Exemption or regulation in respect of specified overseas jurisdictions](sections/0159-exemption-or-regulation-in-respect-of-specified-overseas-jurisdictions.md) *(repealed)*
-- [Section 160: Time for laying information for summary offences](sections/0160-time-for-laying-information-for-summary-offences.md)
+- [Section 160: Time for filing charging document](sections/0160-time-for-filing-charging-document.md)
 - [Section 161: Ministry must review and report on operation of Act](sections/0161-ministry-must-review-and-report-on-operation-of-act.md)
 
 *Other legislation affected*

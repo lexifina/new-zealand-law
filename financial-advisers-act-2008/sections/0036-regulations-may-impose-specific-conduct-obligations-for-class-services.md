@@ -10,4 +10,4 @@ A financial adviser must, when providing a class service to a retail client, com
 
 ## History
 
-- Section 36: substituted, on 1 July 2010, by section 15 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 36: substituted, on 1 July 2010, by section 15 of the Financial Advisers Amendment Act 2010 (2010 No 40).

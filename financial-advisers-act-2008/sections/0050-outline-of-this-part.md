@@ -4,7 +4,7 @@
 
 - **(2)** Subpart 1 describes who is an authorised financial adviser, how a person is authorised, and the powers of the FMA in relation to an authorised financial adviser.
 
-- **(3)** Subpart 2 describes what is a qualifying financial entity (a *QFE*), how an entity achieves QFE status, and the powers of the FMA in relation to a QFE.
+- **(3)** Subpart 2 describes what is a qualifying financial entity (a **QFE**), how an entity achieves QFE status, and the powers of the FMA in relation to a QFE.
 
 ## History
 

@@ -1,8 +1,8 @@
 # Section 9: What is financial adviser service
 
-- **(1)** A person (*A*) provides a financial adviser service if, in the ordinary course of a business, A provides any of the services listed in subsection (3) to a client.
+- **(1)** A person (**A**) provides a financial adviser service if, in the ordinary course of a business, A provides any of the services listed in subsection (3) to a client.
 
-- **(2)** A person (*A*) also provides a financial adviser service if, in the course of business of a financial service provider registered under the FSP Act, A provides any of the services in subsection (3) to a client.
+- **(2)** A person (**A**) also provides a financial adviser service if, in the course of business of a financial service provider registered under the FSP Act, A provides any of the services in subsection (3) to a client.
 
 - **(3)** The services are—
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 9: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 9: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).

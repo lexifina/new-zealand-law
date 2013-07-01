@@ -1,6 +1,6 @@
 # Section 100: Content of disciplinary committee's notice of complaint
 
-The disciplinary committee's notice of complaint to the financial adviser concerned (*A*) must—
+The disciplinary committee's notice of complaint to the financial adviser concerned (**A**) must—
 
 - **(a)** state that the disciplinary committee considers that there is reason to believe that A may have breached the code; and
 
@@ -10,4 +10,4 @@ The disciplinary committee's notice of complaint to the financial adviser concer
 
 ## History
 
-- Section 100: amended, on 28 July 2009, by section 11 of the Financial Advisers Amendment Act 2009 (2009 No 24).
+- Section 100: amended, on 28 July 2009, by section 11 of the Financial Advisers Amendment Act 2009 (2009 No 24).

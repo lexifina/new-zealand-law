@@ -16,5 +16,5 @@ This Act is divided into 6 Parts, which are—
 
 ## History
 
-- Section 4: amended, on 1 July 2010, by section 7(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 4(ca): inserted, on 1 July 2010, by section 7(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 4: amended, on 1 July 2010, by section 7(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 4(ca): inserted, on 1 July 2010, by section 7(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).

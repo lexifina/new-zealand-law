@@ -1,6 +1,6 @@
 # Section 10: When person gives financial advice
 
-- **(1)** A person (*A*) gives financial advice if A makes a recommendation or gives an opinion in relation to acquiring or disposing of (including refraining from acquiring or disposing of) a financial product.
+- **(1)** A person (**A**) gives financial advice if A makes a recommendation or gives an opinion in relation to acquiring or disposing of (including refraining from acquiring or disposing of) a financial product.
 
 - **(2)** Whether or not advice is financial advice for the purposes of this Act is not affected by how the advice is given or communicated.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 10: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 10: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).

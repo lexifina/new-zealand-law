@@ -1,6 +1,6 @@
 # Section 101: Disciplinary committee may discipline authorised financial adviser for breach of code
 
-- **(1)** In this section, *A* is the person who is the subject of the complaint.
+- **(1)** In this section, **A** is the person who is the subject of the complaint.
 
 - **(2)** The disciplinary committee may take any of the actions referred to in subclause (3) if it is satisfied that A has breached the code.
 

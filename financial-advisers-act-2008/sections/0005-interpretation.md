@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 **bank term deposit** means a fixed term deposit product offered by a registered bank in New Zealand
 
-**bonus bond** means a unit in an approved unit trust within the meaning of section 3(1) of the Finance Act (No 2) 1990
+**bonus bond** means a unit in an approved unit trust within the meaning of section 3(1) of the Finance Act (No 2) 1990
 
 **broker** has the meaning set out in section 77A
 
@@ -170,7 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 **exempt provider** means—
 
-- **(a)** a person to whom both of the following 2 subparagraphs apply (an *overseas financial adviser*):
+- **(a)** a person to whom both of the following 2 subparagraphs apply (an **overseas financial adviser**):
 
   - **(i)** the person is not ordinarily resident in New Zealand (within the meaning of section 4 of the Crimes Act 1961) and does not have a place of business in New Zealand; and
 
@@ -354,70 +354,70 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 5 *acting through*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *advertisement*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *approved dispute resolution scheme*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *acting through*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *advertisement*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *approved dispute resolution scheme*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *approved rating agency*: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 5 *associated entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *associated entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *authorised*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 5 *authorised advertisement*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *bonus bond*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *broker*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *broker obligation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *broking service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *building society*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *call building society share* or *call credit union share*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *call debt security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *category 1 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *category 2 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *chartered accountant*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 5 *class of financial products*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *class service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *client*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *client money*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *client property*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *authorised advertisement*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *bonus bond*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *broker*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *broker obligation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *broking service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *building society*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *call building society share* or *call credit union share*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *call debt security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *category 1 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *category 2 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *chartered accountant*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 5 *class of financial products*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *class service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *client*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *client money*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *client property*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *Commissioner for Financial Advisers* or *Commissioner*: repealed, on 1 May 2011, by section 5 of the Financial Advisers Amendment Act 2011 (2011 No 9).
-- Section 5 *conduct obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *controlling owner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *conveyancing practitioner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *credit union*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *disclosure obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *conduct obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *controlling owner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *conveyancing practitioner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *credit union*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *disclosure obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *discretionary investment management service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *entity*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *exempt provider*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *financial adviser service*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *financial planning service*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *financial service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *entity*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *exempt provider*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *financial adviser service*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *financial planning service*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *financial service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 5 *incorporated law firm*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *investment-linked contract of insurance*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *investment planning service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *investment transaction*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *life insurance policy*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *local authority*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *member of a QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *nominated representative*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *non-profit organisation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *on behalf of the business of another person* or *on behalf of another person's business*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *incorporated law firm*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *investment-linked contract of insurance*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *investment planning service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *investment transaction*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *life insurance policy*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *local authority*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *member of a QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *nominated representative*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *non-profit organisation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *on behalf of the business of another person* or *on behalf of another person's business*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *overseas regulator*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 5 *partner entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *personalised service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *product provider*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *promoter*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *QFE* or *qualifying financial entity*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *QFE adviser*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *registered*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *registered legal executive*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *related body corporate*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *related company*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *relevant service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *retail client*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *standard conditions*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *partner entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *personalised service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *product provider*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *promoter*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *QFE* or *qualifying financial entity*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *QFE adviser*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *registered*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *registered legal executive*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *related body corporate*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *related company*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *relevant service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *retail client*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *standard conditions*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *standard conditions*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 5 *statutory officer*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *trust account*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *trustee corporation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *wholesale client*: added, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *statutory officer*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *trust account*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *trustee corporation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *wholesale client*: added, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 164(6): repealed (without coming into force), on 28 July 2009, by section 16 of the Financial Advisers Amendment Act 2009 (2009 No 24).
+- Section 164(6): repealed (without coming into force), on 28 July 2009, by section 16 of the Financial Advisers Amendment Act 2009 (2009 No 24).

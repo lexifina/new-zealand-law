@@ -1,6 +1,6 @@
 # Section 75F: FMA may give QFE direction
 
-- **(1)** This section applies if the FMA has reason to believe that a QFE is in breach of a disclosure or conduct obligation or any obligation under section 76 or 77 (the *obligation*).
+- **(1)** This section applies if the FMA has reason to believe that a QFE is in breach of a disclosure or conduct obligation or any obligation under section 76 or 77 (the **obligation**).
 
 - **(2)** The FMA may give the QFE, and every partner entity of the QFE, notice of its alleged breach and, if the FMA does give a notice of breach, the FMA must also give the QFE a reasonable opportunity to respond.
 
@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 75F: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 75F: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 75F heading: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75F(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75F(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

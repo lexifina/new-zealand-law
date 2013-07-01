@@ -1,6 +1,6 @@
 # Section 59: FMA's powers in relation to default by authorised financial adviser
 
-- **(1)** This section applies if the FMA is satisfied that an authorised financial adviser (*A*)—
+- **(1)** This section applies if the FMA is satisfied that an authorised financial adviser (**A**)—
 
   - **(a)** has ceased to be eligible for authorisation; or
 

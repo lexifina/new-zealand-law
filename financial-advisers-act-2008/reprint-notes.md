@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Financial Advisers Act 2008.
-The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,18 +80,23 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011:
+(2011 No 81): section 413
+
 Financial Advisers Amendment Act 2011
 
 Financial Markets Authority Act 2011 (2011 No 5): sections 82, 84(3), (5)
 
-Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
 
 Financial Advisers Act Commencement Order 2010
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
 Financial Advisers Amendment Act 2010
 
 Financial Advisers Amendment Act 2009
 
 Financial Advisers Act Commencement Order 2008
+
+Financial Advisers Act 2008 (2008 No 91): section 154(7)

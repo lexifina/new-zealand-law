@@ -6,9 +6,9 @@
 
   - **(a)** since the date of the disclosure there has been a material change in any matter that must be disclosed; and
 
-  - **(b)** a reasonable person in the position of the person for whom the financial adviser service is performed (*A*) would consider that the change would materially affect any of the following decisions by A:
+  - **(b)** a reasonable person in the position of the person for whom the financial adviser service is performed (**A**) would consider that the change would materially affect any of the following decisions by A:
 
-    - **(i)** to proceed with a financial adviser service by the financial adviser in question (*B*):
+    - **(i)** to proceed with a financial adviser service by the financial adviser in question (**B**):
 
     - **(ii)** to proceed with financial advice already given by B:
 

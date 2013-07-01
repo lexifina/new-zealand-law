@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 31(2)(c): substituted, on 1 July 2010, by section 12 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 31(2)(c): substituted, on 1 July 2010, by section 12 of the Financial Advisers Amendment Act 2010 (2010 No 40).

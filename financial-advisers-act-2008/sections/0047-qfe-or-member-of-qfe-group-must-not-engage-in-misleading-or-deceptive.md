@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 47: substituted, on 1 July 2010, by section 19 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 47: substituted, on 1 July 2010, by section 19 of the Financial Advisers Amendment Act 2010 (2010 No 40).

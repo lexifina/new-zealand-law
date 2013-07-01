@@ -68,10 +68,10 @@
 
   - **(q)** any other person providing a relevant service in circumstances exempted under the regulations.
 
-- **(2)** If subsection (1) applies to a person (*A*), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
+- **(2)** If subsection (1) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
 - **(3)** In this section, **relevant service** means a service that, but for subsection (1), would be a financial adviser service.
 
 ## History
 
-- Section 14: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 14: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).

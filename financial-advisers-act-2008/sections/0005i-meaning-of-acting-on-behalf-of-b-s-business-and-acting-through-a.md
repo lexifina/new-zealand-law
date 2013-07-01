@@ -1,6 +1,6 @@
 # Section 5I: Meaning of acting on behalf of B's business and acting through A
 
-- **(1)** In this Act, a person (*A*) provides services acting **on behalf of the business of another person** (*B*) or **on behalf of B's business** if—
+- **(1)** In this Act, a person (**A**) provides services acting **on behalf of the business of another person** (**B**) or **on behalf of B's business** if—
 
   - **(a)** A is a director, an employee, or an agent (including a nominated representative or a contractor) of B and is acting within the scope of his or her actual or apparent authority; or
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 5I: inserted, on 1 July 2010, by section 9 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5I: inserted, on 1 July 2010, by section 9 of the Financial Advisers Amendment Act 2010 (2010 No 40).

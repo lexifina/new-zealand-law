@@ -8,4 +8,4 @@ An entity, being the QFE of a QFE group or a partner entity, has a defence to an
 
 ## History
 
-- Section 134A: inserted, on 1 July 2010, by section 36 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 134A: inserted, on 1 July 2010, by section 36 of the Financial Advisers Amendment Act 2010 (2010 No 40).

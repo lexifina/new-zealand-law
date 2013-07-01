@@ -1,6 +1,6 @@
 # Section 61: FMA may give authorised financial adviser direction
 
-- **(1)** This section applies if the FMA has reason to believe that an authorised financial adviser is in breach of the terms and conditions of his or her authorisation (the *terms and conditions*).
+- **(1)** This section applies if the FMA has reason to believe that an authorised financial adviser is in breach of the terms and conditions of his or her authorisation (the **terms and conditions**).
 
 - **(2)** The FMA may give the financial adviser notice of his or her alleged breach and, if the FMA does give a notice of breach, the FMA must also give the financial adviser a reasonable opportunity to respond.
 

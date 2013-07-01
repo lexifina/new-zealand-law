@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 86(4): added, on 1 July 2010, by section 26 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 86(5): added, on 1 July 2010, by section 26 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 86(4): added, on 1 July 2010, by section 26 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 86(5): added, on 1 July 2010, by section 26 of the Financial Advisers Amendment Act 2010 (2010 No 40).

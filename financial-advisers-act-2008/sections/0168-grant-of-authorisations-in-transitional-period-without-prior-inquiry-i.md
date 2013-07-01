@@ -1,6 +1,6 @@
 # Section 168: Grant of authorisations in transitional period without prior inquiry into convictions
 
-- **(1)** In this section, *transitional period* means the period that commences on the commencement of section 55 and ends on the commencement of section 17.
+- **(1)** In this section, **transitional period** means the period that commences on the commencement of section 55 and ends on the commencement of section 17.
 
 - **(2)** In the transitional period, the Commission may authorise a person under section 55 even though it has not yet undertaken or completed its inquiries in relation to section 54(b).
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 168: added, on 1 July 2010, by section 49 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 168: added, on 1 July 2010, by section 49 of the Financial Advisers Amendment Act 2010 (2010 No 40).

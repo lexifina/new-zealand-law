@@ -10,5 +10,5 @@ The status of an associated entity terminates when—
 
 ## History
 
-- Section 72: substituted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 72: substituted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 72(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

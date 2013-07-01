@@ -8,4 +8,4 @@ A standard condition, or a variation or revocation of a standard condition, that
 
 ## History
 
-- Section 147E: inserted, on 1 July 2010, by section 41 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 147E: inserted, on 1 July 2010, by section 41 of the Financial Advisers Amendment Act 2010 (2010 No 40).
