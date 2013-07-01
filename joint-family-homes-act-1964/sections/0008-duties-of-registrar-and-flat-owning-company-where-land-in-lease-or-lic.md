@@ -20,9 +20,9 @@
 
 - **(4)** Where a company contravenes or fails to comply with any of the provisions of paragraphs (b), (d), and (e) of subsection (1),—
 
-  - **(a)** the company commits an offence and is liable on summary conviction to a fine not exceeding $1,000:
+  - **(a)** the company commits an offence and is liable on conviction to a fine not exceeding $1,000:
 
-  - **(b)** every director of the company commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, unless the director shows that—
+  - **(b)** every director of the company commits an offence, and is liable on conviction to a fine not exceeding $1,000, unless the director shows that—
 
     - **(i)** the company took all reasonable and proper steps to ensure that the requirements of the relevant paragraph would be complied with; or
 
@@ -40,3 +40,5 @@
 - Section 8(3): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(3A): inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4): substituted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(4)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

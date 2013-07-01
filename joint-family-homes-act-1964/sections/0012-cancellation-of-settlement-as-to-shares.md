@@ -12,9 +12,9 @@
 
 - **(2)** In a case where a company fails to comply with subsection (1),—
 
-  - **(a)** the company commits an offence and is liable on summary conviction to a fine not exceeding $1,000:
+  - **(a)** the company commits an offence and is liable on conviction to a fine not exceeding $1,000:
 
-  - **(b)** every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $1,000, unless the director shows that—
+  - **(b)** every director of the company commits an offence and is liable on conviction to a fine not exceeding $1,000, unless the director shows that—
 
     - **(i)** the company took all reasonable and proper steps to ensure that the requirements of that subsection would be complied with; or
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 12(2): substituted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 12(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
