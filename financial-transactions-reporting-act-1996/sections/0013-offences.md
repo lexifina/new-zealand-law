@@ -68,7 +68,7 @@
 
     fails, in contravention of section 11(2), to verify the identity of that person as soon as practicable after the financial institution has reasonable grounds to hold that suspicion.
 
-- **(2)** Every financial institution who commits an offence against this section is liable to a fine not exceeding,—
+- **(2)** Every financial institution who commits an offence against this section is liable on conviction to a fine not exceeding,—
 
   - **(a)** in the case of an individual, $20,000:
 
@@ -77,3 +77,4 @@
 ## History
 
 - Section 13(1)(j)(ii)(B): amended, on 1 December 2009, by section 188 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 13(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

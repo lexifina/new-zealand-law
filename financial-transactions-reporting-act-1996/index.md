@@ -100,7 +100,7 @@
 
 *Offences*
 
-- [Section 52: Offences punishable on summary conviction](sections/0052-offences-punishable-on-summary-conviction.md)
+- [Section 52: Offences punishable on summary conviction](sections/0052-offences-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 53: Liability of employers and principals](sections/0053-liability-of-employers-and-principals.md)
 - [Section 54: Directors and officers of bodies corporate](sections/0054-directors-and-officers-of-bodies-corporate.md)
 
