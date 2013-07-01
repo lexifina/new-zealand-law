@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 129(1): amended, on 8 December 2009, by section 87(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 129(1): amended, on 8 December 2009, by section 87(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

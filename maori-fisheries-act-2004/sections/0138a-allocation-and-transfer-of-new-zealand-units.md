@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 138A: inserted, on 8 December 2009, by section 87(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 138A: inserted, on 8 December 2009, by section 87(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

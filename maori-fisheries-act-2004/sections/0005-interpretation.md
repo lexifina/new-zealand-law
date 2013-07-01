@@ -262,4 +262,4 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 5 *settlement assets*: substituted, on 8 December 2009, by section 87(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 5 *settlement assets*: substituted, on 8 December 2009, by section 87(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

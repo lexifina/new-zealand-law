@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Maori Fisheries Act 2004.
-The reprint incorporates all the amendments to the Act as at 16 September 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,11 +80,13 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Maori Fisheries Amendment Act 2011
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
-Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): section 87
+Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57): section 87
 
 Maori Fisheries Amendment Act 2006 (2006 No 78)
 
