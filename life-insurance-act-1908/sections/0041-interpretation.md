@@ -2,17 +2,17 @@
 
 In this Part of this Act, if not inconsistent with the context,—
 
-**Assignment** means an assignment of a policy made in accordance with the provisions of this Part of this Act otherwise than by way of mortgage as herein defined, and includes a surrender to the company issuing it
+**assignment** means an assignment of a policy made in accordance with the provisions of this Part of this Act otherwise than by way of mortgage as herein defined, and includes a surrender to the company issuing it
 
-**Company** means any person or association, whether incorporated or otherwise, not being established under any Act relating to friendly societies, which issues or is liable under policies as herein defined; and includes companies now or hereafter established out of New Zealand as well as those now or hereafter established in New Zealand, and mutual associations as well as proprietary; and also includes the Tower Corporation under the Tower Corporation Act 1990 (P)
+**company** means any person or association, whether incorporated or otherwise, not being established under any Act relating to friendly societies, which issues or is liable under policies as herein defined; and includes companies now or hereafter established out of New Zealand as well as those now or hereafter established in New Zealand, and mutual associations as well as proprietary; and also includes the Tower Corporation under the Tower Corporation Act 1990 (P)
 
 > Company: the reference to the Tower Corporation was substituted, as from 26 July 1990, for a reference to the Government Insurance Commissioner by section 31(5) Tower Corporation Act 1990 (1990 No 2(P)).
 
-**Mortgage** means an instrument made in accordance with the provisions of this Act, and given as security over a policy for the payment, either certainly or contingently, of a sum of money, with or without interest thereon, or for the performance of any condition or agreement
+**mortgage** means an instrument made in accordance with the provisions of this Act, and given as security over a policy for the payment, either certainly or contingently, of a sum of money, with or without interest thereon, or for the performance of any condition or agreement
 
-**Policy** means any contract, so long as such contract remains in force, heretofore or hereafter lawfully entered into by a company, the terms of which are dependent upon the contingencies of human life
+**policy** means any contract, so long as such contract remains in force, heretofore or hereafter lawfully entered into by a company, the terms of which are dependent upon the contingencies of human life
 
-**Policyholder**, **holder of a policy**, and **holder** mean respectively the person for the time being legally entitled to a policy
+**policyholder**, **holder of a policy**, and **holder** mean respectively the person for the time being legally entitled to a policy
 
 **Secretary** means the principal officer for the time being in New Zealand of a company, or any other officer whom the company appoints to act as secretary within the meaning of this Act; and, in respect of all matters under the Tower Corporation Act 1990 (P), means the Tower Corporation and any officer to whom the Commissioner delegates any of his powers, functions, or duties under this Act.
 

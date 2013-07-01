@@ -1,6 +1,6 @@
 # Schedule 21: Memorandum of assignment of policy otherwise than by way of ordinary transfer to be endorsed on policy
 
-*Made under Section 43(7)*
+*Made under s 43(7)*
 
 ## History
 

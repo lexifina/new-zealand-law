@@ -2,9 +2,9 @@
 
 It shall be lawful for any company to issue, on the life of a minor of any age, a policy that provides for the payment of money—
 
-- **(a)** On the expiration of a certain period; or
+- **(a)** on the expiration of a certain period; or
 
-- **(b)** On the attainment of a specified age by the minor in respect of whom the policy is issued.
+- **(b)** on the attainment of a specified age by the minor in respect of whom the policy is issued.
 
 ## History
 

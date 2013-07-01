@@ -4,7 +4,7 @@
 
 - **(2)** A policy of insurance effected by any person on his or her own life, and expressed to be for the benefit of his or her spouse, de facto partner (whether of the same or different sex), or his or her children, or his or her spouse or de facto partner (whether of the same or different sex) and his or her children, or any of them, shall create a trust in favour of the objects therein named; and the money payable under any such policy shall not, so long as any object of the trust remains unperformed, form part of the estate of the insured or be subject to his or her debts:
 
-  Provided that if it is proved that the policy was effected and the premiums paid with intent to defraud the creditors of the insured, they shall be entitled to receive, out of the money payable under the policy, a sum equal to the premiums so paid.
+  provided that if it is proved that the policy was effected and the premiums paid with intent to defraud the creditors of the insured, they shall be entitled to receive, out of the money payable under the policy, a sum equal to the premiums so paid.
 
 - **(3)** The insured may by the policy, or by any memorandum under his or her hand, appoint a trustee or trustees of the money payable under the policy, and from time to time appoint a new trustee or new trustees thereof; and may make provision for the appointment of a new trustee or new trustees thereof, and for the investment of the money payable under any such policy.
 

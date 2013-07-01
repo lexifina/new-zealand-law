@@ -2,15 +2,15 @@
 
 - **(1)** A policy on the life of a minor who is under the age of 16 years may be effected by any of the following persons:
 
-  - **(a)** The parents or guardians of the minor, or one of them:
+  - **(a)** the parents or guardians of the minor, or one of them:
 
-  - **(b)** A parent or guardian of the minor and the spouse of that parent or guardian, jointly:
+  - **(b)** a parent or guardian of the minor and the spouse of that parent or guardian, jointly:
 
-  - **(c)** Any person who has obtained the consent of a District Court to do so.
+  - **(c)** any person who has obtained the consent of a District Court to do so.
 
 - **(2)** Except as provided in subsection (1) of this section or in section 66A or section 66B or section 67A of this Act or in section 9 of the Minors' Contracts Act 1969, no person may effect a policy on the life of a minor who is under the age of 16 years.
 
-- **(3)** Subsection (1) of this section is subject to sections 67B to 67E of this Act.
+- **(3)** Subsection (1) is subject to sections 67B to 67E.
 
 ## History
 

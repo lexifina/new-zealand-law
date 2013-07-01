@@ -1,3 +1,7 @@
 # Schedule 9: Memorandum of registration of assignment
 
-*Made under Section 43(2)*
+*Made under s 43(2)*
+
+ASSIGNMENT of within policy to______, of______, registered this ______day of______ 19______ at ______o'clock in the ______noon.
+
+______, Secretary

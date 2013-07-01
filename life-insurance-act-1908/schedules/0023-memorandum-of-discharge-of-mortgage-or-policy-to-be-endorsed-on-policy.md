@@ -1,6 +1,6 @@
 # Schedule 23: Memorandum of discharge of mortgage or policy to be endorsed on policy
 
-*Made under Section 50(4)*
+*Made under s 50(4)*
 
 ## History
 
