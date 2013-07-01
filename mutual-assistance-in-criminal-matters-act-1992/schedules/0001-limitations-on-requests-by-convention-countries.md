@@ -154,6 +154,9 @@
 | 30The Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations at New York on 13 April 2005 |  | An offence against the following section of the Terrorism Suppression Act 2002 |  |
 |  | *section* |  | *subject matter* |
 |  | 13E |  | offences involving radioactive material and radioactive devices |
+| 31The Second Protocol to the Hague Convention of 1954 for the Protection of Cultural Property in the Event of Armed Conflict, done at The Hague on 26 March 1999. |  | An offence against the following section of the Cultural Property (Protection in Armed Conflict) Act 2012: |  |
+|  | *section* |  | *subject matter* |
+|  | 7 |  | Serious violations of the Second Protocol. |
 
 > Schedule 1 item 4: amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
@@ -176,6 +179,8 @@
 > Schedule 1 item 29: amended, on 17 August 2011, by section 9 of the Adoption Amendment Act 2011 (2011 No 60).
 
 > Schedule 1 item 30: added, on 20 November 2007, by section 48(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+> Schedule 1 item 31: inserted, on 1 July 2013, by section 47 of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
 
 ## History
 
