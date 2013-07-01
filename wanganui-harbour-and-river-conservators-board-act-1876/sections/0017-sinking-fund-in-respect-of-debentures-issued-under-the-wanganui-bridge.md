@@ -1,4 +1,4 @@
-# Section 17: Sinking fund in respect of debentures issued under The Wanganui Bridge and Wharf Act 1872, to remain vested in Trustees appointed under that Act
+# Section 17: Sinking fund in respect of debentures issued under the Wanganui Bridge and Wharf Act 1872, to remain vested in Trustees appointed under that Act
 
 *[repealed]*
 

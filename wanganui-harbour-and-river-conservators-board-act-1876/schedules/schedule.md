@@ -1,23 +1,23 @@
 # Schedule
 
-Lot A—Twenty-one acres and twenty-eight perches.
+Lot A—21 acres and 28 perches.
 
-Lot B—Eleven acres and twelve perches.
+Lot B—11 acres and 12 perches.
 
-Lot C—Nine acres two roods and thirteen perches.
+Lot C—9 acres 2 roods and 13 perches.
 
-Lot D—One acre three roods and four perches.
+Lot D—1 acre 3 roods and 4 perches.
 
-Lot E—Two acres one rood and four perches.
+Lot E—2 acres 1 rood and 4 perches.
 
-Lot F—Seven acres one rood and twenty-seven perches.
+Lot F—7 acres 1 rood and 27 perches.
 
-Lot G—One acre three roods and thirty-two perches.
+Lot G—1 acre 3 roods and 32 perches.
 
-Lot H—Two hundred acres.
+Lot H—200 acres.
 
-Lot J—One thousand acres.
+Lot J—1 000 acres.
 
-Lot K—Sixty-seven acres.
+Lot K—67 acres.
 
-Lot L—Eight acres.
+Lot L—8 acres.

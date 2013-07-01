@@ -1,4 +1,4 @@
-# Section 52: Repeal of Wanganui River Foreshore Grant Act 1874.
+# Section 52: Repeal of Wanganui River Foreshore Grant Act 1874
 
 *[repealed]*
 

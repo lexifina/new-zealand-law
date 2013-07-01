@@ -7,7 +7,7 @@
 - [Section 1: Short Title](sections/0001-short-title.md) *(repealed)*
 - [Section 2: Interpretation](sections/0002-interpretation.md) *(repealed)*
 
-### Part : Constitution of board.
+### Part : Constitution of board
 
 - [Section 3: Board constituted](sections/0003-board-constituted.md) *(repealed)*
 - [Section 4: Of what persons Board to consist](sections/0004-of-what-persons-board-to-consist.md) *(repealed)*
@@ -41,7 +41,7 @@
 
 ### Part : Provision as to liabilities of Corporation
 
-- [Section 17: Sinking fund in respect of debentures issued under The Wanganui Bridge and Wharf Act 1872, to remain vested in Trustees appointed under that Act](sections/0017-sinking-fund-in-respect-of-debentures-issued-under-the-wanganui-bridge.md) *(repealed)*
+- [Section 17: Sinking fund in respect of debentures issued under the Wanganui Bridge and Wharf Act 1872, to remain vested in Trustees appointed under that Act](sections/0017-sinking-fund-in-respect-of-debentures-issued-under-the-wanganui-bridge.md) *(repealed)*
 - [Section 18: Board to indemnify Corporation from all liabilities in respect of bridge and wharf](sections/0018-board-to-indemnify-corporation-from-all-liabilities-in-respect-of-brid.md) *(repealed)*
 - [Section 19: Disputes as to such liabilities to be referred to Arbitrator appointed by Governor](sections/0019-disputes-as-to-such-liabilities-to-be-referred-to-arbitrator-appointed.md) *(repealed)*
 
@@ -50,7 +50,7 @@
 - [Section 20: Moneys constituting Harbour Fund](sections/0020-moneys-constituting-harbour-fund.md) *(repealed)*
 - [Section 21: Disposal of moneys comprising Harbour Fund](sections/0021-disposal-of-moneys-comprising-harbour-fund.md) *(repealed)*
 
-### Part : Rates and dues.
+### Part : Rates and dues
 
 
 *(1) Tonnage dues.*
@@ -115,8 +115,8 @@
 
 ### Part : Endowments
 
-- [Section 52: Repeal of Wanganui River Foreshore Grant Act 1874.](sections/0052-repeal-of-wanganui-river-foreshore-grant-act-1874.md) *(repealed)*
-- [Section 53: Interpretation of *plan.*](sections/0053-interpretation-of-plan.md)
+- [Section 52: Repeal of Wanganui River Foreshore Grant Act 1874](sections/0052-repeal-of-wanganui-river-foreshore-grant-act-1874.md) *(repealed)*
+- [Section 53: Interpretation of plan](sections/0053-interpretation-of-plan.md)
 - [Section 54: Governor empowered to take portion of lands vested in Board for purposes of public utility](sections/0054-governor-empowered-to-take-portion-of-lands-vested-in-board-for-purpos.md) *(repealed)*
 
 ### Part : Miscellaneous
