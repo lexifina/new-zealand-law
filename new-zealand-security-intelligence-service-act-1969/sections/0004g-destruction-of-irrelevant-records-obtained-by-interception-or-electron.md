@@ -16,7 +16,7 @@
 
   - **(b)** to the gathering of foreign intelligence information essential to security.
 
-- **(3)** Every person who knowingly fails to comply with subsection (1) or (2A) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+- **(3)** Every person who knowingly fails to comply with subsection (1) or (2A) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 ## History
 
@@ -24,4 +24,5 @@
 - Section 4G heading: amended, on 13 July 2011, by section 10(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4G(1): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4G(2A): inserted, on 13 July 2011, by section 10(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4G(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4G(3): amended, on 13 July 2011, by section 10(3) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
