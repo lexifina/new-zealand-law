@@ -20,4 +20,4 @@
 
 - **(3)** In certain circumstances, a person may value closing stock under section EB 23.
 
-*Defined in this Act: closing stock, cost, low-turnover trader*
+*Defined in this Act: closing stock, cost, low-turnover trader, trading stock*

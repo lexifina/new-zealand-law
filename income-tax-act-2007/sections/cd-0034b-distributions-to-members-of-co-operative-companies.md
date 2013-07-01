@@ -10,7 +10,7 @@
 
 ### General rule: co-operative company distributions not dividends
 
-- **(2)** If the requirements in subsection (4) are met, a distribution by a co-operative company, or by a subsidiary, to a member of the co-operative company is not a dividend, to the extent to which the distribution is for their––
+- **(2)** If the requirements in subsection (4) are met, a distribution by a co-operative company, or by a subsidiary, to a member of the co-operative company is not a dividend, to the extent to which the distribution is for their—
 
   - **(a)** transaction shares:
 
@@ -20,7 +20,7 @@
 
 ### Exception: distributions for excess shareholdings
 
-- **(3)** Subsection (2)(c) is ignored,––
+- **(3)** Subsection (2)(c) is ignored,—
 
   - **(a)** for a distribution to a member, if the member holds shares in the co-operative company that—
 
@@ -28,7 +28,7 @@
 
     - **(ii)** may entitle members to enter trading transactions:
 
-  - **(b)** for all distributions to all members, if the constitution of the co-operative company permits any member to hold shares that––
+  - **(b)** for all distributions to all members, if the constitution of the co-operative company permits any member to hold shares that—
 
     - **(i)** are not transaction shares, are not their projected transaction shareholding, and are not limited non-transaction shares; and
 
@@ -36,13 +36,13 @@
 
 ### Requirements
 
-- **(4)** For the purposes of subsection (2), the requirements are––
+- **(4)** For the purposes of subsection (2), the requirements are—
 
   - **(a)** the co-operative company is resident in New Zealand for the period to which the distribution relates; and
 
   - **(b)** the company making the distribution is resident in New Zealand for the period to which the distribution relates; and
 
-  - **(c)** the co-operative company believes on reasonable grounds that the member at the time of the distribution––
+  - **(c)** the co-operative company believes on reasonable grounds that the member at the time of the distribution—
 
     - **(i)** is resident in New Zealand:
 
@@ -68,7 +68,7 @@
 
 ### Meaning of trading transactions
 
-- **(8)** In this section, **trading transactions** means transactions between the member and the co-operative company or subsidiary that are––
+- **(8)** In this section, **trading transactions** means transactions between the member and the co-operative company or subsidiary that are—
 
   - **(a)** the sale and purchase of trading stock of the vendor that is not intangible property; and
 
@@ -76,7 +76,7 @@
 
 ### Companies Act 1993
 
-- **(9)** The 20 working day rule for fixing a date in section 125(2) of the Companies Act 1993 does not apply to members' entitlements to receive distributions that are for transaction shares, projected transaction shareholdings, limited non-transaction shares, or shares described in subsection (3), if––
+- **(9)** The 20 working day rule for fixing a date in section 125(2) of the Companies Act 1993 does not apply to members' entitlements to receive distributions that are for transaction shares, projected transaction shareholdings, limited non-transaction shares, or shares described in subsection (3), if—
 
   - **(a)** the co-operative company or the subsidiary, as the case may be, has given a copy of the election described in subsection (1) to the Registrar of Companies before the relevant distributions are paid; and
 

@@ -24,7 +24,7 @@
 
   - **(b)** would be a member of the financial reporting group referred to in paragraph (a) but for the relevant materiality thresholds.
 
-*Defined in this Act: direct voting interest, New Zealand, New Zealand banking group, registered bank*
+*Defined in this Act: direct voting interest, New Zealand, New Zealand banking group, registered bank, resident*
 
 ## History
 

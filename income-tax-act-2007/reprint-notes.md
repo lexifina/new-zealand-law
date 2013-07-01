@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Income Tax Act 2007.
-The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -134,7 +134,8 @@ Part 2, section 189
 
 Governor-General Act 2010 (2010 No 122): sections 22–25
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–12, 14–93, 95–116, 117(2), (4)–(16), (18)–(35), 118–124
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109):
+Part 2
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 7
 

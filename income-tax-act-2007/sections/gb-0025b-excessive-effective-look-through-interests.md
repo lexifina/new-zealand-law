@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to the extent to which, for an income year,––
+- **(1)** This section applies to the extent to which, for an income year,—
 
   - **(a)** a person (an *owner*) has an effective look-through interest for a look-through company (the *LTC*); and
 

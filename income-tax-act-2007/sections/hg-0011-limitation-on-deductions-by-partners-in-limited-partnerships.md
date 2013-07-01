@@ -69,7 +69,7 @@
 
   - **(a)** *dividend* is the amount that would be the partner's share of the dividend paid by a FIF to the limited partnership, if section CD 36(1) (Foreign investment fund income) were ignored:
 
-  - **(b)** *FIF amount* is––
+  - **(b)** *FIF amount* is—
 
     - **(i)** zero, if subparagraph (ii) does not apply:
 
@@ -101,15 +101,15 @@
 
 - **(12)** In this section,—
 
-  **capital contribution** includes––
+  **capital contribution** includes—
 
   - **(a)** a capital contribution for the purposes of the Limited Partnerships Act 2008:
 
   - **(b)** amounts that the limited partnership is debtor for in relation to the partner, including a loan to the limited partnership and a credit balance in a current account
 
-  **guarantor** means––
+  **guarantor** means—
 
-  - **(a)** a partner, if––
+  - **(a)** a partner, if—
 
     - **(i)** the partner secures the relevant debt by guarantee or indemnity:
 

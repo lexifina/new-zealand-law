@@ -21,7 +21,7 @@
 
 ### Definition of items in formula
 
-- **(4)** In the formula,––
+- **(4)** In the formula,—
 
   - **(a)** *loss balance extinguished* is the loss balance that would have been carried forward to the relevant transitional income year:
 
@@ -31,7 +31,7 @@
 
 ### Exception
 
-- **(5)** Despite subsection (2), a person is denied a deduction for an amount in subsection (3) to the extent to which––
+- **(5)** Despite subsection (2), a person is denied a deduction for an amount in subsection (3) to the extent to which—
 
   - **(a)** it arises from an amount carried forward under subparts IA and IQ (which relate to the treatment of foreign losses); and
 

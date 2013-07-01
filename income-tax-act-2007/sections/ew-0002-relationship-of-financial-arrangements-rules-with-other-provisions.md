@@ -26,4 +26,4 @@
 
   - **(i)** petroleum exploration expenditure.
 
-*Defined in this Act: bloodstock, film, film production expenditure, film right, financial arrangement, financial arrangements rules, income, low-turnover trader, petroleum development expenditure, petroleum exploration expenditure, revenue account property*
+*Defined in this Act: bloodstock, film, film production expenditure, film right, financial arrangement, financial arrangements rules, income, low-turnover trader, petroleum development expenditure, petroleum exploration expenditure, revenue account property, trading stock*

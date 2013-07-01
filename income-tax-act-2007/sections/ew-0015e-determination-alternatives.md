@@ -8,7 +8,7 @@
 
   - **(b)** the method is available under its terms for the person to use; and
 
-  - **(c)** the financial arrangement––
+  - **(c)** the financial arrangement—
 
     - **(i)** is not treated under IFRSs by the person as a hedge; or
 

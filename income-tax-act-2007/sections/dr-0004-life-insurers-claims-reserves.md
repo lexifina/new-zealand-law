@@ -2,7 +2,7 @@
 
 ### No deduction on account of claims
 
-- **(1)** For a life insurer's life insurance policies, the life insurer is denied a deduction relating to the life insurer's outstanding claims or for a claim's expenditure or loss for an income year, except as provided by––
+- **(1)** For a life insurer's life insurance policies, the life insurer is denied a deduction relating to the life insurer's outstanding claims or for a claim's expenditure or loss for an income year, except as provided by—
 
   - **(a)** section EY 24 (Outstanding claims reserving amount: non-participation policies not annuities):
 

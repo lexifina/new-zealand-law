@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when––
+- **(1)** This section applies when—
 
   - **(a)** a person described in subsection (2) has an amount of tax credit remaining for a tax year under section LA 5(4) (Treatment of remaining credits):
 

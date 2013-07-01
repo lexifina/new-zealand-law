@@ -23,7 +23,7 @@
 
     - **(ii)** the total amount allowed in relation to interest payable under a financial arrangement excluded from the total group debt of its New Zealand group under section FE 15:
 
-  - **(ab)** *FRD* is the total amount of dividends paid by the excess debt entity in relation to fixed-rate foreign equity or fixed-rate shares––
+  - **(ab)** *FRD* is the total amount of dividends paid by the excess debt entity in relation to fixed-rate foreign equity or fixed-rate shares—
 
     - **(i)** issued by the entity; and
 

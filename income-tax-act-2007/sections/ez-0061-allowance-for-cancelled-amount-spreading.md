@@ -2,7 +2,7 @@
 
 ### Policyholder base allowable deduction
 
-- **(1)** For an income year that includes 1 July 2010 and later income years, a life insurer may choose, by a notice received by the Commissioner on or before the last day for furnishing a return of income for the relevant income year or within such further time as the Commissioner may allow, that an amount (the *deduction amount*) is included as their policyholder base allowable deduction for the income year, if––
+- **(1)** For an income year that includes 1 July 2010 and later income years, a life insurer may choose, by a notice received by the Commissioner on or before the last day for furnishing a return of income for the relevant income year or within such further time as the Commissioner may allow, that an amount (the *deduction amount*) is included as their policyholder base allowable deduction for the income year, if—
 
   - **(a)** the life insurer has no taxable income, other than in relation to its policyholder base, for the tax year corresponding to the income year, and no taxable income, other than in relation to its policyholder base, for every earlier tax year going back to, and including, the tax year that corresponds with the income year that includes 1 July 2010; and
 

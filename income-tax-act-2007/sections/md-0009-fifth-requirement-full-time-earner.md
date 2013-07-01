@@ -3,7 +3,7 @@
 ### Normally full-time earner
 
 - **(1)** The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally a full-time earner (the *earner*).
-  Also, the earner must––
+  Also, the earner must—
 
   - **(a)** derive income as set out in subsections (2) and (3) as a full-time earner or derive an amount of compensation described in subsection (4); or
 

@@ -57,7 +57,7 @@
 
   - **(a)** *dividend* is the amount that would, under section HB 1, be the person's proportion of the dividend paid by a FIF to the LTC, if section CD 36(1) were ignored:
 
-  - **(b)** *FIF amount* is––
+  - **(b)** *FIF amount* is—
 
     - **(i)** zero, if subparagraph (ii) does not apply:
 
@@ -87,9 +87,9 @@
 
 ### Some definitions
 
-- **(12)** In this section,––
+- **(12)** In this section,—
 
-  **guarantor** means––
+  **guarantor** means—
 
   - **(a)** a person (*person A*) who has an effective look-through interest for the LTC, if—
 

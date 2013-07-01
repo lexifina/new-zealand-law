@@ -2,15 +2,15 @@
 
 ### Threshold for excess debt entity
 
-- **(1)** An excess debt entity must apportion its interest expenditure for an income year under section FE 6 if,––
+- **(1)** An excess debt entity must apportion its interest expenditure for an income year under section FE 6 if,—
 
-  - **(a)** the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), and––
+  - **(a)** the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), and—
 
     - **(i)** the debt percentage of its New Zealand group for the income year is more than 60%; and
 
     - **(ii)** for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group; or
 
-  - **(b)** the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), and––
+  - **(b)** the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), and—
 
     - **(i)** the debt percentage of its New Zealand group for the income year is more than 75%; and
 
@@ -67,7 +67,7 @@
 
 ### Natural persons' worldwide group total assets
 
-- **(1C)** For the purposes of subsection (1B)(a), the total group assets of a natural person's worldwide group under section FE 18 are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of––
+- **(1C)** For the purposes of subsection (1B)(a), the total group assets of a natural person's worldwide group under section FE 18 are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
 
   - **(a)** the natural person; and
 
@@ -113,7 +113,7 @@
 
 ### Threshold for natural person
 
-- **(3)** A natural person must apportion their interest expenditure for an income year under section FE 6 if,––
+- **(3)** A natural person must apportion their interest expenditure for an income year under section FE 6 if,—
 
   - **(a)** they are not described in section FE 2(1)(g), and the debt percentage of their New Zealand group for the income year is more than 60%; or
 

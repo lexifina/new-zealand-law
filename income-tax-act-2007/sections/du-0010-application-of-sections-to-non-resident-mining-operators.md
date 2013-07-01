@@ -2,7 +2,7 @@
 
 ### Sections of this subpart and subpart IS applying to non-resident mining operators
 
-- **(1)** Sections DU 1 to DU 6and IS 1, IS 3, and IS 4 (which relate to the use of tax losses by mining companies) apply, with any necessary modifications, to non-resident mining operators as if non-resident mining operators were mining companies, income from mining were income from a mining venture, mining operations were mining ventures, and associated mining operations were mining ventures.
+- **(1)** Sections DU 1 to DU 6 and IS 1, IS 3, and IS 4 (which relate to the use of tax losses by mining companies) apply, with any necessary modifications, to non-resident mining operators as if non-resident mining operators were mining companies, income from mining were income from a mining venture, mining operations were mining ventures, and associated mining operations were mining ventures.
 
 ### Application of section DU 1
 

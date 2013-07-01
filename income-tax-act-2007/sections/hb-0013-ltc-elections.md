@@ -2,7 +2,7 @@
 
 ### LTC elections
 
-- **(1)** For the purposes of section HB 1, an LTC election (the *election*) is a notice that––
+- **(1)** For the purposes of section HB 1, an LTC election (the *election*) is a notice that—
 
   - **(a)** is signed and dated by a director of the company that becomes a look-through company (the *LTC*) or other agent with appropriate authority; and
 
@@ -22,7 +22,7 @@
 
 ### Time of receipt of LTC elections
 
-- **(3)** For the purposes of section HB 1, the election––
+- **(3)** For the purposes of section HB 1, the election—
 
   - **(a)** must be received by the Commissioner before the start of the income year specified in the election; or
 

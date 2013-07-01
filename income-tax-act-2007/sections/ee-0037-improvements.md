@@ -18,7 +18,7 @@
 
   - **(a)** a person who uses the diminishing value method or the straight-line method for the item that was improved may choose to apply subsection (4) or (5), if paragraph (ab) does not apply:
 
-  - **(ab)** a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if––
+  - **(ab)** a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if—
 
     - **(i)** treating the improvement as an item, section EE 31(2A) does not apply, but section EE 31(3A) does apply; and
 

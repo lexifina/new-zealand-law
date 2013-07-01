@@ -42,7 +42,7 @@
 
 ### Definitions
 
-- **(5)** In this section,––
+- **(5)** In this section,—
 
   - **(a)** *ownership interest* has the same meaning as in section YC 18(6), except that for the purposes of this section, excluded preference shares are ignored:
 

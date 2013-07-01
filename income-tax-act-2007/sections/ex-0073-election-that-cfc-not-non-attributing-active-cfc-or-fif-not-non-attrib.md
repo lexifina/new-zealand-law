@@ -2,7 +2,7 @@
 
 ### Election to have elective attributing CFC
 
-- **(1)** A person (the *interest holder*) may elect by notice to the Commissioner for each accounting period of the election, that—
+- **(1)** A person (the **interest holder**) may elect by notice to the Commissioner for each accounting period of the election, that—
 
   - **(a)** a CFC of the interest holder, in which the interest holder has an income interest of 10% or more, not be a non-attributing active CFC for the interest holder:
 

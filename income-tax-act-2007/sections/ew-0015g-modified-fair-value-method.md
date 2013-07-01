@@ -8,7 +8,7 @@
 
   - **(b)** the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
 
-  - **(c)** the financial arrangement––
+  - **(c)** the financial arrangement—
 
     - **(i)** is not treated under IFRSs by the person as a hedge; or
 

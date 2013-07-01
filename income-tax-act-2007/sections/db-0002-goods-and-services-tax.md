@@ -33,7 +33,7 @@
 
   - **(b)** subsection (2) supplements the general permission; the general limitations still apply.
 
-*Defined in this Act: amount, Commissioner, deduction, depreciable property, depreciation loss, general limitation, general permission, goods, GST, GST payable, income, input tax, output tax, pay, registered person, services, supplement*
+*Defined in this Act: amount, Commissioner, deductible output tax, deduction, depreciable property, depreciation loss, general limitation, general permission, goods, GST, GST payable, income, input tax, output tax, pay, registered person, services, supplement*
 
 ## History
 

@@ -7,7 +7,7 @@
 
 ### Requirements for subsection (2) rate
 
-- **(2A)** This subsection applies, and the rate is 1 of the rates given by subsection (2), if the person––
+- **(2A)** This subsection applies, and the rate is 1 of the rates given by subsection (2), if the person—
 
   - **(a)** acquires the item on or before 20 May 2010; or
 
@@ -39,7 +39,7 @@
 
 ### Requirements for subsection (3) rate
 
-- **(3A)** This subsection applies, and the rate is 1 of the rates given by subsection (3), if subsections (2A) and (2) do not apply and the person––
+- **(3A)** This subsection applies, and the rate is 1 of the rates given by subsection (3), if subsections (2A) and (2) do not apply and the person—
 
   - **(a)** acquires the item after 20 May 2010; or
 
@@ -61,7 +61,7 @@
 
 ### Administrative requirements
 
-- **(4)** For the purposes of subsection (2A)(b), a person must––
+- **(4)** For the purposes of subsection (2A)(b), a person must—
 
   - **(a)** have available for the Commissioner documents dated on or before 20 May 2010 that evidence that the person had, on or before 20 May 2010, decided to purchase or construct the relevant item:
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a natural person, for a period (the *credit period*) in a tax year when the person––
+- **(1)** This section applies for a natural person, for a period (the *credit period*) in a tax year when the person—
 
   - **(a)** is not receiving an income-tested benefit; and
 
@@ -30,7 +30,7 @@
 
 ### Amount of credit
 
-- **(2)** For the credit period, the person has a tax credit equal to the positive amount calculated using the formula––
+- **(2)** For the credit period, the person has a tax credit equal to the positive amount calculated using the formula—
 
 | (person's credit − full year abatement) × credit period months / 12. |
 | --- |

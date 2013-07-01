@@ -48,7 +48,7 @@
 
   - **(j)** a non-Kyoto greenhouse gas unit.
 
-*Defined in this Act: business, depreciable property, emissions unit, excepted financial arrangement, financial arrangement, hire purchase agreement, income, land, lessor, life insurer, non-Kyoto greenhouse gas unit*
+*Defined in this Act: business, depreciable property, emissions unit, excepted financial arrangement, financial arrangement, hire purchase agreement, income, land, lessor, life insurer, non-Kyoto greenhouse gas unit, trading stock*
 
 ## History
 

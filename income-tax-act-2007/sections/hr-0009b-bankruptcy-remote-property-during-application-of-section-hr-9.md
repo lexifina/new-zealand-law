@@ -1,6 +1,6 @@
 # Section HR 9B: Bankruptcy-remote property during application of section HR 9
 
-Despite section HR 9, property that a financial institution holds because of the application of section HR 9 cannot be attached, charged, disposed of, or otherwise used in the payment of its tax debt, except to the extent to which––
+Despite section HR 9, property that a financial institution holds because of the application of section HR 9 cannot be attached, charged, disposed of, or otherwise used in the payment of its tax debt, except to the extent to which—
 
 - **(a)** the tax debt—
 

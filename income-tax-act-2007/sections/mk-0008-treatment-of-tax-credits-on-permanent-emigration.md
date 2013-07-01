@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in the case of a permanent emigration from New Zealand when a person for whom a tax credit has been paid asks their fund provider after their emigration to withdraw or transfer from their KiwiSaver scheme or complying superannuation fund under schedule 1, clause 14 of the KiwiSaver Act 2006 or an equivalent provision.
+- **(1)** This section applies in the case of a permanent emigration from New Zealand when a person for whom a tax credit has been paid asks their fund provider after their emigration to withdraw or transfer from their KiwiSaver scheme or complying superannuation fund under schedule 1, clause 14 of the KiwiSaver Act 2006 for a KiwiSaver scheme or under a provision equivalent to that one for a complying superannuation fund.
 
 ### Payment to Commissioner
 
@@ -22,4 +22,9 @@
 
 ## History
 
+- Section MK 8 heading: amended, on 1 July 2013, by section 115(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MK 8 heading: amended, on 1 July 2013, by section 94(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section MK 8(1): amended, on 1 July 2013, by section 115(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MK 8(1): amended, on 1 July 2013, by section 94(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section MK 8(1): amended, on 1 July 2013, by section 94(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section MK 8(2)(a): amended, on 1 April 2008, by section 131 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

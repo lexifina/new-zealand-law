@@ -16,7 +16,7 @@
 
 - **(3)** Section GC 1(4) does not apply if the disposal is of land with standing timber subject to a right to take timber.
 
-*Defined in this Act: timber*
+*Defined in this Act: timber, trading stock*
 
 ## History
 

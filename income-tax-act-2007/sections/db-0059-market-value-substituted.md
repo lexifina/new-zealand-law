@@ -17,4 +17,4 @@
 - **(3)** Subsection (1) overrides, and subsection (2) supplements, the general permission.
   The general limitations still apply.
 
-*Defined in this Act: deduction, general limitations, general permission, lease*
+*Defined in this Act: deduction, general limitations, general permission, lease, trading stock*

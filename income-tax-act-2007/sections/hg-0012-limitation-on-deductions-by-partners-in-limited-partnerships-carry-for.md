@@ -6,7 +6,7 @@
 
 ### Carry-forward
 
-- **(2)** The partner is allowed a deduction, for an amount for which the partner is denied a deduction under section HG 11, for the income year (the *later income year*) after the one for which it is denied under section HG 11, unless––
+- **(2)** The partner is allowed a deduction, for an amount for which the partner is denied a deduction under section HG 11, for the income year (the *later income year*) after the one for which it is denied under section HG 11, unless—
 
   - **(a)** the limited partnership ceases to be a limited partnership in the later year:
 

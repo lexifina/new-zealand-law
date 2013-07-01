@@ -32,7 +32,7 @@
 
     - **(iii)** in subsection (3)(c)(ii), a reference to a 5% uplift had been replaced by a reference to no uplift.
 
-*Defined in this Act: Maori authority, new company rate person*
+*Defined in this Act: Maori authority, new company rate person, provisional tax liability*
 
 ## History
 

@@ -593,6 +593,7 @@
 
 - [Section CW 28: Pensions](sections/cw-0028-pensions.md)
 - [Section CW 29: Reinvested amounts from foreign superannuation schemes in Australia](sections/cw-0029-reinvested-amounts-from-foreign-superannuation-schemes-in-australia.md)
+- [Section CW 29B: Amounts from Australian complying superannuation schemes reinvested in KiwiSaver schemes](sections/cw-0029b-amounts-from-australian-complying-superannuation-schemes-reinvested-in.md)
 - [Section CW 30: Annuities from Crown Bank Accounts](sections/cw-0030-annuities-from-crown-bank-accounts.md)
 - [Section CW 31: Services for members of Parliament](sections/cw-0031-services-for-members-of-parliament.md)
 - [Section CW 32: Maintenance payments](sections/cw-0032-maintenance-payments.md)

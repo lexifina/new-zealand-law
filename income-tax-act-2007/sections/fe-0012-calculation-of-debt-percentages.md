@@ -26,7 +26,7 @@
 
 ### Membership of company’s worldwide group
 
-- **(5)** For an excess debt entity that is a company, the worldwide group is made up of all companies included as members of the worldwide group under––
+- **(5)** For an excess debt entity that is a company, the worldwide group is made up of all companies included as members of the worldwide group under—
 
   - **(a)** sections FE 31 and FE 32, for an excess debt entity that is not an excess debt outbound company:
 

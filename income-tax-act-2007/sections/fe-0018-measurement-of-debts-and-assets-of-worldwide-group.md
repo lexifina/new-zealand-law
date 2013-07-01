@@ -29,9 +29,9 @@
 
 ### Default percentage
 
-- **(5)** The debt percentage of the worldwide group of an excess debt entity is treated as,––
+- **(5)** The debt percentage of the worldwide group of an excess debt entity is treated as,—
 
-  - **(a)** 54.5454%, if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), and––
+  - **(a)** 54.5454%, if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), and—
 
     - **(i)** the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
 
@@ -39,7 +39,7 @@
 
     - **(iii)** no member of the entity's worldwide group, other than the entity, is not resident in New Zealand; or
 
-  - **(b)** 68.1818%, if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), and––
+  - **(b)** 68.1818%, if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), and—
 
     - **(i)** the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
 

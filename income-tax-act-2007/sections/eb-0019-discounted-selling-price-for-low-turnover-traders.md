@@ -34,7 +34,7 @@
 
   - **(b)** include all costs that sections EB 16 to EB 18 require to be included.
 
-*Defined in this Act: closing stock, cost, financial statements, income year, low-turnover trader, NZIAS 2, turnover*
+*Defined in this Act: closing stock, cost, financial statements, income year, low-turnover trader, NZIAS 2, trading stock, turnover*
 
 ## History
 

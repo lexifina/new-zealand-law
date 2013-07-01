@@ -2,7 +2,7 @@
 
 ### Income
 
-- **(1)** A person has an amount of income for an income year equal to the amount given by the formula in subsection (3) if the income year is one in which the person has,––
+- **(1)** A person has an amount of income for an income year equal to the amount given by the formula in subsection (3) if the income year is one in which the person has,—
 
   - **(a)** on the first day of that year, an effective look-through interest for a look-through company (*LTC*), and the company existed in the previous income year, but was not a look-through company in that previous year:
 
@@ -10,7 +10,7 @@
 
 ### Exclusion
 
-- **(2)** A person does not have income under this section if the income year is 1 of the first or second income year that starts on or after 1 April 2011, and––
+- **(2)** A person does not have income under this section if the income year is 1 of the first or second income year that starts on or after 1 April 2011, and—
 
   - **(a)** the LTC was a qualifying company that first becomes a look-through company for the income year; and
 
@@ -24,7 +24,7 @@
 
 ### Definition of items in formula
 
-- **(4)** In the formula in subsection (3),––
+- **(4)** In the formula in subsection (3),—
 
   - **(a)** *untaxed reserves* is the amount given by the formula in subsection (5):
 

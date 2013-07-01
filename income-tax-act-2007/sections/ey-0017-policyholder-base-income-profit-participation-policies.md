@@ -10,7 +10,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** *asset base gross income* is the amount of annual gross income that the life insurer would have for the policies' asset base, if––
+  - **(a)** *asset base gross income* is the amount of annual gross income that the life insurer would have for the policies' asset base, if—
 
     - **(i)** the life insurer is treated as having no assets other than the asset base; and
 

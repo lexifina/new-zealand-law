@@ -100,7 +100,7 @@
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
 
-*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, share, shareholder, transitional resident, trustee, unit trust*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF income, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, share, shareholder, transitional resident, trustee, unit trust*
 
 ## History
 

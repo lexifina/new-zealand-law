@@ -32,7 +32,7 @@
 
 ### Meaning of PSR period
 
-- **(6)** **PSR period** means, for a policy in the relevant class of policies, a period beginning, continuing or ending in the income year for which––
+- **(6)** **PSR period** means, for a policy in the relevant class of policies, a period beginning, continuing or ending in the income year for which—
 
   - **(a)** premiums payable are level or substantially level, and the period is 1 or more years; or
 

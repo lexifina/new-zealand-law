@@ -1,6 +1,6 @@
 # Section RZ 11: Refunds for life insurers
 
-The Commissioner must refund an amount of tax that a life insurer has paid to the extent to which––
+The Commissioner must refund an amount of tax that a life insurer has paid to the extent to which—
 
 - **(a)** the tax paid gave rise to imputation credits; and
 

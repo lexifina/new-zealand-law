@@ -2,7 +2,7 @@
 
 ### Contribution in money for benefit of employees or past employees
 
-- **(1)** An **employer's superannuation cash contribution** means a superannuation contribution paid in money either to a superannuation fund or under the KiwiSaver Act 2006 to the Commissioner for later payment to a superannuation fund, if the contribution is––
+- **(1)** An **employer's superannuation cash contribution** means a superannuation contribution paid in money either to a superannuation fund or under the KiwiSaver Act 2006 to the Commissioner for later payment to a superannuation fund, if the contribution is—
 
   - **(a)** an employer's superannuation contribution:
 

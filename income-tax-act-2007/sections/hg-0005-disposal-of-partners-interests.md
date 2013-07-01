@@ -16,7 +16,7 @@
 
   - **(b)** **previous payments** is the total amount of consideration paid or payable to the exiting partner for other disposals of some or all of their partner’s interests (the **other interests**) that have occurred in the year before the disposal of the current interests:
 
-  - **(c)** **gross tax value** is the total of––
+  - **(c)** **gross tax value** is the total of—
 
     - **(i)** the value under this Act of the current interests and other interests at the time the relevant interest is disposed of, to the extent to which the interests are revenue account property or depreciable property, or financial arrangments:
 

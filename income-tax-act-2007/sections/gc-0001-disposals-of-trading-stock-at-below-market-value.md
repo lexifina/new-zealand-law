@@ -30,7 +30,7 @@
 
   - **(c)** under a share-lending arrangement, by a share user to a share supplier or by a share supplier to a share user.
 
-*Defined in this Act: amount, associated person, business, relationship agreement, self-assessed adverse event, share, share-lending arrangement, share supplier, share user*
+*Defined in this Act: amount, associated person, business, relationship agreement, self-assessed adverse event, share, share-lending arrangement, share supplier, share user, trading stock*
 
 ## History
 

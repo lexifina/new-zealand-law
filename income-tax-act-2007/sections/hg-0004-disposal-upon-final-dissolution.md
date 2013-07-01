@@ -20,7 +20,7 @@
 
 ### Exclusion: partnerships of persons in marriage, civil union, or de facto relationships
 
-- **(5)** This section does not apply if––
+- **(5)** This section does not apply if—
 
   - **(a)** immediately before the dissolution, there are only 2 partners of the partnership and they are married to each other, in a civil union together, or in a de facto relationship together; and
 

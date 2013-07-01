@@ -94,7 +94,7 @@
 
   - **(a)** *prescribed amount* is $21,216:
 
-  - **(b)** *net family scheme income* is the net family scheme income, calculated using the formula in section ME 3 (Meaning of net family scheme income), for a relationship period containing the entitlement period, of––
+  - **(b)** *net family scheme income* is the net family scheme income, calculated using the formula in section ME 3 (Meaning of net family scheme income), for a relationship period containing the entitlement period, of—
 
     - **(i)** the person; or
 

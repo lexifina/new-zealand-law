@@ -39,7 +39,7 @@
 ### Mining net losses
 
 - **(7)** The general rules do not apply to a net loss of a mining company, a resident mining operator, or a non-resident mining operator to the extent to which the net loss relates to a mining permit area.
-  The provisions that deal with these net losses are sections IS 1 to IS 4and IS 6 (which relate to mining companies’ tax losses).
+  The provisions that deal with these net losses are sections IS 1 to IS 4 and IS 6 (which relate to mining companies’ tax losses).
 
 ### Petroleum net losses
 

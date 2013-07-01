@@ -7,7 +7,7 @@
 
 ### No debit
 
-- **(2)** The debit in subsection (1) does not include––
+- **(2)** The debit in subsection (1) does not include—
 
   - **(a)** a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 

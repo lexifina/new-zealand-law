@@ -17,7 +17,7 @@
 
   - **(b)** the qualifying company has, before the first day of the transitional income year, the tax position in relation to the assets and liabilities, and associated rights and obligations (the *historical tax position*):
 
-  - **(c)** the sole tradership is treated as stepping into the place of the qualifying company, and as having, on and after the first day of the transitional income year,––
+  - **(c)** the sole tradership is treated as stepping into the place of the qualifying company, and as having, on and after the first day of the transitional income year,—
 
     - **(i)** the qualifying company's historical tax position; and
 

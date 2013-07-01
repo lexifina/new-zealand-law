@@ -100,7 +100,7 @@
 
     - **(ii)** are denominated in New Zealand dollars or, under NZIAS 39, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 
-  - **(cb)** an interest in a non-resident if––
+  - **(cb)** an interest in a non-resident if—
 
     - **(i)** the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate foreign equities or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
 

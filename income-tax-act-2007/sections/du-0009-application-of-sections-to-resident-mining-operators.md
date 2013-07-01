@@ -22,6 +22,6 @@
 
 ### Relationship with sections IA 2 to IA 5 and IS 2
 
-- **(5)** Expenditure or loss of a resident mining operator for which it would be allowed a deduction in an income year in the absence of subsection (3) is a tax loss component of the operator in the income year for the purposes of sections IA 2 to IA 5and IS 2 (which relate to the use of tax losses).
+- **(5)** Expenditure or loss of a resident mining operator for which it would be allowed a deduction in an income year in the absence of subsection (3) is a tax loss component of the operator in the income year for the purposes of sections IA 2 to IA 5 and IS 2 (which relate to the use of tax losses).
 
 *Defined in this Act: amount, associated mining operations, deduction, income, income year, loss, mining company, mining operations, mining outgoing excess, prescribed amount, resident mining operator, tax loss component*

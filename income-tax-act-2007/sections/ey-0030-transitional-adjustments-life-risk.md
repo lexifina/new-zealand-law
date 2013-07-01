@@ -3,7 +3,7 @@
 ### When this section applies: treatment of old and new policies
 
 - **(1)** This section applies to life insurance policies described in subsections (2) to (4).
-  For the purposes of this section, a policy (the *new policy*) is treated as being issued at the same time as another policy (the *old policy*) that the new policy replaces, if the replacement is caused by––
+  For the purposes of this section, a policy (the *new policy*) is treated as being issued at the same time as another policy (the *old policy*) that the new policy replaces, if the replacement is caused by—
 
   - **(a)** reinstating the old policy after either a lapse in premium payments or cancellation by the insured, if the new policy comes into force within 90 days of the lapse or cancellation, and the life insurer treats the new policy and old policy the same; or
 
@@ -15,7 +15,7 @@
 
 ### Life insurance policies
 
-- **(2)** This section applies to a life insurance policy, excluding an annuity, a multiple life policy through which the life insurer can look to the individual lives covered, credit card repayment insurance, and a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+- **(2)** This section applies to a life insurance policy, excluding an annuity, a multiple life policy through which the life insurer can look to the individual lives covered, credit card repayment insurance, and a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and—
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
@@ -27,7 +27,7 @@
 
 ### Multiple life policies
 
-- **(3)** This section applies to a multiple life policy through which the life insurer can look to either the individual lives covered or a relevant underlying life insurance policy, if the multiple life policy (the *policy*) is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and––
+- **(3)** This section applies to a multiple life policy through which the life insurer can look to either the individual lives covered or a relevant underlying life insurance policy, if the multiple life policy (the *policy*) is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day for the policy which is issued after that day, and—
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
@@ -41,7 +41,7 @@
 
   - **(d)** the substantial and material terms and conditions of the policy do not change on or after the grandparenting start day; and
 
-  - **(e)** either––
+  - **(e)** either—
 
     - **(i)** to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; or
 
@@ -49,7 +49,7 @@
 
 ### Credit card repayment insurance and workplace group policies
 
-- **(4)** This section applies to a credit card repayment insurance and to a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and––
+- **(4)** This section applies to a credit card repayment insurance and to a workplace group policy, if the policy is issued by the life insurer before the grandparenting start day or if the life insurer receives an application and a deposit in money before the grandparenting start day, and—
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
@@ -63,7 +63,7 @@
 
 - **(5)** The following are the requirements and periods for the purposes of subsections (2)(b), (3)(b), and (4)(b), for a policy:
 
-  - **(a)** for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that––
+  - **(a)** for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that—
 
     - **(i)** starts on the grandparenting start day; and
 
@@ -101,7 +101,7 @@
 
 ### Adjustment
 
-- **(7)** A life insurer has an amount of shareholder base allowable deduction for a policy calculated using the following formula, to the extent to which this section applies for the relevant income year for the policy––
+- **(7)** A life insurer has an amount of shareholder base allowable deduction for a policy calculated using the following formula, to the extent to which this section applies for the relevant income year for the policy—
 
 > premiums − total net reserving amounts − (1.2 × expected death strain).
 
@@ -121,7 +121,7 @@
 
 ### Meaning of cover review period
 
-- **(10)** **Cover review period** means––
+- **(10)** **Cover review period** means—
 
   - **(a)** the relevant income year, if the life insurer has not chosen a different period under paragraph (b):
 
@@ -137,7 +137,7 @@
 
 ### Meaning of grandparenting start day
 
-- **(13)** **Grandparenting start day** means––
+- **(13)** **Grandparenting start day** means—
 
   - **(a)** 1 July 2010, if paragraph (b) does not apply:
 

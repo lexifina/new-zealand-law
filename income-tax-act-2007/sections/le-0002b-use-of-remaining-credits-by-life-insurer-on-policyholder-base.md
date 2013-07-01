@@ -6,7 +6,7 @@
 
 ### Policyholder base allowable deduction
 
-- **(2)** The life insurer has a deduction included as their policyholder base allowable deduction, for the income year corresponding to the tax year after the surplus credit year equal to an amount calculated using the formula––
+- **(2)** The life insurer has a deduction included as their policyholder base allowable deduction, for the income year corresponding to the tax year after the surplus credit year equal to an amount calculated using the formula—
 
 | policyholder remaining credit |
 | --- |
@@ -14,7 +14,7 @@
 
 ### Definition of items in formula
 
-- **(3)** In the formula,––
+- **(3)** In the formula,—
 
   - **(a)** **policyholder remaining credit** is the amount of the tax credit remaining for the surplus credit year under section LA 5(4), but only to the extent to which the amount is for the life insurer's policyholder base:
 

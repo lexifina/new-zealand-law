@@ -8,7 +8,7 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 | tax under table 1 |
 | --- |
-| taxable income. |
+| taxable income: |
 
 - **(a)** **tax under table 1** means the total tax, calculated for each dollar in the person’s taxable income, using table 1:
 
@@ -177,12 +177,12 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 |  | cis not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994. | 0.330 |  |  |
 | 3 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid the interest; and |  |  |  |
-|  | bhas received a payment rate election from the recipient of the interest–– |  |  |  |
+|  | bhas received a payment rate election from the recipient of the interest— |  |  |  |
 |  |  |  | ibefore 1 October 2010, choosing the 0.390 or 0.380 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
 |  |  |  | iion or after 1 October 2010, choosing the 0.330 payment rate. | 0.330 |
 | 4 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid the interest; and |  |  |  |
-|  | bhas received a payment rate election from the recipient of the interest–– |  |  |  |
+|  | bhas received a payment rate election from the recipient of the interest— |  |  |  |
 |  |  |  | ibefore 1 October 2010, choosing the 0.330 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
 |  |  |  | iion or after 1 October 2010, choosing the 0.300 payment rate. | 0.300 |
 | 5 | The payer of the interest— |  |  |  |
@@ -191,18 +191,18 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 |  | cis not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994. | 0.175 |  |  |
 | 6 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid the interest; and |  |  |  |
-|  | bhas received a payment rate election from the recipient of the interest–– |  |  |  |
+|  | bhas received a payment rate election from the recipient of the interest— |  |  |  |
 |  |  |  | ibefore 1 October 2010, choosing the 0.195 or 0.210 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
 |  |  |  | iion or after 1 October 2010, choosing the 0.175 payment rate. | 0.175 |
 | 7 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person, other than a trustee, who is paid the interest; and |  |  |  |
-|  | bhas received a payment rate election from the recipient of the interest–– |  |  |  |
+|  | bhas received a payment rate election from the recipient of the interest— |  |  |  |
 |  |  |  | ibefore 1 October 2010, choosing the 0.125 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
 |  |  |  | iion or after 1 October 2010, choosing the 0.105 payment rate; and |  |
 |  | cthe recipient has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less. | 0.105 |  |  |
 | 8 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which section HC 37 applies; and |  |  |  |
-|  | bhas received a payment rate election from the recipient of the interest–– |  |  |  |
+|  | bhas received a payment rate election from the recipient of the interest— |  |  |  |
 |  |  |  | ibefore 1 October 2010, choosing the 0.125 payment rate, and the payer of the interest is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
 |  |  |  | iion or after 1 October 2010, choosing the 0.105 payment rate. | 0.105 |
 
@@ -252,13 +252,13 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 
 > Schedule 1 part D table 3 row 3: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 1 part D table 3 row 3: amended (with effect on 1 October 2010), on 29 August 2011, by section 136(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 1 part D table 3 row 3: amended (with effect on 1 April 2011), on 29 August 2011, by section 136(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 1 part D table 3 row 3: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Schedule 1 part D table 3 row 4: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 1 part D table 3 row 4: amended (with effect on 1 October 2010), on 29 August 2011, by section 136(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 1 part D table 3 row 4: amended (with effect on 1 April 2011), on 29 August 2011, by section 136(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 1 part D table 3 row 4: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 

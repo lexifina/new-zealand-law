@@ -48,4 +48,4 @@
 
   - **(d)** the item was not first used by the person before 1 April 1994.
 
-*Defined in this Act: acquire, new asset*
+*Defined in this Act: acquire, new asset, trading stock*

@@ -62,7 +62,7 @@
 
   **life financial reinsurance** is a contract that may be life reinsurance under subsection (1)(a), but is not included under subsection (1)(b)
 
-  **financial risk**––
+  **financial risk**—
 
   - **(a)** means risk, whether or not specific to a party to the relevant arrangement relating to risk, that is contingent on a valuation or disposal of financial arrangements, or contingent on profitability or creditworthiness, or contingent on a variable such as future expenditure:
 

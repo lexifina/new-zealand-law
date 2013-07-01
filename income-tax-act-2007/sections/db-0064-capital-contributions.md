@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if,––
+- **(1)** This section applies if,—
 
   - **(a)** a person has derived a capital contribution after 20 May 2010; and
 

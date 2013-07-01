@@ -1,6 +1,6 @@
 # Section EY 22: Shareholder base allowable deductions: profit participation policies
 
-For an income year, a life insurer has shareholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in section EY 21(1) if––
+For an income year, a life insurer has shareholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in section EY 21(1) if—
 
 - **(a)** the life insurer is treated as having no assets other than the asset base; and
 

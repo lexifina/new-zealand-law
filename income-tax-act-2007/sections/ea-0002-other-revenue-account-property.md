@@ -26,4 +26,4 @@
 
   - **(b)** the income year in which the property ceases to exist.
 
-*Defined in this Act: deduction, excepted financial arrangement, film, film right, financial arrangement, income year, lease, pay, petroleum development expenditure, petroleum exploration expenditure, revenue account property, specified lease*
+*Defined in this Act: deduction, excepted financial arrangement, film, film right, financial arrangement, income year, lease, pay, petroleum development expenditure, petroleum exploration expenditure, revenue account property, specified lease, trading stock*

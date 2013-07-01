@@ -34,7 +34,7 @@
 
     - **(ii)** control of a company described in paragraph (e) by any other means:
 
-  - **(g)** a natural person, or a trustee of a trust settled by a New Zealand resident, if the natural person or trustee is resident in New Zealand and has––
+  - **(g)** a natural person, or a trustee of a trust settled by a New Zealand resident, if the natural person or trustee is resident in New Zealand and has—
 
     - **(i)** an income interest in a CFC:
 
@@ -62,7 +62,7 @@
 
 - **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)(e) and (f) do not include interests held by an associated person who is not a member of the group.
 
-*Defined in this Act: associated person, attributable FIF income method, CFC, company, income interest, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
+*Defined in this Act: associated person, attributable FIF income method, CFC, company, FIF, income interest, income year, interest, New Zealand, New Zealand banking group, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
 
 ## History
 

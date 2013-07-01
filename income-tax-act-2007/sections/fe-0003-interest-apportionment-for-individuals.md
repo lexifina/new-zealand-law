@@ -4,7 +4,7 @@
 
 - **(1)** This subpart applies to a natural person or trustee not described in section FE 2(1)(g) with the following modifications:
 
-  - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who––
+  - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who—
 
     - **(i)** are resident in New Zealand; or
 
@@ -12,7 +12,7 @@
 
     - **(iii)** derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
 
-  - **(b)** the worldwide group of the trustee is made up of the trustee and––
+  - **(b)** the worldwide group of the trustee is made up of the trustee and—
 
     - **(i)** the trustee's New Zealand group; and
 
@@ -24,7 +24,7 @@
 
 - **(2)** This subpart applies to a natural person or trustee described in section FE 2(1)(g) with the following modifications:
 
-  - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who are not excess debt outbound companies and are not included in a New Zealand group of an excess debt outbound company, and who––
+  - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who are not excess debt outbound companies and are not included in a New Zealand group of an excess debt outbound company, and who—
 
     - **(i)** are resident in New Zealand; or
 
@@ -32,7 +32,7 @@
 
     - **(iii)** derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
 
-  - **(b)** the worldwide group of the trustee is made up of the trustee and––
+  - **(b)** the worldwide group of the trustee is made up of the trustee and—
 
     - **(i)** the trustee's New Zealand group; and
 

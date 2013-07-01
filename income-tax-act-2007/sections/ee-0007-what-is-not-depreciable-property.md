@@ -22,7 +22,7 @@ The following property is not **depreciable property**:
 
 - **(j)** property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which section DU 6(4) (Depreciation) applies.
 
-*Defined in this Act: building, deduction, depreciable property, dispose, excepted financial arrangement, financial arrangement, own, property*
+*Defined in this Act: building, deduction, depreciable property, dispose, excepted financial arrangement, financial arrangement, own, property, trading stock*
 
 ## History
 

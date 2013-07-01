@@ -2,7 +2,7 @@
 
 ### Calculation of income
 
-- **(1)** For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula––
+- **(1)** For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula—
 
 | other profit |  | × |  | gate |
 | --- | --- | --- | --- | --- |
@@ -57,17 +57,17 @@
 
 ### Meaning of existing business
 
-- **(8)** For the purposes of this section and section EY 29, **existing business** means, for a policy, that it is––
+- **(8)** For the purposes of this section and section EY 29, **existing business** means, for a policy, that it is—
 
   - **(a)** issued on or before 30 June 2009:
 
-  - **(b)** issued after 30 June 2009, if––
+  - **(b)** issued after 30 June 2009, if—
 
     - **(i)** issued on the same substantial and material terms, conditions, and bonus entitlements as profit participation policies that the life insurer issued on or before 30 June 2009, ignoring any annual increase in life insurance cover that is less than 10% or less than annual percentage change in the consumer price index:
 
     - **(ii)** issued as the result of conversion rights in a policy issued on or before 30 June 2009:
 
-  - **(c)** the replacement of another policy (the *replaced policy*) caused by a life insurer being sold, or selling or transferring its rights and obligations under the replaced policy, and––
+  - **(c)** the replacement of another policy (the *replaced policy*) caused by a life insurer being sold, or selling or transferring its rights and obligations under the replaced policy, and—
 
     - **(i)** the replaced policy was existing business under this subsection; and
 

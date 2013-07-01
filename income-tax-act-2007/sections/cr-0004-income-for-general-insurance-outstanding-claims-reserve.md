@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for—
 
-  - **(a)** an insurer who––
+  - **(a)** an insurer who—
 
     - **(i)** uses IFRS 4, Appendix D for general insurance contracts:
 

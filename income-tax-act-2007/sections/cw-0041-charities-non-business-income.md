@@ -30,7 +30,7 @@
 
   - **(a)** a trustee or trustees of a trust, a society, or an institution, registered as a charitable entity under the Charities Act 2005:
 
-  - **(b)** a trustee or trustee of a trust, a society, or an institution (the *entity*), that––
+  - **(b)** a trustee or trustee of a trust, a society, or an institution (the *entity*), that—
 
     - **(i)** has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the Charities Act 2005; and
 

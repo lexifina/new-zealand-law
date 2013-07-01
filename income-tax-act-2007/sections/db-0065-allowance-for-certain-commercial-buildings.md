@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when––
+- **(1)** This section applies when—
 
   - **(a)** a person owns an item that is a commercial building (the *building*), and the building is depreciable property with an annual rate of 0%, in an income year; and
 
@@ -26,7 +26,7 @@
 
 ### Definition of items in formula
 
-- **(3)** In the formula in subsection (2),––
+- **(3)** In the formula in subsection (2),—
 
   - **(a)** *starting pool* is the amount given by the formula in subsection (4):
 
@@ -40,11 +40,11 @@
 
 ### Definition of items in formula
 
-- **(5)** In the formula in subsection (4),––
+- **(5)** In the formula in subsection (4),—
 
   - **(a)** *building atv* is the adjusted tax value of the building that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under subpart EE (Depreciation):
 
-  - **(b)** *fitout atv* is the total adjusted tax value of all items of commercial fit-out that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under subpart EE, if––
+  - **(b)** *fitout atv* is the total adjusted tax value of all items of commercial fit-out that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under subpart EE, if—
 
     - **(i)** the items of commercial fit-out relate to the building and were acquired after the building was acquired; and
 

@@ -22,7 +22,7 @@
 
 - **(4)**
 
-*Defined in this Act: consideration, permit area, petroleum, petroleum miner, petroleum permit*
+*Defined in this Act: consideration, permit area, petroleum, petroleum miner, petroleum mining operations, petroleum permit*
 
 ## History
 

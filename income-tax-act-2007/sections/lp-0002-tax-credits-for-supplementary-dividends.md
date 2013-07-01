@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a company resident in New Zealand pays a dividend and a related supplementary dividend to—
 
-  - **(a)** a non-resident, if––
+  - **(a)** a non-resident, if—
 
     - **(i)** the non-resident has less than a 10% direct voting interest in the company; and
 

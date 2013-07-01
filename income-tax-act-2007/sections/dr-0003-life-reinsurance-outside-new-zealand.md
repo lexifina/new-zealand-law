@@ -2,7 +2,7 @@
 
 ### No deduction
 
-A life insurer is denied a deduction for life reinsurance premiums they incur if the relevant life reinsurance policy,––
+A life insurer is denied a deduction for life reinsurance premiums they incur if the relevant life reinsurance policy,—
 
 - **(a)** was not offered in New Zealand:
 

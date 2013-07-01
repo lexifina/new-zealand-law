@@ -30,7 +30,7 @@
 
 - **(4)** A low-turnover trader who makes a change as described in subsection (3) must keep sufficient details of the change, and the reasons for the change, under section 22 of the Tax Administration Act 1994.
 
-*Defined in this Act: closing stock, cost, generally accepted accounting practice, income tax liability, income year, low-turnover trader, NZIAS 8*
+*Defined in this Act: closing stock, cost, generally accepted accounting practice, income tax liability, income year, low-turnover trader, NZIAS 8, trading stock*
 
 ## History
 

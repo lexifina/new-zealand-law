@@ -17,7 +17,7 @@
 
   - **(b)** the qualifying company or companies has, before the first day of the transitional income year, the relevant tax position in relation to the assets and liabilities, and associated rights and obligations (the *historical tax positions*):
 
-  - **(c)** the partnership is treated as stepping into the place of the qualifying company or companies, and as having, on and after the first day of the transitional income year,––
+  - **(c)** the partnership is treated as stepping into the place of the qualifying company or companies, and as having, on and after the first day of the transitional income year,—
 
     - **(i)** the qualifying company's or companies' historical tax positions; and
 

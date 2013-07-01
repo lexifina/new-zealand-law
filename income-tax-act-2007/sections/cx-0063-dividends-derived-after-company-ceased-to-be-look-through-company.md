@@ -16,7 +16,7 @@
 
 ### Exit dividends
 
-- **(4)** *Exit dividends* is the sum of the amounts that would be dividends if the company, immediately after it ceased to be a look-through company,––
+- **(4)** *Exit dividends* is the sum of the amounts that would be dividends if the company, immediately after it ceased to be a look-through company,—
 
   - **(a)** disposed of all of its property, other than cash, to an unrelated person at market value for cash; and
 

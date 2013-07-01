@@ -2,7 +2,7 @@
 
 ### What is included
 
-- **(1)** For an income year, a life insurer's deduction is included as their shareholder base allowable deduction if it relates to life insurance policies that are not profit participation policies, and it––
+- **(1)** For an income year, a life insurer's deduction is included as their shareholder base allowable deduction if it relates to life insurance policies that are not profit participation policies, and it—
 
   - **(a)** relates to life risk components of premiums and claims, other than for annuities, and is not described in paragraphs (b) to (e):
 
@@ -12,7 +12,7 @@
 
   - **(d)** is a deduction in relation to investment income that is not included as their policyholder base allowable deduction under section EY 16:
 
-  - **(e)** is a premium payback amount, and––
+  - **(e)** is a premium payback amount, and—
 
     - **(i)** section EY 19 applies or has applied to include the original premium as shareholder base income; and
 

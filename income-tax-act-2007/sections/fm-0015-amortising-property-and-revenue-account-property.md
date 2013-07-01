@@ -54,4 +54,4 @@
 
 - **(7)** Company B is treated as allowed the pre-transfer deductions that company A is allowed for amounts of depreciation loss under section EZ 7 or EZ 8, or for an amount of expenditure or loss under another amortisation provision of this Act.
 
-*Defined in this Act: acquire, adjusted tax value, amortising property, amount, company, consolidated group, deduction, depreciation loss, financial arrangement, financial arrangements rules, income, market value, other amortisation provision, pool, revenue account property*
+*Defined in this Act: acquire, adjusted tax value, amortising property, amount, company, consolidated group, deduction, depreciation loss, financial arrangement, financial arrangements rules, income, market value, other amortisation provision, pool, revenue account property, trading stock*

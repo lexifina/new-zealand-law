@@ -4,7 +4,7 @@
 
 - **(1)** This section does not alter or affect a person's tax position in relation to *Determination G22* or the person's litigation of their tax position in relation to *Determination G22*.
   It does not alter or affect the Commissioner's assessment of, or litigation of, that tax position.
-  It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,––
+  It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,—
 
   - **(a)** section EZ 52C applied; and
 
@@ -30,7 +30,7 @@
 
 ### Definition of items in formula
 
-- **(6)** In the formula,––
+- **(6)** In the formula,—
 
   - **(a)** **X** is, for the financial arrangement, an amount equal to the item *s* in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time immediately before the change of spreading method described in section EZ 52C(2):
 

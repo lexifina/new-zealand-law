@@ -16,7 +16,7 @@
 
 ### CFC investments excluded
 
-- **(1B)** If the excess debt entity or another member of the New Zealand group has an investment in a CFC in which the entity or member has an income interest, or an investment in a FIF in which the entity or member has an interest meeting the requirements of section EX 35 (Exemption for interest for FIF resident in Australia) or for which the person uses the attributable FIF income method, the value of the total group assets calculated and measured under this section does not include the value of the investment, except––
+- **(1B)** If the excess debt entity or another member of the New Zealand group has an investment in a CFC in which the entity or member has an income interest, or an investment in a FIF in which the entity or member has an interest meeting the requirements of section EX 35 (Exemption for interest for FIF resident in Australia) or for which the person uses the attributable FIF income method, the value of the total group assets calculated and measured under this section does not include the value of the investment, except—
 
   - **(a)** to the extent to which—
 
@@ -38,7 +38,7 @@
 
 - **(2)** The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
 
-*Defined in this Act: adjusted tax value, amount, attributable FIF income method, CFC, double tax agreement, excess debt entity, FIF, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, non-resident passive income, personal property lease asset, source in New Zealand, specified lease, tax*
+*Defined in this Act: adjusted tax value, amount, attributable FIF income method, CFC, double tax agreement, excess debt entity, FIF, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, non-resident passive income, personal property lease asset, source in New Zealand, specified lease, tax, trading stock*
 
 ## History
 

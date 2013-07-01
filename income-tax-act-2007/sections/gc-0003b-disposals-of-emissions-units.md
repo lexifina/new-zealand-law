@@ -14,13 +14,13 @@
 
   - **(c)** the transfer of a forest land emissions unit—
 
-    - **(i)** from the person (the *transferor*) who receives the unit from the Crown; and
+    - **(i)** from the person (the **transferor**) who receives the unit from the Crown; and
 
-    - **(ii)** to a person (the *transferee*) as a party to a forestry rights agreement as defined in the Forestry Rights Registration Act 1983; and
+    - **(ii)** to a person (the **transferee**) as a party to a forestry rights agreement as defined in the Forestry Rights Registration Act 1983; and
 
     - **(iii)** as required by a provision of the forestry rights agreement relating to the allocation of income or emissions units between the transferor and the transferee.
 
-*Defined in this Act: emissions unit*
+*Defined in this Act: disposal, emissions unit, trading stock*
 
 ## History
 

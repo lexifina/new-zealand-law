@@ -16,7 +16,7 @@ In this Act, unless the context requires otherwise,—
 
 - **(b)** is defined in section HD 18 (Agency in relation to absentees generally) for the purposes of subpart HD (Agents)
 
-**absolute** value means the value irrespective of whether the value’s sign is positive or negative
+**absolute value** means the value irrespective of whether the value’s sign is positive or negative
 
 **ACC** means the Accident Compensation Corporation continued by section 259 of the Accident Compensation Act 2001
 
@@ -166,19 +166,19 @@ In this Act, unless the context requires otherwise,—
 
 **airport operator’s activities** is defined in section HR 7 (Meaning of airport operator’s activities) for the purposes of sections HR 5 and HR 6 (which relate to airport operators)
 
-**amalgamated company** means––
+**amalgamated company** means—
 
 - **(a)** the 1 company that results from and continues after an amalgamation and that may be 1 of the amalgamating companies or a new company:
 
 - **(b)** for an amalgamation of building societies, a building society described as *society B* in the definition of **amalgamation**, paragraph (b)
 
-**amalgamating company** means––
+**amalgamating company** means—
 
 - **(a)** a company that amalgamates with 1 or more other companies under an amalgamation:
 
 - **(b)** for an amalgamation of building societies, a building society described as *society A* or as *society B* in the definition of **amalgamation**, paragraph (b)
 
-**amalgamation** means––
+**amalgamation** means—
 
 - **(a)** an amalgamation to which both of the following apply:
 
@@ -186,7 +186,7 @@ In this Act, unless the context requires otherwise,—
 
   - **(ii)** it causes 2 or more companies to amalgamate and continue as 1 company:
 
-- **(b)** a transfer by a building society (*society A*) of all of its engagements to another building society (*society B*) under section 33 of the Building Societies Act 1965 if––
+- **(b)** a transfer by a building society (*society A*) of all of its engagements to another building society (*society B*) under section 33 of the Building Societies Act 1965 if—
 
   - **(i)** a notice of the transfer (the *notice*) is registered under section 34(3) of the Building Societies Act 1965; and
 
@@ -360,6 +360,8 @@ In this Act, unless the context requires otherwise,—
 
 **Australian approved deposit fund** means an approved deposit fund as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
+**Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
+
 **Australian exempt public sector superannuation scheme** means an exempt public sector superannuation scheme as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
 **Australian financial year** is defined in section CV 8(3) (Regulations:
@@ -433,7 +435,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(d)** does not attribute amounts to investors
 
-**best estimate assumptions** means assumptions about the future that––
+**best estimate assumptions** means assumptions about the future that—
 
 - **(a)** are actuarially determined; and
 
@@ -541,7 +543,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **capital contribution**—
 
-- **(a)** in sections CG 8, DB 64, and EE 48 (which relate to capital contributions), means an amount that––
+- **(a)** in sections CG 8, DB 64, and EE 48 (which relate to capital contributions), means an amount that—
 
   - **(i)** is paid by a person (the *payer*) to a person (the *recipient*) under an agreement between them; and
 
@@ -735,11 +737,11 @@ Australian wine producer rebate) for the purposes of that section
 
 **commercial building** means a building that is not, in part or in whole, a dwelling, unless use as a dwelling is a secondary and minor use
 
-**commercial fit-out** means an item to the extent to which it is––
+**commercial fit-out** means an item to the extent to which it is—
 
 - **(a)** plant attached to a commercial building, but not used inside a dwelling within the commercial building:
 
-- **(b)** attached to, and non-structural in relation to, a building, if the item is not used for weatherproofing the building and––
+- **(b)** attached to, and non-structural in relation to, a building, if the item is not used for weatherproofing the building and—
 
   - **(i)** is not used in relation to, and is not part of, a dwelling within the building; or
 
@@ -1129,7 +1131,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iii)** for the period beginning on 1 July 2007 and ending on the day on which securities are first allotted by the scheme for the person, and for a person who contributes to the scheme before 1 November 2007, the days in the month on which the scheme receives a valid application for membership from the person and the days remaining in the period
 
-**creditor workout**, in relation to a financial arrangement, means––
+**creditor workout**, in relation to a financial arrangement, means—
 
 - **(a)** a compromise, as that term is defined in section 227 of the Companies Act 1993, in writing that, for the parties to the financial arrangement, is binding under Part 14, 15, or 15A of that Act, or is otherwise legally binding, to the extent to which the compromise does not cancel all of a debt:
 
@@ -1450,7 +1452,7 @@ GST) the sum of the following amounts, as applicable:
 
 **double tax agreement** is defined in section BH 1 (Double tax agreements)
 
-**dwelling**––
+**dwelling**—
 
 - **(a)** means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place; but
 
@@ -1652,7 +1654,7 @@ GST) the sum of the following amounts, as applicable:
 
 **engaged in full-time work**
 
-**entering owner**––
+**entering owner**—
 
 - **(a)** means a person who acquires an owner's interests for a look-through company:
 
@@ -2072,7 +2074,7 @@ GST) the sum of the following amounts, as applicable:
 
 **financial institution** means a registered bank or an entity subject to the Deposit Takers (Credit Ratings) Regulations 2009 that must use IFRSs to prepare financial statements and to which section 15 of the Financial Reporting Act 1993 applies
 
-**financial institution special purpose vehicle** means a company or a trustee of a trust that, ignoring section HR 9,––
+**financial institution special purpose vehicle** means a company or a trustee of a trust that, ignoring section HR 9,—
 
 - **(a)** derives no exempt income; and
 
@@ -2084,7 +2086,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** are incidental to the company's or trustees's sole purpose described in paragraph (e); and
 
-- **(d)** either––
+- **(d)** either—
 
   - **(i)** operates to guarantee liabilities of the financial institution or of a company, incorporated in and resident in New Zealand, that is a member of a wholly-owned group of companies which includes the financial institution; or
 
@@ -2798,7 +2800,7 @@ GST) the sum of the following amounts, as applicable:
 
 **increase in savings** is defined in section LZ 12 (Meaning of increase in savings) for the purposes of sections LZ 9 to LZ 11 (which relate to credits for savings in special accounts)
 
-**independent living** means occupancy of a place under an arrangement that––
+**independent living** means occupancy of a place under an arrangement that—
 
 - **(a)** does not have a level of compulsory care:
 
@@ -3202,9 +3204,9 @@ GST) the sum of the following amounts, as applicable:
 
 **life risk** means an actuarially determined risk contingent on human life
 
-**life risk component**––
+**life risk component**—
 
-- **(a)** means––
+- **(a)** means—
 
   - **(i)** for a premium paid under a life insurance policy, the amount of the premium that gives rise to income derived by the life insurer for providing services, including the bearing of life risk:
 
@@ -3360,7 +3362,7 @@ GST) the sum of the following amounts, as applicable:
 
 **long-term bailment** is defined in section EC 27 (Some definitions) for the purposes of subpart EC (Valuation of livestock)
 
-**look-through company** means an entity––
+**look-through company** means an entity—
 
 - **(a)** that is described in paragraph (a) of the definition of *company*; and
 
@@ -3378,9 +3380,9 @@ GST) the sum of the following amounts, as applicable:
 
 **look-through company deduction** is defined in section HB 11(12) (Limitation on deductions by persons with interests in look-through companies)
 
-**look-through counted owner** means, for an entity, a person who––
+**look-through counted owner** means, for an entity, a person who—
 
-- **(a)** is a natural person that––
+- **(a)** is a natural person that—
 
   - **(i)** is not a trustee; and
 
@@ -3388,7 +3390,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** is a natural person who has derived, as beneficiary income of a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years:
 
-- **(c)** is a trustee of a trust that––
+- **(c)** is a trustee of a trust that—
 
   - **(i)** has a look-through interest for the entity or that has a direct or indirect beneficial interest in a look-through interest for the entity, treating co-trustees as 1 person; and
 
@@ -3632,6 +3634,8 @@ GST) the sum of the following amounts, as applicable:
 
   - **(iii)** an amount accounted for under paragraph (b):
 
+  - **(iv)** a superannuation contribution that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme:
+
 - **(b)** an amount received and held for the person by the Commissioner that is an amount to which section 73, 74, or 75 of the KiwiSaver Act 2006 applies, other than—
 
   - **(i)** an employer's superannuation cash contribution made for the person:
@@ -3836,7 +3840,7 @@ GST) the sum of the following amounts, as applicable:
 
 **new business** is defined in section EY 29 (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
 
-**new company tax rate person**,––
+**new company tax rate person**,—
 
 - **(a)** means a person who uses a 28% basic tax rate for the 2011–12 income year or later income years:
 
@@ -4200,7 +4204,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** is defined in section FZ 2(9) (Effect of specified lease on lessor and lessee) for the purposes of sections FZ 2 and FZ 3 (which relate to specified leases)
 
-**outstanding claims reserve** means––
+**outstanding claims reserve** means—
 
 - **(a)** for an insurer who uses IFRS 4, the amount of the insurer's outstanding claims liability for general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies, as that liability is measured under Appendix D, paragraphs 5.1 to 5.2.12 of IFRS 4 for the insurer's financial statements less the amount of reinsurance and non-reinsurance recoveries receivable, as measured for the financial statements:
 
@@ -4709,13 +4713,13 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **prescribed rate of interest** means the rate of interest declared by regulations made under section RA 21(3) (Regulations) to be the rate applying to employment-related loans
 
-**present value (gross)** means––
+**present value (gross)** means—
 
 - **(a)** a present value calculated using the risk-free rate of return as the discount rate, gross of tax; but
 
 - **(b)** face value, if the whole discount period is less than a year
 
-**present value (net)** means––
+**present value (net)** means—
 
 - **(a)** a present value calculated using the risk-free rate of return as the discount rate, net of tax; but
 
@@ -4795,9 +4799,9 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(b)** does not include an issue of shares under a share purchase agreement or a share purchase scheme
 
-**profit participation policy**––
+**profit participation policy**—
 
-- **(a)** means a class of life insurance policy having––
+- **(a)** means a class of life insurance policy having—
 
   - **(i)** a segregated or identifiable asset base; and
 
@@ -4811,7 +4815,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
   - **(ii)** the Commissioner receives a notice of the election before the start of the first income year to which it relates:
 
-- **(c)** does not include a life insurance policy that covers life risk and is––
+- **(c)** does not include a life insurance policy that covers life risk and is—
 
   - **(i)** life reinsurance:
 
@@ -5087,7 +5091,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(bb)** in the definition of **look-through company**, means a person connected with another person by any of the means described in paragraph (a)(i) to (iv):
 
-- **(c)** for the purposes of the definition of **relative** in section 2 of the Securities Act 1978, means a person connected with another person by––
+- **(c)** for the purposes of the definition of **relative** in section 2 of the Securities Act 1978, means a person connected with another person by—
 
   - **(i)** being within the fourth degree of blood relationship to the other:
 
@@ -5338,13 +5342,13 @@ PIE investments and retirement scheme contributions)
 
 - **(b)** is further defined in schedule 28, clause 7 (Requirements for complying fund rules) for the purposes of that schedule
 
-**savings component** means,––
+**savings component** means,—
 
 - **(a)** for a premium paid under a life insurance policy, the actuarially determined amount of the premium that is like the policyholder making an investment and is accounted for as increasing policyholder liabilities:
 
 - **(b)** for a claim payable under a life insurance policy, the actuarially determined amount of the claim that is like the policyholder withdrawing an investment and is accounted for as reducing policyholder liabilities
 
-**savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which––
+**savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which—
 
 - **(a)** is greater than zero; and
 
@@ -5540,11 +5544,11 @@ PIE investments and retirement scheme contributions)
 
 - **(c)** in subparts HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and OE (Branch equivalent tax accounts (BETA)) and OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in section 2 of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
 
-**shareholder agreement**, for a company,––
+**shareholder agreement**, for a company,—
 
 - **(a)** includes an arrangement to which the shareholders of the company are parties, in their capacity as shareholders; but
 
-- **(b)** does not include an arrangement that is––
+- **(b)** does not include an arrangement that is—
 
   - **(i)** the company's constitution:
 
@@ -5826,7 +5830,7 @@ PIE investments and retirement scheme contributions)
 
 **starting date**
 
-**state enterprise** means a person specified in schedule 36, part A (Government enterprises)
+**State enterprise** means a person specified in schedule 36, part A (Government enterprises)
 
 **statutory producer board** means—
 
@@ -6486,11 +6490,11 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** a day in the period starting on 25 December in a year and ending on 15 January (both dates inclusive) in the following year
 
-**working owner** means a person who, in relation to a look-through company that is not wholly or mainly engaged in investing money or in holding, or dealing in, shares, securities, investments, or estates or interests in land, ignoring section HB 1 (Look-through companies are transparent),––
+**working owner** means a person who, in relation to a look-through company that is not wholly or mainly engaged in investing money or in holding, or dealing in, shares, securities, investments, or estates or interests in land, ignoring section HB 1 (Look-through companies are transparent),—
 
 - **(a)** is an owner of the look-through company; and
 
-- **(b)** personally and actively performs duties that––
+- **(b)** personally and actively performs duties that—
 
   - **(i)** are required to be performed in carrying on the business of the look-through company; and
 
@@ -6543,6 +6547,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *attributed PIE income*: inserted, on 1 April 2010, by section 557(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *attributed PIE loss*: inserted, on 1 April 2010, by section 557(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *attribution period*: inserted, on 1 April 2010, by section 557(18) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *Australian complying superannuation scheme*: inserted, on 1 July 2013, by section 117(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *available tax loss* paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by section 130(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *available tax loss* paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by section 130(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *balance date*: amended, on 29 August 2011, by section 130(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -6858,6 +6863,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *member credit contribution*: inserted, on 1 April 2008, by section 135(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *member credit contribution* paragraph (a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *member credit contribution* paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *member credit contribution* paragraph (a)(iv): inserted, on 1 July 2013, by section 117(17) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *member credit contribution* paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *minimum family tax credit*: inserted, on 1 April 2008, by section 550(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *mining permit*: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -7131,7 +7137,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *stapled*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(202) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *stapled debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(202) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *starting date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(203) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *state enterprise*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 *State enterprise*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 *subsidy claim form* paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *subsidy claim form* paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *substituting debenture*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(204) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

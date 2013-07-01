@@ -22,7 +22,7 @@ A payment of a company director’s fee, or an examiner’s fee, or an honorariu
 
 ## 1B
 
-A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by––
+A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by—
 
 - **(a)** a local government elected representative:
 

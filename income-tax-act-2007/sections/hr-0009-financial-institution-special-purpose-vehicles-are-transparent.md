@@ -1,6 +1,6 @@
 # Section HR 9: Financial institution special purpose vehicles are transparent
 
-For the purposes of the liabilities and obligations under an Inland Revenue Act of a financial institution described in the definition of **financial institution special purpose vehicle**, paragraph (b), and the relevant financial institution special purpose vehicle,––
+For the purposes of the liabilities and obligations under an Inland Revenue Act of a financial institution described in the definition of **financial institution special purpose vehicle**, paragraph (b), and the relevant financial institution special purpose vehicle,—
 
 - **(a)** the financial institution is treated as carrying on an activity carried on by the financial institution special purpose vehicle, and having a status, intention, and purpose of the financial institution special purpose vehicle, and the financial institution special purpose vehicle is treated as not carrying on that activity or having that status, intention, or purpose:
 

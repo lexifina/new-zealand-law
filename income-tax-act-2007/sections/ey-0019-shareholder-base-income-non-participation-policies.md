@@ -2,7 +2,7 @@
 
 ### What is included
 
-- **(1)** For an income year, a life insurer's income is included as their shareholder base income if it relates to life insurance policies that are not profit participation policies, and it––
+- **(1)** For an income year, a life insurer's income is included as their shareholder base income if it relates to life insurance policies that are not profit participation policies, and it—
 
   - **(a)** relates to life risk components of premiums and claims, other than for annuities, and is not described in paragraphs (b) to (d):
 
@@ -16,7 +16,7 @@
 
 ### Treatment of de minimis life risk component amounts
 
-- **(2)** An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the life risk component for the purposes of subsection (1), if––
+- **(2)** An amount of income relating to a policy that, but for this subsection, is an amount related to the life risk of a premium or life reinsurance claim, is treated as not relating to the life risk component for the purposes of subsection (1), if—
 
   - **(a)** the life insurer has actuarially determined that the life risk is 1% or less of the premium or life reinsurance claim; and
 

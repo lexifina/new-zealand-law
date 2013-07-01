@@ -2,7 +2,7 @@
 
 ### General rule
 
-- **(1)** For the purposes of section EE 44, the *consideration* equals the amount that a person derives excluding any GST charged if the person is a registered person, as modified by subsections (3) to (11) minus the amount (the *disposal cost*) that they incur in deriving that amount, to the extent to which the disposal cost––
+- **(1)** For the purposes of section EE 44, the *consideration* equals the amount that a person derives excluding any GST charged if the person is a registered person, as modified by subsections (3) to (11) minus the amount (the *disposal cost*) that they incur in deriving that amount, to the extent to which the disposal cost—
 
   - **(a)** is not allowed as a deduction to the person other than as a deduction for an amount of depreciation loss; and
 

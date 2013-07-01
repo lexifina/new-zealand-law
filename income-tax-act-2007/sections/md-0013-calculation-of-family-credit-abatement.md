@@ -40,10 +40,10 @@
 
 ## History
 
-- Section MD 13(3)(a)(i): amended, on 24 May 2011, by section 5(1)(a) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MD 13(3)(a)(i): amended, on 1 April 2012, by section 5(1)(a) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MD 13(3)(a)(i): amended, on 1 April 2009, by section 6(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 6(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 13(3)(a)(ii): amended, on 24 May 2011, by section 5(1)(b) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MD 13(3)(a)(ii): amended, on 1 April 2012, by section 5(1)(b) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MD 13(3)(a)(ii): amended, on 1 April 2009, by section 6(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by section 6(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(b): amended, on 1 April 2008, by section 476(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

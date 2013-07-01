@@ -6,7 +6,7 @@
 
 ### Rate
 
-- **(2)** The rate is––
+- **(2)** The rate is—
 
   - **(a)** the item's economic rate, if the item is not a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; or
 

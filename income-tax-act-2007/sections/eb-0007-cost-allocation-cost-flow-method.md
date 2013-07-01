@@ -28,4 +28,4 @@
 
 - **(6)** A person who determines the value of their closing stock at cost must use the same cost-flow method of allocating costs as they use in their financial statements for the income year.
 
-*Defined in this Act: closing stock, cost, financial statements, income year*
+*Defined in this Act: closing stock, cost, financial statements, income year, trading stock*

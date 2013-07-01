@@ -19,7 +19,7 @@
 
 ### 1995–1996 income year or later: buildings with estimated useful lives of 50 years or more
 
-- **(3B)** The rate is the rate set by section EE 31(2)(d), or by section EE 31(3)(c), as applicable, if the item is a building that––
+- **(3B)** The rate is the rate set by section EE 31(2)(d), or by section EE 31(3)(c), as applicable, if the item is a building that—
 
   - **(a)** has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; and
 

@@ -37,7 +37,7 @@
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: amount, capital limitation, cost of timber, deduction, dispose, exempt income, general permission, income, income year, timber*
+*Defined in this Act: amount, capital limitation, cost of timber, deduction, dispose, exempt income, general permission, income, income year, timber, trading stock*
 
 ## History
 

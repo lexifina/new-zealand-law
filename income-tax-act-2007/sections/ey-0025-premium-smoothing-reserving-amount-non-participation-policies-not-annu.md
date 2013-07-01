@@ -2,7 +2,7 @@
 
 ### Calculation of reserving amount
 
-- **(1)** For an income year (the *current year*), a life insurer has a premium smoothing reserving amount for a class of policies, during the policies' PSR periods, calculated using the formula––
+- **(1)** For an income year (the *current year*), a life insurer has a premium smoothing reserving amount for a class of policies, during the policies' PSR periods, calculated using the formula—
 
 > opening premium smoothing reserve − closing premium smoothing reserve.
 
@@ -10,7 +10,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** *opening premium smoothing reserve* is––
+  - **(a)** *opening premium smoothing reserve* is—
 
     - **(i)** the amount of the life insurer’s closing premium smoothing reserve for the class of policies, for the income year (the *prior year*) before the current year; or
 
@@ -32,7 +32,7 @@
 
 ### Special grouping rule for the purposes of best estimate assumptions
 
-- **(5)** For the purposes of determining premium smoothing reserve amounts, life insurance policies may be grouped together if the policies have in common,––
+- **(5)** For the purposes of determining premium smoothing reserve amounts, life insurance policies may be grouped together if the policies have in common,—
 
   - **(a)** substantially the same contractual terms and conditions, other than their PSR periods; and
 
@@ -40,7 +40,7 @@
 
 ### Meaning of expected life risk proportion
 
-- **(6)** In this section, **expected life risk proportion** means a proportion of the total life risk and life risk renewal expenses of premiums for life insurance policies in the relevant class during their PSR periods, where that proportion fairly reflects the life risk and an amount of life risk renewal expenses expected to be borne in that income year if the policies were still existing at the earlier of––
+- **(6)** In this section, **expected life risk proportion** means a proportion of the total life risk and life risk renewal expenses of premiums for life insurance policies in the relevant class during their PSR periods, where that proportion fairly reflects the life risk and an amount of life risk renewal expenses expected to be borne in that income year if the policies were still existing at the earlier of—
 
   - **(a)** the end of the income year:
 

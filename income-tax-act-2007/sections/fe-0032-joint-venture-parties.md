@@ -8,7 +8,7 @@
 
   - **(b)** 1 other person (the *included joint venturer*) in the worldwide group holds an ownership interest equal to 50% in the joint venture company; and
 
-  - **(c)** but for the application of this section, the worldwide group includes every person who holds both an ownership interest equal to 50% in the joint venture company and––
+  - **(c)** but for the application of this section, the worldwide group includes every person who holds both an ownership interest equal to 50% in the joint venture company and—
 
     - **(i)** who has an ownership interest in the included joint venturer; or
 

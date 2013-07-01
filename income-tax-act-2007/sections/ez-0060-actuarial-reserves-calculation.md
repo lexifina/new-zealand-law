@@ -42,7 +42,7 @@
 
 - **(7)** The actuarial reserves of a life insurer who has partial life reinsurance must be reduced by an amount that the actuary responsible for actuarial control of the life insurer considers appropriate having regard to the nature of the life reinsurance policies.
 
-*Defined in this Act: actuarial reserves, actuary, amount, income year, life insurance policy, life insurer, life reinsurance policy, partial reinsurance, shareholder, superannuation scheme*
+*Defined in this Act: actuarial reserves, actuary, amount, income year, life insurance policy, life insurer, life reinsurance policy, partial reinsurance, payment, shareholder, superannuation scheme*
 
 ## History
 

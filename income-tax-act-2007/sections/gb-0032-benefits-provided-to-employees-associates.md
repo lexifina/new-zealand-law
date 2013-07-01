@@ -32,7 +32,7 @@
 
 - **(2B)** Subsection (3) does not apply when—
 
-  - **(a)** the benefit is provided by an employer that is––
+  - **(a)** the benefit is provided by an employer that is—
 
     - **(i)** an LTC:
 

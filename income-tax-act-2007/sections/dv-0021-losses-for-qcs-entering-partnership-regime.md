@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a person when,––
+- **(1)** This section applies to a person when,—
 
   - **(a)** for an income year, a person's partnership (the *partnership*) has effectively replaced a qualifying company or companies under a QCP transitional process; and
 
@@ -25,7 +25,7 @@
 
 ### Definition of items in formula
 
-- **(5)** In the formula,––
+- **(5)** In the formula,—
 
   - **(a)** *loss balance extinguished* is the loss balance cancelled under subsection (2):
 
@@ -35,7 +35,7 @@
 
 ### Exception
 
-- **(6)** Despite subsection (3), a person is not allowed a deduction for an amount in subsection (4) to the extent to which––
+- **(6)** Despite subsection (3), a person is not allowed a deduction for an amount in subsection (4) to the extent to which—
 
   - **(a)** it arises from an amount carried forward under subparts IA and IQ (which relate to the treatment of foreign losses); and
 
