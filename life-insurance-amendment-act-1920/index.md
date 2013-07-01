@@ -25,4 +25,4 @@
 - [Section 13: Governor-General may make regulations](sections/0013-governor-general-may-make-regulations.md)
 - [Section 14: Penalties on company making default](sections/0014-penalties-on-company-making-default.md)
 - [Section 15: Fine on false statement](sections/0015-fine-on-false-statement.md)
-- [Section 16: Fines recoverable summarily](sections/0016-fines-recoverable-summarily.md)
+- [Section 16: Fines recoverable summarily](sections/0016-fines-recoverable-summarily.md) *(repealed)*
