@@ -8,7 +8,7 @@
 
 - **(2)** If the Director or a person authorised by the Director has reason to believe that a defendant has committed any offence specified in section 65Q(2),—
 
-  - **(a)** the defendant may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+  - **(a)** the defendant may be proceeded against by filing a charging document under section 14 of the Criminal Procedure Act 2011; or
 
   - **(b)** the Director or the person authorised by the Director may issue an infringement notice in respect of the alleged offence.
 
@@ -18,7 +18,7 @@
 
 - **(5)** If the person, without reasonable excuse, refuses or fails to comply with a request under subsection (3) or subsection (4), and persists in that refusal or failure after being warned by the Director or a person authorised by the Director that he or she may be arrested for committing an offence by that refusal or failure, a constable may arrest that person without warrant.
 
-- **(6)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
+- **(6)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
   - **(a)** refuses or fails to comply with a request under subsection (3) or subsection (4); or
 
@@ -35,4 +35,6 @@
 ## History
 
 - Section 65P: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65P(2)(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65P(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 65P(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

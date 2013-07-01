@@ -8,7 +8,7 @@
 
   - **(c)** being the holder of an aviation document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the condition specified in section 9(3).
 
-- **(2)** Every person who commits an offence against subsection (1) is liable,—
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 
@@ -17,6 +17,7 @@
 ## History
 
 - Section 49(1): substituted, on 10 August 1992, by section 26 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 49(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 49(2)(a): amended, on 1 June 2004, by section 21(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 49(2)(b): amended, on 1 June 2004, by section 21(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 49(2)(b): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).

@@ -6,11 +6,17 @@
 
   - **(b)** becomes intoxicated on an aircraft.
 
+- **(1A)** In proceedings for an offence against subsection (1),—
+
+  - **(a)** the prosecutor need not assert, in the charging document, that the defendant was not a person under medical care; and
+
+  - **(b)** the burden of proving that the defendant was under medical care lies on the defendant.
+
 - **(2)** Every person who commits an offence against—
 
-  - **(a)** subsection (1)(a) is liable to a fine not exceeding $5,000:
+  - **(a)** subsection (1)(a) is liable on conviction to a fine not exceeding $5,000:
 
-  - **(b)** subsection (1)(b) is liable to a fine not exceeding $3,000.
+  - **(b)** subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
 
 - **(3)** For the purposes of this section, a person is **intoxicated** if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
 
@@ -29,3 +35,6 @@
 ## History
 
 - Section 65I: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65I(1A): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65I(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65I(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

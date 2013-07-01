@@ -135,6 +135,8 @@
 
 ### Part 5: Offences and penalties
 
+> Heading: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
 
 *Safety offences*
 
@@ -188,9 +190,10 @@
 - [Section 63: Particulars of disqualification orders, etc, to be sent to Director](sections/0063-particulars-of-disqualification-orders-etc-to-be-sent-to-director.md)
 - [Section 64: Appeals against disqualification](sections/0064-appeals-against-disqualification.md)
 
-*Offences punishable on summary conviction*
+*Charging documents and burden of proof*
 
-- [Section 65: Offences to be punishable on summary conviction](sections/0065-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 65: Time for filing charging document](sections/0065-time-for-filing-charging-document.md)
+- [Section 65AA: Burden of proof of reasonable excuse](sections/0065aa-burden-of-proof-of-reasonable-excuse.md)
 
 ### Part 5A: Unruly passenger offences
 
@@ -458,6 +461,7 @@
 - [Section 99C: Offences](sections/0099c-offences.md)
 - [Section 99D: Administration of sections 99A to 99C](sections/0099d-administration-of-sections-99a-to-99c.md) *(repealed)*
 - [Section 100: Regulations](sections/0100-regulations.md)
+- [Section 100A: Burden of proof of exceptions, etc, for offences in rules and regulations](sections/0100a-burden-of-proof-of-exceptions-etc-for-offences-in-rules-and-regulation.md)
 - [Section 101: Repeals, revocation, amendments, and savings](sections/0101-repeals-revocation-amendments-and-savings.md)
 - [Section 102: Transitional provisions](sections/0102-transitional-provisions.md)
 - [Section 103: Effect of Act on Civil Aviation Regulations](sections/0103-effect-of-act-on-civil-aviation-regulations.md) *(repealed)*

@@ -8,7 +8,7 @@
 
   - **(c)** to produce to the Authority or the Director an accurate record.
 
-- **(2)** Every person who commits an offence against subsection (1) is liable,—
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $5,000; or
 
@@ -17,4 +17,5 @@
 ## History
 
 - Section 52(1)(c): amended, on 10 August 1992, by section 40(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 52(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 52(2)(b): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).

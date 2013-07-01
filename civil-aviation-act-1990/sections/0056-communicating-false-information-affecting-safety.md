@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who by any means provides to another person information relating to the safety of an aircraft, aerodrome, aeronautical product, aviation related service, or any other facility or product used in or connected with aviation, or any person associated therewith, knowing the information to be false or in a manner reckless as to whether it is false.
 
-- **(2)** Every person who commits an offence against subsection (1) is liable,—
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 
@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 56(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(2)(b): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
