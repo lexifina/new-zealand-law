@@ -20,7 +20,7 @@
 
 - **(7)** No application under subsection (5) shall be heard by the court unless it is satisfied that notice of the application has been served on any owner of quota, in respect of which quota a caveat has been registered in accordance with a direction to which subsection (1)(b) applies, at least 7 days before the hearing of the application.
 
-- **(8)** On any decision being made not to lay an information or charge against the person, the chief executive must immediately arrange for any caveat registered in accordance with a direction under subsection (1) to be cancelled.
+- **(8)** On any decision being made not to file a charging document against the person, the chief executive must immediately arrange for any caveat registered in accordance with a direction under subsection (1) to be cancelled.
 
 - **(9)** In this section, except for subsection (1), the terms **quota** and **quota shares** include associated quota as defined in section 255.
 
@@ -31,4 +31,5 @@
 - Section 214(1)(a): amended, on 1 October 2001, by section 50(1)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 214(2): amended, on 1 October 2001, by section 21(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 214(8): substituted, on 1 October 2001, by section 50(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 214(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 214(9): added, on 1 October 2001, by section 21(3) of the Fisheries Amendment Act 2001 (2001 No 65).

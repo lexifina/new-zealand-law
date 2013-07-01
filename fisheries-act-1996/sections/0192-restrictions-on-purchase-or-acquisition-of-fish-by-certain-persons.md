@@ -38,6 +38,12 @@
 
 - **(6)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes any provision of subsections (1) to (5).
 
+- **(6A)** In proceedings for an offence relating to a contravention of any of subsections (1) to (5),—
+
+  - **(a)** the prosecutor need not assert in the charging document that any exception or excuse in those subsections does not apply; and
+
+  - **(b)** the burden of proving that any exception or excuse applies lies on the defendant.
+
 - **(7)** For the purposes of subsection (2)(c), fish, aquatic life, or seaweed is acquired or possessed by a licensed fish receiver in accordance with this subsection if the fish, aquatic life, or seaweed—
 
   - **(a)** is held by the licensed fish receiver for a person for storage or processing; and
@@ -71,4 +77,5 @@
 ## History
 
 - Section 192(3): repealed, on 1 January 2005, by section 9 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192(6A): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 192(10)(b): amended, on 1 October 2001, by section 23 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

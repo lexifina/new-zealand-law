@@ -12,10 +12,10 @@
 
   - **(a)** the fishery officer shall cause the person to be delivered into the custody of a constable as soon as practicable; and
 
-  - **(b)** if the person so delivered into custody is released by a constable without bail pursuant to section 19A of the Summary Proceedings Act 1957, the duties under subsections (3) to (5) of that section relating to the laying and filing of an information shall be carried out by a fishery officer and not a constable.
+  - **(b)** if the person so delivered into custody is issued with a summons pursuant to sections 28 and 30 of the Criminal Procedure Act 2011, the duties under section 31 of that Act must be carried out by a fishery officer and not a constable.
 
 ## History
 
 - Section 203(2): amended, on 1 October 2004, by section 46 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 203(5)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 203(5)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 203(5)(b): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

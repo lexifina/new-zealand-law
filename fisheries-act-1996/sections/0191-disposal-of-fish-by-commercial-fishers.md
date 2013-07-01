@@ -36,6 +36,12 @@
 
 - **(6)** Every commercial fisher commits an offence and is liable to the penalty set out in section 252(3) who contravenes any provision of this section.
 
+- **(7)** In proceedings for an offence relating to a contravention of subsection (1),—
+
+  - **(a)** the prosecutor need not assert in the charging document that any exception or excuse in subsection (2) or (5) does not apply; and
+
+  - **(b)** the burden of proving that the exception set out in subsection (5)(d) applies lies on the defendant.
+
 ## History
 
 - Section 191(1A): inserted, on 1 October 2001, by section 18(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
@@ -45,3 +51,4 @@
 - Section 191(5)(d): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(5)(d): amended, on 1 October 2001, by section 22 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 191(5)(e): added, on 1 October 2001, by section 18(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 191(7): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

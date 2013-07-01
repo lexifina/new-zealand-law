@@ -664,6 +664,8 @@
 
 ### Part 13: Offences and penalties
 
+> Heading: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
 > Heading: inserted, on 1 October 2001, by section 62 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 - [Section 228: Breach of conditions or requirements](sections/0228-breach-of-conditions-or-requirements.md)
@@ -679,8 +681,8 @@
 
 - [Section 236: Proceedings for offences](sections/0236-proceedings-for-offences.md)
 - [Section 237: Summons may be served on agent of foreign vessel](sections/0237-summons-may-be-served-on-agent-of-foreign-vessel.md)
-- [Section 238: Informations relating to certain offences may be heard together](sections/0238-informations-relating-to-certain-offences-may-be-heard-together.md)
-- [Section 239: Information may charge defendant with any number of offences](sections/0239-information-may-charge-defendant-with-any-number-of-offences.md)
+- [Section 238: Charges relating to certain offences may be heard together](sections/0238-charges-relating-to-certain-offences-may-be-heard-together.md)
+- [Section 239: Charging document may charge defendant with any number of offences](sections/0239-charging-document-may-charge-defendant-with-any-number-of-offences.md)
 - [Section 240: Strict liability](sections/0240-strict-liability.md)
 - [Section 241: Defence available under this Act](sections/0241-defence-available-under-this-act.md)
 - [Section 242: Defence for all quota management stocks](sections/0242-defence-for-all-quota-management-stocks.md) *(repealed)*
@@ -715,7 +717,7 @@
 
 *Minor offence procedure*
 
-- [Section 260: Minor offences](sections/0260-minor-offences.md)
+- [Section 260: Minor offences](sections/0260-minor-offences.md) *(repealed)*
 
 *Infringement offences*
 

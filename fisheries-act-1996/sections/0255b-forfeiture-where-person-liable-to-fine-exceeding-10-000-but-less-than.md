@@ -4,7 +4,11 @@
 
   - **(a)**
 
-  - **(b)** where a person is proceeded against summarily (other than by way of an infringement notice) in respect of an infringement offence against this Act and is found guilty of, or pleads guilty to, the offence:
+  - **(b)** where—
+
+    - **(i)** a person is charged with an infringement offence against this Act and proceedings in respect of that offence are commenced under the Criminal Procedure Act 2011 (not by way of an infringement notice); and
+
+    - **(ii)** the person is found guilty of, or pleads guilty to, that offence:
 
   - **(c)** on conviction for an offence against this Act for which the person is liable to a fine not exceeding $10,000 (other than an offence referred to in section 255C):
 
@@ -24,4 +28,5 @@
 - Section 255B heading: amended, on 1 October 2004, by section 48(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 255B heading: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 255B(1)(a): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 255B(1)(b): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 255B(1)(d): amended, on 1 October 2004, by section 48(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

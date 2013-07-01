@@ -17,3 +17,13 @@
 - **(3)** Any fish, aquatic life, or seaweed landed in New Zealand with the chief executive's approval under subsection (1) and landed after that approval was given, may, in accordance with the conditions of that approval, be sold; and, notwithstanding anything in this Act, no offence of buying or selling or being in possession of any fish, aquatic life, or seaweed shall be deemed to have been committed in respect of any fish, aquatic life, or seaweed sold in accordance with that approval.
 
 - **(4)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes subsection (1).
+
+- **(5)** In proceedings for an offence relating to a contravention of subsection (1),—
+
+  - **(a)** the prosecutor need not assert in the charging document that the exceptions set out in paragraphs (a) to (c) do not apply; and
+
+  - **(b)** the burden of proving that any of the exceptions set out in paragraphs (a) to (c) applies lies on the defendant.
+
+## History
+
+- Section 113(5): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

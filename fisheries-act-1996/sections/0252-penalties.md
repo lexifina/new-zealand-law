@@ -1,6 +1,6 @@
 # Section 252: Penalties
 
-- **(1)** Every person convicted on indictment of an offence against any of the following provisions of this Act is liable to imprisonment for a term not exceeding 5 years or to a fine not exceeding $250,000, or to both:
+- **(1)** Every person convicted of an offence against any of the following provisions of this Act is liable to imprisonment for a term not exceeding 5 years or to a fine not exceeding $250,000, or to both:
 
   - **(a)** section 231(1) (knowingly making a false or misleading statement, etc):
 
@@ -132,6 +132,7 @@
 
 ## History
 
+- Section 252(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 252(1)(c): substituted, on 19 March 2004, by section 7 of the Fisheries Amendment Act 2004 (2004 No 6).
 - Section 252(1)(d): added, on 1 October 2001, by section 58(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(1)(e): added, on 1 October 2001, by section 58(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

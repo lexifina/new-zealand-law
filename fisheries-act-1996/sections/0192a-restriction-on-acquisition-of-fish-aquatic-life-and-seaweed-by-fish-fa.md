@@ -36,6 +36,13 @@
 
 - **(5)** Every person who contravenes subsection (1) commits an offence and is liable to the penalty set out in section 252(3).
 
+- **(6)** In proceedings for an offence relating to a contravention of subsection (1),—
+
+  - **(a)** the prosecutor need not assert in the charging document that the exceptions set out in paragraphs (a) to (c) do not apply; and
+
+  - **(b)** the burden of proving that any of the exceptions set out in paragraphs (a) to (c) applies lies on the defendant.
+
 ## History
 
 - Section 192A: inserted, on 1 January 2005, by section 10 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192A(6): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

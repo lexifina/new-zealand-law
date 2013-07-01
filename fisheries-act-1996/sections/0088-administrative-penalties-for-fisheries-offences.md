@@ -4,7 +4,7 @@
 
   - **(a)** applies in respect of any offence that carries a penalty of a fine not exceeding $250,000 and is an offence against this Act or against any other New Zealand law that relates to fishing; but
 
-  - **(b)** does not apply in respect of any alleged offence if any information or charge has been laid in respect of the alleged offence.
+  - **(b)** does not apply in respect of any alleged offence if any charge has been filed in respect of the alleged offence.
 
 - **(2)** If the Minister has reasonable cause to believe that—
 
@@ -28,7 +28,7 @@
 
   - **(a)** no further proceedings shall be taken under this section by the Minister:
 
-  - **(b)** nothing in this section shall be construed to prevent the subsequent laying of any information or charge in respect of the alleged offence, or the conviction of the person of the offence by a court, or the imposition of any penalty under any enactment or forfeiture under this Act on such a conviction.
+  - **(b)** nothing in this section shall be construed to prevent the subsequent filing of any charging document in respect of the alleged offence, or the conviction of the person of the offence by a court, or the imposition of any penalty under any enactment or forfeiture under this Act on such a conviction.
 
 - **(5)** Any person on whom a notice under subsection (2) is served who does not require that any proceedings in respect of the alleged offence be dealt with before a court may, by notice in writing served on the chief executive,—
 
@@ -50,6 +50,13 @@
 
 - **(9)** A person on whom a penalty is imposed under this section shall pay the amount of the penalty to the Crown within 28 days after the notice of the penalty is served on the person in accordance with subsection (8).
 
-- **(10)** Notwithstanding the provisions of subsection (9) or section 86(1), a penalty that has been imposed under this section shall be recoverable by the Crown, from the person on whom it has been imposed, in the same manner as a fine is recoverable on summary conviction for any offence.
+- **(10)** Notwithstanding the provisions of subsection (9) or section 86(1), a penalty that has been imposed under this section shall be recoverable by the Crown, from the person on whom it has been imposed, in the same manner as a fine is recoverable on conviction for any offence.
 
-- **(11)** Notwithstanding the provisions of this Act, or any other enactment, where any offence has been admitted or deemed to have been admitted under this section, no information or charge may be laid in respect of the offence against the person by whom it is admitted.
+- **(11)** Notwithstanding the provisions of this Act, or any other enactment, where any offence has been admitted or deemed to have been admitted under this section, no charging document may be filed in respect of the offence against the person by whom it is admitted.
+
+## History
+
+- Section 88(1)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88(10): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 88(11): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -42,9 +42,16 @@
 
 - **(6)** Every person commits an offence and is liable to the penalty set out in section 252(5) who contravenes subsection (1).
 
+- **(7)** In proceedings for an offence relating to a contravention of subsection (1),—
+
+  - **(a)** the prosecutor need not assert in the charging document that the exceptions set out in paragraphs (b) to (d) do not apply; and
+
+  - **(b)** the burden of proving that any of the exceptions set out in paragraphs (b) to (d) applies lies on the defendant.
+
 ## History
 
 - Section 105(1)(a)(i): amended, on 1 October 2001, by section 10 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 105(2)(b): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 105(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 105(5)(a): substituted, on 1 October 2001, by section 13 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 105(7): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
