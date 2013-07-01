@@ -40,7 +40,7 @@
 
     - **(ii)** return the document within 2 hours.
 
-- **(6)** A promoter commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
+- **(6)** A promoter commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
 
   - **(a)** fails to comply with the requirements of this section relating to the promoters record; or
 
@@ -55,4 +55,5 @@
 - Section 68(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 68(5)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 68(5)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 68(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 68(6)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

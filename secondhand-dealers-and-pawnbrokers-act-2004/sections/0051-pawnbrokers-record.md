@@ -36,7 +36,7 @@
 
 - **(3)** The information required to be shown in the pawnbrokers record must be added to the record as soon as practicable after the information is available.
 
-- **(4)** A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she—
+- **(4)** A licensed pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she—
 
   - **(a)** fails without reasonable excuse—
 
@@ -47,3 +47,7 @@
     - **(iii)** to add information to it as soon as practicable after the information is available; or
 
   - **(b)** makes a false entry in his or her pawnbrokers record.
+
+## History
+
+- Section 51(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

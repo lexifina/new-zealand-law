@@ -32,4 +32,8 @@
 
 - **(5)** Acquiring secondhand articles as trade-ins when selling new goods does not of itself indicate that a person is engaged in business as a secondhand dealer.
 
-- **(6)** A person who carries on business as a secondhand dealer without holding a licence commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+- **(6)** A person who carries on business as a secondhand dealer without holding a licence commits an offence and is liable on conviction to a fine not exceeding $20,000.
+
+## History
+
+- Section 6(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

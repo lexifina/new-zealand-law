@@ -7,4 +7,8 @@
 
 - **(3)** If an amended certificate is issued, the certificate holder must immediately return the old certificate to the Licensing Authority.
 
-- **(4)** A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
+- **(4)** A certificate holder commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
+
+## History
+
+- Section 33(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

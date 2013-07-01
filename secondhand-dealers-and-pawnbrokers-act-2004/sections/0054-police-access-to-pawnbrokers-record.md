@@ -12,7 +12,7 @@
 
   - **(b)** return the document to the pawnbroker within 2 hours.
 
-- **(3)** A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
+- **(3)** A licensed pawnbroker commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
 
 - **(4)** Section 83 applies to a charge under subsection (3).
 
@@ -22,3 +22,4 @@
 - Section 54(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 54(1)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 54(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 54(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

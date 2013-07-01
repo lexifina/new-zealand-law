@@ -20,7 +20,7 @@
 
     - **(ii)** return the document to the Internet auction provider within 2 hours.
 
-- **(5)** An Internet auction provider commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
+- **(5)** An Internet auction provider commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
 
   - **(a)** fails to comply with the requirements of this section relating to his or her Internet auction providers record; or
 
@@ -35,4 +35,5 @@
 - Section 69(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 69(4)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 69(4)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 69(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 69(5)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

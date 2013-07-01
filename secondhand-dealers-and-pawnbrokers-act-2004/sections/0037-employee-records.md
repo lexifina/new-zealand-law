@@ -20,10 +20,14 @@
 
 - **(4)** An employer must keep the records on the employee record that relate to each employee for at least 12 months from the date on which the relevant employee ceases employment with the employer.
 
-- **(5)** A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse, to—
+- **(5)** A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse, to—
 
   - **(a)** keep an employee record; or
 
   - **(b)** record in it the information required by this section; or
 
   - **(c)** keep it at the place and for the period required by this section.
+
+## History
+
+- Section 37(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

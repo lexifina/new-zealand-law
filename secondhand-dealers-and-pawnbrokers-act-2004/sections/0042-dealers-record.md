@@ -46,7 +46,7 @@
 
 - **(4)** The information required to be shown in the dealers record must be added to the record as soon as practicable after the information is available.
 
-- **(5)** A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she—
+- **(5)** A licensed secondhand dealer commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she—
 
   - **(a)** fails without reasonable excuse to—
 
@@ -57,3 +57,7 @@
     - **(iii)** add information to it as soon as practicable after the information is available; or
 
   - **(b)** makes a false entry in his or her dealers record.
+
+## History
+
+- Section 42(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
