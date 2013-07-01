@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations prohibiting broadcasting contrary to international regulations from a ship or installation on the high seas.
 
-- **(2)** Regulations made under subsection (1) may make a breach of the regulations an offence punishable on summary conviction in New Zealand if—
+- **(2)** Regulations made under subsection (1) may make a breach of the regulations an offence punishable on conviction in New Zealand if—
 
   - **(a)** the ship is a New Zealand ship; or
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 134A: inserted, on 1 August 1996, by section 2 of the Radiocommunications Amendment Act 1996 (1996 No 76).
+- Section 134A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
