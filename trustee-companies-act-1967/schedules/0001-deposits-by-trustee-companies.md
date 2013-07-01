@@ -2,7 +2,7 @@
 
 *Made under s 6(2)*
 
-| Name of company | Nature and amount of deposit |
+| *Name of company* | *Nature and amount of deposit* |
 | --- | --- |
 |  |  |
 |  |  |
