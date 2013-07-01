@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Ombudsmen Act 1975.
-The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -109,6 +109,8 @@ Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012
 Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): section 75
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Education Amendment Act 2011 (2011 No 66): section 49
 

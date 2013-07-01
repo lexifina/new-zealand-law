@@ -46,7 +46,7 @@
 
 - **(7)** No person shall be liable to prosecution for an offence against any enactment, other than this Act, by reason of his compliance with any requirement of an Ombudsman under this section.
 
-- **(8)** Where any person is required by an Ombudsman to attend before him for the purposes of this section, the person shall be entitled to the same fees, allowances, and expenses as if he were a witness in a court, and the provisions of any regulations in that behalf made under the Summary Proceedings Act 1957 and for the time being in force shall apply accordingly.
+- **(8)** Where any person is required by an Ombudsman to attend before him for the purposes of this section, the person shall be entitled to the same fees, allowances, and expenses as if he were a witness in a court, and the provisions of any regulations in that behalf made under the Criminal Procedure Act 2011 and for the time being in force shall apply accordingly.
   For the purposes of this subsection an Ombudsman shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
 
 ## History
@@ -58,3 +58,4 @@
 - Section 19(5A): amended, on 15 December 2005, by section 3 of the Ombudsmen Amendment Act 2005 (2005 No 109).
 - Section 19(5B): inserted, on 17 September 1997, by section 2 of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(7): amended, on 1 July 1983, by section 3(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+- Section 19(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
