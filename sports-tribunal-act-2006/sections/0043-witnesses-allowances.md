@@ -1,6 +1,6 @@
 # Section 43: Witnesses’ allowances
 
-- **(1)** Every witness attending before the Tribunal to give evidence pursuant to a summons is entitled to be paid witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Summary Proceedings Act 1957, and those regulations apply accordingly.
+- **(1)** Every witness attending before the Tribunal to give evidence pursuant to a summons is entitled to be paid witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Criminal Procedure Act 2011, and those regulations apply accordingly.
 
 - **(2)** On each occasion on which the Tribunal issues a summons under section 41, the Tribunal, or the person exercising the power of the Tribunal under subsection (3) of that section, must fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, must be paid or tendered to the witness.
 
@@ -13,3 +13,7 @@
   - **(a)** form part of the costs of the proceedings; or
 
   - **(b)** be paid from money appropriated by Parliament for the purpose.
+
+## History
+
+- Section 43(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
