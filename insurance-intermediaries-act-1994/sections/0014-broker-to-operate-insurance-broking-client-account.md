@@ -26,8 +26,12 @@
 
   - **(d)** otherwise in accordance with regulations made under this Act.
 
-- **(6)** Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
+- **(6)** Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $10,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $20,000.
+
+## History
+
+- Section 14(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
