@@ -17,7 +17,6 @@
 - [Section 3D: Airports operated by airport authorities which are not local authorities to be public works, etc](sections/0003d-airports-operated-by-airport-authorities-which-are-not-local-authoriti.md)
 - [Section 4: Additional powers of airport authorities](sections/0004-additional-powers-of-airport-authorities.md)
 - [Section 4A: Charges](sections/0004a-charges.md)
-- [Section ](sections/9999.md)
 - [Section 4B: Airport companies must consult concerning charges](sections/0004b-airport-companies-must-consult-concerning-charges.md)
 - [Section 4C: Specified airport companies must consult concerning capital expenditure plans](sections/0004c-specified-airport-companies-must-consult-concerning-capital-expenditur.md)
 - [Section 5: Airport authority may act in conjunction with Ministers of Crown and other authorities](sections/0005-airport-authority-may-act-in-conjunction-with-ministers-of-crown-and-o.md)
