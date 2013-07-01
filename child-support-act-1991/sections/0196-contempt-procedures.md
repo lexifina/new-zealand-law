@@ -14,9 +14,9 @@
 
 - **(7)** A warrant under subsection (5) shall cease to have effect if the amount due under this Act is paid.
 
-- **(8)** An order made under subsection (1) shall have effect as if the liable person, following conviction on an information, had been sentenced to community work.
+- **(8)** An order made under subsection (1) shall have effect as if the liable person, following conviction, had been sentenced to community work.
 
-- **(9)** Where a District Court or Family Court, acting under this section, orders a liable person to do community work, the person shall have the same right of appeal to the High Court against the order as the person would have had if the person had been convicted and sentenced by the District Court on an information.
+- **(9)** Where a District Court or Family Court, acting under this section, orders a liable person to do community work, the person shall have the same right of appeal to the High Court against the order as the person would have had if the person had been convicted and sentenced by the District Court.
 
 - **(10)** Doing community work under this section shall not operate to extinguish or affect the liability of the respondent under this Act.
 
@@ -25,7 +25,9 @@
 ## History
 
 - Section 196(1): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 196(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 196(8): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 196(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 196(9): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 196(10): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 196(11): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

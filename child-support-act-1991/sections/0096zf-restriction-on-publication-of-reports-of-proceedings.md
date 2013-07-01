@@ -4,7 +4,7 @@
 
 - **(2)** The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
 
-- **(3)** Every person who contravenes subsection (1) commits an offence against this Act and is liable on summary conviction,—
+- **(3)** Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 96ZF: substituted, on 18 May 2009, by section 6 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 96ZF(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

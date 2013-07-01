@@ -10,6 +10,10 @@
 
 - **(2)** Any person so summoned may be required to produce any book, paper, or document relating to the affairs, finances, or property of the liable person.
 
-- **(3)** No person who is required by a summons issued under subsection (1) to travel more than 20 kilometres to attend the examination shall be bound to attend unless expenses in accordance with the scale prescribed by regulations made under the Summary Proceedings Act 1957 are tendered to that person.
+- **(3)** No person who is required by a summons issued under subsection (1) to travel more than 20 kilometres to attend the examination shall be bound to attend unless expenses in accordance with the scale prescribed by regulations made under the Criminal Procedure Act 2011 are tendered to that person.
 
 - **(4)** On the failure of any person to appear before the court in answer to a summons under subsection (1), a District Court or Family Court Judge may issue a warrant to arrest that person and bring that person before the court as soon as possible.
+
+## History
+
+- Section 192(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

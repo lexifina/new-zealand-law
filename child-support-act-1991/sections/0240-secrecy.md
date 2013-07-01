@@ -12,7 +12,7 @@
 
 - **(2)** For the purposes of the Tax Administration Act 1994, the following communications shall be deemed to be communications of matters made for the purpose of carrying into effect the provisions of this Act:
 
-  - **(a)** the communication of such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence being a prosecution or, as the case may be, an investigation in relation to—
+  - **(a)** the communication of such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected offence being a prosecution or, as the case may be, an investigation in relation to—
 
     - **(i)** any threat made by a liable parent against the welfare of the custodian of any child of that person or the welfare of that child; or
 
@@ -72,7 +72,7 @@
 
   - **(c)** where it is given by any other person referred to in subsection (2), be kept by the Inland Revenue Department as a permanent record.
 
-- **(7)** Every person to whom this section applies who knowingly acts in contravention of any provision of this section commits an offence against this section and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000.
+- **(7)** Every person to whom this section applies who knowingly acts in contravention of any provision of this section commits an offence against this section and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $15,000.
 
 - **(8)** Notwithstanding anything in any other Act, nothing shall prevent the Commissioner or any officer of the Inland Revenue Department from—
 
@@ -101,6 +101,7 @@
 - Section 240(1) *Inland Revenue Acts*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 240(1) *officer of the Department*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 240(2): amended, on 1  April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 240(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 240(2)(a)(ii): amended, of 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 240(2)(ba): inserted, on 1 February 1999, by section 80 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 240(2)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -120,5 +121,6 @@
 - Section 240(6)(b): amended, on 26 September 2006, by section 45(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(6)(b): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(6)(bb): inserted, on 26 September 2006, by section 45(3) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 240(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 240(10): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

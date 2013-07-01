@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Child Support Act 1991.
-The reprint incorporates all the amendments to the Act as at 17 April 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,6 +83,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Child Support Amendment Act 2013
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 27
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Limitation Act 2010 (2010 No 110): section 58
 

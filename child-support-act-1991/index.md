@@ -580,9 +580,9 @@
 - [Section 208A: Offences by payers](sections/0208a-offences-by-payers.md)
 - [Section 209: Officers and employees of corporate bodies](sections/0209-officers-and-employees-of-corporate-bodies.md) *(repealed)*
 - [Section 210: Penalties for offences](sections/0210-penalties-for-offences.md)
-- [Section 211: Proceedings to be taken summarily](sections/0211-proceedings-to-be-taken-summarily.md)
-- [Section 212: Information may charge several offences](sections/0212-information-may-charge-several-offences.md)
-- [Section 213: Information may be laid within 10 years](sections/0213-information-may-be-laid-within-10-years.md)
+- [Section 211: Proceedings must be commenced by Commissioner](sections/0211-proceedings-must-be-commenced-by-commissioner.md)
+- [Section 212: Charging document may charge several offences](sections/0212-charging-document-may-charge-several-offences.md)
+- [Section 213: Charging document may be filed within 10 years](sections/0213-charging-document-may-be-filed-within-10-years.md)
 
 ### Part 13: Reciprocal agreements
 

@@ -14,4 +14,8 @@
 
 - **(5)** Any examination under section 190 may from time to time be adjourned by the court to a time and place to be appointed.
 
-- **(6)** On any examination under section 190 of this Act, sections 46 to 49A of the Summary Proceedings Act 1957 shall apply, so far as they are applicable and with the necessary modifications, as if the examination were the hearing of a charge.
+- **(6)** On any examination under section 190 of this Act, sections 168 and 206 of the Criminal Procedure Act 2011 apply, so far as they are applicable and with the necessary modifications, as if the examination were the hearing of a charge.
+
+## History
+
+- Section 194(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
