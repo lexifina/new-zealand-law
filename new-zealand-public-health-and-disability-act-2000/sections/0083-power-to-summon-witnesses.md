@@ -6,7 +6,7 @@
 
   - **(b)** produce any books, papers, documents, records, or things in the person's possession or control that are relevant to the subject of the inquiry.
 
-- **(2)** A witness is not required to attend and give evidence or produce any things in accordance with a summons issued under subsection (1) unless, at the time of the service of the summons or at some other reasonable time before the day on which the attendance of the witness would, apart from this subsection, be required, there is tendered or paid to the witness a sum in respect of the witness' allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the Summary Proceedings Act 1957.
+- **(2)** A witness is not required to attend and give evidence or produce any things in accordance with a summons issued under subsection (1) unless, at the time of the service of the summons or at some other reasonable time before the day on which the attendance of the witness would, apart from this subsection, be required, there is tendered or paid to the witness a sum in respect of the witness' allowances and travelling expenses in accordance with the scale prescribed for the time being by regulations made under the Criminal Procedure Act 2011.
 
 - **(3)** The summons must be in writing and state the place and time at which the witness is required to attend.
 
@@ -17,3 +17,7 @@
   - **(a)** the sole or principal member of the inquiry board; or
 
   - **(b)** any other member of the inquiry board purporting to act by direction or with the authority of the principal member of the inquiry board.
+
+## History
+
+- Section 83(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -18,4 +18,8 @@
 
 - **(4)** Every person commits an offence who wilfully interrupts or obstructs any hearing conducted by an inquiry board.
 
-- **(5)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+- **(5)** Every person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
+
+## History
+
+- Section 86(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
