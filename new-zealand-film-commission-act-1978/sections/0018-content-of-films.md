@@ -20,7 +20,7 @@
 
   - **(e)** the ownership and whereabouts of the equipment and technical facilities that were or are to be used to make the film:
 
-  - **(f)** any other matters that in the opinion of the Commission are relevant to the purposes of this Act.
+  - **(f)** any other matters that, in the opinion of the Commission, are relevant to the purposes of this Act.
 
 - **(2A)** A film shall be deemed to have a significant New Zealand content if it is made pursuant to an agreement or arrangement entered into in respect of the film between—
 

@@ -43,7 +43,7 @@
 - [Section 26: Overdrafts](sections/0026-overdrafts.md) *(repealed)*
 - [Section 27: Investment of money](sections/0027-investment-of-money.md) *(repealed)*
 - [Section 28: Unauthorised expenditure](sections/0028-unauthorised-expenditure.md) *(repealed)*
-- [Section 29: Commission to be a charity for certain purposes](sections/0029-commission-to-be-a-charity-for-certain-purposes.md)
+- [Section 29: Commission to be charity for certain purposes](sections/0029-commission-to-be-charity-for-certain-purposes.md)
 - [Section 30: Crown entity](sections/0030-crown-entity.md) *(repealed)*
 - [Section 31: Auditor-General to be auditor of Commission](sections/0031-auditor-general-to-be-auditor-of-commission.md) *(repealed)*
 

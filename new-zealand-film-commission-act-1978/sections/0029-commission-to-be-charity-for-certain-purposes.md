@@ -1,4 +1,4 @@
-# Section 29: Commission to be a charity for certain purposes
+# Section 29: Commission to be charity for certain purposes
 
 For the purposes of the Inland Revenue Acts (as defined in section 3 of the Tax Administration Act 1994), and for the purposes of the Gambling Act 2003, the Commission is hereby declared to have been established exclusively for charitable purposes in New Zealand.
 
