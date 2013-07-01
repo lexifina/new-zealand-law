@@ -52,7 +52,7 @@
 
 - **(6)** The Chatham Islands Council may at any time revoke a notice given under subsection (3) by giving to the person to whom that notice was given a written notice revoking the notice given under subsection (3).
 
-- **(7)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500—
+- **(7)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,500—
 
   - **(a)** who fails to comply with a notice under subsection (3); or
 
@@ -63,3 +63,4 @@
 - Section 16(3A): inserted, on 19 December 2002, by section 3(1) of the Chatham Islands Council Amendment Act 2002 (2002 No 61).
 - Section 16(5A): inserted, on 19 December 2002, by section 3(2) of the Chatham Islands Council Amendment Act 2002 (2002 No 61).
 - Section 16(5B): inserted, on 19 December 2002, by section 3(2) of the Chatham Islands Council Amendment Act 2002 (2002 No 61).
+- Section 16(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

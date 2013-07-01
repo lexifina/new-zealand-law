@@ -16,4 +16,8 @@
 
     - **(iii)** is to be transported on any such ship or aircraft.
 
-- **(3)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who wilfully obstructs or hinders any Verification Officer in the execution of his or her duties.
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who wilfully obstructs or hinders any Verification Officer in the execution of his or her duties.
+
+## History
+
+- Section 20(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
