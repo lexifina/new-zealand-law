@@ -14,7 +14,7 @@ Where—
 
 - **(d)** within 3 months of the making of that application for a grant in New Zealand, a copy of any documents constituting that equivalent application, certified as correct by the authority to which it was made, is submitted to the Commissioner,—
 
-sections 10(4)(b) and 11 shall apply to that application for a grant in New Zealand as if it had been made when that equivalent application was accepted.
+sections 10(4)﻿(b) and 11 shall apply to that application for a grant in New Zealand as if it had been made when that equivalent application was accepted.
 
 ## History
 

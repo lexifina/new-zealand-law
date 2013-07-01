@@ -18,7 +18,7 @@
 
 - **(3)** The Commissioner shall approve a proposed denomination for a variety if, and only if, in the opinion of the Commissioner, it complies with the prescribed requirements.
 
-- **(4)** For the purposes of subsection (2)(d),—
+- **(4)** For the purposes of subsection (2)﻿(d),—
 
   - **(a)** subject to subsection (6), a variety is new if there has been no sale of that variety with the agreement of any relevant owner of that variety—
 
@@ -34,7 +34,7 @@
 
     - **(ii)** in every other case, after repeated propagation or reproduction.
 
-- **(5)** In determining, for the purposes of subsection (2)(d), whether or not the Commissioner is satisfied that a variety is homogeneous, the Commissioner shall have regard to the particular features of its sexual reproduction or vegetative propagation (whichever is applicable to it).
+- **(5)** In determining, for the purposes of subsection (2)﻿(d), whether or not the Commissioner is satisfied that a variety is homogeneous, the Commissioner shall have regard to the particular features of its sexual reproduction or vegetative propagation (whichever is applicable to it).
 
 - **(6)** Where, to increase the stock of a variety or for evaluation trials or tests of a variety, its owner makes arrangements under which—
 
@@ -46,13 +46,13 @@
 
     - **(ii)** otherwise to become the property of that owner,—
 
-  for the purposes of subsection (4)(a), no account shall be taken of any sale under that arrangement of—
+  for the purposes of subsection (4)﻿(a), no account shall be taken of any sale under that arrangement of—
 
   - **(c)** reproductive material of that variety by that owner to that other person; or
 
   - **(d)** material of any sort of that variety by that other person to that owner.
 
-- **(7)** For the purposes of subsection (2)(d), a variety does not cease to be new by virtue only of the sale at any time of—
+- **(7)** For the purposes of subsection (2)﻿(d), a variety does not cease to be new by virtue only of the sale at any time of—
 
   - **(a)** material that is not reproductive material; or
 
@@ -60,4 +60,4 @@
 
   that, having been produced during the breeding, increase of stock, tests, or trials, of that variety, is not (or no longer) required for any of those activities.
 
-- **(8)** For the purposes of subsection (4)(b), the characteristics by which a variety may be distinguished from others may be morphological, physiological, or of any other kind or description, so long as those characteristics are capable of precise description and recognition.
+- **(8)** For the purposes of subsection (4)﻿(b), the characteristics by which a variety may be distinguished from others may be morphological, physiological, or of any other kind or description, so long as those characteristics are capable of precise description and recognition.

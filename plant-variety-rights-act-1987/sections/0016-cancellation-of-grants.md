@@ -16,7 +16,7 @@
 
   - **(f)** that that grantee, after being requested by the Commissioner to allow the Commissioner (within a period specified by the Commissioner) to inspect the measures taken for the maintenance of that variety, or to provide documents or information in relation to that variety, has failed to do so; or
 
-  - **(g)** that any annual grant fee in relation to the grant has not been paid within the prescribed period; or
+  - **(g)** that any annual grant fee in relation to the grant has not been paid within the prescribed period.
 
   - **(h)**
 
@@ -24,7 +24,7 @@
 
 - **(4)** Where—
 
-  - **(a)** the Commissioner has cancelled a grant under subsection (2)(d); and
+  - **(a)** the Commissioner has cancelled a grant under subsection (2)﻿(d); and
 
   - **(b)** any application (other than the application in respect of which that grant was made) has at any time (whether before or after the making of that grant) been made in respect of the variety concerned,—
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 16(2)(h): repealed, on 2 September 1996, by section 4 of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
+- Section 16(2)﻿(h): repealed, on 2 September 1996, by section 4 of the Plant Variety Rights Amendment Act 1996 (1996 No 141).

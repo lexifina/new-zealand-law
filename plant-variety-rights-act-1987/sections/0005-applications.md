@@ -51,4 +51,4 @@
 ## History
 
 - Section 5(1): substituted, on 2 September 1996, by section 2(1) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
-- Section 5(2)(a): amended, on 2 September 1996, by section 2(2) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).
+- Section 5(2)﻿(a): amended, on 2 September 1996, by section 2(2) of the Plant Variety Rights Amendment Act 1996 (1996 No 141).

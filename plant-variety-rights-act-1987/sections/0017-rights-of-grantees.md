@@ -45,5 +45,5 @@
 ## History
 
 - Section 17(2): amended, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 17(6)(a): amended, on 14 October 1999, by section 2(4) of the Plant Variety Rights Amendment Act 1999 (1999 No 122).
-- Section 17(6)(b): amended, on 14 October 1999, by section 2(4) of the Plant Variety Rights Amendment Act 1999 (1999 No 122).
+- Section 17(6)﻿(a): amended, on 14 October 1999, by section 2(4) of the Plant Variety Rights Amendment Act 1999 (1999 No 122).
+- Section 17(6)﻿(b): amended, on 14 October 1999, by section 2(4) of the Plant Variety Rights Amendment Act 1999 (1999 No 122).

@@ -6,9 +6,9 @@ In this Act, unless the context otherwise requires,—
 
 **application**, except in section 12, means an application for a grant
 
-**Assistant Commissioner** means an Assistant Commissioner of Plant Variety Rights appointed under section 30(1)(b)
+**Assistant Commissioner** means an Assistant Commissioner of Plant Variety Rights appointed under section 30(1)﻿(b)
 
-**Commissioner** means the Commissioner of Plant Variety Rights appointed in accordance with section 30(1)(a); and includes an Assistant Commissioner
+**Commissioner** means the Commissioner of Plant Variety Rights appointed in accordance with section 30(1)﻿(a); and includes an Assistant Commissioner
 
 **convention party** means an entity that for the time being—
 
@@ -16,7 +16,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is a contracting party to the body that, on the commencement of the Plant Variety Rights Amendment Act 1999, was known as the International Union for the Protection of New Varieties of Plants (constituted under the international agreement then called the International Convention for the Protection of New Varieties of Plants)
 
-**denomination**, in relation to any protected variety, or any variety that was a protected variety until the grant made in respect of it expired, means the distinguishing name or identification approved for that variety by the Commissioner under section 10(2)(a)
+**denomination**, in relation to any protected variety, or any variety that was a protected variety until the grant made in respect of it expired, means the distinguishing name or identification approved for that variety by the Commissioner under section 10(2)﻿(a)
 
 **grant** means a grant of plant variety rights under this Act
 

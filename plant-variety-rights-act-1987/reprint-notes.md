@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Plant Variety Rights Act 1987.
-The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 District Courts Rules 2009 (SR 2009/257): rule 17.1
 
 Evidence Act 2006 (2006 No 69): section 216
@@ -94,7 +96,7 @@ Plant Variety Rights Amendment Act 1994 (1994 No 52)
 
 Plant Variety Rights Amendment Act 1990 (1990 No 82)
 
-Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53): section 2(4)(l)
+Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53): section 2(4)﻿(l)
 
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
