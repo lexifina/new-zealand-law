@@ -56,4 +56,4 @@
 - Section 30A(5): replaced, on 23 November 1982, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1982 (1982 No 100).
 - Section 30A(6): amended, on 1 April 1988, by section 15 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 30A(13): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 30A(14)(b): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 30A(14)﻿(b): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

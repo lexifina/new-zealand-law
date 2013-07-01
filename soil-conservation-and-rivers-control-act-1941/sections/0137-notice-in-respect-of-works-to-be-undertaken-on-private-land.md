@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 137(1)(b): amended, on 17 November 1964, by section 7 of the Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
+- Section 137(1)﻿(b): amended, on 17 November 1964, by section 7 of the Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
 - Section 137(3): replaced, on 1 April 1988, by section 33 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 137(3A): inserted, on 1 April 1988, by section 33 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 137(3B): inserted, on 1 April 1988, by section 33 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

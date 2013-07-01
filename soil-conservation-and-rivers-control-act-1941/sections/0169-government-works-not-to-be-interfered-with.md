@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 169(1)(a): replaced, on 1 April 1988, by section 39(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 169(1)﻿(a): replaced, on 1 April 1988, by section 39(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 169(2): amended, on 1 April 1988, by section 39(2) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

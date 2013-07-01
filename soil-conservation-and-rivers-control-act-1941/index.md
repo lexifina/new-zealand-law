@@ -308,7 +308,7 @@
 - [Section 153: Obstruction of Minister or Boards](sections/0153-obstruction-of-minister-or-boards.md)
 - [Section 154: Damage to watercourses and works](sections/0154-damage-to-watercourses-and-works.md)
 - [Section 155: Interfering with watercourses](sections/0155-interfering-with-watercourses.md) *(repealed)*
-- [Section 156: Offences punishable summarily](sections/0156-offences-punishable-summarily.md)
+- [Section 156: Offences punishable summarily](sections/0156-offences-punishable-summarily.md) *(repealed)*
 - [Section 157: Time for prosecutions](sections/0157-time-for-prosecutions.md)
 
 *Legal proceedings*

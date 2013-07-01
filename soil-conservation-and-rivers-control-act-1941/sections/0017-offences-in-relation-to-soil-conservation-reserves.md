@@ -16,4 +16,4 @@
 
 - Section 17(1): amended, on 16 December 1983, by section 10 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 - Section 17(1): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 17(1)(b): replaced, on 1 April 1988, by section 7(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 17(1)﻿(b): replaced, on 1 April 1988, by section 7(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 133(2)(c): amended, on 1 April 1988, pursuant to section 52(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 133(2)﻿(c): amended, on 1 April 1988, pursuant to section 52(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 133(3) proviso: repealed, on 16 December 1988, by section 2(b) of the Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).

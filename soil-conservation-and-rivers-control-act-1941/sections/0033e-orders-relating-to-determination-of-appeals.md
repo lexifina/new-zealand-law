@@ -19,6 +19,6 @@
 ## History
 
 - Section 33E: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 33E(1)(a): amended, on 1 April 1988, by section 22 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Section 33E(1)(b): amended, on 1 April 1988, by section 22 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Section 33E(1)(c): amended, on 1 April 1988, by section 22 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33E(1)﻿(a): amended, on 1 April 1988, by section 22 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33E(1)﻿(b): amended, on 1 April 1988, by section 22 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33E(1)﻿(c): amended, on 1 April 1988, by section 22 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

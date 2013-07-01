@@ -8,6 +8,6 @@
 
 - Section 153 heading: amended, on 1 April 1988, by section 38 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 153(1): amended, on 1 April 1988, by section 38 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Section 153(1): amended, on 1 April 1988, by section 43(2)(c) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 153(1): amended, on 1 April 1988, by section 43(2)﻿(c) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 153(1): amended, on 16 December 1983, by section 16(a) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 - Section 153(2): amended, on 16 December 1983, by section 16(b) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).

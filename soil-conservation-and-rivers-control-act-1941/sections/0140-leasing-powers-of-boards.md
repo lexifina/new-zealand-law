@@ -4,4 +4,4 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 ## History
 
-- Section 140: amended, on 1 January 1970, pursuant to section 28(1)(a) of the Public Bodies Leases Act 1969 (1969 No 141).
+- Section 140: amended, on 1 January 1970, pursuant to section 28(1)﻿(a) of the Public Bodies Leases Act 1969 (1969 No 141).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Soil Conservation and Rivers Control Act 1941.
-The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,6 +82,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 19
 
 Local Government Act 2002 (2002 No 84): section 262
@@ -90,7 +92,7 @@ Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): section 
 
 Local Government (Rating) Act 2002 (2002 No 6): section 138(1)
 
-Public Audit Act 2001 (2001 No 10): sections 52, 54(1)(a)
+Public Audit Act 2001 (2001 No 10): sections 52, 54(1)﻿(a)
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
 
@@ -148,11 +150,11 @@ Soil Conservation and Rivers Control Amendment Act 1971 (1971 No 129)
 
 Mining Act 1971 (1971 No 25): section 245
 
-Rating Amendment Act 1970 (1970 No 119): section 18(3)(b)
+Rating Amendment Act 1970 (1970 No 119): section 18(3)﻿(b)
 
 Soil Conservation and Rivers Control Amendment Act 1970 (1970 No 43)
 
-Public Bodies Leases Act 1969 (1969 No 141): section 28(1)(a)
+Public Bodies Leases Act 1969 (1969 No 141): section 28(1)﻿(a)
 
 Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14)
 
@@ -173,8 +175,6 @@ Soil Conservation and Rivers Control Amendment Act 1961 (1961 No 101)
 Public Bodies Contracts Act 1959 (1959 No 98): section 5(2)
 
 Soil Conservation and Rivers Control Amendment Act 1959
-
-Summary Proceedings Act 1957 (1957 No 87): section 214(1)
 
 Local Authorities (Members' Contracts) Amendment Act 1957 (1957 No 60): section 2(3)
 

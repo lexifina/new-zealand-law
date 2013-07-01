@@ -24,5 +24,5 @@
 
 - Section 126(1): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 126(2): amended, on 26 October 1967, by section 9 of the Soil Conservation and Rivers Control Amendment Act 1967 (1967 No 32).
-- Section 126(2)(f): inserted, on 7 December 1945, by section 79(2) of the Statutes Amendment Act 1945 (1945 No 40).
+- Section 126(2)﻿(f): inserted, on 7 December 1945, by section 79(2) of the Statutes Amendment Act 1945 (1945 No 40).
 - Section 126(2A): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

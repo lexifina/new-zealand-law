@@ -25,7 +25,7 @@
 ## History
 
 - Section 33C: inserted, on 16 December 1983, by section 13 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 33C(1)(b): replaced, on 1 April 1988, by section 20(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Section 33C(1)(c): inserted, on 1 April 1988, by section 20(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33C(1)﻿(b): replaced, on 1 April 1988, by section 20(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33C(1)﻿(c): inserted, on 1 April 1988, by section 20(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 33C(2): amended, on 1 April 1988, by section 20(2) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 33C(4): amended, on 1 April 1988, by section 20(3) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

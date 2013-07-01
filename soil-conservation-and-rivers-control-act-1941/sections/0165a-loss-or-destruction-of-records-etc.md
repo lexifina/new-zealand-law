@@ -6,5 +6,5 @@ Where any rate records, valuation roll or list, ratepayers roll, or any book or 
 
 - Section 165A: inserted, on 21 October 1959, by section 32 of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 - Section 165A: amended, on 1 April 1988, by section 38 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Section 165A: amended, on 1 April 1988, by section 43(2)(e) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 165A: amended, on 1 April 1988, by section 43(2)﻿(e) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 165A: amended, on 1 April 1968, pursuant to section 176(2) of the Rating Act 1967 (1967 No 123).

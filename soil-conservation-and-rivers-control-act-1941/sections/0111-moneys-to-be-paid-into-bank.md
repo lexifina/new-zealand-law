@@ -14,5 +14,5 @@
 
 - Section 111(2): replaced, on 27 October 1965, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1965 (1965 No 111).
 - Section 111(2): amended, on 21 November 1973, by section 2(1) of the Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91).
-- Section 111(2)(b): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 111(2)﻿(b): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 111(3): inserted, on 21 November 1973, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1973 (1973 No 91).

@@ -20,7 +20,7 @@
 - Section 121(1): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 121(1): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 121(2): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 121(2): amended, on 1 July 2001, pursuant to section 54(1)(a) of the Public Audit Act 2001 (2001 No 10).
+- Section 121(2): amended, on 1 July 2001, pursuant to section 54(1)﻿(a) of the Public Audit Act 2001 (2001 No 10).
 - Section 121(2): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 121(3): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 121(3): amended, on 1 April 1988, by section 27 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
