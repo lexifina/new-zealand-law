@@ -4,5 +4,4 @@ Despite anything to the contrary in the Personal Property Securities Act 1999, a
 
 ## History
 
-- The reference to the Corporation was substituted for a reference to the Board by section 11 Rural Intermediate Credit Amendment Act 1946.
-- Section 73 was substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
+- Section 73: replaced, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).

@@ -8,6 +8,6 @@
 
 ## History
 
-- The references to the Corporation were substituted for references to the Board by section 11 Rural Intermediate Credit Amendment Act 1946.
-- In subsection (3) the Companies Act 1955, being the corresponding enactment in force, has been substituted for the repealed Companies Act 1908.
-- Subsection (3) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or the Companies Act 1993, as the case may be.
+- Section 47: amended, on 1 October 1946, by section 11 of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 47(3): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 47(3): amended, on 1 January 1957, pursuant to section 474(1) of the Companies Act 1955 (1955 No 63).

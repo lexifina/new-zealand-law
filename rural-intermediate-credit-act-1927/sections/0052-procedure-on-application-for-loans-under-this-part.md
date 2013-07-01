@@ -4,9 +4,9 @@
 
 - **(2)** On receipt of any such application the directors shall proceed to consider the same, and if the application is approved shall apply to the Corporation to advance to the association the amount required to enable it to comply with the application:
 
-  Provided that where the application is for a loan for a term not exceeding 6 months the association may, with the approval of the Corporation, arrange with any bank carrying on business in New Zealand, or with any other approved financial institution, for a loan to the association to enable it to grant the application:
+  provided that where the application is for a loan for a term not exceeding 6 months the association may, with the approval of the Corporation, arrange with any bank carrying on business in New Zealand, or with any other approved financial institution, for a loan to the association to enable it to grant the application:
 
-  Provided further that where the application is for a longer term than 6 months the association, with the approval of the Corporation, may make temporary arrangements with any such bank or financial institution as aforesaid, and may defer application for an advance from the Corporation so long as satisfactory arrangements can be made with such bank or financial institution.
+  provided further that where the application is for a longer term than 6 months the association, with the approval of the Corporation, may make temporary arrangements with any such bank or financial institution as aforesaid, and may defer application for an advance from the Corporation so long as satisfactory arrangements can be made with such bank or financial institution.
 
 - **(3)** The association shall not grant any application for a loan under this Part of this Act except on such security and subject to such terms and conditions as the Corporation may approve.
 
@@ -24,5 +24,6 @@
 
 ## History
 
-- The references to the Corporation were substituted for references to the Board, except for the second reference in subsection (7) (which was substituted for a reference to the Public Trustee), by section 11 Rural Intermediate Credit Amendment Act 1946.
-- In subsection (9) the words in square brackets were substituted for the words 7 percent per annum by section 2(1) Rural Intermediate Credit Amendment Act 1978.
+- Section 52: amended, on 1 October 1946, by section 11 of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(7): amended, on 1 October 1946, by section 11 of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(9): amended, on 10 August 1978, by section 2(1) of the Rural Intermediate Credit Amendment Act 1978 (1978 No 14).

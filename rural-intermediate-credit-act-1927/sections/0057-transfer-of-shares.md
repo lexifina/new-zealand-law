@@ -4,4 +4,4 @@ No shares in an association under this Part of this Act shall be assigned or tra
 
 ## History
 
-- The reference to the Corporation was substituted for a reference to the Board by section 11 Rural Intermediate Credit Amendment Act 1946.
+- Section 57: amended, on 1 October 1946, by section 11 of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).

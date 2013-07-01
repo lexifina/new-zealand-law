@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was repealed by section 31(4) of the Finance Act 1932-33 (No 2).
+- Section 53(1): repealed, on 10 March 1933, by section 31(4) of the Finance (No 2) Act 1932 (1932-33 No 45).

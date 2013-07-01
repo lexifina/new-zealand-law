@@ -4,4 +4,4 @@ Every loan granted under this Act by the Corporation or an association may be ma
 
 ## History
 
-- Section 52A was inserted by section 3(1) Rural Intermediate Credit Amendment Act 1978.
+- Section 52A: inserted, on 10 August 1978, by section 3(1) of the Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
