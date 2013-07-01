@@ -18,4 +18,8 @@
 
 - **(5)** The Bank may, by a subsequent notice, vary, revoke, or amend a notice.
 
-- **(6)** A licensed insurer commits an offence if the insurer fails to comply with any requirements of the Bank under this section and is liable, on summary conviction, to a fine not exceeding $500,000.
+- **(6)** A licensed insurer commits an offence if the insurer fails to comply with any requirements of the Bank under this section and is liable, on conviction, to a fine not exceeding $500,000.
+
+## History
+
+- Section 121(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

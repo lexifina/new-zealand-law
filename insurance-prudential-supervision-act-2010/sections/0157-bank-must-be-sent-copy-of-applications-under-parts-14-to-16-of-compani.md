@@ -8,4 +8,8 @@
 
   - **(c)** the Registrar of the High Court in which the application is made.
 
-- **(2)** A licensed insurer commits an offence if it fails to comply with subsection (1) and is liable, on summary conviction, to a fine not exceeding $100,000.
+- **(2)** A licensed insurer commits an offence if it fails to comply with subsection (1) and is liable, on conviction, to a fine not exceeding $100,000.
+
+## History
+
+- Section 157(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

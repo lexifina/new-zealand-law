@@ -10,8 +10,12 @@
 
 - **(3)** The Bank may, by a subsequent notice, vary, revoke, or amend a notice.
 
-- **(4)** A person commits an offence if the person fails to comply with any requirements of the Bank under this section and is liable, on summary conviction,—
+- **(4)** A person commits an offence if the person fails to comply with any requirements of the Bank under this section and is liable, on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $50,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $100,000.
+
+## History
+
+- Section 124(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

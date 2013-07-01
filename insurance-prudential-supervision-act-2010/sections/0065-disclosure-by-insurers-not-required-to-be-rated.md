@@ -16,4 +16,8 @@
 
 - **(4)** For the purposes of this section, a matter is not to be taken as having been disclosed unless it is disclosed clearly and prominently.
 
-- **(5)** A licensed insurer commits an offence if it fails to comply with this section and is liable, on summary conviction, to a fine not exceeding $100,000.
+- **(5)** A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $100,000.
+
+## History
+
+- Section 65(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

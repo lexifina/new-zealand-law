@@ -22,8 +22,12 @@
 
 - **(4)** Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in section 144(1)(f) or 146(c) for the purpose of giving effect to that direction.
 
-- **(5)** Every person who commits an offence under this section is liable on summary conviction,—
+- **(5)** Every person who commits an offence under this section is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $500,000.
+
+## History
+
+- Section 150(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

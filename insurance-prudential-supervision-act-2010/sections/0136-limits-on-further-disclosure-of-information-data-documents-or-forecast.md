@@ -16,8 +16,12 @@
 
   - **(c)** in the case of a publication or disclosure under section 135(2)(f), in accordance with the terms and conditions of the consent referred to in that paragraph.
 
-- **(2)** A person commits an offence if the person fails to comply with this section and is liable, on summary conviction,—
+- **(2)** A person commits an offence if the person fails to comply with this section and is liable, on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $500,000.
+
+## History
+
+- Section 136(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

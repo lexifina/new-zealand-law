@@ -22,6 +22,10 @@
 
   - **(b)** in the case of the Bank refusing to give its approval under subsection (1), the insurer takes any further steps after the refusal under the Companies Act 1993 or any other enactment to give effect to the proposed transfer or amalgamation.
 
-- **(4)** Every licensed insurer that commits an offence under subsection (3) is liable, on summary conviction, to a fine not exceeding $1,000,000.
+- **(4)** Every licensed insurer that commits an offence under subsection (3) is liable, on conviction, to a fine not exceeding $1,000,000.
 
 - **(5)** This section does not apply in respect of a transfer or amalgamation under section 31, sections 164 to 167, subpart 4 of Part 4, or section 207(5).
+
+## History
+
+- Section 44(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -4,7 +4,7 @@ The following provisions of the Corporations (Investigation and Management) Act 
 
 - **(a)** section 42 (which relates to a moratorium):
 
-- **(b)** section 43 (which contains a prohibition against the removal of assets), except that a person who commits an offence under section 43(2) is liable on summary conviction,—
+- **(b)** section 43 (which contains a prohibition against the removal of assets), except that a person who commits an offence under section 43(2) is liable on conviction,—
 
   - **(i)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both):
 
@@ -51,3 +51,7 @@ The following provisions of the Corporations (Investigation and Management) Act 
 - **(v)** section 69 (which relates to a duty to report offences):
 
 - **(w)** sections 71 and 71A (which relates to the application of other Acts).
+
+## History
+
+- Section 180(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
