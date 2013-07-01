@@ -2,18 +2,18 @@
 
 - **(1)** The Short Title of this Act is the Legislature Act 1908.
 
-- **(2)** This Act is a consolidation of the enactments mentioned in Schedule 1 hereto, and with respect to those enactments the following provisions shall apply:
+- **(2)** This Act is a consolidation of the enactments mentioned in Schedule 1, and with respect to those enactments the following provisions shall apply:
 
-  - **(a)** All districts, appointments, offices, Representation Commissioners, Proclamations, Orders in Council, orders, warrants, regulations, rules, rolls, lists, electors' rights, voting permits, claims, applications, declarations, notices, instruments, records, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
+  - **(a)** all districts, appointments, offices, Representation Commissioners, Proclamations, Orders in Council, orders, warrants, regulations, rules, rolls, lists, electors' rights, voting permits, claims, applications, declarations, notices, instruments, records, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
 
-  - **(b)** All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
+  - **(b)** all matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 - **(3)** This Act is divided into Divisions and Parts, as follows:
 
-  DIVISION I—The Legislative Council.
+  Division I—The Legislative Council.
   (Sections 2 to 11.)
 
-  DIVISION II—The House of Representatives.
+  Division II—The House of Representatives.
   (Sections 12 to 241.)
 
   Part 1—Constitution of House.
@@ -34,10 +34,10 @@
   Part 6—Miscellaneous.
   (Sections 233 to 241.)
 
-  DIVISION III—Privileges of Parliament.
+  Division III—Privileges of Parliament.
   (Sections 242 to 271.)
 
-  DIVISION IV—Private, Local, and Private Estates Bills.
+  Division IV—Private, Local, and Private Estates Bills.
   (Sections 272 to 284.)
 
 - **(4)** In this Act, if not inconsistent with the context,—

@@ -6,11 +6,11 @@
 
 > In subsection (1) the definition Court of record was substituted, as from 11 June 1985, by section 2(1) Legislature Amendment Act 1985 (1985 No 91).
 
-  **Process** includes every writ, summons, and subpoena
+  **process** includes every writ, summons, and subpoena
 
   **Speaker** includes the person for the time being acting in that capacity.
 
-- **(2)** Where any member of Parliament or any of the officers specified in Schedule 6 hereto, not being in attendance on Parliament, is required by the process of any Court of record to attend thereat personally, either during any session of the General Assembly or within 10 days before the commencement thereof, as a party or witness in any civil proceeding, or as a witness in any criminal proceeding, such member or officer may apply to such Court to be exempted from attendance on such Court.
+- **(2)** Where any member of Parliament or any of the officers specified in Schedule 6, not being in attendance on Parliament, is required by the process of any Court of record to attend thereat personally, either during any session of the General Assembly or within 10 days before the commencement thereof, as a party or witness in any civil proceeding, or as a witness in any criminal proceeding, such member or officer may apply to such Court to be exempted from attendance on such Court.
 
 ## History
 

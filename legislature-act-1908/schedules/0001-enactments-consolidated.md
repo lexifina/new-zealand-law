@@ -1,50 +1,55 @@
 # Schedule 1: Enactments consolidated
 
-*Made under Section 1(2)*
+*Made under s 1(2)*
 
-1865, No 13—The Parliamentary Privileges Act 1865.
+### Alcoholic Liquors Sale Control Act Amendment Act 1895 (1895 No 45)
 
-1866, No 73—The Privileges Act 1866.
+*Amendment(s) incorporated in the Act(s).*
 
-1867, No 17—The Private Estates Bills Act 1867.
+### Disqualification Act 1878 (1878 No 30)
 
-1867, No 85—The Legislative Officers' Salaries Act 1867.
+### Electoral Act 1893 (1893 No 18)
 
-1872, No 73—The Privileges Act 1866 Amendment Act 1872.
+### Electoral Act 1905 (1905 No 29)
 
-1875, No 20—The Parliamentary Privileges Act 1865 Amendment Act 1875.
+### Legislative Council Act 1891 (1891 No 25)
 
-1878, No 16—The Privileges Act 1866 Amendment Act 1878.
+### Legislative Council Act Amendment Act 1902 (1902 No 50)
 
-1878, No 30—The Disqualification Act 1878.
+### Legislative Officers' Salaries Act 1867 (1867 No 85)
 
-1882, No 24—The Private and Local Bills Costs Act 1882.
+### Legislative Officers' Salaries Act Amendment Act 1906 (1906 No 54)
 
-1883, No 3—The Parliamentary Witnesses Indemnity Act 1883.
+### Licensing Acts Amendment Act 1904 (1904 No 42)
 
-1891, No 25—The Legislative Council Act 1891.
+*Amendment(s) incorporated in the Act(s).*
 
-1893, No 18—The Electoral Act 1893.
+### Parliamentary and Executive Titles Act 1907 (1907 No 50)
 
-1895, No 45—The Alcoholic Liquors Sale Control Act Amendment Act 1895:
-Section 13.
+*Amendment(s) incorporated in the Act(s).*
 
-1902, No 50—The Legislative Council Act Amendment Act 1902.
+### Parliamentary Privileges Act 1865 (1865 No 13)
 
-1904, No 24—The Payment of Members Act 1904.
+### Parliamentary Privileges Act 1865 Amendment Act 1875 (1875 No 20)
 
-1904, No 42—The Licensing Acts Amendment Act 1904:
-Section 54.
+### Parliamentary Witnesses Indemnity Act 1883 (1883 No 3)
 
-1905, No 29—The Electoral Act 1905.
+### Payment of Members Act 1904 (1904 No 24)
 
-1906, No 54—The Legislative Officers' Salaries Act Amendment Act 1906.
+### Private and Local Bills Costs Act 1882 (1882 No 24)
 
-1906, No 58—The Statute Law Amendment Act 1906:
-Section 5, and section 11 so far as applicable.
+### Private Estates Bills Act 1867 (1867 No 17)
 
-1907, No 50—The Parliamentary and Executive Titles Act 1907:
-Except sections 2 and 3.
+### Privileges Act 1866 (1866 No 73)
 
-1907, No 55—The Public Service Classification Act 1907:
-Sections 17 and 18.
+### Privileges Act 1866 Amendment Act 1872 (1872 No 73)
+
+### Privileges Act 1866 Amendment Act 1878 (1878 No 16)
+
+### Public Service Classification Act 1907 (1907 No 55)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statute Law Amendment Act 1906 (1906 No 58)
+
+*Amendment(s) incorporated in the Act(s).*

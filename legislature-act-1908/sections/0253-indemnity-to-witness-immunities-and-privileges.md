@@ -6,7 +6,7 @@
 
 - **(3)** On production and proof in any Court of law of such certificate, the Court shall stay the proceedings in any action or prosecution against such witness for any act or thing done by him before that time and revealed by the evidence of such witness, and may at its discretion award to such witness such costs as he may have been put to.
 
-- **(4)** No statement made by any person in answer to any question put by or before any Committee as aforesaid shall, except in cases of indictment for perjury, be admissible as evidence in any proceeding, civil or criminal.
+- **(4)** No statement made by any person in answer to any question put by or before any Committee as aforesaid shall, except in cases of a charge of perjury, be admissible as evidence in any proceeding, civil or criminal.
 
 - **(5)** Every witness sworn and examined under this or the last preceding section shall have, in respect of the testimony given by him when so sworn, the like privileges, immunities, and indemnities in all respects as are possessed by or belong to any witness sworn and examined in the High Court.
 
@@ -14,3 +14,4 @@
 
 - In subsection (1) the references to the House of Representatives were substituted, as from 1 January 1951, for references to either House of the General Assembly, and to the House by which the Committee was appointed, by section 2(4) Legislative Council Abolition Act 1950 (1950 No 3).
 - The words or any Joint Committee of the two Houses have been consequentially omitted.
+- Section 253(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
