@@ -2,4 +2,8 @@
 
 - **(1)** All offences and penalties under this Act may be prosecuted and recovered as respects a prosecution against a society or its officers, in the place where the registered office of the society is, or where the offence has been committed; or, as respects any prosecution against any person other than a society or its officers, in the place where such person is resident at the time of the institution of such prosecution, or where the offence has been committed.
 
-- **(2)** In any information or complaint under this Act it shall be sufficient to describe the offence in the words of this Act, and no exception, exemption, proviso, excuse, or qualification accompanying the description of the offence in this Act need be specified or negatived.
+- **(2)** In any charging document under this Act it shall be sufficient to describe the offence in the words of this Act, and no exception, exemption, proviso, excuse, or qualification accompanying the description of the offence in this Act need be specified or negatived.
+
+## History
+
+- Section 17(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

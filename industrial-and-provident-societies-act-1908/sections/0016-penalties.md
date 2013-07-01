@@ -8,12 +8,11 @@ With respect to penalties under this Act the following provisions shall have eff
 
 - **(c)** every society, officer, or member of a society, or other person guilty of an offence under this Act, for which no penalty is expressly provided herein, is liable to a fine of not less than $2 and not more than $10, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
 
-- **(d)** except in the case of indictable offences, all fines imposed by this Act, or by any regulations under the same, or by the rules of a registered society, are recoverable in a summary way before any District Court Judge or 2 or more Justices or 1 or more Community Magistrates.
+- **(d)**
 
 ## History
 
 - Section 16(a): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - The words statement of financial position in paragraph (a) were substituted, as from 1 October 1997, for the words balance sheet pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 16(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Paragraph (d) was amended, as from 30 June 1998, by section7 District Courts Amendment Act 1998 (1998 No 76), by adding the words or one or more Community Magistrates.
-- The words District Court Judge were substituted for the word Magistrate, as from 1 April 1980, pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 16(d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

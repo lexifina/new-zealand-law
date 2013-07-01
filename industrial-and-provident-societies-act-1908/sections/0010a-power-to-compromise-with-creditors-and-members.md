@@ -7,7 +7,7 @@
 
 - **(3)** An order made under subsection (2) shall have no effect until a sealed copy of the order has been delivered to the Registrar for registration, and a copy of every such order shall be annexed to every copy of the rules of the registered society issued after the order has been made.
 
-- **(4)** If a registered society makes default in complying with subsection (3), the registered society and every officer of the registered society who is in default shall be liable on summary conviction to a fine not exceeding $2 for each copy in respect of which default is made.
+- **(4)** If a registered society makes default in complying with subsection (3), the registered society and every officer of the registered society who is in default shall be liable on conviction to a fine not exceeding $2 for each copy in respect of which default is made.
 
 - **(5)** In this section and in section 10B—
 
@@ -24,4 +24,5 @@
 - Sections 10A and 10B were inserted, as from 14 October 1981, by section 4 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
 - Subsection (1) was amended, as from 1 July 1994, by section 2(1) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the words in liquidation for the words being wound up.
 - Subsection (2) was amended, as from 1 July 1994, by section 2(2) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the word liquidation for the words the course of being wound up.
+- Section 10A(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - In subsection (5) the definition of Creditor was substituted, as from 1 July 1994, by section 2(3) Industrial and Provident Societies Amendment Act 1993 (1993 No 115). *See* section 5 Industrial and Provident Societies Amendment Act 1993 (1993 No 115) for the transitional provisions applying to liquidation of societies. It provides that section 10A, as in force immediately before 1 July 1994, shall continue to apply as if the Industrial and Provident Societies Amendment Act 1993 had not been passed.

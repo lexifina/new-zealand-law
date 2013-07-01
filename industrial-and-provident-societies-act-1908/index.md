@@ -19,6 +19,7 @@
 - [Section 8: Duties and obligations of societies](sections/0008-duties-and-obligations-of-societies.md)
 - [Section 9: Privileges of societies](sections/0009-privileges-of-societies.md)
 - [Section 10: Property and funds of societies](sections/0010-property-and-funds-of-societies.md)
+- [Section 10AA: Offences in relation to property of societies](sections/0010aa-offences-in-relation-to-property-of-societies.md)
 - [Section 10A: Power to compromise with creditors and members](sections/0010a-power-to-compromise-with-creditors-and-members.md)
 - [Section 10B: Information as to compromises with creditors and members](sections/0010b-information-as-to-compromises-with-creditors-and-members.md)
 - [Section 11: Officers in receipt or charge of money](sections/0011-officers-in-receipt-or-charge-of-money.md)
