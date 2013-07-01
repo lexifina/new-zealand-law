@@ -24,7 +24,7 @@
 
   - **(b)** any preliminary hearing relating to the offence:
 
-  - **(c)** any defended hearing, or trial, relating to the offence:
+  - **(c)** any trial relating to the offence:
 
   - **(d)** any hearings set down for sentencing for the offence:
 
@@ -32,4 +32,9 @@
 
 - **(3)** Nothing in this section prevents information of a kind that, under this section, must be given to a victim of an offence, from also being given to any other person (for example, to a person who was disadvantaged by the offence).
 
-- **(4)** In this section, **investigating authorities** means persons or bodies investigating the offence in the performance or exercise of their official functions, powers, or duties; but does not include a person exercising or performing functions, powers, or duties of a probation officer under the Criminal Justice Act 1985 or any other enactment.
+- **(4)** In this section, **investigating authorities** means persons or bodies investigating the offence in the performance or exercise of their official functions, powers, or duties; but does not include a person exercising or performing functions, powers, or duties of a probation officer under any enactment.
+
+## History
+
+- Section 12(2)(c): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 12(4): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).

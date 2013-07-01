@@ -24,7 +24,7 @@
 
   - **(a)** means detention in a prison (or in a Police station or other place of confinement in accordance with section 35 of the Corrections Act 2004); and
 
-  - **(b)** includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in section 142A(1) of the Criminal Justice Act 1985; but
+  - **(b)** includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in section 34A(1) of the Corrections Act 2004; but
 
   - **(c)** does not include detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under section 238(1)(d) or (e) of the Children, Young Persons, and Their Families Act 1989; and
 
@@ -36,3 +36,4 @@
 - Section 35(1)(a)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 35(1)(a)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 35(3)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 35(3)(b): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).
