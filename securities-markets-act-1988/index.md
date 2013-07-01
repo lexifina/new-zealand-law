@@ -743,7 +743,7 @@
 
 > Subpart 6: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-- [Section 43U: Time for laying information for summary offences](sections/0043u-time-for-laying-information-for-summary-offences.md)
+- [Section 43U: Time for filing charging document for certain offences](sections/0043u-time-for-filing-charging-document-for-certain-offences.md)
 - [Section 43V: Evidence not otherwise admissible](sections/0043v-evidence-not-otherwise-admissible.md)
 - [Section 43W: Court may order payment of FMA's costs](sections/0043w-court-may-order-payment-of-fma-s-costs.md)
 - [Section 43X: Orders to secure compliance](sections/0043x-orders-to-secure-compliance.md)
