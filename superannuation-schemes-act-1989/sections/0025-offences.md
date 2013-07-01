@@ -1,6 +1,6 @@
 # Section 25: Offences
 
-- **(1)** Every person commits an offence against this Act, and is liable on summary conviction to a fine not exceeding $500, who refuses or fails—
+- **(1)** Every person commits an offence against this Act, and is liable on conviction to a fine not exceeding $500, who refuses or fails—
 
   - **(a)** to deliver any document or statement or report or copy or certificate; or
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section 25(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 25(1)(ab): inserted, on 15 April 2004, by section 8(1) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 25(1A): inserted, on 15 April 2004, by section 8(2) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 25(2)(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
