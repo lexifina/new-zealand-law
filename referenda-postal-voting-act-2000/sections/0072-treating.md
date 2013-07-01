@@ -14,7 +14,7 @@
 
   - **(c)** on his or her own or through another person.
 
-- **(3)** Every person who is the holder of a licence for the retail sale of liquor (within the meaning of the Sale of Liquor Act 1989) commits the offence of treating who, before or during the voting period, knowingly supplies any food, drink, entertainment, or provision—
+- **(3)** Every person who is the holder of a licence for the retail sale of alcohol (within the meaning of the Sale and Supply of Alcohol Act 2012) commits the offence of treating who, before or during the voting period, knowingly supplies any food, drink, entertainment, or provision—
 
   - **(a)** to any person when the supply is demanded for the purpose of treating; or
 
@@ -23,3 +23,7 @@
 - **(4)** Every elector who corruptly accepts or takes any such food, drink, entertainment, or provision also commits the offence of treating.
 
 - **(5)** Every person who commits the offence of treating is guilty of a corrupt practice for the purposes of the Electoral Act 1993.
+
+## History
+
+- Section 72(3): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
