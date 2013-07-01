@@ -14,7 +14,7 @@
 
   - **(b)** the directors were a reference to the general partners.
 
-- **(4)** Where financial statements in relation to a limited partnership are not completed and signed within the time specified in subsection (1), every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(4)** Where financial statements in relation to a limited partnership are not completed and signed within the time specified in subsection (1), every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 - **(5)** It is a defence to a general partner of a limited partnership charged with an offence under subsection (4) if the general partner proves that—
 
@@ -24,4 +24,9 @@
 
   - **(c)** in the circumstances the general partner could not reasonably have been expected to take steps to ensure that financial statements in relation to the limited partnership were completed and signed within the time specified in subsection (1).
 
-- **(6)** Notwithstanding anything to the contrary in the Summary Proceedings Act 1957, an information for an offence under subsection (4) may be laid at any time within 3 years after the date of the offence.
+- **(6)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence under subsection (4) ends on the date that is 3 years after the date on which the offence was committed.
+
+## History
+
+- Section 75(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 75(6): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

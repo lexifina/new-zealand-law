@@ -34,4 +34,8 @@
 
 - **(8)** For the purposes of this section, **prescribed** means prescribed by regulations made under this Act or by the Registrar by notice in the *Gazette*.
 
-- **(9)** If the general partners of a limited partnership fail to comply with subsection (1) or (2), every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(9)** If the general partners of a limited partnership fail to comply with subsection (1) or (2), every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+## History
+
+- Section 76(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -20,8 +20,14 @@
 
 - **(6)** If a limited partnership fails to comply with subsection (3) or (5),—
 
-  - **(a)** the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $5,000; and
+  - **(a)** the limited partnership commits an offence and is liable on conviction to a fine not exceeding $5,000; and
 
-  - **(b)** every general partner of the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+  - **(b)** every general partner of the limited partnership commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-- **(7)** A person who contravenes subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- **(7)** A person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+## History
+
+- Section 32(6)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(6)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

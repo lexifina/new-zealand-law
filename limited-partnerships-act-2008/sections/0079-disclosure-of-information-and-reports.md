@@ -24,8 +24,9 @@
 
   - **(e)** subject to the approval of the Registrar, to a liquidator for the purposes of the liquidation of a limited partnership.
 
-- **(4)** A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(4)** A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
 - Section 79(2): amended, on 25 February 2012, by section 5 of the Limited Partnerships Amendment Act 2012 (2012 No 12).
+- Section 79(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
