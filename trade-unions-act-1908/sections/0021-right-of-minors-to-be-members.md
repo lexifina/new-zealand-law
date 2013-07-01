@@ -4,4 +4,4 @@ A person under the age of 20 but above the age of 14 years may be a member of a 
 
 ## History
 
-- The expression 20 was substituted for the words twenty-one by section 6 Age of Majority Act 1970 (1970 No 137).
+- Section 21: amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).

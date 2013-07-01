@@ -1,6 +1,6 @@
 # Schedule 1: Enactments consolidated
 
-*Made under Section 1(2)*
+*Made under s 1(2)*
 
 1878, No 8-The Trade Union Act 1878.
 

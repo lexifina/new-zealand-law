@@ -4,4 +4,4 @@ Notwithstanding anything in the last preceding section a trade union, whether re
 
 ## History
 
-- The reference to s 46 of the Friendly Societies and Credit Unions Act 1982 was substituted for a reference to s 59 of the Friendly Societies Act 1909 by section 161(1) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
+- Section 7: amended, on 1 April 1983, by section 161(1) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).

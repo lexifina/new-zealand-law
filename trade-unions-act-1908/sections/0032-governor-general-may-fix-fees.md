@@ -6,4 +6,4 @@
 
 ## History
 
-- In subsection (2) the reference to the Consolidated Account was substituted for a reference to the Consolidated Revenue Account (as substituted by section 4(4) Public Revenues Amendment Act 1963 for a reference to the Consolidated Fund) by section 114(6) Public Finance Act 1977. The Public Account and Consolidated Account were abolished by section 83(1) Public Finance Act 1989 and are now both deemed to form part of the Crown Bank Account.
+- Section 32(2): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).

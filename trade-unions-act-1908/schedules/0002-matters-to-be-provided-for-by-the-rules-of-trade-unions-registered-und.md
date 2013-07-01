@@ -1,6 +1,6 @@
 # Schedule 2: Matters to be provided for by the rules of trade unions registered under this Act
 
-*Made under Section 18*
+*Made under s 18*
 
 ## 1
 

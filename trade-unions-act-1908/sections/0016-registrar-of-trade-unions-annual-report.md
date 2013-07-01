@@ -6,5 +6,4 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 April 1983, by section 161(1) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
-- Subsection (1) was further substituted, as from 15 May 1991, by section 170 Employment Contracts Act 1991 (1991 No 22).
+- Section 16(1): replaced, on 15 May 1991, by section 170 of the Employment Contracts Act 1991 (1991 No 22).
