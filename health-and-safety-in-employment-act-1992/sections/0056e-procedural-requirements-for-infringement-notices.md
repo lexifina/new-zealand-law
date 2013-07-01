@@ -8,7 +8,7 @@
 
   - **(b)** by sending it by post, addressed to the person at the person's last known place of residence or business.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice must be treated as having been served on the person on the date it was posted.
+- **(3)** An infringement notice must be treated as having been served on the person on the date it was posted.
 
 - **(4)** An infringement notice must be in the prescribed form and must contain—
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 56E: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 56E(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

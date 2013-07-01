@@ -40,7 +40,7 @@
 
   - **(a)** in relation to an inspector,—
 
-    - **(i)** the laying of an information under this Act; or
+    - **(i)** the filing of a charging document under this Act; or
 
     - **(ii)** the issuing of an infringement notice under this Act; or
 
@@ -48,7 +48,7 @@
 
   - **(b)** in relation to a person other than an inspector,—
 
-    - **(i)** the laying of an information under this Act; or
+    - **(i)** the filing of a charging document under this Act; or
 
     - **(ii)** the making of an application for a compliance order
 
@@ -228,6 +228,8 @@
 - Section 2(1) *employer*: substituted, on 18 October 2002, by section 23(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) *employer*: amended, on 5 May 2003, by section 4(6) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *enforcement action*: inserted, on 5 May 2003, by section 4(7) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *enforcement action* paragraph (a)(i): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *enforcement action* paragraph (b)(i): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *harm*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *hazard*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *hazard notice*: inserted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
