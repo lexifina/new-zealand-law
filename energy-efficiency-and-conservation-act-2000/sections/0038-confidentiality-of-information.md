@@ -1,6 +1,6 @@
 # Section 38: Confidentiality of information
 
-- **(1)** This section applies to information supplied to the Authority in accordance with regulations made under section 36(1)(f).
+- **(1)** This section applies to information supplied to the Authority in accordance with regulations made under section 36(1)﻿(f).
 
 - **(2)** The information may be used only for statistical purposes.
 

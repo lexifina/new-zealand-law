@@ -6,7 +6,7 @@
 
   - **(b)** is available for inspection by any person at such places as the Minister considers appropriate.
 
-- **(2)** A notice published under subsection (1)(a) must—
+- **(2)** A notice published under subsection (1)﻿(a) must—
 
   - **(a)** give reasonable notice of the contents of the draft strategy; and
 
