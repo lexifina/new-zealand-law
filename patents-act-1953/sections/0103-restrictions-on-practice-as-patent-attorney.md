@@ -16,7 +16,7 @@
 
   shall be deemed to carry on business as a patent attorney.
 
-- **(4)** Any person who or company which fails to comply with or acts in contravention of the provisions of this section commits an offence, and shall be liable on summary conviction to a fine not exceeding 100 pounds.
+- **(4)** Any person who or company which fails to comply with or acts in contravention of the provisions of this section commits an offence, and shall be liable on conviction to a fine not exceeding $200.
 
 - **(5)** Nothing in this section shall be construed as prohibiting barristers or solicitors of the High Court of New Zealand from giving professional advice or taking such part in proceedings under this Act as has heretofore been taken by them.
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 103(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 103(5): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

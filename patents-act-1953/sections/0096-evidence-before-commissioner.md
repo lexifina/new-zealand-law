@@ -17,7 +17,7 @@
 
   - **(c)** making provision for the payment of the expenses of witnesses:
 
-  - **(d)** imposing fines not exceeding 20 pounds for failure or refusal of any person so to attend and give evidence.
+  - **(d)** imposing fines not exceeding $40 for failure or refusal of any person so to attend and give evidence.
 
 ## History
 
