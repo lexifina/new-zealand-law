@@ -1,6 +1,6 @@
 # Section 11: War crimes
 
-- **(1)** Every person is liable on conviction on indictment to the penalty specified in subsection (3) who, in New Zealand or elsewhere, commits a war crime.
+- **(1)** Every person commits an offence and is liable on conviction to the penalty specified in subsection (3) who, in New Zealand or elsewhere, commits a war crime.
 
 - **(2)** For the purposes of this section, a **war crime** is an act specified in—
 
@@ -19,3 +19,7 @@
   - **(b)** in any other case, imprisonment for life or a lesser term.
 
 - **(4)** Nothing in this section affects or limits the operation of section 3 of the Geneva Conventions Act 1958 (which makes a grave breach of the Geneva Conventions an offence under New Zealand law).
+
+## History
+
+- Section 11(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

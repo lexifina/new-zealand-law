@@ -48,7 +48,7 @@
 
 - **(2)** For the purposes of this Act, a person is not liable to be detained in a New Zealand prison if the person is—
 
-  - **(a)** subject to a suspended sentence of imprisonment imposed under the Criminal Justice Act 1985 that has not been activated; or
+  - **(a)**
 
   - **(b)** on parole, home detention, or compassionate release, or is subject to release conditions, under Part 1 of the Parole Act 2002; or
 
@@ -77,6 +77,7 @@
 - Section 4(1) *New Zealand prisoner* or *prisoner*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *tainted property*: substituted, on 1 December 2009, by section 197(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 4(2)(a): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4(2)(b): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
 - Section 4(2)(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(c): repealed (without coming into force), on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

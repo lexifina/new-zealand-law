@@ -8,7 +8,7 @@
 
   - **(b)** may not go at large without bail.
 
-- **(3)** If the District Court remands the person on bail, the District Court may impose any conditions of bail that the District Court thinks fit in addition to any conditions that the District Court may impose under section 31(1) to (3) of the Bail Act 2000 (as applied by section 49 of that Act).
+- **(3)** If the District Court remands the person on bail, the District Court may impose any conditions of bail that the District Court thinks fit in addition to any conditions that the District Court may impose under section 30(1), (2), and (4) of the Bail Act 2000.
 
 - **(4)** Without limiting the other factors that may be taken into account in making a decision to grant bail, the District Court must have regard to the following:
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 39(3): substituted, on 19 December 2002, by section 3 of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 39(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

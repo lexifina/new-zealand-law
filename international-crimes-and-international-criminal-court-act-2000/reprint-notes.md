@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the International Crimes and International Criminal Court Act 2000.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,13 +82,13 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Search and Surveillance Act 2012 (2012 No 24): section 266
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Immigration Act 2009 (2009 No 51): section 406(1)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 197–201
 
 Policing Act 2008 (2008 No 72): sections 116(a)(ii), (b), 130(1)
-
-Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
 
 Sentencing Amendment Act 2007 (2007 No 27): section 58
 

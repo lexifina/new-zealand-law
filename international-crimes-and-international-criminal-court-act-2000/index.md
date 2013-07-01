@@ -133,8 +133,8 @@
 
 *Appeals against determinations of eligibility for surrender*
 
-- [Section 67: Appeal on question of law only by way of case stated](sections/0067-appeal-on-question-of-law-only-by-way-of-case-stated.md)
-- [Section 68: Application to appeal of certain provisions of Summary Proceedings Act 1957 and Bail Act 2000](sections/0068-application-to-appeal-of-certain-provisions-of-summary-proceedings-act.md)
+- [Section 67: Appeal on question of law only](sections/0067-appeal-on-question-of-law-only.md)
+- [Section 68: Application to appeal of Bail Act 2000 and Criminal Procedure Act 2011](sections/0068-application-to-appeal-of-bail-act-2000-and-criminal-procedure-act-2011.md)
 - [Section 69: Custody pending determination of appeal](sections/0069-custody-pending-determination-of-appeal.md)
 - [Section 70: Waiver of rights to apply for habeas corpus or to lodge appeal](sections/0070-waiver-of-rights-to-apply-for-habeas-corpus-or-to-lodge-appeal.md)
 - [Section 71: Powers of court on appeal](sections/0071-powers-of-court-on-appeal.md)
