@@ -28,7 +28,7 @@
 
 - **(5)** A person charged with an offence against this section in respect of a lot of packages containing desiccating goods also has a defence if the person proves that, at any time after the close of the required period, a sample taken from the lot contained no inadequate packages.
 
-- **(6)** Section 67(8) of the Summary Proceedings Act 1957 does not apply to subsection (3).
+- **(6)**
 
 ## History
 
@@ -39,3 +39,4 @@
 - Section 16A(4)(b): amended, on 15 December 2005, by section 5(2)(c) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 16A(4)(c): amended, on 15 December 2005, by section 5(2)(d) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 16A(5): amended, on 15 December 2005, by section 5(3) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 16A(6): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
