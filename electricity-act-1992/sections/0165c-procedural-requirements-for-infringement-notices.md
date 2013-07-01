@@ -8,7 +8,7 @@
 
   - **(b)** by sending it, or a copy of it, by post, addressed to the person at the person's last known place of residence or business.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent under subsection (2)﻿(b) must be treated as having been served on the person on the date it was posted.
+- **(3)** An infringement notice sent under subsection (2)﻿(b) must be treated as having been served on the person on the date it was posted.
 
 - **(4)** An infringement notice must be in the prescribed form and must contain—
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 165C: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165C(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

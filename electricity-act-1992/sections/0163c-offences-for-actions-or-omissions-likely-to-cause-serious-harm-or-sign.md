@@ -16,7 +16,7 @@
 
   - **(c)** the person fails to take all practicable steps to prevent the serious harm or significant property damage.
 
-- **(3)** Every person who commits an offence under this section is liable on conviction on indictment to—
+- **(3)** Every person who commits an offence under this section is liable on conviction to—
 
   - **(a)** imprisonment for a term of not more than 2 years; or
 
@@ -28,6 +28,10 @@
 
 - **(5)** To avoid doubt, a person required by this section to take all practicable steps is required to take those steps only in respect of circumstances that the person knows, or ought reasonably to know, about.
 
+- **(6)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011 a charging document may be filed at any time in respect of an offence under this section.
+
 ## History
 
 - Section 163C: inserted, on 1 April 2010, by section 22 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163C(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 163C(6): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

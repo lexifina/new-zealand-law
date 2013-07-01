@@ -483,7 +483,7 @@
 - [Section 163C: Offences for actions or omissions likely to cause serious harm or significant property damage](sections/0163c-offences-for-actions-or-omissions-likely-to-cause-serious-harm-or-sign.md)
 - [Section 163D: Other offences](sections/0163d-other-offences.md)
 - [Section 164: Directors and officers of bodies corporate](sections/0164-directors-and-officers-of-bodies-corporate.md)
-- [Section 165: Time for laying information](sections/0165-time-for-laying-information.md)
+- [Section 165: Time for filing charging document](sections/0165-time-for-filing-charging-document.md)
 
 *Infringement offences*
 

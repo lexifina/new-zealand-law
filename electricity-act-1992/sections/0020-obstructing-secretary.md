@@ -1,6 +1,6 @@
 # Section 20: Obstructing Secretary
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
+Every person commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
 
 - **(a)** intentionally obstructs the Secretary when the Secretary is lawfully carrying out duties under this Act:
 
@@ -20,5 +20,6 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 ## History
 
+- Section 20: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20: amended, on 1 April 2010, by section 11(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 20(d): amended, on 1 April 2010, by section 11(2) of the Electricity Amendment Act 2006 (2006 No 70).

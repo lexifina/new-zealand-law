@@ -24,9 +24,10 @@
 
 - **(6)** Unless reversed or modified in respect of its currency by the court on an appeal under Part 12, an order made under any of paragraphs (b) to (d) of subsection (3) shall continue in force until such time as may be specified in the order, or, if no time is specified, until the Board, in its discretion, revokes it on the application of any party to the proceedings in which the order was made.
 
-- **(7)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, without lawful excuse, acts in contravention of any order made by the Board under any of paragraphs (b) to (d) of subsection (3).
+- **(7)** Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without lawful excuse, acts in contravention of any order made by the Board under any of paragraphs (b) to (d) of subsection (3).
 
 ## History
 
 - Section 153(6): amended, on 1 April 2010, by section 16(1) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 153(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 153(7): amended, on 1 April 2010, by section 16(2) of the Electricity Amendment Act 2006 (2006 No 70).

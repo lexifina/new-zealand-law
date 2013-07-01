@@ -14,12 +14,14 @@
 
   - **(a)** in relation to the Secretary or the Registrar,—
 
-    - **(i)** the laying of an information under this Act; or
+    - **(i)** the filing of a charging document under this Act; or
 
     - **(ii)** the issuing of an infringement notice under this Act; and
 
-  - **(b)** in relation to a person other than the Secretary or the Registrar, the laying of an information under this Act.
+  - **(b)** in relation to a person other than the Secretary or the Registrar, the filing of a charging document under this Act.
 
 ## History
 
 - Section 165B: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165B(4)﻿(a)﻿(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 165B(4)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
