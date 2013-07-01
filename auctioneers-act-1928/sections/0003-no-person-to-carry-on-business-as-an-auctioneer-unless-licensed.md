@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 1 April 1958, by section 3(a) Auctioneers Amendment Act 1957 (1957 No 11).
+- Section 3(3): repealed, on 1 April 1958, by section 3(a) of the Auctioneers Amendment Act 1957 (1957 No 11).

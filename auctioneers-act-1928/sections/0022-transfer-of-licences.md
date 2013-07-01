@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1958, by section 5(2)(c) Auctioneers Amendment Act 1957 (1957 No 11) by substituting the words the prescribed fee for the words a fee of 10 shillings.
-- The words District Court Judge in subsection (1) were substituted for the word Magistrate, as from 1 April 1980, pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 22(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 22(1): amended, on 1 April 1958, by section 5(2)(c) of the Auctioneers Amendment Act 1957 (1957 No 11).

@@ -4,4 +4,5 @@ On the hearing of any application for a licence or for the renewal of a licence 
 
 ## History
 
-- The words District Court Judge were substituted for the word Magistrate, as from 1 April 1980, pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 17 heading: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 17: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

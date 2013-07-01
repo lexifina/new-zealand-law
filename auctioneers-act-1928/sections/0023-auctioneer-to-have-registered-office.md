@@ -10,5 +10,5 @@
 
 ## History
 
-- The words District Court were substituted for the words Magistrate's Court, as from 1 April 1980, pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
-- Subsection (4) was repealed, as from 4 October 1957, by section 6(1) Auctioneers Amendment Act 1957 (1957 No 11).
+- Section 23(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 23(4): repealed, on 4 October 1957, by section 6(1) of the Auctioneers Amendment Act 1957 (1957 No 11).

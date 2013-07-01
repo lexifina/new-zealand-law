@@ -1,4 +1,4 @@
-# Section 13: Applicant also applying for licence as real estate agent
+# Section 13: Where applicant is also applying for licence as real estate agent
 
 *[repealed]*
 
