@@ -2,7 +2,7 @@
 
 - **(1)** This section applies when an inspector has reason to believe that a defendant has committed a border infringement offence.
 
-- **(1A)** Proceedings may be taken against the defendant under the Summary Proceedings Act 1957.
+- **(1A)** Proceedings may be taken against the defendant by filing a charging document under section 14 of the Criminal Procedure Act 2011.
 
 - **(1B)** Alternatively, the inspector may issue an infringement notice to the defendant.
   In that case,—
@@ -81,6 +81,7 @@
 - Section 159A heading: substituted, on 22 April 2010, by section 7(1) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(1): replaced, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159A(1A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159A(1B): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(4)(b): substituted, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(6): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

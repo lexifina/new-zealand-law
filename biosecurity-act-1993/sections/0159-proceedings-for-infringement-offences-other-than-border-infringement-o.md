@@ -8,7 +8,7 @@
 
   - **(b)** an authorised person has reason to believe that a defendant has committed an infringement offence that the authorised person may deal with within his or her terms of appointment under section 103(1)(b), (2), or (3).
 
-- **(1B)** Proceedings may be taken against the defendant under the Summary Proceedings Act 1957.
+- **(1B)** Proceedings may be taken against the defendant by filing a charging document under section 14 of the Criminal Procedure Act 2011.
 
 - **(1C)** Alternatively, the inspector or the authorised person may issue an infringement notice to the defendant.
   In that case,—
@@ -21,7 +21,7 @@
 
   - **(a)** may deliver it (or a copy of it) to the defendant personally; or
 
-  - **(b)** may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case, for the purposes of the Summary Proceedings Act 1957, it (or the copy) shall be deemed to have been served on the defendant when it was posted.
+  - **(b)** may send it (or a copy of it) to the defendant by post addressed to the defendant's last known place of residence or business; and in that case it (or the copy) shall be deemed to have been served on the defendant when it was posted.
 
 - **(3)** Every infringement notice shall be in a form prescribed by regulations made under this Act; and shall specify—
 
@@ -48,6 +48,8 @@
 - Section 159(1): replaced, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1A): inserted, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1B): inserted, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159(1B): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159(1C): inserted, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2): amended, on 18 September 2012, by section 69(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 159(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159(3)(b): substituted, on 22 April 2010, by section 6(3) of the Biosecurity Amendment Act 2009 (2009 No 66).

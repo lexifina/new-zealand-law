@@ -495,7 +495,7 @@
 - [Section 160: Who gets payments of fines, fees, and pecuniary penalties](sections/0160-who-gets-payments-of-fines-fees-and-pecuniary-penalties.md)
 - [Section 160A: Procedure for certain declaration offences](sections/0160a-procedure-for-certain-declaration-offences.md) *(repealed)*
 - [Section 161: Evidence in proceedings](sections/0161-evidence-in-proceedings.md)
-- [Section 162: Time for laying informations](sections/0162-time-for-laying-informations.md)
+- [Section 162: Time for filing charging document for certain offences](sections/0162-time-for-filing-charging-document-for-certain-offences.md)
 
 ### Part 8A: Exclusive economic zone
 
