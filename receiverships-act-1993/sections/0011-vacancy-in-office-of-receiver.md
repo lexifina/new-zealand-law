@@ -18,4 +18,8 @@
 
 - **(7)** On the application of a person appointed to fill a vacancy in the office of receiver, the court may make any order that it considers necessary or desirable to facilitate the performance of the receiver's duties.
 
-- **(8)** Every person who fails to comply with subsection (3) or subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- **(8)** Every person who fails to comply with subsection (3) or subsection (4) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+## History
+
+- Section 11(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
