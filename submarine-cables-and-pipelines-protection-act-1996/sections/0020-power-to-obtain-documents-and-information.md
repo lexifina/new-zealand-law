@@ -28,4 +28,8 @@
 
   - **(d)** a photograph, film, negative, tape, disk, or other device in which 1 or more visual images are embodied or stored so as to be capable (with or without the aid of equipment) of being reproduced.
 
-- **(5)** Every person who fails without reasonable cause to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- **(5)** Every person who fails without reasonable cause to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+## History
+
+- Section 20(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
