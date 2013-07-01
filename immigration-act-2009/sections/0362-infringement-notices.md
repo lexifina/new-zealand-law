@@ -26,6 +26,10 @@
 
   - **(b)** by sending it by post to the last known place of residence or business of the carrier, or person in charge, of the craft.
 
-- **(4)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent by post is deemed to have been served on the carrier, or the person in charge, of the craft on the date it was posted.
+- **(4)** An infringement notice sent by post is deemed to have been served on the carrier, or the person in charge, of the craft on the date it was posted.
 
 - **(5)** If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957 and, in that case, the provisions of that section apply with all necessary modifications.
+
+## History
+
+- Section 362(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

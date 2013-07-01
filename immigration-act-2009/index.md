@@ -618,7 +618,7 @@
 
 - [Section 370: Procedural provisions relating to offences](sections/0370-procedural-provisions-relating-to-offences.md)
 - [Section 371: Presumption of authority](sections/0371-presumption-of-authority.md)
-- [Section 372: Time for laying information](sections/0372-time-for-laying-information.md)
+- [Section 372: Time for filing charging document](sections/0372-time-for-filing-charging-document.md)
 
 ### Part 11: Miscellaneous provisions
 
