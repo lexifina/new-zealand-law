@@ -1,4 +1,4 @@
-# Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003: long title
+# Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003: long title
 
 PreambleHe kōrero whakataki1I roto i tana Pūrongo mō *Te Reo Maori* (WAI 11) ka whakatauhia e te Rūnanga Whakamana i te Tiriti o Waitangi e whai mana ana te Tiriti o Waitangi ki te whakapūmau wāhi noho tahitanga mō ngā iwi e rua ki Aotearoa.
 Ka whakatau te Rūnanga, he iho matua taketake te reo Māori nō ngā tikanga Māori, ā, me noho tonu mai hei taonga tūturu.

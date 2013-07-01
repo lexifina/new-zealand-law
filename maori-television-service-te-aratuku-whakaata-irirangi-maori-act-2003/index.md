@@ -1,4 +1,4 @@
-# Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
+# Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
 - Act 2003 No 21
 
