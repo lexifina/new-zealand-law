@@ -1,6 +1,6 @@
 # Section 6: Register to be kept
 
-- **(1)** Every holder shall, on 1 June in each year, enter in an alphabetical register, to be kept at the head or principal office in New Zealand of the holder, in the form prescribed in the Schedule, particulars of unclaimed money arising on or after 1 June in the preceding year; and from and after 8 June in each year that register shall be open to the inspection of all persons at that head or principal office during the hours within which the ordinary business of the holder is transacted, on payment of such fee as may be determined by the holder, but not exceeding 50 cents:
+- **(1)** Every holder shall, on 1 June in each year, enter in an alphabetical register, to be kept at the head or principal office in New Zealand of the holder, in the form prescribed in the Schedule, particulars of unclaimed money arising on or after 1 June in the preceding year; and from and after 8 June in each year that register shall be open to the inspection of all persons at that head or principal office during the hours within which the ordinary business of the holder is transacted, on payment of such fee as may be determined by the holder, but not exceeding 50 cents:
 
   provided that—
 

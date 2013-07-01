@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **holder**, in relation to any unclaimed money, means a holder within the meaning of section 5; and includes any person acting for or on behalf of the holder; and also includes the personal representative of the holder
 
-**officer of the department** means any person employed in the Inland Revenue Department
+**officer of the Department** means any person employed in the Inland Revenue Department
 
 **owner**, in relation to any unclaimed money, means the person entitled to the unclaimed money; and includes any other person claiming under or on behalf of that person
 

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Unclaimed Money Act 1971.
-The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,13 +80,15 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
-Motor Vehicle Act 2003 (2003 No 12): section 145
+Motor Vehicle Sales Act 2003 (2003 No 12): section 145
 
 New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): section 23
 
