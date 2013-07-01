@@ -62,7 +62,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(nd)** providing, in relation to any film in respect of which a decision has been made under the Video Recordings Act 1987, that unless a label has been issued under this Act in respect of the film, compliance with all or any of the requirements of the Video Recordings Act 1987 with respect to the labelling of a video recording is regarded as compliance with all or any of the requirements of this Act with respect to the public supply of that film:
 
-- **(o)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $2,000, that may, on summary conviction, be imposed in respect of any such offences:
+- **(o)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $2,000, that may, on conviction, be imposed in respect of any such offences:
 
 - **(p)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for their due administration.
 
@@ -79,3 +79,4 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 149(nb): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nc): inserted, on 28 July 1997, by section 2 of the Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44).
 - Section 149(nd): inserted, on 24 March 1999, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 149(o): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

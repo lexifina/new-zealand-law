@@ -12,10 +12,11 @@
 
 - **(4)** The Minister of Justice may from time to time, by notice in the *Gazette*, grant exemptions from compliance with the provisions of subsection (1) or subsection (2) in respect of any printed matter or class of printed matter specified or described in the notice, and may from time to time in like manner amend or revoke any such notice.
 
-- **(5)** Every person commits an offence and is liable to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
+- **(5)** Every person commits an offence and is liable on conviction to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
 
 ## History
 
 - Section 147(3)(a): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 147(3)(b): amended, on 27 April 1995, by section 4(4) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 147(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

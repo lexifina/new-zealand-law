@@ -20,7 +20,7 @@
 
 - **(4)** Nothing in this section shall apply in relation to the public supply or public exhibition of a film that is exempted by section 7 or section 8 from the requirements of section 6.
 
-- **(5)** Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) is liable to a fine not exceeding,—
+- **(5)** Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) is liable on conviction to a fine not exceeding,—
 
   - **(a)** in the case of an individual, $3,000:
 
@@ -30,3 +30,4 @@
 
 - Section 120(1)(b): amended, on 1 October 2012, by section 21(1) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 120(3): amended, on 1 October 2012, by section 21(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 120(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsections (4) and (5), every person commits an offence against this Act who, without lawful authority or excuse, has in that person's possession an objectionable publication.
 
-- **(2)** Every person who commits an offence against subsection (1) is liable to a fine not exceeding,—
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
   - **(a)** in the case of an individual, $2,000:
 
@@ -56,6 +56,7 @@
 
 ## History
 
+- Section 131(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(4)(h): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 131(4)(j): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 131(4)(k): amended, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

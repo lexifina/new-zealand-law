@@ -274,9 +274,9 @@
 - [Section 139: Directors and officers of bodies corporate](sections/0139-directors-and-officers-of-bodies-corporate.md)
 - [Section 140: Evidence of publication, etc](sections/0140-evidence-of-publication-etc.md)
 - [Section 141: Relief from contracts](sections/0141-relief-from-contracts.md)
-- [Section 141A: Offences punishable on conviction on indictment](sections/0141a-offences-punishable-on-conviction-on-indictment.md)
-- [Section 142: Offences punishable on summary conviction](sections/0142-offences-punishable-on-summary-conviction.md)
-- [Section 143: Extending time for taking prosecutions](sections/0143-extending-time-for-taking-prosecutions.md)
+- [Section 141A: Offences punishable on conviction on indictment](sections/0141a-offences-punishable-on-conviction-on-indictment.md) *(repealed)*
+- [Section 142: Offences punishable on summary conviction](sections/0142-offences-punishable-on-summary-conviction.md) *(repealed)*
+- [Section 143: Time for filing charging document](sections/0143-time-for-filing-charging-document.md)
 - [Section 144: Leave of Attorney-General to prosecute](sections/0144-leave-of-attorney-general-to-prosecute.md)
 - [Section 145: Delegation of powers by Commissioner of Police](sections/0145-delegation-of-powers-by-commissioner-of-police.md)
 - [Section 145A: Extraterritorial jurisdiction for certain offences as required by Optional Protocol](sections/0145a-extraterritorial-jurisdiction-for-certain-offences-as-required-by-opti.md)
