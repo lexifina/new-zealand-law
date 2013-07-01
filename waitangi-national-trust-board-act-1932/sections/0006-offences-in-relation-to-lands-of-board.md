@@ -1,6 +1,6 @@
 # Section 6: Offences in relation to lands of Board
 
-- **(1)** Every person is liable on summary conviction to imprisonment for 1 month or to a fine not exceeding $500 who, without being authorised by the Board, does any of the following things upon any lands for the time being vested in the Board, that is to say:
+- **(1)** Every person is liable on conviction to imprisonment for 1 month or to a fine not exceeding $500 who, without being authorised by the Board, does any of the following things upon any lands for the time being vested in the Board, that is to say:
 
   - **(a)** lights any fire; or
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 6(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(1): amended, on 13 December 1979, by section 3(1) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
