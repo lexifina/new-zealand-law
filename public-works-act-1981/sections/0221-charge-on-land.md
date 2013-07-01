@@ -11,4 +11,4 @@
 ## History
 
 - Section 221(1): amended, on 1 April 1988, by section 68 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 221(3): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 221(3): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

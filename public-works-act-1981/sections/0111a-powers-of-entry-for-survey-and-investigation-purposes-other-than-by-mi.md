@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 111A: inserted, on 1 January 1988, by section 2 of the Public Works Amendment Act (No 3) 1987 (1987 No 110).
+- Section 111A: inserted, on 1 January 1988, by section 2 of the Public Works Amendment Act (No 3) 1987 (1987 No 110).
 - Section 111A(1)(a): repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 - Section 111A(1)(b): substituted, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
 - Section 111A(1)(ba): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

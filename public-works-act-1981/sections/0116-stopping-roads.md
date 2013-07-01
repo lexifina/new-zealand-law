@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 116(2)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 116(2)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 116(2)(d): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 116(2)(e): repealed, on 1 April 1988, by section 32 of the Public Works Amendment Act 1988 (1988 No 43).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 201: repealed, on 1 April 1988, by section 55 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 201: repealed, on 1 April 1988, by section 55 of the Public Works Amendment Act 1988 (1988 No 43).

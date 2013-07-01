@@ -16,4 +16,8 @@
 
 - **(2)** The proprietors shall be entitled to a copy of the report on which any such order is founded.
 
-- **(3)** If any order made by the Minister under this section is not complied with by the proprietors of any local railway affected by it, they commit an offence and shall be liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day during which the order is not complied with.
+- **(3)** If any order made by the Minister under this section is not complied with by the proprietors of any local railway affected by it, they commit an offence and shall be liable on conviction to a fine not exceeding $1,000 for every day or part of a day during which the order is not complied with.
+
+## History
+
+- Section 180(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

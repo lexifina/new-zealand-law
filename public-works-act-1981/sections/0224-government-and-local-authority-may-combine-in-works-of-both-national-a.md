@@ -68,7 +68,7 @@
 - Section 224(2)(a): amended, on 1 April 1988, by section 70(2) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(2)(b): substituted, on 1 April 1988, by section 70(3) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(2)(i): amended, on 1 April 1988, by section 70(4) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 224(6): repealed, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 224(6): repealed, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Section 224(8): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 224(9): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 224(10): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
@@ -77,6 +77,6 @@
 - Section 224(13): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 224(16): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 224(18): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 224(18): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 224(18): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 224(20): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

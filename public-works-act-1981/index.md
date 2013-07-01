@@ -219,14 +219,14 @@
 
 ### Part 10: Access ways and service lanes
 
-> Part 10: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
+> Part 10: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
 
 - [Section 136: Minister may construct access ways and service lanes](sections/0136-minister-may-construct-access-ways-and-service-lanes.md) *(repealed)*
 - [Section 137: Control and management may be vested in Council](sections/0137-control-and-management-may-be-vested-in-council.md) *(repealed)*
 
 ### Part 11: Motorways
 
-> Part 11: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
+> Part 11: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
 
 - [Section 137A: Interpretation](sections/0137a-interpretation.md) *(repealed)*
 - [Section 138: Governor-General may authorise and declare motorways](sections/0138-governor-general-may-authorise-and-declare-motorways.md) *(repealed)*
@@ -249,7 +249,7 @@
 
 ### Part 12: Limited access roads
 
-> Part 12: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
+> Part 12: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
 
 - [Section 152A: Interpretation](sections/0152a-interpretation.md) *(repealed)*
 - [Section 153: Creation and revocation of limited access roads](sections/0153-creation-and-revocation-of-limited-access-roads.md) *(repealed)*
