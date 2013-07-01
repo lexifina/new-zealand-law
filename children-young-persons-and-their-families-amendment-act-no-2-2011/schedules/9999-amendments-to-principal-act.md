@@ -10,7 +10,7 @@ Definition of **purely indictable offence** in subsection (1): repeal.
 
 Definition of **summary offence** in subsection (1): repeal.
 
-Subsection (2)(d): omit information is laid and substitute charging document is filed.
+Subsection (2)﻿(d): omit information is laid and substitute charging document is filed.
 
 Subsection (3): omit information is laid and substitute charging document is filed.
 
@@ -46,7 +46,7 @@ Omit summary.
 
 Omit Subsections (1) to (3) and (5) of section 20 of the Summary Proceedings Act 1957 shall apply and substitute Section 159 of the Criminal Procedure Act 2011 applies.
 
-### Section 198(1)(a)
+### Section 198(1)﻿(a)
 
 Omit an information laid under the Summary Proceedings Act 1957 and substitute a charging document filed under the Criminal Procedure Act 2011.
 
@@ -58,19 +58,19 @@ Omit Sections 20, 38, and 39 of the Summary Proceedings Act 1957 and substitute 
 
 Omit summary.
 
-### Section 207D(1)(g)
+### Section 207D(1)﻿(g)
 
 Omit information laid and substitute charging document filed.
 
-### Section 207K(1)(f)
+### Section 207K(1)﻿(f)
 
 Omit information laid and substitute charging document filed.
 
-### Section 207Q(1)(d)
+### Section 207Q(1)﻿(d)
 
 Omit information laid and substitute charging document filed.
 
-### Section 214(2)(a)
+### Section 214(2)﻿(a)
 
 Omit purely indictable offence and substitute category 4 offence or category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years.
 
@@ -82,9 +82,9 @@ Omit section 31 and substitute section 30.
 
 Subsection (1): omit no information in respect of that offence shall be laid and substitute no charging document in respect of that offence may be filed.
 
-Subsection (1)(a): omit informant and substitute person intending to commence the proceedings.
+Subsection (1)﻿(a): omit informant and substitute person intending to commence the proceedings.
 
-Subsection (1)(b)(i): repeal and substitute:
+Subsection (1)﻿(b)﻿(i): repeal and substitute:
 
 - **(i)** the person intending to commence the proceedings or another person acting on that person's behalf; and
 
@@ -96,21 +96,21 @@ Subsection (2): omit informant in both places where it appears and substitute pe
 
 Omit intended informant and substitute person intending to commence the proceedings.
 
-### Section 250(2)(b)(ii)
+### Section 250(2)﻿(b)﻿(ii)
 
 Omit informant or intended informant in and substitute prosecutor of, or the person intending to commence.
 
-### Section 251(1)(d) and (e)
+### Section 251(1)﻿(d) and (e)
 
 Omit informant or intended informant in and substitute in each case prosecutor or the person intending to commence.
 
-### Section 263(1)(b)(i)
+### Section 263(1)﻿(b)﻿(i)
 
 Omit informant or intended informant in and substitute prosecutor or the person intending to commence.
 
 Omit informant or intended informant and substitute person.
 
-### Section 265(1)(d) and (e)
+### Section 265(1)﻿(d) and (e)
 
 Omit informant or intended informant in and substitute in each case prosecutor or the person intending to commence.
 
@@ -118,11 +118,11 @@ Omit informant or intended informant in and substitute in each case prosecutor o
 
 Subsection (1): omit Summary Proceedings Act 1957 and substitute Criminal Procedure Act 2011.
 
-Subsection (1B)(b): omit (as applied by section 272A) and substitute or section 50 of the Criminal Procedure Act 2011.
+Subsection (1B)﻿(b): omit (as applied by section 272A) and substitute or section 50 of the Criminal Procedure Act 2011.
 
 Subsection (2): repeal and substitute:
 
-- **(2)** If a child of or over the age of 10 years is charged with murder or manslaughter, the provisions of this Act (other than sections 236, 238(1)(e), 239(2), 242(2), 276, 277, and 365(1)), and of any regulations made under this Act, apply accordingly as if that child were a young person.
+- **(2)** If a child of or over the age of 10 years is charged with murder or manslaughter, the provisions of this Act (other than sections 236, 238(1)﻿(e), 239(2), 242(2), 276, 277, and 365(1)), and of any regulations made under this Act, apply accordingly as if that child were a young person.
 
 Subsection (2A): omit Summary Proceedings Act 1957 and substitute Criminal Procedure Act 2011.
 
@@ -136,13 +136,13 @@ Subsection (5): omit the information for that offence and substitute that charge
 
 ### Section 272A
 
-Subsection (1)(b): repeal and substitute:
+Subsection (1)﻿(b): repeal and substitute:
 
-- **(b)** sections 276(1)(a) and 277 do not extend or apply to the child as if the child were a young person; and
+- **(b)** sections 276(1)﻿(a) and 277 do not extend or apply to the child as if the child were a young person; and
 
 .
 
-Subsection (1)(c): omit an information charging the child with the offence even if it is a purely indictable offence and substitute a charge even if the offence is a category 4 offence.
+Subsection (1)﻿(c): omit an information charging the child with the offence even if it is a purely indictable offence and substitute a charge even if the offence is a category 4 offence.
 
 Subsection (2): repeal.
 
@@ -186,7 +186,7 @@ Repeal and substitute:
 
 - **(2)** All applicable pre-trial processes must take place before a Youth Court, up to and including—
 
-  - **(a)** in the case of a charge relating to a category 3 offence or category 4 offence (other than murder or manslaughter), transferring to the trial court after an adjournment for trial callover in accordance with section 57(3)(b) of the Criminal Procedure Act 2011; and
+  - **(a)** in the case of a charge relating to a category 3 offence or category 4 offence (other than murder or manslaughter), transferring to the trial court after an adjournment for trial callover in accordance with section 57(3)﻿(b) of the Criminal Procedure Act 2011; and
 
   - **(b)** in the case of a charge of murder or manslaughter, transferring the proceeding to the High Court in accordance with section 36(2) of the Criminal Procedure Act 2011.
 
@@ -206,17 +206,17 @@ Repeal and substitute:
 
 - **(1)** This section applies if—
 
-  - **(a)** a child aged 12 or 13 years charged with an offence specified in section 272(1)(b) or (c) elects trial by jury; or
+  - **(a)** a child aged 12 or 13 years charged with an offence specified in section 272(1)﻿(b) or (c) elects trial by jury; or
 
   - **(b)** a young person charged with a category 3 or 4 offence, other than murder or manslaughter, elects trial by jury.
 
-- **(2)** The child or young person may, without leave of the court, withdraw that election at any time before the proceeding is transferred to the trial court after an adjournment for trial callover in accordance with section 57(3)(b) of the Criminal Procedure Act 2011 and, if the child or young person does so, the proceedings continue in the Youth Court as if he or she had not made that election.
+- **(2)** The child or young person may, without leave of the court, withdraw that election at any time before the proceeding is transferred to the trial court after an adjournment for trial callover in accordance with section 57(3)﻿(b) of the Criminal Procedure Act 2011 and, if the child or young person does so, the proceedings continue in the Youth Court as if he or she had not made that election.
 
 - **(3)** If the Youth Court proposes to adjourn the proceeding for trial callover, or the child or young person at any time before the proceeding is adjourned for trial callover indicates to the court that he or she wishes to plead guilty to the offence, the Youth Court must give that child or young person the opportunity of forgoing the right to trial by jury and of electing to have the charge heard and determined in a Youth Court by a Youth Court Judge.
 
 - **(4)** If a young person elects to have the charge heard and determined in a Youth Court by a Youth Court Judge, the Youth Court has the jurisdiction to hear and determine the charge and otherwise deal with the young person in accordance with this Act.
 
-- **(5)** If a child elects to have the charge heard and determined in a Youth Court by a Youth Court Judge, the Youth Court has the jurisdiction to hear and determine the charge and otherwise deal with the child in accordance with this Act as if he or she were a young person (but subject to section 272A(1)(a), (c), and (d)).
+- **(5)** If a child elects to have the charge heard and determined in a Youth Court by a Youth Court Judge, the Youth Court has the jurisdiction to hear and determine the charge and otherwise deal with the child in accordance with this Act as if he or she were a young person (but subject to section 272A(1)﻿(a), (c), and (d)).
 
 ### Section 277
 
@@ -256,7 +256,7 @@ Repeal and substitute:
 
   - **(b)** that defendant must for all purposes, including section 184 of the Criminal Procedure Act 2011, be deemed to have been convicted in a District Court.
 
-- **(10)** If an adult is tried with a child or young person in the Youth Court under subsection (6)(b) or (7), the following apply in respect of the adult, with the necessary modifications:
+- **(10)** If an adult is tried with a child or young person in the Youth Court under subsection (6)﻿(b) or (7), the following apply in respect of the adult, with the necessary modifications:
 
   - **(a)** all applicable pre-trial processes under subparts 1 to 3 of Part 3 of the Criminal Procedure Act 2011; and
 
@@ -280,7 +280,7 @@ Insert after section 277:
 
   - **(b)** the place of trial is,—
 
-    - **(i)** in the case of a District Court trial, the District Court nearest to the Youth Court that adjourned the proceeding for trial callover in accordance with section 57(3)(b) of the Criminal Procedure Act 2011 that has jurisdiction to conduct jury trials; or
+    - **(i)** in the case of a District Court trial, the District Court nearest to the Youth Court that adjourned the proceeding for trial callover in accordance with section 57(3)﻿(b) of the Criminal Procedure Act 2011 that has jurisdiction to conduct jury trials; or
 
     - **(ii)** in the case of a High Court trial, the High Court at the place nearest to the Youth Court that dealt with the pre-trial processes in accordance with section 275(2).
 
@@ -318,9 +318,9 @@ Subsection (2): omit informant in and substitute person who commenced.
 
 Subsection (3): omit an information laid and substitute a charging document filed.
 
-Subsection (3)(a): omit information and substitute charge.
+Subsection (3)﻿(a): omit information and substitute charge.
 
-Subsection (3)(b): omit information and substitute charge.
+Subsection (3)﻿(b): omit information and substitute charge.
 
 Subsection (4): omit An informant and substitute A person.
 
@@ -346,7 +346,7 @@ Repeal and substitute:
 
   - **(b)** at any earlier time after it completes the inquiry referred to in subsection (1).
 
-- **(4)** The court must not exercise the power in subsection (3)(b) unless section 281(1) is complied with.
+- **(4)** The court must not exercise the power in subsection (3)﻿(b) unless section 281(1) is complied with.
 
 ### Section 283
 
@@ -394,7 +394,7 @@ Subsection (3): repeal and substitute:
 
 Omit information and substitute charge.
 
-### Section 329(1)(c)
+### Section 329(1)﻿(c)
 
 Omit informant and substitute prosecutor.
 
@@ -468,7 +468,7 @@ Omit Summary Proceedings Act 1957 and substitute Criminal Procedure Act 2011.
 
 Omit summary.
 
-### Section 456A(1)(a), (1)(b), and (5)(b)
+### Section 456A(1)﻿(a), (1)﻿(b), and (5)﻿(b)
 
 Insert or the Criminal Procedure Act 2011 after Summary Proceedings Act 1957 in each place where it appears.
 
