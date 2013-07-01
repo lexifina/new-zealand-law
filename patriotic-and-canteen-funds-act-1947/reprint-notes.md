@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Patriotic and Canteen Funds Act 1947.
-The reprint incorporates all the amendments to the Act as at 17 May 2005, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Patriotic and Canteen Funds Amendment Act 2005
 
 Local Government Act 2002 (2002 No 84): section 262
@@ -100,7 +102,7 @@ Stamp and Cheque Duties Act 1971 (1971 No 51): section 101(1)
 
 Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97)
 
-Rating Act 1967 (1967 No 123): section 177(1)
+Rating Act 1967 (1967 No 123): section 177(1)
 
 Patriotic and Canteen Funds Amendment Act 1967 (1967 No 107)
 
