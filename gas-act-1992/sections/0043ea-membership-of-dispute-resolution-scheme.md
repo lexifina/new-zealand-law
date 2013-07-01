@@ -2,7 +2,7 @@
 
 - **(1)** Every gas distributor and every gas retailer must be a member of the dispute resolution scheme, unless exempt under subsection (3).
 
-- **(2)** A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person knowingly refuses or fails to become a member of the dispute resolution scheme.
+- **(2)** A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person knowingly refuses or fails to become a member of the dispute resolution scheme.
 
 - **(3)** A person need not be a member of a dispute resolution scheme if—
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 43EA: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+- Section 43EA(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

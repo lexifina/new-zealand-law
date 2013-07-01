@@ -24,7 +24,7 @@
 
 - **(4)** No gas provider that is a customer trust or a community trust may pay a domestic consumer who is on the required tariff option a different rebate only because the consumer is on the required tariff option.
 
-- **(5)** Each trustee of a gas provider that contravenes subsection (4) commits an offence, and is liable on summary conviction to a fine not exceeding $20,000.
+- **(5)** Each trustee of a gas provider that contravenes subsection (4) commits an offence, and is liable on conviction to a fine not exceeding $20,000.
 
 - **(6)** If the components that make up the delivered gas are unbundled, regulations may be made under subsection (3) for each component, or group of components, of delivered gas to ensure that the objective of this section is achieved for the aggregate of all the components.
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section 43H: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43H(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

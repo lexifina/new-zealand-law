@@ -293,7 +293,7 @@
 
 - [Section 56B: Offences for actions or omissions likely to cause serious harm or significant property damage](sections/0056b-offences-for-actions-or-omissions-likely-to-cause-serious-harm-or-sign.md)
 - [Section 57: Other offences](sections/0057-other-offences.md)
-- [Section 57A: Time for laying information](sections/0057a-time-for-laying-information.md)
+- [Section 57A: Time for filing charging document](sections/0057a-time-for-filing-charging-document.md)
 - [Section 57B: Infringement offences](sections/0057b-infringement-offences.md)
 - [Section 57C: Infringement notices](sections/0057c-infringement-notices.md)
 - [Section 57D: Procedural requirements for infringement notices](sections/0057d-procedural-requirements-for-infringement-notices.md)

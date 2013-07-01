@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Gas Act 1992.
-The reprint incorporates all the amendments to the Act as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 Gas Amendment Act 2012
 
 Search and Surveillance Act 2012 (2012 No 24): section 318
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
