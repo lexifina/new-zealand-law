@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 18: replaced, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18: replaced, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 18(3): inserted, on 1 October 2012, by section 276(2) of the Search and Surveillance Act 2012 (2012 No 24).

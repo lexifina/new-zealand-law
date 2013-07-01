@@ -2,7 +2,7 @@
 
 - **(1)** The Director-General may from time to time appoint any suitable person to be a ranger in an honorary capacity for the purposes of this Act.
 
-- **(2)** Every ranger appointed under this section shall be appointed for such term not exceeding 3 years as the Director-General thinks fit.
+- **(2)** Every ranger appointed under this section shall be appointed for such term not exceeding 3 years as the Director-General thinks fit.
 
 - **(3)** The Director-General shall supply to every ranger a written warrant signed by himself or on his behalf evidencing the appointment, and the production of that warrant shall be sufficient proof of the appointment.
 
@@ -16,12 +16,12 @@
 
 ## History
 
-- Section 17(1): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 17(2): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 17(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 17(4): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 17(5): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 17(6): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 17(6): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 17(7): replaced, on 10 April 1990, by section 54 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(1): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 17(2): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 17(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 17(4): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 17(5): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 17(6): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 17(6): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 17(7): replaced, on 10 April 1990, by section 54 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

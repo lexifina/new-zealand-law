@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 23(1): amended, on 10 April 1990, by section 59(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 23(2): amended, on 10 April 1990, by section 59(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 23(1): amended, on 10 April 1990, by section 59(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 23(2): amended, on 10 April 1990, by section 59(b) of the Conservation Law Reform Act 1990 (1990 No 31).

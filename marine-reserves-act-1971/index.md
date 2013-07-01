@@ -33,7 +33,7 @@
 - [Section 18I: Offences](sections/0018i-offences.md)
 - [Section 18J: Additional penalty for removing substance from or damaging reserve](sections/0018j-additional-penalty-for-removing-substance-from-or-damaging-reserve.md)
 - [Section 19: Offences within a reserve](sections/0019-offences-within-a-reserve.md) *(repealed)*
-- [Section 20: Time within which information may be laid](sections/0020-time-within-which-information-may-be-laid.md)
+- [Section 20: Time for filing charging document](sections/0020-time-for-filing-charging-document.md)
 - [Section 21: Penalties](sections/0021-penalties.md) *(repealed)*
 - [Section 22: Boundaries of marine reserves to be marked](sections/0022-boundaries-of-marine-reserves-to-be-marked.md)
 - [Section 23: Rights of access and navigation](sections/0023-rights-of-access-and-navigation.md)

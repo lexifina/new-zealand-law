@@ -8,4 +8,4 @@ In the exercise of any of the powers conferred on the Director-General by this A
 
 ## History
 
-- Section 12: replaced, on 10 April 1990, by section 53 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 12: replaced, on 10 April 1990, by section 53 of the Conservation Law Reform Act 1990 (1990 No 31).

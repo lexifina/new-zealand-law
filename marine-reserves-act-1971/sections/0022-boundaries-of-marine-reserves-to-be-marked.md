@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 22: replaced, on 10 April 1990, by section 58 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 22: replaced, on 10 April 1990, by section 58 of the Conservation Law Reform Act 1990 (1990 No 31).

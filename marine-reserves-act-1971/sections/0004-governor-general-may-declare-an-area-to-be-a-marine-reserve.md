@@ -14,10 +14,10 @@
 
 ## History
 
-- Section 4(3): amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 4(3): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 4(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 4(4): amended, on 10 April 1990, by section 51 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 4(4): amended, on 1 April 1980, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
-- Section 4(5): amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 4(5): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 4(3): amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 4(3): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 4(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 4(4): amended, on 10 April 1990, by section 51 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 4(4): amended, on 1 April 1980, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
+- Section 4(5): amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 4(5): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).

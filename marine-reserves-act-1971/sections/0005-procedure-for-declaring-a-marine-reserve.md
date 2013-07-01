@@ -14,7 +14,7 @@
 
     - **(v)** the Director-General:
 
-  - **(b)** notice of intention to apply for an Order in Council declaring the area a marine reserve has, after consultation with the Director-General, been published by the applicant for the order at least twice, with an interval of not less than 5 nor more than 10 days between each publication, in some newspaper circulating at or nearest to the place where the area is situated, and at least once in each of 4 daily newspapers, one of which shall be published in Auckland, one in Wellington, one in Christchurch, and one in Dunedin:
+  - **(b)** notice of intention to apply for an Order in Council declaring the area a marine reserve has, after consultation with the Director-General, been published by the applicant for the order at least twice, with an interval of not less than 5 nor more than 10 days between each publication, in some newspaper circulating at or nearest to the place where the area is situated, and at least once in each of 4 daily newspapers, one of which shall be published in Auckland, one in Wellington, one in Christchurch, and one in Dunedin:
 
   - **(c)** every notice published pursuant to paragraph (b)—
 
@@ -28,12 +28,12 @@
 
     - **(iv)** gives an address for service:
 
-    - **(v)** calls upon all persons wishing to object to the making of the order to send their objections in writing, specifying the grounds thereof, to the Director-General within 2 months from the date of first publication of the notice and to serve a copy of the objections, specifying the grounds thereof, on the applicant within the same time:
+    - **(v)** calls upon all persons wishing to object to the making of the order to send their objections in writing, specifying the grounds thereof, to the Director-General within 2 months from the date of first publication of the notice and to serve a copy of the objections, specifying the grounds thereof, on the applicant within the same time:
 
   - **(d)** notice in writing of the proposed marine reserve is given by the applicant to—
 
     - **(i)** all persons owning any estate or interest in land in or adjoining the proposed reserve.
-      For the purposes of this subparagraph, land shall be deemed to adjoin a proposed marine reserve notwithstanding that it is separated from it by the foreshore or by any road, or that is at a distance of not more than 100 metres from the proposed marine reserve if separated from it by any other reserve of any kind whatsoever or any marginal strip within the meaning of the Conservation Act 1987:
+      For the purposes of this subparagraph, land shall be deemed to adjoin a proposed marine reserve notwithstanding that it is separated from it by the foreshore or by any road, or that is at a distance of not more than 100 metres from the proposed marine reserve if separated from it by any other reserve of any kind whatsoever or any marginal strip within the meaning of the Conservation Act 1987:
 
     - **(ii)** any harbour board if the area or any part of the area proposed as a marine reserve is within the jurisdiction of that harbour board:
 
@@ -46,11 +46,11 @@
 - **(2)** The Director-General shall cause a plan to be prepared on a suitable scale showing all tidal waters coloured blue, and the boundaries and extent of the area sought to be declared a marine reserve.
   The plan shall be open for inspection free of charge during ordinary office hours by any person at the office of the Department nearest to the proposed reserve.
 
-- **(3)** All persons wishing to object to the making of the order shall, within 2 months from the date of first publication of the notice published pursuant to paragraph (b) of subsection (1), send their objections in writing, specifying the grounds thereof, to the Director-General and shall serve a copy of their objections, specifying the grounds thereof, on the applicant within the same time.
+- **(3)** All persons wishing to object to the making of the order shall, within 2 months from the date of first publication of the notice published pursuant to paragraph (b) of subsection (1), send their objections in writing, specifying the grounds thereof, to the Director-General and shall serve a copy of their objections, specifying the grounds thereof, on the applicant within the same time.
 
-- **(4)** The applicant may, on receiving any copy of objections under subsection (3), answer those objections in writing to the Director-General within 3 months from the date of first publication of the notice published pursuant to paragraph (b) of subsection (1), and the Director-General shall send any such answer he may receive within that time to the Minister for consideration.
+- **(4)** The applicant may, on receiving any copy of objections under subsection (3), answer those objections in writing to the Director-General within 3 months from the date of first publication of the notice published pursuant to paragraph (b) of subsection (1), and the Director-General shall send any such answer he may receive within that time to the Minister for consideration.
 
-- **(5)** The Director-General shall refer to the Minister all such objections received within the said period of 2 months, and any answer received within the said period of 3 months.
+- **(5)** The Director-General shall refer to the Minister all such objections received within the said period of 2 months, and any answer received within the said period of 3 months.
 
 - **(6)** Where any objection has been made in accordance with subsection (3), the Minister shall, before considering the application, decide whether or not the objection should be upheld and, in doing so, shall take into consideration any answer made to the objection by the applicant and, if the applicant is the Director-General, any report on the objection and the application the Minister may have obtained from an independent source.
   If the objection is upheld the area shall not be declared a marine reserve.
@@ -77,26 +77,26 @@
 - **(10)** If notice is required by this section to be given to any person, it shall be deemed to be given to all the owners of any Maori land within the meaning of the Maori Affairs Act 1953, when it is given to such owners as have been nominated for the purpose by the Registrar of the Maori Land Court at the request of the person required to give the notice.
   On receiving any such request the Registrar shall nominate all owners whose current addresses are known to him.
 
-- **(11)** For the purposes of this section the expression *estate or interest in land* shall include any mining interest.
+- **(11)** For the purposes of this section the expression **estate or interest in land** shall include any mining interest.
 
 - **(12)** This section shall bind the Crown.
 
 ## History
 
-- Section 5(1)(a): replaced, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 5(1)(b): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(1)(a): replaced, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 5(1)(b): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
 - Section 5(1)(c)(iiia): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
-- Section 5(1)(c)(v): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(1)(d)(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 5(1)(d)(i): amended, on 9 October 1975, by section 2 of the Marine Reserves Amendment Act 1975 (1975 No 90).
-- Section 5(1)(d)(iv): inserted, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(1)(d)(v): inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 5(2): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(4): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(5): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(6): amended, on 14 February 1978, by section 3(2) of the Marine Reserves Amendment Act 1977 (1977 No 136).
-- Section 5(7A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
-- Section 5(8): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(9): replaced, on 10 April 1990, by section 52 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 5(12): inserted, on 14 February 1978, by section 3(4) of the Marine Reserves Amendment Act 1977 (1977 No 136).
+- Section 5(1)(c)(v): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(1)(d)(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 5(1)(d)(i): amended, on 9 October 1975, by section 2 of the Marine Reserves Amendment Act 1975 (1975 No 90).
+- Section 5(1)(d)(iv): inserted, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(1)(d)(v): inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 5(2): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(4): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(5): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(6): amended, on 14 February 1978, by section 3(2) of the Marine Reserves Amendment Act 1977 (1977 No 136).
+- Section 5(7A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Section 5(8): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(9): replaced, on 10 April 1990, by section 52 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 5(12): inserted, on 14 February 1978, by section 3(4) of the Marine Reserves Amendment Act 1977 (1977 No 136).

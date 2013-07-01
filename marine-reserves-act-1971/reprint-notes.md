@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Marine Reserves Act 1971.
-The reprint incorporates all the amendments to the Act as at 1 October 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -58,7 +58,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of definitions (eg, the defined term now appears in bold type, without quotation marks)
 
-- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
+- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
 
 - **(•)** position of the date of assent (it now appears on the front page of each Act)
 
@@ -82,39 +82,41 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Search and Surveillance Act 2012 (2012 No 24): section 276
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
-New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
+Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
-Local Government Act 2002 (2002 No 84): section 262
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 
-Sentencing Act 2002 (2002 No 9): section 186
+Local Government Act 2002 (2002 No 84): section 262
 
-Fisheries Act 1996 (1996 No 88): section 316(1)
+Sentencing Act 2002 (2002 No 9): section 186
 
-Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+Fisheries Act 1996 (1996 No 88): section 316(1)
 
-Conservation Law Reform Act 1990 (1990 No 31):
+Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+
+Conservation Law Reform Act 1990 (1990 No 31):
 Part 2
 
-State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
+State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
-Conservation Act 1987 (1987 No 65): section 65(1)
+Conservation Act 1987 (1987 No 65): section 65(1)
 
-Public Works Act 1981 (1981 No 35): section 248(1)
+Public Works Act 1981 (1981 No 35): section 248(1)
 
-Marine Reserves Amendment Act 1980 (1980 No 121)
+Marine Reserves Amendment Act 1980 (1980 No 121)
 
-Coal Mines Act 1979 (1979 No 21): section 268(2)
+Coal Mines Act 1979 (1979 No 21): section 268(2)
 
-Marine Reserves Amendment Act 1977 (1977 No 136)
+Marine Reserves Amendment Act 1977 (1977 No 136)
 
-Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(1)
+Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(1)
 
-Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)
 
-Marine Reserves Amendment Act 1975 (1975 No 90)
+Marine Reserves Amendment Act 1975 (1975 No 90)
 
-Petroleum Amendment Act 1975 (1975 No 43): section 9
+Petroleum Amendment Act 1975 (1975 No 43): section 9
 
-Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3): section 6(1)
+Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3): section 6(1)

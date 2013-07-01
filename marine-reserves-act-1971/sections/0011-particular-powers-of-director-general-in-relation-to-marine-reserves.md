@@ -10,4 +10,4 @@ Without limiting the generality of section 9, the Director-General may do all or
 
 ## History
 
-- Section 11: replaced, on 10 April 1990, by section 53 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 11: replaced, on 10 April 1990, by section 53 of the Conservation Law Reform Act 1990 (1990 No 31).

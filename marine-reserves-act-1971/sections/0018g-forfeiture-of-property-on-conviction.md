@@ -1,6 +1,6 @@
 # Section 18G: Forfeiture of property on conviction
 
-- **(1)** On conviction of any person for any offence against section 18I(1),—
+- **(1)** On conviction of any person for any offence against section 18I(1),—
 
   - **(a)** any property used in respect of the commission of the offence, including any vessel or vehicle or other conveyance (whether or not the property was seized under section 18A); and
 
@@ -10,7 +10,7 @@
 
   may, on the order of the court, be forfeit to the Crown if the court thinks fit to so order.
 
-- **(2)** On conviction of any person for any offence against section 18I other than an offence against subsection (1) of that section,—
+- **(2)** On conviction of any person for any offence against section 18I other than an offence against subsection (1) of that section,—
 
   - **(a)** any property used in respect of the commission of the offence other than any vessel or vehicle or other conveyance (whether or not the property was seized under section 18A); and
 
@@ -24,11 +24,11 @@
 
 - **(4)** If any property is forfeit to the Crown under this section, the property shall thereupon vest in the Crown absolutely and free of all encumbrances.
 
-- **(5)** Before disposing of any seized property under this Act, the Director-General shall give the owner notice of the Crown's intention to dispose of the property and if, as at the expiration of 90 days commencing on the date of that notice, the owner has not lodged an appeal against the intended disposal, the Director-General may then dispose of the property; but, if the seized property is perishable, the Director-General may dispose of the property at any time during that 90-day period and hold the proceeds until the expiration of that period.
+- **(5)** Before disposing of any seized property under this Act, the Director-General shall give the owner notice of the Crown's intention to dispose of the property and if, as at the expiration of 90 days commencing on the date of that notice, the owner has not lodged an appeal against the intended disposal, the Director-General may then dispose of the property; but, if the seized property is perishable, the Director-General may dispose of the property at any time during that 90-day period and hold the proceeds until the expiration of that period.
 
 ## History
 
-- Section 18G: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 18G(1): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 18G(2): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 18G(3): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 18G: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18G(1): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 18G(2): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 18G(3): replaced, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

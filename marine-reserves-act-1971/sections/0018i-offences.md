@@ -1,8 +1,8 @@
 # Section 18I: Offences
 
-- **(1)** Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $250,000, or to both, who, without lawful authority or reasonable excuse, takes or removes from a marine reserve for commercial purposes any marine life.
+- **(1)** Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $250,000, or to both, who, without lawful authority or reasonable excuse, takes or removes from a marine reserve for commercial purposes any marine life.
 
-- **(2)** Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $50,000, or to both, who, without lawful authority or reasonable excuse, discharges or causes to be discharged or deposits, whether directly or indirectly, in or into a marine reserve any toxic substance or pollutant or other substance or article of any kind injurious to marine life.
+- **(2)** Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $50,000, or to both, who, without lawful authority or reasonable excuse, discharges or causes to be discharged or deposits, whether directly or indirectly, in or into a marine reserve any toxic substance or pollutant or other substance or article of any kind injurious to marine life.
 
 - **(3)** Every person commits an offence against this Act and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $10,000, or to both, who, without lawful authority or reasonable excuse,—
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 18I: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18I: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).

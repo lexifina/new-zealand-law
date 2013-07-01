@@ -68,7 +68,7 @@
 
   - **(k)** such other matters as the court thinks relevant,—
 
-  and, subject to subsections (8) and (9), make an order or orders providing relief (either in whole or part) from the effect of forfeiture on any of the interests determined under subsection (6).
+  and, subject to subsections (8) and (9), make an order or orders providing relief (either in whole or part) from the effect of forfeiture on any of the interests determined under subsection (6).
 
 - **(8)** No order shall be made under subsection (7), unless it is necessary to avoid manifest injustice.
 
@@ -96,4 +96,4 @@
 
 ## History
 
-- Section 18H: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18H: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).

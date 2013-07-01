@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 3(3): replaced, on 10 April 1990, by section 50 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 3(4): inserted, on 13 January 1981, by section 2 of the Marine Reserves Amendment Act 1980 (1980 No 121).
+- Section 3(3): replaced, on 10 April 1990, by section 50 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 3(4): inserted, on 13 January 1981, by section 2 of the Marine Reserves Amendment Act 1980 (1980 No 121).
