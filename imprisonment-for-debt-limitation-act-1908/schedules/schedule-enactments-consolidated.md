@@ -1,11 +1,15 @@
 # Schedule: Enactments consolidated
 
-*Made under Section 1(2)*
+*Made under s 1(2)*
 
-1874, No 14—The Imprisonment for Debt Abolition Act 1874:
-Except section 15.
+### Imprisonment for Debt Abolition Act 1874 (1874 No 14)
 
-1900, No 36—The Imprisonment for Debt Limitation Act 1900:
-Except section 6.
+*Amendment(s) incorporated in the Act(s).*
 
-1903, No 64—The Imprisonment for Debt Limitation Amendment Act 1903.
+### Imprisonment for Debt Limitation Act 1900 (1900 No 36)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Imprisonment for Debt Limitation Amendment Act 1903 (1903 No 64)
+
+*Amendment(s) incorporated in the Act(s).*
