@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Medicines Act 1981.
-The reprint incorporates all the amendments to the Act as at 22 September 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,9 +80,11 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Medicines (Deferral of Expiry of Part 7A) Order 2011 (SR 2011/283): clause 3
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Medicines (Deferral of Expiry of Part 7A) Order 2011 (SR 2011/283): clause 3
+
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
 
@@ -96,13 +98,13 @@ Medicines (Specified Biotechnical Procedures) Amendment Act 2005
 
 Medicines Amendment Act 2005
 
-Human Assisted Reproductive Technology Act 2004
+Human Assisted Reproductive Technology Act 2004 (2004 No 92): section 86(1), (2)
 
 Corrections Act 2004 (2004 No 50): section 206
 
-Medicines Amendment Act (No 3) 2003
+Medicines Amendment Act (No 3) 2003
 
-Medicines Amendment Act (No 2) 2003
+Medicines Amendment Act (No 2) 2003
 
 Medicines Amendment Act 2003
 
@@ -130,7 +132,7 @@ Medicines Amendment Act 1992
 
 Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 
-Medicines Amendment Act (No 2) 1990 (1990 No 97)
+Medicines Amendment Act (No 2) 1990 (1990 No 97)
 
 Medicines Amendment Act 1990 (1990 No 69)
 
@@ -152,4 +154,4 @@ Medicines Act Commencement Order 1984
 
 Area Health Boards Act 1983 (1983 No 134): section 98
 
-Medicines Act 1981 (1981 No 118): section 114B
+Medicines Act 1981 (1981 No 118): section 114B

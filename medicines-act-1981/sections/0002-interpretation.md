@@ -255,28 +255,28 @@
 - Section 2(1) *animal remedy*: substituted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 2(1) *approved laboratory*: inserted, on 1 July 1992, by section 2(2) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(1) *authorised prescriber*: inserted, on 18 September 2004, by section 3(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *dentist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *Director-General*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *dispensing*: inserted, on 18 September 2004, by section 3(2) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *EPA*: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 2(1) *ERMA*: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 2(1) *EPA*: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 2(1) *ERMA*: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) *health services*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *licensing authority*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *Medical Officer of Health*: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *medical practitioner*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *new organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 2(1) *new organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 - Section 2(1) *officer*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *optician*: repealed, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *pharmacist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *pharmacy*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *pharmacy practice*: inserted, on 18 September 2004, by section 3(4) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *qualifying new medicine*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
-- Section 2(1) *qualifying organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 2(1) *qualifying new medicine*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 2(1) *qualifying organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 - Section 2(1) *registered health professional*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *registered midwife*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *standing order*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).

@@ -14,7 +14,7 @@
 
   - **(c)** for use as a pregnancy test.
 
-- **(2)** In this Act, unless the context otherwise requires, the term *medicine* does not include—
+- **(2)** In this Act, unless the context otherwise requires, the term **medicine** does not include—
 
   - **(a)** substances used in dental surgery for filling dental cavities; or
 
@@ -89,6 +89,6 @@
 ## History
 
 - Section 3(1)(b)(ii): substituted, on 15 October 1999, by section 3(1) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 3(3) *pharmacy-only medicine*: substituted, on 22 October 2003, by section 4(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 3(3) *pharmacy-only medicine*: substituted, on 22 October 2003, by section 4(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 3(3) *prescription medicine*: substituted, on 15 October 1999, by section 3(2) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 3(3) *restricted medicine*: substituted, on 22 October 2003, by section 4(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 3(3) *restricted medicine*: substituted, on 22 October 2003, by section 4(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).

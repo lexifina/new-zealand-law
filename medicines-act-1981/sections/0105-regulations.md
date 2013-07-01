@@ -94,4 +94,4 @@
 - Section 105(1)(q): substituted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105(1)(qa): inserted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105(1)(qb): inserted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 105(2)(c): amended, on 22 October 2003, by section 5 of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 105(2)(c): amended, on 22 October 2003, by section 5 of the Medicines Amendment Act (No 3) 2003 (2003 No 84).

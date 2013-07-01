@@ -1,9 +1,14 @@
 # Section 77: Jurisdiction of District Courts
 
-- **(1)** Every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
+- **(1)**
 
-- **(2)** Notwithstanding anything in section 14 of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made under this Act may be laid at any time within 1 year after the time when the matter of the information arose.
+- **(2)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act or any regulations made under it ends on the date that is 12 months after the date on which the offence was committed.
 
 - **(3)** The summons in any such proceedings shall not be made returnable in less than 14 days from the day on which it is served.
 
 - **(4)** There shall be served with the summons in any such proceedings a copy of the analyst's certificate or report (if any) relating to the prosecution.
+
+## History
+
+- Section 77(1): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 77(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

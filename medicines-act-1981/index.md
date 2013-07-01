@@ -35,9 +35,9 @@
 
 ### Part 2: Dealings with medicines and medical devices
 
-> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 
-> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 
 > Heading: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
 

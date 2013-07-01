@@ -16,6 +16,10 @@
 
 - **(5)** Every person commits an offence against this Act who, without reasonable excuse, fails to produce any licence in accordance with subsection (4).
 
-- **(6)** For the purposes of Part 4 of the Summary Proceedings Act 1957, the cancellation or endorsement of a licence, or a disqualification, under this section shall be deemed to be a sentence or part of a sentence, as the case may be.
+- **(6)** For the purposes of Part 6 of the Criminal Procedure Act 2011, the cancellation or endorsement of a licence, or a disqualification, under this section shall be deemed to be a sentence or part of a sentence, as the case may be.
 
 - **(7)** The particulars of any cancellation, disqualification, or endorsement under this section, and the particulars of the conviction relating thereto, shall be notified in writing to the Director-General by the Registrar of the court.
+
+## History
+
+- Section 83(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

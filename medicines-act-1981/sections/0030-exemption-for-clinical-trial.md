@@ -1,6 +1,6 @@
 # Section 30: Exemption for clinical trial
 
-- **(1)** Notwithstanding section 20 or section 24, but subject to the succeeding provisions of this section, the importer or manufacturer in New Zealand of any medicine may distribute it for the sole purpose of obtaining clinical and scientific information with respect to its safety and efficacy, if the clinical trial, and the persons (in this section called the *investigators*) who will conduct the trial, have been approved by the Director-General on the recommendation of the Health Research Council of New Zealand.
+- **(1)** Notwithstanding section 20 or section 24, but subject to the succeeding provisions of this section, the importer or manufacturer in New Zealand of any medicine may distribute it for the sole purpose of obtaining clinical and scientific information with respect to its safety and efficacy, if the clinical trial, and the persons (in this section called the **investigators**) who will conduct the trial, have been approved by the Director-General on the recommendation of the Health Research Council of New Zealand.
 
 - **(2)** An application for the approval of the Director-General in respect of this section shall be made by the importer, manufacturer, or packer, or the intending manufacturer, packer, seller, or supplier, in New Zealand of the medicine, and shall—
 
