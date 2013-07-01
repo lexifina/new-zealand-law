@@ -20,4 +20,8 @@
 
   - **(d)** to the extent that the information, or information contained in the document or report, is available under any Act or in a public document.
 
-- **(3)** A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(3)** A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+## History
+
+- Section 38(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

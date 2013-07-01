@@ -16,11 +16,13 @@
 
 - **(2)** The time within which a person must notify the Registrar under subsection (1) is 10 working days from the date the person comes to know about the change.
 
-- **(3)** A financial service provider who breaches subsection (1)(a) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(3)** A financial service provider who breaches subsection (1)(a) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-- **(4)** A person who breaches subsection (1)(c) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(4)** A person who breaches subsection (1)(c) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
 - Section 17(1)(a): substituted, on 1 July 2010, by section 16 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 17(1)(b): substituted, on 1 July 2010, by section 16 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 17(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 17(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

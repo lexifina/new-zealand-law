@@ -26,13 +26,13 @@
 
 - **(6)** If a registered financial service provider does not comply with a requirement under subsection (2)(a) within 20 working days from the date the requirement was notified to the provider, the Registrar may assume that the provider is no longer in the business of providing a financial service and sections 18 to 20 apply.
 
-- **(7)** A person who knowingly fails to comply with a requirement under subsection (2) commits an offence and is liable on summary conviction,—
+- **(7)** A person who knowingly fails to comply with a requirement under subsection (2) commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $30,000:
 
   - **(b)** in the case of a person who is not an individual, to a fine not exceeding $300,000.
 
-- **(8)** A person who breaches subsection (5) commits an offence and is liable on summary conviction,—
+- **(8)** A person who breaches subsection (5) commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $30,000:
 
@@ -50,4 +50,6 @@
 
 ## History
 
+- Section 37(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 37(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(9)(a): amended, on 1 July 2010, by section 23 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
