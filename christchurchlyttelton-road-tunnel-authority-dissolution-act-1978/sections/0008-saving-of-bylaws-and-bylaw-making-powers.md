@@ -8,7 +8,7 @@
 
 - **(4)** For the purposes of the Land Transport Act 1998, any bylaw made under this section is to be treated as being made under section 22AB of the Land Transport Act 1998.
 
-- **(5)** Every person who acts in contravention of or fails to comply with any bylaw for the time being in force under this section commits an offence and shall be liable on summary conviction to a fine not exceeding $200 and, if the offence is a continuing one, to a further fine not exceeding $10 for every day or part of a day during which the offence has continued.
+- **(5)** Every person who acts in contravention of or fails to comply with any bylaw for the time being in force under this section commits an offence and shall be liable on conviction to a fine not exceeding $200 and, if the offence is a continuing one, to a further fine not exceeding $10 for every day or part of a day during which the offence has continued.
 
 ## History
 
@@ -17,3 +17,4 @@
 - Section 8(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 8(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 8(4): substituted, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 8(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
