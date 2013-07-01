@@ -1,7 +1,8 @@
 # Section 6: Penalties
 
-Every person who commits an offence against section 4 of this Act is liable on summary conviction to imprisonment for a period not exceeding one month, or to a fine not exceeding $40.
+Every person who commits an offence against section 4 is liable on conviction to imprisonment for a period not exceeding 1 month, or to a fine not exceeding 20 pounds.
 
 ## History
 
-- The words section 4 of this Act were substituted for the words either of the 2 last preceding sections by section 46(2) of the Summary Offences Act 1981, and the expression $40 was substituted for the words twenty pounds by section 7 of the Decimal Currency Act 1964.
+- Section 6: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6: amended, on 1 February 1982, by section 46(2) of the Summary Offences Act 1981 (1981 No 113).
