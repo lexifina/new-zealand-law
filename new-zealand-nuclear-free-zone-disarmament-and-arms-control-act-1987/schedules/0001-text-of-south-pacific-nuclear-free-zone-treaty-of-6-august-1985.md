@@ -27,6 +27,8 @@ For the purposes of this Treaty and its Protocols:
 
 - **(2)** Nothing in this Treaty shall prejudice or in any way affect the rights, or the exercise of the rights, of any State under international law with regard to freedom of the seas.
 
+### Article 3
+
 ### Renunciation of nuclear explosive devices
 
 Each Party undertakes:
@@ -113,7 +115,7 @@ Each Party undertakes:
 - **(2)** The Parties shall endeavour to keep each other informed on matters arising under or in relation to this Treaty.
   They may exchange information by communicating it to the Director, who shall circulate it to all Parties.
 
-- **(3)** The Director shall report annually to the South Pacific Forum on the status of this Treaty and matters arising under or in relation to it, incorporating reports and communications made under paragraphs 1 and 2 of this Article and matters arising under Articles 8(2)(d) and 10 and Annex 2(4).
+- **(3)** The Director shall report annually to the South Pacific Forum on the status of this Treaty and matters arising under or in relation to it, incorporating reports and communications made under paragraphs 1 and 2 of this Article and matters arising under Articles 8(2)﻿(d) and 10 and Annex 2(4).
 
 ### Article 10
 

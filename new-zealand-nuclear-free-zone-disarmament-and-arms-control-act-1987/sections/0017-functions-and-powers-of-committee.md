@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 17(1)(a): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 17(1)﻿(a): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
