@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Burial and Cremation Act 1964.
-The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(2)
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
+Policing Act 2008 (2008 No 72): 130(2)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
@@ -101,8 +103,6 @@ Public Audit Act 2001 (2001 No 10): section 53
 Burial and Cremation Amendment Act 2000
 
 Burial and Cremation Amendment Act 1997 (1997 No 36)
-
-Health Sector (Transfers) Act 1993 (1993 No 23): section 32
 
 Building Act 1991 (1991 No 150): section 92(1)
 

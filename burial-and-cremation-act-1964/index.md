@@ -97,7 +97,7 @@
 - [Section 55: Unlawful exhumation](sections/0055-unlawful-exhumation.md)
 - [Section 56: Offences concerning cremation](sections/0056-offences-concerning-cremation.md)
 - [Section 57: Trespass by animals](sections/0057-trespass-by-animals.md)
-- [Section 58: Offences punishable on summary conviction](sections/0058-offences-punishable-on-summary-conviction.md)
+- [Section 58: Offences punishable on summary conviction](sections/0058-offences-punishable-on-summary-conviction.md) *(repealed)*
 
 ### Part 9: Regulations, savings, and repeals
 
