@@ -24,7 +24,7 @@
 
 - **(8)** Subject to any rules of court, applications under or for the purposes of this section to the court shall be made to a Judge in Chambers.
 
-- **(9)** If any person in any statement of accounts, report, or certificate required for the purposes of this section wilfully makes a statement that is false in any material particular, he shall be liable on conviction on indictment to imprisonment for a term not exceeding 2 years, or on summary conviction to imprisonment for a term not exceeding 6 months, and in either case to a fine not exceeding 100 pounds instead of or in addition to that imprisonment.
+- **(9)** If any person in any statement of accounts, report, or certificate required for the purposes of this section wilfully makes a statement that is false in any material particular, he or she is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $200, or both.
 
 - **(10)** Public Trust shall not be liable for any expenses or costs under this section.
 
@@ -43,5 +43,6 @@
 - Section 83B(1) proviso paragraph (c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(6): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 83B(9): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 83B(10): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(12): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

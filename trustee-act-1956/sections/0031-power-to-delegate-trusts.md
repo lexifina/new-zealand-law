@@ -30,7 +30,7 @@
 
 - **(7B)** Where any such certificate relates to the execution of any instrument, it shall be sufficient if the certificate is endorsed on the instrument and signed by the donee of the power or by any of the persons specified in subsection (7A), as the case may be.
 
-- **(7C)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $100 who wilfully or negligently signs any certificate for the purposes of subsection (7) or subsection (7A) if the certificate is false in any material respect.
+- **(7C)** Every person commits an offence and is liable on conviction to a fine not exceeding $100 who wilfully or negligently signs any certificate for the purposes of subsection (7) or subsection (7A) if the certificate is false in any material respect.
 
 - **(8)** The fact that it appears from any power of attorney given under this section, or from any evidence required for the purposes of any power of attorney or otherwise, that in any transaction the donee of the power is acting in the execution of a trust shall not be deemed for any purpose to affect any person dealing in good faith with the donee with any notice of the trust.
 
@@ -44,3 +44,4 @@
 - Section 31(7A): inserted, on 1 October 1988, by section 9(1) of the Trustee Amendment Act 1988 (1988 No 119).
 - Section 31(7B): inserted, on 1 October 1988, by section 9(1) of the Trustee Amendment Act 1988 (1988 No 119).
 - Section 31(7C): inserted, on 1 October 1988, by section 9(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 31(7C): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

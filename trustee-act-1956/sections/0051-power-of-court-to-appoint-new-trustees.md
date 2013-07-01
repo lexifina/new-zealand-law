@@ -6,7 +6,7 @@
 
   - **(a)** has been held by the court to have misconducted himself in the administration of the trust; or
 
-  - **(b)** is convicted, whether summarily or on indictment, of a crime involving dishonesty as defined by section 2 of the Crimes Act 1961; or
+  - **(b)** is convicted of a crime involving dishonesty as defined by section 2 of the Crimes Act 1961; or
 
   - **(c)** is a mentally disordered person within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or whose estate or any part thereof is subject to a property order made under the Protection of Personal and Property Rights Act 1988; or
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 51(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51(2)(b): amended, on 1 January 1962, pursuant to section 412(2) of the Crimes Act 1961 (1961 No 43).
 - Section 51(2)(c): amended, on 1 November 1992, pursuant to section 137(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 51(2)(c): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
