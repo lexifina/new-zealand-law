@@ -54,5 +54,5 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *Director-General*: amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 2 *Director-General*: amended, on 1 July 1995, pursuant to section 6(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 2 *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).

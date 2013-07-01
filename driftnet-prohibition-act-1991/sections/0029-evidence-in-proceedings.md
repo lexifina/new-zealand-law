@@ -60,5 +60,5 @@
 
 ## History
 
-- Section 29(1)(d)(i): amended, on 15 November 2000, by section 3 of the Driftnet Prohibition Amendment Act 2000 (2000 No 60).
-- Section 29(1)(d)(ii): amended, on 15 November 2000, by section 3 of the Driftnet Prohibition Amendment Act 2000 (2000 No 60).
+- Section 29(1)﻿(d)﻿(i): amended, on 15 November 2000, by section 3 of the Driftnet Prohibition Amendment Act 2000 (2000 No 60).
+- Section 29(1)﻿(d)﻿(ii): amended, on 15 November 2000, by section 3 of the Driftnet Prohibition Amendment Act 2000 (2000 No 60).

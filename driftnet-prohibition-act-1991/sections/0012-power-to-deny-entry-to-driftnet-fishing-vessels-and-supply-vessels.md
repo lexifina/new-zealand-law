@@ -18,11 +18,11 @@
 
   - **(b)** having entered the internal waters of New Zealand, fail in contravention of any direction given under subsection (1) to leave those waters as soon as is reasonably practicable,—
 
-  unless the direction is withdrawn by the Director-General under subsection (3)(c).
+  unless the direction is withdrawn by the Director-General under subsection (3)﻿(c).
 
 - **(3)** A direction under subsection (1)—
 
-  - **(a)** shall be notified to the master or owner of the vessel in such manner as may be practicable in the circumstances:
+  - **(a)** shall be notified to the master or owner of the vessel in such manner as may be practicable in the circumstances; and
 
   - **(b)** shall, if given otherwise than in writing, be recorded in writing and forwarded to the owner or master of the vessel as soon as is reasonably practicable; and
 

@@ -22,6 +22,6 @@
 
   - **(e)** in the case of an offence against section 11, the defendant satisfies the court that the defendant did not know, and could not with the exercise of reasonable diligence have ascertained, that the vessel to which the food, fuel, or other goods and services were, or were to be, supplied was engaged or was to engage in driftnet fishing in the relevant area.
 
-- **(2)** Where the owner or master of a vessel is charged with an offence specified in subsection (1)(a) or subsection (2)(b) of section 25, the defences referred to in paragraphs (a) and (c)(i) of subsection (1) of this section shall not be available to the defendant owner or master unless the defendant satisfies the court that the defendant took all reasonable steps to ensure that the offence would not occur.
+- **(2)** Where the owner or master of a vessel is charged with an offence specified in subsection (1)﻿(a) or subsection (2)﻿(b) of section 25, the defences referred to in paragraphs (a) and (c)﻿(i) of subsection (1) of this section shall not be available to the defendant owner or master unless the defendant satisfies the court that the defendant took all reasonable steps to ensure that the offence would not occur.
 
 - **(3)** In any proceedings for an offence against this Act, it shall be a defence if the defendant proves that the act or omission constituting the offence took place in circumstances of stress or emergency and was necessary for the preservation, protection, or maintenance of human life.

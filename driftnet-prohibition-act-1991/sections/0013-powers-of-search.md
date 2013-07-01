@@ -28,7 +28,7 @@
 
   - **(c)** take copies of any record or document referred to in paragraph (a), where the record or document is relevant to a suspected offence against this Act.
 
-- **(3)** Nothing in subsection (1)(b)(iv) or subsection (2)(b) requires a person to answer any question where to do so would tend to incriminate that person.
+- **(3)** Nothing in subsection (1)﻿(b)﻿(iv) or subsection (2)﻿(b) requires a person to answer any question where to do so would tend to incriminate that person.
 
 - **(3A)** The provisions of subparts 1, 4, 5, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
 
