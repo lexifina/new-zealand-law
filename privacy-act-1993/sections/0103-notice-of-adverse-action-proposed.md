@@ -72,7 +72,7 @@
 
   - **(c)** a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
 
-  - **(d)** a fine to which section 28I of the District Courts Act 1947 applies:
+  - **(d)**
 
   - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002
 
@@ -95,4 +95,5 @@
 - Section 103(5): added, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(5) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) *fine*: replaced, on 13 February 2012, by section 4(1) of the Privacy Amendment Act 2011 (2011 No 44).
+- Section 103(5) *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 103(5) *reparation*: repealed, on 13 February 2012, by section 4(2) of the Privacy Amendment Act 2011 (2011 No 44).
