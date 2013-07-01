@@ -18,10 +18,11 @@
 
 - **(5)** Where the attendance of any person is required by the Authority under section 24, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a court and, for the purpose,—
 
-  - **(a)** the provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
+  - **(a)** the provisions of any regulations in that behalf under the Criminal Procedure Act 2011 shall apply accordingly; and
 
   - **(b)** the Authority shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
 ## History
 
 - Section 25(5): amended, on 29 November 2007, by section 20 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 25(5)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
