@@ -242,7 +242,7 @@
 
 - [Section 138: General penalty](sections/0138-general-penalty.md)
 - [Section 139: Forfeiture for certain offences](sections/0139-forfeiture-for-certain-offences.md)
-- [Section 140: Offences to be punishable on summary conviction](sections/0140-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 140: Offences to be punishable on summary conviction](sections/0140-offences-to-be-punishable-on-summary-conviction.md) *(repealed)*
 
 *Offences relating to requirement to be licensed*
 
