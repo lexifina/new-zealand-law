@@ -21,7 +21,7 @@
 
 - **(6)** Notwithstanding any rule of law or enactment to the contrary, any easement certificate registered under this section shall be deemed to be binding on any prior or subsequent mortgagee of any of the land or of any interest in any of the land affected by the certificate, and no consent under the Local Government Act 2002 or otherwise shall be necessary to the issue or registration thereof.
 
-- **(7)** Any person in possession of the certificate of title or other document of title to land affected by any certificate issued under this section shall, upon receiving notice from the Registrar in that behalf, deliver up to him that certificate of title or other document for the entry thereon of an appropriate memorial; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding 50 pounds.
+- **(7)** Any person in possession of the certificate of title or other document of title to land affected by any certificate issued under this section shall, upon receiving notice from the Registrar in that behalf, deliver up to him that certificate of title or other document for the entry thereon of an appropriate memorial; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act and shall be liable on conviction to a fine not exceeding 50 pounds.
 
 - **(8)** The Registrar shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar or any other person (other than the Corporation) on behalf of the Crown in respect of any such registration.
 
@@ -31,3 +31,4 @@
 
 - Section 29(3)(c): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 29(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 29(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
