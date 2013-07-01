@@ -6,4 +6,4 @@ provided that after the termination of his contract the person may, within 6 mon
 
 ## History
 
-- Section 8 proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 8 proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

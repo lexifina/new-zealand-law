@@ -4,4 +4,4 @@ Notwithstanding anything contained in section 18, unless the board in its absolu
 
 ## History
 
-- Section 18A: inserted, on 10 July 1987, by section 3 of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
+- Section 18A: inserted, on 10 July 1987, by section 3 of the Trustee Companies Management Amendment Act 1987 (1987 No 157).

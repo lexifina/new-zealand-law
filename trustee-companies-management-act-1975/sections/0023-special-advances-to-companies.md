@@ -10,8 +10,8 @@
 
 ## History
 
-- Section 23(1): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 23(1): amended, on 1 April 1978, by section 160(1) of the Public Finance Act 1977 (1977 No 65).
-- Section 23(2): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 23(2): amended, on 1 April 1988, pursuant to section 4(1) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
-- Section 23(2): amended, on 1 April 1978, by section 160(1) of the Public Finance Act 1977 (1977 No 65).
+- Section 23(1): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 23(1): amended, on 1 April 1978, by section 160(1) of the Public Finance Act 1977 (1977 No 65).
+- Section 23(2): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 23(2): amended, on 1 April 1988, pursuant to section 4(1) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
+- Section 23(2): amended, on 1 April 1978, by section 160(1) of the Public Finance Act 1977 (1977 No 65).

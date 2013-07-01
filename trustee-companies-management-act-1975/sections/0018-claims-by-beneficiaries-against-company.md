@@ -44,15 +44,15 @@
 
 ## History
 
-- Section 18(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 18(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 18(5): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 18(5A): inserted, on 5 October 1978, by section 11 of the Trustee Companies Management Amendment Act 1978 (1978 No 39).
-- Section 18(7): replaced, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
-- Section 18(7A): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
-- Section 18(7B): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
-- Section 18(7C): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
-- Section 18(7D): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
-- Section 18(8): replaced, on 10 July 1987, by section 2(2) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
-- Section 18(9): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 18(10): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 18(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 18(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 18(5): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 18(5A): inserted, on 5 October 1978, by section 11 of the Trustee Companies Management Amendment Act 1978 (1978 No 39).
+- Section 18(7): replaced, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
+- Section 18(7A): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
+- Section 18(7B): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
+- Section 18(7C): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
+- Section 18(7D): inserted, on 10 July 1987, by section 2(1) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
+- Section 18(8): replaced, on 10 July 1987, by section 2(2) of the Trustee Companies Management Amendment Act 1987 (1987 No 157).
+- Section 18(9): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 18(10): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

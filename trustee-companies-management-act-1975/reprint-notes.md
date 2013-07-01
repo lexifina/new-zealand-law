@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Trustee Companies Management Act 1975.
-The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,26 +80,28 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Property Law Act 2007 (2007 No 91): section 364(1)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
 
-Public Trust Act 2001 (2001 No 100): section 170(1)
+Property Law Act 2007 (2007 No 91): section 364(1)
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
+Public Trust Act 2001 (2001 No 100): section 170(1)
 
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
 
-Public Finance Act 1989 (1989 No 44): section 86(1)
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
-AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)): section 4(1)
+Public Finance Act 1989 (1989 No 44): section 86(1)
 
-Trustee Companies Management Amendment Act 1987 (1987 No 157)
+AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)): section 4(1)
 
-Judicature Amendment Act 1979 (1979 No 124): section 12
+Trustee Companies Management Amendment Act 1987 (1987 No 157)
 
-Trustee Companies Management Amendment Act 1978 (1978 No 39)
+Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Public Finance Act 1977 (1977 No 65): section 160(1)
+Trustee Companies Management Amendment Act 1978 (1978 No 39)
 
-Trustee Companies Management Amendment Act 1976 (1976 No 127)
+Public Finance Act 1977 (1977 No 65): section 160(1)
+
+Trustee Companies Management Amendment Act 1976 (1976 No 127)

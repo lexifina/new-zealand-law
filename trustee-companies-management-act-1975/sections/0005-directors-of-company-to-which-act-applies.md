@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 5(3)(a): amended, on 1 April 1988, pursuant to section 4(1) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
-- Section 5(3)(a)(iii): repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 5(3)(a): amended, on 1 April 1988, pursuant to section 4(1) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
+- Section 5(3)(a)(iii): repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

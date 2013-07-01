@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 3(1): amended, on 1 April 1988, pursuant to section 4(1) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
+- Section 3(1): amended, on 1 April 1988, pursuant to section 4(1) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
