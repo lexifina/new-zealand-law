@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Auckland Harbour Bridge Authority Dissolution Act 1983.
-The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 
 Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
@@ -88,6 +90,6 @@ Trustee Amendment Act 1988 (1988 No 119): section 16(1)
 
 Auckland Harbour Bridge Authority Dissolution Amendment Act 1988 (1988 No 52)
 
-Public Works Amendment Act 1988 (1988 No 43): section 84(6)(a)
+Public Works Amendment Act 1988 (1988 No 43): section 84(6)﻿(a)
 
 Local Government Official Information and Meetings Act 1987 (1987 No 174): section 58(1)
