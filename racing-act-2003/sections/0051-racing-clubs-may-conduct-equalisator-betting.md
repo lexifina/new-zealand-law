@@ -8,7 +8,7 @@
 
 - **(4)** Every racing club, or member, officer, agent, or employee of a racing club commits an offence who knowingly makes, authorises, or permits any payment from money received by way of equalisator betting except in accordance with subsections (2) or (3).
 
-- **(5)** Every person who commits an offence against subsection (4) is liable on summary conviction,—
+- **(5)** Every person who commits an offence against subsection (4) is liable on conviction,—
 
   - **(a)** in the case of a racing club, to a fine not exceeding $3,000:
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 51(3): amended, on 1 November 2006, by section 4 of the Racing Amendment Act 2006 (2006 No 52).
+- Section 51(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

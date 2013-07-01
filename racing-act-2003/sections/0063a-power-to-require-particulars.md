@@ -4,9 +4,10 @@
 
 - **(2)** Every person commits an offence who, being required under subsection (1) to give information regarding his or her age, fails to give that information, or supplies any false information relating to his or her age.
 
-- **(3)** Every person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $500.
+- **(3)** Every person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $500.
 
 ## History
 
 - Section 63A: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 63A(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 63A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

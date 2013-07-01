@@ -18,7 +18,7 @@
 
 - **(4)** Without limiting subsection (3), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
 
-- **(5)** Every person who commits an offence against this section is liable on summary conviction to,—
+- **(5)** Every person who commits an offence against this section is liable on conviction to,—
 
   - **(a)** in the case of an offence against subsection (1)(a), a fine not exceeding $500:
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 63: substituted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 63(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
