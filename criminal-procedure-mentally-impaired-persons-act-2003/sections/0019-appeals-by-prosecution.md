@@ -8,4 +8,8 @@
 
   - **(c)** that the defendant is unfit to stand trial.
 
-- **(2)** The provisions of the Crimes Act 1961 and the Summary Proceedings Act 1957 relating to appeals, so far as they are applicable and with any necessary modifications, apply to an appeal under subsection (1).
+- **(2)** The provisions of Part 6 of the Criminal Procedure Act 2011 relating to appeals, so far as they are applicable and with any necessary modifications, apply to an appeal under subsection (1).
+
+## History
+
+- Section 19(2): amended, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).

@@ -12,4 +12,8 @@
 
 - **(3)** The standard of proof required for a finding under subsection (2) is the balance of probabilities.
 
-- **(4)** If the court records a finding under subsection (2) that the defendant is fit to stand trial, the court must commence or continue the hearing or trial, or commit the defendant for trial, as the case may require.
+- **(4)** If the court records a finding under subsection (2) that the defendant is fit to stand trial, the court must continue the proceedings.
+
+## History
+
+- Section 14(4): amended, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).

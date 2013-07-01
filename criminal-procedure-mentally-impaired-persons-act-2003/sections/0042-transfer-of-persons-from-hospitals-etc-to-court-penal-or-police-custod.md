@@ -6,10 +6,14 @@
 
 - **(3)** The purposes for transferring a person to court or penal or Police custody, referred to in subsection (1) or subsection (2), are—
 
-  - **(a)** the hearing or trial of a charge against the person:
+  - **(a)** any hearing or the trial in respect of a charge against the person:
 
   - **(b)** the sentencing of the person:
 
   - **(c)** an appeal against the conviction of the person or against a sentence or order imposed on the person.
 
 - **(4)** The transfer of a person under subsection (1) or subsection (2) to court or penal or Police custody is sufficient authority for the detention of the person in that custody until the expiry of the period for which the person has been ordered to be detained in a hospital or secure facility under section 38(2)(c).
+
+## History
+
+- Section 42(3)(a): replaced, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).

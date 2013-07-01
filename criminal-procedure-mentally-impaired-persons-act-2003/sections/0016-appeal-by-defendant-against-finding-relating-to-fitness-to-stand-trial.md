@@ -10,4 +10,8 @@
 
   - **(a)** the finding appealed against is to be regarded as a conviction; and
 
-  - **(b)** the provisions of the Crimes Act 1961 or the Summary Proceedings Act 1957 relating to appeals against conviction, so far as they are applicable and with any necessary modifications, apply to the appeal.
+  - **(b)** the provisions of Part 6 of the Criminal Procedure Act 2011 relating to appeals against conviction, so far as they are applicable and with any necessary modifications, apply to the appeal.
+
+## History
+
+- Section 16(2)(b): amended, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).

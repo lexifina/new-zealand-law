@@ -4,4 +4,8 @@
 
 - **(2)** If the appellant is not released on bail, the appellant must be detained in accordance with the order of detention while his or her appeal is pending.
 
-- **(3)** The court hearing the appeal, or the Judge who presided at the trial or, as the case may be, the District Court Judge who presided over the court whose decision is appealed against, may make any other order that may be thought fit for the custody of the appellant if the appellant is not released on bail while his or her appeal is pending.
+- **(3)** The court hearing the appeal, or the Judge who presided at the trial, may make any other order that may be thought fit for the custody of the appellant if the appellant is not released on bail while his or her appeal is pending.
+
+## History
+
+- Section 22(3): amended, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).

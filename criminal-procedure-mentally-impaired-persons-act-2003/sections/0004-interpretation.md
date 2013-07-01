@@ -2,8 +2,6 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **acquittal on account of insanity** includes a dismissal of an information by a District Court on account of the insanity of the person charged
-
   **care recipient** has the same meaning as that given to the expression care recipient no longer subject to the criminal justice system in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
   **compulsory care order** has the same meaning as in the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
@@ -59,3 +57,7 @@
   **psychologist** means a psychologist registered under the Psychologists Act 1981
 
   .
+
+## History
+
+- Section 4(1) *acquittal on account of insanity*: repealed, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).

@@ -34,10 +34,11 @@
 
   - **(a)** has effect despite other enactments; but
 
-  - **(b)** is subject, in the case of a defendant who is under 20 years, to section 142 of the Criminal Justice Act 1985 and to section 15 of the Bail Act 2000.
+  - **(b)** is subject, in the case of a defendant who is under 20 years, to sections 171 to 175 of the Criminal Procedure Act 2011 and to section 15 of the Bail Act 2000.
 
 ## History
 
 - Section 38(2)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 38(2)(c)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 38(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 38(5)(b): amended, on 1 July 2013, by section 4 of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
