@@ -16,7 +16,7 @@
 
     - **(v)** a statement to the effect that there is a registered prospectus in relation to the security and that, at the request of the person and on payment of any prescribed fee, the issuer will send the registered prospectus to the person:
 
-    - **(vi)** a statement that describes the effect of section 363 of the Companies Act 1993 (as applied by section 66) in relation to that prospectus:
+    - **(vi)** a statement that information concerning that prospectus can be obtained from the register:
 
     - **(vii)** if the security is offered in a simplified disclosure prospectus, a copy of that simplified disclosure prospectus.
 
@@ -35,6 +35,7 @@
 - Section 37AD: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37AD(1)(b)(iii): amended, on 1 May 2011, by section 16(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37AD(1)(b)(iv): amended, on 1 May 2011, by section 16(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 37AD(1)(b)(vi): replaced, on 1 July 2013, by section 16(3) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37AD(1)(b)(vii): added, on 28 July 2009, by section 10(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(1A): inserted, on 28 July 2009, by section 10(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(2): amended, on 1 May 2011, by section 16(4) of the Securities Amendment Act 2011 (2011 No 6).

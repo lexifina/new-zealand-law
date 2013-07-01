@@ -100,6 +100,8 @@
 
 > Heading: inserted, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).
 
+> Heading: inserted, on 1 July 2013, by section 22 of the Securities Amendment Act 2011 (2011 No 6).
+
 > Heading: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 > Heading: inserted, on 1 October 1997, by section 21 of the Securities Amendment Act 1996 (1996 No 100).
@@ -220,6 +222,15 @@
 - [Section 43K: FMA may make interim orders pending exercise of powers](sections/0043k-fma-may-make-interim-orders-pending-exercise-of-powers.md)
 - [Section 43L: FMA may revoke interim order](sections/0043l-fma-may-revoke-interim-order.md)
 - [Section 43M: Nothing done or omitted to be done by Registrar or FMA guarantees or represents that prospectus complies with Act and regulations](sections/0043m-nothing-done-or-omitted-to-be-done-by-registrar-or-fma-guarantees-or-r.md)
+
+*Register of securities offers*
+
+- [Section 43N: Register of securities offers](sections/0043n-register-of-securities-offers.md)
+- [Section 43O: Purpose of register](sections/0043o-purpose-of-register.md)
+- [Section 43P: Contents of register](sections/0043p-contents-of-register.md)
+- [Section 43Q: Duty to notify relevant matters and provide certain documents and information to Registrar](sections/0043q-duty-to-notify-relevant-matters-and-provide-certain-documents-and-info.md)
+- [Section 43R: Amendments to register](sections/0043r-amendments-to-register.md)
+- [Section 43S: Search of register](sections/0043s-search-of-register.md)
 - [Section 44: Suspension and cancellation of registration of registered prospectus](sections/0044-suspension-and-cancellation-of-registration-of-registered-prospectus.md) *(repealed)*
 
 *Delayed allotment orders and prohibition orders concerning simplified disclosure prospectuses*
@@ -330,7 +341,7 @@
 - [Section 62: Liability of trustees and statutory supervisors](sections/0062-liability-of-trustees-and-statutory-supervisors.md)
 - [Section 63: Power of court to grant relief in certain cases](sections/0063-power-of-court-to-grant-relief-in-certain-cases.md)
 - [Section 63A: No liability under Fair Trading Act 1986 if not liable under this Act](sections/0063a-no-liability-under-fair-trading-act-1986-if-not-liable-under-this-act.md)
-- [Section 64: Time in which information may be laid](sections/0064-time-in-which-information-may-be-laid.md)
+- [Section 64: Time for filing charging document for certain offences](sections/0064-time-for-filing-charging-document-for-certain-offences.md)
 - [Section 65: Saving of liability under general law](sections/0065-saving-of-liability-under-general-law.md)
 
 *Other general provisions*
@@ -343,7 +354,7 @@
 - [Section 65F: No pecuniary penalty and fine for same conduct](sections/0065f-no-pecuniary-penalty-and-fine-for-same-conduct.md)
 - [Section 65G: Appeals against decisions of FMA on questions of law only](sections/0065g-appeals-against-decisions-of-fma-on-questions-of-law-only.md)
 - [Section 65H: Power of Registrar to delegate](sections/0065h-power-of-registrar-to-delegate.md)
-- [Section 66: Registers to be kept by Registrar for purposes of this Act](sections/0066-registers-to-be-kept-by-registrar-for-purposes-of-this-act.md)
+- [Section 66: Registers to be kept by Registrar for purposes of this Act](sections/0066-registers-to-be-kept-by-registrar-for-purposes-of-this-act.md) *(repealed)*
 
 ### Part 3: General investigation and enforcement powers
 

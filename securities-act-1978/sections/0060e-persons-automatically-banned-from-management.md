@@ -14,10 +14,11 @@
 
   - **(b)** in respect of a particular incorporated or unincorporated body, a class of incorporated or unincorporated bodies, or incorporated or unincorporated bodies generally.
 
-- **(3)** An individual who acts in contravention of this section commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
+- **(3)** An individual who acts in contravention of this section commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both.
 
 ## History
 
 - Section 60E: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 60E(1): substituted, on 1 May 2011, by section 36(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60E(2A): inserted, on 1 May 2011, by section 36(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60E(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

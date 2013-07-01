@@ -290,6 +290,8 @@
 
   **receive**, in relation to a document, information, or other matter, includes receive by any form of electronic or other means of communication in a manner that enables the recipient to readily store the document, information, or other matter in a permanent form and, with or without the aid of any equipment, to retrieve and read it
 
+  **register** means, except in respect of a register kept under section 51, the register of securities offers kept under sections 43N to 43S
+
   **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
 
   **registered prospectus** means,—
@@ -461,6 +463,7 @@
 - Section 2(1) *prospectus*: substituted, on 16 December 1982, by section 2(10) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) *qualified auditor*: substituted, on 1 October 1997, by section 3(15) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *receive*: inserted, on 1 October 1997, by section 3(15) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *register*: inserted, on 1 July 2013, by section 5(3) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) *registered bank*: inserted, on 24 March 1995, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 2(1) *registered prospectus*: substituted, on 1 May 2011, by section 5(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) *Registrar*: substituted, on 1 May 2011, by section 5(2) of the Securities Amendment Act 2011 (2011 No 6).

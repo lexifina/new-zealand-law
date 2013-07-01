@@ -30,6 +30,32 @@
 
   - **(h)** regulating the offer to the public of interests in contributory mortgages; and prescribing requirements relating to the management of such interests, including requirements relating to the auditing thereof:
 
+  - **(ha)** prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register, including matters that relate to—
+
+    - **(i)** the operation of the register:
+
+    - **(ii)** the form of the register:
+
+    - **(iii)** the information or documents to be contained in the register:
+
+    - **(iv)** prescribing information and documents for the purposes of section 43P(2):
+
+    - **(v)** the information and documents to be supplied under sections 41(2) and 43(2):
+
+    - **(vi)** access to the register:
+
+    - **(vii)** search criteria for the register:
+
+    - **(viii)** circumstances in which amendments must be made to the register:
+
+    - **(ix)** the manner in which the status of a registered prospectus is determined and manner in which that status is described in the register:
+
+  - **(hb)** prescribing matters for the purposes of section 43Q, including—
+
+    - **(i)** the manner in which information, documents, or other matters are notified or provided:
+
+    - **(ii)** changes for the purposes of section 43Q(2)(a)(iii) and (b)(iii):
+
   - **(i)** prescribing the places at which documents shall be delivered, and the number of copies of such documents required, for the purposes of this Act:
 
   - **(j)** prescribing transitional and savings provisions relating to the coming into force of this Act; and without limiting the generality of the foregoing, any such regulation may provide that, subject to such terms and conditions as are specified in the regulation, specified provisions of this Act shall not apply during a specified transitional period, or specified provisions of Acts repealed by this Act shall continue to apply, in respect of any specified person or class of persons:
@@ -71,6 +97,8 @@
 - Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(g): amended, on 1 October 2011, by section 73(1) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 70(1)(ha): inserted, on 1 July 2013, by section 43(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70(1)(hb): inserted, on 1 July 2013, by section 43(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70(1A): inserted, on 1 October 2011, by section 73(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 70(2): amended, on 12 March 2009, by section 25(2) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): substituted, on 12 March 2009, by section 25(3) of the Securities Amendment Act 2002 (2002 No 43).
