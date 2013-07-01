@@ -12,7 +12,7 @@
 
   - **(e)** subject to subsection (4) of section 8, fail without reasonable cause to comply with a requirement under that section.
 
-- **(2)** Every person who fails to comply with any provision of subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $2,000.
+- **(2)** Every person who fails to comply with any provision of subsection (1) commits an offence, and is liable on conviction to a fine not exceeding $2,000.
 
 - **(3)** Where—
 
@@ -31,3 +31,7 @@
     the other person shall be deemed to have failed to have complied with the provision too.
 
 - **(4)** Subsection (3) shall have effect notwithstanding that the employee or agent concerned may not have been charged with or convicted of any offence.
+
+## History
+
+- Section 9(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
