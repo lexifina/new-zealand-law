@@ -18,10 +18,11 @@
 
 - **(2A)** Subsections (1) and (2) do not prevent HNZ from continuing to use the name Housing New Zealand.
 
-- **(3)** Any person who contravenes subsection (2) commits an offence and shall be liable on summary conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
+- **(3)** Any person who contravenes subsection (2) commits an offence and shall be liable on conviction to a fine not exceeding $100 and to a further fine not exceeding $10 for each day on which the offence has continued.
 
 ## History
 
 - Section 43(1): replaced, on 1 July 2001, by section 18(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 43(2): replaced, on 1 July 2001, by section 18(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 43(2A): inserted, on 1 July 2001, by section 18(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
