@@ -23,7 +23,7 @@
 
 - **(1H)** In any proceedings for the recovery of a debt or damages, being proceedings in which a certificate is so filed, the certificate shall, in the absence of proof to the contrary, be sufficient evidence of the matters therein stated regarding the appointment and the non-revocation of the warrant.
 
-- **(1I)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $100 who wilfully or negligently signs any such certificate if the certificate is false in a material respect.
+- **(1I)** Every person commits an offence and is liable on conviction to a fine not exceeding $100 who wilfully or negligently signs any such certificate if the certificate is false in a material respect.
 
 - **(2)** Every person so appointed to sue on behalf of the Crown shall sue in his own name with the addition of the words suing on behalf of the Crown, or words to the like effect.
 
@@ -45,3 +45,4 @@
 - Section 15(1G): inserted, on 8 November 1974, by section 2(2) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15(1H): inserted, on 8 November 1974, by section 2(2) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15(1I): inserted, on 8 November 1974, by section 2(2) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
+- Section 15(1I): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
