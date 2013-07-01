@@ -43,6 +43,6 @@
 ## History
 
 - Section 86A: inserted, on 20 June 1991, by section 4 of the Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
-- Section 86A(8)(a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 86A(8)(b): substituted, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 86A(8)(c): amended, on 1 July 2009, pursuant to section 30(2)(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 86A(8)﻿(a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 86A(8)﻿(b): substituted, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 86A(8)﻿(c): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).

@@ -22,8 +22,8 @@
 
 - Section 88 heading: amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 88(1): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 88(1)(c): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 88(1)(d): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 88(1)﻿(c): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 88(1)﻿(d): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 88(2): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 88(3): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 88(4): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).

@@ -16,5 +16,5 @@
 - Section 31(1): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 31(2): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 31(3): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 31(4): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 31(4): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 31(4): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).

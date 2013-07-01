@@ -21,7 +21,7 @@
 ## History
 
 - Section 57(1): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 57(1)(a): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 57(1)(e): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 57(1)﻿(a): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 57(1)﻿(e): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 57(2): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 57(4): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).

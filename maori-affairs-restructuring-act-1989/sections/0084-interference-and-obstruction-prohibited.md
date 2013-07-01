@@ -1,6 +1,6 @@
 # Section 84: Interference and obstruction prohibited
 
-- **(1)** Every person commits an offence and is liable upon summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $500 who—
+- **(1)** Every person commits an offence and is liable upon conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $500 who—
 
   - **(a)** trespasses on any land that is subject to this Part (whether such land has been leased or not), and neglects or refuses to leave the land after having been warned that he or she is a trespasser and directed to leave the land by any person authorised in that behalf by the chief executive; or
 
@@ -14,6 +14,7 @@
 
 ## History
 
-- Section 84(1)(a): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 84(1)(b): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 84(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 84(1)﻿(a): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 84(1)﻿(b): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 84(4): amended, on 1 January 1992, pursuant to section 9(2) of the Ministry of Maori Development Act 1991 (1991 No 145).
