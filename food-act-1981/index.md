@@ -261,7 +261,7 @@
 - [Section 24: Special provisions relating to imported consignments](sections/0024-special-provisions-relating-to-imported-consignments.md)
 - [Section 25: Presumption that contents conform with label](sections/0025-presumption-that-contents-conform-with-label.md)
 - [Section 26: Obstruction of officers](sections/0026-obstruction-of-officers.md)
-- [Section 27: Jurisdiction of District Courts](sections/0027-jurisdiction-of-district-courts.md)
+- [Section 27: Time for filing charging document](sections/0027-time-for-filing-charging-document.md)
 - [Section 27A: Copy of analyst's certificate or report to be served with summons](sections/0027a-copy-of-analyst-s-certificate-or-report-to-be-served-with-summons.md)
 - [Section 28: General penalty](sections/0028-general-penalty.md)
 - [Section 29: Liability of principal for acts of agents, etc](sections/0029-liability-of-principal-for-acts-of-agents-etc.md)
