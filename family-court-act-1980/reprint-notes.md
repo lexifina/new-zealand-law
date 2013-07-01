@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Family Courts Act 1980.
-The reprint incorporates all the amendments to the Act as at 23 July 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -78,9 +78,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-### 5: List of amendments incorporated in this eprint(most recent first)
+### 5: List of amendments incorporated in this reprint(most recent first)
 
-Family Courts Amendment Act 2011
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Family Courts Amendment Act 2008
 
@@ -100,13 +100,15 @@ State Sector Amendment Act 2003 (2003 No 41): section 14
 
 District Courts Amendment Act 2002 (2002 No 63): section 4
 
-Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(1), (2), (7)(b)
+Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(2)
 
 Family Courts Amendment Act 2000
 
 District Courts Amendment Act 1996 (1996 No 119): section 3(2), (3)
 
 Child Support Act 1991 (1991 No 142): section 247
+
+Family Courts Amendment Act 1991 (1991 No 66): section 2(1)
 
 Children, Young Persons, and Their Families Act 1989 (1989 No 24): section 449
 

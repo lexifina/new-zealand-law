@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 6: substituted, on 20 May 2004, by section 3 of the Family Courts Amendment Act 2004 (2004 No 44).
+- Section 6: replaced, on 20 May 2004, by section 3 of the Family Courts Amendment Act 2004 (2004 No 44).

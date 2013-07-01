@@ -44,7 +44,7 @@
 
 - **(5)** The court may grant leave under subsection (3) with or without conditions.
 
-- **(6)** Every person who contravenes this section commits an offence against this Act and is liable on summary conviction,—
+- **(6)** Every person who contravenes this section commits an offence against this Act and is liable on conviction,—
 
   - **(a)** in the case of an individual, either to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
 
@@ -57,3 +57,4 @@
 ## History
 
 - Section 11B: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11B(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

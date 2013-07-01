@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 10(2): substituted, on 18 May 2009, by section 6 of the Family Courts Amendment Act 2008 (2008 No 78).
-- Section 10(3): added, on 18 May 2009, by section 6 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 10(2): replaced, on 18 May 2009, by section 6 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 10(3): inserted, on 18 May 2009, by section 6 of the Family Courts Amendment Act 2008 (2008 No 78).

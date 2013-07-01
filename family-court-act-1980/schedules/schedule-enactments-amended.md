@@ -18,15 +18,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Interpretation Act 1999 (1999 No 85)
-
-*Amendment(s) incorporated in the Act(s).*
-
 ### Marriage Act 1955 (1955 No 92) (RS Vol 9, p 365)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Matrimonial Property Act 1976 (1976 No 166) (RS Vol 26, p 491)
+### Matrimonial Property Act 1976 (1976 No 166)
 
 *Amendment(s) incorporated in the Act(s).*
 

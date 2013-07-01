@@ -6,10 +6,10 @@
 
 - **(3)** Nothing in section 22 of the District Courts Act 1947 shall apply in respect of Family Court Judges or the business of Family Courts.
 
-- **(4)** Nothing in sections 73 to 78A of the District Courts Act 1947 applies to Family Courts, Family Court Judges, or the business of Family Courts, except to the extent that some enactment other than that Act provides.
+- **(4)** Nothing in sections 73 to 78 of the District Courts Act 1947 applies to Family Courts, Family Court Judges, or the business of Family Courts, except to the extent that some enactment other than that Act provides.
 
 ## History
 
 - Section 16(3): amended, on 2 September 1996, by section 3(3) of the District Courts Amendment Act 1996 (1996 No 119).
-- Section 16(4): added, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 16(4): amended, on 23 July 2011, by section 4 of the Family Courts Amendment Act 2011 (2011 No 38).
+- Section 16(4): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 16(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

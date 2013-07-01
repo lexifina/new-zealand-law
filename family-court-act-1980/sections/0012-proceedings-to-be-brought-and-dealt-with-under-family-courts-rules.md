@@ -4,4 +4,4 @@ While any Family Courts Rules are in force, all proceedings in a Family Court (a
 
 ## History
 
-- Section 12: substituted, on 13 September 2002, by section 4 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 12: replaced, on 13 September 2002, by section 4 of the Family Courts Amendment Act 2000 (2000 No 65).

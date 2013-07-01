@@ -10,4 +10,4 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2: substituted, on 13 September 2002, by section 3 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 2: replaced, on 13 September 2002, by section 3 of the Family Courts Amendment Act 2000 (2000 No 65).

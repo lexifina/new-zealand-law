@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 9(6): added, on 2 September 1996, by section 3(2) of the District Courts Amendment Act 1996 (1996 No 119).
+- Section 9(6): inserted, on 2 September 1996, by section 3(2) of the District Courts Amendment Act 1996 (1996 No 119).

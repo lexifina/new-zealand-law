@@ -37,8 +37,8 @@
 ## History
 
 - Section 11(1)(c): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 11(1)(e): substituted, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 11(1)(g): substituted, on 1 July 1992, by section 247 of the Child Support Act 1991 (1991 No 142).
+- Section 11(1)(e): replaced, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 11(1)(g): replaced, on 1 July 1992, by section 247 of the Child Support Act 1991 (1991 No 142).
 - Section 11(1)(ga): inserted, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Section 11(1)(gb): inserted, on 1 July 1992, by section 2(1) of the Family Courts Amendment Act 1991 (1991 No 66).
 - Section 11(1)(gc): inserted, on 1 July 1992, by section 2(1) of the Family Courts Amendment Act 1991 (1991 No 66).
