@@ -6,4 +6,4 @@
 
   - **(b)** to any other person that the Prime Minister has reason to believe may have an interest in the property concerned.
 
-- **(2)** No direction under section 48 is invalid just because notice of the making of it has not been given in the manner required by subsection (1)(a) or (b).
+- **(2)** No direction under section 48 is invalid just because notice of the making of it has not been given in the manner required by subsection (1)﻿(a) or (b).

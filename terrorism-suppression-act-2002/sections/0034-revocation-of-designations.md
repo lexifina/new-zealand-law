@@ -6,7 +6,7 @@
 
   - **(b)** by a third party with an interest in the designation that, in the Prime Minister's opinion, is an interest apart from any interest in common with the public.
 
-- **(2)** Without limiting subsection (1)(b), a party may have an interest in a designation apart from any interest in common with the public through—
+- **(2)** Without limiting subsection (1)﻿(b), a party may have an interest in a designation apart from any interest in common with the public through—
 
   - **(a)** possessing or controlling, or having an interest in, property to which section 9 applies as a result of the designation; or
 

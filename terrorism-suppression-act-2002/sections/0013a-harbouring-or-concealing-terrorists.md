@@ -6,8 +6,9 @@
 
   - **(b)** knowing, or being reckless as to whether, that person has carried out a terrorist act.
 
-- **(2)** A person who commits an offence against subsection (1) is liable on conviction on indictment to a term of imprisonment not exceeding 7 years.
+- **(2)** A person who commits an offence against subsection (1) is liable on conviction to a term of imprisonment not exceeding 7 years.
 
 ## History
 
 - Section 13A: inserted, on 18 January 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 13A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

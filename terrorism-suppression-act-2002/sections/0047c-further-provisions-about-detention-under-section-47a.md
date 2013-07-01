@@ -27,5 +27,5 @@
 ## History
 
 - Section 47C: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
-- Section 47C(5)(ab): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 47C(5)(d): substituted, on 1 December 2009, by section 220 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 47C(5)﻿(ab): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47C(5)﻿(d): substituted, on 1 December 2009, by section 220 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

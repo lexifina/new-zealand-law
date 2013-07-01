@@ -26,10 +26,10 @@
 
 - Section 69(1): substituted, on 18 January 2004, by section 15(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 69(1): amended, on 20 November 2007, by section 37(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 69(1)(c): amended, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 69(1)(d): added, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(1)﻿(c): amended, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(1)﻿(d): added, on 20 November 2007, by section 37(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(3): substituted, on 18 January 2004, by section 15(2) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 69(3): amended, on 20 November 2007, by section 37(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 69(4): substituted, on 18 January 2004, by section 15(3) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
-- Section 69(4)(b): amended, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 69(4)(c): added, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(4)﻿(b): amended, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 69(4)﻿(c): added, on 20 November 2007, by section 37(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

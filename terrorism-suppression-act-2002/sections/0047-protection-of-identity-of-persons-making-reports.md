@@ -20,9 +20,10 @@
 
 - **(4)** No person may disclose, in any judicial proceeding (within the meaning of section 108 of the Crimes Act 1961) any information to which this section applies, unless the Judge or, as the case requires, the person presiding at the proceeding, is satisfied that the disclosure of the information is necessary in the interests of justice.
 
-- **(5)** Every person who knowingly contravenes subsection (4) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+- **(5)** Every person who knowingly contravenes subsection (4) commits an offence, and is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
-- Section 47(1)(b)(i): amended, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 47(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 47(1)﻿(b)﻿(i): amended, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 47(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

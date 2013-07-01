@@ -10,9 +10,9 @@
 
   - **(a)** the completion of all relevant investigations, if they show either—
 
-    - **(i)** that the goods are not property of the kind referred to in section 47A(1)(c)(i) or (d)(i); or
+    - **(i)** that the goods are not property of the kind referred to in section 47A(1)﻿(c)﻿(i) or (d)﻿(i); or
 
-    - **(ii)** that the entity is not an entity of the kind referred to in section 47A(1)(c)(ii) or (d)(ii):
+    - **(ii)** that the entity is not an entity of the kind referred to in section 47A(1)﻿(c)﻿(ii) or (d)﻿(ii):
 
   - **(b)** the expiry of the investigation period.
 
@@ -25,4 +25,4 @@
 ## History
 
 - Section 47D: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
-- Section 47D(3)(b): amended, on 20 November 2007, by section 26 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47D(3)﻿(b): amended, on 20 November 2007, by section 26 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

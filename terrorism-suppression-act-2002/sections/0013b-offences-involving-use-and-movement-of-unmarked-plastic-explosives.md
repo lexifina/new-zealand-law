@@ -1,6 +1,6 @@
 # Section 13B: Offences involving use and movement of unmarked plastic explosives
 
-- **(1)** A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 10 years or a fine not exceeding $500,000, or both, who—
+- **(1)** A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 10 years or a fine not exceeding $500,000, or both, who—
 
   - **(a)** possesses, uses, or manufactures unmarked plastic explosives, knowing they are unmarked; or
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 13B: inserted, on 17 February 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
-- Section 13B(3)(a): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 13B(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13B(3)﻿(a): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).

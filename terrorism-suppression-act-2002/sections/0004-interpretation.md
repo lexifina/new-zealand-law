@@ -62,7 +62,7 @@
 
   - **(a)** means an offence against section 8(1) or (2A); but
 
-  - **(b)** despite paragraph (a), in sections 18, 68, and 69, means an offence of that kind involving a terrorist act of a kind referred to in section 5(1)(b) or (c)
+  - **(b)** despite paragraph (a), in sections 18, 68, and 69, means an offence of that kind involving a terrorist act of a kind referred to in section 5(1)﻿(b) or (c)
 
   **funds**—
 

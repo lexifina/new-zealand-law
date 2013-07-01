@@ -12,7 +12,7 @@
 
     - **(ii)** disclosure of the information would be disclosure of a kind specified in subsection (3).
 
-- **(2)** Information falls within subsection (1)(c)(i) if it—
+- **(2)** Information falls within subsection (1)﻿(c)﻿(i) if it—
 
   - **(a)** might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the specified agency; or
 
@@ -20,7 +20,7 @@
 
   - **(c)** has been provided to the specified agency by the government of another country or by an agency of a government of another country or by an international organisation, and is information that cannot be disclosed by the specified agency because the government or agency or organisation by which the information has been provided will not consent to the disclosure.
 
-- **(3)** Disclosure of information falls within subsection (1)(c)(ii) if the disclosure would be likely—
+- **(3)** Disclosure of information falls within subsection (1)﻿(c)﻿(ii) if the disclosure would be likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 

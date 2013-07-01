@@ -10,11 +10,12 @@
 
 - **(3)** Nothing in subsection (2) requires any lawyer to disclose any privileged communication (as defined in section 45).
 
-- **(4)** Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year.
+- **(4)** Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year.
 
 - **(5)** In this section, **financial institution** has the meaning referred to in section 44(5).
 
 ## History
 
 - Section 43 heading: amended, on 20 November 2007, by section 24(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 43(1)(a): amended, on 20 November 2007, by section 24(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 43(1)﻿(a): amended, on 20 November 2007, by section 24(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 43(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -12,6 +12,6 @@
 
 - **(4)** However, subsection (3) does not apply if—
 
-  - **(a)** the authorisation is subject to terms or conditions imposed under subsection (2)(a); and
+  - **(a)** the authorisation is subject to terms or conditions imposed under subsection (2)﻿(a); and
 
   - **(b)** those terms or conditions are not satisfied.

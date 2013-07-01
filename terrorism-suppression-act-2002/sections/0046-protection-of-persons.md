@@ -12,8 +12,8 @@
 
   - **(a)** in respect of the acts of the person in good faith and with reasonable care in purported compliance with the requirements of section 9 or section 10 or both; or
 
-  - **(b)** in respect of the report or disclosure, or the manner of the report or disclosure, by that person, of the information referred to in subsection (1)(b) and (c); or
+  - **(b)** in respect of the report or disclosure, or the manner of the report or disclosure, by that person, of the information referred to in subsection (1)﻿(b) and (c); or
 
   - **(c)** for any consequences that follow from the report or disclosure of that information.
 
-- **(3)** However, subsection (2)(b) and (c) do not apply if the information was reported or disclosed in bad faith, or without reasonable care having been taken in determining, before the report or disclosure, that the property is or may be property to which section 43 applies.
+- **(3)** However, subsection (2)﻿(b) and (c) do not apply if the information was reported or disclosed in bad faith, or without reasonable care having been taken in determining, before the report or disclosure, that the property is or may be property to which section 43 applies.

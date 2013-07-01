@@ -14,7 +14,7 @@ The following sections of the Criminal Proceeds (Recovery) Act 2009 and the Sent
 
   - **(ii)** if an appeal against the decision of the court has been brought, when the appeal is finally determined or withdrawn, whichever occurs first:
 
-- **(c)** section 142N(3)(a), (4), and (5) of the Sentencing Act 2002 (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it).
+- **(c)** section 142N(3)﻿(a), (4), and (5) of the Sentencing Act 2002 (which relate to the terms of the order and to any directions that are necessary and convenient for giving effect to it).
 
 ## History
 

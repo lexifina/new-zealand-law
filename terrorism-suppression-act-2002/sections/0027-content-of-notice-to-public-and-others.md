@@ -2,9 +2,9 @@
 
 - **(1)** Subsection (2) applies to—
 
-  - **(a)** a notice under section 21(c)(i) or section 23(e)(i) (to notify publicly the making of a designation under section 20 or section 22); and
+  - **(a)** a notice under section 21(c)﻿(i) or section 23(e)﻿(i) (to notify publicly the making of a designation under section 20 or section 22); and
 
-  - **(b)** a notice under section 21(d)(ii) or section 23(f)(ii) (to notify specified persons or bodies of the making of a designation under section 20 or section 22).
+  - **(b)** a notice under section 21(d)﻿(ii) or section 23(f)﻿(ii) (to notify specified persons or bodies of the making of a designation under section 20 or section 22).
 
 - **(2)** The notice—
 
@@ -20,6 +20,6 @@
 
   - **(e)** may include details of all earlier designations under this Act that have not yet expired or been revoked, so as to provide details of all entities currently designated under this Act.
 
-> Section 27(2)(ba): inserted, on 20 November 2007, by section 18(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+> Section 27(2)﻿(ba): inserted, on 20 November 2007, by section 18(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
-> Section 27(2)(c): amended, on 20 November 2007, by section 18(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+> Section 27(2)﻿(c): amended, on 20 November 2007, by section 18(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

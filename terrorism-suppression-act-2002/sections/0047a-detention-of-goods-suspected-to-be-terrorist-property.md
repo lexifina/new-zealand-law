@@ -37,6 +37,6 @@
 ## History
 
 - Section 47A: inserted, on 12 December 2003, by section 9(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
-- Section 47A(1)(a)(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 47A(1)(c)(ii): amended, on 20 November 2007, by section 25(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 47A(1)(d)(ii): substituted, on 20 November 2007, by section 25(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47A(1)﻿(a)﻿(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 47A(1)﻿(c)﻿(ii): amended, on 20 November 2007, by section 25(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47A(1)﻿(d)﻿(ii): substituted, on 20 November 2007, by section 25(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

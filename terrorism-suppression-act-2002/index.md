@@ -140,7 +140,7 @@
 - [Section 47B: Return of cash necessary to satisfy essential human needs](sections/0047b-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
 - [Section 47C: Further provisions about detention under section 47A](sections/0047c-further-provisions-about-detention-under-section-47a.md)
 - [Section 47D: Return of goods detained under section 47A](sections/0047d-return-of-goods-detained-under-section-47a.md)
-- [Section 47E: Extension of 7-day period in section 47D(1)(a)](sections/0047e-extension-of-7-day-period-in-section-47d-1-a.md)
+- [Section 47E: Extension of 7-day period in section 47D(1)﻿(a)](sections/0047e-extension-of-7-day-period-in-section-47d-1-a.md)
 - [Section 47F: Custody of certain goods detained under section 47A](sections/0047f-custody-of-certain-goods-detained-under-section-47a.md)
 - [Section 47G: Offences in relation to certain detained goods](sections/0047g-offences-in-relation-to-certain-detained-goods.md)
 

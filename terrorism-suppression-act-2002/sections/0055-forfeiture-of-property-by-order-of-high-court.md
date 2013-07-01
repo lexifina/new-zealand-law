@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 55(1)(a): amended, on 20 November 2007, by section 30(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 55(1)﻿(a): amended, on 20 November 2007, by section 30(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 55(2): substituted, on 20 November 2007, by section 30(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

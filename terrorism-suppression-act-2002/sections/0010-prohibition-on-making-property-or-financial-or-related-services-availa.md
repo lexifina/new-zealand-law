@@ -8,7 +8,7 @@
 
 - **(4)** Subsection (1) does not apply if the Prime Minister has, under section 11, authorised the making available of the property or services.
 
-- **(5)** A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
+- **(5)** A person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 7 years.
 
 - **(6)** In this section, **make available**, in relation to any property or services, means to make the property or services available in any way and by any means (for example, to send, transfer, deliver, or provide the property or services).
 
@@ -19,3 +19,4 @@
 - Section 10 heading: amended, on 20 November 2007, by section 9(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 10(1): amended, on 20 November 2007, by section 9(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 10(2): repealed, on 20 November 2007, by section 9(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 10(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

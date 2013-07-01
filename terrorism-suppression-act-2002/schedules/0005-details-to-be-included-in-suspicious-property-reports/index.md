@@ -1,6 +1,6 @@
 # Schedule 5: Details to be included in suspicious property reports
 
-*Made under s 44(1)(a)*
+*Made under s 44(1)﻿(a)*
 
 ## Contents
 

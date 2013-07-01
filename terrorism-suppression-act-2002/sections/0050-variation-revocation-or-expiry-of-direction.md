@@ -10,7 +10,7 @@
 
   - **(b)** revoke the direction under section 48.
 
-- **(2)** The powers given by subsection (1)(a) and (b) are exercisable at any time after the making of the direction, and either on the Prime Minister's own initiative or on an application for the purpose in writing by or on behalf of the Official Assignee or a person who claims an interest in the property concerned.
+- **(2)** The powers given by subsection (1)﻿(a) and (b) are exercisable at any time after the making of the direction, and either on the Prime Minister's own initiative or on an application for the purpose in writing by or on behalf of the Official Assignee or a person who claims an interest in the property concerned.
 
 - **(3)** If not earlier revoked, a direction under section 48 in relation to property of an entity expires—
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 50(3)(ab): inserted, on 20 November 2007, by section 28 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 50(3)(b): substituted, on 1 December 2009, by section 221 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 50(3)﻿(ab): inserted, on 20 November 2007, by section 28 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 50(3)﻿(b): substituted, on 1 December 2009, by section 221 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

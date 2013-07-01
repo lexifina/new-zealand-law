@@ -1,8 +1,8 @@
-# Section 47E: Extension of 7-day period in section 47D(1)(a)
+# Section 47E: Extension of 7-day period in section 47D(1)﻿(a)
 
-- **(1)** The 7-day period in section 47D(1)(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
+- **(1)** The 7-day period in section 47D(1)﻿(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
 
-  - **(a)** that the good cause to suspect required by section 47A(1)(c) or (d) exists; and
+  - **(a)** that the good cause to suspect required by section 47A(1)﻿(c) or (d) exists; and
 
   - **(b)** that the extension to be granted is necessary to enable investigations in or outside New Zealand in relation to the goods or entity to be completed.
 
@@ -12,7 +12,7 @@
 
   - **(b)** the date on which the detention commenced:
 
-  - **(c)** a statement of the facts supporting the good cause to suspect required by section 47A(1)(c) or (d); and
+  - **(c)** a statement of the facts supporting the good cause to suspect required by section 47A(1)﻿(c) or (d); and
 
   - **(d)** a statement of reasons why the extension sought is necessary to enable investigations in or outside New Zealand in relation to the goods or entity to be completed.
 
