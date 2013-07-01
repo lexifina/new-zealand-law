@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Corrections Amendment Act 2013 (2013 No 5): section 47
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Policing Act 2008 (2008 No 72): section 116(a)﻿(vii)
 
 Court Martial Appeals Amendment Act 2007 (2007 No 99): section 35
