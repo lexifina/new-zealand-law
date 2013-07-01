@@ -11,10 +11,11 @@
 
   - **(b)** the owner or occupier of the premises, after the certificate is given, fails to comply with a requisition from the local authority requiring the carrying out of such sanitary improvements as the medical officer of health deems necessary.
 
-- **(4)** Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
+- **(4)** Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable on conviction to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
 
 - **(5)** For the purposes of this section, the expression **stock saleyard** means any premises used or intended to be used as a saleyard for cattle, horses, sheep, swine, or goats.
 
 ## History
 
+- Section 58(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58(4): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).

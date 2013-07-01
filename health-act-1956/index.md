@@ -77,6 +77,8 @@
 
 > Heading: repealed, on 1 April 1980, pursuant to section 9(1) of the Local Government Amendment Act 1979 (1979 No 59).
 
+> Heading: repealed, on 1 July 2013, by section 6 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+
 > Heading: repealed, on 1 July 1993, by section 18 of the Health Amendment Act 1993 (1993 No 24).
 
 - [Section 23: General powers and duties of local authorities in respect of public health](sections/0023-general-powers-and-duties-of-local-authorities-in-respect-of-public-he.md)
@@ -144,10 +146,10 @@
 
 *Pollution of watercourses, etc*
 
-- [Section 60: Pollution of water supply](sections/0060-pollution-of-water-supply.md)
-- [Section 61: Control of watercourses, etc](sections/0061-control-of-watercourses-etc.md)
-- [Section 62: Supply of water from polluted source](sections/0062-supply-of-water-from-polluted-source.md)
-- [Section 63: Powers of Director-General as to polluted water supply](sections/0063-powers-of-director-general-as-to-polluted-water-supply.md)
+- [Section 60: Pollution of water supply](sections/0060-pollution-of-water-supply.md) *(repealed)*
+- [Section 61: Control of watercourses, etc](sections/0061-control-of-watercourses-etc.md) *(repealed)*
+- [Section 62: Supply of water from polluted source](sections/0062-supply-of-water-from-polluted-source.md) *(repealed)*
+- [Section 63: Powers of Director-General as to polluted water supply](sections/0063-powers-of-director-general-as-to-polluted-water-supply.md) *(repealed)*
 
 *Bylaws*
 
@@ -295,7 +297,7 @@
 - [Section 69ZZR: Offences against sections in this Part](sections/0069zzr-offences-against-sections-in-this-part.md)
 - [Section 69ZZS: Strict liability and defence to offences](sections/0069zzs-strict-liability-and-defence-to-offences.md)
 - [Section 69ZZT: Offences involving deception](sections/0069zzt-offences-involving-deception.md)
-- [Section 69ZZU: Time for laying information](sections/0069zzu-time-for-laying-information.md)
+- [Section 69ZZU: Time for filing charging document](sections/0069zzu-time-for-filing-charging-document.md)
 - [Section 69ZZV: Penalties](sections/0069zzv-penalties.md)
 - [Section 69ZZW: Additional penalty for certain offences for commercial gain](sections/0069zzw-additional-penalty-for-certain-offences-for-commercial-gain.md)
 - [Section 69ZZX: Liability of principal for acts of agents](sections/0069zzx-liability-of-principal-for-acts-of-agents.md)
@@ -514,7 +516,7 @@
 - [Section 134: Failure to disclose name of owner or occupier](sections/0134-failure-to-disclose-name-of-owner-or-occupier.md)
 - [Section 135: Interference by owner or occupier](sections/0135-interference-by-owner-or-occupier.md)
 - [Section 136: General penalty for offences](sections/0136-general-penalty-for-offences.md)
-- [Section 137: Offences punishable on summary conviction](sections/0137-offences-punishable-on-summary-conviction.md)
+- [Section 137: Offences punishable on summary conviction](sections/0137-offences-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 137A: Incorporation of material by reference into regulations and compliance documents](sections/0137a-incorporation-of-material-by-reference-into-regulations-and-compliance.md)
 - [Section 137B: Effect of amendments to, or replacement of, material incorporated by reference](sections/0137b-effect-of-amendments-to-or-replacement-of-material-incorporated-by-ref.md)
 - [Section 137C: Proof of material incorporated by reference](sections/0137c-proof-of-material-incorporated-by-reference.md)

@@ -14,7 +14,7 @@
 
 - **(5)** Any local authority may, in its discretion, refuse to register or to renew the registration of any premises under this section, and, subject to any regulations made under this Act, may impose such conditions as it thinks fit in respect of the registration or renewal of registration of the premises.
 
-- **(6)** Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
+- **(6)** Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable on conviction to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
 
 - **(7)** Nothing in this section relating to local authorities (including consents and registration) shall apply to any offensive trade where a resource consent for that activity has been granted under the Resource Management Act 1991.
 
@@ -22,5 +22,6 @@
 
 - Section 54(2): amended, on 23 November 1973, by section 4(1) of the Health Amendment Act 1973 (1973 No 111).
 - Section 54(5) proviso: repealed, on 1 April 1974, by section 4(2) of the Health Amendment Act 1973 (1973 No 111).
+- Section 54(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(6): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 - Section 54(7): replaced, on 23 July 1993, by section 3 of the Health Amendment Act (No 3) 1993 (1993 No 71).

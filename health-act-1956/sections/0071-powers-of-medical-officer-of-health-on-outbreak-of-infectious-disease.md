@@ -18,7 +18,7 @@
 
 - **(2)** Every person who suffers any loss or damage by the exercise of any of the powers conferred on the medical officer of health by this section shall be entitled to compensation to be determined in case of dispute by a District Court, whose decision shall be final.
 
-- **(3)** Every person who refuses or fails to comply with any requisition under this section, or who counsels, procures, aids, or incites any other person so to do, or who interferes with or obstructs the medical officer of health or any person acting under the authority of the medical officer of health in the exercise of any powers under this section, commits an offence and is liable on summary conviction before a District Court Judge to a fine not exceeding $1,000.
+- **(3)** Every person who refuses or fails to comply with any requisition under this section, or who counsels, procures, aids, or incites any other person so to do, or who interferes with or obstructs the medical officer of health or any person acting under the authority of the medical officer of health in the exercise of any powers under this section, commits an offence and is liable on conviction before a District Court Judge to a fine not exceeding $1,000.
 
 ## History
 
@@ -29,5 +29,6 @@
 - Section 71(1)﻿(ab): inserted, on 19 December 2006, by section 6(2) of the Health Amendment Act 2006 (2006 No 86).
 - Section 71(1)﻿(b): replaced, on 19 December 2006, by section 6(2) of the Health Amendment Act 2006 (2006 No 86).
 - Section 71(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 71(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 71(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 71(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).

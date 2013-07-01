@@ -6,7 +6,7 @@
 
 - **(3)** If the order is not complied with,—
 
-  - **(a)** the master or pilot commits an offence, and is liable to a fine not exceeding $10,000; and
+  - **(a)** the master or pilot commits an offence, and is liable on conviction to a fine not exceeding $10,000; and
 
   - **(b)** the medical officer of health or a health protection officer may have the craft cleansed, fumigated, disinfected, or treated (whether in accordance with the order or otherwise).
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 110: replaced, on 19 December 2006, by section 11 of the Health Amendment Act 2006 (2006 No 86).
+- Section 110(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
