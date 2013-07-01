@@ -316,7 +316,7 @@
 - [Section 142: Liability of body corporate](sections/0142-liability-of-body-corporate.md)
 - [Section 143: Liability of directors and managers of companies](sections/0143-liability-of-directors-and-managers-of-companies.md)
 - [Section 144: Liability of companies and persons for actions of agent or employee](sections/0144-liability-of-companies-and-persons-for-actions-of-agent-or-employee.md)
-- [Section 145: Offences generally punishable on summary conviction](sections/0145-offences-generally-punishable-on-summary-conviction.md)
+- [Section 145: Time limit for filing charging document for offence against section 129 or 135](sections/0145-time-limit-for-filing-charging-document-for-offence-against-section-12.md)
 
 *Compliance orders*
 

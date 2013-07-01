@@ -10,7 +10,7 @@
 
   - **(d)** being a registered exporter, breaches or fails to carry out any of the duties specified in section 51.
 
-- **(2)** A person who commits an offence under subsection (1) is liable on summary conviction—
+- **(2)** A person who commits an offence under subsection (1) is liable on conviction—
 
   - **(a)** in the case of a breach or failure in relation to any of the duties specified in subsection (3), to—
 
@@ -49,6 +49,7 @@
 - Section 134(1)(b): amended, on 31 August 2012, by section 12(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 134(1)(c): amended, on 31 August 2012, by section 12(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 134(1)(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 134(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 134(3)(a)(iii): amended, on 31 August 2012, by section 12(3) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 134(3)(a)(iii): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 134(3)(b): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

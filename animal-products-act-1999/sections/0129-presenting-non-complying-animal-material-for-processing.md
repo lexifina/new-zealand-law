@@ -4,7 +4,7 @@
 
 - **(2)** Where in any proceedings for an offence against this section knowledge on the part of the defendant is an essential element of the offence with which the defendant is charged, that knowledge is to be presumed until the contrary is proved.
 
-- **(3)** A person who commits an offence under this section is liable on summary conviction—
+- **(3)** A person who commits an offence under this section is liable on conviction—
 
   - **(a)** in the case of a body corporate, to a fine not exceeding $100,000:
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 129(1): amended, on 26 September 2002, by section 42 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 129(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

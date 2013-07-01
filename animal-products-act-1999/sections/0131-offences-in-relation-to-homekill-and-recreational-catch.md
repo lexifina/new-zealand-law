@@ -34,15 +34,15 @@
 
   - **(d)** presents an animal to a homekill or recreational service provider for killing or processing as homekill when the person is not an owner of the animal who has been actively involved in the day-to-day maintenance of the animal, or of other animals of the same kind, for a period of at least 28 days immediately preceding the presentation of the animal.
 
-- **(3)** A prosecution for an offence against this section may be proceeded with either summarily or on indictment.
+- **(3)**
 
-- **(4)** A person who commits an offence against subsection (1) is liable—
+- **(4)** A person who commits an offence against subsection (1) is liable on conviction—
 
   - **(a)** in the case of a body corporate, to a fine not exceeding $500,000:
 
   - **(b)** in the case of an individual, to imprisonment for a term not exceeding 2 years and a fine not exceeding $100,000.
 
-- **(5)** A person who commits an offence against subsection (2) is liable—
+- **(5)** A person who commits an offence against subsection (2) is liable on conviction—
 
   - **(a)** in the case of a body corporate, to a fine not exceeding $300,000:
 
@@ -58,3 +58,6 @@
 - Section 131(2)(bc): inserted, on 26 September 2002, by section 43(2) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 131(2)(c): amended, on 26 September 2002, by section 43(3) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 131(2)(d): amended, on 26 September 2002, by section 43(4) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 131(3): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 131(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 131(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
