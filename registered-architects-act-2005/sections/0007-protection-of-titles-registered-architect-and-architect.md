@@ -10,4 +10,8 @@
 
 - **(3)** Despite subsections (1) and (2), a person may use the title registered architect or architect (or words, initials, or abbreviations of those titles), in accordance with the rules, in representing qualifications or titles awarded by overseas agencies.
 
-- **(4)** A person who contravenes subsection (1) or subsection (2) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+- **(4)** A person who contravenes subsection (1) or subsection (2) commits an offence, and is liable on conviction to a fine not exceeding $10,000.
+
+## History
+
+- Section 7(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
