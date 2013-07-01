@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 13A was inserted, as from 10 May 1956, by section 3(1) Land Drainage Amendment Act 1956 (1956 No 7).
+- Section 13A: inserted, on 10 May 1956, by section 3(1) of the Land Drainage Amendment Act 1956 (1956 No 7).

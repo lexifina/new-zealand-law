@@ -6,4 +6,4 @@ In this Part of this Act, if not inconsistent with the context,—
 
 ## History
 
-- Section 60 was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by omitting the words City or Borough Council, County Council, Town Council, Road Board.
+- Section 60 *Local authority*: amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).

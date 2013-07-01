@@ -8,5 +8,4 @@
 
 ## History
 
-- Section 25 was repealed, as from 22 December 1933, by section 47(3) Finance Act 1933 (No 2) (1933 No 41).
-- A new section 25 was inserted, as from 22 December 1980, by section 3(1) Land Drainage Amendment Act 1980 (1980 No 118).
+- Section 25: replaced, on 22 December 1980, by section 3(1) of the Land Drainage Amendment Act 1980 (1980 No 118).

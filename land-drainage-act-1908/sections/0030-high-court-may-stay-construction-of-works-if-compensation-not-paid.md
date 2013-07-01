@@ -4,4 +4,4 @@ On the application in a summary manner of any person entitled to compensation fo
 
 ## History
 
-- The words High Court were substituted, as from 1 April 1980, for the words Supreme Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 30: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

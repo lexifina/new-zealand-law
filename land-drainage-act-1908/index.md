@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Title, etc](sections/0001-short-title-etc.md)
+- [Section 1: Short title, etc](sections/0001-short-title-etc.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Relationship to Resource Management Act 1991](sections/0002a-relationship-to-resource-management-act-1991.md)
 
@@ -100,7 +100,7 @@
 
 ### Part 2: Irrigation works
 
-> Part 2 (comprising sections 58 and 59) was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+> Part 2: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 - [Section 58: Interpretation](sections/0058-interpretation.md) *(repealed)*
 - [Section 59: Application of Part 1 for construction of water races](sections/0059-application-of-part-1-for-construction-of-water-races.md) *(repealed)*

@@ -4,4 +4,4 @@ The adjoining owner may by deed assent to such application with such modificatio
 
 ## History
 
-- Section 68 was amended, as from 23 August 1922, by section 18 Land Drainage Amendment Act 1922 (1922 No 5) by inserting the words with such modifications or alterations (if any) as may be mutually agreed to between the applicant and the adjoining owner and.
+- Section 68: amended, on 23 August 1922, by section 18 of the Land Drainage Amendment Act 1922 (1922 No 5).

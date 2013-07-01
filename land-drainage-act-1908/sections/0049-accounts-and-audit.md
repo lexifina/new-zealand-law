@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 49 was substituted, as from 9 December 1976, by section 2 Land Drainage Amendment Act 1976 (1976 No 97).
+- Section 49: replaced, on 9 December 1976, by section 2 of the Land Drainage Amendment Act 1976 (1976 No 97).

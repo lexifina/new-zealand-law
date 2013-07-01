@@ -4,4 +4,4 @@ All money of the Board shall, within 7 days after the same has come into the han
 
 ## History
 
-- Section 48 was amended, as from 8 November 1974, by section 3 Land Drainage Amendment Act 1974 (1974 No 93) by inserting the words or other instrument (not being a promissory note or bill).
+- Section 48: amended, on 8 November 1974, by section 3 of the Land Drainage Amendment Act 1974 (1974 No 93).

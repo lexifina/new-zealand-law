@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsections (1) and (3) were amended, as from 22 October 1952, by section 3(1) Land Drainage Amendment Act 1952 (1952 No 47) by substituting the word secretary for the word clerk.
-- Subsection (3) was repealed, as from 27 August 1953, by section 103(1) Local Election and Polls Act 1953 (1953 No 16).
+- Section 43(1): amended, on 22 October 1952, by section 3(1) of the Land Drainage Amendment Act 1952 (1952 No 47).
+- Section 43(3): repealed, on 27 August 1953, by section 103(1) of the Local Election and Polls Act 1953 (1953 No 16).

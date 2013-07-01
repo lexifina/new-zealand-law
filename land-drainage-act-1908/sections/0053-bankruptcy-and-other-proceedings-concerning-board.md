@@ -8,7 +8,12 @@
 
 ## History
 
-- Section 53 was amended, as from 22 October 1952, by section 3 Land Drainage Amendment Act 1952 (1952 No 47) by substituting the word secretary for the word clerk.
-- Subsections (1) and (2) were amended, as from 22 October 1952, by section 5(a) and (c)Land Drainage Amendment Act 1952 (1952 No 47) by inserting the words or any other person from time to time appointed by the Board for the purpose.
-- Subsections (1) and (3) were amended, as from 22 October 1952, by section 5(b) and (d) Land Drainage Amendment Act 1952 (1952 No 47) by inserting the words or other appointed person.
-- Subsection (2) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76) by inserting the words or Community Magistrate.
+- Section 53(1): amended, on 22 October 1952, by section 3(2)(c) of the Land Drainage Amendment Act 1952 (1952 No 47)
+- Section 53(1): amended, on 22 October 1952, by section 5(a) of the Land Drainage Amendment Act 1952 (1952 No 47)
+- Section 53(1): amended, on 22 October 1952, by section 5(b) of the Land Drainage Amendment Act 1952 (1952 No 47)
+- Section 53(2): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 53(2): amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 53(2): amended, on 22 October 1952, by section 3(2)(c) of the Land Drainage Amendment Act 1952 (1952 No 47)
+- Section 53(2): amended, on 22 October 1952, by section 5(c) of the Land Drainage Amendment Act 1952 (1952 No 47)
+- Section 53(3): amended, on 22 October 1952, by section 3(2)(c) of the Land Drainage Amendment Act 1952 (1952 No 47)
+- Section 53(3): amended, on 22 October 1952, by section 5(d) of the Land Drainage Amendment Act 1952 (1952 No 47)

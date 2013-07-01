@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 44 was repealed, as from 10 May 1956, by section 6 Land Drainage Amendment Act 1956 (1956 No 7).
+- Section 44: repealed, on 10 May 1956, by section 6 of the Land Drainage Amendment Act 1956 (1956 No 7).

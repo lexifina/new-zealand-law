@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 23 August 1922, by section 17 Land Drainage Amendment Act 1922 (1922 No 5) by inserting the words and the value of any benefit which in the opinion of the applicant will accrue to the land of the adjoining owner by reason of the proposed works.
+- Section 67(3): amended, on 23 August 1922, by section 17 of the Land Drainage Amendment Act 1922 (1922 No 5).

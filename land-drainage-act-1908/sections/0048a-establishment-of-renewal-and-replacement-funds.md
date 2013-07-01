@@ -6,15 +6,15 @@
 
 - **(3)** The Board may from time to time apply the money forming the fund or funds only to the purposes aforesaid, or any of them, and the Board, until the money is required for any of those purposes, may invest any of that money in the following manner:
 
-  - **(a)** In New Zealand Government securities; or
+  - **(a)** in New Zealand Government securities; or
 
-  - **(b)** On deposit in any bank lawfully carrying on the business of banking in New Zealand or in the Post Office Savings Bank or in any trustee savings bank; or
+  - **(b)** on deposit in any bank lawfully carrying on the business of banking in New Zealand or in the Post Office Savings Bank or in any trustee savings bank; or
 
-  - **(c)** In the Common Fund of Public Trust ; or
+  - **(c)** in the Common Fund of Public Trust ; or
 
-  - **(d)** In any other securities that may from time to time be authorised by the Governor-General in Council.
+  - **(d)** in any other securities that may from time to time be authorised by the Governor-General in Council.
 
 ## History
 
-- Section 48A was inserted by section 7 Land Drainage Amendment Act 1956 (1956 No 7).
-- Subsection (3)(c) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust for the words the Public Trust Office. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 48A: inserted, on 10 May 1956, by section 7 of the Land Drainage Amendment Act 1956 (1956 No 7).
+- Section 48A(3)(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

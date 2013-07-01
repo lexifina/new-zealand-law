@@ -4,4 +4,4 @@ Any notice or legal process may be served on the Board by leaving the same at th
 
 ## History
 
-- Section 51 was amended, as from 22 October 1952, by section 3(2)(c) Land Drainage Amendment Act 1952 (1952 No 47) by substituting the word Secretary for the word Clerk.
+- Section 51: amended, on 22 October 1952, by section 3(2)(c) of the Land Drainage Amendment Act 1952 (1952 No 47)

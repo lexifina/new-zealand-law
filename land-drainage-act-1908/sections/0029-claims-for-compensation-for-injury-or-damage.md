@@ -8,5 +8,5 @@
 
 ## History
 
-- In subsection (3) the words District Court Judge were substituted, as from 1 April 1980, for the word Magistrate pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).
-- The reference to the Public Works Act 1928 was substituted, as from 6 October 1928, for a reference to the Public Works Act 1908 by section 346 Public Works Act 1928 (1928 No 21). That Act was in turn repealed, as from 1 February 1982, by section 248(1) Public Works Act 1981 (1981 No 35).
+- Section 29(3): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 29(3): amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).

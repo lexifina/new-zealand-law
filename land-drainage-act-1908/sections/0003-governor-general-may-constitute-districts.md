@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) proviso was repealed, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 5).
+- Section 3(1) proviso: repealed, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).

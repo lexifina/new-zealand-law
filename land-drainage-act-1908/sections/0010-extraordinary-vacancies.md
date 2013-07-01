@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 2 April 1935, by section 8 Local Elections and Polls Amendment Act 1934-35 (1935 No 43).
-- Subsection (5) was repealed, as from 26 October 1942, by section 23 Statutes Amendment Act 1942 (1942 No 18).
+- Section 10(1): repealed, on 2 April 1935, by section 8 of the Local Elections and Polls Amendment Act 1934-35 (1935 No 43).
+- Section 10(5): repealed, on 26 October 1942, by section 23 of the Statutes Amendment Act 1942 (1942 No 18).

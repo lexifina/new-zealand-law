@@ -4,5 +4,5 @@ No Judge, District Court Judge, Justice, or Community Magistrate shall be deemed
 
 ## History
 
-- The words District Court Judge were substituted, as from 1 April 1980, for the word Magistrate pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).
-- Section 81 was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by substituting the words , Justice, or Community Magistrate for the words or Justice.
+- Section 81: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 81: amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).

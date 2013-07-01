@@ -4,22 +4,23 @@
 
 - **(1A)** For all the purposes of this section—
 
-  - **(a)** **Obstructions** includes earth, stone, timber, and material of all kinds, and trees, plants, weeds, and growths of all kinds:
+  - **(a)** **obstructions** includes earth, stone, timber, and material of all kinds, and trees, plants, weeds, and growths of all kinds:
 
-  - **(b)** The occupier or owner of land adjoining a road shall be deemed to be the occupier or owner of land on the banks of any watercourse or drain running upon such road where such road fronts the land of such occupier or owner, unless such watercourse or drain has been artificially constructed by the local authority for the purpose only of draining the surface of such road:
+  - **(b)** the occupier or owner of land adjoining a road shall be deemed to be the occupier or owner of land on the banks of any watercourse or drain running upon such road where such road fronts the land of such occupier or owner, unless such watercourse or drain has been artificially constructed by the local authority for the purpose only of draining the surface of such road:
 
-  - **(c)** **Remove**, in relation to any obstruction consisting of trees, plants, weeds, or growths, includes, if the local authority so specifies, burning, poisoning, cutting, or treating, whether with or without the removal of the burnt, poisoned, cut, or treated portions.
+  - **(c)** **remove**, in relation to any obstruction consisting of trees, plants, weeds, or growths, includes, if the local authority so specifies, burning, poisoning, cutting, or treating, whether with or without the removal of the burnt, poisoned, cut, or treated portions.
 
-- **(2)** Every occupier or owner who fails to commence the work specified in the order within 14 days from the receipt thereof and to continue that work with all reasonable expedition or, where the local authority specifies a time within which the work must be completed, who fails to complete the work within the time specified in the order is liable to a fine not exceeding $2 for every day during which such order is not obeyed, and a further sum equal to the cost incurred by the local authority in removing any such obstruction; and the said cost shall be a charge on the land, and may be recovered as rates are recovered under any Act for the time being in force in the district:
+- **(2)** Every occupier or owner who fails to commence the work specified in the order within 14 days from the receipt thereof and to continue that work with all reasonable expedition or, where the local authority specifies a time within which the work must be completed, who fails to complete the work within the time specified in the order is liable to a fine not exceeding 1 pound for every day during which such order is not obeyed, and a further sum equal to the cost incurred by the local authority in removing any such obstruction; and the said cost shall be a charge on the land, and may be recovered as rates are recovered under any Act for the time being in force in the district:
 
-  Provided that any such occupier or owner may appeal to a District Court Judge against such order within 10 days after the service thereof, and such District Court Judge shall have jurisdiction to determine whether such order shall have effect, having regard to all the circumstances of the case, and pending the determination of such appeal the order shall be suspended.
+  provided that any such occupier or owner may appeal to a District Court Judge against such order within 10 days after the service thereof, and such District Court Judge shall have jurisdiction to determine whether such order shall have effect, having regard to all the circumstances of the case, and pending the determination of such appeal the order shall be suspended.
 
 - **(3)** The local authority, for the purpose of removing any obstruction from a watercourse or drain, either within or beyond the limits of the district of its jurisdiction, shall by its servants have the free right of ingress, egress, and regress on any land on the banks of any such watercourse or through which any such drain runs.
 
 ## History
 
-- Subsection (1) was substituted, as from 4 December 1913, by section 7 Land Drainage Amendment Act 1913 (1913 No 31).
-- Subsection (1) was amended, as from 8 November 1974, by section 2(2) Land Drainage Amendment Act 1974 (1974 No 93) by substituting the expressions 1.5 kilometres and 3 metres for the expressions one mile and ten feet.
-- Subsection (1A) was inserted, as from 4 December 1913, by section 7 Land Drainage Amendment Act 1913 (1913 No 31).
-- Subsection (1A)(c) was inserted, as from 10 May 1956, by section 9(1) Land Drainage Amendment Act 1956 (1956 No 7).
-- The words District Court Judge were substituted, as from 1 April 1980, for the word Magistrate pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).
+- Section 62(1): replaced, on 4 December 1913, by section 7 of the Land Drainage Amendment Act 1913 (1913 No 31).
+- Section 62(1): amended, on 8 November 1974, by section 2(2) of the Land Drainage Amendment Act 1974 (1974 No 93).
+- Section 62(1A): inserted, on 4 December 1913, by section 7 of the Land Drainage Amendment Act 1913 (1913 No 31).
+- Section 62(1A)(c): inserted, on 10 May 1956, by section 9(1) of the Land Drainage Amendment Act 1956 (1956 No 7).
+- Section 62(2): amended, on 10 May 1956, by section 9(1) of the Land Drainage Amendment Act 1956 (1956 No 7).
+- Section 62(2) proviso: amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).

@@ -8,5 +8,7 @@
 
 ## History
 
-- The word Maori was substituted, as from 27 November 1947, for the word Native pursuant to section 2(2) Maori Purposes Act 1947 (1947 No 59).
-- The reference to the Public Works Act 1908 was substituted, as from 6 October 1928, by a reference to the Public Works Act 1928 by section 346 Public Works Act 1928 (1928 No 21). That Act was in turn repealed, as from 1 February 1982, by section 248(1) Public Works Act 1981 (1981 No 35).
+- Section 89(1): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 89(1): amended, on 27 November 1947, pursuant to section 2(2) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 89(2): amended, on 27 November 1947, pursuant to section 2(2) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 89(3): amended, on 27 November 1947, pursuant to section 2(2) of the Maori Purposes Act 1947 (1947 No 59).

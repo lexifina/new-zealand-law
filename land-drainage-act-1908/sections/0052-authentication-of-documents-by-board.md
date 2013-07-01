@@ -4,4 +4,4 @@ Every order, summons, notice, or other such document requiring authentication by
 
 ## History
 
-- Section 52 was amended, as from 22 October 1952, by section 3(2)(c) Land Drainage Amendment Act 1952 (1952 No 47) by substituting the word Secretary for the word Clerk.
+- Section 52: amended, on 22 October 1952, by section 3(2)(c) of the Land Drainage Amendment Act 1952 (1952 No 47)

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 8 November 1974, by section 2(3) Land Drainage Amendment Act 1974 (1974 No 93) by substituting the expression 6.5 kilometres for the expression 4 miles.
+- Section 80(1): amended, on 8 November 1974, by section 2(3) of the Land Drainage Amendment Act 1974 (1974 No 93).

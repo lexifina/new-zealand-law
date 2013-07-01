@@ -8,4 +8,4 @@
 
 ## History
 
-- In subsection (3) the words District Court Judge were substituted, as from 1 April 1980, for the word Magistrate pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).
+- Section 24(3): amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).

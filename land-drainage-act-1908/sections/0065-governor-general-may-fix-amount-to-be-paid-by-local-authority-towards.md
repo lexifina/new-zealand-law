@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may from time to time, with the view of determining—
 
-  - **(a)** Whether it is expedient to vest the exclusive care, control, management, and maintenance of any such drain, drainage-works, or watercourses in any local authority; or
+  - **(a)** whether it is expedient to vest the exclusive care, control, management, and maintenance of any such drain, drainage-works, or watercourses in any local authority; or
 
-  - **(b)** The proportion in which it would be fair and reasonable to fix and determine the amount to be provided and paid by any local authority or local authorities for or towards the cost of managing, maintaining, repairing, improving, or reconstructing any such drain, drainage-works, or watercourses, and the machinery and appliances used therewith,—
+  - **(b)** the proportion in which it would be fair and reasonable to fix and determine the amount to be provided and paid by any local authority or local authorities for or towards the cost of managing, maintaining, repairing, improving, or reconstructing any such drain, drainage-works, or watercourses, and the machinery and appliances used therewith,—
 
   direct any District Court Judge or other person or persons to be a Commission to inquire and report to him upon any matter which he deems necessary to enable him to determine any such question as aforesaid.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- The words District Court Judge were substituted, as from 1 April 1980, for the word Magistrate pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).
+- Section 65(1): amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).
