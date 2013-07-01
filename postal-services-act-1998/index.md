@@ -127,8 +127,8 @@
 
 - [Section 56: Failure to comply with information disclosure requirements](sections/0056-failure-to-comply-with-information-disclosure-requirements.md)
 - [Section 57: Penalty](sections/0057-penalty.md)
-- [Section 58: Offences punishable on summary conviction](sections/0058-offences-punishable-on-summary-conviction.md)
-- [Section 59: Time for bringing prosecution extended](sections/0059-time-for-bringing-prosecution-extended.md)
+- [Section 58: Offences punishable on summary conviction](sections/0058-offences-punishable-on-summary-conviction.md) *(repealed)*
+- [Section 59: Time for bringing prosecution extended](sections/0059-time-for-bringing-prosecution-extended.md) *(repealed)*
 
 *Regulations—General*
 

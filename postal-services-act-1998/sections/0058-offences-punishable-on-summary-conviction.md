@@ -1,3 +1,7 @@
 # Section 58: Offences punishable on summary conviction
 
-Every offence against this Act or any regulations made under this Act is punishable on summary conviction.
+*[repealed]*
+
+## History
+
+- Section 58: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

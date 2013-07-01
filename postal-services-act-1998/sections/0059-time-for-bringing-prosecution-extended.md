@@ -1,5 +1,7 @@
 # Section 59: Time for bringing prosecution extended
 
-- **(1)** An information for an offence against this Act or any regulations made under this Act may be laid at any time within 12 months from the time when the matter of the information arose.
+*[repealed]*
 
-- **(2)** This section overrides section 14 of the Summary Proceedings Act 1957.
+## History
+
+- Section 59: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
