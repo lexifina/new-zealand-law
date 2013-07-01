@@ -1,4 +1,4 @@
-# Section 22: Evidence of bylaws
+# Section 22: *Gazette* to be evidence of bylaw
 
 - **(1)** The production of a copy of the *Gazette* purporting to contain a copy of any bylaw shall be sufficient evidence, until the contrary is proved, of the existence, publication, validity, and provisions of the bylaw, and of the date of its coming into operation.
 

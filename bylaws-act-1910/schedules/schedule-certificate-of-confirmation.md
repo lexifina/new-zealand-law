@@ -1,10 +1,7 @@
 # Schedule: Certificate of confirmation
 
-*Made under Section 6*
+*[repealed]*
 
-IN pursuance of the Bylaws Act 1910, I hereby confirm the above-written bylaw [or bylaws], and declare that the same shall come into force [or came into force] on the day of 19 Dated this .............. day of ............................. 19 ............
-Signature [Minister of Local Government]
+*Made under s 6*
 
-## History
-
-- The reference to the Minister of Local Government was substituted for a reference to the Minister of Internal Affairs by section 5(a) Minister of Local Government Act 1972.
+> Schedule: repealed, on 3 June 1998, pursuant to section 3 of the Bylaws Amendment Act 1998 (1998 No 29).
