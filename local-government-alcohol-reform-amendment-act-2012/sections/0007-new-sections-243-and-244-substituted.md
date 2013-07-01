@@ -28,7 +28,7 @@ Sections 243 and 244 are repealed and the following sections substituted:
 
 - **(1)** A person who is alleged to have committed an infringement offence specified as such by regulations under section 259(a) may either—
 
-  - **(a)** be proceeded against under the Summary Proceedings Act 1957; or
+  - **(a)** be proceeded against under the Criminal Procedure Act 2011; or
 
   - **(b)** be served with an infringement notice under section 245.
 
@@ -36,4 +36,8 @@ Sections 243 and 244 are repealed and the following sections substituted:
 
   - **(a)** may be served with an infringement notice under section 245; and
 
-  - **(b)** must not be proceeded against under the Summary Proceedings Act 1957.
+  - **(b)** must not be proceeded against under the Criminal Procedure Act 2011.
+
+## History
+
+- Section 7: amended, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).

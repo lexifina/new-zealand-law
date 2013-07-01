@@ -18,6 +18,10 @@ Every person commits an offence and is liable on conviction to the penalty set o
 
   and Part 3 and section 208 of that Act apply accordingly.
 
-- **(2)** Proceedings in respect of a breach of a bylaw made under section 147 cannot be commenced by the laying of an information under the Summary Proceedings Act 1957, or by the filing of a notice of prosecution under section 20A of that Act.
+- **(2)** Proceedings in respect of a breach of a bylaw made under section 147 cannot be commenced by filing a charging document under section 14 of the Criminal Procedure Act 2011.
 
 - **(3)** Subsection (2) overrides subsection (1) and section 21(1)(a) of the Summary Proceedings Act 1957.
+
+## History
+
+- Section 6: amended, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).
