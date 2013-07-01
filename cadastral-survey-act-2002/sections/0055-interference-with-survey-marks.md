@@ -1,12 +1,12 @@
 # Section 55: Interference with survey marks
 
-- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who knowingly or recklessly takes, destroys, or alters the position of, or markings on, a survey mark that has been placed or set up—
+- **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who knowingly or recklessly takes, destroys, or alters the position of, or markings on, a survey mark that has been placed or set up—
 
   - **(a)** for the control of cadastral surveys; or
 
   - **(b)** for the purposes of any cadastral survey conducted under, or for the purposes of, this Act or another Act.
 
-- **(2)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who (having taken, destroyed, or altered the position of, or markings on, a survey mark) fails to notify the taking, destruction, or alteration to the Surveyor-General as soon as practicable after doing so.
+- **(2)** Every person commits an offence and is liable on conviction to a fine not exceeding $500 who (having taken, destroyed, or altered the position of, or markings on, a survey mark) fails to notify the taking, destruction, or alteration to the Surveyor-General as soon as practicable after doing so.
 
 - **(3)** Every person who is convicted of an offence against subsection (1) or subsection (2) is also liable to pay the costs (including any associated cadastral survey costs) of repairing, replacing, or restoring to its proper position, or restoring the markings on, the survey mark concerned.
 
@@ -27,5 +27,7 @@
 ## History
 
 - Section 55 heading: amended, on 15 December 2005, by section 5(1) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 55(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(3): amended, on 15 December 2005, by section 5(2) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
 - Section 55(6)(a): amended, on 15 December 2005, by section 5(3) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
