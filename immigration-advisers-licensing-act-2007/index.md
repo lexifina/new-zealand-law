@@ -109,7 +109,7 @@
 - [Section 72: Additional penalty for offence involving commercial gain](sections/0072-additional-penalty-for-offence-involving-commercial-gain.md)
 - [Section 73: Offences also apply outside New Zealand](sections/0073-offences-also-apply-outside-new-zealand.md)
 - [Section 74: Presumption as to non-exemption](sections/0074-presumption-as-to-non-exemption.md)
-- [Section 75: Proceedings for offences generally](sections/0075-proceedings-for-offences-generally.md)
+- [Section 75: Time for filing charging document](sections/0075-time-for-filing-charging-document.md)
 
 ### Part 2: Miscellaneous provisions
 
@@ -149,7 +149,7 @@
 
 - [Section 95: Immigration Act 1987 amended](sections/0095-immigration-act-1987-amended.md)
 - [Section 96: Privacy Act 1993 amended](sections/0096-privacy-act-1993-amended.md)
-- [Section 97: Summary Proceedings Act 1957 amended](sections/0097-summary-proceedings-act-1957-amended.md)
+- [Section 97: Summary Proceedings Act 1957 amended](sections/0097-summary-proceedings-act-1957-amended.md) *(repealed)*
 
 ### Schedules
 
