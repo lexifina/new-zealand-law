@@ -8,7 +8,7 @@
 
 - **(3)** Any notice given under this section may be at any time in like manner amended or revoked.
 
-- **(4)** Every person who does or causes or permits to be done any act prohibited by a notice given to him under this section commits an offence and is liable on summary conviction to a fine not exceeding 100 pounds.
+- **(4)** Every person who does or causes or permits to be done any act prohibited by a notice given to him under this section commits an offence and is liable on conviction to a fine not exceeding 100 pounds.
 
 - **(5)** The Board may from time to time do such things as it deems necessary for the purposes of filling in any drain on any land in respect of which a notice has been given under this section and of remedying any other interference with the surface of any such land, whether the drain was constructed or the interference was made before or after the commencement of this Act or before or after the giving of the notice.
 
@@ -28,3 +28,7 @@
 
 - **(12)** Notwithstanding anything to the contrary in the Impounding Act 1955, or any other Act, and notwithstanding that any stopbank along the Tarawera River may not be on fenced land, the Board may claim and recover as a debt from the owner of any stock full satisfaction for any actual damage caused by the stock to the stopbank.
   For the purposes of this subsection the terms **fenced land** and **stock** have the same meanings as in the Impounding Act 1955.
+
+## History
+
+- Section 10(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
