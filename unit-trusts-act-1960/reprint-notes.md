@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Unit Trusts Act 1960.
-The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,21 +82,23 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Unit Trusts Amendment Act 2012
 
-Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): sections 78–84
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): sections 78–84
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
 
-Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)(a)
+Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)(a)
 
-Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
+Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 246, 247
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 246, 247
 
-Insolvency Act 2006 (2006 No 55): section 445
+Insolvency Act 2006 (2006 No 55): section 445
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
 Unit Trusts Amendment Act 2004
 
@@ -130,8 +132,8 @@ Friendly Societies and Credit Unions Act 1982 (1982 No 118): section 161(1)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Syndicates Act 1973 (1973 No 17): section 56(1)
+Syndicates Act 1973 (1973 No 17): section 56(1)
 
-Trustee Companies Act 1967 (1967 No 35): section 48
+Trustee Companies Act 1967 (1967 No 35): section 48
 
 Crimes Act 1961 (1961 No 43): section 412(2)

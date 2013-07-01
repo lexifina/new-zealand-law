@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 20(1): repealed, on 15 April 2004, by section 4 of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 20(1): repealed, on 15 April 2004, by section 4 of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 20(2): amended, on 3 May 2001, by section 3(a) of the Unit Trusts Amendment Act 2001 (2001 No 27).
 - Section 20(2): amended, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
 - Section 20(2A): inserted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

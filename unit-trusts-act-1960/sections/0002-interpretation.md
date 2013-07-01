@@ -70,10 +70,10 @@
 - Section 2(1) *nominated person*: inserted, on 3 June 1998, by section 2(1) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 - Section 2(1) *nominee*: inserted, on 3 June 1998, by section 2(1) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 - Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 246 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2(1) *portfolio investment entity*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *portfolio investment entity*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *trustee*: replaced, on 3 June 1998, by section 2(2) of the Unit Trusts Amendment Act 1998 (1998 No 64).
 - Section 2(1) *unit trust*: amended, on 1 December 2002, by section 28 of the Securities Amendment Act 2002 (2002 No 43).
-- Section 2(1) *unit trust*: amended, on 1 January 1974, by section 56(1) of the Syndicates Act 1973 (1973 No 17).
+- Section 2(1) *unit trust*: amended, on 1 January 1974, by section 56(1) of the Syndicates Act 1973 (1973 No 17).
 - Section 2(1) *unit trust* paragraph (b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) *unit trust* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) *unit trust* paragraph (da): inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
@@ -81,5 +81,5 @@
 - Section 2(1) *unit trust* paragraph (f): replaced, on 22 March 1989, by section 31(1) of the Superannuation Schemes Act 1989 (1989 No 10).
 - Section 2(1) *unit trust* paragraph (f): amended, on 1 April 1990, by section 32(3) of the Superannuation Schemes Act 1989 (1989 No 10).
 - Section 2(1) *unit trust* paragraph (g): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *unit trust* paragraph (g): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *unit trust* paragraph (g): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *unit trust* paragraph (h): inserted, on 1 April 1991, by section 77 of the National Provident Fund Restructuring Act 1990 (1990 No 126).

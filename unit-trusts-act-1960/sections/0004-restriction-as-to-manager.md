@@ -26,5 +26,5 @@
 - Section 4(1A): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 4(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(4): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 4(5): inserted, on 15 April 2004, by section 3 of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 4(5): inserted, on 15 April 2004, by section 3 of the Unit Trusts Amendment Act 2004 (2004 No 34).
 - Section 4(5): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
