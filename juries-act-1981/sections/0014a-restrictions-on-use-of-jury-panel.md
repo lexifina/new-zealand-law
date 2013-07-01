@@ -22,7 +22,7 @@
 
   - **(c)** must take all reasonable steps to ensure that the party does not copy the document.
 
-- **(4)** Every person who, in connection with proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service, receives, or makes a copy or copies of, a copy of the panel must return the copy or copies to the Registrar or a member of the court registry staff as soon as practicable after the case is opened or the accused is given in charge.
+- **(4)** Every person who, in connection with proceedings that are due to be heard during the week for which the jurors on the panel are summoned to attend for jury service, receives, or makes a copy or copies of, a copy of the panel must return the copy or copies to the Registrar or a member of the court registry staff as soon as practicable after the case is opened or the defendant is given in charge.
 
 - **(5)** However, subsection (4) does not apply to—
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 14A: inserted, on 25 December 2008, by section 10 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14A(4): amended, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).

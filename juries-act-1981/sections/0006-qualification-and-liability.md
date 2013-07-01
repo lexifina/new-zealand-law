@@ -5,4 +5,4 @@ This section is subject to sections 7 and 8.
 
 ## History
 
-- Section 6: substituted, on 30 July 2000, by section 5 of the Juries Amendment Act 2000 (2000 No 2).
+- Section 6: replaced, on 30 July 2000, by section 5 of the Juries Amendment Act 2000 (2000 No 2).

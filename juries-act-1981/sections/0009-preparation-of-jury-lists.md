@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 9: substituted, on 30 July 2000, by section 7 of the Juries Amendment Act 2000 (2000 No 2).
+- Section 9: replaced, on 30 July 2000, by section 7 of the Juries Amendment Act 2000 (2000 No 2).
 - Section 9(1): amended, on 1 July 2012, by section 57(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(2): amended, on 1 July 2012, by section 57(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 9(3): amended, on 1 July 2012, by section 57(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

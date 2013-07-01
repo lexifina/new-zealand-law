@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 30(2): added, on 25 December 2008, by section 20 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 30(2): inserted, on 25 December 2008, by section 20 of the Juries Amendment Act 2008 (2008 No 40).

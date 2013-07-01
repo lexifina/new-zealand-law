@@ -4,7 +4,7 @@
 
   - **(a)** the discharge of the juror does not affect the juror’s liability to serve on any other jury:
 
-  - **(b)** the court may, if the discharge occurs before the case is opened or the accused is given in charge, require a further juror to be selected from the panel and sworn under sections 18 and 20:
+  - **(b)** the court may, if the discharge occurs before the case is opened or the defendant is given in charge, require a further juror to be selected from the panel and sworn under sections 18 and 20:
 
   - **(c)** the choice of a foreperson is not affected (even if 1 or more replacement jurors are selected and sworn under paragraph (b)) if that choice has already been made and the juror who was chosen as foreperson is not the juror discharged:
 
@@ -22,6 +22,7 @@
 
 ## History
 
-- Section 22A: inserted, on 25 December 2008, by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22A: inserted, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22A(1)(b): amended, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22A(2): repealed, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 6(1) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22A(3): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 6(2) of the Juries Amendment Act 2011 (2011 No 90).

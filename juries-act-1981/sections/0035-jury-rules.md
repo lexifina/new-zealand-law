@@ -68,18 +68,18 @@
 
 ## History
 
-- Section 35(1)(a): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(a): replaced, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(a)(iii): amended, on 1 July 2012, by section 57(7) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 35(1)(b): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(b): replaced, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(b)(iii): inserted, on 29 April 2013, by section 19 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 35(1)(c): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 35(1)(d): substituted, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 35(1)(c): replaced, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(d): replaced, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 35(1)(d): amended, on 29 April 2013, by section 12(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(d)(ii): amended, on 29 April 2013, by section 12(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(d)(iii): inserted, on 29 April 2013, by section 12(3) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 35(1)(da): inserted, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 35(1)(e): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 35(1)(f): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(e): replaced, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(f): replaced, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(fa): inserted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1A): inserted, on 30 July 2000, by section 15(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1B): inserted, on 30 July 2000, by section 15(2) of the Juries Amendment Act 2000 (2000 No 2).

@@ -38,8 +38,6 @@ In this Act, unless the context otherwise requires,—
 
 **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
 
-**probation officer** has the same meaning as in section 2(1) of the Criminal Justice Act 1985
-
 **protected particulars**, in relation to a person named on a jury list and on a panel, means the jury list information about the person that is not panel information about the person
 
 **public prosecution** means criminal proceedings against a defendant for an offence and commenced by or on behalf of—
@@ -61,11 +59,11 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *chief executive*: inserted, on 30 July 2000, by section 3(1) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 2 *chief executive*: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 2 *chief executive*: amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 2 *Chief Registrar of Electors*: repealed, on 1 July 2012, by section 57(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 2 *disability*: inserted, on 10 September 2008, by section 5(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 2 *Electoral Commission*: inserted, on 1 July 2012, by section 57(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 2 *general electoral district* and *Maori electoral district*: repealed, on 30 July 2000, by section 3(2) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 2 *General electoral district* and *Maori electoral district*: repealed, on 30 July 2000, by section 3(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 2 *intellectual disability*: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2 *jury list information*: inserted, on 29 April 2013, by section 15 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 *litigant in person*: inserted, on 29 April 2013, by section 15 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
@@ -76,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *physical disability*: repealed, on 10 September 2008, by section 5(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 2 *pre-release hostel*: repealed, on 1 October 1985, by section 23(1) of the Penal Institutions Amendment Act 1985 (1985 No 123).
 - Section 2 *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 2 *probation officer*: amended, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 2 *probation officer*: repealed, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).
 - Section 2 *protected particulars*: inserted, on 29 April 2013, by section 15 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 *public prosecution*: inserted, on 29 April 2013, by section 15 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 2 *traffic officer*: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2 *traffic officer*: replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

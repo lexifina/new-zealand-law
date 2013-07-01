@@ -1,6 +1,6 @@
 # Section 32A: Employees absent on jury service not to be prejudiced
 
-- **(1)** An employer commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the employer does either of the following actions because an employee of the employer is required to be absent from employment on jury service:
+- **(1)** An employer commits an offence and is liable on conviction to a fine not exceeding $10,000 if the employer does either of the following actions because an employee of the employer is required to be absent from employment on jury service:
 
   - **(a)** dismisses, or threatens to dismiss, the employee without the consent of the employee:
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 32A: inserted, on 25 December 2008, by section 21 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 32A(1): amended, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).

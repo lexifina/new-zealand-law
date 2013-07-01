@@ -2,25 +2,25 @@
 
 - **(1)** In this section, **majority verdict** means, in relation to a jury that, at the time of its verdict, consists of a certain number of jurors, a verdict agreed to by at least three-fourths of them.
 
-- **(2)** The Court may accept a majority verdict in a civil case if—
+- **(2)** The court may accept a majority verdict in a civil case if—
 
   - **(a)** the jury, having retired to consider its verdict, has deliberated for at least 4 hours; and
 
   - **(b)** the jurors have not reached a unanimous verdict; and
 
-  - **(c)** the foreperson of the jury has stated in open Court—
+  - **(c)** the foreperson of the jury has stated in open court—
 
     - **(i)** that there is no probability of the jury reaching a unanimous verdict; and
 
     - **(ii)** that the jury has reached a majority verdict; and
 
-  - **(d)** the Court considers that the jury has had a period of time for deliberation that the Court thinks reasonable, having regard to the nature and complexity of the trial.
+  - **(d)** the court considers that the jury has had a period of time for deliberation that the court thinks reasonable, having regard to the nature and complexity of the trial.
 
 - **(3)** Nothing in this section—
 
-  - **(a)** prevents the Court from taking a poll of the jury; or
+  - **(a)** prevents the court from taking a poll of the jury; or
 
-  - **(b)** affects any practice in civil cases by which a Court may, with the consent of all parties, accept a verdict that is not a unanimous verdict.
+  - **(b)** affects any practice in civil cases by which a court may, with the consent of all parties, accept a verdict that is not a unanimous verdict.
 
 ## History
 

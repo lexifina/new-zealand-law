@@ -1,6 +1,6 @@
 # Section 32B: Identity and address of serving or former juror or prospective juror not generally to be disclosed
 
-- **(1)** A person commits an offence and is liable on summary conviction to the penalty stated in subsection (2) if the person wilfully publishes any material, broadcasts any matter, or otherwise discloses any information, that identifies, or that may lead to the identification of, a juror or former juror.
+- **(1)** A person commits an offence and is liable on conviction to the penalty stated in subsection (2) if the person wilfully publishes any material, broadcasts any matter, or otherwise discloses any information, that identifies, or that may lead to the identification of, a juror or former juror.
 
 - **(2)** The penalty is imprisonment for a term not exceeding 3 months, or a fine not exceeding $10,000, or both.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 32B: inserted, on 25 December 2008, by section 21 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 32B(1): amended, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).

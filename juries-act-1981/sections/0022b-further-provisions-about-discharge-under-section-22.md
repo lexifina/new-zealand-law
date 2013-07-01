@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 22B: inserted, on 25 December 2008, by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22B: inserted, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).

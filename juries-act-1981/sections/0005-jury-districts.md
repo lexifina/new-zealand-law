@@ -1,8 +1,8 @@
 # Section 5: Jury districts
 
-- **(1)** For every city or town (in this section referred to as a **court town**) at which sittings of the High Court are held there shall be a jury district (in this section referred to as a High Court jury district).
+- **(1)** For every city or town (in this section referred to as a court town) at which sittings of the High Court are held there shall be a jury district (in this section referred to as a High Court jury district).
 
-- **(2)** For every city or town (in this section also referred to as a **court town**) at which jury trials are held before a District Court there shall be a jury district (in this section referred to as a **District Court jury district**).
+- **(2)** For every city or town (in this section also referred to as a court town) at which jury trials are held before a District Court there shall be a jury district (in this section referred to as a District Court jury district).
 
 - **(3)** Every jury district comprises every place that is within—
 
@@ -28,9 +28,9 @@
 
 ## History
 
-- Section 5(1): amended, on 4 October 2010, by section 4(1AA) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(3): substituted, on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(3A): repealed, on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 5(4): substituted, on 4 October 2010, by section 4(3) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(1): amended (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1AA) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(3) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 5(5): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

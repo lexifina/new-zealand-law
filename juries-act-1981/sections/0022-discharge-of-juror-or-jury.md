@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 22: substituted, on 25 December 2008, by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22: replaced, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 22(1)(b): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 5(1) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22(1A): inserted, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 5(2) of the Juries Amendment Act 2011 (2011 No 90).
