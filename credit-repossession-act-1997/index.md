@@ -79,7 +79,7 @@
 - [Section 38: Service of notices](sections/0038-service-of-notices.md)
 - [Section 39: Jurisdiction of District Courts](sections/0039-jurisdiction-of-district-courts.md)
 - [Section 40: Jurisdiction of Disputes Tribunals](sections/0040-jurisdiction-of-disputes-tribunals.md)
-- [Section 41: Offences to be punishable on summary conviction](sections/0041-offences-to-be-punishable-on-summary-conviction.md)
+- [Section 41: Time for filing charging document](sections/0041-time-for-filing-charging-document.md)
 - [Section 42: No contracting out](sections/0042-no-contracting-out.md)
 - [Section 43: Application of law relating to illegal contracts](sections/0043-application-of-law-relating-to-illegal-contracts.md)
 - [Section 44: Power to amend forms](sections/0044-power-to-amend-forms.md)

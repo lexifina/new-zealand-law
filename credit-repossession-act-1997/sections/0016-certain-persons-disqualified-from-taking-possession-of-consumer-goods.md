@@ -8,7 +8,7 @@
 
   - **(c)** any person who has been released from a prison within the preceding year.
 
-- **(2)** Every disqualified person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, who, being a creditor or a creditor’s agent,—
+- **(2)** Every disqualified person commits an offence, and is liable on conviction to a fine not exceeding $10,000, who, being a creditor or a creditor’s agent,—
 
   - **(a)** enters, or attempts to enter, any premises for the purpose of taking possession of any consumer goods or for any other purpose in connection with any consumer goods; or
 
@@ -20,6 +20,7 @@
 
 - Section 16 heading: amended, on 1 May 2002, pursuant to section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 16(1)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 16(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 16(2)(a): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 16(2)(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 16(3): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
