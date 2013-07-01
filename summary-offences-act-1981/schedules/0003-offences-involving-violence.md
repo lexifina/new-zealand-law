@@ -1,4 +1,4 @@
-# Schedule 3: Crimes involving violence
+# Schedule 3: Offences involving violence
 
 *Made under s 2(1)*
 
@@ -44,3 +44,4 @@
 ## History
 
 - Schedule 3: added, on 1 January 1998, by section 6 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Schedule 3 heading: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

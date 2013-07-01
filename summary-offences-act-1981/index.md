@@ -67,7 +67,7 @@
 
 *Loitering and trespass*
 
-- [Section 28: Being found in public place preparing to commit crime](sections/0028-being-found-in-public-place-preparing-to-commit-crime.md)
+- [Section 28: Being found in public place preparing to commit offence](sections/0028-being-found-in-public-place-preparing-to-commit-offence.md)
 - [Section 29: Being found on property, etc, without reasonable excuse](sections/0029-being-found-on-property-etc-without-reasonable-excuse.md)
 - [Section 30: Peeping or peering into dwellinghouse](sections/0030-peeping-or-peering-into-dwellinghouse.md)
 - [Section 31: Trespass on a ship](sections/0031-trespass-on-a-ship.md)
@@ -94,9 +94,9 @@
 
 - [Section 39: Arrest](sections/0039-arrest.md)
 - [Section 40: Jurisdiction](sections/0040-jurisdiction.md)
-- [Section 41: Information alleging imitation of court documents](sections/0041-information-alleging-imitation-of-court-documents.md)
-- [Section 42: Information alleging false claim of qualifications](sections/0042-information-alleging-false-claim-of-qualifications.md)
-- [Section 43: No jury trial for offence of assault](sections/0043-no-jury-trial-for-offence-of-assault.md)
+- [Section 41: Charge alleging imitation of court documents](sections/0041-charge-alleging-imitation-of-court-documents.md)
+- [Section 42: Charge alleging false claim of qualifications](sections/0042-charge-alleging-false-claim-of-qualifications.md)
+- [Section 43: No jury trial for offence of assault](sections/0043-no-jury-trial-for-offence-of-assault.md) *(repealed)*
 - [Section 44: Defendant may be convicted of lesser charge of disorderly behaviour](sections/0044-defendant-may-be-convicted-of-lesser-charge-of-disorderly-behaviour.md)
 - [Section 45: Seizure and forfeiture](sections/0045-seizure-and-forfeiture.md)
 - [Section 45A: Attachment order default](sections/0045a-attachment-order-default.md)
@@ -114,5 +114,5 @@
 
 - [Schedule 1: Enactments consequentially amended](schedules/0001-enactments-consequentially-amended.md)
 - [Schedule 2: Enactments consequentially repealed](schedules/0002-enactments-consequentially-repealed.md)
-- [Schedule 3: Crimes involving violence](schedules/0003-crimes-involving-violence.md)
+- [Schedule 3: Offences involving violence](schedules/0003-offences-involving-violence.md)
 - [Schedule 4: Serious drug offences](schedules/0004-serious-drug-offences.md)

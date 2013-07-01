@@ -26,7 +26,7 @@
 
     - **(vi)** the entering into of overseas trade agreements.
 
-- **(2)** No information shall be laid against any person for—
+- **(2)** No charging document may be filed against any person for—
 
   - **(a)** an offence against this section; or
 
@@ -36,7 +36,7 @@
 
   except with the consent of the Attorney-General:
 
-  provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for his arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
+  provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for his arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the filing of a charging document for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
 
 - **(3)** The Attorney-General may, before deciding whether or not to give his consent under subsection (2), make such inquiries as he thinks fit.
 
@@ -45,3 +45,5 @@
 - Section 20A: inserted, on 1 July 1983, by section 2 of the Summary Offences Amendment Act (No 2) 1982 (1982 No 159).
 - Section 20A(1)(a): substituted, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 20A(1)(f): substituted, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 20A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 20A(2) proviso: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

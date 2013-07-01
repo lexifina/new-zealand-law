@@ -10,19 +10,17 @@
 
   **constable** has the meaning given in section 4 of the Policing Act 2008
 
-  **crime** means an offence for which the offender may be proceeded against by indictment
-
-  **crime involving dishonesty** means any crime described in Part 10 of the Crimes Act 1961, except the crimes described in sections 267 to 272.
-
-  **crime involving violence** means an offence against any of the provisions listed in Schedule 3
+  **crime involving dishonesty** has the meaning given to it in section 2(1) of the Crimes Act 1961
 
   **intoxicating liquor** means any spirits, wine, ale, beer, porter, stout, cider, or perry, or any other fermented, distilled, or spirituous liquor, which on analysis is found to contain more than 2 parts percent of proof spirit
 
-  **is liable** means is liable on summary conviction
+  **is liable** means is liable on conviction
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
   **newspaper** means any paper containing public news or observations on public news which is printed for sale or distribution and is published in New Zealand periodically at intervals not exceeding 40 days; but does not include any paper containing only matter wholly of a commercial nature
+
+  **offence involving violence** means an offence against any of the provisions listed in Schedule 3
 
   **Police dog** has the meaning given in section 4 of the Policing Act 2008
 
@@ -62,9 +60,12 @@
 - Section 2(1) *claim of right*: inserted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *colour of right*: repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) *constable*: substituted, on 1 October 2008, by section 127(2) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *crime involving dishonesty*: substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 2(1) *crime involving violence*: inserted, on 1 January 1998, by section 2 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 2(1) *crime*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *crime involving dishonesty*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *crime involving violence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *is liable*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *offence involving violence*: inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *Police dog*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *Police dog handler*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *prison officer*: substituted, on 1 March 1995, by section 28(1) of the Penal Institutions Amendment Act 1994 (1994 No 120).

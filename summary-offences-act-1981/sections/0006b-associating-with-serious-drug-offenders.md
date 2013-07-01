@@ -10,7 +10,7 @@
 
   unless the serious drug offence involved dealing with a substantial amount of that drug or cultivation of that drug on a substantial scale, as the case may be.
 
-- **(3)** No information for an offence against this section may be laid unless—
+- **(3)** No charging document for an offence against this section may be filed unless—
 
   - **(a)** the defendant has been warned by any constable on at least 3 separate occasions that his or her continued association with the serious drug offender may lead to a charge being brought against him or her under this section; and
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 6B: inserted, on 1 January 1998, by section 4 of the Summary Offences Amendment Act 1997 (1997 No 97).
+- Section 6B(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
