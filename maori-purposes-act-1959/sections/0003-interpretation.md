@@ -29,6 +29,6 @@ In this Part, unless the context otherwise requires,—
 - Section 3 *adjoining waters forming part of the Lake*: inserted, on 21 December 1977, by section 9(1) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 3 *the Lake*: substituted, on 21 December 1977, by section 9(2) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 3 *the said stream*: repealed, on 21 December 1977, by section 9(3) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 3 *stipendiary ranger*: amended, on 1 October 2001, pursuant to section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).
-- Section 3 *stipendiary ranger*: amended, on 1 July 1995, pursuant to section 6(1)(b) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 3 *stipendiary ranger*: amended, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
+- Section 3 *stipendiary ranger*: amended, on 1 July 1995, pursuant to section 6(1)﻿(b) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 3 *the Trustees*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

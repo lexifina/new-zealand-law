@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 15(2)(a): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 15(2)(d): substituted, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 15(2)(e): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 15(2)﻿(a): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 15(2)﻿(d): substituted, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 15(2)﻿(e): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 15(3): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).

@@ -4,7 +4,7 @@ The operation of the Conservation Act 1987, in its application to the Lake, is h
 
 - **(a)** section 26ZO of that Act shall not apply:
 
-- **(b)** section 26R(4)(b) of that Act shall apply as if the Trustees were a Fish and Game Council established under that Act, and the words the area in that provision were the words the Lake.
+- **(b)** section 26R(4)﻿(b) of that Act shall apply as if the Trustees were a Fish and Game Council established under that Act, and the words the area in that provision were the words the Lake.
 
 ## History
 

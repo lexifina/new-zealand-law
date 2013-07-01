@@ -54,12 +54,12 @@
 - Section 4(2) proviso: amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 4(3): amended, on 21 December 1977, pursuant to section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 4(4): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(5)(c): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 4(5)﻿(c): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
 - Section 4(7): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 4(7)(g): repealed, on 28 October 1965, by section 11 of the Maori Purposes Act 1965 (1965 No 121).
-- Section 4(7)(h): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 4(7)(h): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 4(7)(i): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 4(7)(j): amended, on 1 January 1992, pursuant to section 9(3)(a) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 4(7)(l): substituted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
-- Section 4(7)(l): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 4(7)﻿(g): repealed, on 28 October 1965, by section 11 of the Maori Purposes Act 1965 (1965 No 121).
+- Section 4(7)﻿(h): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 4(7)﻿(h): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 4(7)﻿(i): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 4(7)﻿(j): amended, on 1 January 1992, pursuant to section 9(3)﻿(a) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 4(7)﻿(l): substituted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 4(7)﻿(l): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).

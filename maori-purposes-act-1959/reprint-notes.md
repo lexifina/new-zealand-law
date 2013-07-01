@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Maori Purposes Act 1959.
-The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,17 +82,19 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Cadastral Survey Act 2002 (2002 No 12): section 68(2)
 
 Electricity Industry Reform Act 1998 (1998 No 88): section 100
 
-Fisheries Act 1996 (1996 No 88): section 314(1)(v)
+Fisheries Act 1996 (1996 No 88): section 314(1)﻿(v)
 
-Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)(b)
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)﻿(b)
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
 
-Ministry of Maori Development Act 1991 (1991 No 145): section 9(3)(a)
+Ministry of Maori Development Act 1991 (1991 No 145): section 9(3)﻿(a)
 
 Conservation Law Reform Act 1990 (1990 No 31): section 37
 
@@ -100,11 +102,11 @@ Public Finance Act 1989 (1989 No 44): section 65R(3)
 
 Public Works Act 1981 (1981 No 35): section 248(1)
 
-Maori Purposes Act 1978 (1978 No 70): section 2(2)(a)
+Maori Purposes Act 1978 (1978 No 70): section 2(2)﻿(a)
 
 Maori Purposes Act 1977 (1977 No 103): sections 9, 10
 
-Maori Affairs Amendment Act 1967 (1967 No 124): sections 73(2)(d), 141(2)(b)
+Maori Affairs Amendment Act 1967 (1967 No 124): sections 73(2)﻿(d), 141(2)﻿(b)
 
 Maori Purposes Act 1965 (1965 No 121): section 11
 

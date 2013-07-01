@@ -8,7 +8,7 @@
 
   - **(c)** exercise such powers as may be vested in wardens or stipendiary rangers, as the case may be, by this Part or by any regulations made under this Part.
 
-- **(2)** Every person who assaults, resists, or obstructs any warden or stipendiary ranger in the execution of any powers conferred on him by this Part or by any regulations under this Part commits on offence against this Part.
+- **(2)** Every person who assaults, resists, or obstructs any warden or stipendiary ranger in the execution of any powers conferred on him by this Part or by any regulations under this Part commits an offence against this Part.
 
 - **(3)** The production by a warden or stipendiary ranger of his warrant of appointment shall be sufficient evidence of that appointment.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 8(1)(a): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
-- Section 8(1)(b): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 8(1)﻿(a): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 8(1)﻿(b): amended, on 21 December 1977, by section 9(4) of the Maori Purposes Act 1977 (1977 No 103).
