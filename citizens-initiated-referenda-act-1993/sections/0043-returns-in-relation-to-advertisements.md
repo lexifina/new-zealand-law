@@ -22,13 +22,13 @@
 
 - **(2)**
 
-- **(3)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with subsection (1A).
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with subsection (1A).
 
 - **(4)** Every person who makes, under subsection (1A), a return that is false in any material particular—
 
-  - **(a)** is, if the person makes the return knowing that the return is false in a material particular, guilty of a corrupt practice and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000, or to both; and
+  - **(a)** is, if the person makes the return knowing that the return is false in a material particular, guilty of a corrupt practice and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000, or to both; and
 
-  - **(b)** is, in any other case, guilty of an illegal practice, and is liable on conviction on indictment to a fine not exceeding $20,000, unless the person proves:
+  - **(b)** is, in any other case, guilty of an illegal practice, and is liable on conviction to a fine not exceeding $20,000, unless the person proves:
 
     - **(i)** that he or she had no intention to mis-state or conceal the facts; and
 
@@ -45,5 +45,8 @@
 - Section 43(1A): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 43(1A)(b): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 43(2): repealed, on 15 November 2000, by section 93(1) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(3): amended, on 15 November 2000, by section 93(2) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 - Section 43(4): amended, on 15 November 2000, by section 93(3) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(4)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

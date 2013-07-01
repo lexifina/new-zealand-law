@@ -1,6 +1,6 @@
 # Section 52: Interfering with or influencing voters
 
-- **(1)** Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $5,000 who, at an indicative referendum,—
+- **(1)** Every person commits an offence and shall be liable on conviction to a fine not exceeding $5,000 who, at an indicative referendum,—
 
   - **(a)** in any way interferes with any elector, either in the polling place or while the elector is on the way to the polling place, with the intention of influencing the elector or advising the elector as to the elector's vote:
 
@@ -60,6 +60,7 @@
 
 ## History
 
+- Section 52(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 52(1)(a): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 52(1)(c)(i): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 52(1)(j): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
