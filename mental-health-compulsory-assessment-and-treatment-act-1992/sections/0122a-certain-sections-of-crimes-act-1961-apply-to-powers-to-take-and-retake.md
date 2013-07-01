@@ -9,4 +9,4 @@ In respect of each of these powers, sections 30, 31, and 34 of the Crimes Act 19
 
 ## History
 
-- Section 122A: inserted, on 1 April 2000, by section 68 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 122A: inserted, on 1 April 2000, by section 68 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

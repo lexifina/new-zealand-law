@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 128(3): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 128(3): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

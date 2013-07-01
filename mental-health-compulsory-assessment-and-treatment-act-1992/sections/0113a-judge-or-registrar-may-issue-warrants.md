@@ -56,7 +56,7 @@
 
 ## History
 
-- Section 113A: inserted, on 1 April 2000, by section 64 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 113A(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 113A(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 113A(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 113A: inserted, on 1 April 2000, by section 64 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 113A(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 113A(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 113A(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

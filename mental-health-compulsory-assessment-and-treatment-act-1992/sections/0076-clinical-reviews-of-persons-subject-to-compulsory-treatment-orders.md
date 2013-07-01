@@ -67,9 +67,9 @@
 
 ## History
 
-- Section 76(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 76(1A): inserted, on 1 April 2000, by section 40(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 76(6): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 76(6A): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 76(7)(a): repealed, on 1 April 2000, by section 40(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 76(9): substituted, on 1 April 2000, by section 40(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 76(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 76(1A): inserted, on 1 April 2000, by section 40(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 76(6): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 76(6A): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 76(7)(a): repealed, on 1 April 2000, by section 40(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 76(9): replaced, on 1 April 2000, by section 40(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

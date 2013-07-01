@@ -32,9 +32,9 @@
 
 ## History
 
-- Section 9(1): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(2)(e): amended, on 1 April 2000, by section 9(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 April 2000, by section 9(2)(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 April 2000, by section 9(2)(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 9(4): substituted, on 1 April 2000, by section 9(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(1): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(2)(e): amended, on 1 April 2000, by section 9(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(3): amended, on 1 April 2000, by section 9(2)(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(3): amended, on 1 April 2000, by section 9(2)(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(3): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 9(4): replaced, on 1 April 2000, by section 9(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

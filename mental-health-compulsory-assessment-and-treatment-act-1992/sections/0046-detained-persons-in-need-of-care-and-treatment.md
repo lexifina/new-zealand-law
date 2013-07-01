@@ -4,5 +4,5 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 ## History
 
-- Section 46: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 46: amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 46: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 46: amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

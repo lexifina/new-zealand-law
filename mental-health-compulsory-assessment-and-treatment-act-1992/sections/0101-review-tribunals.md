@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 101(1): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 101(1): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

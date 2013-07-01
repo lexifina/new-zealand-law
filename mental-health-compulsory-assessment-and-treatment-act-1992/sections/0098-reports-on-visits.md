@@ -4,4 +4,4 @@ A district inspector or an official visitor who visits any hospital or service m
 
 ## History
 
-- Section 98: substituted, on 1 April 2000, by section 52 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 98: replaced, on 1 April 2000, by section 52 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

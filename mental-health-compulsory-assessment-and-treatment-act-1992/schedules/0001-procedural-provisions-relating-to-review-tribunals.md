@@ -61,13 +61,13 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 
   - **(b)** an order for the fees and expenses of the person to be met from any appropriation by Parliament for the purpose.
 
-> Schedule 1 clause 4(5): substituted, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Schedule 1 clause 4(5): replaced, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
-> Schedule 1 clause 4(6): substituted, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Schedule 1 clause 4(6): replaced, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
-> Schedule 1 clause 4(7): substituted, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Schedule 1 clause 4(7): replaced, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
-> Schedule 1 clause 4(8): added, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Schedule 1 clause 4(8): inserted, on 1 April 2000, by section 75(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 ## 5: Evidence
 
@@ -81,11 +81,13 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
 - **(3)** A witness called by the Tribunal under this clause may be examined and re-examined by the Tribunal, and may be cross-examined by or on behalf of any party to the proceedings.
 
-- **(4)** Sections 20, 38, and 39 of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the Tribunal under this clause as if that person had been called by a party to the proceedings.
+- **(4)** Sections 159 and 161 to 165 of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the Tribunal under this clause as if that person had been called by a party to the proceedings.
 
 - **(5)** The expenses of any witness called by the Tribunal under this clause must be met, in accordance with the prescribed scale of witnesses' expenses, in the first instance from any appropriation by Parliament for the purpose.
 
-> Schedule 1 clause 6(5): substituted, on 1 April 2000, by section 75(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Schedule 1 clause 6(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+
+> Schedule 1 clause 6(5): replaced, on 1 April 2000, by section 75(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 ## 7: Proceedings not open to public
 
@@ -121,9 +123,9 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
     - **(iv)** employees of a service or the Ministry of Health.
 
-> Schedule 1 clause 8(2)(b): substituted, on 1 April 2000, by section 75(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Schedule 1 clause 8(2)(b): replaced, on 1 April 2000, by section 75(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
-> Schedule 1 clause 8(2)(b)(iv): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+> Schedule 1 clause 8(2)(b)(iv): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 ## 9: Tribunal may dispense with hearing in certain circumstances
 

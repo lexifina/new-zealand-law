@@ -27,4 +27,4 @@
 
 ## History
 
-- Section 133: substituted, on 1 April 2000, by section 73 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 133: replaced, on 1 April 2000, by section 73 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

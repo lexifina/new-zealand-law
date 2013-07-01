@@ -14,4 +14,4 @@ The procedures prescribed by Parts 1 and 2 shall not be invoked in respect of an
 
 ## History
 
-- Section 4(e): substituted, on 1 April 2000, by section 4 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 4(e): replaced, on 1 April 2000, by section 4 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

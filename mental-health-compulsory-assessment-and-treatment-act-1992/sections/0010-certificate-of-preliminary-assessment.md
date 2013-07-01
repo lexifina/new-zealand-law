@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 10(1)(b): substituted, on 1 April 2000, by section 10(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 10(2)(c): amended, on 1 April 2000, by section 10(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 10(2)(d): amended, on 1 April 2000, by section 10(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 10(3): substituted, on 1 April 2000, by section 10(4) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(1)(b): replaced, on 1 April 2000, by section 10(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(2)(c): amended, on 1 April 2000, by section 10(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(2)(d): amended, on 1 April 2000, by section 10(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(3): replaced, on 1 April 2000, by section 10(4) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

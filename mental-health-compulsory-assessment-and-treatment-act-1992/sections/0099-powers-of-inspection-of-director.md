@@ -4,4 +4,4 @@ In relation to any hospital, or any ward, unit, or other part of a hospital, in 
 
 ## History
 
-- Section 99: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 99: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

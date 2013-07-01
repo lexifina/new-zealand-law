@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 111(1): amended, on 1 April 2000, by section 61(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 111(1)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 111(1)(b)(i): amended, on 1 April 2000, by section 61(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 111(1): amended, on 1 April 2000, by section 61(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 111(1)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 111(1)(b)(i): amended, on 1 April 2000, by section 61(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

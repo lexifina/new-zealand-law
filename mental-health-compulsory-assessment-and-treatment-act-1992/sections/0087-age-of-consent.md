@@ -4,4 +4,4 @@ Notwithstanding anything in section 36 of the Care of Children Act 2004 or any o
 
 ## History
 
-- Section 87: amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 87: amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).

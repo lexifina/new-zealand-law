@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 94(1): substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 94(2): substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 94(5): substituted, on 1 April 2000, by section 47 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 94(6): substituted, on 1 April 2000, by section 47 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 94(7): added, on 1 April 2000, by section 47 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 94(1): replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 94(2): replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 94(5): replaced, on 1 April 2000, by section 47 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 94(6): replaced, on 1 April 2000, by section 47 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 94(7): inserted, on 1 April 2000, by section 47 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

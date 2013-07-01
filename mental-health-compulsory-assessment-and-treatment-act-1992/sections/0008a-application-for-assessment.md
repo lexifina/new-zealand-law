@@ -14,4 +14,4 @@ An application is made under this section when the Director of Area Mental Healt
 
 ## History
 
-- Section 8A: inserted, on 1 April 2000, by section 8 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 8A: inserted, on 1 April 2000, by section 8 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

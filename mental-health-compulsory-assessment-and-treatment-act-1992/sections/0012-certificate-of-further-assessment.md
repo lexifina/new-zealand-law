@@ -54,5 +54,5 @@
 
 ## History
 
-- Section 12(3): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 12(12): amended, on 1 April 2000, by section 12 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 12(3): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 12(12): amended, on 1 April 2000, by section 12 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 32(2): amended, on 1 April 2000, by section 23 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 32(2): amended, on 1 April 2000, by section 23 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

@@ -12,13 +12,13 @@
 
 ## History
 
-- Section 47 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 47 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 47(1): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 47(1): amended, on 1 June 2005, pursuant to section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 47(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 47(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 47(3): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 47(3): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 47(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 47(4): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 47 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 47 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 47(1): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 47(1): amended, on 1 June 2005, pursuant to section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 47(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 47(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 47(3): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 47(3): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 47(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 47(4): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 122B: inserted, on 1 April 2000, by section 68 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 122B(3): amended, on 22 October 2003, by section 3 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003 (2003 No 85).
+- Section 122B: inserted, on 1 April 2000, by section 68 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 122B(3): amended, on 22 October 2003, by section 3 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003 (2003 No 85).

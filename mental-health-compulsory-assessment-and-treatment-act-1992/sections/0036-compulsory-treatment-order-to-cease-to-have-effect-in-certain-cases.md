@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 36(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 36(2)(a): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 36(2)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 36(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 36(2)(a): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 36(2)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

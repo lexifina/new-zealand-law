@@ -28,14 +28,14 @@
 
   - **(c)** in any case where the Review Tribunal considers that the patient's condition no longer requires, either in the patient's own interest or for the safety of the public, that he or she should be subject to the order of detention as a special patient, the convener of the Review Tribunal shall also send a copy of the certificate of Tribunal review to the Minister of Health for the purposes of section 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
-> Section 80(4): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+> Section 80(4): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
-> Section 80(4)(a)(i): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+> Section 80(4)(a)(i): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
-> Section 80(4)(a)(ii): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+> Section 80(4)(a)(ii): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
-> Section 80(4)(a)(iii): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+> Section 80(4)(a)(iii): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
-> Section 80(4)(c): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+> Section 80(4)(c): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
-> Section 80(5)(c): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+> Section 80(5)(c): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

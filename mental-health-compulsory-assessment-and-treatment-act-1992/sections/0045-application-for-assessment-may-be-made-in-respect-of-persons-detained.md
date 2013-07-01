@@ -52,15 +52,15 @@
 
 ## History
 
-- Section 45 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 45(1) *institution* paragraph (a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 45(1) *superintendent* paragraph (a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 45(2): substituted, on 1 April 2000, by section 32(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 45(3): substituted, on 1 April 2000, by section 32(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 45(4): amended, on 1 April 2000, by section 32(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 45(4)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 45(4)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 45(4)(c)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 45(4)(e): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 45(5): substituted, on 1 April 2000, by section 32(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 45(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(1) *institution* paragraph (a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(1) *superintendent* paragraph (a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(2): replaced, on 1 April 2000, by section 32(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 45(3): replaced, on 1 April 2000, by section 32(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 45(4): amended, on 1 April 2000, by section 32(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 45(4)(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(4)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(4)(c)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(4)(e): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(5): replaced, on 1 April 2000, by section 32(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 45(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

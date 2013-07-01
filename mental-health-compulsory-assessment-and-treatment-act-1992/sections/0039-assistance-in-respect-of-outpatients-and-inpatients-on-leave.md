@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 39(2): substituted, on 1 April 2000, by section 28 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 39(2): replaced, on 1 April 2000, by section 28 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

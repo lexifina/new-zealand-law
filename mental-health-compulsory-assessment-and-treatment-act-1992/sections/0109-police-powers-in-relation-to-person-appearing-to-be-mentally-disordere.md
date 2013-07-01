@@ -1,6 +1,6 @@
 # Section 109: Police powers in relation to person appearing to be mentally disordered in public place
 
-- **(1)** If any person is found wandering at large in any public place and acting in a manner that gives rise to a reasonable belief that he or she may be mentally disordered, any ~~constable~~ may, if he or she thinks that it would be desirable in the interests of the person or of the public to do so,—
+- **(1)** If any person is found wandering at large in any public place and acting in a manner that gives rise to a reasonable belief that he or she may be mentally disordered, any constable may, if he or she thinks that it would be desirable in the interests of the person or of the public to do so,—
 
   - **(a)** take that person to a Police station, hospital, or surgery, or to some other appropriate place; and
 
@@ -34,11 +34,11 @@
 
 ## History
 
-- Section 109 heading: substituted, on 1 April 2000, by section 59 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 109(3): substituted, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(3A): inserted, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 109(4)(a): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(4)(b): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(5): substituted, on 1 April 2000, by section 59(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109 heading: replaced, on 1 April 2000, by section 59 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109(3): replaced, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(3A): inserted, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109(4)(a): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(4)(b): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(5): replaced, on 1 April 2000, by section 59(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

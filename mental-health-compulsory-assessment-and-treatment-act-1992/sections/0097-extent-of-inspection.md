@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 97(1): amended, on 1 April 2000, by section 51(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 97(2): amended, on 1 April 2000, by section 51(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 97(1): amended, on 1 April 2000, by section 51(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 97(2): amended, on 1 April 2000, by section 51(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

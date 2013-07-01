@@ -4,4 +4,4 @@ In sections 64(1), 64(2)(a), 65 to 72, and 75, *patient* includes a proposed pat
 
 ## History
 
-- Section 63A: inserted, on 1 April 2000, by section 37 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 63A: inserted, on 1 April 2000, by section 37 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

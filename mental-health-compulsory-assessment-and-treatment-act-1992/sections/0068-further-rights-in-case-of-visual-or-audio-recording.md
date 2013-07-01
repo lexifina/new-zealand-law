@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 68(2): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 68(3): added, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 68(3)(c): amended, on 1 April 2000, by section 38 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 68(2): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 68(3): inserted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 68(3)(c): amended, on 1 April 2000, by section 38 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

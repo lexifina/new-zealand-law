@@ -54,7 +54,7 @@
 
 ### Part 3: Advice and assistance
 
-> Part 3 heading: substituted, on 1 April 2000, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Part 3 heading: replaced, on 1 April 2000, by section 26 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 - [Section 37: Advice and assistance of general nature](sections/0037-advice-and-assistance-of-general-nature.md)
 - [Section 38: Assistance when person may need assessment](sections/0038-assistance-when-person-may-need-assessment.md)
@@ -196,7 +196,7 @@
 - [Section 117: Obstruction of inspection](sections/0117-obstruction-of-inspection.md)
 - [Section 118: False or misleading certificates](sections/0118-false-or-misleading-certificates.md)
 - [Section 119: Further offences involving false or misleading documents, etc](sections/0119-further-offences-involving-false-or-misleading-documents-etc.md)
-- [Section 120: Offences punishable on summary conviction](sections/0120-offences-punishable-on-summary-conviction.md)
+- [Section 120: Who may commence proceedings](sections/0120-who-may-commence-proceedings.md)
 - [Section 121: General penalty](sections/0121-general-penalty.md)
 - [Section 122: Matters of justification or excuse](sections/0122-matters-of-justification-or-excuse.md)
 - [Section 122A: Certain sections of Crimes Act 1961 apply to powers to take and retake](sections/0122a-certain-sections-of-crimes-act-1961-apply-to-powers-to-take-and-retake.md)

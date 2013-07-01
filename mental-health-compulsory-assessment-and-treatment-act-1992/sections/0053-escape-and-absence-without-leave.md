@@ -4,5 +4,5 @@ Any special patient who escapes, or who fails to return on the expiry or cancell
 
 ## History
 
-- Section 53: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 53: amended, on 1 April 2000, by section 34 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 53: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 53: amended, on 1 April 2000, by section 34 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

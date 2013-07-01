@@ -27,4 +27,4 @@
 
 ## History
 
-- Section 7A: inserted, on 1 April 2000, by section 7 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 7A: inserted, on 1 April 2000, by section 7 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

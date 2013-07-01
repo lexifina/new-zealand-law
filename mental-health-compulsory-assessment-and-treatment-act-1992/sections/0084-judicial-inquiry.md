@@ -12,9 +12,9 @@
 
   the Judge shall, unless the person is a special patient or is legally detained for some other cause, order that the person be discharged from the hospital forthwith.
 
-- **(4)** If the person has been found to be unfit to stand trial and is detained as a special patient under section 24 of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and it appears to the satisfaction of the Judge that the person is capable of being tried or committed for trial on the charge or indictment against him or her, the Judge has (without prejudice to subsection (5)) the same powers as the Attorney-General has under section 31 of that Act to direct that the person be brought before a court under that section.
+- **(4)** If the person has been found to be unfit to stand trial and is detained as a special patient under section 24 of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and it appears to the satisfaction of the Judge that the person is capable of being tried on the charge against him or her, the Judge has (without prejudice to subsection (5)) the same powers as the Attorney-General has under section 31 of that Act to direct that the person be brought before a court under that section.
 
-- **(5)** If the person has been found unfit to stand trial and is detained as a special patient by virtue of section 24 of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the Judge may, if in the circumstances of the case the Judge considers it proper to do so and if the interests of justice so permit (whether or not the person is capable of being tried or committed for trial), direct that the charge or indictment be dismissed.
+- **(5)** If the person has been found unfit to stand trial and is detained as a special patient by virtue of section 24 of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the Judge may, if in the circumstances of the case the Judge considers it proper to do so and if the interests of justice so permit (whether or not the person is capable of being tried), direct that the charge be dismissed.
 
 - **(6)** On giving any direction under subsection (5), the Judge may order that the person be released from compulsory status; but if it appears to the Judge that the person is not fit to be released from that status, the Judge shall order that the person be further detained in a hospital under this Act, and the last-mentioned order shall have effect as an inpatient order made under Part 2.
 
@@ -30,5 +30,7 @@
 
 ## History
 
-- Section 84(4): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 84(5): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 84(4): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 84(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 84(5): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 84(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

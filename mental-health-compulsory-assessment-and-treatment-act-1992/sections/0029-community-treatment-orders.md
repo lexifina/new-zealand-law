@@ -38,9 +38,9 @@
 
 ## History
 
-- Section 29(1): amended, on 1 April 2000, by section 22(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(2): amended, on 1 April 2000, by section 22(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(3): substituted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(4): added, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(5): added, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 29(6): added, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(1): amended, on 1 April 2000, by section 22(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(2): amended, on 1 April 2000, by section 22(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(3): replaced, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(4): inserted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(5): inserted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(6): inserted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
