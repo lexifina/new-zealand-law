@@ -10,7 +10,7 @@
 
 - **(3)** Every person commits an offence who publishes or broadcasts or causes to be published or broadcast or otherwise distributes or discloses any report or account in contravention of subsection (1).
 
-- **(4)** Every person who commits an offence against subsection (3) is liable on summary conviction—
+- **(4)** Every person who commits an offence against subsection (3) is liable on conviction—
 
   - **(a)** in the case of a company or other corporation, to a fine not exceeding $50,000; and
 
@@ -19,3 +19,7 @@
 - **(5)** No prosecution for an offence against this section shall be commenced except with the leave of the Attorney-General.
 
 - **(6)** Nothing in this section shall restrict the broadcasting or reporting of proceedings in Parliament.
+
+## History
+
+- Section 29(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

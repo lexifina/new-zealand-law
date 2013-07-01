@@ -8,10 +8,14 @@
 
 - **(2)** Nothing in subsection (1) applies in relation to the disclosure or use of any information after its disclosure or use has been approved in writing by the Minister.
 
-- **(3)** Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000 or to both, who acts in contravention of subsection (1).
+- **(3)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000 or to both, who acts in contravention of subsection (1).
 
 - **(4)** The Inspector-General and any employee of the Inspector-General shall be deemed for the purposes of sections 105 and 105A of the Crimes Act 1961 to be officials.
 
 - **(5)** No prosecution for an offence against this section shall be commenced except with the leave of the Attorney-General.
 
 - **(6)** *Amendment(s) incorporated in the Act(s).*
+
+## History
+
+- Section 28(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

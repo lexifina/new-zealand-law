@@ -10,7 +10,7 @@
 
 - **(5)** Where any person is bound by the provisions of any enactment (being an Act of Parliament or any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter, compliance by that person with a requirement of the Inspector-General (being a requirement made pursuant to subsection (1)) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
-- **(6)** Witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Summary Proceedings Act 1957—
+- **(6)** Witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Criminal Procedure Act 2011—
 
   - **(a)** shall be paid by the Inspector-General to any person who appears as a witness before the Inspector-General pursuant to a summons under subsection (2); and
 
@@ -20,10 +20,15 @@
 
 - **(7)** For the purposes of this section the Inspector-General shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
 
-- **(8)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+- **(8)** Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
   - **(a)** without lawful justification or excuse, wilfully obstructs, hinders, or resists the Inspector-General or any other person in the exercise of his or her powers under this Act:
 
   - **(b)** without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of the Inspector-General or any other person under this Act:
 
   - **(c)** wilfully makes any false statement to or misleads or attempts to mislead the Inspector-General or any other person in the exercise of his or her powers under this Act.
+
+## History
+
+- Section 23(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 23(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
