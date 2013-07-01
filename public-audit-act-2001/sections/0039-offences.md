@@ -10,8 +10,12 @@
 
   - **(d)** represents directly or indirectly that the person holds any authority under this Act when that person knowingly does not hold that authority.
 
-- **(2)** A person who commits an offence against subsection (1) is liable on summary conviction,—
+- **(2)** A person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $2,000:
 
   - **(b)** in the case of a person or organisation other than an individual, to a fine not exceeding $5,000.
+
+## History
+
+- Section 39(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
