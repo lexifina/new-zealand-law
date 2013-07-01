@@ -8,9 +8,9 @@
 
   - **(b)** a notice terminating the appointment of a member of the advisory committee under section 34(2):
 
-  - **(c)** a notice assigning a function to the advisory committee under section 35(1)(e):
+  - **(c)** a notice assigning a function to the advisory committee under section 35(1)﻿(e):
 
-  - **(d)** a notice giving directions as to the procedure of the advisory committee under section 33(1)(b).
+  - **(d)** a notice giving directions as to the procedure of the advisory committee under section 33(1)﻿(b).
 
 - **(3)** The advisory committee must, as soon as practicable after each 12-month period ending on 30 June, give the Minister a report—
 

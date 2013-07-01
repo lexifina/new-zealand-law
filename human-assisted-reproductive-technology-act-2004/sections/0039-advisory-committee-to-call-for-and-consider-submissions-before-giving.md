@@ -12,4 +12,4 @@
 
   - **(b)** taken any such submissions into account.
 
-- **(3)** For the purposes of subsection (1)(b), advice is not required as a matter of urgency if it relates to the question whether or not a treatment or procedure should be declared to be an established procedure.
+- **(3)** For the purposes of subsection (1)﻿(b), advice is not required as a matter of urgency if it relates to the question whether or not a treatment or procedure should be declared to be an established procedure.

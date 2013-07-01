@@ -22,7 +22,7 @@
 
   - **(g)** 1 or more members with the ability to articulate the interests of children.
 
-- **(5)** Any person appointed by virtue of subsection (4)(g) must at the time of his or her appointment hold the office of Children's Commissioner or be a representative or employee of the person who holds that office.
+- **(5)** Any person appointed by virtue of subsection (4)﻿(g) must at the time of his or her appointment hold the office of Children's Commissioner or be a representative or employee of the person who holds that office.
 
 - **(6)** At least half the members of the advisory committee must be laypersons.
 

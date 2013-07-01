@@ -100,7 +100,7 @@
 
     - **(ii)** under 18 years.
 
-- **(9)** The Registrar-General may, subject to any request made under subsection (6) or subsection (7)(a), give each of the following persons access to information about a donor offspring provided under subsection (3) and subsection (5):
+- **(9)** The Registrar-General may, subject to any request made under subsection (6) or subsection (7)﻿(a), give each of the following persons access to information about a donor offspring provided under subsection (3) and subsection (5):
 
   - **(a)** the donor offspring, if he or she is 18 years or older:
 
@@ -126,4 +126,4 @@
 
 ## History
 
-- Section 63(2)(ja): inserted, on 20 September 2007, by section 5 of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).
+- Section 63(2)﻿(ja): inserted, on 20 September 2007, by section 5 of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).

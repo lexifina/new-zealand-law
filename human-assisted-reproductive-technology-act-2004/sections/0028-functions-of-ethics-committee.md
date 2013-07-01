@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 28(1)(aa): inserted, on 16 October 2010, by section 8 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 28(1)﻿(aa): inserted, on 16 October 2010, by section 8 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).

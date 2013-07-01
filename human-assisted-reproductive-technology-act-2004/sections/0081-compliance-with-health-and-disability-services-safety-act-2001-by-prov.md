@@ -10,7 +10,7 @@
 
   - **(d)** complies with any standards approved by the Director-General of Health under section 82.
 
-- **(2)** For the purposes of subsection (1)(a), a person who is accredited by an organisation approved under subsection (4) is deemed to be certified for the purposes of section 26 of the Health and Disability Services (Safety) Act 2001.
+- **(2)** For the purposes of subsection (1)﻿(a), a person who is accredited by an organisation approved under subsection (4) is deemed to be certified for the purposes of section 26 of the Health and Disability Services (Safety) Act 2001.
 
 - **(3)** The provision of fertility services is not in compliance with section 9 of the Health and Disability Services (Safety) Act 2001 unless it is deemed to comply with that section by subsection (1).
 

@@ -10,6 +10,6 @@
 
 - **(3)** For the purposes of any provision of this Act, a provider or the Registrar-General has the consent of a donor offspring to the disclosure to a donor of identifying information about the donor offspring if, and only if,—
 
-  - **(a)** the provider or the Registrar-General holds a notice in relation to that donor given by the donor offspring under subsection (1)(a); and
+  - **(a)** the provider or the Registrar-General holds a notice in relation to that donor given by the donor offspring under subsection (1)﻿(a); and
 
-  - **(b)** that notice has not been cancelled under subsection (1)(b).
+  - **(b)** that notice has not been cancelled under subsection (1)﻿(b).

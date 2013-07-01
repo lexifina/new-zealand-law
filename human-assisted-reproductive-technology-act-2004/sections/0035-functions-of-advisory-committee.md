@@ -10,7 +10,7 @@
 
     - **(i)** this Act or another enactment should be amended to prohibit or provide for any kind of assisted reproductive procedure or human reproductive research:
 
-    - **(ii)** on the basis of the information, assessment, advice, and ethical analysis required under section 6(2)(a) to (d), any kind of procedure or treatment should be declared an established procedure:
+    - **(ii)** on the basis of the information, assessment, advice, and ethical analysis required under section 6(2)﻿(a) to (d), any kind of procedure or treatment should be declared an established procedure:
 
     - **(iii)** any established procedure should be modified or should cease to be an established procedure:
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 35(1)(aa): inserted, on 16 October 2010, by section 9(1) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
-- Section 35(1)(a): amended, on 16 October 2010, by section 9(2) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 35(1)﻿(aa): inserted, on 16 October 2010, by section 9(1) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 35(1)﻿(a): amended, on 16 October 2010, by section 9(2) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).

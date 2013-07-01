@@ -18,7 +18,7 @@
 
     - **(ii)** the Internet website on which they are published.
 
-- **(3)** As soon as practicable after receiving a copy of guidelines under subsection (2)(a), the Minister must present a copy of those guidelines to the House of Representatives.
+- **(3)** As soon as practicable after receiving a copy of guidelines under subsection (2)﻿(a), the Minister must present a copy of those guidelines to the House of Representatives.
 
 - **(4)** The Director-General of Health must ensure that there are—
 

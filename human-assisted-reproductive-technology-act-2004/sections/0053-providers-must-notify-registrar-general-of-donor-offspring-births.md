@@ -20,7 +20,7 @@
 
     - **(iv)** the name of the provider.
 
-- **(2)** The information referred to in subsection (1)(b)(iii) is—
+- **(2)** The information referred to in subsection (1)﻿(b)﻿(iii) is—
 
   - **(a)** the donor's name:
 

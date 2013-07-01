@@ -14,7 +14,7 @@
 
     - **(ii)** has not been obtained, accepted, kept, or given, as required by this Act.
 
-- **(2)** Sections 40 and 41 of the Privacy Act 1993, so far as applicable and with any necessary modifications, apply to any request of a kind referred to in subsection (1)(a).
+- **(2)** Sections 40 and 41 of the Privacy Act 1993, so far as applicable and with any necessary modifications, apply to any request of a kind referred to in subsection (1)﻿(a).
 
 - **(3)** Parts 8, 9, and 12 of the Privacy Act 1993, so far as applicable and with any necessary modifications, apply to the making of a complaint under subsection (1) as if the matter to which the complaint relates were an interference with privacy within the meaning of section 66 of that Act.
 

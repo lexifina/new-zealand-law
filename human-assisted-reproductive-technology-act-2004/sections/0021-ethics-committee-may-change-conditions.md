@@ -16,7 +16,7 @@
 
 - **(3)** The ethics committee may change the approval at the request of the person responsible for the activity undertaken under the approval if it is satisfied that the change is consistent with relevant guidelines or relevant advice issued or given by the advisory committee before or after the date on which the approval was given.
 
-- **(4)** In any case where the person responsible for the activity requests the ethics committee to exercise its power under subsection (1)(a), the power may be exercised by 1 or more members of the committee authorised by the committee in that behalf.
+- **(4)** In any case where the person responsible for the activity requests the ethics committee to exercise its power under subsection (1)﻿(a), the power may be exercised by 1 or more members of the committee authorised by the committee in that behalf.
 
 - **(5)** The ethics committee may not change the approval on its own initiative unless it has first—
 

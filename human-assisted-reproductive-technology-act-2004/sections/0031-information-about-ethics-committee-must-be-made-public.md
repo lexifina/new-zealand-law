@@ -6,7 +6,7 @@
 
   - **(a)** a notice designating the ethics committee under section 27:
 
-  - **(b)** a notice assigning a function to an ethics committee under section 28(1)(e).
+  - **(b)** a notice assigning a function to an ethics committee under section 28(1)﻿(e).
 
 - **(3)** In every annual report of the Ministry of Health, the Ministry must publish—
 
