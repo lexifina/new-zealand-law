@@ -1,6 +1,6 @@
 # Section 68: Offence to destroy, alter, or conceal records
 
-- **(1)** Every director, officer, servant, or agent of any corporation subject to statutory management, or any other person, commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000, who—
+- **(1)** Every director, officer, servant, or agent of any corporation subject to statutory management, or any other person, commits an offence, and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $50,000, who—
 
   - **(a)** with intent to defeat the purposes of this Act, destroys, alters, or conceals any book, document, or record of, or relating to, a corporation that is subject to statutory management, or sends or attempts to send out of New Zealand any such book, document, or record; or
 
@@ -10,4 +10,5 @@
 
 ## History
 
+- Section 68(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 68(1)(a): amended, on 1 July 1994, by section 3 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
