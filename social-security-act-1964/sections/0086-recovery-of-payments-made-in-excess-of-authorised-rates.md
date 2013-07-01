@@ -97,19 +97,19 @@
 - Section 86(1D): repealed, on 26 September 2002, by section 22(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1E): repealed, on 30 April 2007, by section 23(2) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1F): repealed, on 30 April 2007, by section 23(2) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(2): replaced, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2): replaced, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 86(2): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 86(2): amended, on 26 September 2002, by section 22(3) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(2): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 86(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 86(2A): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2A): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2A)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(2B): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2B): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2B): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(2C): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2C): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -121,10 +121,10 @@
 - Section 86(5): amended, on 23 June 1987, by section 2(3)(c) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 86(6): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 86(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 86(7): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 86(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 86(8)(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(9A): replaced, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(9B): inserted, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

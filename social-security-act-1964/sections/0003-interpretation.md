@@ -678,7 +678,7 @@
 - Section 3(1) *activity in the community*: inserted, on 2 July 2007, by section 4(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *Appeal Authority* or *Authority*: inserted, on 1 May 1974, by section 2(1) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 3(1) *application*: replaced, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 3(1) *assessable income*: repealed, on 1 April 1992, by section 2 of the Social Security Amendment Act (No 4) 1991 (1991 No 124).
+- Section 3(1) *assessable income*: repealed, on 1 April 1992, by section 2 of the Social Security Amendment Act (No 4) 1991 (1991 No 124).
 - Section 3(1) *average wage*: inserted, on 1 April 1997, by section 2(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *beneficiary* proviso: repealed, on 1 April 1991, by section 2(1) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *benefit*: replaced, on 25 July 1990, by section 2(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
@@ -690,18 +690,18 @@
 - Section 3(1) *benefit* paragraph (b)(ii): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) *benefit* paragraph (b)(ii): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) *benefit* paragraph (b)(iia): inserted, on 20 August 2012, by section 5(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *benefit* paragraph (b)(iii): replaced, on 1 July 1993, by section 2(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 3(1) *benefit* paragraph (b)(iii): replaced, on 1 July 1993, by section 2(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *benefit* paragraph (b)(iv): replaced, on 1 September 1998, by section 11(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *benefit* paragraph (b)(iva): inserted, on 4 October 2004, by section 11(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 3(1) *benefit* paragraph (b)(ivb): inserted, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 3(1) *benefit* paragraph (b)(ivb): inserted, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 3(1) *benefit* paragraph (b)(v): replaced, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *benefit* paragraph (b)(va): repealed, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *benefit* paragraph (b)(vi): repealed, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *benefit* paragraph (b)(vii): repealed, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *benefit* paragraph (b)(viii): repealed, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 3(1) *benefit* paragraph (c): replaced, on 1 July 1993, by section 2(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 3(1) *benefit* paragraph (c): replaced, on 1 July 1993, by section 2(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *capacity for work*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *ceased*: replaced, on 30 November 1992, by section 2(1) of the Social Security Amendment Act (No 4) 1992 (1992 No 99).
+- Section 3(1) *ceased*: replaced, on 30 November 1992, by section 2(1) of the Social Security Amendment Act (No 4) 1992 (1992 No 99).
 - Section 3(1) *ceased* paragraph (b)(iv): amended, on 1 January 1994, by section 2(1) of the Social Security Amendment Act 1993 (1993 No 14).
 - Section 3(1) *ceased* paragraph (b)(v): inserted, on 1 January 1994, by section 2(2) of the Social Security Amendment Act 1993 (1993 No 14).
 - Section 3(1) *chief executive*: replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support Integrated Administration) Act 1998 (1998 No 96).
@@ -724,7 +724,7 @@
 - Section 3(1) *Director-General*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *disability services*: replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 3(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 3(1) *document*: inserted, on 30 June 1993, by section 2(3) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 3(1) *document*: inserted, on 30 June 1993, by section 2(3) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *domestic epidemic management notice*: inserted, on 19 December 2006, by section 4 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 3(1) *employment*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *employment plan*: inserted, on 27 September 2010, by section 4(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -752,7 +752,7 @@
 - Section 3(1) *hospital*: inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(1) *incentive payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *income*: replaced, on 2 October 1994, by section 3(2) of the Social Security Amendment Act 1994 (1994 No 86).
-- Section 3(1) *income* paragraph (c): replaced, on 17 September 1997, by section 2(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) *income* paragraph (c): replaced, on 17 September 1997, by section 2(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (c): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) *income* paragraph (c)(iii): inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) *income* paragraph (c)(iii): amended, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
@@ -768,11 +768,11 @@
 - Section 3(1) *income* paragraph (f)(ix): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 3(1) *income* paragraph (f)(ix): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 3(1) *income* paragraph (f)(ix): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 3(1) *income* paragraph (f)(xiii): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 3(1) *income* paragraph (f)(xiv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) *income* paragraph (f)(xiii): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) *income* paragraph (f)(xiv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (f)(xiv)(A): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *income* paragraph (f)(xiv)(A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 3(1) *income* paragraph (f)(xv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) *income* paragraph (f)(xv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (f)(xvi): inserted, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *income* paragraph (f)(xvi): amended, on 1 July 2006, by section 5(2)(h) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 3(1) *income* paragraph (f)(xvii): inserted, on 26 September 2002, by section 4(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
@@ -781,7 +781,7 @@
 - Section 3(1) *income-related insurance payment*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *income-related insurance payment*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income-related purpose*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
-- Section 3(1) *income tax*: inserted, on 1 April 1969, pursuant to section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
+- Section 3(1) *income tax*: inserted, on 1 April 1969, pursuant to section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
 - Section 3(1) *income tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *Income Test 1*: inserted, on 1 July 1996, by section 2(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *Income Test 1* paragraph (a): amended, on 27 September 2010, by section 4(3)(a) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -812,7 +812,7 @@
 - Section 3(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *Minister*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 3(1) *national superannuation*: repealed, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 3(1) *national superannuation*: repealed, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 3(1) *net average wage*: repealed, on 1 April 1997, by section 2(3) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *New Zealand superannuation*: replaced, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(1) *New Zealand superannuation*: amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -838,21 +838,21 @@
 - Section 3(1) *part-time work-tested beneficiary* paragraph (a): replaced, on 15 October 2012, by section 33(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *pay day*: replaced, on 1 April 1990, by section 37(1)(a) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 3(1) *pay day*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 3(1) *pay day*: amended, on 17 September 1997, by section 2(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) *pay day*: amended, on 17 September 1997, by section 2(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *pay period*: repealed, on 1 April 1990, by section 37(1)(b) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 3(1) *periodical*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *personal development and employment plan*: repealed, on 27 September 2010, by section 4(8) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *physiotherapist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 3(1) *principal caregiver*: inserted, on 25 July 1990, by section 2(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 3(1) *principal caregiver*: inserted, on 25 July 1990, by section 2(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 - Section 3(1) *principal caregiver*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *principal caregiver* paragraph (b)(ii): repealed, on 1 October 2004, by section 59(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(1) *psychologist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *purchaser*: repealed, on 15 November 2000, by section 3(2) of the Social Security Amendment Act 2000 (2000 No 81).
-- Section 3(1) *redundancy payment*: repealed, on 30 November 1992, by section 2(3) of the Social Security Amendment Act (No 4) 1992 (1992 No 99).
+- Section 3(1) *redundancy payment*: repealed, on 30 November 1992, by section 2(3) of the Social Security Amendment Act (No 4) 1992 (1992 No 99).
 - Section 3(1) *regular*: inserted, on 1 October 1998, by section 18(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *resident*: inserted, on 1 March 1991, by section 2(3) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *residential care disability services*: repealed, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 3(1) *residential care services*: inserted, on 17 September 1997, by section 2(4) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) *residential care services*: inserted, on 17 September 1997, by section 2(4) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *residential care services*: amended, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(1) *residential care services* paragraph (f): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 3(1) *rest home*: inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
@@ -860,7 +860,7 @@
 - Section 3(1) *sheltered employment*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *sickness*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *single*: replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *social security income tax*: repealed, on 1 April 1969, pursuant to section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
+- Section 3(1) *social security income tax*: repealed, on 1 April 1969, pursuant to section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
 - Section 3(1) *sole parent*: replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *sole parent* paragraph (b): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *spouse*: inserted, on 11 October 1978, by section 2(2) of the Social Security Amendment Act 1978 (1978 No 58).
@@ -868,7 +868,7 @@
 - Section 3(1) *student allowance*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *suitable employment*: replaced, on 15 October 2012, by section 33(3) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *temporary employment*: inserted, on 1 March 1991, by section 2(3) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 3(1) *temporary employment*: amended, on 9 December 1994, by section 2 of the Social Security Amendment Act (No 2) 1994 (1994 No 142).
+- Section 3(1) *temporary employment*: amended, on 9 December 1994, by section 2 of the Social Security Amendment Act (No 2) 1994 (1994 No 142).
 - Section 3(1) *transitional retirement benefit*: repealed, on 15 April 2005, by section 3(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) *union*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) *veteran's pension*: replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -892,14 +892,14 @@
 - Section 3(1) *work-tested spouse or partner*: replaced, on 20 August 2012, by section 5(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *work-tested spouse or partner* paragraph (a)(i): amended, on 15 October 2012, by section 33(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *work-tested widow's beneficiary*: inserted, on 15 October 2012, by section 33(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *working day*: inserted, on 30 June 1993, by section 2(6) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 3(1) *working day*: inserted, on 30 June 1993, by section 2(6) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *working day* paragraph (aa): inserted, on 1 October 1998, by section 2(4) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) *young parent payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *youth payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *youth support payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(2A): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(3): inserted, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 3(3): inserted, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 3(3): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(3): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(3): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

@@ -53,12 +53,12 @@
 ## History
 
 - Section 12K: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12K(1): replaced, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 12K(1A): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1): replaced, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1A): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12K(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12K(1B): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1B): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12K(1B): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12K(1C): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1C): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12K(1C)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -68,4 +68,4 @@
 - Section 12K(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(8): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12K(11): amended, on 17 September 1997, by section 7(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(11): amended, on 17 September 1997, by section 7(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

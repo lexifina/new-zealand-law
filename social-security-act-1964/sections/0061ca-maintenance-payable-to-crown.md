@@ -6,7 +6,7 @@
 
   **maintenance** has the same meaning as in section 2 of the Family Proceedings Act 1980
 
-  **maintenance debt** means any money payable under a maintenance order that was payable to the Consolidated Revenue Account or Crown Bank Account under section 27F (as it existed immediately before its repeal by section 6(1) of the Social Security Amendment Act (No 5) 1991), and unpaid as at the close of 30 June 1992, declared to continue to be payable to the Crown Bank Account as a debt due to the Crown by section 9(2) of the Social Security Amendment Act (No 3) 1993
+  **maintenance debt** means any money payable under a maintenance order that was payable to the Consolidated Revenue Account or Crown Bank Account under section 27F (as it existed immediately before its repeal by section 6(1) of the Social Security Amendment Act (No 5) 1991), and unpaid as at the close of 30 June 1992, declared to continue to be payable to the Crown Bank Account as a debt due to the Crown by section 9(2) of the Social Security Amendment Act (No 3) 1993
 
   **maintenance order** has the same meaning as it had in section 2 of the Family Proceedings Act 1980 immediately before the amendment of that definition by the Family Proceedings Amendment Act 1991.
 
@@ -23,7 +23,7 @@
 
 ## History
 
-- Section 61CA: inserted, on 30 June 1993, by section 9(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61CA: inserted, on 30 June 1993, by section 9(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 61CA(2)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61CA(2)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61CA(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

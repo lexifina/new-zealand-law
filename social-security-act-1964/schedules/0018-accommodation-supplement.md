@@ -163,7 +163,7 @@ For the purposes of this schedule—
 
 > Schedule 18 Part 1 clause 1 *Area 4*: inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 1 clause 1 *Auckland*: repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 1 clause 1 *Auckland*: repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 1 clause 1 *base rate*: amended, on 20 May 2010, by section 3(1) of the Social Security Amendment Act 2010 (2010 No 30).
 
@@ -171,7 +171,7 @@ For the purposes of this schedule—
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (b): amended (with effect on 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 18 Part 1 clause 1 *base rate* paragraph (b): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (b): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
@@ -183,7 +183,7 @@ For the purposes of this schedule—
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 1 October 1995, by section 40(1) of the Social Security Amendment Act 1996 (1996 No 20).
 
@@ -271,11 +271,11 @@ In determining the base rate in relation to a person in respect of any period th
 
 > Schedule 18 Part 2 clause 1(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 1(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 1(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 1(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 1(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 1(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -289,11 +289,11 @@ In determining the base rate in relation to a person in respect of any period th
 
 > Schedule 18 Part 2 clause 2(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 2(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 2(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 2(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 2(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 2(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 2(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -303,11 +303,11 @@ In determining the base rate in relation to a person in respect of any period th
 
 > Schedule 18 Part 2 clause 3(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 3(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 3(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 3(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 3(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 3(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -317,17 +317,17 @@ In determining the base rate in relation to a person in respect of any period th
 
 > Schedule 18 Part 2 clause 4: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 18 Part 2 clause 4: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+> Schedule 18 Part 2 clause 4: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 > Schedule 18 Part 2 clause 4: amended, on 1 July 1997, by section 4 of the Social Security Amendment Act 1997 (1997 No 21).
 
 > Schedule 18 Part 2 clause 4(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 4(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 4(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 4(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 4(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 4(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 4(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -337,33 +337,33 @@ In determining the base rate in relation to a person in respect of any period th
 
 > Schedule 18 Part 2 clause 5: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 18 Part 2 clause 5: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+> Schedule 18 Part 2 clause 5: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 > Schedule 18 Part 2 clause 5: amended, on 1 July 1997, by section 4 of the Social Security Amendment Act 1997 (1997 No 21).
 
 > Schedule 18 Part 2 clause 5(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 5(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 5(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 5(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 5(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 5(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 5(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 2 clause 5(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 6: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+> Schedule 18 Part 2 clause 6: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 > Schedule 18 Part 2 clause 6: amended, on 1 July 1997, by section 4 of the Social Security Amendment Act 1997 (1997 No 21).
 
 > Schedule 18 Part 2 clause 6(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 6(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 6(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 6(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 6(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 6(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 6(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -375,8 +375,8 @@ In determining the base rate in relation to a person in respect of any period th
 
 ### Part 4: Maximum additional amount payable to a beneficiary resident in an institution or home
 
-> Schedule 18 Part 4: repealed (with effect on 1 July 1995), on 17 September 1997, by section 28(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+> Schedule 18 Part 4: repealed (with effect on 1 July 1995), on 17 September 1997, by section 28(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 
 ## History
 
-- Schedule 18: replaced, on 1 July 1993, by section 34(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Schedule 18: replaced, on 1 July 1993, by section 34(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

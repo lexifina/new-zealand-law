@@ -53,7 +53,7 @@
 - Section 27C(1) *relative* paragraph (g): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(1) *relative* paragraph (h): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(1) *woman alone*: replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3): replaced, on 1 April 1978, by section 6(1) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
+- Section 27C(3): replaced, on 1 April 1978, by section 6(1) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 27C(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 27C(3)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

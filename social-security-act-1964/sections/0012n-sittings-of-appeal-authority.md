@@ -11,8 +11,9 @@
 
 - **(4)** It shall not be lawful to publish any part of the proceedings before the Appeal Authority unless in any case the Authority orders otherwise.
 
-- **(5)** Every person who acts in contravention of subsection (4) commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+- **(5)** Every person who acts in contravention of subsection (4) commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 ## History
 
 - Section 12N: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12N(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

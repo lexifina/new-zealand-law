@@ -45,7 +45,7 @@
 - Section 80BD(3): amended, on 1 July 2001, by section 15(3)(e) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80BD(3): amended, on 1 October 1998, by section 52 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80BD(4)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 80BD(4)(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 80BD(4)(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 80BD(4)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80BD(4)(b): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 80BD(5)(a): repealed, on 26 September 2002, by section 18(a) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

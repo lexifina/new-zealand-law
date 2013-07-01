@@ -42,13 +42,13 @@
 
 > Schedule 9 clause 1(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 9 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+> Schedule 9 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
 
 > Schedule 9 clause 1(c): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 > Schedule 9 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 9 clause 1(d): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 9 clause 1(d): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 9 clause 1(d): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
@@ -56,7 +56,7 @@
 
 > Schedule 9 clause 1(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 9 clause 1(e): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 9 clause 1(e): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 9 clause 1(e): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
@@ -82,20 +82,20 @@
 
 > Schedule 9 clause 2: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 9 clause 3: repealed, on 1 July 1996, by section 2(2) of the Social Security Amendment Act (No 3) 1996 (1996 No 49).
+> Schedule 9 clause 3: repealed, on 1 July 1996, by section 2(2) of the Social Security Amendment Act (No 3) 1996 (1996 No 49).
 
-> Schedule 9 clause 4: repealed, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+> Schedule 9 clause 4: repealed, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
-> Schedule 9 clause 5: replaced, on 1 October 1998, by section 56(2) of the Social Security Amendment Act 1998 (1998 No 19).
+> Schedule 9 clause 5: replaced, on 1 October 1998, by section 56(2) of the Social Security Amendment Act 1998 (1998 No 19).
 
 > Schedule 9 clause 5: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 9 clause 5: amended, on 1 July 2001, by section 44(4) of the Social Security Amendment Act 2001 (2001 No 1).
+> Schedule 9 clause 5: amended, on 1 July 2001, by section 44(4) of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Schedule 9 clause 6: repealed, on 1 October 1998, by section 40(2)(c) of the Social Security Amendment Act 1998 (1998 No 19).
+> Schedule 9 clause 6: repealed, on 1 October 1998, by section 40(2)(c) of the Social Security Amendment Act 1998 (1998 No 19).
 
 ## History
 
-- Schedule 9: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
-- Schedule 9 heading: replaced, on 1 July 2001, by section 44(1) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 heading: amended, on 1 October 1998, by section 56(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Schedule 9: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 9 heading: replaced, on 1 July 2001, by section 44(1) of the Social Security Amendment Act 2001 (2001 No 1).
+- Schedule 9 heading: amended, on 1 October 1998, by section 56(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).

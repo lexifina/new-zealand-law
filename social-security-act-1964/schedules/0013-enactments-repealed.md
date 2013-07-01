@@ -2,7 +2,7 @@
 
 *Made under s 135(1)*
 
-### Finance Act (No 4) 1940 (1940 No 30) (1957 Reprint, Vol 14, p 580)
+### Finance Act (No 4) 1940 (1940 No 30) (1957 Reprint, Vol 14, p 580)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -10,19 +10,19 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Finance Act (No 3) 1944 (1944 No 31) (1957 Reprint, Vol 14, p 586)
+### Finance Act (No 3) 1944 (1944 No 31) (1957 Reprint, Vol 14, p 586)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Finance Act (No 2) 1945 (1945 No 45) (1957 Reprint, Vol 14, p 590)
+### Finance Act (No 2) 1945 (1945 No 45) (1957 Reprint, Vol 14, p 590)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Finance Act (No 2) 1948 (1948 No 78) (1957 Reprint, Vol 14, p 593)
+### Finance Act (No 2) 1948 (1948 No 78) (1957 Reprint, Vol 14, p 593)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Finance Act (No 2) 1952 (1952 No 81) (1957 Reprint, Vol 14, p 602)
+### Finance Act (No 2) 1952 (1952 No 81) (1957 Reprint, Vol 14, p 602)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -54,7 +54,7 @@
 
 ### Social Security Amendment Act 1955 (1955 No 9) (1957 Reprint, Vol 14, p 606)
 
-### Social Security Amendment Act (No 2) 1955 (1955 No 34) (1957 Reprint, Vol 14, p 608)
+### Social Security Amendment Act (No 2) 1955 (1955 No 34) (1957 Reprint, Vol 14, p 608)
 
 ### Social Security Amendment Act 1957 (1957 No 92) (1957 Reprint, Vol 14, p 609)
 
@@ -68,7 +68,7 @@
 
 ### Social Security Amendment Act 1962 (1962 No 22)
 
-### Social Security Amendment Act (No 2) 1962 (1962 No 102)
+### Social Security Amendment Act (No 2) 1962 (1962 No 102)
 
 ### Social Security Amendment Act 1963 (1963 No 47)
 

@@ -62,7 +62,7 @@
 - Section 10A(1A): amended, on 7 July 2010, by section 4 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 10A(1B): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(1C): inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 10A(2): replaced, on 1 August 1991, by section 3 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 10A(2): replaced, on 1 August 1991, by section 3 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 10A(2): amended, on 1 April 1992, pursuant to section 4(e)(i) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 10A(2): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 10A(3): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).

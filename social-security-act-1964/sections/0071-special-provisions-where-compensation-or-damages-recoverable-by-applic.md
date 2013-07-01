@@ -14,11 +14,11 @@
 - Section 71(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 71(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 71(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 71(1): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 71(1): amended, on 30 June 1993, by section 16(a) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 71(1): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 71(1): amended, on 30 June 1993, by section 16(a) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 71(1): amended, on 1 March 1991, by section 25 of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 71(1)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 71(1)(a): amended, on 30 June 1993, by section 16(b) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 71(1)(a): amended, on 30 June 1993, by section 16(b) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 71(1)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 71(2): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 71(2): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 71(2): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).

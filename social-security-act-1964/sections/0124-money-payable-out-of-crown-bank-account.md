@@ -90,21 +90,21 @@
 
 ## History
 
-- Section 124 heading: amended (with effect on 1 July 1989), on 26 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 124(1): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 124 heading: amended (with effect on 1 July 1989), on 26 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 124(1): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 124(1)(a): amended, on 1 April 2005, by section 16(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 124(1)(aa): repealed, on 1 October 1986, by section 17(1)(e) of the Social Security Amendment Act 1986 (1986 No 39).
 - Section 124(1)(b): replaced, on 1 April 1972, by section 18(3) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 124(1)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 124(1)(d): replaced, on 17 September 1997, by section 24(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 124(1)(d): replaced, on 17 September 1997, by section 24(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 124(1)(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 124(1)(da): repealed, on 15 April 2005, by section 14 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 124(1)(dd): repealed on 5 November 1976, by section 28(3)(a) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).
-- Section 124(1A): inserted, on 30 June 1993, by section 28(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 124(1A): inserted, on 30 June 1993, by section 28(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 124(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 124(1A)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 124(1A)(b): amended, on 1 April 2005, by section 16(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 124(1B): inserted, on 17 September 1997, by section 24(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 124(1B): inserted, on 17 September 1997, by section 24(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 124(1BA): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(1BB): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(1BBA): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 82A: replaced, on 7 October 1998, by section 2(1) of the Social Security Amendment Act (No 3) 1998 (1998 No 104).
+- Section 82A: replaced, on 7 October 1998, by section 2(1) of the Social Security Amendment Act (No 3) 1998 (1998 No 104).
 - Section 82A(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

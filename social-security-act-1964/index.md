@@ -16,7 +16,7 @@
 
 > Heading: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
 
-> Heading: repealed, on 1 July 1992, pursuant to section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+> Heading: repealed, on 1 July 1992, pursuant to section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 
 > Heading: repealed, on 1 April 1991, pursuant to section 7(1) of the Social Security Amendment Act 1991 (1991 No 1).
 
@@ -38,15 +38,15 @@
 
 > Heading: inserted, on 19 December 2006, by section 5 of the Social Security Amendment Act 2006 (2006 No 90).
 
-> Heading: replaced, on 28 September 1982, by section 9(1) of the Social Security Amendment Act 1982 (1982 No 16).
+> Heading: replaced, on 28 September 1982, by section 9(1) of the Social Security Amendment Act 1982 (1982 No 16).
 
-> Heading: inserted, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+> Heading: inserted, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 
 > Heading: replaced, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Heading: inserted, on 4 October 2004, by section 11(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Heading: inserted, on 16 December 1983, by section 10 of the Social Security Amendment Act 1983 (1983 No 138).
+> Heading: inserted, on 16 December 1983, by section 10 of the Social Security Amendment Act 1983 (1983 No 138).
 
 > Heading: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 
@@ -443,7 +443,7 @@
 
 > Heading: inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Heading: replaced, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+> Heading: replaced, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
 > Heading: repealed, on 27 September 2010, by section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
@@ -570,7 +570,7 @@
 - [Section 126AB: Disclosure of personal information to Registrar-General for birth registration purposes](sections/0126ab-disclosure-of-personal-information-to-registrar-general-for-birth-regi.md)
 - [Section 126B: Certain grounds of discrimination in Human Rights Act 1993 not to apply](sections/0126b-certain-grounds-of-discrimination-in-human-rights-act-1993-not-to-appl.md)
 - [Section 127: Offences](sections/0127-offences.md)
-- [Section 128: Proceedings for offences](sections/0128-proceedings-for-offences.md)
+- [Section 128: Time for filing charging document](sections/0128-time-for-filing-charging-document.md)
 - [Section 129: General penalty for offences](sections/0129-general-penalty-for-offences.md)
 - [Section 130: Exemptions from stamp duty](sections/0130-exemptions-from-stamp-duty.md) *(repealed)*
 - [Section 131: Declarations](sections/0131-declarations.md)

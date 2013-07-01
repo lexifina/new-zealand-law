@@ -14,9 +14,9 @@
 
 > Schedule 31 Part 1 clause 2: amended, on 1 April 2013, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 31 Part 1 clause 2: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 31 Part 1 clause 2: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 31 Part 1 clause 2: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 31 Part 1 clause 2: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 31 Part 1 clause 3: amended, on 1 April 2013, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
@@ -38,9 +38,9 @@
 
 > Schedule 31 Part 2 clause 7: amended, on 1 April 2013, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 31 Part 2 clause 7: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 31 Part 2 clause 7: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 31 Part 2 clause 7: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 31 Part 2 clause 7: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 31 Part 2 clause 8: amended, on 1 April 2013, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
@@ -62,9 +62,9 @@
 
 > Schedule 31 Part 3 clause 12: amended, on 1 April 2013, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 31 Part 3 clause 12: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 31 Part 3 clause 12: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 31 Part 3 clause 12: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 31 Part 3 clause 12: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 31 Part 3 clause 13: amended, on 1 April 2013, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 

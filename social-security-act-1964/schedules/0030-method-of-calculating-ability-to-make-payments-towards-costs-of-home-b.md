@@ -64,4 +64,4 @@ The chief executive must convert an assessment made under clauses 3 to 5 to a we
 
 ## History
 
-- Schedule 30: inserted, on 17 September 1997, by section 29 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Schedule 30: inserted, on 17 September 1997, by section 29 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

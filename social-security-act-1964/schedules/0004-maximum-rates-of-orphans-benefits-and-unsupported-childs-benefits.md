@@ -17,4 +17,4 @@
 
 ## History
 
-- Schedule 4: replaced, on 1 October 1990, by section 21(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Schedule 4: replaced, on 1 October 1990, by section 21(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).

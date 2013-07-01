@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 11C: inserted, on 17 September 1997, by section 5 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 11C: inserted, on 17 September 1997, by section 5 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11C(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 11C(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

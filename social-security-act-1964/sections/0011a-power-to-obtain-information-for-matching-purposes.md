@@ -52,7 +52,7 @@
 
 ## History
 
-- Section 11A: replaced, on 30 June 1993, by section 3 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 11A: replaced, on 30 June 1993, by section 3 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 11A(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11A(1)(c): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 11A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

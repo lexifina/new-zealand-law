@@ -13,7 +13,7 @@
 ## History
 
 - Section 42(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 42(2): inserted (with effect on 1 July 1995), on 17 September 1997, by section 9(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 42(2): inserted (with effect on 1 July 1995), on 17 September 1997, by section 9(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 42(2): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 42(2): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 42(2): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

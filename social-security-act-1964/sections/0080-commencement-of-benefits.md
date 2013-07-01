@@ -106,7 +106,7 @@
 - Section 80(2)(a): amended, on 24 September 2007, by section 36(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(3): amended, on 2 July 2007, by section 11(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(4): replaced, on 26 September 2002, by section 15(2) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 80(5): amended, on 3 June 1998, by section 8(2) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 80(5): amended, on 3 June 1998, by section 8(2) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80(5)(a): replaced, on 1 October 1998, by section 49(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(5)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 80(5)(a): amended, on 1 July 2001, by section 43(2)(a) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -121,7 +121,7 @@
 - Section 80(5)(d)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 80(6): repealed, on 1 July 2001, by section 43(2)(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(7): repealed, on 1 July 2001, by section 43(2)(b) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80(8): amended, on 3 June 1998, by section 8(3) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 80(8): amended, on 3 June 1998, by section 8(3) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80(8)(b): amended, on 1 July 2001, by section 43(2)(c) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(8)(c): replaced, on 7 July 2010, by section 13 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 80(9): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).

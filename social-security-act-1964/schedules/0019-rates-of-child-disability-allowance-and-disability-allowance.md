@@ -17,5 +17,5 @@
 
 ## History
 
-- Schedule 19: replaced, on 6 November 1985, by section 25(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Schedule 19: replaced, on 6 November 1985, by section 25(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Schedule 19 heading: amended, on 1 September 1998, by section 12(4)(d) of the Social Security Amendment Act 1998 (1998 No 19).

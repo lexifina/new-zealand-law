@@ -51,5 +51,5 @@
 - Section 61H(2): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61H(2): amended, on 1 July 1997, by section 3(2) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61H(2): amended, on 1 April 1997, by section 30(2) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 61H(2): amended, on 1 July 1993, by section 12(4) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61H(2): amended, on 1 July 1993, by section 12(4) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 61H(7): inserted, on 1 July 1997, by section 3(3) of the Social Security Amendment Act 1997 (1997 No 21).

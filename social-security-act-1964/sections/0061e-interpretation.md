@@ -94,19 +94,19 @@
 
 ## History
 
-- Section 61E: replaced, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61E: replaced, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 61E(1): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61E(1) *accommodation costs* paragraph (a): replaced, on 24 August 2010, by section 14(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61E(1) *accommodation costs* paragraph (aa): repealed, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61E(1) *accommodation costs* paragraph (b): amended, on 24 August 2010, by section 14(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 61E(1) *accommodation costs* paragraph (b)(i): amended, on 2 October 1994, by section 4 of the Social Security Amendment Act 1994 (1994 No 86).
+- Section 61E(1) *accommodation costs* paragraph (b)(i): amended, on 2 October 1994, by section 4 of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 61E(1) *accommodation costs* paragraph (b)(ii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61E(1) *accommodation costs* paragraph (c): amended, on 1 July 1997, by section 2 of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61E(1) *accommodation costs* paragraph (c) proviso: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61E(1) *beneficiary* paragraph (a): replaced, on 1 October 1998, by section 42 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61E(1) *beneficiary* paragraph (a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61E(1) *beneficiary* paragraph (a): amended, on 1 July 2001, by section 15(3)(b) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 61E(1) *beneficiary* paragraph (b): replaced, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 61E(1) *beneficiary* paragraph (b): replaced, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 61E(1) *beneficiary* paragraph (b): amended, on 15 April 2005, by section 4(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61E(1) *cash assets*: replaced, on 26 September 2002, by section 12 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 61E(1) *cash assets* paragraph (a)(i): replaced, on 15 April 2005, by section 4(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -115,7 +115,7 @@
 - Section 61E(1) *deferred payment disposition*: replaced, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 61E(1) *mortgage security* paragraph (b): amended, on 1 July 1994, pursuant to section 3 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 61E(1) *owner* paragraph (ba): inserted, on 1 July 2005, by section 4(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 61E(1) *owner* paragraph (c): amended, on 1 July 1994, pursuant to section 3 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 61E(1) *owner* paragraph (c): amended, on 1 July 1994, pursuant to section 3 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 61E(1) *service costs*: inserted, on 24 August 2010, by section 14(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61E(1) *weekly accommodation costs* paragraph (b): amended, on 7 July 2010, by section 6 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 61E(2): inserted (with effect on 1 October 1995), on 1 April 1997, by section 29(1) of the Social Security Amendment Act 1996 (1996 No 20).

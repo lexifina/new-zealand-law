@@ -127,7 +127,7 @@
 ## History
 
 - Section 69C: inserted, on 10 October 1975, by section 12(1) of the Social Security Amendment Act 1975 (1975 No 123).
-- Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 69C(1): amended, on 17 April 2013, by section 30(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(1): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
@@ -138,26 +138,26 @@
 - Section 69C(1)(b): repealed, on 1 April 1990, by section 14(9) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 69C(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(1)(c): amended, on 1 April 2005, by section 14 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 69C(1)(c): amended (with effect on 1 July 1995), on 17 September 1997, by section 18(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(1)(c): amended (with effect on 1 July 1995), on 17 September 1997, by section 18(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(1)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(1A): inserted, on 17 April 2013, by section 30(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 69C(2): replaced (with effect on 1 July 1995), on 17 September 1997, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(2): replaced (with effect on 1 July 1995), on 17 September 1997, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(2)(b)(ii): replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 69C(2A): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(2A): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2B): replaced, on 22 November 2006, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(2C): inserted, on 22 November 2006, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(4): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 69C(4): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 69C(4): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 69C(4): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 69C(5): inserted, on 28 September 1982, by section 11(2) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 69C(5): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(5): amended, on 2 October 1994, by section 7(2) of the Social Security Amendment Act 1994 (1994 No 86).
-- Section 69C(5): amended (with effect on 6 November 1985), on 12 December 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
-- Section 69C(5)(a): replaced, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 69C(5): amended (with effect on 6 November 1985), on 12 December 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(5)(a): replaced, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 69C(5)(a): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5)(a): amended, on 15 April 2005, by section 6(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -165,9 +165,9 @@
 - Section 69C(5)(a): amended, on 1 October 1998, by section 44(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 69C(5)(b): replaced, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 69C(5)(c): repealed, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Section 69C(6): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(6): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 69C(7): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(7): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(7A): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(7B): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -177,6 +177,6 @@
 - Section 69C(7C): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(7D): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(7E): inserted, on 17 April 2013, by section 30(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 69C(8): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 69C(8): inserted (with effect on 1 July 1995), on 17 September 1997, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(8) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69C(8) *registered health professional*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

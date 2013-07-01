@@ -20,13 +20,13 @@
 
 > Schedule 17 clause 2: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 17 clause 3: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 17 clause 3: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 17 clause 3: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 > Schedule 17 clause 3: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 17 clause 4: repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 17 clause 4: repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 17 clause 5: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 

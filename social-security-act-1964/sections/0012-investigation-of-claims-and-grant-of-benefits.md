@@ -21,7 +21,7 @@
 - Section 12(1A): inserted, on 24 August 1979, by section 3(1) of the Social Security Amendment Act 1979 (1979 No 14).
 - Section 12(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12(2): amended, on 1 July 1992, by section 4(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Section 12(2): amended, on 1 July 1992, by section 4(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 - Section 12(2): amended, on 1 October 1981, by section 189(1) of the Family Proceedings Act 1980 (1980 No 94).
 - Section 12(2): amended, on 24 August 1979, by section 3(2)(a) of the Social Security Amendment Act 1979 (1979 No 14).
 - Section 12(2): amended, on 24 August 1979, by section 3(2)(b) of the Social Security Amendment Act 1979 (1979 No 14).

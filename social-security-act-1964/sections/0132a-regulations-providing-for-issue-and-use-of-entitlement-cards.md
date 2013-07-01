@@ -50,11 +50,11 @@
 
 ## History
 
-- Section 132A: inserted, on 1 August 1991, by section 22 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 132A: inserted, on 1 August 1991, by section 22 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 132A(1)(ba): inserted, on 22 May 2007, by section 5(1) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
 - Section 132A(1)(c)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 132A(1)(c)(iii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132A(2): inserted, on 30 June 1993, by section 32 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 132A(2): inserted, on 30 June 1993, by section 32 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 132A(2): amended, on 22 May 2007, by section 5(2) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
 - Section 132A(3): inserted, on 22 May 2007, by section 5(3) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
 - Section 132A(4): inserted, on 22 May 2007, by section 5(3) of the Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).

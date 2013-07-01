@@ -73,6 +73,6 @@
 - Section 27B(2B): repealed, on 10 March 2003, by section 7 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 27B(2C): repealed, on 10 March 2003, by section 7 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 27B(3): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 27B(4): repealed, on 23 December 1977, by section 5(3) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
+- Section 27B(4): repealed, on 23 December 1977, by section 5(3) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 27B(5): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).
 - Section 27B(6): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).

@@ -17,43 +17,43 @@
 
 > Schedule 6 clause 1(a): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 6 clause 1(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 6 clause 1(b): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 6 clause 1(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 6 clause 1(c): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 6 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+> Schedule 6 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
 
-> Schedule 6 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 6 clause 1(d): repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+> Schedule 6 clause 1(d): repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
 
 > Schedule 6 clause 1(e): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 6 clause 1(e): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(e): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 6 clause 1(e): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(e): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 6 clause 1(f): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 6 clause 1(f): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(f): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 6 clause 1(f): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(f): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 6 clause 1(g): amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 6 clause 1(g): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(g): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 6 clause 1(g): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(g): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 6 clause 1 proviso: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+> Schedule 6 clause 1 proviso: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 > Schedule 6 clause 2: amended, on 1 April 2013, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 6 clause 2: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 2: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 ## History
 
