@@ -1,10 +1,11 @@
 # Schedule: Enactments consolidated
 
-*Made under Section 1(2)*
+*Made under s 1(2)*
 
-1903, No 20—The Commissioners Act 1903.
+### Commissioners Act 1903 (1903 No 20)
 
-1905, No 13—The Commissioners Act Amendment Act 1905.
+### Commissioners Act Amendment Act 1905 (1905 No 13)
 
-1906, No 58—The Statute Law Amendment Act 1906:
-Section 11, so far as applicable.
+### Statute Law Amendment Act 1906 (1906 No 58)
+
+*Amendment(s) incorporated in the Act(s).*

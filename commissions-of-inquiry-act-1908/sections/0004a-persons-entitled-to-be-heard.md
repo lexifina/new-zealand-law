@@ -8,5 +8,4 @@
 
 ## History
 
-- Section 4A was inserted, as from 2 October 1958, by section 3(1) Commissions of Inquiry Amendment Act 1958 (1958 No 58).
-- Section 4A was substituted, as from 4 July 1980, by section 4 Commissions of Inquiry Amendment Act 1980 (1980 No 2).
+- Section 4A: replaced, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).

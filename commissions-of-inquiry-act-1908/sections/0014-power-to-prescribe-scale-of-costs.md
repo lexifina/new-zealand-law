@@ -4,4 +4,4 @@ Rules prescribing a scale of costs payable in respect of any inquiry under this 
 
 ## History
 
-- Section 14 was substituted, as from 1 January 1986, by section 11(2) Judicature Amendment Act (No 2) 1985.
+- Section 14: replaced, on 1 January 1986, by section 11(2) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).

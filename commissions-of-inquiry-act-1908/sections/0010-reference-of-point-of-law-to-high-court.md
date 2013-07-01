@@ -8,4 +8,4 @@
 
 ## History
 
-- The words High Court were substituted for the words Supreme Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 10(3): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

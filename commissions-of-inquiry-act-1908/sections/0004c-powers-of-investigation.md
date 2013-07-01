@@ -2,11 +2,11 @@
 
 - **(1)** For the purposes of the inquiry the Commission or any person authorised by it in writing to do so may—
 
-  - **(a)** Inspect and examine any papers, documents, records, or things:
+  - **(a)** inspect and examine any papers, documents, records, or things:
 
-  - **(b)** Require any person to produce for examination any papers, documents, records, or things in that person's possession or under that person's control, and to allow copies of or extracts from any such papers, documents, or records to be made:
+  - **(b)** require any person to produce for examination any papers, documents, records, or things in that person's possession or under that person's control, and to allow copies of or extracts from any such papers, documents, or records to be made:
 
-  - **(c)** Require any person to furnish, in a form approved by or acceptable to the Commission, any information or particulars that may be required by it, and any copies of or extracts from any such papers, documents, or records as aforesaid.
+  - **(c)** require any person to furnish, in a form approved by or acceptable to the Commission, any information or particulars that may be required by it, and any copies of or extracts from any such papers, documents, or records as aforesaid.
 
 - **(2)** The Commission may, if it thinks fit, require that any written information or particulars or any copies or extracts furnished under this section shall be verified by statutory declaration or otherwise as the Commission may require.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 4B to 4D were inserted, as from 4 July 1980, by section 4 Commissions of Inquiry Amendment Act 1980 (1980 No 2).
+- Section 4C: inserted, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).

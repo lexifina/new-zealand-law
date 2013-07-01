@@ -4,12 +4,12 @@
 
 - **(2)** In every other case the person requiring the evidence of a witness—
 
-  - **(a)** Shall be liable for payment of the witness's fees, allowances, and expenses; and
+  - **(a)** shall be liable for payment of the witness's fees, allowances, and expenses; and
 
-  - **(b)** Shall, on making application for the issue of a witness summons, deposit with the Commission such sums as the Commission thinks sufficient.
+  - **(b)** shall, on making application for the issue of a witness summons, deposit with the Commission such sums as the Commission thinks sufficient.
 
-- **(3)** Except where subsection (1) of this section applies, the amounts of a witness's fees, allowances, and expenses shall be paid out of the sum deposited under subsection (2)(b) of this section.
+- **(3)** Except where subsection (1) applies, the amounts of a witness's fees, allowances, and expenses shall be paid out of the sum deposited under subsection (2)(b).
 
 ## History
 
-- Sections 5 to 9 were substituted, as from 4 July 1980, by section 4 Commissions of Inquiry Amendment Act 1980 (1980 No 2).
+- Section 9: replaced, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).

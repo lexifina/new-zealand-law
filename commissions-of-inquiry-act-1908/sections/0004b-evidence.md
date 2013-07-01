@@ -8,4 +8,4 @@
 
 ## History
 
-- Sections 4B to 4D were inserted, as from 4 July 1980, by section 4 Commissions of Inquiry Amendment Act 1980 (1980 No 2).
+- Section 4B: inserted, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).
