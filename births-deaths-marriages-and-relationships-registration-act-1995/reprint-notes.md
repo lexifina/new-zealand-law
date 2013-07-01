@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
-The reprint incorporates all the amendments to the Act as at 13 June 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Education Amendment Act 2013 (2013 No 34): section 43
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013
 
 Identity Information Confirmation Act 2012 (2012 No 124): section 22
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010
 

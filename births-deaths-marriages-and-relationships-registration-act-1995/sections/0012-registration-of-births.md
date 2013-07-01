@@ -2,7 +2,7 @@
 
 - **(1)** Unless authorised by the Registrar-General to register births, a Registrar who is notified of a birth in New Zealand shall, to the extent that the information given is information required by the standard form (and subject to section 12A), send it to the Registrar-General or to a Registrar specified by the Registrar-General (as the Registrar-General for the time being directs).
 
-- **(2)** Subject to sections 12A 14 to 16 and 82,—
+- **(2)** Subject to sections 12A, 14 to 16 and 82,—
 
   - **(a)** a Registrar (being a Registrar authorised by the Registrar-General to register births) who—
 
