@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Friendly Societies and Credit Unions Act 1982.
-The reprint incorporates all the amendments to the Act as at 31 August 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,6 +82,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Friendly Societies and Credit Unions Amendment Act 2012
 
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
 Auditor Regulation Act 2011 (2011 No 21): section 82
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
@@ -89,8 +91,6 @@ Financial Markets Authority Act 2011 (2011 No 5): section 82
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
 
 Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
 Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008
 
@@ -116,11 +116,9 @@ Financial Reporting Amendment Act 1997 (1997 No 17): section 6(1)
 
 Arbitration Act 1996 (1996 No 99): section 17
 
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): section 23
-
 Co-operative Companies Act 1996 (1996 No 24): section 51
 
-Banking Act Repeal Act 1995 (1995 No 32): section 2
+Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 

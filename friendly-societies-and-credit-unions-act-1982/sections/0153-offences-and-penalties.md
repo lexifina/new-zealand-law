@@ -14,6 +14,11 @@
 
 - **(3)** Every default under this Act constituting an offence shall constitute a new offence in every week during which the default continues.
 
-- **(4)** Every person who commits an offence against this Act for which no other penalty is prescribed in this Act shall be liable on summary conviction to a fine not exceeding $750 and, in the case of a continuing offence, to a further fine not exceeding $50 for every week or part of a week during which the offence continues.
+- **(4)** Every person who commits an offence against this Act for which no other penalty is prescribed in this Act shall be liable on conviction to a fine not exceeding $750 and, in the case of a continuing offence, to a further fine not exceeding $50 for every week or part of a week during which the offence continues.
 
-- **(5)** Notwithstanding section 14 of the Summary Proceedings Act 1957, an information in respect of any offence against this Act may be laid at any time within 12 months after the date when an offence was actually brought to the knowledge of the Registrar; but no information shall be laid after the expiration of 3 years after the time when the matter of the information arose.
+- **(5)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was actually brought to the knowledge of the Registrar; but no charging document may be filed after the expiration of 3 years after the date on which the offence was committed.
+
+## History
+
+- Section 153(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 153(5): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

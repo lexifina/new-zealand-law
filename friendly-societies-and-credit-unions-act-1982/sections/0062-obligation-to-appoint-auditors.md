@@ -33,7 +33,7 @@
 ## History
 
 - Section 62(1): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 62(2)(a): amended, on 30 September 2010, by clause 3 of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(2)(b): amended, on 30 September 2010, by clause 3 of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(3)(b): amended, on 30 September 2010, by clause 3 of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
-- Section 62(5): amended, on 30 September 2010, by clause 3 of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(2)(a): amended, on 30 September 2010, by clause 3(a) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(2)(b): amended, on 30 September 2010, by clause 3(b) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(3)(b): amended, on 30 September 2010, by clause 3(c) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).
+- Section 62(5): amended, on 30 September 2010, by clause 3(d) of the Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278).

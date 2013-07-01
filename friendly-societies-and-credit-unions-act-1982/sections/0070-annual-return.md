@@ -31,7 +31,7 @@
 ## History
 
 - Section 70(3)(b): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
-- Section 70(3)(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 70(3)(b)(i): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 70(3)(c): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
 - Section 70(5): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
 - Section 70(5)(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

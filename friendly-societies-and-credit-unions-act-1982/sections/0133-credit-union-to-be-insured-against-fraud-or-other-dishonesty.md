@@ -16,4 +16,8 @@
 
 - **(4)** Notwithstanding any amount prescribed for the purpose of subsection (2)(b), a policy of insurance will still comply with this section if that prescribed amount is reduced by the amount the credit union has obtained as security in respect of the fidelity of its officers pursuant to section 114(2) or section 114(4).
 
-- **(5)** Every credit union which, at any time, fails to maintain in force a policy of insurance complying with the requirements of this section, and every member of the committee of management of such a credit union, commits an offence and shall be liable on summary conviction to a fine not exceeding $1,000.
+- **(5)** Every credit union which, at any time, fails to maintain in force a policy of insurance complying with the requirements of this section, and every member of the committee of management of such a credit union, commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
+
+## History
+
+- Section 133(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
