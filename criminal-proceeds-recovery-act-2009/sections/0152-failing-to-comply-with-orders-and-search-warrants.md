@@ -8,8 +8,12 @@
 
 - **(2)** Every person commits an offence who fails, without reasonable excuse, to comply with a search warrant issued under this Act that relates to his or her premises.
 
-- **(3)** Every person who commits an offence against subsection (1) or (2) is liable on indictment—
+- **(3)** Every person who commits an offence against subsection (1) or (2) is liable on conviction—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 1 year or a fine not exceeding $15,000, or both:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $40,000.
+
+## History
+
+- Section 152(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

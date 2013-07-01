@@ -4,9 +4,9 @@
 
 - **(2)** For the purposes of subsection (1),—
 
-  - **(a)** the provisions of sections 115 and 116 to 144B of the Summary Proceedings Act 1957 apply as if every reference to a defendant were a reference to a person referred to in subsection (1):
+  - **(a)** subpart 6 of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications:
 
-  - **(b)** the provisions of sections 383, 383A, and 385 to 399 of the Crimes Act 1961 apply as if every reference to a person convicted on indictment were a reference to a person referred to in subsection (1):
+  - **(b)**
 
   - **(c)** the court with jurisdiction to consider the appeal must determine—
 
@@ -21,3 +21,8 @@
   - **(d)** any notice or other document required to be given to either the prosecutor or the offender (whether under any provisions referred to in paragraph (a) or otherwise) must be given to both those persons.
 
 - **(3)** Any appeal by an offender against sentence does not affect the right of any other person who claims to have an interest in the property that is the subject of the appeal to bring an appeal under this section.
+
+## History
+
+- Section 78(2)(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 78(2)(b): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
