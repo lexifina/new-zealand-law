@@ -25,7 +25,7 @@
   Any such permit shall prescribe the nature and place of the gathering and may contain such conditions as the Maori Committee thinks fit in respect of the supply and the consumption of liquor.
   A copy of every such permit shall be supplied to the senior constable for the area and the permit shall not have any effect until the copy is so supplied.
 
-- **(9)** Nothing in this section shall be construed to prevent a penalty being imposed on any person under the Summary Proceedings Act 1957 in respect of an offence committed against section 59 of the Statutes Amendment Act 1939, but no person shall be punished twice for the same offence.
+- **(9)** Nothing in this section shall be construed to prevent a penalty being imposed on any person under the Criminal Procedure Act 2011 in respect of an offence committed against section 59 of the Statutes Amendment Act 1939, but no person shall be punished twice for the same offence.
 
 - **(10)** In subsection (6)(a), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
@@ -35,4 +35,5 @@
 - Section 33(6)(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 33(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 33(8): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 33(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 33(10): inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

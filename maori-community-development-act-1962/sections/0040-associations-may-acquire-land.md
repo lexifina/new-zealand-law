@@ -1,6 +1,6 @@
 # Section 40: Associations may acquire land
 
-Any Maori Association may,, acquire any land or interest in land, whether by way of purchase, lease, or otherwise, for any communal purposes, and may sell, lease, sublease, mortgage, or otherwise dispose of any such land or interest so acquired.
+Any Maori Association may acquire any land or interest in land, whether by way of purchase, lease, or otherwise, for any communal purposes, and may sell, lease, sublease, mortgage, or otherwise dispose of any such land or interest so acquired.
 
 ## History
 
