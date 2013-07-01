@@ -92,7 +92,7 @@
 - [Section 41B: Infringement notices](sections/0041b-infringement-notices.md)
 - [Section 41C: Procedural requirements for infringement notices](sections/0041c-procedural-requirements-for-infringement-notices.md)
 - [Section 41D: Payment of infringement fee](sections/0041d-payment-of-infringement-fee.md)
-- [Section 42: Time in which information may be laid](sections/0042-time-in-which-information-may-be-laid.md)
+- [Section 42: Time for filing charging document for offence against section 37](sections/0042-time-for-filing-charging-document-for-offence-against-section-37.md)
 - [Section 42A: Privacy Act 1993](sections/0042a-privacy-act-1993.md)
 - [Section 42B: Regulations](sections/0042b-regulations.md)
 - [Section 42C: Levies](sections/0042c-levies.md)
