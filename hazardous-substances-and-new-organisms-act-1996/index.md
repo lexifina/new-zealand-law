@@ -305,8 +305,8 @@
 *Enforcement*
 
 - [Section 109: Offences](sections/0109-offences.md)
-- [Section 109A: Time for laying information](sections/0109a-time-for-laying-information.md)
-- [Section 109B: Extension of time for laying information](sections/0109b-extension-of-time-for-laying-information.md)
+- [Section 109A: Time for filing charging document](sections/0109a-time-for-filing-charging-document.md)
+- [Section 109B: Extension of time for filing charging document](sections/0109b-extension-of-time-for-filing-charging-document.md)
 - [Section 110: Infringement offences](sections/0110-infringement-offences.md)
 - [Section 111: Commission of infringement offence](sections/0111-commission-of-infringement-offence.md)
 - [Section 112: Infringement notices](sections/0112-infringement-notices.md)

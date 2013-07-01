@@ -1,6 +1,6 @@
 # Section 118: Fines to be paid to territorial authority instituting prosecution
 
-- **(1)** Subject to subsection (2), where a person is convicted of an offence under section 109 and the court imposes a fine, the court shall, if the information for that offence was laid on behalf of a territorial authority, order that the fine be paid to that territorial authority.
+- **(1)** Subject to subsection (2), where a person is convicted of an offence under section 109 and the court imposes a fine, the court shall, if the charging document for that offence was filed on behalf of a territorial authority, order that the fine be paid to that territorial authority.
 
 - **(2)** There shall be deducted from every amount payable to a territorial authority under subsection (1), a sum equal to 10% thereof, and that sum shall be credited to a Crown Bank Account.
 
@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 118(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 118(2): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
