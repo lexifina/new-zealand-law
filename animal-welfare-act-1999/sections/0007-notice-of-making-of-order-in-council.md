@@ -8,4 +8,8 @@
 
   - **(c)** give such other public notice of the making of that Order in Council as the Minister thinks fit.
 
-- **(2)** Despite subsection (1), the publication in accordance with the Acts and Regulations Publication Act 1989 of any Order in Council made under this section is deemed for all purposes to be notice thereof to all persons concerned, and in any prosecution under this Act the liability of the accused is to be determined accordingly.
+- **(2)** Despite subsection (1), the publication in accordance with the Acts and Regulations Publication Act 1989 of any Order in Council made under this section is deemed for all purposes to be notice thereof to all persons concerned, and in any prosecution under this Act the liability of the defendant is to be determined accordingly.
+
+## History
+
+- Section 7(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

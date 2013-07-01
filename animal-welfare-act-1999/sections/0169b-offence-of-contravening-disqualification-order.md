@@ -2,7 +2,7 @@
 
 - **(1)** A person commits an offence who, in contravention of an order made under section 169(1), becomes the owner of, or exercises authority in respect of, an animal or animals of a particular kind or description to which the order relates.
 
-- **(2)** A person who commits an offence against subsection (1) is liable on summary conviction,—
+- **(2)** A person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $75,000 or to both:
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 169B: inserted, on 7 July 2010, by section 7 of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 169B(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

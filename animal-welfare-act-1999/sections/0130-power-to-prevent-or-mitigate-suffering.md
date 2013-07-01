@@ -8,7 +8,7 @@
 
 - **(2)** A person commits an offence who, without reasonable excuse, refuses or fails to comply with any requirement of an inspector under subsection (1)(b).
 
-- **(3)** A person who commits an offence against subsection (2) is liable on summary conviction,—
+- **(3)** A person who commits an offence against subsection (2) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $5,000; or
 
@@ -18,3 +18,4 @@
 
 - Section 130(1)(a): amended, on 1 October 2012, by section 195(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 130(1)(b): amended, on 1 October 2012, by section 195(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 130(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -10,7 +10,7 @@
 
 - **(3)** If any person, without reasonable excuse, refuses or fails to comply with a request made under subsection (1) or subsection (2) and persists in the refusal or failure after being warned by the inspector of the provisions of this subsection, any inspector who is a constable may arrest that person without warrant.
 
-- **(4)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $900 who, without reasonable excuse,—
+- **(4)** Every person commits an offence and is liable on conviction to a fine not exceeding $900 who, without reasonable excuse,—
 
   - **(a)** refuses or fails to comply with a request made under subsection (1) or subsection (2); or
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 157(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 157(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

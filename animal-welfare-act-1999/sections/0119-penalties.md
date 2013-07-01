@@ -1,7 +1,11 @@
 # Section 119: Penalties
 
-A person who commits an offence against section 82(2) or section 83(2) or section 85(7) is liable on summary conviction,—
+A person who commits an offence against section 82(2) or section 83(2) or section 85(7) is liable on conviction,—
 
 - **(a)** in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; and
 
 - **(b)** in the case of a body corporate, to a fine not exceeding $125,000.
+
+## History
+
+- Section 119: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
