@@ -290,7 +290,7 @@
 - [Section 90: Recovery of payments made in error](sections/0090-recovery-of-payments-made-in-error.md)
 - [Section 91: Pensions not to be taken into account in assessing compensation or damages](sections/0091-pensions-not-to-be-taken-into-account-in-assessing-compensation-or-dam.md)
 - [Section 92: Offences](sections/0092-offences.md)
-- [Section 93: Proceedings for offences](sections/0093-proceedings-for-offences.md)
+- [Section 93: Time for filing charge](sections/0093-time-for-filing-charge.md)
 - [Section 94: Money payable out of Crown Bank Account](sections/0094-money-payable-out-of-crown-bank-account.md)
 - [Section 95: Power to extend Parts 4 and 5 to future wars](sections/0095-power-to-extend-parts-4-and-5-to-future-wars.md)
 - [Section 96: Regulations](sections/0096-regulations.md)

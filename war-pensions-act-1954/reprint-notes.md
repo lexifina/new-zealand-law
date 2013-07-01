@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the War Pensions Act 1954.
-The reprint incorporates all the amendments to the Act as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,6 +83,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013
 
 War Pensions (Indexation—Budget Measures) Amendment Act 2012
+
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 War Pensions Amendment Act (No 2) 2010
 
@@ -181,5 +183,3 @@ War Pensions Amendment Act 1961 (1961 No 7)
 War Pensions Amendment Act 1960 (1960 No 14)
 
 War Pensions Amendment Act 1958 (1958 No 45)
-
-Summary Proceedings Act 1957 (1957 No 87): section 214(1)
