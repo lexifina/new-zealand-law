@@ -28,7 +28,7 @@
 
   - **(m)** makes or procures to be made to any employee, or to any agent of the Corporation, or in any document delivered to any such employee or agent, any false statement respecting the age or occupation of any person, or respecting any other matter on which the charge for any ticket is dependent,—
 
-  that person commits an offence and shall, in respect of each offence, be liable on summary conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
+  that person commits an offence and shall, in respect of each offence, be liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
 
 - **(2)** If any person knowingly does, or causes or procures to be done, any of the following things,—
 
@@ -40,8 +40,10 @@
 
   - **(d)** neglects to shut any gate or slip panel in any fence forming the boundary of, or upon adjoining, any railway,—
 
-  that person commits an offence and shall, in respect of each offence, be liable on summary conviction to a fine not exceeding $500.
+  that person commits an offence and shall, in respect of each offence, be liable on conviction to a fine not exceeding $500.
 
 ## History
 
+- Section 115(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 115(1)(m): amended, on 16 December 1983, by section 5 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
+- Section 115(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
