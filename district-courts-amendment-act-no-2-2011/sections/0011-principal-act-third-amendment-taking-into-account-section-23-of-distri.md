@@ -10,8 +10,8 @@
 
   - **(d)** subsection (2) of this section is repealed.
 
-- **(2)** If section 23 of the District Courts Amendment Act 2011 is in force on the date that this section comes into force,—
+- **(2)**
 
-  - **(a)** section 84O(6) of the principal Act is amended by omitting on an information and substituting before a Judge alone in relation to a charge; and
+## History
 
-  - **(b)** subsection (1) of this section is repealed.
+- Section 11(2): repealed, on 1 July 2013, by section 11(1)(d).

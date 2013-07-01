@@ -6,4 +6,8 @@
 
   - **(b)** subsection (2) is repealed.
 
-- **(2)** If section 23 of the District Courts Amendment Act 2011 is in force on the date that this section comes into force, this section is repealed immediately after it has come into force.
+- **(2)**
+
+## History
+
+- Section 10(2): repealed, on 1 July 2013, by section 10(1)(b).

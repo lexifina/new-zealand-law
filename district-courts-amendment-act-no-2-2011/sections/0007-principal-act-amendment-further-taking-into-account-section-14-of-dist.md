@@ -6,4 +6,8 @@
 
   - **(b)** subsection (2) of this section is repealed.
 
-- **(2)** If section 14 of the District Courts Amendment Act 2011 is in force on the date that this section comes into force, this section is repealed immediately after it has come into force.
+- **(2)**
+
+## History
+
+- Section 7(2): repealed, on 1 July 2013, by section 7(1)(b).

@@ -6,8 +6,8 @@
 
   - **(b)** subsection (2) of this section is repealed.
 
-- **(2)** If section 19 of the District Courts Amendment Act 2011 is in force on the date that this section comes into force,—
+- **(2)**
 
-  - **(a)** section 84K of the principal Act is amended by omitting summary; and
+## History
 
-  - **(b)** subsection (1) of this section is repealed.
+- Section 8(2): repealed, on 1 July 2013, by section 8(1)(b).
