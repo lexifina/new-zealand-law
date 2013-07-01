@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Serious Fraud Office Act 1990.
-The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 

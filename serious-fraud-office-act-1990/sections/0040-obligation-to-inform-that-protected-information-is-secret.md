@@ -6,4 +6,8 @@
 
   - **(b)** that, if the recipient discloses the information pursuant to section 41, the recipient will be bound by the obligation that is imposed by paragraph (a).
 
-- **(2)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who knowingly contravenes this section.
+- **(2)** Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who knowingly contravenes this section.
+
+## History
+
+- Section 40(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -6,7 +6,7 @@
 
   - **(a)** any power conferred by Part 1 or Part 2; or
 
-  - **(b)** any power to authorise, under section 36(2) or section 37(3)(b) or section 39(2)(b), the disclosure of protected information,—
+  - **(b)** any power to authorise, under section 36(2) or section 37(3)﻿(b) or section 39(2)﻿(b), the disclosure of protected information,—
 
   shall be valid unless it is to a designated member and is in writing.
 

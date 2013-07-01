@@ -24,4 +24,8 @@
 
 - **(3)** This section is subject to section 37 and section 39.
 
-- **(4)** Every member of the Serious Fraud Office commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
+- **(4)** Every member of the Serious Fraud Office commits an offence, and is liable on conviction to a fine not exceeding $5,000, who knowingly contravenes this section.
+
+## History
+
+- Section 36(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
