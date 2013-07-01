@@ -2,4 +2,4 @@
 
 - **(1)** If any society carries on or proposes to carry on any operation which is beyond the scope of the objects of the society as defined in its rules, the Registrar may give notice in writing to the society not to carry on that operation.
 
-- **(2)** If after the receipt of that notice the society fails or refuses to conform thereto, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding $2 for every day during which that failure or refusal continues, unless he proves that the failure or refusal has taken place without his authority or consent.
+- **(2)** If after the receipt of that notice the society fails or refuses to conform thereto, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 1 pound for every day during which that failure or refusal continues, unless he proves that the failure or refusal has taken place without his authority or consent.

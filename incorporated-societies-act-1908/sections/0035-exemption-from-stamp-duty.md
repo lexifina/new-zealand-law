@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 35 was repealed, as from 1 January 1972, by section 101(1) Stamp and Cheque Duties Act 1971 (1971 No 51).
+- Section 35: repealed, on 1 January 1972, by section 101(1) of the Stamp and Cheque Duties Act 1971 (1971 No 51).

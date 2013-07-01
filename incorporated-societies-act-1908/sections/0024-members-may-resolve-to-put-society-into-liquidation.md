@@ -8,5 +8,4 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 5 November 1971, by section 4 Incorporated Societies Amendment Act 1971 (1971 No 43).
-- Sections 24 to 26 were substituted as from 1 July 1994 by section 3(1) Incorporated Societies Amendment Act 1993 (1993 No 114). *See* section 5 of that Act for the transitional provisions applying to the liquidation of societies.
+- Section 24: replaced, on 1 July 1994, by section 3(1) of the Incorporated Societies Amendment Act 1993 (1993 No 114).

@@ -32,7 +32,7 @@
 - [Section 23B: Information as to compromises with creditors and members](sections/0023b-information-as-to-compromises-with-creditors-and-members.md)
 - [Section 24: Members may resolve to put society into liquidation](sections/0024-members-may-resolve-to-put-society-into-liquidation.md)
 - [Section 25: High Court may put society into liquidation](sections/0025-high-court-may-put-society-into-liquidation.md)
-- [Section 26: Application to Court to appoint liquidator](sections/0026-application-to-court-to-appoint-liquidator.md)
+- [Section 26: Application to court to appoint liquidator](sections/0026-application-to-court-to-appoint-liquidator.md)
 - [Section 27: Division of surplus assets on winding up](sections/0027-division-of-surplus-assets-on-winding-up.md)
 - [Section 28: Dissolution by Registrar](sections/0028-dissolution-by-registrar.md)
 - [Section 29: Corporate body may become member of society](sections/0029-corporate-body-may-become-member-of-society.md)
@@ -49,4 +49,4 @@
 ### Schedules
 
 - [Schedule 1: Application for incorporation](schedules/0001-application-for-incorporation.md)
-- [Schedule 2: Table of fees payable to the Registrar.](schedules/0002-table-of-fees-payable-to-the-registrar.md) *(repealed)*
+- [Schedule 2: Table of fees payable to the Registrar](schedules/0002-table-of-fees-payable-to-the-registrar.md) *(repealed)*

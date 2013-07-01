@@ -6,4 +6,4 @@
 
 - **(3)** Until that notice is given, the society shall be deemed not to have complied with the provisions of this section as to having a registered office.
 
-- **(4)** If any society carries on its operations without having a registered office, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 10¢ for every day during which those operations are carried on.
+- **(4)** If any society carries on its operations without having a registered office, every officer of the society and every member of the committee or other governing body of the society shall be liable to a fine not exceeding 1 shilling for every day during which those operations are carried on.

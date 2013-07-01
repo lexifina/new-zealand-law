@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 22 was substituted, as from 15 December 2005, by section 6 Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 22: replaced, on 15 December 2005, by section 6 of the Incorporated Societies Amendment Act 2005 (2005 No 106).

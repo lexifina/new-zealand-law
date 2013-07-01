@@ -10,4 +10,4 @@ The Registrar, if satisfied that the requirements of this Act have been met, mus
 
 ## History
 
-- Section 8 was substituted, as from 15 December 2005, by section 4 Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 8: replaced, on 15 December 2005, by section 4 of the Incorporated Societies Amendment Act 2005 (2005 No 106).

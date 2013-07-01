@@ -22,6 +22,6 @@
 ## History
 
 - Section 33(1A): inserted, on 7 July 2010, by section 5 of the Incorporated Societies Amendment Act 2010 (2010 No 68).
-- Subsection (2A) was inserted, as from 5 November 1971, by section 7 Incorporated Societies Amendment Act 1971.
-- Subsection (3) was substituted by section 2(1) Incorporated Societies Amendment Act 1953.
-- In subsection (4) the reference to the Consolidated Account was substituted for a reference to the Consolidated Revenue Account (as substituted for a reference to the Consolidated Fund by section 4(4) Public Revenues Amendment Act 1963) by section 114(6) Public Finance Act 1977. The terms Public Account and Consolidated Account were abolished by section 83 Public Finance Act 1989 and are both deemed to be part of the Crown Bank Account.
+- Section 33(2A): inserted, on 5 November 1971, by section 7 of the Incorporated Societies Amendment Act 1971 (1971 No 43).
+- Section 33(3): replaced, on 26 November 1953, by section 2(1) of the Incorporated Societies Amendment Act 1953 (1953 No 80).
+- Section 33(4): amended, on 1 April 1978, pursuant to section 114(6) of the Public Finance Act 1977 (1977 No 65).

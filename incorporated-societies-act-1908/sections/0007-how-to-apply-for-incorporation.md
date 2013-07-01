@@ -26,5 +26,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 April 1954, by section 2(2)(b) Incorporated Societies Amendment Act 1953 by substituting the words prescribed fee for the words fee prescribed in Schedule 2 hereto.
-- Section 7 was substituted, as from 15 December 2005, by section 3 Incorporated Societies Amendment Act 2005 (2005 No 106).
+- Section 7: replaced, on 15 December 2005, by section 3 of the Incorporated Societies Amendment Act 2005 (2005 No 106).

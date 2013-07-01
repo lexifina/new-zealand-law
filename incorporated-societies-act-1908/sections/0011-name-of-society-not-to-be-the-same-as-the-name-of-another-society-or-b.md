@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 11 was substituted, as from 1 December 1951, by section 2 Incorporated Societies Amendment Act 1951 (1951 No 38).
-- Subsection (2) was inserted, as from 14 October 1981, by section 2 Incorporated Societies Amendment Act 1981 (1981 No 41).
+- Section 11: replaced, on 1 December 1951, by section 2 of the Incorporated Societies Amendment Act 1951 (1951 No 38).
+- Section 11(2): inserted, on 14 October 1981, by section 2 of the Incorporated Societies Amendment Act 1981 (1981 No 41).
