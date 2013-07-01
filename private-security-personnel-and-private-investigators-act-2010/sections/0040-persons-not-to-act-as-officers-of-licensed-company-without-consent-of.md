@@ -12,6 +12,11 @@
 
   - **(b)** no ground of disqualification under section 62 applies to the officer or, if 1 or more grounds do apply, that this does not make the company unsuitable to hold the licence.
 
-- **(5)** Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+- **(5)** Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-- **(6)** Every licensee who, being a company, employs any person or permits any person to act as an officer of the company in contravention of subsection (1), commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
+- **(6)** Every licensee who, being a company, employs any person or permits any person to act as an officer of the company in contravention of subsection (1), commits an offence and is liable on conviction to a fine not exceeding $20,000.
+
+## History
+
+- Section 40(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

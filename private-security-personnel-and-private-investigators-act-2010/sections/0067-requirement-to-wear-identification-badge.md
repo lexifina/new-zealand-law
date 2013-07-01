@@ -8,4 +8,8 @@
 
 - **(4)** Despite subsections (1) and (2), no licensee or certificate holder is required to wear an identification badge if the licensee or certificate holder reasonably believes that wearing it would threaten his or her safety or the safety of any person.
 
-- **(5)** A licensee or certificate holder who intentionally contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+- **(5)** A licensee or certificate holder who intentionally contravenes this section commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+## History
+
+- Section 67(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

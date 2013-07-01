@@ -16,4 +16,8 @@
 
   - **(b)** knowingly or recklessly supplies any particulars or evidence that are false in a material respect.
 
-- **(5)** A person who commits an offence under this section is liable on summary conviction to a fine not exceeding $20,000.
+- **(5)** A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
+
+## History
+
+- Section 104(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -12,4 +12,8 @@
 
 - **(2)** A certificate holder must, on demand by any person specified in subsection (1), inform that person of the name and address of the person by whom the holder is employed or engaged as a responsible employee.
 
-- **(3)** A certificate holder who knowingly contravenes subsection (1) or (2) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+- **(3)** A certificate holder who knowingly contravenes subsection (1) or (2) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+## History
+
+- Section 66(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

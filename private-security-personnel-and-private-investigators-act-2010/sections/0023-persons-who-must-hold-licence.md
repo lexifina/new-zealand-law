@@ -16,8 +16,12 @@
 
   - **(g)** a crowd controller.
 
-- **(2)** Every person who contravenes this section commits an offence and is liable on summary conviction,—
+- **(2)** Every person who contravenes this section commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $40,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $60,000.
+
+## History
+
+- Section 23(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
