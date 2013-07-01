@@ -1,7 +1,7 @@
 # Section 16: Expiry of subpart
 
-This subpart expires with the close of 30 June 2013.
+*[repealed]*
 
 ## History
 
-- Section 16: amended, on 30 June 2012, by section 5 of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+- Section 16: repealed, on 1 July 2013, by section 9 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).

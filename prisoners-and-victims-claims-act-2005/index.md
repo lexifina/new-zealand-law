@@ -28,7 +28,7 @@
 - [Section 13: Restriction on awarding of compensation](sections/0013-restriction-on-awarding-of-compensation.md)
 - [Section 14: Guiding considerations for awarding of compensation](sections/0014-guiding-considerations-for-awarding-of-compensation.md)
 - [Section 15: Subpart does not prevent complaints or access to assistance](sections/0015-subpart-does-not-prevent-complaints-or-access-to-assistance.md)
-- [Section 16: Expiry of subpart](sections/0016-expiry-of-subpart.md)
+- [Section 16: Expiry of subpart](sections/0016-expiry-of-subpart.md) *(repealed)*
 
 #### Subpart 2: Victims’ claims
 
@@ -93,38 +93,56 @@
 
 #### Subpart 3: Suspension of limitation periods for certain claims by victims
 
-- [Section 63: Application](sections/0063-application.md)
-- [Section 64: Limitation periods suspended](sections/0064-limitation-periods-suspended.md)
+- [Section 63: Limitation periods to which section 64 applies](sections/0063-limitation-periods-to-which-section-64-applies.md)
+- [Section 64: Limitation periods suspended while offender serving sentence of imprisonment](sections/0064-limitation-periods-suspended-while-offender-serving-sentence-of-impris.md)
+- [Section 64A: Limitation periods to which section 64B applies](sections/0064a-limitation-periods-to-which-section-64b-applies.md)
+- [Section 64B: Limitation periods suspended until standard deadline for filing of victims' claims under this Act](sections/0064b-limitation-periods-suspended-until-standard-deadline-for-filing-of-vic.md)
+
+#### Subpart 4: Specified claims made before 1 July 2013, related compensation, and related victims' claims
+
+> Subpart 4: inserted, on 1 July 2013, by section 15 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+- [Section 64C: Pre-1 July 2013 Act generally continues to apply](sections/0064c-pre-1-july-2013-act-generally-continues-to-apply.md)
 
 ### Part 3: Amendments to other Acts
 
+> Part 3: repealed, on 1 July 2013, by section 16 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+> Heading: repealed, on 1 July 2013, by section 16 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+> Heading: repealed, on 1 July 2013, by section 16 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
 > Heading: repealed, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
+
+> Heading: repealed, on 1 July 2013, by section 16 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+
+> Heading: repealed, on 1 July 2013, by section 16 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 
 
 *Amendment to Human Rights Act 1993*
 
-- [Section 65: Damages](sections/0065-damages.md)
+- [Section 65: Damages](sections/0065-damages.md) *(repealed)*
 
 *Amendments to Legal Services Act 2000*
 
-- [Section 66: Interpretation](sections/0066-interpretation.md)
-- [Section 67: Proceedings for which legal aid may be granted: civil matters](sections/0067-proceedings-for-which-legal-aid-may-be-granted-civil-matters.md)
-- [Section 68: When legal aid may be granted: civil matters](sections/0068-when-legal-aid-may-be-granted-civil-matters.md)
-- [Section 69: Conditions on grant of legal aid](sections/0069-conditions-on-grant-of-legal-aid.md)
-- [Section 70: Maximum grant](sections/0070-maximum-grant.md)
-- [Section 71: Application for amendment to grant of legal aid](sections/0071-application-for-amendment-to-grant-of-legal-aid.md)
-- [Section 72: Regulations](sections/0072-regulations.md)
+- [Section 66: Interpretation](sections/0066-interpretation.md) *(repealed)*
+- [Section 67: Proceedings for which legal aid may be granted: civil matters](sections/0067-proceedings-for-which-legal-aid-may-be-granted-civil-matters.md) *(repealed)*
+- [Section 68: When legal aid may be granted: civil matters](sections/0068-when-legal-aid-may-be-granted-civil-matters.md) *(repealed)*
+- [Section 69: Conditions on grant of legal aid](sections/0069-conditions-on-grant-of-legal-aid.md) *(repealed)*
+- [Section 70: Maximum grant](sections/0070-maximum-grant.md) *(repealed)*
+- [Section 71: Application for amendment to grant of legal aid](sections/0071-application-for-amendment-to-grant-of-legal-aid.md) *(repealed)*
+- [Section 72: Regulations](sections/0072-regulations.md) *(repealed)*
 
 *Amendment to Limitation Act 1950*
 
-- [Section 73: Limitation of actions of contract and tort, and certain other actions](sections/0073-limitation-of-actions-of-contract-and-tort-and-certain-other-actions.md)
+- [Section 73: Limitation of actions of contract and tort, and certain other actions](sections/0073-limitation-of-actions-of-contract-and-tort-and-certain-other-actions.md) *(repealed)*
 
 *Amendments to Privacy Act 1993*
 
-- [Section 74: Damages](sections/0074-damages.md)
-- [Section 75: Schedule 5 amended](sections/0075-schedule-5-amended.md)
+- [Section 74: Damages](sections/0074-damages.md) *(repealed)*
+- [Section 75: Schedule 5 amended](sections/0075-schedule-5-amended.md) *(repealed)*
 
 *Amendments to Victims’ Rights Act 2002*
 
-- [Section 76: Police to give information about right to ask for notice and appointment of representative](sections/0076-police-to-give-information-about-right-to-ask-for-notice-and-appointme.md)
-- [Section 77: New section 33A inserted](sections/0077-new-section-33a-inserted.md)
+- [Section 76: Police to give information about right to ask for notice and appointment of representative](sections/0076-police-to-give-information-about-right-to-ask-for-notice-and-appointme.md) *(repealed)*
+- [Section 77: New section 33A inserted](sections/0077-new-section-33a-inserted.md) *(repealed)*

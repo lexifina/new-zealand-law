@@ -4,17 +4,17 @@
 
   - **(a)** in satisfaction of a court's or tribunal's final judgment—
 
-    - **(i)** on a specified claim made before 1 July 2013; and
+    - **(i)** on a specified claim; and
 
-    - **(ii)** given after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2013; or
+    - **(ii)** given after the commencement, on 4 June 2005, of this Act; or
 
   - **(b)** as, or as part of, an out-of-court final settlement—
 
-    - **(i)** of a specified claim made before 1 July 2013; and
+    - **(i)** of a specified claim; and
 
-    - **(ii)** concluded after the commencement, on 4 June 2005, of this Act, and either before, on, or after 1 July 2013.
+    - **(ii)** concluded after the commencement, on 4 June 2005, of this Act.
 
-- **(2)** For the purposes of subsection (1)(a), a judgment of a court or tribunal (whether at first instance or on appeal) is final—
+- **(2)** For the purposes of subsection (1)﻿(a), a judgment of a court or tribunal (whether at first instance or on appeal) is final—
 
   - **(a)** when the time for filing appeals against the judgment expires and no appeals of that kind have been filed; or
 
@@ -28,7 +28,7 @@
 
   - **(c)** when all appeals against the judgment have been withdrawn or finally determined.
 
-- **(3)** Nothing in subsection (1)(b) applies to an out-of-court final settlement of a specified claim containing a provision to the effect that it is a settlement that is not subject to this subpart.
+- **(3)** Nothing in subsection (1)﻿(b) applies to an out-of-court final settlement of a specified claim containing a provision to the effect that it is a settlement that is not subject to this subpart.
 
 - **(4)** Subsection (1) applies even if that money is also—
 
@@ -42,10 +42,10 @@
 
 ## History
 
-- Section 17(1)(a): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
-- Section 17(1)(a)(i): amended, on 30 June 2012, by section 8 of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
-- Section 17(1)(a)(ii): amended, on 30 June 2012, by section 8 of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
-- Section 17(1)(b): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
-- Section 17(1)(b)(i): amended, on 30 June 2012, by section 8 of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
-- Section 17(1)(b)(ii): amended, on 30 June 2012, by section 8 of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
+- Section 17(1)﻿(a): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(1)﻿(a)﻿(i): amended, on 1 July 2013, by section 10(1) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 17(1)﻿(a)﻿(ii): amended, on 1 July 2013, by section 10(2) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 17(1)﻿(b): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(1)﻿(b)﻿(i): amended, on 1 July 2013, by section 10(3) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 17(1)﻿(b)﻿(ii): amended, on 1 July 2013, by section 10(4) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 17(5): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

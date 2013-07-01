@@ -12,7 +12,7 @@
 
   - **(c)** must pay into the account, for the benefit of the relevant accused or offender, any interest payable by it on the account and that is not retained under paragraph (b).
 
-- **(4)** The arrangement in subsection (3)(a) is the only permitted and required investment of the money in the account.
+- **(4)** The arrangement in subsection (3)﻿(a) is the only permitted and required investment of the money in the account.
 
 - **(5)** The account must be audited by a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) at the times and in the manner (if any) prescribed by regulations made under section 57.
 

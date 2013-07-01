@@ -1,6 +1,6 @@
 # Section 25: Access to records of the Court Martial proceedings, etc, to identify, and ascertain contact details of, victims
 
-- **(1)** This section applies to a document or record specified in section 35(2)(c) or (d), requested under section 24(3), and that the Judge Advocate General considers, and has advised the Secretary, should not be disclosed for reasons of security.
+- **(1)** This section applies to a document or record specified in section 35(2)﻿(c) or (d), requested under section 24(3), and that the Judge Advocate General considers, and has advised the Secretary, should not be disclosed for reasons of security.
 
 - **(2)** The Secretary cannot access or search, inspect, and take or be issued with copies or extracts from, the document or record.
 

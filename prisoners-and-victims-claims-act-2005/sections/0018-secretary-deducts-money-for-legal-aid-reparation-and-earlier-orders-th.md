@@ -32,7 +32,7 @@
 
   - **(a)** an order under section 106, section 108, or section 110 of the Sentencing Act 2002; or
 
-  - **(b)** an order under section 84(1)(b) of the Children, Young Persons, and Their Families Act 1989; or
+  - **(b)** an order under section 84(1)﻿(b) of the Children, Young Persons, and Their Families Act 1989; or
 
   - **(c)** an order under section 283(f) or (g) of the Children, Young Persons, and Their Families Act 1989; or
 
@@ -42,7 +42,7 @@
 
     - **(ii)** is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of Part 3 of the Summary Proceedings Act 1957.
 
-- **(3)** Subsection (1)(b) applies regardless of the conditions of a relevant sentence of reparation or order of reparation, for example, any conditions in respect of the following matters:
+- **(3)** Subsection (1)﻿(b) applies regardless of the conditions of a relevant sentence of reparation or order of reparation, for example, any conditions in respect of the following matters:
 
   - **(a)** whether the total amount of reparation to be paid is to be paid in 1 lump sum or in instalments:
 
@@ -52,6 +52,6 @@
 
 ## History
 
-- Section 18(1)(a)(i): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
-- Section 18(1)(a)(iii): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 18(1)﻿(a)﻿(i): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 18(1)﻿(a)﻿(iii): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 18(2) *order of reparation* paragraph (d): replaced, on 13 February 2012, by section 4 of the Prisoners' and Victims' Claims Amendment Act 2011 (2011 No 43).

@@ -14,10 +14,10 @@
 
   - **(b)** are or may be relevant to that purpose.
 
-- **(4)** Those court documents or records include the ones specified in section 35(2)(a) to (d).
+- **(4)** Those court documents or records include the ones specified in section 35(2)﻿(a) to (d).
 
 - **(5)** The Secretary is not required by this section to take steps to ascertain the contact details of a person if the Secretary believes on reasonable grounds that a limitation defence could be pleaded successfully in response to a victim’s claim made by that person.
 
 ## History
 
-- Section 24(3)(a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 24(3)﻿(a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

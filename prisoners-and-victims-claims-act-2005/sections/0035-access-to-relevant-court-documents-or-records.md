@@ -8,7 +8,7 @@
 
 - **(2)** Those court documents or records include—
 
-  - **(a)** criminal records kept under section 71 of the Summary Proceedings Act 1957, including—
+  - **(a)** criminal records kept under section 184 of the Criminal Procedure Act 2011, including—
 
     - **(i)** a reserved decision entered in those records; and
 
@@ -16,7 +16,7 @@
 
   - **(b)** documents referred to in the Criminal Proceedings (Search of Court Records) Rules 1974, including—
 
-    - **(i)** the register of persons committed for trial and sentence, the register commonly known as the Return of Prisoners Tried and Sentenced, and the indexes to those registers; and
+    - **(i)** the register of persons to be tried or sentenced, the register commonly known as the Return of Prisoners Tried and Sentenced, and the indexes to those registers; and
 
     - **(ii)** a file, or part of a file, or document relating to a criminal proceeding; and
 
@@ -26,6 +26,8 @@
 
 ## History
 
-- Section 35(1)(a): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
-- Section 35(2)(c): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
-- Section 35(2)(d): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 35(1)﻿(a): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 35(2)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(2)﻿(b)﻿(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(2)﻿(c): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 35(2)﻿(d): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

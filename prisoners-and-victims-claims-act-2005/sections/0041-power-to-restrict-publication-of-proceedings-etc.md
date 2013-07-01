@@ -30,7 +30,7 @@
 
 - **(4)** Every application to the Tribunal for an order or direction under this section may be heard in public or in chambers.
 
-- **(5)** An order or direction under subsection (1)(a) or (b) or (c)—
+- **(5)** An order or direction under subsection (1)﻿(a) or (b) or (c)—
 
   - **(a)** may be made or given for a limited period or permanently; and
 

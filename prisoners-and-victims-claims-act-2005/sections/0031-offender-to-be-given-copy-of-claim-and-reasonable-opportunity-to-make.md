@@ -16,6 +16,6 @@
 
   - **(b)** within a further period the Tribunal is satisfied, on an application for the purpose before the expiry of that 60-day period, is justified by exceptional circumstances.
 
-- **(5)** In determining under subsection (4)(b) whether it is satisfied a further period is justified by exceptional circumstances, the Tribunal must have regard to the number and complexity of the victims’ claims filed against the offender.
+- **(5)** In determining under subsection (4)﻿(b) whether it is satisfied a further period is justified by exceptional circumstances, the Tribunal must have regard to the number and complexity of the victims’ claims filed against the offender.
 
 - **(6)** The Tribunal must, as soon as practicable, serve on a victim a copy of all submissions filed by the offender and relating to that victim.

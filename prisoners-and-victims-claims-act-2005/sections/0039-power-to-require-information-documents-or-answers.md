@@ -8,7 +8,7 @@
 
   - **(c)** to appear before the Tribunal, or before a person specified in the notice acting on the Tribunal’s behalf in accordance with the notice, at a time and place specified in the notice, and answer questions related to matters specified in the notice.
 
-- **(2)** Information required by a notice under subsection (1)(a) must be given in writing and,—
+- **(2)** Information required by a notice under subsection (1)﻿(a) must be given in writing and,—
 
   - **(a)** if given by a natural person, must be signed by the person; and
 
@@ -22,4 +22,8 @@
 
   - **(b)** the manner in which information or documents of that kind may be made available.
 
-- **(5)** Every person commits an offence against this section, and is liable on summary conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under subsection (1), or fails to answer a question asked under the notice.
+- **(5)** Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $1,000, who, without reasonable excuse, fails to comply with a notice under subsection (1), or fails to answer a question asked under the notice.
+
+## History
+
+- Section 39(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

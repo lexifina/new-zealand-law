@@ -6,7 +6,7 @@
 
     - **(i)** before or after the commencement of this Act; and
 
-    - **(ii)** affecting the person as a person under control or supervision; and
+    - **(ii)** affecting the person as (including, without limitation, by making the person) a person under control or supervision; and
 
   - **(b)** a breach of, or interference with, a specified right (the **right concerned**) or, if subpart 2 of Part 2 applies, the law relating to liabilities in tort.
 
@@ -25,3 +25,7 @@
   - **(a)** section 3(1) of the Corrections Act 2004; or
 
   - **(b)** section 2(1) of the Penal Institutions Act 1954.
+
+## History
+
+- Section 6(1)﻿(a)﻿(ii): amended (with effect on 4 June 2005), on 1 July 2013, by section 7 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
