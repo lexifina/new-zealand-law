@@ -20,6 +20,10 @@
 
 - **(4)** The trustee or statutory supervisor must comply with the direction.
 
-- **(5)** A person who fails, without reasonable excuse, to comply with a direction commits an offence and is liable on summary conviction to a fine not exceeding $200,000.
+- **(5)** A person who fails, without reasonable excuse, to comply with a direction commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
 - **(6)** To avoid doubt, the fact that the FMA has not given a direction under this section does not affect the FMA's ability to apply for orders under sections 41, 42, and 50.
+
+## History
+
+- Section 49(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

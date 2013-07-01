@@ -14,7 +14,7 @@
 
   - **(c)** must specify a reasonable time within which the documents must be provided.
 
-- **(5)** A person who, without reasonable excuse, fails to comply with a notice under this section commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+- **(5)** A person who, without reasonable excuse, fails to comply with a notice under this section commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
 - **(6)** A document provided pursuant to a notice under this section may be used only for the purpose of—
 
@@ -22,4 +22,9 @@
 
   - **(b)** performing the functions of the statutory supervisor in respect of the affected retirement village.
 
-- **(7)** A person who, without reasonable excuse, uses a document provided pursuant to a notice under this section other than for a purpose referred to in subsection (6) commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+- **(7)** A person who, without reasonable excuse, uses a document provided pursuant to a notice under this section other than for a purpose referred to in subsection (6) commits an offence and is liable on conviction to a fine not exceeding $100,000.
+
+## History
+
+- Section 39(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 39(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

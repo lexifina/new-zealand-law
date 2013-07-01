@@ -24,4 +24,8 @@
 
   - **(b)** the person does not hold a licence that covers the retirement village.
 
-- **(5)** A person who commits an offence under this section is liable on summary conviction to a fine not exceeding $300,000.
+- **(5)** A person who commits an offence under this section is liable on conviction to a fine not exceeding $300,000.
+
+## History
+
+- Section 8(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

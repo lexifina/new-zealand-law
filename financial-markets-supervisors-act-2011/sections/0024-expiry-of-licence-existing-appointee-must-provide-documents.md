@@ -12,11 +12,11 @@
 
   - **(c)** must specify a reasonable time within which the documents must be provided.
 
-- **(4)** A person who, without reasonable excuse, fails to comply with a notice under this section commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+- **(4)** A person who, without reasonable excuse, fails to comply with a notice under this section commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
 - **(5)** A document provided pursuant to a notice under this section may be used only for the purpose of performing the functions of the position referred to in subsection (1) or (2).
 
-- **(6)** A person who, without reasonable excuse, uses a document provided pursuant to a notice under this section other than for the purpose of performing the functions of the position to which the FMA appointee or new appointee has been appointed commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+- **(6)** A person who, without reasonable excuse, uses a document provided pursuant to a notice under this section other than for the purpose of performing the functions of the position to which the FMA appointee or new appointee has been appointed commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
 - **(7)** In this section,—
 
@@ -25,3 +25,8 @@
   **FMA appointee** has the meaning given in section 22(2)(b)
 
   **new appointee** has the meaning given in section 23(4).
+
+## History
+
+- Section 24(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
