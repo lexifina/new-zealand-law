@@ -1,6 +1,6 @@
 # Schedule 2: Property not insured by this Act
 
-*Made under s 21(1)(a)*
+*Made under s 21(1)﻿(a)*
 
 ## 1
 

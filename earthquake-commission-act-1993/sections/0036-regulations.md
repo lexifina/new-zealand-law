@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** specifying any kind of property for the purposes of section 21(1)(b) or exempting any class of residential buildings, residential land, or personal property from any or all of the provisions of this Act:
+  - **(a)** specifying any kind of property for the purposes of section 21(1)﻿(b) or exempting any class of residential buildings, residential land, or personal property from any or all of the provisions of this Act:
 
   - **(b)** prescribing conditions (being contemplated by or additional to those specified in, and not inconsistent with, this Act) upon or subject to which any residential buildings, residential land, or personal property, or class of residential building, residential land, or personal property, are insured under any or all of sections 18 to 20 and 22:
 

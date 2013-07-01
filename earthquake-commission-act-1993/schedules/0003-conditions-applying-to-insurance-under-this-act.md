@@ -1,6 +1,6 @@
 # Schedule 3: Conditions applying to insurance under this Act
 
-*Made under ss 27(a), (b), 28(1)(a), (b), (5)*
+*Made under ss 27(a), (b), 28(1)﻿(a), (b), (5)*
 
 ## 1: Excess
 
