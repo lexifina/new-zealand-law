@@ -14,4 +14,8 @@
 
 - **(4)** A person who ceases to be a gambling inspector must return the person’s warrant of appointment.
 
-- **(5)** A person who fails to comply with subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+- **(5)** A person who fails to comply with subsection (4) commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+## History
+
+- Section 331(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

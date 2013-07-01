@@ -12,7 +12,7 @@
 
   - **(b)** trade or carry on business under any other name, knowing that the name so resembles the name of the Lotteries Commission that it is likely to mislead any person.
 
-- **(3)** A person who contravenes subsection (2) commits an offence and is liable on summary conviction to,—
+- **(3)** A person who contravenes subsection (2) commits an offence and is liable on conviction to,—
 
   - **(a)** in the case of an individual,—
 
@@ -25,3 +25,7 @@
     - **(i)** a fine not exceeding $50,000; and
 
     - **(ii)** in the case of a continuing offence, a further fine not exceeding $5,000 for every day or part of a day during which the offence has continued.
+
+## History
+
+- Section 267(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

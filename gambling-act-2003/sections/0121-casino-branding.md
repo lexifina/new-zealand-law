@@ -14,4 +14,8 @@
 
 - **(4)** This section does not override other laws affecting branding and use of words and get-up.
 
-- **(5)** A person who contravenes subsection (1) or subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(5)** A person who contravenes subsection (1) or subsection (3) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+## History
+
+- Section 121(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

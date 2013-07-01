@@ -26,6 +26,10 @@
 
   - **(c)** pass to the Official Assignee if the licensed promoter or a key person of the licensed promoter is adjudged bankrupt.
 
-- **(5)** A person who knowingly contravenes subsection (3) or subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+- **(5)** A person who knowingly contravenes subsection (3) or subsection (4) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 - **(6)** This section does not prevent money raised by, or paid to, a licensed promoter being paid into the society’s bank account if the payment is permitted by the licensed promoter’s agreement with the society.
+
+## History
+
+- Section 211(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

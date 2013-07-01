@@ -40,8 +40,9 @@
 
   - **(b)** the process to be followed for an appeal under section 209.
 
-- **(6)** A licensed promoter who contravenes subsection (2)(c) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+- **(6)** A licensed promoter who contravenes subsection (2)(c) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 ## History
 
 - Section 203(5): amended, on 15 December 2005, by section 9 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 203(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -26,10 +26,14 @@
 
   - **(c)** are otherwise lawful.
 
-- **(5)** A person who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(5)** A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 - **(6)** To avoid doubt, this section applies whether—
 
   - **(a)** the condition is attached either before or after the money is received by the person concerned; or
 
   - **(b)** any money is actually received by the person concerned.
+
+## History
+
+- Section 118(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

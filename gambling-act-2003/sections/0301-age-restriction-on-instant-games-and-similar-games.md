@@ -22,12 +22,17 @@
 
 - **(6)** Every person who commits an offence—
 
-  - **(a)** against subsection (1) is liable on summary conviction to a fine not exceeding $500:
+  - **(a)** against subsection (1) is liable on conviction to a fine not exceeding $500:
 
-  - **(b)** against subsection (2) or subsection (3) is liable on summary conviction to a fine not exceeding $1,000.
+  - **(b)** against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $1,000.
 
 - **(7)** A notice issued by the Minister under subsection (1)(c)—
 
   - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
 
   - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+
+## History
+
+- Section 301(6)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 301(6)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -12,7 +12,7 @@
 
 - **(4)** If a person persists in failing to give particulars or, without reasonable excuse, fails to provide satisfactory verification of those particulars after having received a warning under subsection (3), a constable may arrest the person without warrant.
 
-- **(5)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $500, who—
+- **(5)** Every person commits an offence and is liable on conviction to a fine not exceeding $500, who—
 
   - **(a)** fails to give particulars if required to do so; or
 
@@ -28,3 +28,4 @@
 - Section 304(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 304(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 304(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 304(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

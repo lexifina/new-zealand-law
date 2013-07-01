@@ -6,7 +6,7 @@
 
   - **(b)** under any other name, knowing that the name so resembles a product name specified in subsection (3) that it is likely to mislead any person.
 
-- **(2)** A person who contravenes subsection (1) commits an offence and is liable on summary conviction to,—
+- **(2)** A person who contravenes subsection (1) commits an offence and is liable on conviction to,—
 
   - **(a)** in the case of an individual, a fine not exceeding $5,000:
 
@@ -19,3 +19,7 @@
 - **(3)** The specified product names are Lotto Combo, Instant Kiwi, and Golden Kiwi.
 
 - **(4)** Nothing in this section prevents the use by any person of the words Lotto, Combo, Instant, Golden, or Kiwi separately.
+
+## History
+
+- Section 268(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -16,4 +16,8 @@
 
   - **(d)** an employee or class of employee of the Department specified by the Secretary.
 
-- **(3)** A person who fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+- **(3)** A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+## History
+
+- Section 348(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

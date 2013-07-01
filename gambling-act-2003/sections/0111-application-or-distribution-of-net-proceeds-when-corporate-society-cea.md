@@ -10,4 +10,8 @@
 
     - **(ii)** the final application or distribution of net proceeds from class 4 gambling under this section.
 
-- **(2)** A corporate society that fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(2)** A corporate society that fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+## History
+
+- Section 111(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

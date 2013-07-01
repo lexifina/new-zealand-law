@@ -16,6 +16,11 @@
 
 - **(4)** Every person who commits an offence—
 
-  - **(a)** against subsection (1) is liable on conviction on indictment to a term of imprisonment not exceeding 3 years or to a fine not exceeding $100,000:
+  - **(a)** against subsection (1) is liable on conviction to a term of imprisonment not exceeding 3 years or to a fine not exceeding $100,000:
 
-  - **(b)** against subsection (2) or subsection (3) is liable on conviction on indictment to a term of imprisonment not exceeding 1 year or to a fine not exceeding $50,000.
+  - **(b)** against subsection (2) or subsection (3) is liable on conviction to a term of imprisonment not exceeding 1 year or to a fine not exceeding $50,000.
+
+## History
+
+- Section 353(4)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 353(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

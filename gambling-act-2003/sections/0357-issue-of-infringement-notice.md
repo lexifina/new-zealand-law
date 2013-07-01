@@ -8,7 +8,7 @@
 
   - **(b)** by sending it, or a copy of it, by post addressed to the person at his or her last known place of residence or business or postal address.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice that is sent to a person by post under subsection (2)(b) is served on the person when it would have been delivered in the ordinary course of post.
+- **(3)** An infringement notice that is sent to a person by post under subsection (2)(b) is served on the person when it would have been delivered in the ordinary course of post.
 
 - **(4)** An infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 357(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 357(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -18,4 +18,8 @@
 
 - **(3)** A person must not apply for, or obtain, a licensed promoter’s licence knowing that the person is not eligible to do so.
 
-- **(4)** A person who contravenes subsection (3) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+- **(4)** A person who contravenes subsection (3) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+## History
+
+- Section 191(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
