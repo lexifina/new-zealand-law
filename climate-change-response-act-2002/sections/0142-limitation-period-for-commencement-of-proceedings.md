@@ -1,13 +1,13 @@
 # Section 142: Limitation period for commencement of proceedings
 
-Despite section 14 of the Summary Proceedings Act 1957, an information for an offence against—
+- **(1)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, the limitation period in respect of an offence against—
 
-- **(a)** section 131 or 132(1)(a), (b), (g), (h), or (i) may be laid at any time within 2 years from the time when the matter of the information arose:
+  - **(a)** section 131 or 132(1)(a), (b), (g), (h), or (i) ends on the date that is 2 years from the date on which the offence was committed:
 
-- **(b)** section 129, 130, or 132(1)(c) to (f) may be commenced at any time within 7 years from the time when the matter of the information arose.
+  - **(b)** section 129, 130, or 132(1)(c) to (f) ends on the date that is 7 years from the date on which the offence was committed.
+
+- **(2)** Nothing in subsection (1) affects the application of section 25 of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
 
 ## History
 
-- Section 142: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 142(a): amended, on 1 January 2013, by section 57(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 142(b): amended, on 1 January 2013, by section 57(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 142: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

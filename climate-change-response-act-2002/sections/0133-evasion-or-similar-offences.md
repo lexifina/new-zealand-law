@@ -20,7 +20,7 @@
 
   - **(e)** provides altered, false, incomplete, or misleading information (including emissions returns) to the Minister or the EPA or any other person in respect of a matter in this Part and Part 5.
 
-- **(2)** Every person who commits an offence against subsection (1) is liable on conviction on indictment to—
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction to—
 
   - **(a)** imprisonment for a term not exceeding 5 years; or
 
@@ -37,3 +37,4 @@
 - Section 133(1)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 133(1)(e): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 133(1)(e): amended, on 8 December 2009, by section 44(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 133(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

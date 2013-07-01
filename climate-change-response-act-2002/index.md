@@ -445,10 +445,10 @@
 
 > Subpart 2: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-- [Section 198: Registration as participant by purchasers of jet fuel](sections/0198-registration-as-participant-by-purchasers-of-jet-fuel.md)
+- [Section 198: Registration as participant by purchasers of obligation fuel](sections/0198-registration-as-participant-by-purchasers-of-obligation-fuel.md)
 - [Section 199: Historical information sufficient to satisfy EPA](sections/0199-historical-information-sufficient-to-satisfy-epa.md)
-- [Section 200: Effect of purchasing less than the threshold level of obligation jet fuel](sections/0200-effect-of-purchasing-less-than-the-threshold-level-of-obligation-jet-f.md)
-- [Section 201: Effect of registration by purchasers of jet fuel](sections/0201-effect-of-registration-by-purchasers-of-jet-fuel.md)
+- [Section 200: Effect of purchasing less than threshold level of obligation fuel](sections/0200-effect-of-purchasing-less-than-threshold-level-of-obligation-fuel.md)
+- [Section 201: Effect of registration by purchasers of obligation fuel](sections/0201-effect-of-registration-by-purchasers-of-obligation-fuel.md)
 - [Section 202: Activities added to Part 2 of Schedule 3](sections/0202-activities-added-to-part-2-of-schedule-3.md)
 - [Section 203: Treatment of obligation fuels](sections/0203-treatment-of-obligation-fuels.md)
 

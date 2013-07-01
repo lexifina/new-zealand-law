@@ -10,7 +10,9 @@
 
   - **(b)** applies subject to sections 2C(3), 217 to 221, and 63A, 64A, 178A, and 178B.
 
-- **(2)** Part 1 of Schedule 3 and Parts 1 and 3 of Schedule 4 apply on and after 1 January 2008.
+- **(2)** Part 1 of Schedule 3 and Part 1 of Schedule 4 apply on and after 1 January 2008.
+
+- **(2A)** Part 3 of Schedule 4 applies on and after 1 July 2013.
 
 - **(3)** Subpart 1 of Part 2 of Schedule 3 and Part 4 of Schedule 4 apply on and after 1 January 2009.
 
@@ -55,6 +57,8 @@
 - Section 2A: inserted, on 26 September 2008, by section 4 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 2A(1): substituted, on 8 December 2009, by section 4(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(1)(b): amended, on 1 January 2013, by section 4(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 2A(2): amended, on 1 July 2013, by section 4(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 2A(2A): inserted, on 1 July 2013, by section 4(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(3): amended, on 1 January 2013, by section 4(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 2A(5): amended, on 8 December 2009, by section 4(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 2A(6): amended, on 8 December 2009, by section 4(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

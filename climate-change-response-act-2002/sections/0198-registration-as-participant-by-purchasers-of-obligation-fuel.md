@@ -1,4 +1,4 @@
-# Section 198: Registration as participant by purchasers of jet fuel
+# Section 198: Registration as participant by purchasers of obligation fuel
 
 - **(1)** An application under section 57 to be registered as a participant in respect of an activity listed in Part 3 of Schedule 4 may be submitted to the EPA at any time.
 
@@ -17,6 +17,7 @@
 ## History
 
 - Section 198: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 198 heading: amended, on 1 July 2013, by section 89 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 198(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 198(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 198(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

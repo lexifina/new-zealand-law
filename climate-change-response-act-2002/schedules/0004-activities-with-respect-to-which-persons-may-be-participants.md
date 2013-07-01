@@ -60,9 +60,11 @@ Destroying hydrofluorocarbons or perfluorocarbons where any prescribed threshold
 
 ### Part 3: Liquid fossil fuels
 
-### (applies, subject to sections 218, 219, and 221, on and after 1 January 2008)
+### (applies on and after 1 July 2013)
 
-Purchasing obligation jet fuel from 1 or more participants who carry out an activity listed in Part 2 of Schedule 3, if the obligation jet fuel purchased exceeds 10 million litres per year.
+> Schedule 4 Part 3: replaced, on 1 July 2013, by section 102(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+Purchasing obligation fuel from 1 or more participants who carry out an activity listed in Part 2 of Schedule 3 where any prescribed threshold is met.
 
 ### Part 4: Stationary energy
 

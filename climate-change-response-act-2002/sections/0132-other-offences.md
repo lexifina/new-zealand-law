@@ -28,7 +28,7 @@
 
   - **(i)** refuses to provide information that an enforcement officer has demanded from that person under section 100(2)(d).
 
-- **(2)** Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+- **(2)** Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $25,000; or
 
@@ -42,3 +42,4 @@
 - Section 132(1)(e): substituted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(1)(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 132(1)(f): amended, on 8 December 2009, by section 43(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
