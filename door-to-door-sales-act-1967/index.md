@@ -20,7 +20,7 @@
 - [Section 12: No contracting out](sections/0012-no-contracting-out.md)
 - [Section 13: Application of section 44 of the Mercantile Law Act 1908](sections/0013-application-of-section-44-of-the-mercantile-law-act-1908.md)
 - [Section 14: Offences](sections/0014-offences.md)
-- [Section 15: Time for laying information](sections/0015-time-for-laying-information.md)
+- [Section 15: Time for filing charging document](sections/0015-time-for-filing-charging-document.md)
 - [Section 16: Application](sections/0016-application.md)
 
 ### Schedules
