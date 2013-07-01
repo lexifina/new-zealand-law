@@ -26,6 +26,13 @@
 
   - **(d)** the court may from time to time, in its discretion, extend any time fixed by it under paragraph (c)(ii).
 
+- **(5)** In subsection (3),—
+
+  - **(a)** section 31 of the Bail Act 2000 must be read as it read immediately before section 7 of the Bail Amendment Act 2011 came into force; and
+
+  - **(b)** section 49 of the Bail Act 2000 must be read as it read immediately before the commencement date as defined in section 394 of the Criminal Procedure Act 2011.
+
 ## History
 
 - Section 23(3): substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 23(5): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

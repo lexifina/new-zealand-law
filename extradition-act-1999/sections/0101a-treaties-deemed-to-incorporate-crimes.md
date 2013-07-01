@@ -22,7 +22,9 @@
 
   - **(h)** section 21 of the Mercenary Activities (Prohibition) Act 2004:
 
-  - **(i)** section 145C of the Films, Videos, and Publications Classification Act 1993.
+  - **(i)** section 145C of the Films, Videos, and Publications Classification Act 1993:
+
+  - **(j)** section 13 of the Cultural Property (Protection in Armed Conflict) Act 2012.
 
 ## History
 
@@ -34,3 +36,4 @@
 - Section 101A(2)(ga): added, on 5 December 2002, by section 76 of the Terrorism Suppression Act 2002 (2002 No 34).
 - Section 101A(2)(h): added, on 22 October 2004, by section 22 of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
 - Section 101A(2)(i): added, on 22 February 2005, by section 34(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 101A(2)(j): inserted, on 1 July 2013, by section 45 of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).

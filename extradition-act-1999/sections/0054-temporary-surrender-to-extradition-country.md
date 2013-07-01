@@ -10,7 +10,7 @@
 
 - **(2)** If this subsection applies, the court must—
 
-  - **(a)** issue a warrant for the detention of the person in a prison or other place authorised in accordance with section 52 of this Act or section 184T(3) of the Summary Proceedings Act 1957 pending the surrender of the person to the extradition country or the person's discharge according to law; and
+  - **(a)** issue a warrant for the detention of the person in a prison or other place authorised in accordance with section 52 of this Act or section 169 of the Criminal Procedure Act 2011 pending the surrender of the person to the extradition country or the person's discharge according to law; and
 
   - **(b)** record in writing the extradition offence or extradition offences in relation to which the court has determined that the person is eligible for surrender; and
 
@@ -51,7 +51,7 @@
 ## History
 
 - Section 54(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 54(2)(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 54(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54(2)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 54(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 54(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

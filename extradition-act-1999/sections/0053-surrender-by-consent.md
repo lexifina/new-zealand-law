@@ -8,7 +8,7 @@
 
   - **(b)** if the court is required to refer the case to the Minister under section 48(1),—
 
-    - **(i)** issue a warrant for the detention of the person in a prison or other place authorised in accordance with section 52 of this Act or section 184T(3) of the Summary Proceedings Act 1957 pending surrender; and
+    - **(i)** issue a warrant for the detention of the person in a prison or other place authorised in accordance with section 52 of this Act or section 169 of the Criminal Procedure Act 2011 pending surrender; and
 
     - **(ii)** record in writing the offence or offences in respect of which the person has consented to surrender; and
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 53(2)(b)(i): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 53(2)(b)(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 53(2)(b)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

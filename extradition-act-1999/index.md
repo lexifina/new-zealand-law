@@ -155,8 +155,8 @@
 
 ### Part 8: Appeals against determinations in respect of eligibility for surrender
 
-- [Section 68: Appeal on question of law only by way of case stated](sections/0068-appeal-on-question-of-law-only-by-way-of-case-stated.md)
-- [Section 69: Application to appeal of certain provisions of Summary Proceedings Act 1957 and Bail Act 2000](sections/0069-application-to-appeal-of-certain-provisions-of-summary-proceedings-act.md)
+- [Section 68: Appeal on question of law only](sections/0068-appeal-on-question-of-law-only.md)
+- [Section 69: Application to appeal of Bail Act 2000 and Criminal Procedure Act 2011](sections/0069-application-to-appeal-of-bail-act-2000-and-criminal-procedure-act-2011.md)
 - [Section 70: Custody pending determination of appeal](sections/0070-custody-pending-determination-of-appeal.md)
 - [Section 71: Waiver of rights to apply for habeas corpus or to lodge appeal](sections/0071-waiver-of-rights-to-apply-for-habeas-corpus-or-to-lodge-appeal.md)
 - [Section 72: Powers of court on appeal](sections/0072-powers-of-court-on-appeal.md)
@@ -169,7 +169,7 @@
 - [Section 76: Admissibility of documentary hearsay evidence](sections/0076-admissibility-of-documentary-hearsay-evidence.md)
 - [Section 77: Admission of documents under other enactment or rule of law in New Zealand not affected](sections/0077-admission-of-documents-under-other-enactment-or-rule-of-law-in-new-zea.md)
 - [Section 78: Authentication of overseas documents](sections/0078-authentication-of-overseas-documents.md)
-- [Section 79: Depositions taken in New Zealand for use overseas](sections/0079-depositions-taken-in-new-zealand-for-use-overseas.md)
+- [Section 79: Evidence taken in New Zealand for use overseas](sections/0079-evidence-taken-in-new-zealand-for-use-overseas.md)
 - [Section 80: Effect of certain certificates](sections/0080-effect-of-certain-certificates.md)
 - [Section 81: Order in Council evidence of terms of treaty](sections/0081-order-in-council-evidence-of-terms-of-treaty.md)
 
