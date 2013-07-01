@@ -6,7 +6,7 @@
 
 - **(3)** For the purposes of subsection (2), a person shall be deemed to have committed an infringement offence if—
 
-  - **(a)** that person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of that offence; or
+  - **(a)** that person has been ordered to pay a fine and costs under section 375 of the Criminal Procedure Act 2011, or is deemed to have been so ordered under section 21(5) of the Summary Proceedings Act 1957; or
 
   - **(b)** the infringement fee specified on an infringement notice in respect of that offence and issued to that person under section 66 has been paid.
 
@@ -18,4 +18,5 @@
 
 - Section 21(1): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 21(2): amended, on 1 December 2003, by section 11 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 21(3)(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 21(5): added, on 7 July 2004, by section 4 of the Dog Control Amendment Act 2004 (2004 No 61).

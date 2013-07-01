@@ -20,7 +20,7 @@
 
   - **(b)** is to the effect that to the best of the veterinarian's knowledge and belief, the dog is not a dog listed in Schedule 4.
 
-- **(4)** Every person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+- **(4)** Every person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 - **(5)** Subsection (1) does not apply in respect of—
 
@@ -49,4 +49,5 @@
 ## History
 
 - Section 30A: inserted, on 1 December 2003, by section 17 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 30A(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30A(5)(a): substituted, on 28 June 2006, by section 11 of the Dog Control Amendment Act 2006 (2006 No 23).

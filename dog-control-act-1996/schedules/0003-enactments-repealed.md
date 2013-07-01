@@ -24,11 +24,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Public Bodies Contracts Act 1959 (1959 No 98) (RS Vol 27, p 795)
+### Public Bodies Contracts Act 1959 (1959 No 98) (RS Vol 27, p 795)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Public Finance Act 1989 (1989 No 44) (RS Vol 33, p 419)
+### Public Finance Act 1989 (1989 No 44) (RS Vol 33, p 419)
 
 *Amendment(s) incorporated in the Act(s).*
 

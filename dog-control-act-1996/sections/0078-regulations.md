@@ -16,7 +16,7 @@
 
 - **(2)** Regulations made under paragraph (c) of subsection (1) that relate to a particular breed or cross-breed of dog shall specify, with due particularity, the criteria that are to be used for the purpose of determining whether a dog is of a particular breed or cross-breed.
 
-- **(3)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who keeps or has possession of any dog in contravention of any regulations made under paragraph (c) of subsection (1); and the court shall, on convicting any person of that offence, make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and are unlikely to be repeated.
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who keeps or has possession of any dog in contravention of any regulations made under paragraph (c) of subsection (1); and the court shall, on convicting any person of that offence, make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and are unlikely to be repeated.
 
 - **(4)** Nothing in subsection (3) makes it an offence for any person—
 
@@ -36,4 +36,5 @@
 
 - Section 78(1)(ba): inserted, on 1 December 2003, by section 45(1) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 78(1)(bb): inserted, on 1 December 2003, by section 45(1) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 78(3): amended, on 1 December 2003, by section 45(2) of the Dog Control Amendment Act 2003 (2003 No 119).

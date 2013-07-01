@@ -10,8 +10,9 @@
 
   - **(b)** is in possession of a dog that has been unlawfully released or uplifted from the custody of a person specified in paragraph (a).
 
-- **(2)** Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $3,000.
+- **(2)** Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $3,000.
 
 ## History
 
 - Section 72: substituted, on 1 December 2003, by section 44 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 72(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

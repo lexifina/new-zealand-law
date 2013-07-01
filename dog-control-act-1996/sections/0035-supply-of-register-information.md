@@ -30,7 +30,7 @@
 
 - **(5)** For the purposes of subsection (4), the purposes for which any person shall be entitled to be informed of the name and address of the registered owner of any specified dog shall be,—
 
-  - **(a)** in relation to any information or complaint concerning an offence or alleged offence against the Animal Welfare Act 1999 or this Act or any regulations or bylaws made under this Act:
+  - **(a)** in relation to any charge concerning an offence or alleged offence against the Animal Welfare Act 1999 or this Act or any regulations or bylaws made under this Act:
 
   - **(b)** in relation to any request or claim for costs or compensation in respect of damage to property done or caused, or alleged to have been done or caused, by the dog:
 
@@ -55,5 +55,6 @@
 - Section 35(2)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 35(2)(e): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 35(2)(f): amended, on 28 June 2006, by section 29(6) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 35(5)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(5)(a): amended, on 1 January 2000, pursuant to section 198 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 35(6): added, on 7 July 2004, by section 14(2) of the Dog Control Amendment Act 2004 (2004 No 61).

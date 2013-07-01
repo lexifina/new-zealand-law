@@ -156,4 +156,4 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *working dog* paragraph (b)(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 2 *working dog* paragraph (b)(v): substituted, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+- Section 2 *working dog* paragraph (b)(v): substituted, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).

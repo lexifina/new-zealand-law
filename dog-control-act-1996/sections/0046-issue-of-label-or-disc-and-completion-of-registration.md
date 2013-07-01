@@ -6,8 +6,9 @@
 
 - **(3)** If the authority is satisfied that a current label or disc for any dog has been lost, stolen, damaged, or destroyed, it shall, on receipt of the appropriate fee, issue a replacement label or disc.
 
-- **(4)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who procures or attempts to procure a replacement label or disc for any dog knowing that a current label or disc for that dog has not been lost or stolen.
+- **(4)** Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who procures or attempts to procure a replacement label or disc for any dog knowing that a current label or disc for that dog has not been lost or stolen.
 
 ## History
 
+- Section 46(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(4): amended, on 1 December 2003, by section 27 of the Dog Control Amendment Act 2003 (2003 No 119).

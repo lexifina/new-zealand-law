@@ -16,8 +16,12 @@
 
 - **(6)** As from the lodging of an objection with the territorial authority, and pending the receipt of a further notice upon the determination of the objection, the notice setting out the requirements that are the subject of the objection shall be deemed to be suspended.
 
-- **(7)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, having been served with a notice under this section,—
+- **(7)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who, having been served with a notice under this section,—
 
   - **(a)** fails or neglects to comply with that notice (not being a notice that as been suspended under subsection (6)) within 7 days of its receipt by that person:
 
   - **(b)** fails or neglects to comply with any notice as modified or confirmed by a territorial authority under subsection (3) within the time specified by the territorial authority.
+
+## History
+
+- Section 55(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Dog Control Act 1996.
-The reprint incorporates all the amendments to the Act as at 12 December 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -86,7 +86,9 @@ Biosecurity Law Reform Act 2012 (2012 No 73): section 93
 
 Search and Surveillance Act 2012 (2012 No 24): sections 232, 233
 
-Dog Control (Perro de Presa Canario) Order 2010 (SR 2010/369): clause 3
+Criminal Procedure Act 2011 (2011 No 81): section 413
+
+Dog Control (Perro de Presa Canario) Order 2010
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): section 121(1)
 

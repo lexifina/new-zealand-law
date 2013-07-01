@@ -20,7 +20,7 @@
 
 - **(4)** Where any person has, within 14 days after the date on which the notice under section 26(4) is given to that person in respect of an objection to which subsection (3) of this section refers, lodged an appeal under section 27, subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to the date on which the notice under section 25(4) was given to that person were a reference to the date of the decision of a District Court on that appeal.
 
-- **(5)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who—
+- **(5)** Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who—
 
   - **(a)** fails to comply with subsection (1); or
 
@@ -40,4 +40,5 @@
 - Section 28(2): amended, on 1 December 2003, by section 15(2) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 28(3): amended, on 1 December 2003, by section 15(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 28(4): amended, on 1 December 2003, by section 15(4) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 28(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 28(5): amended, on 1 December 2003, by section 15(5) of the Dog Control Amendment Act 2003 (2003 No 119).

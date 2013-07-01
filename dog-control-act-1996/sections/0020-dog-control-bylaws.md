@@ -36,7 +36,7 @@
 
 - **(4)** Bylaws authorised by this section shall be made in accordance with the Local Government Act 2002 and shall be deemed to have been made under that Act.
 
-- **(5)** A person who commits a breach of any bylaw authorised by this section commits an offence and is liable on summary conviction to the penalty prescribed by section 242(4) of the Local Government Act 2002.
+- **(5)** A person who commits a breach of any bylaw authorised by this section commits an offence and is liable on conviction to the penalty prescribed by section 242(4) of the Local Government Act 2002.
 
 - **(5A)** An injunction preventing a person from committing a breach of any bylaw authorised by this section may be granted in accordance with section 162 of the Local Government Act 2002, which section applies accordingly with all necessary modifications.
 
@@ -47,4 +47,5 @@
 - Section 20(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 20(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 20(5): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 20(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20(5A): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -12,7 +12,7 @@
 
   - **(b)** nothing in section 42(2) authorises the seizure and impounding of that unregistered dog at any time while that dog is still being kept by that person and any period allowed by this section for the disposal by that person of that unregistered dog has not expired.
 
-- **(5)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who—
+- **(5)** Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who—
 
   - **(a)** fails to comply with subsection (1); or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 24(5): added, on 7 July 2004, by section 6 of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 24(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

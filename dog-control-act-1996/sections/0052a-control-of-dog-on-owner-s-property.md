@@ -8,7 +8,7 @@
 
   - **(b)** the dog is confined within the land or premises in such a manner that it cannot freely leave the land or premises.
 
-- **(3)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who fails to comply with subsection (2).
+- **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who fails to comply with subsection (2).
 
 - **(4)** If a person fails to comply with subsection (2), a dog control officer or dog ranger may—
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 52A: inserted, on 1 June 2004, by section 32 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 52A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

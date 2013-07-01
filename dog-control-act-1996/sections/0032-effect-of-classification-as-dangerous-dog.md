@@ -22,11 +22,11 @@
 
   - **(f)** must not, without the written consent of the territorial authority in whose district the dog is to be kept, dispose of the dog to any other person.
 
-- **(2)** Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+- **(2)** Every person who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 - **(3)** If a court convicts a person of an offence against subsection (2), the court must also make an order for the destruction of the dog unless satisfied that the circumstances of the offence were exceptional and do not warrant destruction of the dog.
 
-- **(4)** Every person who sells or otherwise transfers, or offers to sell or transfer, to any other person any dog known by that person to be classified as a dangerous dog without disclosing the fact of that classification to that other person commits an offence and is liable on summary conviction to a fine not exceeding $3,000.
+- **(4)** Every person who sells or otherwise transfers, or offers to sell or transfer, to any other person any dog known by that person to be classified as a dangerous dog without disclosing the fact of that classification to that other person commits an offence and is liable on conviction to a fine not exceeding $3,000.
 
 - **(5)** If a person fails to comply with subsection (1), a dog control officer or dog ranger may—
 
@@ -42,3 +42,5 @@
 - Section 32(1)(c): amended, on 28 June 2006, by section 29(3) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 32(1)(d): amended, on 7 July 2004, by section 9(1) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 32(1)(e): amended, on 7 July 2004, by section 9(2) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 32(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

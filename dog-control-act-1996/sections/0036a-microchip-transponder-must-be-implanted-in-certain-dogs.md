@@ -52,7 +52,7 @@
 
   - **(b)** in any other case, the territorial authority has verified that the dog has been implanted with a functioning microchip transponder of the prescribed type and in the prescribed location.
 
-- **(6)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who fails to comply with subsection (2) or subsection (5).
+- **(6)** Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who fails to comply with subsection (2) or subsection (5).
 
 - **(7)**
 
@@ -66,4 +66,5 @@
 - Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by section 18(1)(b) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 36A(5): substituted (with effect on 1 July 2006), on 7 July 2004, by section 17(2) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(5A): inserted (with effect on 1 July 2006), on 7 July 2004, by section 17(2) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 36A(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36A(7): repealed (without coming into force), on 28 June 2006, by section 18(2) of the Dog Control Amendment Act 2006 (2006 No 23).

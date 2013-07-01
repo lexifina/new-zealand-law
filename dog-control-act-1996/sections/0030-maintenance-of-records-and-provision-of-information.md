@@ -2,9 +2,9 @@
 
 - **(1)** For the purposes of this section and of sections 21 to 29, and only for those purposes, every territorial authority shall—
 
-  - **(a)** maintain a record of every order made under section 78A(1) of the Summary Proceedings Act 1957, and of every order deemed to have been made under section 21(5) of that Act, in respect of an infringement offence committed within the previous 30 months in respect of which—
+  - **(a)** maintain a record of every order made under section 375 of the Criminal Procedure Act 2011, and of every order deemed to have been made under section 21(5) of the Summary Proceedings Act 1957, in respect of an infringement offence committed within the previous 30 months in respect of which—
 
-    - **(i)** an information was laid by the territorial authority pursuant to section 65(2)(a); or
+    - **(i)** a charging document was filed in the name of the territorial authority pursuant to section 65(2)(a); or
 
     - **(ii)** an infringement notice was issued by the territorial authority:
 
@@ -53,6 +53,8 @@
 
 ## History
 
+- Section 30(1)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 30(1)(a)(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 30(1)(b): amended, on 28 June 2006, by section 9 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 30(1)(d)(i): amended, on 1 December 2003, by section 16(1) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 30(2): amended, on 7 July 2004, by section 8(1) of the Dog Control Amendment Act 2004 (2004 No 61).
