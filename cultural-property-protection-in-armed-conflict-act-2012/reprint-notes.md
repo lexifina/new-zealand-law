@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Cultural Property (Protection in Armed Conflict) Act 2012.
-The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 2 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,4 +82,4 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013
 
-Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 44(2)–(4)
+Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 44

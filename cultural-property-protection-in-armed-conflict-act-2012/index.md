@@ -104,7 +104,7 @@
 
 *Consequential amendments*
 
-- [Section 44: Consequential amendments to sections 12, 18, and 38](sections/0044-consequential-amendments-to-sections-12-18-and-38.md)
+- [Section 44: Consequential amendments to sections 12, 18, and 38](sections/0044-consequential-amendments-to-sections-12-18-and-38.md) *(repealed)*
 - [Section 45: Amendment to Extradition Act 1999](sections/0045-amendment-to-extradition-act-1999.md)
 - [Section 46: Amendment to Flags, Emblems, and Names Protection Act 1981](sections/0046-amendment-to-flags-emblems-and-names-protection-act-1981.md)
 - [Section 47: Amendment to Mutual Assistance in Criminal Matters Act 1992](sections/0047-amendment-to-mutual-assistance-in-criminal-matters-act-1992.md)
