@@ -4,7 +4,7 @@
 
   **allowance** means an allowance established by regulations made under section 303, or identified by *Gazette* notice under section 307AB
 
-  **benefit** means an unemployment benefit or a sickness benefit under the Social Security Act 1964
+  **benefit** means jobseeker support under the Social Security Act 1964
 
   **chief executive** means the chief executive of the department
 
@@ -70,8 +70,9 @@
 
 - Section 226A: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226A(1) *allowance*: amended, on 17 May 2006, by section 44 of the Education Amendment Act 2006 (2006 No 19).
+- Section 226A(1) *benefit*: amended, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 226A(1) *benefit*: amended, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 226A(1) *benefit*: amended, on 20 August 2012, by section 28(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 226A(1) *benefit*: amended, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 226A(1) *student loan*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(1) *student loan scheme*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(2)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
