@@ -6,7 +6,7 @@
 
   - **(b)** has the meaning given to it in paragraphs (a) to (e) of the definition of income in section 3(1) of the Social Security Act 1964; and
 
-  - **(c)** includes a benefit payable under Part 1 of the Social Security Act 1964; but does not include—
+  - **(c)** includes a benefit payable under any of Parts 1A to 1P of the Social Security Act 1964; but does not include—
 
     - **(i)** an orphan's benefit payable under section 28 of that Act; or
 
@@ -27,3 +27,7 @@
   - **(e)** includes any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or Part 11A of the Income Tax Act 1976.
 
 - **(2)** Subclause (1) is subject to clauses 4 and 5.
+
+## History
+
+- Schedule 1 clause 2(1)(c): amended, on 15 July 2013, by section 138 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
