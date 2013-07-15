@@ -136,19 +136,19 @@
 
   **social security benefit** means—
 
-  - **(a)** a domestic purposes benefit granted under section 27B of the Social Security Act 1964:
+  - **(a)** sole parent support granted under section 20D of the Social Security Act 1964:
 
   - **(b)** an unsupported child's benefit granted under section 29 of the Social Security Act 1964:
 
   - **(c)** where the person is a sole parent within the meaning of the Social Security Act 1964 and the application for the benefit was made after 24 July 1990,—
 
-    - **(i)** a widow's benefit granted under section 21 of that Act:
+    - **(i)**
 
-    - **(ii)** an invalid's benefit granted under section 40 of that Act:
+    - **(ii)** a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness of that Act:
 
-    - **(iii)** an unemployment benefit:
+    - **(iii)** jobseeker support:
 
-    - **(iv)** a sickness benefit:
+    - **(iv)**
 
     - **(v)** young parent payment:
 
@@ -222,8 +222,12 @@
 - Section 2(1) *payee* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *proceeding*: amended, on 26 September 2006, by section 4(1)(b) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 2(1) *proceeding*: amended (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 2(1) *social security benefit* paragraph (a): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)(i): repealed, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)(ii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *social security benefit* paragraph (c)(iii): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 2(1) *social security benefit* paragraph (c)(iv): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 2(1) *social security benefit* paragraph (c)(iii): amended, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)(iv): repealed, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *social security benefit* paragraph (c)(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
