@@ -1,20 +1,7 @@
 # Section 42A: Obligations on spouse or partner of invalid's beneficiary
 
-- **(1)** This section applies to the spouse or partner of a person granted an invalid's benefit at a work-test married rate.
-
-- **(2)** A person to whom this section applies—
-
-  - **(a)** must comply with—
-
-    - **(i)** a requirement under section 60Q; and
-
-    - **(ii)** any other obligation arising under any of sections 60Q to 60S; or
-
-  - **(b)** if he or she is a work-tested spouse or partner, must comply with the work test.
+*[repealed]*
 
 ## History
 
-- Section 42A: inserted, on 1 February 1999, by section 64 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 42A heading: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42A(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42A(2): replaced, on 24 September 2007, by section 26 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 42A: repealed, on 15 July 2013, by section 18 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

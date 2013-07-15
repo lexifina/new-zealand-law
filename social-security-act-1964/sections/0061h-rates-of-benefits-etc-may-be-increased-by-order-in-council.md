@@ -12,7 +12,7 @@
 
   - **(ca)** amend Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; and
 
-  - **(d)** amend Schedules 3, 16, and 31, and Schedules 4, 6, 9, 17 to 19, 22, 23, 26, 27, and 28—
+  - **(d)** amend Schedules 3, 3A,16, and 31, and Schedules 4, 6, 9, 18, 19, 22, 23, 26, 27, and 28—
 
   by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
@@ -46,6 +46,8 @@
 - Section 61H(1)(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 61H(1)(ca): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 61H(1)(d): replaced, on 1 February 1999, by section 74 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61H(1)(d): amended, on 15 July 2013, by section 81(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61H(1)(d): amended, on 15 July 2013, by section 95(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61H(1)(d): amended, on 4 June 2004, by section 12(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61H(1A): inserted, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 61H(2): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).

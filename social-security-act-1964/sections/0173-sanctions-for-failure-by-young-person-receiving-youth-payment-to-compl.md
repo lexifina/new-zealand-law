@@ -12,9 +12,9 @@
 
 - **(2)** A person whose benefit is cancelled under subsection (1)(b)—
 
-  - **(a)** is not entitled to be granted any benefit for 13 weeks from the date of the cancellation; and
+  - **(a)** is not entitled to be granted a main benefit under this Act for 13 weeks from the date of the cancellation; and
 
-  - **(b)** if he or she wishes to become entitled to a benefit again, must apply for it and establish his or her eligibility for it.
+  - **(b)** if he or she wishes to become entitled to a main benefit under this Act again, must apply for it and establish his or her eligibility for it.
 
 - **(3)** Subsection (2) is subject to sections 123 to 123B.
 
@@ -31,3 +31,5 @@
 ## History
 
 - Section 173: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 173(2)(a): amended, on 15 July 2013, by section 61(22) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 173(2)(b): amended, on 15 July 2013, by section 61(23) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

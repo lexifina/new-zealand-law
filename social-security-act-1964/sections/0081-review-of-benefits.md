@@ -13,6 +13,12 @@
 
 - **(3)** If, after reviewing a benefit under subsection (1), the chief executive considers the beneficiary is more appropriately entitled to receive some other benefit, the chief executive may, in his or her discretion, cancel the benefit the beneficiary was receiving and grant that other benefit commencing from the date of cancellation.
 
+- **(4)** If, after reviewing under subsection (1) a benefit granted on a stated eligibility ground for that benefit, the chief executive considers that the beneficiary is more appropriately entitled to receive that benefit on another eligibility ground for that benefit, the chief executive may—
+
+  - **(a)** cancel that benefit on the stated eligibility ground; and
+
+  - **(b)** grant that benefit instead on the other eligibility ground commencing from the date of cancellation.
+
 ## History
 
 - Section 81: replaced, on 1 April 1990, by section 37(8) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
@@ -23,3 +29,4 @@
 - Section 81(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(3): inserted, on 1 March 1991, by section 34 of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 81(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(4): inserted, on 15 July 2013, by section 40 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

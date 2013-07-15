@@ -4,7 +4,7 @@
 
 - **(2)** The amount of a weekly instalment of a benefit that is payable at an annual rate shall be ascertained by dividing the annual rate by 52.
 
-- **(2A)** The following benefits are paid in respect of a 7-day week: a domestic purposes benefit, a youth payment, a young parent payment, an invalid's benefit, a sickness benefit, an emergency benefit, an unemployment benefit, and a widow's benefit.
+- **(2A)** The following benefits are paid in respect of a 7-day week: sole parent support, a youth payment, a young parent payment, a supported living payment, an emergency benefit, and jobseeker support.
 
 - **(3)** Except as otherwise provided in this Act, every instalment of a benefit shall be paid to or on account of the beneficiary personally:
 
@@ -98,6 +98,11 @@
 - Section 82(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(1): amended, on 17 September 1997, by section 21(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 82(2A): inserted, on 2 July 2007, by section 13(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 82(2A): amended, on 15 July 2013, by section 77 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by section 85(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by section 96(1)(o) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by section 113(2)(e) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by section 123 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(2A): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 82(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 82(3) proviso: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

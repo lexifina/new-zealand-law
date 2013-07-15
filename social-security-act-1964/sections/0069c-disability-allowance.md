@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in Schedule 19, to or on account of—
 
-  - **(a)** any person who is in receipt of an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, a youth payment, or a young parent payment, or a related emergency benefit payable under section 61; or
+  - **(a)** any person who is in receipt of a supported living payment, sole parent support, jobseeker support, a youth payment, or a young parent payment, or a related emergency benefit payable under section 61; or
 
   - **(b)**
 
@@ -46,7 +46,7 @@
 
 - **(5)** Notwithstanding anything in this section but subject to section 68A, if—
 
-  - **(a)** a person who is married or in a civil union or in a de facto relationship (the **recipient**) is in receipt of New Zealand superannuation or a veteran's pension, or of an invalid's benefit, or an unemployment benefit or a sickness benefit, or a related emergency benefit; and
+  - **(a)** a person who is married or in a civil union or in a de facto relationship (the **recipient**) is in receipt of New Zealand superannuation or a veteran's pension, or of a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support, or a related emergency benefit; and
 
   - **(b)** the recipient's spouse or partner is either—
 
@@ -131,6 +131,10 @@
 - Section 69C(1): amended, on 17 April 2013, by section 30(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(1): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 69C(1)(a): amended, on 15 July 2013, by section 85(4)(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(1)(a): amended, on 15 July 2013, by section 96(1)(k) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(1)(a): amended, on 15 July 2013, by section 113(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(1)(a): amended, on 15 July 2013, by section 128(1)(j) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 69C(1)(a): amended, on 15 April 2005, by section 6(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 69C(1)(a): amended, on 1 July 2001, by section 15(3)(c) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -158,6 +162,9 @@
 - Section 69C(5): amended, on 2 October 1994, by section 7(2) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 69C(5): amended (with effect on 6 November 1985), on 12 December 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 69C(5)(a): replaced, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 69C(5)(a): amended, on 15 July 2013, by section 96(2)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(5)(a): amended, on 15 July 2013, by section 113(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(5)(a): amended, on 15 July 2013, by section 128(1)(j) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(5)(a): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5)(a): amended, on 15 April 2005, by section 6(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).

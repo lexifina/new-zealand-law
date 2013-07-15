@@ -40,7 +40,7 @@
 
     - **(ii)** any similar programme established in its place:
 
-  - **(c)** to ensure the child’s attendance at an approved early childhood education programme (as defined in regulations under this Act) or other suitable childcare while the young person is in education, training, work-based learning, or part-time work.
+  - **(c)** to ensure the child’s attendance at an approved early childhood education programme (as defined for the purposes of this paragraph in regulations under section 132AC) or other suitable childcare while the young person is in education, training, work-based learning, or part-time work.
 
 - **(3)** Except as provided in subsection (4), the obligations in subsections (1) and (2) apply to a young person receiving a youth support payment from the time that it is first paid to the young person.
 
@@ -61,3 +61,4 @@
 ## History
 
 - Section 170: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 170(2)(c): amended, on 15 July 2013, by section 117 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

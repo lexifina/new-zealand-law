@@ -20,7 +20,7 @@
 
   **benefit**—
 
-  - **(a)** means a monetary benefit payable under this Part or Part 2; and
+  - **(a)** means a monetary benefit payable under any of Parts 1A to 1P or Part 2; and
 
   - **(aa)**
 
@@ -122,7 +122,7 @@
 
     - **(iii)** who, under section 362 of that Act, is placed in the charge of the person:
 
-  - **(d)** for the purposes only of Schedules 3, 6, 9, 16, 17, 18, and 26, does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
+  - **(d)** for the purposes only of Schedules 3, 3A, 6, 9, 16, 17, 18, and 26, does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
 
   - **(e)** does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
 
@@ -162,9 +162,9 @@
 
   - **(b)** in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998 (SR 1998/277); or
 
-  - **(c)** in receipt of payments under a Government-assisted scheme which the chief executive considers analogous to a benefit; or
+  - **(c)** in receipt of payments under a Government-assisted scheme which the chief executive considers analogous to a main benefit under this Act; or
 
-  - **(d)** in receipt of a benefit under this Act
+  - **(d)** in receipt of a main benefit under this Act
 
   **friendly society** means any friendly society or branch thereof registered under the Friendly Societies and Credit Unions Act 1982
 
@@ -332,17 +332,17 @@
 
   **income-tested benefit** means any of the following benefits:
 
-  - **(a)** an unemployment benefit:
+  - **(a)** jobseeker support:
 
-  - **(aa)** a sickness benefit:
+  - **(aa)**
 
-  - **(b)** a domestic purposes benefit:
+  - **(b)** sole parent support:
 
   - **(c)** an emergency benefit:
 
   - **(d)**
 
-  - **(e)** an invalid's benefit:
+  - **(e)** a supported living payment:
 
   - **(f)** New Zealand superannuation payable at the appropriate rate in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension payable—
 
@@ -356,7 +356,7 @@
 
   - **(i)** an unsupported child's benefit:
 
-  - **(j)** a widow's benefit:
+  - **(j)**
 
   - **(k)** a youth payment:
 
@@ -376,7 +376,21 @@
 
     - **(iv)** the home is a hostel, boardinghouse, or similar lodging, and the person and the parent pay for accommodation in it
 
-  **married rate**, in relation to New Zealand superannuation, means the aggregate rate payable to a couple who are married, in a civil union, or in a de facto relationship, both of whom are entitled to receive New Zealand superannuation
+  **main benefit under this Act** means a benefit that is—
+
+  - **(a)** sole parent support; or
+
+  - **(b)** a supported living payment on the ground of sickness, injury, disability, or total blindness, under section 40B; or
+
+  - **(c)** a supported living payment on the ground of caring for a patient requiring care, under section 40D; or
+
+  - **(d)** jobseeker support; or
+
+  - **(e)** an emergency benefit; or
+
+  - **(f)** a youth payment; or
+
+  - **(g)** a young parent payment
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -404,7 +418,7 @@
 
   **open employment** means employment other than sheltered employment
 
-  **ordinarily resident**, in relation to any person, does not include being unlawfully resident in New Zealand
+  **ordinarily resident in New Zealand**, in relation to any person, does not include being unlawfully resident in New Zealand
 
   **overseas epidemic management notice** means a notice under section 61CE
 
@@ -432,11 +446,11 @@
 
     - **(i)** a work-tested spouse or partner; or
 
-    - **(ii)** a work-tested domestic purposes beneficiary; or
+    - **(ii)** a work-tested sole parent support beneficiary; or
 
-    - **(iii)** a work-tested widow's beneficiary; or
+    - **(iii)**
 
-  - **(b)** a person who is a work-tested sickness beneficiary
+  - **(b)** a person who is granted jobseeker support on the ground of sickness, injury, or disability and who, under section 88F(4), must comply with the work test
 
   **participation allowance** means a participation allowance under regulations made under section 132F
 
@@ -518,19 +532,17 @@
 
   **veteran's pension** means a veteran's pension payable under Part 6 of the War Pensions Act 1954
 
-  **work preparation exercise** has the meaning given to it in section 60HA(2)
-
   **work test**, in relation to a person, means the person's obligations under section 102A(1); and **work test obligations** has a corresponding meaning
 
-  **work-test married rate**—
+  **work-test couple rate**—
 
-  - **(a)** means, in relation to an unemployment benefit or a sickness benefit, a rate in Schedule 9 that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
+  - **(a)** means, in relation to jobseeker support, a rate in Schedule 9 that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
 
-  - **(b)** means, in relation to an invalid's benefit,—
+  - **(b)** means, in relation to a supported living payment,—
 
     - **(i)** a rate in Schedule 6 payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right; and
 
-    - **(ii)** includes the rate payable under section 42(2) to the spouse or partner of a person receiving long-term residential care in a hospital or rest home:
+    - **(ii)** includes the rate payable under section 40I(5) to the spouse or partner of a person receiving long-term residential care in a hospital or rest home:
 
   - **(c)** means, in relation to an emergency benefit,—
 
@@ -540,41 +552,37 @@
 
   **work-tested beneficiary** means a person—
 
-  - **(a)** who is granted an unemployment benefit; or
+  - **(a)** who is granted jobseeker support (other than jobseeker support on the ground of sickness, injury, or disability); or
+
+  - **(aa)** who is granted jobseeker support on the ground of sickness, injury, or disability, and who, under section 88F(4), must comply with the work test; or
 
   - **(b)** who is—
 
     - **(i)** a work-tested spouse or partner; or
 
-    - **(ii)** a work-tested domestic purposes beneficiary; or
+    - **(ii)** a work-tested sole parent support beneficiary; or
 
-    - **(iii)** a work-tested widow's beneficiary; or
+    - **(iii)**
 
-    - **(iv)** a work-tested sickness beneficiary
+    - **(iv)**
 
   **work-tested benefit**—
 
-  - **(a)** except in relation to a work-tested domestic purposes beneficiary, a work-tested sickness beneficiary, or a work-tested widow's beneficiary, means an unemployment benefit; and
+  - **(a)** except in relation to a work-tested sole parent support beneficiary or a beneficiary receiving jobseeker support on the ground of sickness, injury, or disability who is not, under section 88F(4), required to comply with the work test, means jobseeker support; and
 
-  - **(b)** in relation to a work-tested spouse or partner, includes a sickness benefit, an emergency benefit, and an invalid's benefit; and
+  - **(b)** in relation to a work-tested spouse or partner, includes an emergency benefit and a supported living payment; and
 
-  - **(c)** in relation to a work-tested domestic purposes beneficiary, means a domestic purposes benefit under section 27B or 27C; and
+  - **(c)** in relation to a work-tested sole parent support beneficiary, means sole parent support under section 20D
 
-  - **(d)** in relation to a work-tested sickness beneficiary, means a sickness benefit; and
+  - **(d)**
 
-  - **(e)** in relation to a work-tested widow's beneficiary, means a widow's benefit
+  - **(e)**
 
-  **work-tested domestic purposes beneficiary** means a person who has been granted a domestic purposes benefit under section 27B or 27C; and—
+  **work-tested sole parent support beneficiary** means a person—
 
-  - **(a)** who has no dependent children; or
+  - **(a)** who has been granted sole parent support under section 20D; and
 
-  - **(b)** whose youngest dependent child—
-
-    - **(i)** is aged 5 years or older, but under 18 years; or
-
-    - **(ii)** is aged 18 years or older, and is a child in respect of whom that benefit is paid, or continues to be paid, under section 63A
-
-  **work-tested sickness beneficiary** means a person granted a sickness benefit who is required under section 54DA(1) to comply with the work test
+  - **(b)** whose youngest dependent child is aged 5 years or older
 
   **work-tested spouse or partner** means a person—
 
@@ -588,11 +596,11 @@
 
   - **(b)** who—
 
-    - **(i)** is the spouse or partner of a person granted an unemployment benefit, a sickness benefit, or an invalid's benefit, (being, in each case, a benefit granted at a work-test married rate); or
+    - **(i)** is the spouse or partner of a person granted jobseeker support or a supported living payment, (being, in each case, a benefit granted at a work-test couple rate); or
 
     - **(ii)** both—
 
-      - **(A)** is the spouse or partner of a person granted an emergency benefit at a work-tested married rate; and
+      - **(A)** is the spouse or partner of a person granted an emergency benefit at a work-test couple rate; and
 
       - **(B)** has under section 61A(1A) been required by the chief executive to comply with the work test; or
 
@@ -602,17 +610,7 @@
 
       - **(B)** aged under 60 years; and
 
-      - **(C)** in receipt of an invalid's benefit under section 42(2) or an emergency benefit under regulations under section 155
-
-  **work-tested widow's beneficiary** means a person who has been granted a widow's benefit; and—
-
-  - **(a)** who has no dependent children; or
-
-  - **(b)** whose youngest dependent child—
-
-    - **(i)** is aged 5 years or older, but under 18 years; or
-
-    - **(ii)** is aged 18 years or older, and is a child in respect of whom that benefit is paid, or continues to be paid, under section 63A
+      - **(C)** in receipt of a supported living payment under section 40I(5) or an emergency benefit under regulations under section 155
 
   **working day** means any day of the week other than—
 
@@ -668,7 +666,7 @@
 
   - **(g)** any other matters that the chief executive considers, in the circumstances of the particular case, to be relevant.
 
-- **(5)** For the avoidance of doubt, a dependent child of a person granted a benefit at a work-test married rate is also a dependent child of that person's spouse or partner for the purposes of the definition of the term work-tested spouse or partner in subsection (1).
+- **(5)** For the avoidance of doubt, a dependent child of a person granted a benefit at a work-test couple rate is also a dependent child of that person's spouse or partner for the purposes of the definition of the term work-tested spouse or partner in subsection (1).
 
 - **(6)** The definition of income in subsection (1) is at any time subject to any rules then in force under section 132H.
 
@@ -682,6 +680,7 @@
 - Section 3(1) *average wage*: inserted, on 1 April 1997, by section 2(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *beneficiary* proviso: repealed, on 1 April 1991, by section 2(1) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *benefit*: replaced, on 25 July 1990, by section 2(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 3(1) *benefit* paragraph (a): amended, on 15 July 2013, by section 137 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *benefit* paragraph (a): amended, on 1 July 2001, by section 13(1) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *benefit* paragraph (aa): repealed, on 1 July 2001, by section 13(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *benefit* paragraph (b)(i): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -719,6 +718,7 @@
 - Section 3(1) *dentist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *department*: replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *dependent child*: replaced, on 24 August 2010, by section 4(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *dependent child* paragraph (d): amended, on 15 July 2013, by section 81(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *dependent child* paragraph (d): amended, on 20 August 2012, by section 5(3) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *dependent child* paragraph (e): inserted, on 20 August 2012, by section 5(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *Director-General*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -733,7 +733,9 @@
 - Section 3(1) *family maintenance allowance*: repealed, on 20 October 1972, by section 2(1) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 3(1) *financially independent*: inserted, on 1 April 1991, by section 2(2) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) *financially independent* paragraph (b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowance Regulations 1998 (SR 1998/277).
+- Section 3 *financially independent* paragraph (c): amended, on 15 July 2013, by section 61(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 3 *financially independent* paragraph (d): amended, on 15 July 2013, by section 61(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *financially independent* paragraph (d): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) *friendly society*: amended, on 1 April 1983, pursuant to section 161(2) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 - Section 3(1) *full employment* or *full-time employment*: inserted, on 1 October 1986, by section 2(3) of the Social Security Amendment Act 1986 (1986 No 39).
@@ -799,16 +801,21 @@
 - Section 3(1) *Income Test 5*: repealed, on 27 September 2010, by section 4(6) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *income-tested benefit*: inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) *income-tested benefit* paragraph (a): replaced, on 1 July 2001, by section 13(3) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 3(1) *income-tested benefit* paragraph (aa): inserted, on 1 July 2001, by section 13(3) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 3(1) *income-tested benefit* paragraph (a): amended, on 15 July 2013, by section 128(1)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *income-tested benefit* paragraph (aa): repealed, on 15 July 2013, by section 99(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *income-tested benefit* paragraph (b): amended, on 15 July 2013, by section 85(1)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *income-tested benefit* paragraph (d): repealed, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *income-tested benefit* paragraph (e): amended, on 15 July 2013, by section 96(1)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *income-tested benefit* paragraph (f): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) *income-tested benefit* paragraph (f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) *income-tested benefit* paragraph (h): repealed, on 15 April 2005, by section 3(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 3(1) *income-tested benefit* paragraph (j): repealed, on 15 July 2013, by section 70(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *income-tested benefit* paragraph (k): inserted, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *income-tested benefit* paragraph (l): inserted, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *job seeker contract*: repealed, on 1 July 2001, by section 13(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *living with a parent*: inserted, on 1 July 1998, by section 2(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *married rate*: replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(1) *main benefit under this Act*: inserted, on 15 July 2013, by section 6(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *married rate*: repealed, on 15 July 2013, by section 6(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *Minister*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -823,7 +830,7 @@
 - Section 3(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *occupational therapist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *open employment*: inserted, on 1 September 1998, by section 11(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *ordinarily resident*: inserted, on 1 March 1991, by section 2(3) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 3(1) *ordinarily resident in New Zealand*: amended, on 15 July 2013, by section 6(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *organised activity*: repealed, on 1 July 2001, by section 13(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *overseas epidemic management notice*: inserted, on 19 December 2006, by section 4 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 3(1) *overseas pension*: inserted, on 2 October 1996, by section 2 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
@@ -836,6 +843,9 @@
 - Section 3(1) *part-time work*: amended, on 1 October 1998, by section 18(8) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *part-time work-tested beneficiary*: replaced, on 2 May 2011, by section 4(15) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *part-time work-tested beneficiary* paragraph (a): replaced, on 15 October 2012, by section 33(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *part-time work-tested beneficiary* paragraph (a)(ii): amended, on 15 July 2013, by section 85(2)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *part-time work-tested beneficiary* paragraph (a)(iii): repealed, on 15 July 2013, by section 70(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *part-time work-tested beneficiary* paragraph (b): replaced, on 15 July 2013, by section 99(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *pay day*: replaced, on 1 April 1990, by section 37(1)(a) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 3(1) *pay day*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *pay day*: amended, on 17 September 1997, by section 2(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
@@ -872,26 +882,45 @@
 - Section 3(1) *transitional retirement benefit*: repealed, on 15 April 2005, by section 3(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) *union*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) *veteran's pension*: replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 3(1) *work preparation exercise*: inserted, on 1 February 1999, by section 58(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 3(1) *work preparation exercise*: repealed, on 15 July 2013, by section 98(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work test*: replaced, on 1 October 1998, by section 2(3) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) *work test*: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *work-test married rate*: inserted, on 1 February 1999, by section 58(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *work-test married rate* paragraph (a): replaced, on 12 December 2012, by section 4 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
-- Section 3(1) *work-test married rate* paragraph (b)(i): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-test married rate* paragraph (b)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-test married rate* paragraph (b)(ii): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 3(1) *work-test married rate* paragraph (b)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-test married rate* paragraph (c)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *work-test married rate* paragraph (c)(ii): replaced, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 3(1) *work-test married rate* paragraph (c)(ii): amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(1) *work-test couple rate*: amended, on 15 July 2013, by section 6(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-test couple rate* paragraph (a): amended, on 15 July 2013, by section 113(1)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-test couple rate* paragraph (a): amended, on 15 July 2013, by section 128(1)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-test couple rate* paragraph (b): amended, on 15 July 2013, by section 96(1)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-test couple rate* paragraph (b)(ii): amended, on 15 July 2013, by section 87(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested beneficiary*: replaced, on 15 October 2012, by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *work-tested beneficiary* paragraph (a): replaced, on 15 July 2013, by section 99(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested beneficiary* paragraph (aa): inserted, on 15 July 2013, by section 99(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested beneficiary* paragraph (b)(ii): amended, on 15 July 2013, by section 85(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested beneficiary* paragraph (b)(iii): repealed, on 15 July 2013, by section 70(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested beneficiary* paragraph (b)(iv): repealed, on 15 July 2013, by section 99(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested benefit*: replaced, on 15 October 2012, by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *work-tested domestic purposes beneficiary*: replaced, on 15 October 2012, by section 33(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *work-tested sickness beneficiary*: inserted, on 2 May 2011, by section 4(14) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *work-tested benefit* paragraph (a): amended, on 15 July 2013, by section 70(4)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (a): amended, on 15 July 2013, by section 70(4)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (a): amended, on 15 July 2013, by section 99(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (a): amended, on 15 July 2013, by section 128(1)(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (b): amended, on 15 July 2013, by section 96(1)(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (b): amended, on 15 July 2013, by section 99(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (c): amended, on 15 July 2013, by section 70(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (c): amended, on 15 July 2013, by section 85(2)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (d): repealed, on 15 July 2013, by section 99(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested benefit* paragraph (e): repealed, on 15 July 2013, by section 70(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested domestic purposes beneficiary*: repealed, on 15 July 2013, by section 70(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested sickness beneficiary*: repealed, on 15 July 2013, by section 99(8) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested sole parent support beneficiary*: inserted, on 15 July 2013, by section 70(8) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested spouse*: repealed, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-tested spouse or partner*: replaced, on 20 August 2012, by section 5(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *work-tested spouse or partner* paragraph (a)(i): amended, on 15 October 2012, by section 33(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *work-tested widow's beneficiary*: inserted, on 15 October 2012, by section 33(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *work-tested spouse or partner* paragraph (b)(i): amended, on 15 July 2013, by section 64(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested spouse or partner* paragraph (b)(i): amended, on 15 July 2013, by section 96(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested spouse or partner* paragraph (b)(i): amended, on 15 July 2013, by section 99(9) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested spouse or partner* paragraph (b)(i): amended, on 15 July 2013, by section 128(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested spouse or partner* paragraph (b)(ii)(A): amended, on 15 July 2013, by section 64(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested spouse or partner* paragraph (b)(iii)(C): amended, on 15 July 2013, by section 87(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested spouse or partner* paragraph (b)(iii)(C): amended, on 15 July 2013, by section 96(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested widow's beneficiary*: repealed, on 15 July 2013, by section 70(9) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *working day*: inserted, on 30 June 1993, by section 2(6) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *working day* paragraph (aa): inserted, on 1 October 1998, by section 2(4) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) *young parent payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -914,6 +943,7 @@
 - Section 3(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(4)(g): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(5): replaced, on 1 October 1998, by section 18(11) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 3(5): amended, on 15 July 2013, by section 64(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(5): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(5): amended, on 1 February 1999, by section 58(8) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(6): inserted, on 2 July 2007, by section 4(2) of the Social Security Amendment Act 2007 (2007 No 20).

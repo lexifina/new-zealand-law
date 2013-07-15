@@ -50,6 +50,8 @@
 
 - **(4)**
 
+- **(5)** Regulations under this section that define the term approved early childhood education programme for the purposes of all or specified provisions of those regulations also define that term for the purposes of sections 60RA(3) and 170(2)(c).
+
 ## History
 
 - Section 132AC: inserted, on 4 June 2004, by section 18 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -58,3 +60,4 @@
 - Section 132AC(2): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 132AC(3): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 132AC(4): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(5): inserted, on 15 July 2013, by section 116 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

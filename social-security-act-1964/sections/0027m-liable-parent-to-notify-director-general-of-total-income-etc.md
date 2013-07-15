@@ -1,7 +1,0 @@
-# Section 27M: Liable parent to notify Director General of total income, etc
-
-*[repealed]*
-
-## History
-
-- Section 27M: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).

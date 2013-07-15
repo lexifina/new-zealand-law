@@ -1,6 +1,6 @@
 # Section 39A: Child disability allowance
 
-- **(1)** For the purposes of this section and of sections 39B to 39F, **child with a serious disability** means a dependent child who—
+- **(1)** For the purposes of this section and of sections 39B to 39E, **child with a serious disability** means a dependent child who—
 
   - **(a)** has a physical or mental disability;
 
@@ -26,6 +26,7 @@
 
 - Section 39A: inserted, on 18 October 1978, by section 9(1) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 39A heading: amended, on 1 September 1998, by section 12 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A(1): amended, on 15 July 2013, by section 88 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 39A(1): amended, on 1 September 1998, by section 12(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39A(1): amended, on 1 April 1991, by section 8 of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 39A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

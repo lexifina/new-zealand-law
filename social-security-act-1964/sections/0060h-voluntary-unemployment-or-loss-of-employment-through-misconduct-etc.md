@@ -24,9 +24,9 @@
 
   - **(a)** a person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
 
-  - **(ab)** a person who is an applicant for a sickness benefit if the chief executive would be able to require him or her to comply with the work test under section 54DA(1) from the date on which the benefit is first paid; or
+  - **(ab)** a person who is an applicant for jobseeker support on the ground of sickness, injury, or disability if, on the grant of that benefit, the chief executive would be able to determine, under section 88F(2), that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work (as defined in section 3(1)); or
 
-  - **(b)** a person who is the spouse or partner of an applicant for a married rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
+  - **(b)** a person who is the spouse or partner of an applicant for a couple rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
 
   - **(c)** a work-tested beneficiary.
 
@@ -69,7 +69,8 @@
 - Section 60H(1) *regular*: repealed, on 1 October 1998, by section 29(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(1) *scheme*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(2): replaced, on 1 October 1998, by section 29(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 60H(2)(ab): inserted, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60H(2)(ab): replaced, on 15 July 2013, by section 101 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60H(2)(b): amended, on 15 July 2013, by section 64(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 60H(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 60H(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(4): replaced, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).

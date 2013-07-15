@@ -68,13 +68,13 @@
 
     - **(i)** it was obtained by fraud; or
 
-    - **(ii)** the spouse or partner of the person made a false statement to or otherwise misled an officer engaged in the administration of Part 1, in relation to his or her income or other personal circumstances; and
+    - **(ii)** the spouse or partner of the person made a false statement to or otherwise misled an officer engaged in the administration of this Act, in relation to his or her income or other personal circumstances; and
 
   - **(b)** as a result, it exceeded the amount (if any) that, in the chief executive's opinion, would otherwise have been paid.
 
 - **(2A)** Sections 81 and 86, as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
 
-  - **(a)** as if it were made by way of benefit under Part 1; and
+  - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
 
   - **(b)** as if the person to whom it was made were a beneficiary entitled to a benefit of the amount (if any) that, in the chief executive's opinion, would have been payable if (as the case may be)—
 
@@ -112,6 +112,8 @@
 - Section 124(1BD): inserted, on 17 April 2013, by section 53 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(1C): inserted, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2): replaced, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
+- Section 124(2)(a)(ii): amended, on 15 July 2013, by section 137 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(2A): inserted, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
+- Section 124(2A)(a): amended, on 15 July 2013, by section 137 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(3): repealed, on 1 November 1976, by section 34(3) of the Social Security Amendment Act 1976 (1976 No 40).
 - Section 124(4): repealed, on 5 November 1976, by section 28(3)(a) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).

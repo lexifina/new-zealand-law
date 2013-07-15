@@ -6,21 +6,19 @@
 
   - **(b)** who is in receipt of one of the following benefits:
 
-    - **(i)** a domestic purposes benefit granted under section 27B; or
+    - **(i)** sole parent support under section 20D; or
 
-    - **(ii)** a widow's benefit granted, on an application made after 24 July 1990, under section 21; or
+    - **(ii)**
 
-    - **(iii)** an invalid's benefit granted, on an application made after 24 July 1990, under section 40; or
+    - **(iii)** a supported living payment on the ground of sickness, injury, disability, or total blindness, under section 40B; or
 
     - **(iiia)**
 
-    - **(iv)** a sickness benefit; or
+    - **(iv)**
 
-    - **(v)** an unemployment benefit; or
+    - **(v)** jobseeker support; or
 
     - **(va)** a young parent payment; or
-
-    - **(va)**
 
     - **(vi)** an emergency benefit granted, on an application made after 31 July 1991, under section 61; and
 
@@ -75,9 +73,12 @@
 ## History
 
 - Section 70A: replaced, on 1 July 1992, by section 9(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Section 70A(1)(b)(i): replaced, on 15 July 2013, by section 74 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(ii): repealed, on 15 July 2013, by section 74 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(iii): replaced, on 15 July 2013, by section 90 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)(b)(iiia): repealed, on 15 April 2005, by section 7(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 70A(1)(b)(iv): replaced, on 1 July 2001, by section 15(8) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 70A(1)(b)(v): replaced, on 1 July 2001, by section 15(8) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 70A(1)(b)(iv): repealed, on 15 July 2013, by section 104 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(v): replaced, on 15 July 2013, by section 128(1)(k) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)(b)(va): replaced, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 70A(1)(c): replaced, on 15 April 2005, by section 7(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).

@@ -20,13 +20,21 @@
 
     - **(ii)** the day on which the application for the benefit is received:
 
-  - **(b)** a benefit—
+  - **(b)** a benefit commences on the day on which the stand down period ends if the application for the benefit is received within 28 days after the date on which the person becomes entitled to the benefit, and the benefit is—
 
-    - **(i)** that is a widow's benefit, a domestic purposes benefit, an invalid's benefit, a youth payment, a young parent payment or a sickness benefit; and
+    - **(i)** sole parent support; or
 
-    - **(ii)** for which the application is received within 28 days after the date on which the person becomes entitled to the benefit—
+    - **(ii)** a supported living payment; or
 
-    commences on the day on which the stand down period ends.
+    - **(iii)** jobseeker support granted on the ground of sickness, injury, or disability; or
+
+    - **(iv)** jobseeker support granted to a sole parent; or
+
+    - **(v)** jobseeker support granted to a person who has recently lost the financial support of his or her spouse or partner by reason of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
+
+    - **(vi)** a youth payment; or
+
+    - **(vii)** a young parent payment.
 
 - **(5)** This section is subject to section 80BB (which relates to delayed redundancy and retirement payments) and section 80BC (which relates to seasonal workers made redundant after a seasonal lay-off).
 
@@ -38,8 +46,4 @@
 - Section 80BA(4): replaced (with effect on 1 April 1997), on 17 September 1997, by section 20(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 80BA(4)(a)(i): amended, on 3 June 1998, by section 9(2)(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(a)(ii): amended, on 3 June 1998, by section 9(2)(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80BA(4)(b): amended, on 3 June 1998, by section 9(2)(b) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80BA(4)(b)(i): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80BA(4)(b)(i): amended, on 15 April 2005, by section 10(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80BA(4)(b)(i): amended, on 1 July 2001, by section 15(10)(c) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80BA(4)(b)(i): amended, on 1 October 1998, by section 51 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80BA(4)(b): replaced, on 15 July 2013, by section 37 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

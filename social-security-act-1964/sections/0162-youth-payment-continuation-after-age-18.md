@@ -16,16 +16,20 @@
 
 - **(2)** While a youth payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted any of the following benefits:
 
-  - **(a)** a widow’s benefit:
+  - **(a)** sole parent support:
 
-  - **(b)** a domestic purposes benefit:
+  - **(b)**
 
-  - **(c)** a sickness benefit:
+  - **(c)**
 
   - **(d)** an emergency benefit:
 
-  - **(e)** an unemployment benefit.
+  - **(e)** jobseeker support.
 
 ## History
 
 - Section 162: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 162(2)(a): replaced, on 15 July 2013, by section 78 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)(b): repealed, on 15 July 2013, by section 78 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)(c): repealed, on 15 July 2013, by section 109 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)(e): replaced, on 15 July 2013, by section 128(1)(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

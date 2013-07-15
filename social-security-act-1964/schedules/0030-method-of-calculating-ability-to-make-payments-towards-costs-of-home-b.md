@@ -6,7 +6,7 @@
 
 In this schedule, **specified outgoings**, in relation to any person, means the annual total of—
 
-- **((a))** the maximum rate for the time being of an invalid's benefit that would be payable to the person if he or she was qualified to receive such a benefit:
+- **((a))** the maximum rate for the time being of a supported living payment that would be payable to the person if he or she was qualified to receive such a benefit:
 
 - **((b))** an amount of $10 per week (for the purpose of paying costs incidental to the provision of home help):
 
@@ -27,6 +27,8 @@ In this schedule, **specified outgoings**, in relation to any person, means the 
 - **((f))** the cost of the person's ongoing and regular medical and pharmaceutical expenses, calculated on an annual basis:
 
 - **((g))** the cost of the person's regular essential expenses (being expenses other than the cost of food, clothing, travel, running a motor vehicle, life insurance, house and contents insurance, hire purchase, entertainment, and personal savings), calculated on an annual basis.
+
+> Schedule 30 clause 1(a): amended, on 15 July 2013, by section 96(1)(p) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 30 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 

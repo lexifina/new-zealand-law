@@ -1,15 +1,7 @@
 # Section 54DA: Sickness beneficiary may be required to comply with work test
 
-- **(1)** The chief executive may, by notice in writing, require a person who is granted a sickness benefit under section 54 to comply with the work test from a date specified in the notice if the chief executive, having regard to the certificate and any report obtained under section 54B, is satisfied that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work.
-
-- **(2)** The date specified in a notice under subsection (1),—
-
-  - **(a)** in the case of a new grant of the benefit, may be the date on which the benefit is first paid; but
-
-  - **(b)** in any case, must not be a date before the date on which the chief executive reasonably considers the person will receive the notice.
-
-- **(3)** The chief executive may at any time, whether on the application of the person or otherwise, review a requirement under subsection (1) and may confirm or revoke it.
+*[repealed]*
 
 ## History
 
-- Section 54DA: inserted, on 2 May 2011, by section 8(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 54DA: repealed, on 15 July 2013, by section 21 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

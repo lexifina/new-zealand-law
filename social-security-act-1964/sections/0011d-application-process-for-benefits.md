@@ -26,22 +26,25 @@
 
   - **(b)** may waive the requirement to complete an application form if satisfied that the department already holds a form relating to an application that has lapsed under subsection (8).
 
-- **(6)** Subsection (1) is subject to subsection (5) and to section 81(3).
+- **(6)** Subsection (1) is subject to subsection (5) and to section 81(3) and (4).
 
 - **(7)** If the requirement stated in subsection (2) has been complied with, an application for a benefit must for the purposes of sections 80 and 80BA be treated as having been received on the date of first contact.
 
 - **(8)** An application for a benefit lapses at the close of the period of 20 working days after the date of first contact (as from time to time extended under subsection (10)) unless, within the period, the requirement stated in subsection (2) has been complied with.
 
-- **(9)** Subsection (8) does not apply to an application for a benefit made by a person resident in an overseas country to the competent authority of that country pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to section 19 of the Social Welfare (Transitional Provisions) Act 1990.
+- **(9)** Subsection (8) does not apply to an application for a benefit made by a person ordinarily resident in an overseas country to the competent authority of that country pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to section 19 of the Social Welfare (Transitional Provisions) Act 1990.
 
 - **(10)** Before or after the expiration of the period referred to in subsection (8), the chief executive may extend that period, if in any particular case he or she thinks that there is a good and sufficient reason for non-compliance with the requirement stated in subsection (2) within that period.
 
 - **(11)** The combined effect of subsections (1) and (8) is that an applicant whose application for a benefit has lapsed cannot become entitled to the benefit without applying for it again and establishing his or her eligibility to receive it.
 
-- **(12)** This section is subject to section 96A.
+- **(12)** This section is subject to sections 11E, 11G, and 11H.
 
 ## History
 
 - Section 11D: inserted, on 24 September 2007, by section 24 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 11D(3A): inserted, on 20 August 2012, by section 6 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 11D(3B): inserted, on 20 August 2012, by section 6 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 11D(6): amended, on 15 July 2013, by section 130 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 11D(9): amended, on 15 July 2013, by section 9 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 11D(12): amended, on 15 July 2013, by section 67 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

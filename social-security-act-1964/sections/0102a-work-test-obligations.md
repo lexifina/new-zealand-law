@@ -24,24 +24,25 @@
 
     - **(v)** any other activity specified by the chief executive (including rehabilitation but not medical treatment); and
 
-  - **(g)** to report to the department on his or her compliance with his or her work test obligations as often, and in the manner, as the chief executive from time to time reasonably requires; and
+  - **(g)** to report to the department on his or her compliance with his or her work test obligations as often, and in the manner, as the chief executive from time to time reasonably requires.
 
-  - **(h)** in the case of a person in respect of whom a job seeker agreement was in force immediately before the commencement of section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010, and until directed otherwise by the chief executive,—
+  - **(h)**
 
-    - **(i)** to undertake the job-search activities set out in the agreement; and
-
-    - **(ii)** to undertake and complete any job seeker development activity or recognised community activity described in the agreement (subject to the chief executive's taking reasonable steps to arrange for the person to undertake the activity); and
-
-    - **(iii)** to undertake and complete any other activities set out in the agreement.
+- **(1A)** The drug testing obligations under section 102B(1) are included in, and form part of, each of the work test obligations under subsection (1)(a), (c), and (f)(ii) and (iv) (each of which obligations is extended, and not limited, by this subsection).
 
 - **(2)** Subsection (1)(f) applies whether or not a beneficiary is subject to a sanction for failing to comply with the work test.
 
-- **(3)** A person cannot be required under subsection (1) to undertake activity in the community (whether or not it is included in a job seeker agreement that continues to apply to him or her under subsection (1)(h)).
+- **(3)** A person cannot be required under subsection (1) to undertake activity in the community.
 
-- **(4)** The failure by a beneficiary to undertake or complete a recognised community activity or activity in the community, as set out in a job seeker agreement that continues to apply to him or her, is not a failure to comply with a work test obligation for the purpose of section 115(1)(a).
+- **(4)**
 
 - **(5)** If the chief executive requires a beneficiary to undertake an activity under subsection (1)(f), the chief executive must take reasonable steps to arrange for the beneficiary to undertake that activity.
 
 ## History
 
 - Section 102A: replaced, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 102A(1)(g): amended, on 15 July 2013, by section 131(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(1)(h): repealed, on 15 July 2013, by section 131(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(1A): inserted, on 15 July 2013, by section 45 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(3): amended, on 15 July 2013, by section 131(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(4): repealed, on 15 July 2013, by section 131(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

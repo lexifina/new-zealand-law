@@ -129,31 +129,31 @@ For the purposes of this schedule—
 
 **base rate** means, subject to clause 4A,—
 
-- **(a)** in relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
+- **(a)** in relation to a single beneficiary under the age of 25 years, the maximum weekly rate of a main benefit under this Act he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
 
-- **(b)** in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 under subparts MA to MF and MZ of the Income Tax Act 2007:
+- **(b)** in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of a main benefit under this Act he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 under subparts MA to MF and MZ of the Income Tax Act 2007:
 
-- **(c)** in relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
+- **(c)** in relation to any other single beneficiary, the maximum weekly rate of a main benefit under this Act he or she would be entitled to receive before any abatement or deduction:
 
-- **(d)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subparts MA to MF and MZ of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
+- **(d)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) applies), the maximum weekly rate of a main benefit under this Act he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subparts MA to MF and MZ of the Income Tax Act 2007, plus the maximum weekly rate of a main benefit under this Act paid in respect of his or her spouse or partner:
 
-- **(da)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner is not entitled to an accommodation supplement under section 80C, the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
+- **(da)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner is not entitled to an accommodation supplement under section 80C, the rate specified in paragraph (d) as if a rate of a main benefit under this Act were paid in respect of that spouse or partner:
 
 - **(e)** in relation to a single non-beneficiary with 1 or more dependent children,—
 
-  - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
+  - **(i)** the appropriate maximum weekly rate of jobseeker support; plus
 
   - **(ii)** the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
 
-- **(f)** in relation to any other single non-beneficiary, the weekly rate of unemployment benefit at the rate in clause 1(b) of Schedule 9 before any abatement or deduction:
+- **(f)** in relation to any other single non-beneficiary, the weekly rate of jobseeker support at the rate in clause 1(b) of Schedule 9 before any abatement or deduction:
 
 - **(g)** in relation to a non-beneficiary who is married or in a civil union or in a de facto relationship,—
 
-  - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
+  - **(i)** the appropriate maximum weekly rate of jobseeker support; plus
 
   - **(ii)** (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
 
-  - **(iii)** the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her spouse or partner.
+  - **(iii)** the maximum weekly rate of jobseeker support that would have been payable in respect of his or her spouse or partner.
 
 > Schedule 18 Part 1 clause 1 *Area 1*: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -167,11 +167,19 @@ For the purposes of this schedule—
 
 > Schedule 18 Part 1 clause 1 *base rate*: amended, on 20 May 2010, by section 3(1) of the Social Security Amendment Act 2010 (2010 No 30).
 
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (a): amended, on 15 July 2013, by section 61(24) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (b): amended, on 15 July 2013, by section 61(24) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (b): amended (with effect on 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (b): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (c): amended, on 15 July 2013, by section 61(24) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 15 July 2013, by section 61(25) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
@@ -189,6 +197,8 @@ For the purposes of this schedule—
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (da): inserted, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
 
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (da): amended, on 15 July 2013, by section 61(24) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (da): amended, on 12 December 2012, by section 7 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (da): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
@@ -197,11 +207,15 @@ For the purposes of this schedule—
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (e): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (e)(i): amended, on 15 July 2013, by section 128(2)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (e)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (e)(ii): amended (with effect on 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (f): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (f): amended, on 15 July 2013, by section 128(2)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (g): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -209,9 +223,13 @@ For the purposes of this schedule—
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (g): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (g)(i): amended, on 15 July 2013, by section 128(2)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (g)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (g)(ii): amended (with effect on 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 18 Part 1 clause 1 *base rate* paragraph (g)(iii): amended, on 15 July 2013, by section 128(2)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 18 Part 1 clause 1 *base rate* paragraph (g)(iii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
@@ -223,7 +241,7 @@ The amount of accommodation supplement assessed under this schedule shall be red
 
 - **(a)**
 
-- **(b)** in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of an unemployment benefit—
+- **(b)** in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of jobseeker support—
 
   - **(i)** in the case of a single applicant without dependent children, at the maximum rate in clause 1(b) of Schedule 9; or
 
@@ -233,11 +251,15 @@ The amount of accommodation supplement assessed under this schedule shall be red
 
 > Schedule 18 Part 1 clause 2(b): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
+> Schedule 18 Part 1 clause 2(b): amended, on 15 July 2013, by section 128(1)(p) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
 > Schedule 18 Part 1 clause 2(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
 ## 3
 
-In assessing the income of a person in receipt of a widow's benefit or a domestic purposes benefit or a young parent payment for the purposes of section 61EC and of this schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
+In assessing the income of a person in receipt of sole parent support or a young parent payment for the purposes of section 61EC and of this schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
+
+> Schedule 18 Part 1 clause 3: amended, on 15 July 2013, by section 84 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 18 Part 1 clause 3: amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 
