@@ -10,7 +10,7 @@
 
   - **(b)** until the expiration of those 5 working days.
 
-- **(1A)** Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the Social Security Act 1964 from immediately suspending a sickness, training, unemployment, independent youth, or emergency benefit, or a job search allowance, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to section 280 of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
+- **(1A)** Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the Social Security Act 1964 from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to section 280 of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
 
   - **(a)** specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the department proposes to take; and
 
@@ -81,6 +81,7 @@
 - Section 103(1): amended, on 9 April 2008, by section 7(2) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 103(1): amended, on 10 April 2006, by section 4(1) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1A): amended, on 15 July 2013, by section 35 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 103(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 103(1A): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 103(1B): inserted, on 1 April 2005, by section 24(2) of the Taxation (Working for Families) Act 2004 (2004 No 52).

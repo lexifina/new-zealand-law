@@ -16,10 +16,12 @@
 | Housing Restructuring and Tenancy Matters Act 1992 |  | Section 68 |
 | Immigration Act 2009 |  | Sections 294, 295, 298, 299, and 300 |
 | Motor Vehicle Sales Act 2003 |  | Sections 120 to 123 |
-| Social Security Act 1964 |  | Sections 126A and 126AB |
+| Social Security Act 1964 |  | Sections 126A, 126AB, and 126AC |
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Sections 46A, 82, 83, 84, 85, 85A, 85B, 85E, 85G, and 85H |
+
+> Schedule 3: amended, on 15 July 2013, by section 136 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 3: amended, on 2 April 2013, by section 76 of the Electronic Identity Verification Act 2012 (2012 No 123).
 
