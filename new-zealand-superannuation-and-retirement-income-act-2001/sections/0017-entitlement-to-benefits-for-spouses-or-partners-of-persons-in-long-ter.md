@@ -12,7 +12,7 @@
 
     - **(ii)** his or her spouse or partner is entitled to New Zealand superannuation and was entitled to make and had made an election under section 6(2) or section 11(2) of the Social Welfare (Transitional Provisions) Act 1990 before 1 October 1991; or
 
-  - **(c)** an emergency benefit under section 61 of the Social Security Act 1964 at the appropriate rate of an invalid’s benefit payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
+  - **(c)** an emergency benefit under section 61 of the Social Security Act 1964 at the appropriate rate of a supported living payment payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
 
 - **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse under Part 4 of that Act.
 
@@ -24,5 +24,6 @@
 - Section 17(2)(a): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(2)(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(2)(b)(ii): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)(c): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 17(2)(c): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(3): substituted, on 1 July 2005, by section 12(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
