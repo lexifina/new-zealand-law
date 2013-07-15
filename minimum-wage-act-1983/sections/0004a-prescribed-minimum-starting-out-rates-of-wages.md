@@ -66,7 +66,13 @@
 
   - **(d)** invalid's benefit:
 
+  - **(da)** jobseeker support:
+
   - **(e)** sickness benefit:
+
+  - **(ea)** sole parent support:
+
+  - **(eb)** supported living payment:
 
   - **(f)** unemployment benefit:
 
@@ -79,3 +85,6 @@
 ## History
 
 - Section 4A: inserted, on 1 May 2013, by section 4 of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Section 4A(6) *specified social security benefit* paragraph (da): inserted, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 4A(6) *specified social security benefit* paragraph (ea): inserted, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 4A(6) *specified social security benefit* paragraph (eb): inserted, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
