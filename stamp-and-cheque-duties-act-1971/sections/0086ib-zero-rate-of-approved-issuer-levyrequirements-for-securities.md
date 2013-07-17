@@ -6,7 +6,7 @@
 
   - **(b)** the issue of the security—
 
-    - **(i)** was an offer to the public for the purposes of the Securities Act 1978; and
+    - **(i)** was an offer to the public for the purposes of the Securities Act 1978; and
 
     - **(ii)** was not a private placement; and
 
@@ -16,13 +16,13 @@
 
   - **(e)** the security—
 
-    - **(i)** is listed on an exchange registered under the Securities Markets Act 1988:
+    - **(i)** is listed on an exchange registered under the Securities Markets Act 1988:
 
     - **(ii)** is one of a number of securities meeting the requirements of subsection (2) that are traded in a market bringing together buyers and sellers of such securities.
 
 - **(2)** A security meets the requirements of this subsection if, at or before the time of the payment of interest referred to in section 86I in respect of the registered security,—
 
-  - **(a)** the security is one of a number of identical debt securities (the *class of securities*) that are registered securities; and
+  - **(a)** the security is one of a number of identical debt securities (the **class of securities**) that are registered securities; and
 
   - **(b)** the group of persons who each hold a security included in the class of securities consists of 100 or more persons; and
 

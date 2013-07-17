@@ -27,10 +27,10 @@
 
 ## History
 
-- Section 80(1)(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 80(1)(b): amended, on 20 August 1990, pursuant to section 31(5) of the Tower Corporation Act 1990 (1990 No 2 (P)).
-- Section 80(1)(c): amended, on 22 June 1990, pursuant to section 7(a) of the State Insurance Act 1990 (1990 No 36).
-- Section 80(1)(d): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 80(1)(e): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 80(1)(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 80(1)(b): amended, on 20 August 1990, pursuant to section 31(5) of the Tower Corporation Act 1990 (1990 No 2 (P)).
+- Section 80(1)(c): amended, on 22 June 1990, pursuant to section 7(a) of the State Insurance Act 1990 (1990 No 36).
+- Section 80(1)(d): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 80(1)(e): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 80(1)(f): repealed, on 31 October 1989, by section 21(1) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
-- Section 80(1)(g): repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
+- Section 80(1)(g): repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).

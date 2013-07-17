@@ -10,4 +10,4 @@ as a registered security or registered securities for the purposes of this Part.
 
 ## History
 
-- Section 86G: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86G: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).

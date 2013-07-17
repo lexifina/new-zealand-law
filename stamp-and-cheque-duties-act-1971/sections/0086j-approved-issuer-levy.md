@@ -4,4 +4,4 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 ## History
 
-- Section 86J: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86J: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).

@@ -15,4 +15,4 @@
 
 ## History
 
-- Section 81(6): repealed, on 26 July 1996, by section 15 of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+- Section 81(6): repealed, on 26 July 1996, by section 15 of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).

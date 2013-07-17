@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 85(2): inserted, on 7 October 1998 (applying to refunds of cheque duty arising on and after 1 April 2000), by section 82(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 85(2): inserted, on 7 October 1998 (applying to refunds of cheque duty arising on and after 1 April 2000), by section 82(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

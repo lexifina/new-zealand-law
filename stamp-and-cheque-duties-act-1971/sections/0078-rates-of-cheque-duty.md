@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 78: replaced, on 4 July 1980, by section 2 of the Stamp and Cheque Duties Amendment Act 1980 (1980 No 3).
+- Section 78: replaced, on 4 July 1980, by section 2 of the Stamp and Cheque Duties Amendment Act 1980 (1980 No 3).

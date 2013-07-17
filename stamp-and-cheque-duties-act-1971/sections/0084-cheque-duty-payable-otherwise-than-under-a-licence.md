@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 84(2): replaced, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-- Section 84(6): amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-- Section 84(9): repealed, on 26 July 1996, by section 18 of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+- Section 84(2): replaced, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 84(6): amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 84(9): repealed, on 26 July 1996, by section 18 of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).

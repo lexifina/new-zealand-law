@@ -1,12 +1,12 @@
 # Section 86I: Application of approved issuer levy and zero-rating
 
-For the purposes of the NRWT rules of the Income Tax Act 2007 and section 86J of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
+For the purposes of the NRWT rules of the Income Tax Act 2007, an exemption under a double tax agreement, and section 86J of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
 
 - **(a)** and to the extent that, payment is made by or on behalf of the approved issuer of approved issuer levy on the leviable value of the registered security at the time of the payment of interest—
 
   - **(i)** at the rate specified in section 86J; and
 
-  - **(ii)** by the date specified in either section 86K or 86KA, or by a later date upon the payment of any interest or penalties imposed under Part 7 or 9 of the Tax Administration Act 1994 respectively; or
+  - **(ii)** by the date specified in either section 86K or 86KA, or by a later date upon the payment of any interest or penalties imposed under Part 7 or 9 of the Tax Administration Act 1994 respectively; or
 
 - **(b)** the registered security meets the requirements of section 86IB and the approved issuer provides a statement to the Commissioner—
 
@@ -17,3 +17,4 @@ For the purposes of the NRWT rules of the Income Tax Act 2007 and section 86J o
 ## History
 
 - Section 86I: replaced, on 7 May 2012, by section 149 of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 86I: amended (with effect on 7 May 2012), on 17 July 2013, by section 149 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
