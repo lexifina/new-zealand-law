@@ -52,8 +52,6 @@ Omit custodian and substitute carer.
 
 ### Section 38
 
-Omit taxable income in each place where it appears and substitute in each case adjusted taxable income.
-
 Subsection (5)(a): omit the annual rate of child support payable by a liable parent and substitute the annual amount of child support payable by a person.
 
 Subsection (5)(b): omit the liable parent and substitute any parent.
@@ -134,13 +132,35 @@ Omit accepts an application for formula assessment of child support under sectio
 
 Omit section 100 and substitute section 102.
 
-### Section 96B
-
-Omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
-
 ### Section 96C(1)(b)(ii)(A)
 
-Omit qualifying custodian and substitute receiving carer.
+Omit , the qualifying custodian, and the liable parent and substitute and all parties to the application.
+
+### Section 96D(2)
+
+Omit both parties and substitute each party.
+
+### Section 96H
+
+Heading: omit *party* and substitute *parties*.
+
+Subsection (1): omit the other and substitute each other.
+
+Subsection (2)(b)(i): omit the other party and substitute the party.
+
+Subsection (3): replace with:
+
+- **(3)** The Commissioner must send a copy of any reply and accompanying documentation to the applicant, and may send a copy of any reply and accompanying documentation to the other parties.
+
+### Section 96I
+
+Subsection (1)(a): omit the reply (if any) and substitute any reply received.
+
+Subsection (2): omit the other party and substitute each other party.
+
+Subsection (3)(a): omit the other party and substitute any other party.
+
+Subsection (4): omit the other party and substitute any other party.
 
 ### Heading to Part 6A
 
@@ -270,9 +290,11 @@ Subsection (3): omit liable person in relation to whom the assessment was made a
 
 Subsection (6): omit liable person and substitute persons.
 
-### Section 103B(1)
+### Section 103B
 
-Omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
+Subsection (1): omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
+
+Subsection (4)(b): omit the other party and substitute any other party.
 
 ### Section 103C
 
@@ -407,3 +429,5 @@ Subsection (2)(a)(i): omit the custodian and substitute any carer.
 Subsection (2)(a)(ii): omit spouse or partner in each place where it appears and substitute in each case parent.
 
 Subsection (9): omit returns of income supplied by and substitute income of.
+
+> Schedule 3: amended, on 17 July 2013, by section 171 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

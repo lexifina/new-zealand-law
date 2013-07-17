@@ -1,6 +1,6 @@
 # Section 5: Interpretation
 
-- **(1)** Section 2(1) is amended by repealing the following definitions: **child support percentage**, **eligible applicant**, **eligible custodian**, **liable parent**, **principal provider of ongoing daily care**, **properly made**, **qualifying custodian**, **relevant average weekly earnings amount**, **shared custody child**, **substantially equal sharing of ongoing daily care**, and **taxable income**.
+- **(1)** Section 2(1) is amended by repealing the following definitions: **child support percentage**, **eligible applicant**, **eligible custodian**, *income amount order*, **last relevant tax year**, **liable parent**, **principal provider of ongoing daily care**, **qualifying custodian**, **relevant average weekly earnings amount**, **shared custody child**, **substantially equal sharing of ongoing daily care**, and **taxable income**.
 
 - **(2)** Section 2(1) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -32,7 +32,21 @@
 
   **child support group**, in relation to a parent who, at a particular time, has more than 1 qualifying child, means the qualifying children of that parent who all share the same other parent and in relation to whom child support for that time has been assessed or is being assessed
 
+  **income amount order** means a determination under Part 5A, 6A, or 6B, or an order under Part 7, that, in relation to a person who is subject to a formula assessment, substitutes a new—
+
+  - **(a)** child support income amount; or
+
+  - **(b)** amount of taxable income or adjusted taxable income; or
+
+  - **(c)** annual amount of child support
+
   **income percentage** means, in relation to a parent of a qualifying child, that parent's percentage of the combined child support income amounts of all the child's parents, as determined under section 33
+
+  **last relevant tax year** means,—
+
+  - **(a)** in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in section 35(1), the calendar year ending in that tax year:
+
+  - **(b)** in any other case, the tax year immediately preceding the most recent tax year
 
   **liable parent** means,—
 
@@ -47,3 +61,10 @@
   **taxable income** has the meaning in section YA 1 of the Income Tax Act 2007
 
   .
+
+## History
+
+- Section 5(1): amended, on 17 July 2013, by section 166(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(1): amended, on 17 July 2013, by section 166(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(2) *income amount order*: inserted, on 17 July 2013, by section 166(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(2) *last relevant tax year*: inserted, on 17 July 2013, by section 166(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

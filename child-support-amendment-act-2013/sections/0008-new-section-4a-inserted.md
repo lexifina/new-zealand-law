@@ -4,7 +4,7 @@ The following section is inserted after section 4:
 
 ## 4A: Overview of child support payable under formula assessment
 
-- **(1)** A parent or non-parent carer of a qualifying child, who does not live with a parent of the child in a marriage, civil union, or de facto relationship, may apply to the Commissioner for a formula assessment of child support payable for that child by a liable parent.
+- **(1)** A parent or non-parent carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable for that child by a liable parent.
 
 - **(2)** The Commissioner will then determine the proportion of care that each carer of the child provides, and the income of each parent of the child, and, using that information, will identify the parent or parents who are liable to pay child support, and the carer or carers who are entitled to receive child support, in respect of the child.
 
@@ -15,3 +15,7 @@ The following section is inserted after section 4:
 
 - **(5)** This section is by way of explanation only.
   If it is inconsistent with any other provision of this Act, the other provision prevails.
+
+## History
+
+- Section 8: amended, on 17 July 2013, by section 167 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

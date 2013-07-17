@@ -10,6 +10,8 @@
 
 ### Part 1: Formula assessment of child support
 
+> Heading: inserted, on 17 July 2013, by section 170 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
 - [Section 4: Long Title repealed](sections/0004-long-title-repealed.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: New section 3A inserted](sections/0006-new-section-3a-inserted.md)
@@ -44,6 +46,10 @@
 - [Section 20: Objections to appealable decisions](sections/0020-objections-to-appealable-decisions.md)
 - [Section 21: Objections to assessments](sections/0021-objections-to-assessments.md)
 - [Section 22: Requirements in relation to objections](sections/0022-requirements-in-relation-to-objections.md)
+
+*Amendments to Part 6A*
+
+- [Section 22A: Application for determination](sections/0022a-application-for-determination.md)
 
 *Amendment to Part 6B (Commissioner-initiated administrative reviews)*
 

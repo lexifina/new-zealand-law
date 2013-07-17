@@ -12,7 +12,7 @@ Sections 8 to 24 and the headings above sections 8, 11, 14, 18, and 21 are repea
 
 ## 8: Who may apply for formula assessment
 
-- **(1)** Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable by a liable parent in respect of the child, if the applicant is not living with a parent of the child in a marriage, civil union, or de facto relationship.
+- **(1)** Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable by a liable parent in respect of the child, if the applicant is not living with that parent in a marriage, civil union, or de facto relationship.
 
 - **(2)** However, if a qualifying child is a child in respect of whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989, then, despite subsection (1), the only person who may apply for a formula assessment in relation to the child is either of the following:
 
@@ -170,6 +170,8 @@ Sections 8 to 24 and the headings above sections 8, 11, 14, 18, and 21 are repea
 
 - **(3)** A parent of a qualifying child is a receiving carer of the child if the parent's income percentage is less than their care cost percentage for the child.
 
+- **(3A)** Despite subsections (2) and (3), a parent whose income percentage is 100% and whose care cost percentage is also 100% is a receiving carer.
+
 - **(4)** A non-parent carer of a qualifying child is a receiving carer of the child if the carer provides at least 35% of ongoing daily care to the child.
 
 ## 18: Effect of being liable parent or receiving carer
@@ -195,3 +197,7 @@ Sections 8 to 24 and the headings above sections 8, 11, 14, 18, and 21 are repea
   - **(a)** a court later declares person P to be the parent of the child, or person P is later declared to be a parent of the child by an order made by a court or a public authority in an overseas jurisdiction; and
 
   - **(b)** the Commissioner determines under this Part that person P is a liable parent of the child.
+
+## History
+
+- Section 10: amended, on 17 July 2013, by section 168 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
