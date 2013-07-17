@@ -54,9 +54,9 @@
 
     - **(vi)** section EA 3(8) of the Income Tax Act 2007 in relation to accrual expenditure; or
 
-  - **(f)** any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (eb) of this subsection, except—
+  - **(f)** any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (ec) of this subsection, except—
 
-    - **(i)** any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
+    - **(i)** any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e), (eb), or (ec); or
 
     - **(ii)** section RD 24 of the Income Tax Act 2007.
 
@@ -95,7 +95,9 @@
 - Section 91C(1)﻿(eb): amended (with effect on 1 April 2008), on 8 December 2009, by section 139(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)﻿(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)﻿(ec): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91C(1)﻿(f): amended (with effect on 1 April 2008), on 17 July 2013, by section 113(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)﻿(f): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by section 230(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(1)﻿(f)﻿(i): amended (with effect on 1 April 2008), on 17 July 2013, by section 113(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)﻿(f)﻿(i): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by section 230(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)﻿(f)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 76(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

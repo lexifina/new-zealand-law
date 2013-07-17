@@ -176,6 +176,7 @@
 - [Section 30A: Statement to shareholder when CTR credit attached to dividend](sections/0030a-statement-to-shareholder-when-ctr-credit-attached-to-dividend.md) *(repealed)*
 - [Section 30B: Statement to share supplier when share user makes replacement payment under share-lending arrangement](sections/0030b-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
 - [Section 30C: Credit transfer notice to share supplier and Commissioner when share user transfers imputation credit under share-lending arrangement](sections/0030c-credit-transfer-notice-to-share-supplier-and-commissioner-when-share-u.md)
+- [Section 30D: Statements to shareholders when certain assets held by companies](sections/0030d-statements-to-shareholders-when-certain-assets-held-by-companies.md)
 - [Section 31: Maori authority to give notice of amounts distributed](sections/0031-maori-authority-to-give-notice-of-amounts-distributed.md)
 - [Section 31B: Notification requirements for PIEs](sections/0031b-notification-requirements-for-pies.md)
 - [Section 31C: Notification requirements for multi-rate PIEs](sections/0031c-notification-requirements-for-multi-rate-pies.md)
@@ -759,7 +760,7 @@
 - [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*
 - [Section 140B: Imputation penalty tax payable where end of year debit balance](sections/0140b-imputation-penalty-tax-payable-where-end-of-year-debit-balance.md)
 - [Section 140BB: Transitional imputation penalty tax payable in some circumstances](sections/0140bb-transitional-imputation-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
-- [Section 140C: Transitional imputation penalty tax payable in some circumstances](sections/0140c-transitional-imputation-penalty-tax-payable-in-some-circumstances.md)
+- [Section 140C: Transitional imputation penalty tax payable in some circumstances](sections/0140c-transitional-imputation-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
 - [Section 140CA: Transitional FDP penalty tax payable in some circumstances](sections/0140ca-transitional-fdp-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
 - [Section 140CB: Maori authority distribution penalty tax payable where end of year debit balance](sections/0140cb-maori-authority-distribution-penalty-tax-payable-where-end-of-year-deb.md)
 - [Section 140D: Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0140d-application-of-other-provisions-of-act-to-imputation-penalty-tax-and-d.md) *(repealed)*
