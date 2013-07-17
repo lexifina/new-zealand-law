@@ -8,10 +8,13 @@
 
 - **(2)** The maximum permitted ratio referred to in section OB 60(5) (Imputation credits attached to dividends) and sections GB 35 and GB 36 apply to a dividend as if the imputation credit attached to the dividend were increased by an amount equal to the related supplementary dividend.
 
+### Relationship with section OZ 12
+
 - **(3)** Section OZ 12 (Tax credits for non-resident investors) may apply to modify this section.
 
 *Defined in this Act: amount, benchmark dividend, company, imputation credit, maximum permitted ratio, supplementary dividend*
 
 ## History
 
+- Section LP 5(3) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by section 72 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 5(3): added, on 1 April 2008, by section 451 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

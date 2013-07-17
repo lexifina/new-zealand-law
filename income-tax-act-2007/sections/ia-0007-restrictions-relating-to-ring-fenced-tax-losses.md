@@ -10,9 +10,7 @@
 
 ### Tax losses of LAQCs
 
-- **(2)** The general rules do not apply in relation to a loss-attributing qualifying company (LAQC) to an amount that would have been a loss balance carried forward under section IA 3(4) if section HA 21 (Loss balances not carried forward) did not exist.
-  The provisions that deal generally with these losses are sections HA 24 to HA 27.
-  But this subsection does not apply to a pre-LAQC loss balance dealt with under section HA 24(5) to (5C) (Treatment of tax losses other than certain foreign losses).
+- **(2)**
 
 ### Policyholder net losses
 
@@ -60,7 +58,8 @@
 
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 7(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 81(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IA 7(2) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section IA 7(2): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(3): repealed, on 1 July 2010, by section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -68,7 +67,9 @@
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms *life insurer*: repealed, on 1 July 2010, by section 296(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *loss-attributing qualifying company*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms *loss balance*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *PIE*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

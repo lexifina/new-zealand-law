@@ -16,7 +16,7 @@
 
   - **(f)** if it is a qualifying company or a mining company, it meets the condition set out in subsection (3); and
 
-  - **(g)** subsections (4) and (5) do not apply to it.
+  - **(g)** subsection (5) does not apply to it.
 
 ### Consolidated group companies
 
@@ -36,7 +36,7 @@
 
 ### LAQCs
 
-- **(4)** A company is not eligible to be part of an imputation group if it is an LAQC.
+- **(4)**
 
 ### Anti-avoidance measure
 
@@ -47,3 +47,10 @@
   - **(b)** have rights attaching to them extinguished or altered, either directly or indirectly, by any means.
 
 *Defined in this Act: arrangement, company, consolidated group, double tax agreement, imputation credit account, imputation group, imputation rules, mining company, New Zealand, qualifying company, resident in Australia, resident in New Zealand, wholly-owned group*
+
+## History
+
+- Section FN 4(1)(g): amended, on 17 July 2013, by section 57 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4(4) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4(4): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

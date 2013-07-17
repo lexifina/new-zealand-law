@@ -36,7 +36,7 @@
 
   - **(c)** *risk margin* is the appropriate margin for the life risk components of claims described in paragraph (a) or (b), to the extent to which the margin is actuarially determined, reflects the uncertainty of the estimates that arise from the use of the relevant best estimate assumptions, and is not already included in the life risk components of the claims.
 
-*Defined in this Act: amount, best estimate assumptions, claim, class of policies, income year, life insurer, life reinsurance, life risk, life risk component, present value (gross)*
+*Defined in this Act: amount, best estimate assumptions, claim, class of policies, income year, life insurer, life reinsurance, life risk, life risk component, mortality profit, present value (gross)*
 
 ## History
 

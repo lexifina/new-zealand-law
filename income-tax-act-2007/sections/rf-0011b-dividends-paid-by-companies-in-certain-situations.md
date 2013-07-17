@@ -10,7 +10,7 @@ The rate of NRWT payable on a payment of non-resident passive income in the form
 
 - **(b)** to the extent to which the payment is not a fully-imputed dividend, the post-treaty tax rate for the dividend that, in the absence of this section, would apply if no imputation credits were attached to the payment.
 
-*Defined in this Act: company, direct voting interest, dividend, imputation credits, non-resident, non-resident passive income, NRWT, pay, post-treaty tax rate*
+*Defined in this Act: company, direct voting interest, dividend, fully-imputed dividend, imputation credits, non-resident, non-resident passive income, NRWT, pay, post-treaty tax rate*
 
 ## History
 

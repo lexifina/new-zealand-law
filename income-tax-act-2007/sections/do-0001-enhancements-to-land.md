@@ -1,4 +1,4 @@
-# Section DO 1: Enhancements to land, except trees
+# Section DO 1: Enhancements to land
 
 ### Deduction
 
@@ -24,3 +24,7 @@
   The general permission must still be satisfied and the other general limitations still apply.
 
 *Defined in this Act: business, capital limitation, deduction, general limitation, general permission, New Zealand, significant capital activity*
+
+## History
+
+- Section DO 1 heading: amended (with effect on 1 April 2011), on 17 July 2013, by section 31 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

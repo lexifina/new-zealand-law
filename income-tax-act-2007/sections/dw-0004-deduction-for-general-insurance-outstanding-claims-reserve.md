@@ -12,6 +12,10 @@
 
   - **(b)** general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies.
 
+### When this section does not apply
+
+- **(1B)** This section does not apply for contracts that section DZ 10 (General insurance with risk period straddling 1 July 1993) applies to.
+
 ### No deduction on account of claims
 
 - **(2)** For an insurer's general insurance contracts, the insurer is denied a deduction relating to the insurer's outstanding claims liability or for a claim's expenditure or loss, except as provided by this section.
@@ -48,6 +52,8 @@
 ## History
 
 - Section DW 4: added (with effect on 1 April 2008), on 6 October 2009, by section 109(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DW 4(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 36(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DW 4(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 36(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DW 4(6): amended (with effect on 7 September 2010), on 2 November 2012, by section 27(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 4 list of defined terms *capital limitation*: inserted (with effect on 7 September 2010), on 2 November 2012, by section 27(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 4 list of defined terms *general insurance contract*: repealed (with effect on 1 April 2008), on 7 September 2010, by section 26(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

@@ -54,6 +54,8 @@
 
 - **(6)**
 
+### Relationship with section OZ 12
+
 - **(7)** Section OZ 12 (Tax credits for non-resident investors) may apply to modify subsection (2).
 
 *Defined in this Act: amount, associated person, company, consolidated group, corresponding income year, direct voting interest, dividend, imputation credit, non-resident, pay, post-treaty tax rate, resident in New Zealand, supplementary dividend, tax credit, tax year*
@@ -76,6 +78,7 @@
 - Section LP 2(5): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6) heading: repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(7) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by section 71 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 2(7): added, on 1 April 2008, by section 450(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2 list of defined terms *direct voting interest*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2 list of defined terms *post-treaty tax rate*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

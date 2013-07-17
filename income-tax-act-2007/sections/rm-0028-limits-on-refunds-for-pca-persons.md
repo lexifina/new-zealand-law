@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a PCA person is entitled to a refund of income tax under sections RM 2 and RM 4 to RM 6.
+- **(1)** This section applies when a PCA person is entitled to a refund of income tax under sections RM 2, RM 4, and RM 5.
 
 ### Amount of refund limited
 
@@ -15,3 +15,7 @@
   - **(c)** the last day of a period for which the person files an annual PCA return under section 66(5) of that Act.
 
 *Defined in this Act: amount, annual PCA return, income tax, PCA person, policyholder credit account, tax year*
+
+## History
+
+- Section RM 28(1): amended (with effect on 1 April 2013), on 17 July 2013, by section 96 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

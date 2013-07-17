@@ -10,7 +10,9 @@
 
     - **(i)** declared before the disposal; and
 
-    - **(ii)** paid to a holder of the share who, after the disposal, becomes entitled to the dividend.
+    - **(ii)** paid to a holder of the share who, after the disposal, becomes entitled to the dividend; and
+
+  - **(c)** the entity attributes the proceeds from the disposal to investors who are not entitled to the benefit of the dividend.
 
 ### Income
 
@@ -37,3 +39,5 @@
 ## History
 
 - Section CB 26: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 8(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CB 26(1)(b)(ii): amended (with effect on 1 April 2012), on 17 July 2013, by section 4 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CB 26(1)(c): inserted (with effect on 1 April 2012), on 17 July 2013, by section 4 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

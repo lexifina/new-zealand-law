@@ -27,8 +27,14 @@
 
 - **(5)** The company or trustee must give notice to the Commissioner of the election referred to in subsection (2) in the time allowed for filing a fringe benefit tax return for the period in which the benefit was provided.
 
+### Relationship with subpart DG
+
+- **(6)** Section DG 2(4) (Application of this subpart) may apply to require a company to treat a benefit under this section as a dividend.
+
 *Defined in this Act: Commissioner, company, dividend, employee, employment, FBT rules, fringe benefit, fringe benefit tax, group investment fund, investor, non-executive director, notice, return, share, shareholder, trustee, unclassified benefit*
 
 ## History
 
 - Section CX 17(4)(a): amended (with effect on 1 April 2008), on 7 September 2010, by section 17(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CX 17(6) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 20(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 17(6): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 20(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

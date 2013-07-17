@@ -18,7 +18,7 @@
 
 - **(2)** For the purposes of subsection (1), an amount derived by the person in the income year is not treated as exempt income if it is—
 
-  - **(a)** an amount referred to in section CW 28(1)(e) or CW 32 (which relate to overseas pensions and maintenance payments):
+  - **(a)** an amount referred to in section CW 28(2)(a) or CW 32 (which relate to overseas pensions and maintenance payments):
 
   - **(b)** an amount of salary or wages that is exempt from income tax under an Act, or under a regulation or Order in Council made under an Act, that is listed in schedule 38 (Acts exempting income from tax: income included in family scheme income).
 
@@ -32,7 +32,7 @@
 
 ### Tax loss of qualifying company
 
-- **(4)** For the purposes of subsection (1), an amount of a tax loss of a qualifying company that is attributed to the person as a shareholder of the qualifying company under sections HA 20 and HA 24 (which relate to the treatment of tax losses of LAQCs) is not included in family scheme income.
+- **(4)**
 
 ### Income from portfolio investment entities
 
@@ -67,11 +67,14 @@
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income-tested benefit, income year, LAQC, listed PIE, main income equalisation account, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
+*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income-tested benefit, income year, listed PIE, main income equalisation account, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
 
 ## History
 
 - Section MB 1(2): substituted, on 1 April 2011, by section 111(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1(2)(a): amended, on 17 July 2013, by section 75 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section MB 1(4) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section MB 1(4): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(5) heading: substituted, on 1 April 2011, by section 111(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(5): substituted, on 1 April 2011, by section 111(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(5B) heading: inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -86,6 +89,7 @@
 - Section MB 1 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms *income tax*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *income statement*: repealed, on 2 November 2012, by section 121 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MB 1 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1 list of defined terms *listed PIE*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *main income equalisation account*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *portfolio investment entity*: inserted, on 1 April 2010, by section 351(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

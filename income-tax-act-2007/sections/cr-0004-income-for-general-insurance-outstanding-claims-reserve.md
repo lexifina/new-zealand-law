@@ -12,6 +12,10 @@
 
   - **(b)** general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies.
 
+### When this section does not apply
+
+- **(1B)** This section does not apply for contracts that section DZ 10 (General insurance with risk period straddling 1 July 1993) applies to.
+
 ### Formula for insurer's OCR income
 
 - **(2)** For an income year (the *current year*), an insurer has income of the amount by which zero is less than the amount calculated using the formula—
@@ -35,5 +39,7 @@
 ## History
 
 - Section CR 4: added (with effect on 1 April 2008), on 6 October 2009, by section 34(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CR 4(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by section 11(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CR 4(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by section 11(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CR 4 list of defined terms *general insurance contract*: repealed (with effect on 1 April 2008), on 7 September 2010, by section 11(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CR 4 list of defined terms *premium*: added (with effect on 1 April 2008), on 7 September 2010, by section 11(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

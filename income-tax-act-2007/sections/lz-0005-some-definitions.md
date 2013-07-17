@@ -1,9 +1,7 @@
 # Section LZ 5: Some definitions
 
-In sections LZ 2 to LZ 4,—
+*[repealed]*
 
-**development investments** has the same meaning as in section OB 1 of the Income Tax Act 1994 immediately before its repeal by section 25(6) of the Income Tax Act 1994 Amendment Act (No 3) 1995
+## History
 
-**non-resident investment company** has the same meaning as in section OB 5 of the Income Tax Act 1994 immediately before its repeal by section 26 of the Income Tax Act 1994 Amendment Act (No 3) 1995.
-
-*Defined in this Act: development investments, non-resident investment company*
+- Section LZ 5: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 74(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -12,7 +12,7 @@
 
   - **(d)** if the amalgamated company is a qualifying company, it meets the condition in subsection (2); and
 
-  - **(e)** if the amalgamated company is a loss-attributing qualifying company (LAQC), it meets the condition in subsection (3).
+  - **(e)**
 
 ### Qualifying companies
 
@@ -20,7 +20,7 @@
 
 ### LAQCs
 
-- **(3)** If the amalgamated company is an LAQC immediately after the amalgamation, each of the amalgamating companies must be an LAQC at the time of the amalgamation.
+- **(3)**
 
 ### Companies deriving exempt income
 
@@ -35,3 +35,7 @@
 ## History
 
 - Section FO 3(1)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 68(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FO 3(1)(e): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FO 3(3) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FO 3(3): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FO 3 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

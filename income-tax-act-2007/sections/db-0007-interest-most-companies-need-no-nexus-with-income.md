@@ -30,6 +30,10 @@
 
 - **(6)** Section FM 12 (Expenditure when deduction would be denied to consolidated group) may apply to allow a deduction under this section to a company that is part of a consolidated group.
 
+### Relationship with subpart DG
+
+- **(6B)** Subpart DG (Expenditure related to use of certain assets) overrides this section for expenditure to which that subpart relates.
+
 ### Conduit financing arrangements
 
 - **(7)**
@@ -43,5 +47,7 @@
 
 ## History
 
+- Section DB 7(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 25(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 7(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 25(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 7(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 70(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 7(7): repealed (with effect on 30 June 2009), on 6 October 2009, by section 70(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

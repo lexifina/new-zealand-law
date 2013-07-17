@@ -24,12 +24,17 @@
 
 - **(4)** If the Commissioner is given notice of the repayment, the Commissioner must refund any relevant tax of the shareholder.
 
-### Relationship with sections RM 2 to RM 6
+### Relationship with sections RM 2 to RM 5
 
-- **(5)** The refund is made despite sections RM 2 to RM 6 (which relate to refunds of excess tax), but subject to the other provisions of this Act.
+- **(5)** The refund is made despite sections RM 2 to RM 5 (which relate to refunds of excess tax), but subject to the other provisions of this Act.
 
 ### Repayment of pre-1992 loans
 
 - **(6)** Subsection (1) also applies to the repayment of an amount treated as a dividend under section 4(1)(b) of the Income Tax Act 1976 (as it applied before 1 April 1992 to give the Commissioner a discretion to treat loans as dividends), as if the amount repaid were a released amount that is repaid.
 
 *Defined in this Act: amount, assessment, close company, Commissioner, company, dividend, notice, pay, shareholder, tax*
+
+## History
+
+- Section CD 41(5) heading: amended (with effect on 1 April 2013), on 17 July 2013, by section 10(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CD 41(5): amended (with effect on 1 April 2013), on 17 July 2013, by section 10(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -70,7 +70,7 @@
 
 - **(3)** If the person cannot use all of the maximum amount referred to in subsection (1) because there is insufficient net income, the surplus is no longer available to them as a CFC net loss, but becomes a tax loss component under section IA 2(4) (Tax losses).
 
-*Defined in this Act: amount, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, company, deduction, elective attributing CFC, elective attributing FIF, FIF, FIF income, FIF net loss, income year, net income, tax loss component, tax year*
+*Defined in this Act: amount, attributed CFC income, attributable FIF income, attributed CFC net loss, branch equivalent method, CFC, company, deduction, elective attributing CFC, elective attributing FIF, FIF, FIF income, FIF net loss, income year, net income, tax loss component, tax year*
 
 ## History
 

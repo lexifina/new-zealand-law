@@ -1,6 +1,6 @@
 # Schedule 3: Payment of provisional tax and terminal tax
 
-*Made under ss EF 3, RA 13, RA 14, RC 1, RC 21, RC 25, RM 24, YA 1*
+*Made under ss EF 3, RA 13, RA 14, RC 1, RC 9, RC 21, RC 25, RM 24, YA 1*
 
 ### Part A: Dates for payment of provisional tax and terminal tax
 
@@ -70,3 +70,7 @@ For the purposes of this schedule, **balance date**, in relation to provisional 
 | 23–24 mths | 12 | 3rd, 5th, 7th, 9th, 11th, 13th, 15th, 17th, 19th, 21st, 23rd months, month following final month |
 
 For the purposes of counting months under this schedule, the number is reckoned as set out in section RC 21(5).
+
+## History
+
+- Schedule 3 heading: amended (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by section 102(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

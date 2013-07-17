@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person is entitled to a refund of an amount of tax under sections RM 2 and RM 4 to RM 6.
+- **(1)** This section applies when a person is entitled to a refund of an amount of tax under sections RM 2, RM 4, and RM 5.
   An amount of tax under this section includes an amount of a refundable tax credit under section LA 5(5) (Treatment of remaining credits).
   Section LB 4 (Tax credits for families) may apply to adjust the amount available.
 
@@ -23,6 +23,7 @@
 ## History
 
 - Section RM 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 543(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 10(1): amended (with effect on 1 April 2013), on 17 July 2013, by section 90 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 10(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 2 November 2012, by section 153 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

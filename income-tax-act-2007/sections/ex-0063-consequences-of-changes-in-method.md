@@ -14,7 +14,7 @@
 
   - **(a)** disposed of the interest to an unrelated person immediately before the start of the first accounting period to which the new method applies; and
 
-  - **(b)** reacquired it immediately after the start of the period; and
+  - **(b)** reacquired the interest at the start of the period; and
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to the interest’s market value at the time.
 
@@ -24,7 +24,7 @@
 
   - **(a)** disposed of the interest to an unrelated person immediately before the start of the first income year to which the new method applies; and
 
-  - **(b)** reacquired it immediately after the start of the income year; and
+  - **(b)** reacquired the interest at the start of the income year; and
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to the interest’s market value at the time of the disposal.
 
@@ -34,7 +34,7 @@
 
   - **(a)** disposed of the interest to an unrelated person immediately before the start of the first income year to which the new method applies; and
 
-  - **(b)** reacquired it immediately after the start of the income year; and
+  - **(b)** reacquired the interest at the start of the income year; and
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to,—
 
@@ -58,6 +58,9 @@
 
 - Section EX 63(1)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 42(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 63(1)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 42(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 63(2)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 63(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 63(4)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 63(5) heading: added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 63(5): added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 63 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 42(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

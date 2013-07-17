@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a Maori authority is entitled to a refund of income tax under sections RM 2 and RM 4 to RM 6.
+- **(1)** This section applies when a Maori authority is entitled to a refund of income tax under sections RM 2, RM 4, and RM 5.
 
 ### Amount of refund limited
 
@@ -38,3 +38,7 @@
 - **(6)** Section RZ 6 (Limits on refunds: transitional dates) overrides subsection (4)(b).
 
 *Defined in this Act: amount, income tax, income tax liability, instalment date, Maori authority, Maori authority credit account, Maori authority credit account return, provisional tax, residual income tax, tax account with the Commissioner, tax year*
+
+## History
+
+- Section RM 22(1): amended (with effect on 1 April 2013), on 17 July 2013, by section 93 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

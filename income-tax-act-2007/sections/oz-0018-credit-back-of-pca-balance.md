@@ -16,7 +16,7 @@
 
   - **(b)** the credit balance of a consolidated group's policyholder credit account is credited as an imputation credit to the consolidated group's imputation credit account, and the consolidated group's policyholder credit account is debited accordingly.
 
-*Defined in this Act: consolidated group, imputation credit, imputation credit amount, life insurer, policyholder credit account*
+*Defined in this Act: early life regime application day, consolidated group, imputation credit, imputation credit amount, life insurer, policyholder credit account*
 
 ## History
 

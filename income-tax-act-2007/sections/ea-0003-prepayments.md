@@ -22,6 +22,8 @@
 
   - **(d)** an excepted financial arrangement valued under subpart ED (Valuation of excepted financial arrangements):
 
+  - **(db)** a leasehold estate, or licence to use land, to which section EI 4B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence) applies:
+
   - **(e)** a film or a film right to which sections EJ 4 to EJ 8 (which relate to films) apply:
 
   - **(f)** a specified lease or a lease to which section EJ 10 (Personal property lease payments) applies:
@@ -62,8 +64,11 @@
 
 - **(8)** The Commissioner may excuse a person from complying with this section under section 91AAC of the Tax Administration Act 1994.
 
-*Defined in this Act: amount, Commissioner, deduction, employee, film, film right, goods, income, income year, pay, revenue account property, services*
+*Defined in this Act: amount, Commissioner, deduction, employee, film, film right, goods, income, income year, land, leasehold estate, pay, revenue account property, services*
 
 ## History
 
+- Section EA 3(2)(db): inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 111 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EA 3 list of defined terms *land*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EA 3 list of defined terms *leasehold estate*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

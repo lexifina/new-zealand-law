@@ -22,7 +22,7 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of the ICA company that is more than the company's liability to pay income tax or provisional tax at the time:
 
-    - **(ii)** the amount of the refund to which the ICA company is entitled under sections RM 2 and RM 4 to RM 6 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
+    - **(ii)** the amount of the refund to which the ICA company is entitled under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
 
   - **(b)** *ICA credit balance* is the credit balance of the ICA company's imputation credit account immediately before the company joins the new group.
 
@@ -48,7 +48,7 @@
 
 ### Restriction additional to other requirements
 
-- **(6)** The restriction imposed by subsection (5) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under sections RM 2 and RM 4 to RM 6.
+- **(6)** The restriction imposed by subsection (5) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under sections RM 2, RM 4, and RM 5.
 
 ### Reducing restricted refund amount
 
@@ -75,3 +75,5 @@
 ## History
 
 - Section OB 72B: inserted (with effect on 1 March 2010), on 7 September 2010, by section 102 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72B(3)(a)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 82(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 72B(6): amended (with effect on 1 April 2013), on 17 July 2013, by section 82(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

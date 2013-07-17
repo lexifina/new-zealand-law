@@ -22,7 +22,7 @@
 
 ### Relationship with subpart RM
 
-- **(4)** The refund is made despite sections RM 2 to RM 6 (which relate to refunds of excess tax) and RM 18 to RM 21 (which relate to limits on refunds), but subject to the other provisions of this Act.
+- **(4)** The refund is made despite sections RM 2 to RM 5 (which relate to refunds of excess tax) and RM 18 to RM 21 (which relate to limits on refunds), but subject to the other provisions of this Act.
 
 ### Adjustments to accounts
 
@@ -33,3 +33,7 @@
   - **(b)** if the shareholder is an imputation credit account (ICA) company or foreign dividend payment account (FDPA) company, the imputation credit account or FDP account of the shareholder.
 
 *Defined in this Act: assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP penalty tax, FDPA company, ICA company, imputation credit, imputation credit account, income tax, notice, NRWT, RWT, shareholder*
+
+## History
+
+- Section CD 40(4): amended (with effect on 1 April 2013), on 17 July 2013, by section 9 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

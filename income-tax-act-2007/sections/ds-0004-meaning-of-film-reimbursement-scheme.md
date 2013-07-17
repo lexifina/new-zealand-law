@@ -32,13 +32,15 @@
 
 ### Associated persons
 
-- **(5)** For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in subpart YB (Associated persons and nominees).
+- **(5)**
 
 *Defined in this Act: amount, arrangement, associated person, deduction, film income, film reimbursement scheme, film right, income, shareholder*
 
 ## History
 
-- Section DS 4(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 96(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4(5) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DS 4(5): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DS 4 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 96(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 96(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 96(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms *loss-attributing qualifying company*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

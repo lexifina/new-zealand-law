@@ -118,7 +118,7 @@
 
   - **(e)** section CW 40(1) (Local and regional promotion bodies):
 
-  - **(f)** sections DO 1 (Enhancements to land, except trees) and DO 2 (Erosion and shelter plantings):
+  - **(f)** sections DO 1 (Enhancements to land) and DO 2 (Plantings for erosion, shelter, and water protection purposes):
 
   - **(g)** sections EW 9 (Persons to whom financial arrangements rules apply) and EW 11(b) (What financial arrangements rules do not apply to):
 
@@ -275,6 +275,8 @@
 - Section EX 21(7): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(db): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 161(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by section 161(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -62,4 +62,4 @@
 
 ## History
 
-- Section DB 65: added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 39(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DB 65: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 39(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

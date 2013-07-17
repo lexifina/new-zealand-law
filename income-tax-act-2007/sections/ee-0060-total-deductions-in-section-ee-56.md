@@ -22,7 +22,7 @@
 
   - **(d)** the provision described in section EZ 22(4) (Base value and total deductions in section EE 56: before 1 April 1995).
 
-### Second amount for purposes of subsection (1)
+### Treatment of assets not available for use
 
 - **(3)** The amount is all deductions for amounts of depreciation loss, calculated using the method described in subsection (4), that, in the period described in subsection (5),—
 
@@ -34,9 +34,9 @@
 
   - **(b)** the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
-### Treatment of mothballed assets
+### Treatment of assets not available for use
 
-- **(3B)** Subsection (3)(b) does not apply in relation to an amount of depreciation loss for an item that has been withdrawn from use in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
+- **(3B)** Subsection (3)(b) does not apply in relation to an amount of depreciation loss for an item that is not available for use in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
   However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under section EE 39.
 
 ### Method
@@ -73,6 +73,7 @@
 
 ## History
 
-- Section EE 60(3B) heading: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 31(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EE 60(3B) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 47(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 60(3B): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 31(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EE 60(3B): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 47(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 60(5)(a)(ii): amended (with effect on 1 April 2008), on 2 November 2012, by section 37 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -20,7 +20,7 @@
 
   - **(a)** a deduction under section GB 46:
 
-  - **(b)** a tax loss component of a loss-attributing qualifying company (LAQC) to the extent to which it is attributed to shareholders under section HA 20 (Attribution of tax losses):
+  - **(b)**
 
   - **(c)** an amount of income under section GB 46.
 
@@ -60,4 +60,6 @@
 
 ## History
 
+- Section GB 45(2)(b): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GB 45(3) *acceptable property*: amended (with effect on 1 April 2008), on 6 October 2009, by section 241 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 45 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

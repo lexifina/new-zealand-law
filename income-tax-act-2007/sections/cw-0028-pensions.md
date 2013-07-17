@@ -20,10 +20,16 @@
 
   - **(a)** an overseas pension, to the extent of sums subtracted under section 70 of the Social Security Act 1964, by the department currently responsible for administering that Act, from—
 
-    - **(i)** a monetary benefit paid under Part 1 of the Act; or
+    - **(i)** a monetary benefit paid under that Act; or
 
     - **(ii)** a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the Social Welfare (Transitional Provisions) Act 1990:
 
-  - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964 but not to the extent of the equivalent amount of New Zealand superannuation, veteran’s pension, or income-tested benefit paid under section 70(3)(b) of that Act.
+  - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964.
 
-*Defined in this Act: amount, exempt income, income-tested benefit, New Zealand superannuation, overseas pension, pay, portable New Zealand superannuation, portable veteran’s pension, veteran’s pension*
+*Defined in this Act: amount, exempt income, New Zealand superannuation, overseas pension, pay, portable New Zealand superannuation, portable veteran’s pension, veteran’s pension*
+
+## History
+
+- Section CW 28(2)(a)(i): amended, on 17 July 2013, by section 15(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28(2)(b): amended, on 17 July 2013, by section 15(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28 list of defined terms *income-tested benefit*: repealed, on 17 July 2013, by section 15(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

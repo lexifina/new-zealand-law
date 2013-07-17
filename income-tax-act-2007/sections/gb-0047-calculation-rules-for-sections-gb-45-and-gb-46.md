@@ -10,8 +10,13 @@
 
   - **(a)** persons who are a partnership and the partners in a partnership:
 
-  - **(b)** a joint venture and the partners in the joint venture:
+  - **(b)** a joint venture and the partners in the joint venture.
 
-  - **(c)** an LAQC and the shareholders in the LAQC.
+  - **(c)**
 
 *Defined in this Act: arrangement, assessable income, deduction, generally accepted accounting practice, shareholder*
+
+## History
+
+- Section GB 47(2)(c): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 47 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

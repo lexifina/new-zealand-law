@@ -8,7 +8,7 @@
 
   - **(b)** the person disposes of all of their shares, unless they dispose of them to an existing shareholder in the company for whom an election exists:
 
-  - **(c)** if sections HA 28 and HA 29 apply, a beneficiary acquires legal capacity:
+  - **(c)** if section HA 28(b) applies, or section HA 29 applies and the election is made in accordance with section HA 28(b), a beneficiary acquires legal capacity:
 
   - **(d)** if section HA 29 applies,—
 
@@ -27,3 +27,7 @@
 - **(3)** Sections HA 11(6) and HA 34 to HA 37 override this section.
 
 *Defined in this Act: Commissioner, company, effective interest, income year, share, shareholder*
+
+## History
+
+- Section HA 33(1)(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 60(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

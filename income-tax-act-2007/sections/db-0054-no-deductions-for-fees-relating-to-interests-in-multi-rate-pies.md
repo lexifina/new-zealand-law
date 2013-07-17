@@ -1,4 +1,4 @@
-# Section DB 54: Treatment of credits for investment fees
+# Section DB 54: No deductions for fees relating to interests in multi-rate PIEs
 
 ### When this section applies
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section DB 54: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 78(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 54 heading: replaced, on 17 July 2013, by section 28 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

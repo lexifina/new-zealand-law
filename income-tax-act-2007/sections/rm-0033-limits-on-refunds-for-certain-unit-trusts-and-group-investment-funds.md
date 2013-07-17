@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a public unit trust or group investment fund—
 
-  - **(a)** is entitled to a refund under sections RM 2 or RM 4 to RM 6; and
+  - **(a)** is entitled to a refund under section RM 2, RM 4, or RM 5; and
 
   - **(b)** goes into liquidation or chooses to become a portfolio investment entity; and
 
@@ -29,3 +29,7 @@
   - **(b)** **maximum imputation ratio** is the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios), read as if the words in which the dividend or distribution is paid in subsection (3) were in which the liquidation occurs or the election is made.
 
 *Defined in this Act: amount, ASC account, group investment fund, imputation credit account, liquidation, maximum permitted ratio, portfolio investment entity, public unit trust*
+
+## History
+
+- Section RM 33(1)(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 97 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

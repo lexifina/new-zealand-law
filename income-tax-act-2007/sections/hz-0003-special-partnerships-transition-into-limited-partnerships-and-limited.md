@@ -25,7 +25,7 @@
 
 - **(4)** If the application of sections HG 11 and HG 12, as modified by this section, calculates a partner’s basis as less than zero, then the partner’s basis is treated as being zero.
 
-*Defined in this Act: limited partnership, partner, partner’s interests, partnership*
+*Defined in this Act: disposal, limited partnership, partner, partner’s interests, partnership*
 
 ## History
 

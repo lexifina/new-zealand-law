@@ -26,6 +26,10 @@
 
     - **(ii)** real liability for their share of losses under the contract; and
 
-  - **(h)** no part of the income or share of profits derived by the relative, or company of which the relative is a shareholder or director, is a gift for the purposes of the Estate and Gift Duties Act 1968.
+  - **(h)** no part of the income or share of profits derived by the relative, or company of which the relative is a shareholder or director, is either a disposition without fully adequate consideration in money or money's worth passing to the person making the disposition or a disposition that any part of does not have fully adequate consideration in money or money's worth passing to the person making the disposition.
 
 *Defined in this Act: director, income, loss, shareholder, year*
+
+## History
+
+- Section GB 24(2)(h): replaced (with effect on 1 October 2011), on 17 July 2013, by section 58 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

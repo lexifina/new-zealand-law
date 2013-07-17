@@ -10,7 +10,7 @@ This subpart applies when, for a country or territory and a tax year, a person h
 
 - **(b)** an amount of attributed CFC income or FIF income calculated under the branch equivalent method or attributed FIF income method and another person makes available to the person an amount of attributed CFC net loss or FIF net loss.
 
-*Defined in this Act: attributed CFC net loss, branch equivalent method, company, FIF income, FIF net loss, tax year*
+*Defined in this Act: attributed CFC net income, attributed CFC net loss, attributed FIF income method, branch equivalent method, company, FIF income, FIF net loss, group, tax year*
 
 ## History
 

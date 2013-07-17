@@ -184,6 +184,8 @@
 *Land use*
 
 - [Section CC 1: Land](sections/cc-0001-land.md)
+- [Section CC 1B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/cc-0001b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
+- [Section CC 1C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/cc-0001c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
 - [Section CC 2: Non-compliance with covenant for repair](sections/cc-0002-non-compliance-with-covenant-for-repair.md)
 
 *Financial instruments*
@@ -254,6 +256,7 @@
 - [Section CD 27: Property made available intra-group](sections/cd-0027-property-made-available-intra-group.md)
 - [Section CD 28: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/cd-0028-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
 - [Section CD 29: Non-taxable bonus issues](sections/cd-0029-non-taxable-bonus-issues.md)
+- [Section CD 29B: Issues to shareholders of rights to subscribe for or sell back shares](sections/cd-0029b-issues-to-shareholders-of-rights-to-subscribe-for-or-sell-back-shares.md)
 - [Section CD 30: Transfer by unit trust of legal interest after beneficial interest vests](sections/cd-0030-transfer-by-unit-trust-of-legal-interest-after-beneficial-interest-ves.md)
 - [Section CD 31: Flat-owning companies](sections/cd-0031-flat-owning-companies.md)
 - [Section CD 32: Employee benefits](sections/cd-0032-employee-benefits.md)
@@ -537,10 +540,13 @@
 - [Section CV 15: Amounts derived from trusts while person absent from New Zealand](sections/cv-0015-amounts-derived-from-trusts-while-person-absent-from-new-zealand.md)
 - [Section CV 16: Non-resident shippers](sections/cv-0016-non-resident-shippers.md)
 - [Section CV 17: Non-resident film renters](sections/cv-0017-non-resident-film-renters.md) *(repealed)*
+- [Section CV 18: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests](sections/cv-0018-hedging-of-currency-movements-in-australian-non-attributing-shares-and.md)
 
 #### Subpart CW: Exempt income
 
 > Heading: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
+> Heading: inserted (with effect on 31 December 2012), on 17 July 2013, by section 18 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 
 *Income from business or trade-like activities*
@@ -558,6 +564,7 @@
 - [Section CW 6: Payments of interest: farm mortgages](sections/cw-0006-payments-of-interest-farm-mortgages.md)
 - [Section CW 7: Foreign-sourced interest](sections/cw-0007-foreign-sourced-interest.md)
 - [Section CW 8: Money lent to government of New Zealand](sections/cw-0008-money-lent-to-government-of-new-zealand.md)
+- [Section CW 8B: Certain amounts derived from use of assets](sections/cw-0008b-certain-amounts-derived-from-use-of-assets.md)
 
 *Income from equity*
 
@@ -645,6 +652,10 @@
 - [Section CW 63: Avoidance arrangements](sections/cw-0063-avoidance-arrangements.md)
 - [Section CW 64: Exemption under other Acts](sections/cw-0064-exemption-under-other-acts.md)
 
+*Restructuring under New Zealand Railways Corporation Restructuring Act 1990*
+
+- [Section CW 65: New Zealand Railways Corporation restructure: exempt income](sections/cw-0065-new-zealand-railways-corporation-restructure-exempt-income.md)
+
 #### Subpart CX: Excluded income
 
 > Heading: inserted (with effect on 1 October 2009), on 6 October 2009, by section 59 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -705,6 +716,7 @@
 - [Section CX 31: Contributions to income protection insurance](sections/cx-0031-contributions-to-income-protection-insurance.md)
 - [Section CX 32: Services provided to superannuation fund](sections/cx-0032-services-provided-to-superannuation-fund.md)
 - [Section CX 33: Goods provided at discount by third parties](sections/cx-0033-goods-provided-at-discount-by-third-parties.md)
+- [Section CX 33B: Benefits for members of Parliament](sections/cx-0033b-benefits-for-members-of-parliament.md)
 
 *Definitions*
 
@@ -841,6 +853,7 @@
 - [Section DA 2: General limitations](sections/da-0002-general-limitations.md)
 - [Section DA 3: Effect of specific rules on general rules](sections/da-0003-effect-of-specific-rules-on-general-rules.md)
 - [Section DA 4: Treatment of amount of depreciation loss](sections/da-0004-treatment-of-amount-of-depreciation-loss.md)
+- [Section DA 5: Treatment of expenditure for commercial fit-out](sections/da-0005-treatment-of-expenditure-for-commercial-fit-out.md)
 
 #### Subpart DB: Specific rules for expenditure types
 
@@ -894,6 +907,8 @@
 - [Section DB 18: Transaction costs: leases](sections/db-0018-transaction-costs-leases.md)
 - [Section DB 19: Expenses of failed or withdrawn application for resource consent](sections/db-0019-expenses-of-failed-or-withdrawn-application-for-resource-consent.md)
 - [Section DB 20: Destruction of temporary building](sections/db-0020-destruction-of-temporary-building.md)
+- [Section DB 20B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/db-0020b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
+- [Section DB 20C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/db-0020c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
 - [Section DB 21: Amounts paid for non-compliance with covenant for repair](sections/db-0021-amounts-paid-for-non-compliance-with-covenant-for-repair.md)
 - [Section DB 22: Amounts paid for non-compliance and change in use](sections/db-0022-amounts-paid-for-non-compliance-and-change-in-use.md)
 
@@ -965,7 +980,7 @@
 *Investment income*
 
 - [Section DB 53: Attributed PIE losses of certain investors](sections/db-0053-attributed-pie-losses-of-certain-investors.md)
-- [Section DB 54: Treatment of credits for investment fees](sections/db-0054-treatment-of-credits-for-investment-fees.md)
+- [Section DB 54: No deductions for fees relating to interests in multi-rate PIEs](sections/db-0054-no-deductions-for-fees-relating-to-interests-in-multi-rate-pies.md)
 - [Section DB 54B: Expenditure incurred by foreign investment PIEs](sections/db-0054b-expenditure-incurred-by-foreign-investment-pies.md)
 
 *Exempt income*
@@ -1070,6 +1085,58 @@
 - [Section DF 4: Payments for social rehabilitation](sections/df-0004-payments-for-social-rehabilitation.md)
 - [Section DF 5: Government funding additional to government screen production payments](sections/df-0005-government-funding-additional-to-government-screen-production-payments.md)
 
+#### Subpart DG: Expenditure related to use of certain assets
+
+> Subpart DG: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+
+*Introductory provisions*
+
+- [Section DG 1: What this subpart does](sections/dg-0001-what-this-subpart-does.md)
+- [Section DG 2: Application of this subpart](sections/dg-0002-application-of-this-subpart.md)
+- [Section DG 3: Meaning of asset for this subpart](sections/dg-0003-meaning-of-asset-for-this-subpart.md)
+- [Section DG 4: Meaning of private use for this subpart](sections/dg-0004-meaning-of-private-use-for-this-subpart.md)
+- [Section DG 5: Meaning and treatment of interest expenditure for this subpart](sections/dg-0005-meaning-and-treatment-of-interest-expenditure-for-this-subpart.md)
+- [Section DG 6: Associated persons: company rule modified](sections/dg-0006-associated-persons-company-rule-modified.md)
+
+*When assets held simply*
+
+- [Section DG 7: Expenditure related to income-earning use](sections/dg-0007-expenditure-related-to-income-earning-use.md)
+- [Section DG 8: Expenditure limitation rule](sections/dg-0008-expenditure-limitation-rule.md)
+- [Section DG 9: Apportionment formula](sections/dg-0009-apportionment-formula.md)
+
+*When assets held in corporate structures*
+
+- [Section DG 10: Interest expenditure rules](sections/dg-0010-interest-expenditure-rules.md)
+- [Section DG 11: Interest expenditure: close companies](sections/dg-0011-interest-expenditure-close-companies.md)
+- [Section DG 12: Interest expenditure: group companies](sections/dg-0012-interest-expenditure-group-companies.md)
+- [Section DG 13: Interest expenditure: corporate shareholders](sections/dg-0013-interest-expenditure-corporate-shareholders.md)
+- [Section DG 14: Interest expenditure: non-corporate shareholders](sections/dg-0014-interest-expenditure-non-corporate-shareholders.md)
+
+*Quarantined expenditure*
+
+- [Section DG 15: Quarantined expenditure rules](sections/dg-0015-quarantined-expenditure-rules.md)
+- [Section DG 16: Quarantined expenditure when asset activity negative](sections/dg-0016-quarantined-expenditure-when-asset-activity-negative.md)
+- [Section DG 17: Allocation of amounts quarantined under section DG 16](sections/dg-0017-allocation-of-amounts-quarantined-under-section-dg-16.md)
+- [Section DG 18: Quarantined expenditure: group companies and shareholders](sections/dg-0018-quarantined-expenditure-group-companies-and-shareholders.md)
+- [Section DG 19: Allocation of amounts quarantined under section DG 18](sections/dg-0019-allocation-of-amounts-quarantined-under-section-dg-18.md)
+
+*Certain modifications to rules*
+
+- [Section DG 20: When income cannot be separately attributed](sections/dg-0020-when-income-cannot-be-separately-attributed.md)
+- [Section DG 21: Opting out of treatment under this subpart](sections/dg-0021-opting-out-of-treatment-under-this-subpart.md)
+- [Section DG 22: Application of rules to part years](sections/dg-0022-application-of-rules-to-part-years.md)
+
 #### Subpart DN: Attributed losses from foreign equity
 
 
@@ -1092,8 +1159,8 @@
 
 *Farming*
 
-- [Section DO 1: Enhancements to land, except trees](sections/do-0001-enhancements-to-land-except-trees.md)
-- [Section DO 2: Erosion and shelter plantings](sections/do-0002-erosion-and-shelter-plantings.md)
+- [Section DO 1: Enhancements to land](sections/do-0001-enhancements-to-land.md)
+- [Section DO 2: Plantings for erosion, shelter, and water protection purposes](sections/do-0002-plantings-for-erosion-shelter-and-water-protection-purposes.md)
 - [Section DO 3: Trees on farms](sections/do-0003-trees-on-farms.md)
 - [Section DO 4: Improvements to farm land](sections/do-0004-improvements-to-farm-land.md)
 - [Section DO 5: Expenditure on land: planting of listed horticultural plants](sections/do-0005-expenditure-on-land-planting-of-listed-horticultural-plants.md)
@@ -1246,6 +1313,7 @@
 *Sole traders*
 
 - [Section DV 24: Losses for QCs becoming sole traderships](sections/dv-0024-losses-for-qcs-becoming-sole-traderships.md)
+- [Section DV 25: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests](sections/dv-0025-hedging-of-currency-movements-in-australian-non-attributing-shares-and.md)
 
 #### Subpart DW: Expenditure specific to certain industries
 
@@ -1282,6 +1350,7 @@
 - [Section DZ 18: Expenditure on improvements to forestry land before 1995–96 income year](sections/dz-0018-expenditure-on-improvements-to-forestry-land-before-199596-income-year.md)
 - [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md) *(repealed)*
 - [Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake](sections/dz-0020-expenditure-incurred-while-income-earning-activity-interrupted-by-cant.md)
+- [Section DZ 21: Expenditure on certain assets before 31 March 2013](sections/dz-0021-expenditure-on-certain-assets-before-31-march-2013.md)
 
 ### Part E: Timing and quantifying rules
 
@@ -1346,6 +1415,8 @@
 - [Section EC 2: Valuation of livestock](sections/ec-0002-valuation-of-livestock.md)
 - [Section EC 3: Livestock valuation methods](sections/ec-0003-livestock-valuation-methods.md)
 - [Section EC 4: Transfers of livestock within wholly-owned groups](sections/ec-0004-transfers-of-livestock-within-wholly-owned-groups.md)
+- [Section EC 4B: Compulsory use of herd scheme method for associated persons](sections/ec-0004b-compulsory-use-of-herd-scheme-method-for-associated-persons.md)
+- [Section EC 4C: Value and timing of transfers](sections/ec-0004c-value-and-timing-of-transfers.md)
 - [Section EC 5: Transfer of livestock because of self-assessed adverse event](sections/ec-0005-transfer-of-livestock-because-of-self-assessed-adverse-event.md)
 
 *Valuation of specified livestock*
@@ -1368,7 +1439,7 @@
 - [Section EC 18: Inaccurate herd value ratio](sections/ec-0018-inaccurate-herd-value-ratio.md)
 - [Section EC 19: Chatham Islands adjustment to herd value](sections/ec-0019-chatham-islands-adjustment-to-herd-value.md)
 - [Section EC 20: Herd livestock disposed of before values determined](sections/ec-0020-herd-livestock-disposed-of-before-values-determined.md)
-- [Section EC 21: Herd livestock on death before values determined](sections/ec-0021-herd-livestock-on-death-before-values-determined.md)
+- [Section EC 21: Herd livestock on death before values determined](sections/ec-0021-herd-livestock-on-death-before-values-determined.md) *(repealed)*
 
 *National standard cost scheme*
 
@@ -1425,6 +1496,7 @@
 - [Section ED 1B: Valuation of emissions units issued for zero price](sections/ed-0001b-valuation-of-emissions-units-issued-for-zero-price.md)
 - [Section ED 2: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/ed-0002-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
 - [Section ED 3: Part-year tax calculations for transfers: general insurance OCR](sections/ed-0003-part-year-tax-calculations-for-transfers-general-insurance-ocr.md)
+- [Section ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency](sections/ed-0004-valuation-of-certain-excepted-financial-arrangements-denominated-in-fo.md)
 
 #### Subpart EE: Depreciation
 
@@ -1743,6 +1815,7 @@
 
 *Land*
 
+- [Section EI 4B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/ei-0004b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
 - [Section EI 5: Amount paid to lessor for non-compliance with covenant for repair](sections/ei-0005-amount-paid-to-lessor-for-non-compliance-with-covenant-for-repair.md)
 - [Section EI 6: Amount paid for non-compliance: when lessor ceases to own land](sections/ei-0006-amount-paid-for-non-compliance-when-lessor-ceases-to-own-land.md)
 - [Section EI 7: Leases: income derived in anticipation](sections/ei-0007-leases-income-derived-in-anticipation.md)
@@ -1828,6 +1901,19 @@
 - [Section EK 22: Meaning of maximum payment](sections/ek-0022-meaning-of-maximum-payment.md)
 - [Section EK 23: Other definitions](sections/ek-0023-other-definitions.md)
 
+#### Subpart EM: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests
+
+> Subpart EM: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+- [Section EM 1: Australian non-attributing shares and attributing FDR method interests](sections/em-0001-australian-non-attributing-shares-and-attributing-fdr-method-interests.md)
+- [Section EM 2: Who does this subpart apply to?](sections/em-0002-who-does-this-subpart-apply-to.md)
+- [Section EM 3: What hedges does this subpart apply to?](sections/em-0003-what-hedges-does-this-subpart-apply-to.md)
+- [Section EM 4: Irrevocable elections](sections/em-0004-irrevocable-elections.md)
+- [Section EM 5: Fair dividend rate hedge portions](sections/em-0005-fair-dividend-rate-hedge-portions.md)
+- [Section EM 6: Income and expenditure for fair dividend rate hedge portions](sections/em-0006-income-and-expenditure-for-fair-dividend-rate-hedge-portions.md)
+- [Section EM 7: Quarterly test of fair dividend rate hedge portions](sections/em-0007-quarterly-test-of-fair-dividend-rate-hedge-portions.md)
+- [Section EM 8: Some definitions](sections/em-0008-some-definitions.md)
+
 #### Subpart EW: Financial arrangements rules
 
 
@@ -1843,7 +1929,7 @@
 - [Section EW 5: What is an excepted financial arrangement?](sections/ew-0005-what-is-an-excepted-financial-arrangement.md)
 - [Section EW 6: Relationship between financial arrangements and excepted financial arrangements](sections/ew-0006-relationship-between-financial-arrangements-and-excepted-financial-arr.md)
 - [Section EW 7: Change from private or domestic purpose](sections/ew-0007-change-from-private-or-domestic-purpose.md)
-- [Section EW 8: Election to treat certain excepted financial arrangements as financial arrangements](sections/ew-0008-election-to-treat-certain-excepted-financial-arrangements-as-financial.md)
+- [Section EW 8: Some short-term agreements for sale and purchase acquired in business: election to treat as financial arrangements](sections/ew-0008-some-short-term-agreements-for-sale-and-purchase-acquired-in-business.md)
 
 *Application of financial arrangements rules*
 
@@ -2245,6 +2331,8 @@
 
 > Heading: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: inserted (with effect on 31 December 2012), on 17 July 2013, by section 54 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
 
 *Life insurance*
 
@@ -2363,6 +2451,14 @@
 - [Section EZ 61: Allowance for cancelled amount: spreading](sections/ez-0061-allowance-for-cancelled-amount-spreading.md)
 - [Section EZ 62: Reinsurance transition: life financial reinsurance may be life reinsurance](sections/ez-0062-reinsurance-transition-life-financial-reinsurance-may-be-life-reinsura.md)
 - [Section EZ 63: Disposal and acquisition upon entry](sections/ez-0063-disposal-and-acquisition-upon-entry.md)
+
+*Restructuring under New Zealand Railways Corporation Restructuring Act 1990*
+
+- [Section EZ 64: New Zealand Railways Corporation restructure: purpose and initial amounts for tax purposes](sections/ez-0064-new-zealand-railways-corporation-restructure-purpose-and-initial-amoun.md)
+- [Section EZ 65: Expenditure or loss incurred, and amounts derived](sections/ez-0065-expenditure-or-loss-incurred-and-amounts-derived.md)
+- [Section EZ 66: Prepayments](sections/ez-0066-prepayments.md)
+- [Section EZ 67: Leased assets](sections/ez-0067-leased-assets.md)
+- [Section EZ 68: Definitions](sections/ez-0068-definitions.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -2898,7 +2994,9 @@
 ### Part H: Taxation of certain entities
 
 
-#### Subpart HA: Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)
+#### Subpart HA: Qualifying companies (QC)
+
+> Subpart HA heading: amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 > Heading: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 74(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -2923,8 +3021,8 @@
 - [Section HA 9: Limit on foreign non-dividend income](sections/ha-0009-limit-on-foreign-non-dividend-income.md)
 - [Section HA 10: Nature of LAQC shares](sections/ha-0010-nature-of-laqc-shares.md) *(repealed)*
 - [Section HA 11: When requirements no longer met: qualifying companies](sections/ha-0011-when-requirements-no-longer-met-qualifying-companies.md)
-- [Section HA 11B: When requirements no longer met: LAQCs](sections/ha-0011b-when-requirements-no-longer-met-laqcs.md)
-- [Section HA 12: Avoidance arrangements](sections/ha-0012-avoidance-arrangements.md)
+- [Section HA 11B: When requirements no longer met: LAQCs](sections/ha-0011b-when-requirements-no-longer-met-laqcs.md) *(repealed)*
+- [Section HA 12: Avoidance arrangements](sections/ha-0012-avoidance-arrangements.md) *(repealed)*
 
 *Treatment of profits, dividends, and tax losses*
 
@@ -3584,6 +3682,7 @@
 - [Section IQ 1B: Losses carried forward to tax year](sections/iq-0001b-losses-carried-forward-to-tax-year.md)
 - [Section IQ 2: Ring-fencing cap on attributed CFC net losses](sections/iq-0002-ring-fencing-cap-on-attributed-cfc-net-losses.md)
 - [Section IQ 2B: Effect of attributed CFC net loss and FIF net loss from before first affected year](sections/iq-0002b-effect-of-attributed-cfc-net-loss-and-fif-net-loss-from-before-first-a.md)
+- [Section IQ 2C: Effect of FIF net loss if attributed FIF income method not available](sections/iq-0002c-effect-of-fif-net-loss-if-attributed-fif-income-method-not-available.md)
 - [Section IQ 3: Ring-fencing cap on FIF net losses](sections/iq-0003-ring-fencing-cap-on-fif-net-losses.md)
 - [Section IQ 4: Group companies using attributed CFC net losses](sections/iq-0004-group-companies-using-attributed-cfc-net-losses.md)
 - [Section IQ 5: Group companies using FIF net losses](sections/iq-0005-group-companies-using-fif-net-losses.md) *(repealed)*
@@ -3904,10 +4003,10 @@
 
 *Credits for certain non-resident investment companies*
 
-- [Section LZ 2: Certain development projects](sections/lz-0002-certain-development-projects.md)
-- [Section LZ 3: Interest derived from development investments](sections/lz-0003-interest-derived-from-development-investments.md)
-- [Section LZ 4: Dividends derived from development investments](sections/lz-0004-dividends-derived-from-development-investments.md)
-- [Section LZ 5: Some definitions](sections/lz-0005-some-definitions.md)
+- [Section LZ 2: Certain development projects](sections/lz-0002-certain-development-projects.md) *(repealed)*
+- [Section LZ 3: Interest derived from development investments](sections/lz-0003-interest-derived-from-development-investments.md) *(repealed)*
+- [Section LZ 4: Dividends derived from development investments](sections/lz-0004-dividends-derived-from-development-investments.md) *(repealed)*
+- [Section LZ 5: Some definitions](sections/lz-0005-some-definitions.md) *(repealed)*
 
 *Credits for interest on home vendor mortgages*
 
@@ -5377,7 +5476,7 @@
 - [Section RM 3: Refunds for overpaid FDP](sections/rm-0003-refunds-for-overpaid-fdp.md)
 - [Section RM 4: Overpayment on amended assessment](sections/rm-0004-overpayment-on-amended-assessment.md)
 - [Section RM 5: Overpayment on income statements](sections/rm-0005-overpayment-on-income-statements.md)
-- [Section RM 6: Refunds after 4-year period ends](sections/rm-0006-refunds-after-4-year-period-ends.md)
+- [Section RM 6: Refunds after 4-year period ends](sections/rm-0006-refunds-after-4-year-period-ends.md) *(repealed)*
 - [Section RM 7: Refunds to PAYE intermediaries](sections/rm-0007-refunds-to-paye-intermediaries.md)
 - [Section RM 8: Overpaid RWT or NRWT](sections/rm-0008-overpaid-rwt-or-nrwt.md)
 - [Section RM 9: Calculations for attributed and non-attributed fringe benefits](sections/rm-0009-calculations-for-attributed-and-non-attributed-fringe-benefits.md)
@@ -5581,6 +5680,7 @@
 - [Section YC 17: Demutualisation of insurers](sections/yc-0017-demutualisation-of-insurers.md)
 - [Section YC 18: Reverse takeovers](sections/yc-0018-reverse-takeovers.md)
 - [Section YC 18B: Corporate reorganisations not affecting economic ownership](sections/yc-0018b-corporate-reorganisations-not-affecting-economic-ownership.md)
+- [Section YC 18C: Railways restructure not affecting Crown economic ownership](sections/yc-0018c-railways-restructure-not-affecting-crown-economic-ownership.md)
 - [Section YC 19: Legislative conversion of foreign company of proprietors](sections/yc-0019-legislative-conversion-of-foreign-company-of-proprietors.md)
 - [Section YC 19B: Treatment when certain trusts terminated](sections/yc-0019b-treatment-when-certain-trusts-terminated.md)
 - [Section YC 20: Credit account continuity provisions: excluded fixed rate securities](sections/yc-0020-credit-account-continuity-provisions-excluded-fixed-rate-securities.md)

@@ -31,3 +31,4 @@
 ## History
 
 - Section MD 16: added, on 1 April 2008, by section 478 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 16 compare note: repealed (with effect on 1 April 2008), on 17 July 2013, by section 78 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

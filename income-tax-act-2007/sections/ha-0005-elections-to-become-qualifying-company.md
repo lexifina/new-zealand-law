@@ -2,7 +2,7 @@
 
 ### Making elections
 
-- **(1)** A company that meets the requirements of sections HA 6 to HA 9 may be a qualifying company or an LAQC only if all the directors of the company and every shareholder in the company with legal capacity, choose, before the start of the grandparenting income year, that the company is to become a qualifying company.
+- **(1)** A company that meets the requirements of sections HA 6 to HA 9 may be a qualifying company only if all the directors of the company and every shareholder in the company with legal capacity, choose, before the start of the grandparenting income year, that the company is to become a qualifying company.
   Every director and every shareholder with legal capacity must sign a notice of election and give it to the Commissioner.
 
 ### Extension of time in some cases
@@ -37,9 +37,11 @@
 
 ## History
 
+- Section HA 5(1): amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HA 5(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(1B) heading: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(1B): inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(5) heading: added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(5): added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5 list of defined terms *grandparenting income year*: inserted (with effect on 1 April 2010), on 21 December 2010, by section 72(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 5 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

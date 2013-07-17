@@ -10,7 +10,9 @@
 
   - **(c)** the amount of foreign income tax paid by the CFC from which the income is derived:
 
-  - **(d)** the amount of foreign income tax paid by the person under legislation of another country or territory that is the equivalent of the international tax rules.
+  - **(d)** the amount of foreign income tax paid by the person in relation to the CFC from which the income is derived:
+
+  - **(e)** the amount of foreign tax paid, under legislation of another country or territory that is equivalent of the international tax rules, by a foreign company in relation to income derived by the CFC.
 
 ### Amount adjusted
 
@@ -67,6 +69,8 @@
 ## History
 
 - Section LK 1(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 340(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 70(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LK 1(1)(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 70(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

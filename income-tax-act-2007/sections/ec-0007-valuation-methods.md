@@ -25,8 +25,20 @@
 - **(4)** If a person chooses a valuation method that is not available to them and they later make no effective election, the Commissioner must determine the method to be used.
   In doing so, the Commissioner must consult the person.
 
-### Restrictions
+### Restrictions on use of valuation methods
 
-- **(5)** Restrictions apply to the use of valuation methods, as described in sections EC 8 to EC 10, and the making of elections, as described in section EC 11.
+- **(5)** Restrictions apply to the use of valuation methods, as described in sections EC 8 to EC 10.
 
-*Defined in this Act: Commissioner, cost price, herd scheme, income year, national standard cost scheme, return of income, specified livestock*
+### Exception to subsection (2): express written notice required in certain cases
+
+- **(6)** Subsection (2) does not apply to the extent to which an election requires a notice under section EC 11.
+
+*Defined in this Act: Commissioner, cost price, herd scheme, income year, national standard cost scheme, notice, return of income, specified livestock*
+
+## History
+
+- Section EC 7(5) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(5): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(6) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(6): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7 list of defined terms *notice*: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -36,7 +36,7 @@
 
 - **(4)** Sections OZ 8 and OZ 9 (which relate to the calculation of maximum permitted ratios in certain income years) may apply to modify this section.
 
-*Defined in this Act: amount, combined imputation and CTR ratio, combined imputation and FDP ratio, dividend, FDP credit, imputation credit, income tax, income year, Maori authority credit ratio, maximum permitted ratio, pay, tax year*
+*Defined in this Act: amount, basic rate, combined imputation and CTR ratio, combined imputation and FDP ratio, dividend, FDP credit, imputation credit, income tax, income year, Maori authority credit ratio, maximum permitted ratio, pay, tax year*
 
 ## History
 

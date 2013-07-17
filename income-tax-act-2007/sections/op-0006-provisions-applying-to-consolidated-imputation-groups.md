@@ -49,7 +49,7 @@
 
 ### Applying for refunds
 
-- **(7)** If a company that is part of an imputation group is entitled to a refund under sections RM 2 or RM 4 to RM 6 (which relate to refunds for overpaid income tax), the company must apply for a refund by notifying the Commissioner.
+- **(7)** If a company that is part of an imputation group is entitled to a refund under section RM 2, RM 4, or RM 5 (which relate to refunds for overpaid income tax), the company must apply for a refund by notifying the Commissioner.
   Sections RM 13 to RM 17, RM 32, and RZ 6 apply to the entitlement as if—
 
   - **(a)** the imputation credit account of the group were the imputation credit account of the company:
@@ -71,6 +71,7 @@
 - Section OP 6(6): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(7): amended (with effect on 1 April 2013), on 17 July 2013, by section 83 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OP 6 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms *consolidated group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms *ICA company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 The following property is not **depreciable property**:
 
-- **(a)** land, although buildings, fixtures, and the improvements listed in schedule 13 (Depreciable land improvements) are depreciable property if they are described by section EE 6(1):
+- **(a)** land other than depreciable intangible property, although buildings, fixtures, and the improvements listed in schedule 13 (Depreciable land improvements) are depreciable property if they are described by section EE 6(1):
 
 - **(b)** trading stock:
 
@@ -10,7 +10,7 @@ The following property is not **depreciable property**:
 
 - **(d)** financial arrangements:
 
-- **(e)** excepted financial arrangements:
+- **(e)** excepted financial arrangements other than depreciable intangible property:
 
 - **(f)** property that will not decline in value, as far as its owner is concerned, because, when they dispose of it, they have a right to be compensated for any decline in its value:
 
@@ -22,8 +22,12 @@ The following property is not **depreciable property**:
 
 - **(j)** property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which section DU 6(4) (Depreciation) applies.
 
-*Defined in this Act: building, deduction, depreciable property, dispose, excepted financial arrangement, financial arrangement, own, property, trading stock*
+*Defined in this Act: building, deduction, depreciable intangible property, depreciable property, dispose, excepted financial arrangement, financial arrangement, land, own, property, trading stock*
 
 ## History
 
+- Section EE 7(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 46(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EE 7(e): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 46(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 7 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 7 list of defined terms *depreciable intangible property*: inserted (with effect on 1 April 2008), on 17 July 2013, by section 46(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EE 7 list of defined terms *land*: inserted (with effect on 1 April 2008), on 17 July 2013, by section 46(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

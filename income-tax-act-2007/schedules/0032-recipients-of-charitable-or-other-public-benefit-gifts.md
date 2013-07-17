@@ -10,9 +10,9 @@ Akha Rescue Ministry Charitable Trust
 
 Alhay Buhay Foundation Trust
 
-Aotearoa Development Cooperative
-
 Amnesty International
+
+Aotearoa Development Cooperative
 
 Bangladesh Flood Appeal Trust
 
@@ -51,6 +51,8 @@ DIPS’N Charitable Trust (International)
 Educational Aid for International Development Trust Board
 
 Four Sherpa Trust
+
+Fund for Timor
 
 Global Hope
 
@@ -99,6 +101,8 @@ New Zealand Sports Foundation (Incorporated)
 NZ-Iraqi Relief Charitable Trust
 
 New Zealand Viet Nam Health Trust
+
+OneSight New Zealand
 
 Open Home Foundation International Trust
 
@@ -162,6 +166,8 @@ The Food Bank of New Zealand
 
 The Hillary Himalayan Foundation
 
+The Hunger Project New Zealand
+
 The Leprosy Mission New Zealand Incorporated
 
 The Mutima Charitable Trust
@@ -224,6 +230,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Education Aid for International Development Trust Board*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Schedule 32 *Fund for Timor*: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 105(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
 > Schedule 32 *Global Hope*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Hamlin Charitable Fistula Hospitals Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -247,6 +255,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *New Zealand Good Samaritan Heart Mission to Samoa Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *NZ-Iraqi Relief Charitable Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *OneSight New Zealand*: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 105(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 > Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -275,6 +285,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *The Cambodia Charitable Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(f) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *The Destitute Children's Home, Pokhara, Charitable Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *The Hunger Project New Zealand*: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 105(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 > Schedule 32 *The Mutima Charitable Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)(d) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 

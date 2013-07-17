@@ -128,7 +128,7 @@
 
 - **(12)** A notice to the Commissioner under this section must be given in the form and by the means prescribed by the Commissioner.
 
-*Defined in this Act: attributable FIF income method, attributed CFC loss, CFC, Commissioner, elective attributing CFC, elective attributing FIF, FIF, income interest, income year, net attributable FIF loss, non-attributing active CFC, non-attributing Australian CFC, notice*
+*Defined in this Act: attributable FIF income method, attributed CFC loss, CFC, Commissioner, elective attributing CFC, elective attributing FIF, FIF, income interest, income year, net attributable FIF loss, non-attributing active CFC, non-attributing active FIF, non-attributing Australian CFC, notice*
 
 ## History
 

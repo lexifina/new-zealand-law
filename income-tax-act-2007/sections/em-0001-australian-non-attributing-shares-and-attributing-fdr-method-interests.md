@@ -1,0 +1,45 @@
+# Section EM 1: Australian non-attributing shares and attributing FDR method interests
+
+### Application of this subpart
+
+- **(1)** This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and sections EM 5 to EM 7), and their hedges hedge––
+
+  - **(a)** Australian non-attributing shares for which––
+
+    - **(i)** amounts derived from disposal would be either excluded income of the person under section CX 55 (Proceeds from disposal of investment shares), or the person's capital receipt; and
+
+    - **(ii)** the person determines the market value for each of a number of periods making up the income year:
+
+  - **(b)** attributing interests in a FIF for which the person––
+
+    - **(i)** calculates FIF income using the fair dividend rate method; and
+
+    - **(ii)** uses section EX 53 (Fair dividend rate method for unit-valuing funds and others by choice).
+
+### Specific rules
+
+- **(2)** In this subpart,––
+
+  - **(a)** section EM 2 provides rules for who this subpart applies to:
+
+  - **(b)** section EM 3 provides rules for what hedges this subpart applies to:
+
+  - **(c)** section EM 4 provides rules for irrevocable elections to choose that eligible hedges are subject to this subpart:
+
+  - **(d)** section EM 5 provides rules that set maximum fair dividend rate hedge portions for a person's eligible hedges:
+
+  - **(e)** section EM 6 provides the calculation to determine the income and expenditure for a person's fair dividend rate hedge portions:
+
+  - **(f)** section EM 7 provides a quarterly test of the person's fair dividend rate hedge portions, and provides rules that apply if the value of hedge portions to eligible hedged assets exceeds 1.05, including a rule to not apply this subpart:
+
+  - **(g)** section EM 8 provides some definitions for this subpart.
+
+### Relationship with financial arrangements rules
+
+- **(3)** This subpart, and not subpart EW (Financial arrangements rules), determines a person's income and expenditure for their fair dividend rate hedge portions.
+
+*Defined in this Act: attributing interests, Australian non-attributing shares, eligible hedge, excluded income, fair dividend rate hedge portion, fair dividend rate method, FIF, hedge, income*
+
+## History
+
+- Section EM 1: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
