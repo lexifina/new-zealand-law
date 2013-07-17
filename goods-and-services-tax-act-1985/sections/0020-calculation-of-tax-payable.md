@@ -72,6 +72,8 @@
 
   - **(h)** any amount calculated in accordance with section 20C in relation to supplies of financial services in respect of that taxable period:
 
+  - **(hb)** an amount calculated in accordance with section 20G in relation to the supply of an asset during the taxable period:
+
   - **(i)** any amount calculated in accordance with section 26:
 
   provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
@@ -148,7 +150,19 @@
 
     - **(iii)** account for output tax under section 20(4) for the proportion of the nominal GST component for any non-taxable use of the goods or services; and
 
-  - **(b)** for later adjustment periods, make adjustments under the apportionment rules set out in sections 21 to 21H in relation to the taxable supply referred to in paragraph (a).
+  - **(b)** for later adjustment periods, make adjustments under the apportionment rules set out in sections 20G and 21 to 21H in relation to the taxable supply referred to in paragraph (a).
+
+- **(3JB)** For a supply to which section 20G applies, the recipient must,—
+
+  - **(a)** on acquisition,—
+
+    - **(i)** identify the nominal amount of tax that would be chargeable on the value of the supply, as if the value were equal to the consideration charged for the supply, at the rate set out in section 8(1):
+
+    - **(ii)** determine the extent to which they intend to use the goods, as described in subsection (3G); and
+
+    - **(iii)** account for input tax for the amount calculated under subsections (3G) and (3H); and
+
+  - **(b)** make adjustments under section 20G(4) and (5) in relation to the taxable supply referred to in paragraph (a).
 
 - **(3K)** For the purposes of subsections (3) and (3C), to the extent to which a non-profit body uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
 
@@ -212,8 +226,9 @@
 - Section 20(3)(d) proviso subparagraph (iv): added (with effect on 3 December 1985), on 8 August 1986, by section 17(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(3)(d) proviso subparagraph (iva): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)(d) proviso subparagraph (iva): amended, on 25 November 2003, by section 154(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(d) proviso subparagraph (v): substituted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 20(3)(d) proviso subparagraph (v): substituted, on 19 December 1998, by section 416(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 20(3)(d) proviso subparagraph (v): amended (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3)(d) proviso subparagraph (v): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 20(3)(d) proviso subparagraph (v): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
 - Section 20(3)(d) proviso subparagraph (vi): inserted (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 20(3)(da): repealed, on 1 August 1990, by section 8(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
@@ -223,6 +238,7 @@
 - Section 20(3)(g): added, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 20(3)(g): amended, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(h): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(hb): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3)(i): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 149(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20(3) second proviso: repealed (with effect on 1 April 1988), on 24 March 1988 (applying to supplies made on or after 1 April 1988), by section 10(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -239,6 +255,8 @@
 - Section 20(3I): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3J): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3J)(a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 214(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3J)(b): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3JB): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3K): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(4)(b)(i): amended, on 25 November 2003, by section 154(7)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

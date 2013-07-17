@@ -105,7 +105,11 @@
 
 - **(9)**
 
-- **(10)** Despite anything in this Act, for the purposes of this Act if a person pays an amount in money to participate in gambling (including a New Zealand lottery), the amount of money paid to participate must be treated as payment for the supply of services by the person, society, licensed promoter, or organiser who under the Gambling Act 2003 conducts the gambling.
+- **(10)** For the purposes of this Act, an amount of money paid by a person to participate in gambling (including a New Zealand lottery) or in a prize competition is treated as a payment for a supply of services by the following:
+
+  - **(a)** for gambling, by the person, society, licensed promoter, or organiser who under the Gambling Act 2003 conducts the gambling:
+
+  - **(b)** for a prize competition, by the person who conducts the prize competition.
 
 - **(11)** For the purposes of subsection (10)—
 
@@ -258,7 +262,7 @@
 - Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(8): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 5(9): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 5(10): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(10): replaced, on 17 July 2013, by section 121(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 5(11): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 5(11A): repealed, on 1 August 1990, by section 3(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 5(11B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
@@ -280,7 +284,8 @@
 - Section 5(13): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 86(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(13) proviso: substituted (with effect on 23 September 1987), on 11 December 1987 (applying to supplies made on or after 23 September 1987), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
 - Section 5(13) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 86(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(13) proviso paragraph (b): substituted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 5(13) proviso paragraph (b): substituted, on 19 December 1998, by section 416(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 5(13) proviso paragraph (b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 5(13) proviso paragraph (b): amended (with effect on 1 January 2005), on 2 November 2012, by section 209(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(13) proviso paragraph (b): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
 - Section 5(13) proviso paragraph (c): inserted (with effect on 1 January 2005), on 2 November 2012, by section 209(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -10,9 +10,17 @@
 
   - **(c)** any list required to be prepared in accordance with section 19B(3) or section 78B(7).
 
-- **(3)** Subject to subsections (4) and (5), every registered person who supplies in New Zealand goods and services shall keep in New Zealand copies of records issued by that registered person, and sufficient records in the English language to enable ready ascertainment by the Commissioner or any officer authorised by the Commissioner in that behalf, of that person's liability to tax and shall retain in New Zealand all such records for a period of at least 7 years after the end of the taxable period to which they relate:
+- **(3)** Subject to subsections (4) to (7), every registered person must keep, for a period of at least 7 years after the end of the taxable period to which they relate, the records listed in subsection (2) and records that are sufficient to enable ready ascertainment by the Commissioner or an officer authorised by the Commissioner of the registered person's liability to tax.
 
-  provided that the Commissioner may, in the Commissioner's discretion, on application in writing being made to the Commissioner in that behalf, authorise any such registered person, by notification in writing, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
+- **(3BA)** A registered person required by subsection (3) to keep and retain a record must keep and retain the record—
+
+  - **(a)** in English, or in a language in which the Commissioner authorises the person under subsection (6) to keep the record or the type of record; and
+
+  - **(b)** at a place in New Zealand, or at a place outside New Zealand where—
+
+    - **(i)** the Commissioner authorises the registered person under subsection (6) to keep the record or the type of record:
+
+    - **(ii)** the record is kept by a person authorised by the Commissioner under subsection (6) to keep records for persons that include the registered person.
 
 - **(3B)** For the purposes of section 11(1)(mb), the supplier must maintain sufficient records to enable the following particulars in relation to the supply to be ascertained:
 
@@ -42,13 +50,38 @@
 
   - **(b)** the Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
 
+- **(6)** The Commissioner may, upon application in writing by a registered person or another person, authorise for the purposes of subsection (3BA),—
+
+  - **(a)** a registered person to keep and retain a record or a type of record—
+
+    - **(i)** in a language other than English:
+
+    - **(ii)** at a place outside New Zealand:
+
+  - **(b)** a person to hold, for a registered person, records—
+
+    - **(i)** at places outside New Zealand; and
+
+    - **(ii)** in a form approved by the Commissioner; and
+
+    - **(iii)** accessible by the Commissioner in a way approved by the Commissioner.
+
+- **(7)** The Commissioner may, for an authorisation under subsection (6) of a person,—
+
+  - **(a)** impose reasonable conditions on the authorisation:
+
+  - **(b)** reasonably vary the conditions on the authorisation:
+
+  - **(c)** withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
+
+  - **(d)** give public notice of an action under subsection (6)(b) or this subsection, in a publication chosen by the Commissioner.
+
 ## History
 
 - Section 75(2)(c): amended, on 1 April 1991, by section 5(9) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 75(2)(c): amended, on 28 July 1988, by section 4(2) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
-- Section 75(3): amended, on 1 April 1992, by section 10(1)(a) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 75(3): amended, on 1 April 1992, by section 10(1)(b) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
-- Section 75(3): amended, on 19 December 1989, by section 15 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 75(3): replaced (with effect on 2 November 2012), on 17 July 2013, by section 144(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(3BA): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 75(3B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 21(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 75(3B)(c): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3C): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -58,3 +91,5 @@
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by section 225(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(4)(b): amended (with effect on 1 July 1994), on 14 September 1994, by section 9 of the Goods and Services Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 75(6): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(7): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

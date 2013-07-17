@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Goods and Services Tax Act 1985.
-The reprint incorporates all the amendments to the Act as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 17 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 120, 121(2), 123, 127(1), 128, 129, 130(1), (3), (4), (7), 131–135, 139, 143–146
+
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): section 103
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88):
@@ -116,8 +118,6 @@ Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 25–27
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 79, 80
 
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
-
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): section 30
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 271–279
@@ -128,7 +128,7 @@ Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81
 
 Insolvency Act 2006 (2006 No 55): section 445
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 283–289, 291, 294–297
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 283–289, 291, 292(1), 294–297
 
 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): sections 155–160
 
@@ -172,13 +172,14 @@ Accident Compensation Act 2001 (2001 No 49): section 338
 
 Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): sections 61–64, 68, 69
 
-Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): sections 82–84, 86–92, 95–103, 106, 108–122
+Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39):
+Part 3
 
 Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
 Taxation (Remedial Matters) Act 1999 (1999 No 98): section 78(1)
 
-Accident Insurance Act 1998 (1998 No 114): section 416
+Accident Insurance Act 1998 (1998 No 114): section 416(1)
 
 Social Security Amendment Act 1998 (1998 No 19): section 57
 

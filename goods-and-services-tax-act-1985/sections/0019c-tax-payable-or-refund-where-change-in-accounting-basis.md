@@ -1,6 +1,6 @@
 # Section 19C: Tax payable, or refund, where change in accounting basis
 
-- **(1)** Every registered person whose accounting basis is changed pursuant to section 19 or section 19A shall, not later than the last day allowed under section 19B(2) for furnishing particulars in respect of the change, pay to the Commissioner the tax payable (if any) as determined pursuant to this section.
+- **(1)** Every registered person whose accounting basis is changed pursuant to section 19, 19A, or 87, as applicable, shall, not later than the last day allowed under section 19B(2) for furnishing particulars in respect of the change, pay to the Commissioner the tax payable (if any) as determined pursuant to this section.
 
 - **(2)** Where a registered person changes from an invoice basis to a payments basis of accounting, the tax payable under subsection (1) shall be an amount determined in accordance with the following formula:
 
@@ -77,6 +77,7 @@
 ## History
 
 - Section 19C: inserted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 19C(1): amended, on 17 July 2013, by section 129 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 19C(2): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 19C(3): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 19C(4): substituted, on 13 March 1992, by section 6 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).

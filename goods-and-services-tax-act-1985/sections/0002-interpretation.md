@@ -244,9 +244,25 @@
 
   **principal place of residence**, in the definition of **dwelling** means a place that a person occupies as their main residence for the period to which the agreement for the supply of accommodation relates
 
+  **prize competition** means a scheme or competition—
+
+  - **(a)** for which direct or indirect consideration is paid to a person for conducting the scheme or competition; and
+
+  - **(b)** that distributes prizes of money or in which participants seek to win money; and
+
+  - **(c)** for which the result is determined—
+
+    - **(i)** by the performance of the participant of an activity of a kind that may be performed more readily by a participant possessing or exercising some knowledge or skill; or
+
+    - **(ii)** partly by chance and partly by the performance of an activity as described in subparagraph (i), whether or not it may also be performed successfully by chance:
+
   **provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
 
   **public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
+
+  **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
+
+  **Railways vesting** has the same meaning as in section EZ 68 of the Income Tax Act 2007
 
   **recipient**, in relation to any supply of goods and services, means the person receiving the supply
 
@@ -403,10 +419,13 @@
 - Section 2(1) *previous actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: amended (with effect from 1 April 2011), on 29 August 2011, by section 235(1)(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 2(1) *prize competition*: inserted, on 17 July 2013, by section 120(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *public authority*: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *resident*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *resident* proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

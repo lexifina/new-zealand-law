@@ -47,7 +47,7 @@
 - [Section 18: Other returns](sections/0018-other-returns.md)
 - [Section 19: Accounting basis](sections/0019-accounting-basis.md)
 - [Section 19A: Requirements for accounting on payments basis](sections/0019a-requirements-for-accounting-on-payments-basis.md)
-- [Section 19AB: Local authorities accounting on payments basis on and after 1 July 2001](sections/0019ab-local-authorities-accounting-on-payments-basis-on-and-after-1-july-200.md)
+- [Section 19AB: Local authorities accounting on payments basis on and after 1 July 2001](sections/0019ab-local-authorities-accounting-on-payments-basis-on-and-after-1-july-200.md) *(repealed)*
 - [Section 19B: Particulars to be furnished and prepared where change in accounting basis](sections/0019b-particulars-to-be-furnished-and-prepared-where-change-in-accounting-ba.md)
 - [Section 19C: Tax payable, or refund, where change in accounting basis](sections/0019c-tax-payable-or-refund-where-change-in-accounting-basis.md)
 - [Section 19D: Invoice basis for supplies over $225,000](sections/0019d-invoice-basis-for-supplies-over-225-000.md)
@@ -58,6 +58,7 @@
 - [Section 20D: Determining availability of deduction under section 20C from supplies by another person](sections/0020d-determining-availability-of-deduction-under-section-20c-from-supplies.md)
 - [Section 20E: Determining supplies charged at 0% under section 11A(1)(q) and (r) from supplies by another person](sections/0020e-determining-supplies-charged-at-0-under-section-11a-1-q-and-r-from-sup.md)
 - [Section 20F: Election that sections 11A(1)(q) and (r) and 20C apply](sections/0020f-election-that-sections-11a-1-q-and-r-and-20c-apply.md)
+- [Section 20G: Treatment of supplies of certain assets](sections/0020g-treatment-of-supplies-of-certain-assets.md)
 - [Section 21: Adjustments for apportioned supplies](sections/0021-adjustments-for-apportioned-supplies.md)
 - [Section 21A: When adjustments required](sections/0021a-when-adjustments-required.md)
 - [Section 21B: Adjustments when person or partnership becomes registered after acquiring goods and services](sections/0021b-adjustments-when-person-or-partnership-becomes-registered-after-acquir.md)
@@ -178,6 +179,7 @@
 - [Section 78D: Liability to pay past tax, etc, not affected by alteration in the law](sections/0078d-liability-to-pay-past-tax-etc-not-affected-by-alteration-in-the-law.md)
 - [Section 78E: Alteration of agreed price in relation to supply mistakenly believed to be of a going concern](sections/0078e-alteration-of-agreed-price-in-relation-to-supply-mistakenly-believed-t.md)
 - [Section 78F: Liability in relation to supplies of land](sections/0078f-liability-in-relation-to-supplies-of-land.md)
+- [Section 78G: Railways vesting: zero-rating and timing of tax calculations and documents](sections/0078g-railways-vesting-zero-rating-and-timing-of-tax-calculations-and-docume.md)
 - [Section 79: Disclosure of information](sections/0079-disclosure-of-information.md)
 - [Section 80: Power to extend time for doing anything under Act](sections/0080-power-to-extend-time-for-doing-anything-under-act.md) *(repealed)*
 - [Section 81: Regulations](sections/0081-regulations.md) *(repealed)*
@@ -190,3 +192,4 @@
 - [Section 84B: Supplies of services made before insertion of section 8(4B)](sections/0084b-supplies-of-services-made-before-insertion-of-section-8-4b.md)
 - [Section 85: Certain contracts entered into on or before 20 August 1985](sections/0085-certain-contracts-entered-into-on-or-before-20-august-1985.md)
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
+- [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)

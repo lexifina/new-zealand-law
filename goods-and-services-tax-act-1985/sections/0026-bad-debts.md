@@ -28,6 +28,8 @@
 
 - **(2)** Where any amount in respect of which a deduction has been made in accordance with subsection (1) is at any time wholly or partly recovered by the registered person, that portion of the amount of the deduction allowable under subsection (1) as the amount of the bad debt recovered bears to the bad debt written off shall be deemed to be the tax charged in relation to a taxable supply made during the taxable period in which the bad debt is wholly or partly recovered.
 
+- **(3)** This section does not apply when the taxable supply is one made by a principal to an agent as described in section 60(1B)(a) if the agent has been paid for the supply described in section 60(1B)(b).
+
 ## History
 
 - Section 26(1): amended (with effect on 3 December 1985), on 8 August 1986, by section 21(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -36,3 +38,4 @@
 - Section 26(1AA): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 103(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 26(1AB): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 103(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 26(1A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 21(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 26(3): inserted, on 17 July 2013, by section 135 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

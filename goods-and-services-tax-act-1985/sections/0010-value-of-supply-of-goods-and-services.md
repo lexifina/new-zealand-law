@@ -134,7 +134,19 @@
 
 - **(13)** In section 12, *equalisator betting*, *New Zealand Racing Board*, *racing club*, *racing betting*, and *sports betting* have the meanings set out in section 5 of the Racing Act 2003.
 
-- **(14)** If a supply of services is treated as having been made under section 5(10), the consideration in money for the supply is the portion of the amount in money a person pays to participate in the gambling (including a New Zealand lottery) that represents the total proceeds (after deducting the amount of all prizes paid and payable in money) in respect of the gambling.
+- **(14)** If a supply of services is treated as having been made under section 5(10), the consideration for the supply is calculated using the formula—
+
+> amounts received − prizes
+
+  - **(where—)**
+
+  - **((a))** **amounts received** is the total of all amounts in money received in relation to the supply—
+
+    - **(i)** for gambling, by the person, society, licensed promoter, or organiser who under the Gambling Act 2003 conducts the gambling:
+
+    - **(ii)** for a prize competition, by the person who conducts the prize competition:
+
+  - **((b))** **prizes** is the total amount of all prizes paid and payable in money in relation to the supply.
 
 - **(15)** For the purposes of subsection (14), the terms *gambling* and *New Zealand lottery* have the meanings set out in section 4(1) of the Gambling Act 2003.
 
@@ -181,7 +193,7 @@
 - Section 10(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 89(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(3): amended, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by section 287(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3): amended, on 1 January 2005, by section 148(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3)(b): substituted, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by section 287(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3)(b): substituted, on 3 April 2006, by section 287(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3A): substituted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(3AB): inserted, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by section 287(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -219,7 +231,7 @@
 - Section 10(12): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(12A): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(13): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 10(14): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 10(14): replaced, on 17 July 2013, by section 123 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 10(15): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15A): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).

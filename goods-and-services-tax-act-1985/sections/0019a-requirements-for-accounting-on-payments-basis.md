@@ -6,7 +6,7 @@
 
     - **(i)**
 
-    - **(ii)** a local authority specified in an Order in Council made under section 19AB; or
+    - **(ii)**
 
     - **(iii)** a non-profit body; or
 
@@ -34,7 +34,7 @@
 
 - Section 19A: inserted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 19A(1)(a)(i): repealed, on 10 April 1995, by section 7 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 19A(1)(a)(ii): substituted, on 10 October 2000 (applying on and after 1 July 2001), by section 96(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 19A(1)(a)(ii): repealed (with effect on 1 July 2013), on 17 July 2013, by section 127(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 19A(1)(b)(i): amended, on 30 March 2009, by section 26 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section 19A(2): amended, on 23 September 1997, by section 111 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 19A(3)(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 96(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

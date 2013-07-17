@@ -6,7 +6,7 @@
 
   - **(b)** any change of address from which, or the name in which, any taxable activity is carried on by that registered person:
 
-  - **(c)** any change whereby that registered person, if in category C, ceases to satisfy the conditions of section 15(2):
+  - **(c)** any change whereby that registered person ceases to satisfy the conditions of section 15(2):
 
   - **(ca)** any change whereby that registered person now satisfies the conditions of either subparagraph (i) or subparagraph (ii) of subsection (4)(b) of section 15:
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 53(1)(c): substituted (with effect on 17 March 1988), on 24 March 1988, by section 2(4) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 53(1)(c): amended (with effect on 1 October 2007), on 17 July 2013, by section 139 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 53(1)(c): amended, on 1 October 2007, by section 294 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 53(1)(ca): inserted (with effect on 17 March 1988), on 24 March 1988, by section 2(4) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)(cb): inserted (with effect on 17 March 1988), on 24 March 1988, by section 2(4) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
