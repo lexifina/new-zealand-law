@@ -268,7 +268,9 @@
 
   - **(a)** it excludes—
 
-    - **(i)** salary or wages described in section RD 5(4), (6)(b), (6)(c), and (8) and RD 68 of the Income Tax Act 2007; and
+    - **(i)** salary or wages described in section RD 5(4), (6)(b) to (bd), (6)(c), and (8) and RD 68 of the Income Tax Act 2007; and
+
+    - **(ia)** a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
 
     - **(ib)**
 
@@ -288,7 +290,7 @@
 
     - **(i)** otherwise excluded under paragraph (a) of this definition; or
 
-    - **(ii)** the amount is a **redundancy payment** (as defined in section YA 1 of the Income Tax Act 2007)
+    - **(ii)** the amount is a **redundancy payment** for the purposes of the Income Tax Act 2007
 
   **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -367,10 +369,13 @@
 - Section 4(1) *restricted KiwiSaver scheme* or *restricted scheme*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 5 January 2010), on 17 July 2013, by section 147(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 210(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) *salary or wages* paragraph (a)(ia): inserted, on 17 July 2013, by section 147(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *salary or wages* paragraph (a)(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by section 210(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 4(1) *salary or wages* paragraph (a)(v)(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 147(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *trust deed*: substituted, on 1 May 2011, by section 4(4) of the KiwiSaver Amendment Act 2011 (2011 No 8).
