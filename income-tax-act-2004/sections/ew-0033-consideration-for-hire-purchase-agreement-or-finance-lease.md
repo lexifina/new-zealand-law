@@ -8,4 +8,4 @@
 
 - **(2)** The consideration for a hire purchase agreement or a finance lease includes expenditure or loss incurred by the lessor in preparing and installing the hire purchase asset or personal property lease asset for use to the extent to which it is not taken into account under section EW 32.
 
-*Defined in this Act: consideration, finance lease, hire purchase agreement, hire purchase asset, personal property lease asset, lessor*
+*Defined in this Act: consideration, finance lease, hire purchase agreement, hire purchase asset, lessor, personal property lease asset*

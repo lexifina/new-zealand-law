@@ -32,7 +32,7 @@
 
   - **(b)** the FIF is a foreign investment vehicle.
 
-*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF income, foreign investment fund, foreign investment vehicle, life insurance, liquidation, loss, pay, portfolio investment entity*
+*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF income, foreign investment fund, oreign investment vehicle, life insurance, liquidation, loss, pay, portfolio investment entity*
 
 ## History
 

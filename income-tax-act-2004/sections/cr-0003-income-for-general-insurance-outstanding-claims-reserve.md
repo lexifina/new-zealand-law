@@ -8,6 +8,10 @@
 
   - **(b)** general insurance contracts, excluding contracts having premiums to which section FC 14 applies.
 
+### When this section does not apply
+
+- **(1B)** This section does not apply for contracts that section DZ 10 (General insurance with risk period straddling 1 July 1993) applies to.
+
 ### Formula for insurer's OCR income
 
 - **(2)** For an income year (the *current year*), an insurer has income of the amount by which zero is less than the amount calculated using the formula—
@@ -33,3 +37,5 @@
 ## History
 
 - Section CR 3: added (with effect on 1 April 2006), on 6 October 2009, by section 744(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CR 3(1B) heading: inserted (with effect on 1 April 2006, applying for the 2005–06 and later income years), on 17 July 2013, by section 153(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CR 3(1B): inserted (with effect on 1 April 2006, applying for the 2005–06 and later income years), on 17 July 2013, by section 153(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

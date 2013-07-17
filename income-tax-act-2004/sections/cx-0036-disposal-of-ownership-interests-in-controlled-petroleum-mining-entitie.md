@@ -8,4 +8,4 @@
 
 - **(2)** Section 65 of the Tax Administration Act 1994 applies when this section applies.
 
-*Defined in this Act: consideration, controlled petroleum mining entity, dispose, excluded income, share*
+*Defined in this Act: consideration, controlled petroleum mining entity, dispose, exempt income, share*

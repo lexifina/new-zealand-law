@@ -75,7 +75,7 @@
 
   - **(b)** does not apply to a bequest of property, if it is property to which subpart FI (Effect of certain disposals and resulting acquisitions) applies and the property is disposed of at market value.
 
-*Defined in this Act: acquire, amount, annual rate, assessable income, associated person, business, Commissioner, deduction, depreciable intangible property, depreciation loss, depreciation method, fixed life intangible property, income, income year, matrimonial agreement, property, relationship agreement*
+*Defined in this Act: acquire, amount, annual rate, assessable income, associated person, business, Commissioner, deduction, depreciable intangible property, depreciation loss, fixed life intangible property, income, income year, matrimonial agreement, property, relationship agreement*
 
 ## History
 

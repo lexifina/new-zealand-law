@@ -130,7 +130,7 @@
 
   - **(b)** for all such foreign currency amounts in the year to be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the fifteenth day of each complete month that falls in the income year.
 
-*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, New Zealand, tax*
+*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, New Zealand tax*
 
 ## History
 

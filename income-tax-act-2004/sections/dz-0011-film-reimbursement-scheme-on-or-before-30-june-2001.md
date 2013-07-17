@@ -62,4 +62,4 @@
 
 - **(4)** This section overrides the general permission.
 
-*Defined in this Act: amount, Commissioner, completed, deduction, depreciable intangible property, film, film reimbursement scheme, general permission, government stock, income, income tax, New Zealand, notice, physical cost of production, tax year, year*
+*Defined in this Act: amount, Commissioner, completed, deduction, depreciable intangible property, film, general permission, government stock, income, income tax, New Zealand, notice, physical cost of production, tax year, year*

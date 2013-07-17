@@ -10,7 +10,7 @@ The following property is not *depreciable property*:
 
 - **(d)** financial arrangements:
 
-- **(e)** excepted financial arrangements:
+- **(e)** excepted financial arrangements other than depreciable intangible property:
 
 - **(f)** property that will not decline in value, as far as its owner is concerned, because, when they dispose of it, they have a right to be compensated for any decline in its value:
 
@@ -27,3 +27,4 @@ The following property is not *depreciable property*:
 ## History
 
 - Paragraphs (a) to (i) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EE 7(e): replaced (with effect on 1 April 2005, applying for the 2005–06 and later income years), on 17 July 2013, by section 158(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

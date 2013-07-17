@@ -39,7 +39,7 @@
 
   - **(j)** a premium for income protection insurance that an employer is liable to pay or make a contribution towards for the benefit of an employee.
 
-*Defined in this Act: additional transport costs, associated person, close company, contribution, dividend, employee, employer, employer's superannuation contribution, employment-related loan, expenditure on account of an employee, FBT rules, life insurance policy, premium, superannuation category 1 scheme, superannuation category 2 scheme, superannuation category 3 scheme, trustee*
+*Defined in this Act: additional transport costs, associated person, close company, dividend, employee, employer, employer's superannuation contribution, employment-related loan, expenditure on account of an employee, FBT rules, life insurance policy, premium, superannuation category 1 scheme, superannuation category 2 scheme, superannuation category 3 scheme, trustee*
 
 ## History
 

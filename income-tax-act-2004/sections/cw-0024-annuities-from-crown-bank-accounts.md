@@ -8,4 +8,4 @@ An annuity is exempt income if—
 
 - **(c)** it is not designated as being subject to tax.
 
-*Defined in this Act: exempt income, New Zealand, tax*
+*Defined in this Act: exempt income, New Zealand tax*

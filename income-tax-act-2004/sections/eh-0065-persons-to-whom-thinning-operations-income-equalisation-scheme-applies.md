@@ -12,7 +12,7 @@
 
 - **(2)** In the thinning operations income equalisation scheme, person means a person described in subsection (1).
 
-*Defined in this Act: business, company, forestry business, income, New Zealand, person, thinning operations, thinning operations income equalisation scheme, tax year*
+*Defined in this Act: business, company, forestry business, income, New Zealand, person, tax year, thinning operations, thinning operations income equalisation scheme*
 
 ## History
 

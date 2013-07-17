@@ -16,7 +16,7 @@
 
 - **(4)** This section is subject to section FC 8I(8) (Adjustment required for certain operating leases entered before 20 June 2007).
 
-*Defined in this Act: depreciable property, excluded depreciable property, fixed life intangible property, provisional rate, special rate.*
+*Defined in this Act: depreciable property, excluded depreciable property, fixed life intangible property, provisional rate, special rate*
 
 ## History
 

@@ -15,4 +15,4 @@
 - **(2)** The Commissioner must refund to the person the amount that, on the date the deposit ends, is in their main income equalisation account, regardless of the length of time it has been in the account.
   Section EH 28 overrides this subsection.
 
-*Defined in this Act: amount, business, Commissioner, date the deposit ends, company, farmer, fisher, fishing business, main income equalisation account, person, trustee*
+*Defined in this Act: amount, business, Commissioner, company, date the deposit ends, farmer, fisher, fishing business, main income equalisation account, person, trustee*

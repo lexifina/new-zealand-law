@@ -21,7 +21,7 @@
 
   - **(b)** subsection (3) overrides the general permission.
 
-*Defined in this Act: business, capital limitation, deduction, general permission, general limitation, income year, supplement*
+*Defined in this Act: business, capital limitation, deduction, general limitation, general permission, income year, supplement*
 
 ## History
 

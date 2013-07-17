@@ -59,7 +59,7 @@
 
   - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 40 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-*Defined in this Act: excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
+*Defined in this Act: excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, replacement ETS unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
 
 ## History
 

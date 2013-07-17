@@ -220,6 +220,7 @@
 - [Section CD 19: Property made available intra-group](sections/cd-0019-property-made-available-intra-group.md)
 - [Section CD 20: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/cd-0020-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
 - [Section CD 21: Non-taxable bonus issues](sections/cd-0021-non-taxable-bonus-issues.md)
+- [Section CD 21BA: Issues to shareholders of rights to subscribe for or sell back shares](sections/cd-0021ba-issues-to-shareholders-of-rights-to-subscribe-for-or-sell-back-shares.md)
 - [Section CD 21B: Transfer by unit trust of legal interest after beneficial interest vests](sections/cd-0021b-transfer-by-unit-trust-of-legal-interest-after-beneficial-interest-ves.md)
 - [Section CD 22: Flat-owning companies](sections/cd-0022-flat-owning-companies.md)
 - [Section CD 23: Employee benefits](sections/cd-0023-employee-benefits.md)

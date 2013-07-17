@@ -28,7 +28,7 @@
 
 - **(6)** The person is allowed the deduction for the income year for which the transfer is made.
 
-*Defined in this Act: deduction, environmental restoration account, income tax, income year. maximum payment, tax year, taxable income*
+*Defined in this Act: deduction, environmental restoration account, income tax, income year, maximum payment, tax year, taxable income*
 
 ## History
 

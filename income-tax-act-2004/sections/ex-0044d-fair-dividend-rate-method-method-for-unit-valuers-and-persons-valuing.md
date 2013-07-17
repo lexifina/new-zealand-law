@@ -126,7 +126,7 @@
 
 - **(15)** If a person is treated under section EX 54B as disposing of or acquiring a share in an income year, the disposal or acquisition is ignored for the purposes of subsection (7).
 
-*Defined in this Act: amount, attributing interest, company, close of trading spot exchange rate, company, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, life insurance, market value, portfolio investment entity*
+*Defined in this Act: amount, attributing interest, close of trading spot exchange rate, company, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, life insurance, market value, portfolio investment entity*
 
 ## History
 

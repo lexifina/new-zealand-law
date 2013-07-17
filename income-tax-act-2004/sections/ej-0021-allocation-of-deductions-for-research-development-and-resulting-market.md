@@ -42,7 +42,7 @@
 
     - **(ii)** have not been allocated to income years before the current year.
 
-*Defined in this Act: assessable income, deduction, depreciation losses, development, income year, research*
+*Defined in this Act: assessable income, deduction, depreciation losses, income year, research*
 
 ## History
 

@@ -6,7 +6,7 @@ An amount of income derived by a person is exempt income if the income is a dist
 
 - **(b)** the trustee of the Tokelau International Trust Fund.
 
-*Defined in this Act: amount, distribution, exempt income, income, trustee*
+*Defined in this Act: amount, distribution, exempt income, income, Niue International Trust Fund, Tokelau International Trust Fund, trustee*
 
 ## History
 

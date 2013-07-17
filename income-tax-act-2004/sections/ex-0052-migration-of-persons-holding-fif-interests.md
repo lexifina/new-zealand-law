@@ -74,7 +74,7 @@
 
 - **(6)** The income interest rule in section EX 16 is relevant to the calculation of the amount of FIF income or loss for the period.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income interest, loss, market value, New Zealand, New Zealand resident, non-resident, resident in New Zealand, , transitional resident*
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income interest, loss, market value, New Zealand, New Zealand resident, non-resident, resident in New Zealand, transitional resident*
 
 ## History
 

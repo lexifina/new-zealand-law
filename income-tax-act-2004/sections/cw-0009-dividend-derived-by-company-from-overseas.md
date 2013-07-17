@@ -12,7 +12,7 @@
 
 - **(2)** The dividend withholding payment rules apply to the dividend.
 
-*Defined in this Act: company, dividend, dividend withholding payment rules, exempt income, foreign company, resident in New Zealand*
+*Defined in this Act: company, dividend, dividend withholding payment rules, exempt income, foreign company, portfolio tax rate entity, resident in New Zealand*
 
 ## History
 

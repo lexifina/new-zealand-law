@@ -30,7 +30,7 @@
 
 - **(3)** In this subpart, **environmental restoration account**, for a person, means the account that the Commissioner keeps in the person's name under section EK 4.
 
-*Defined in this Act: business, Commissioner, environmental restoration account, income tax, income year, taxable income.*
+*Defined in this Act: business, Commissioner, environmental restoration account, income tax, income year, taxable income*
 
 ## History
 

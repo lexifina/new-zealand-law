@@ -54,7 +54,7 @@
 
 - **(6)** In subsections (2) to (5), all amounts are expressed in the currency used in the unit trust's financial accounts.
 
-*Defined in this Act: accounting year, attributing interest, company, FIF, income, income year, New Zealand resident, resident in Australia, RWT proxy, share, unit trust, year*
+*Defined in this Act: accounting year, attributing interest, company, FIF income, income year, New Zealand resident, resident in Australia, RWT proxy, share, unit trust, year*
 
 ## History
 

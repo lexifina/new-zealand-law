@@ -16,7 +16,7 @@
 
 - **(3)** The person must make an election under subsection (2) in the person's return of income for the 2005-06 tax year.
 
-*Defined in this Act: depreciable property, depreciation loss, economic depreciation rate, income year, return of income, tax year.*
+*Defined in this Act: depreciable property, depreciation loss, income year, return of income, tax year*
 
 ## History
 

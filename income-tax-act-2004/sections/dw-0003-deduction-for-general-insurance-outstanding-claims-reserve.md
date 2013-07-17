@@ -8,6 +8,10 @@
 
   - **(b)** general insurance contracts, excluding contracts having premiums to which section FC 14 (Non-resident general insurers' income) applies.
 
+### When this section does not apply
+
+- **(1B)** This section does not apply for contracts that section DZ 10 (General insurance with risk period straddling 1 July 1993) applies to.
+
 ### No deduction on account of claims
 
 - **(2)** For an insurer's general insurance contracts, the insurer is not allowed a deduction relating to the insurer's outstanding claims liability or for a claim's expenditure or loss, except as provided by this section.
@@ -46,3 +50,5 @@
 ## History
 
 - Section DW 3: added (with effect on 1 April 2006), on 6 October 2009, by section 768(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DW 3(1B) heading: inserted (with effect on 1 April 2006, applying for the 2006–07 and later income years), on 17 July 2013, by section 156(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DW 3(1B): inserted (with effect on 1 April 2006, applying for the 2006–07 and later income years), on 17 July 2013, by section 156(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

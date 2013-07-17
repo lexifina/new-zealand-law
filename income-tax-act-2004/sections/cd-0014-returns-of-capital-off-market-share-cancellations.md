@@ -123,7 +123,7 @@
 
   **unlisted trust** means a unit trust or group investment fund, the units or interests in which are not quoted on the official list of a recognised exchange.
 
-*Defined in this Act: amount, associated person, available subscribed capital, cancellation, Commissioner, company, co-operative company, counted associate, direct market value interest, direct voting interest, dividend, fifteen percent capital reduction, fifteen percent interest reduction, fixed rate share, group investment fund, liquidation, market value circumstance, New Zealand, non-participating redeemable share, notice, off-market cancellation, ordering rule, participating share, pay, pro rata cancellation, protective right, recognised exchange, relative, resident in New Zealand, share, shareholder, shareholder decision-making rights, slice rule, ten percent capital reduction, trustee, unit trust, unlisted trust, unlisted widely-held trust, widely-held trust*
+*Defined in this Act: amount, associated person, available subscribed capital, cancellation, Commissioner, company, co-operative company, counted associate, direct market value interest, direct voting interest, dividend, ifteen percent capital reduction, fifteen percent interest reduction, fixed rate share, group investment fund, liquidation, market value circumstance, New Zealand, non-participating redeemable share, notice, off-market cancellation, ordering rule, participating share, pay, pro rata cancellation, protective right, recognised exchange, relative, resident in New Zealand, share, shareholder, shareholder decision-making rights, slice rule, ten percent capital reduction, trustee, unit trust, unlisted trust, unlisted widely-held trust, widely-held trust*
 
 ## History
 

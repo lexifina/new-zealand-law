@@ -16,7 +16,7 @@
 
   - **(b)** in the way required by section EJ 21.
 
-*Defined in this Act: assessable income, deduction, development, income year, research*
+*Defined in this Act: assessable income, deduction, income year, research*
 
 ## History
 

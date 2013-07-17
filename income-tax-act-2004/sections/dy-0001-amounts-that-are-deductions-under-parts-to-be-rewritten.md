@@ -22,4 +22,4 @@
 
   - **(g)** the non-residents' foreign-sourced income limitation.
 
-*Defined in this Act: amount, capital limitation, deduction, employment limitation, exempt income limitation, general limitation, general permission, loss, non-residents' foreign-sourced income limitation, private limitation, supplement, withholding tax limitation*
+*Defined in this Act: amount, capital limitation, deduction, employment limitation, exempt income limitation, general limitation, general permission, loss, non-residents' foreign-sourced income, limitation, private limitation, supplement, withholding tax limitation*

@@ -56,7 +56,7 @@
 
   - **(b)** disease or sickness of the employee, their spouse, civil union partner or de facto partner, or their child.
 
-*Defined in this Act: contribution, employee, employer, friendly society, fringe benefit, life insurance, specified insurance premium, year*
+*Defined in this Act: employee, employer, friendly society, fringe benefit, life insurance, specified insurance premium, year*
 
 ## History
 

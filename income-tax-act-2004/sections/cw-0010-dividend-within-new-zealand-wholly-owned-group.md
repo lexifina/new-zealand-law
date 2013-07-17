@@ -50,4 +50,4 @@
 
 - **(7)** This dividend must not be a dividend for which a deduction arises under section FZ 1 (Deduction for dividends paid on certain preference shares).
 
-*Defined in this Act: amount, company, council-controlled organisation, deduction, dividend, exempt income, foreign company, friendly society, income year, local authority, net income, New Zealand, resident in New Zealand, sickness, accident, or death benefit fund, tax avoidance arrangement, trustee, wholly-owned group of companies*
+*Defined in this Act: amount, company, council-controlled organisation, deduction, dividend, exempt income, foreign company, friendly society, income year, local authority, net income, New Zealand, resident in New Zealand, sickness accident or death benefit fund, tax avoidance arrangement, trustee, wholly-owned group of companies*

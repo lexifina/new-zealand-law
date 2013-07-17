@@ -22,7 +22,7 @@
 
   - **(c)** is a non-resident and the retirement scheme contribution is non-resident withholding income.
 
-*Defined in this Act: excluded income, income year, non-resident, non-resident withholding income, return of income*
+*Defined in this Act: excluded income, income year, non-resident, non-resident withholding income, retirement savings scheme, retirement scheme contribution, retirement scheme contributor, retirement scheme prescribed rate, retirement scheme withholding rate, return of income*
 
 ## History
 

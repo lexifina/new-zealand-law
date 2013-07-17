@@ -136,7 +136,7 @@
 
   - **(b)** all foreign currency amounts in the income year be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the 15th day of each month that falls in the income year.
 
-*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, dividend, FIF, FIF income, foreign withholding tax, income year, loss, New Zealand, tax*
+*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, dividend, FIF, FIF income, foreign withholding tax, income year, loss, New Zealand tax*
 
 ## History
 

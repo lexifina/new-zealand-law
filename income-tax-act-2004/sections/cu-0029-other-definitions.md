@@ -96,4 +96,4 @@ In this Act,—
 
 - **(b)** has not ceased to be reinvestment profit under section CU 15(7).
 
-*Defined in this Act: amount, associated mining operations, company, excluded income, holding company, initial treatment, lease, loan, mining company, mining development expenditure, mining exploration expenditure, mining holding company, mining operations, mining share, mining venture, New Zealand, New Zealand company, petroleum mining company, resident in New Zealand, share, specified mineral, tax year*
+*Defined in this Act: amount, associated mining operations, company, excluded income, holding company, initial treatment, lease, loan, mining company, mining development expenditure, mining exploration expenditure, mining holding company, mining operations, mining share, mining venture, New Zealand, New Zealand company, petroleum mining company, esident in New Zealand, share, specified mineral, tax year*

@@ -28,7 +28,7 @@
 
     - **(ii)** the total amount of deductions that the person is allowed for the well under section DZ 7 of the Income Tax Act 1994 and section DZ 15 for all income years.
 
-*Defined in this Act: amount, business, deduction, dispose, geothermal energy proving period, geothermal well, income, income year .*
+*Defined in this Act: amount, business, deduction, dispose, geothermal energy proving period, geothermal well, income, income year*
 
 ## History
 

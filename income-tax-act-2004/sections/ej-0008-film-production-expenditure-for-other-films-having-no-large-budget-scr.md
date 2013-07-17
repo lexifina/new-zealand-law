@@ -32,7 +32,7 @@
 
 - **(5)** In this section, remaining deduction means, for an income year, the amount of the deduction for film production expenditure that has not been allocated to a previous income year.
 
-*Defined in this Act: amount, completed, deduction, film, film income, film production expenditure, film right, income year, New Zealand, remaining deduction*
+*Defined in this Act: amount, completed, deduction, film, film production expenditure, film right, income year, New Zealand, remaining deduction*
 
 ## History
 

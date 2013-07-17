@@ -80,7 +80,7 @@
 - **(9)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
-*Defined in this Act: amount, capital limitation, deduction, depreciable intangible property, depreciation loss, development, general limitation, general permission, income, income year, new reporting standard, old reporting standard, research, return of income, revenue account property*
+*Defined in this Act: amount, capital limitation, deduction, depreciable intangible property, depreciation loss, general limitation, general permission, income, income year, new reporting standard, old reporting standard, research, return of income, revenue account property*
 
 ## History
 

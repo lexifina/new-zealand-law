@@ -33,4 +33,4 @@
 
 - **(4)** For the purposes of calculating the CFC's New Zealand repatriation amount, it is treated as if it still held the property at the end of the transfer period.
 
-*Defined in this Act: accounting period, associated person, attributed repatriation CFC, New Zealand repatriation amount, New Zealand resident, return of income*
+*Defined in this Act: accounting period, associated person, attributed repatriation, CFC, New Zealand repatriation amount, New Zealand resident, return of income*

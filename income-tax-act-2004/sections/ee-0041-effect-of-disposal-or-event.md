@@ -28,7 +28,7 @@
 
   - **(c)** the damage is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
-*Defined in this Act: acquire, adjusted tax value, amount, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year, *
+*Defined in this Act: acquire, adjusted tax value, amount, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year*
 
 ## History
 

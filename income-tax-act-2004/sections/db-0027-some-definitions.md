@@ -22,7 +22,7 @@
 
   - **(c)** the date from which the expenditure or the activity is excluded from being research or development.
 
-*Defined in this Act: development, new reporting standard, old reporting standard, research, tax year*
+*Defined in this Act: new reporting standard, old reporting standard, research, tax year*
 
 ## History
 

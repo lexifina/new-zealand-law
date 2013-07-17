@@ -26,7 +26,7 @@
 
   - **(c)** a permit area or part of a permit area.
 
-*Defined in this Act: amount, exempt income, exploration and development activities, exploratory well, New Zealand. non-resident company, offshore permit area, permit area.*
+*Defined in this Act: amount, exempt income, exploration and development activities, exploratory well, New Zealand, non-resident company, offshore permit area, permit area*
 
 ## History
 

@@ -160,7 +160,7 @@
 
 - **(23)** A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section EW 8, if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, excepted financial arrangement, farmout arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, New Zealand, New Zealand resident, non-resident, property, share, share-lending arrangement, short-term agreement for the sale and purchase of property or services, short-term option, specified preference shares, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
+*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, ETS unit, excepted financial arrangement, farmout arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, New Zealand, New Zealand resident, non-resident, property, share, share-lending arrangement, short-term agreement for the sale and purchase of property or services, short-term option, specified preference shares, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
 
 ## History
 

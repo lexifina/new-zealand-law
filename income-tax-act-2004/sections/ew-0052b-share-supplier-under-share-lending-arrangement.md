@@ -26,7 +26,7 @@
 
   - **(b)** the person continued to own the identical share until the time that the person acquired the replacement share.
 
-*Defined in this Act: financial arrangement, financial arrangements rules, identical share, original share, share, share-lending arrangement, share supplier, share user.*
+*Defined in this Act: financial arrangement, financial arrangements rules, identical share, original share, share, share-lending arrangement, share supplier, share user*
 
 ## History
 

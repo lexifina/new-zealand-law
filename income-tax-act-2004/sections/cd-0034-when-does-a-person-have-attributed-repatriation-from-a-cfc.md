@@ -28,7 +28,7 @@
 
   - **(d)** **days in accounting period** is the number of days in the accounting period.
 
-*Defined in this Act: accounting period, amount, attributed repatriation, CFC, income interest, New Zealand repatriation amount, New Zealand resident, transitional resident*
+*Defined in this Act: accounting period, amount, attributed repatriation, CFC, income, interest, New Zealand repatriation amount, New Zealand resident, transitional resident*
 
 ## History
 

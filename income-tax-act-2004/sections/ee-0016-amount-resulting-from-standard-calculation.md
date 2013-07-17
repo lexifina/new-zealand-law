@@ -45,7 +45,7 @@
 
   - **(b)** the person uses the item or has it available for use for any purpose.
 
-*Defined in this Act: adjusted tax value, amount, annual rate, deduction, depreciable property, depreciation loss, depreciation method, diminishing value method, income year, own, straight-line method*
+*Defined in this Act: adjusted tax value, amount, annual rate, deduction, depreciable property, depreciation loss, diminishing value method, income year, own, straight-line method*
 
 ## History
 

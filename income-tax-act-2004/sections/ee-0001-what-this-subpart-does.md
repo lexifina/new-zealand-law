@@ -52,7 +52,7 @@
 
 - **(5)** Subpart DE (Motor vehicle expenditure) and section FB 7 (Depreciation: partial income-producing use) contain rules for calculating the amount of deduction available for depreciation loss in circumstances in which an item of property is only partly used or available for use in a way that satisfies the general permission.
 
-*Defined in this Act: amount, deduction, depreciable property, depreciation loss, depreciation recovery income, development, dispose, general permission, income, income year, own, property, research*
+*Defined in this Act: amount, deduction, depreciable property, depreciation loss, depreciation recovery income, dispose, general permission, income, income year, own, property, research*
 
 ## History
 

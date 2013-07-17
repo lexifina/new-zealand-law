@@ -42,7 +42,7 @@
 
 - **(7)** In this section, and in defined terms referred to in this section, company includes an entity listed in schedule 4, part A (Foreign investment funds).
 
-*Defined in this Act: accounting period, available subscribed capital, company, debentures, direct income interest, FIF, foreign company, income, interest, payment, share, shareholder decision-making rights, slice rule*
+*Defined in this Act: accounting period, available subscribed capital, company, debentures, direct income interest, FIF, foreign company, income interest, payment, share, shareholder decision-making rights, slice rule*
 
 ## History
 

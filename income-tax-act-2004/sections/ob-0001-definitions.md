@@ -437,7 +437,7 @@ where—
 
 **bonus issue**—
 
-- **(a)** means the issue of shares in a company, or the giving of credit for some or all of the amount unpaid on any shares in a company, or the forgiveness of some or all of the amount unpaid on any shares in a company, if the company receives no consideration for the issue, crediting, or forgiveness other than consideration by way of the shareholder's electing not to receive money or money's worth as an alternative to the issue; and
+- **(a)** means the issue or subdivision of shares in a company, or the giving of credit for some or all of the amount unpaid on any shares in a company, or the forgiveness of some or all of an amount unpaid on any shares in a company, if the company receives no consideration for the issue, subdivision, crediting, or forgiveness other than consideration by way of the shareholder's electing not to receive money or money's worth as an alternative to the issue or subdivision; and
 
 - **(b)** for any issue or crediting on or before 20 August 1985, does not include any extent to which the issue or crediting was excluded, at the time it occurred, from the meaning of *bonus issue* under section 3(3) or (4) of the Income Tax Act 1976
 
@@ -7257,6 +7257,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *applicable basic tax rate* paragraph (b): amended, on 19 December 2007, by section 182(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *attribution company*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 182(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *base amount*: inserted, on 1 October 2007, by section 191(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *bonus issue*: amended (with effect on 1 April 2005, applying for the 2005–06 and later tax years), on 17 July 2013, by section 160(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OB 1 *cancellation*: amended (with effect on 25 February 2008), on 6 October 2009, by section 844(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *child* paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - child: paragraph (b) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by omitting between a man and a woman.

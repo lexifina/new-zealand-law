@@ -20,7 +20,7 @@
 
 - **(2)** The income is excluded income of the portfolio investment entity or the New Zealand Superannuation Fund.
 
-*Defined in this Act: amount, arrangement, company, dividend, double tax agreement, excluded income, income, non-participating redeemable share, portfolio investment entity, resident, resident in Australia, resident in New Zealand, share*
+*Defined in this Act: amount, arrangement, company, dividend, double tax agreement, excluded income, income, non-participating redeemable share, portfolio investment entity, portfolio investment-linked life fund, resident, resident in Australia, resident in New Zealand, share*
 
 ## History
 
