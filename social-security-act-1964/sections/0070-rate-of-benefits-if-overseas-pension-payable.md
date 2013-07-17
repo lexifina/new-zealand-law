@@ -48,7 +48,7 @@
 
 - **(3C)** If the benefit referred to in an arrangement made under subsection (3)(a) is New Zealand superannuation, the chief executive must pay any amount received from the overseas pensioner under the arrangement into the New Zealand Superannuation Fund established under the New Zealand Superannuation and Retirement Income Act 2001, in accordance with arrangements made from time to time by the chief executive with the Guardians of New Zealand Superannuation.
 
-- **(4)** For the purposes of this Act and section CW 28 of the Income Tax Act 2007, a payment under subsection (3)(b) shall, in respect of the period to which the payment relates, be deemed to be payment of—
+- **(4)** For the purposes of this Act, a payment under subsection (3)(b) shall, in respect of the period to which the payment relates, be deemed to be payment of—
 
   - **(a)** the benefit or benefits that are payable to that overseas pensioner in that period under this Act or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001, at the rate at which that benefit or those benefits are so payable but reduced in accordance with subsection (1); and
 
@@ -107,7 +107,7 @@
 - Section 70(3C): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(4): inserted, on 2 October 1996, by section 4(2) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 - Section 70(4): brought into force, on 7 November 1996, by the Social Security (Alternative Arrangement for Overseas Pensions) Commencement Order 1996 (SR 1996/316).
-- Section 70(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 70(4): amended, on 17 July 2013, by section 161 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 70(4)(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(4)(a): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 70(4)(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
