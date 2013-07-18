@@ -296,15 +296,11 @@ Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994
 
-Crown Asset Management Limited
+Companies named in Schedule 4A of the Public Finance Act 1989
 
 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
-Crown Fibre Holdings Limited
-
 Crown Research Institutes
-
-Dispute Resolution Services Limited
 
 District health boards
 
@@ -348,8 +344,6 @@ Guardians of New Zealand Superannuation and any subsidiary of the Guardians of N
 
 Health and Disability Commissioner
 
-Health Benefits Limited
-
 Health Promotion Agency
 
 Health Quality and Safety Commission
@@ -373,8 +367,6 @@ Landcorp Farming Limited
 Law Commission
 
 Learning Media Limited
-
-Learning State Limited
 
 Management agencies under the Biosecurity Act 1993, if they are corporate bodies, in their role under pest management plans or pathway management plans
 
@@ -480,6 +472,10 @@ Privacy Commissioner
 
 Private Security Personnel Licensing Authority
 
+Psychoactive Substances Appeals Committee
+
+Psychoactive Substances Expert Advisory Committee
+
 Public Trust
 
 Quotable Value Limited
@@ -494,8 +490,6 @@ Related companies of State enterprises (within the meaning of section 2(2))
 
 Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency)
 
-Research and Education Advanced Network New Zealand Limited
-
 Retirement Commissioner
 
 Social Workers Registration Board
@@ -503,8 +497,6 @@ Social Workers Registration Board
 Solid Energy New Zealand Limited
 
 South Pacific Arts Committee
-
-Southern Response Earthquake Services Limited
 
 sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function
 
@@ -632,15 +624,17 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
+> Schedule 1 Part 2 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
+
 > Schedule 1 Part 2 Contact Energy Limited: repealed, on 18 June 1999, by section 3(7) of the State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99).
 
-> Schedule 1 Part 2 Crown Asset Management Limited: inserted, on 29 February 2012, by clause 3 of the Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012 (SR 2012/14).
+> Schedule 1 Part 2 Crown Asset Management Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 > Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004: inserted, on 25 January 2005, by section 131(2) of the Crown Entities Act 2004 (2004 No 115).
 
 > Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004: amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
-> Schedule 1 Part 2 Crown Fibre Holdings Limited: inserted, on 14 January 2010, by clause 3 of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
+> Schedule 1 Part 2 Crown Fibre Holdings Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 > Schedule 1 Part 2 Crown Forestry Management Limited: repealed, on 1 January 2003, by section 22 of the Finance Act (No 2) 1988 (1988 No 128).
 
@@ -652,7 +646,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Dispute Resolution Services Limited: inserted, on 1 July 2011, by clause 3 of the Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011 (SR 2011/229).
+> Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 > Schedule 1 Part 2 District health boards: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -732,7 +726,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Hazards Control Commission: repealed, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 
-> Schedule 1 Part 2 Health Benefits Limited: inserted, on 30 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010 (SR 2010/211).
+> Schedule 1 Part 2 Health Benefits Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 > Schedule 1 Part 2 Health and Disability Commissioner: inserted, on 21 October 1994, by section 76(3) of the Health and Disability Commissioner Act 1994 (1994 No 88).
 
@@ -786,7 +780,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Learning Media Limited: inserted, on 25 June 1993, by section 28 of the Education Amendment Act 1993 (1993 No 51).
 
-> Schedule 1 Part 2 Learning State Limited: inserted, on 1 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
+> Schedule 1 Part 2 Learning State Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 > Schedule 1 Part 2 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
@@ -968,6 +962,10 @@ Te Waka Toi
 
 > Schedule 1 Part 2 Private Security Personnel Licensing Authority: inserted, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 
+> Schedule 1 Part 2 Psychoactive Substances Appeals Committee: inserted, on 18 July 2013, pursuant to section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Schedule 1 Part 2 Psychoactive Substances Expert Advisory Committee: inserted, on 18 July 2013, pursuant to section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
 > Schedule 1 Part 2 Public Health Commission: repealed, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 > Schedule 1 Part 2 Public Trust: inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
@@ -997,6 +995,8 @@ Te Waka Toi
 > Schedule 1 Part 2 Related companies of hospital and health services (within the meaning of section 2(4)): repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 > Schedule 1 Part 2 Related companies of State enterprises (within the meaning of section 2(2)): inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
+
+> Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 > Schedule 1 Part 2 Te Reo Whakapuaki Irirangi: inserted, on 1 July 1993, by section 23 of the Broadcasting Amendment Act 1993 (1993 No 69).
 
@@ -1028,7 +1028,7 @@ Te Waka Toi
 
 > Schedule 1 Part 2 South Pacific Arts Committee: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
-> Schedule 1 Part 2 Southern Response Earthquake Services Limited: inserted, on 18 April 2012, by clause 3 of the Ombudsmen Act (Schedule 1—Southern Response Earthquake Services Limited) Order 2012 (SR 2012/69).
+> Schedule 1 Part 2 Southern Response Earthquake Services Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
 > Schedule 1 Part 2 Special Education Service Board: repealed, on 1 August 2000, by clause 4(1) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 
