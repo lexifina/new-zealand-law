@@ -12,9 +12,10 @@
 
   - **(c)** the Fund can control directly or indirectly the composition of the board of the entity within the meaning of sections 7 and 8 of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
-- **(4)** This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of section 8 of the Crown Entities Act 2004).
+- **(4)** This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of the second column of section 7(1)(c) of the Crown Entities Act 2004).
 
 ## History
 
 - Section 59(3)(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 59(4): amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 59(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

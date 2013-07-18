@@ -2,9 +2,13 @@
 
 - **(1)** The Minister may, after consultation with the Guardians, give directions to the Guardians regarding the Government’s expectations as to the Fund’s performance, including the Government’s expectations as to risk and return.
 
-- **(2)** The Minister must not give a direction that is inconsistent with the Guardians’ duty to invest the Fund on a prudent, commercial basis, in accordance with section 58.
+- **(2)** Despite anything to the contrary in the Crown Entities Act 2004, the Minister—
 
-- **(3)** Despite section 104 of the Crown Entities Act 2004 the Minister may not give a direction to the Guardians in respect of the Fund except in accordance with this section.
+  - **(a)** must not give a direction that is inconsistent with the Guardians’ duty to invest the Fund on a prudent, commercial basis, in accordance with section 58; and
+
+  - **(b)** must not give a direction to the Guardians in respect of the Fund except in accordance with this section.
+
+- **(3)**
 
 - **(4)**
 
@@ -16,6 +20,7 @@
 
 ## History
 
-- Section 64(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 64(2): replaced, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 64(3): repealed, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 64(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 64(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
