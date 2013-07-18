@@ -198,6 +198,8 @@
 
   - **(ca)** an organisation named or described in Schedule 4 of the Public Finance Act 1989:
 
+  - **(cb)** a company named in Schedule 4A of the Public Finance Act 1989:
+
   - **(d)** a State enterprise (as defined in section 2 of the State-Owned Enterprises Act 1986):
 
   - **(e)** a local authority:
@@ -414,6 +416,7 @@
 - Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *public organisation* paragraph (cb): inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *public transport service*: replaced, on 13 June 2013, by section 6(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *rail vehicle*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
