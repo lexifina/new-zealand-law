@@ -20,7 +20,7 @@
 
   **Crown** means Her Majesty the Queen in right of New Zealand
 
-  **Crown entity subsidiary** has the meaning set out in section 8(2) of the Crown Entities Act 2004
+  **Crown entity subsidiary** has the meaning set out in the second column of section 7(1)(c) of the Crown Entities Act 2004
 
   **Crown funding agreement** has the meaning given to it by section 10
 
@@ -163,6 +163,7 @@
 - Section 6(1) *conflict of interest* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(1) *conflict of interest* paragraph (c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *Crown entity subsidiary*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 6(1) *district strategic plan*: repealed, on 24 February 2011, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *eligible people*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *good employer*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
