@@ -1,7 +1,5 @@
 # Section 66: Application of section 31 of principal Act to this Part
 
-For the purposes of this Part, section 31(2) of the principal Act applies as if there were inserted,—
+## History
 
-- **(a)** after the words officer of Customs, the words or enforcement officer ; and
-
-- **(b)** after the words precursor substance, the words or restricted substance.
+- Section 66: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).

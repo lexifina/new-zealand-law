@@ -2,4 +2,4 @@
 
 *Made under s 31, s 33(1)*
 
-> Schedule 4 BZP: repealed, on 1 April 2008, by section 8 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+> Schedule 4: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).

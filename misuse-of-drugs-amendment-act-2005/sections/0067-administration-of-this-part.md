@@ -1,3 +1,5 @@
 # Section 67: Administration of this Part
 
-This Part is administered in the Ministry of Health.
+## History
+
+- Section 67: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).

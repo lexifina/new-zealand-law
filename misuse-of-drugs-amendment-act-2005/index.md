@@ -43,6 +43,48 @@
 
 ### Part 3: Restricted substances
 
+> Part 3: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
+> Heading: repealed, on 18 July 2013, by section 110 of the Psychoactive Substances Act 2013 (2013 No 53).
+
 - [Section 31: Interpretation](sections/0031-interpretation.md)
 
 *Functions of Expert Advisory Committee on Drugs under this Part*
