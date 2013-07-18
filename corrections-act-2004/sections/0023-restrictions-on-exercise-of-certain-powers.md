@@ -10,7 +10,7 @@
 
   - **(b)** section 13A of the Misuse of Drugs Amendment Act 1978 (which confers powers in relation to internal concealment):
 
-  - **(c)** sections 56 to 58 of the Misuse of Drugs Amendment Act 2005 (which confer enforcement powers in relation to restricted substances):
+  - **(c)**
 
   - **(d)** section 23 of the Search and Surveillance Act 2012 (which confers powers in relation to internal searches):
 
@@ -24,5 +24,6 @@
 - Section 23(3): substituted, on 3 April 2009, by section 5 of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 23(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 23(3)(a): replaced, on 1 October 2012, by section 324(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 23(3)(c): repealed, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 23(3)(d): replaced, on 1 October 2012, by section 324(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(3)(e): inserted, on 1 October 2012, by section 324(4) of the Search and Surveillance Act 2012 (2012 No 24).
