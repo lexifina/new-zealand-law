@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Income Tax Act 2007.
-The reprint incorporates all the amendments to the Act as at 17 July 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -82,6 +82,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52):
 Part 1, section 172
+
+Public Finance Amendment Act 2013 (2013 No 50): section 57
 
 Education Amendment Act 2013 (2013 No 34): section 46
 
