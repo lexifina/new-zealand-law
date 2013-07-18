@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 141F: substituted (with effect on 1 April 1997), on 23 September 1997, by section 96 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141F: substituted (with effect on 1 April 1997), on 23 September 1997, by section 96 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

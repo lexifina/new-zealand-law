@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 107, 110, 111, 113, 115–118
 
+State Sector Amendment Act 2013 (2013 No 49): section 61
+
 Student Loan Scheme Amendment Act 2013 (2013 No 10): section 52
 
 Tax Administration Amendment Act 2013

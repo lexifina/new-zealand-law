@@ -18,7 +18,7 @@
 
 - **(4)** A tax code notification must provide for an employee’s statement of their entitlement under the Immigration Act 2009 to work for their employer.
 
-- **(5)** A tax code notification or tax code certificate delivered to an employer before the start of the tax year but expressed to relate to the tax year, is treated as if it is delivered on 1 April in the tax year.
+- **(5)** A tax code notification or tax code certificate delivered to an employer before the start of the tax year but expressed to relate to the tax year, is treated as if it is delivered on 1 April in the tax year.
 
 ## History
 

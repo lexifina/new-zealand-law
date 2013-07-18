@@ -1,4 +1,4 @@
-# Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002
+# Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002
 
 - **(1)** The Commissioner must cancel a taxpayer's liability to pay—
 

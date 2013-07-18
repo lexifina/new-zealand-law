@@ -1200,7 +1200,7 @@
 - Section 3(1) *tax position* paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax recovery agreement*: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *tax return*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *tax shortfall*: substituted (with effect on 1 April 1997), on 23 September 1997, by section 68(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 3(1) *tax shortfall*: substituted (with effect on 1 April 1997), on 23 September 1997, by section 68(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *tax to pay*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxation law*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *taxpayer*: substituted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
