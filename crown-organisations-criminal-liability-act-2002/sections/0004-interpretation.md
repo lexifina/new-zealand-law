@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** has the same meaning as in section 7(1) of the Crown Entities Act 2004; and
 
-- **(b)** includes an organisation named or described in Schedule 4 of the Public Finance Act 1989
+- **(b)** includes an organisation named or described in Schedule 4, or a company named in Schedule 4A, of the Public Finance Act 1989
 
 **Crown organisation** means a Crown entity, government department, or government-related organisation
 
@@ -37,3 +37,4 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *Crown entity*: substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4 *Crown entity* paragraph (b): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
