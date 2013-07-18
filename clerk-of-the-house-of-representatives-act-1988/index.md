@@ -35,7 +35,7 @@
 - [Section 14: Establishment of Office](sections/0014-establishment-of-office.md)
 - [Section 15: Principal officer](sections/0015-principal-officer.md)
 - [Section 16: Responsibility of Clerk](sections/0016-responsibility-of-clerk.md)
-- [Section 17: Functions of State Services Commission in relation to Office](sections/0017-functions-of-state-services-commission-in-relation-to-office.md)
+- [Section 17: Functions of State Services Commissioner in relation to Office](sections/0017-functions-of-state-services-commissioner-in-relation-to-office.md)
 
 *Other officers of the House of Representatives*
 
