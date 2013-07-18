@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **Corporation** means Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by section 3(1)
 
-**Crown entity subsidiary** has the same meaning as in section 8(2) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)(c) of the Crown Entities Act 2004
 
 **existing company**—
 
@@ -50,6 +50,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *committee*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *Corporation*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *Crown entity subsidiary*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 *Director-General*: repealed, on 1 May 1993, by section 2(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 - Section 2 *existing company*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *HNZ*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
