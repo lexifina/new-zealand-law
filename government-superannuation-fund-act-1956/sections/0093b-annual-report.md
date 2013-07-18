@@ -10,7 +10,7 @@
 
 - **(1A)** The annual report must also include (in addition to any other requirements)—
 
-  - **(a)** a statement of responsibility for the financial statements of the Fund, signed by the chairperson of the board and the chief executive of the Authority (if any), and comprising the same statements that are required by section 42(2) of the Public Finance Act 1989 as if the Fund were a Crown entity; and
+  - **(a)** a statement of responsibility for the financial statements of the Fund, signed by the chairperson of the board and the chief executive of the Authority (if any); and
 
   - **(b)** an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Authority's expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
 
@@ -36,5 +36,6 @@
 - Section 93B(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 93B(1)(b): repealed, on 2 October 2001, by section 17(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 93B(1A): inserted, on 2 October 2001, by section 17(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 93B(1A)(a): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 93B(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 93B(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
