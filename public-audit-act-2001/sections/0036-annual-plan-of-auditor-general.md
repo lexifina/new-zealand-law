@@ -12,9 +12,9 @@
 
 - **(4)** The Auditor-General must present a completed annual plan to the Speaker before the beginning of each financial year and the Speaker must then present it to the House of Representatives.
 
-- **(5)** If the annual plan is completed in time, the Auditor-General may include it with the final information about the Auditor-General’s future operating intentions that the Auditor-General must provide to the Speaker under section 45G(1)(c) of the Public Finance Act 1989.
+- **(5)**
 
 ## History
 
 - Section 36(1)(b): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 36(5): added, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 36(5): repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50)

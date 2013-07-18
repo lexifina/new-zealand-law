@@ -10,6 +10,8 @@ Community trusts continued in existence by section 298 of the Local Government A
 
 Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989.
 
+Companies named in Schedule 4A of the Public Finance Act 1989
+
 Council-controlled organisations means council-controlled organisations as defined in section 5(1) of the Local Government Act 2002.
 
 Crown entities as defined in section 7 of the Crown Entities Act 2004.
@@ -45,6 +47,8 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 > Schedule 1 Community trusts continued in existence by section 298 of the Local Government Act 2002: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989: inserted, on 1 October 2004, by section 8(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Schedule 1 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50)
 
 > Schedule 1 Council-controlled organisations: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
