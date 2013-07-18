@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** Written directions given by the Minister under subsection (1) may require the Lotteries Commission to vary or revoke any rule made under section 243 or under previous gaming Acts, or to make a new rule under that section.
+- **(2)** Written directions given by the Minister may require the Lotteries Commission to vary or revoke any rule made under section 243 or under previous gaming Acts, or to make a new rule under that section.
 
 - **(3)** The Minister must consult with the Lotteries Commission before giving a direction to it.
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 242(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 242(2): amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 242(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
