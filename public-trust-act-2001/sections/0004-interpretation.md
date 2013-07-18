@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 **court**, in relation to any matter, means a court having jurisdiction in that matter; and includes a Judge of that court
 
-**Crown entity subsidiary** has the same meaning as in section 8(2) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)(c) of the Crown Entities Act 2004
 
 **estate** means any property administered or held, managed, or controlled by Public Trust, whether as administrator or other trustee or as guardian, committee, manager, liquidator, receiver, agent, or attorney, or in any other capacity
 
@@ -69,6 +69,7 @@ and **trustee** has a corresponding meaning.
 ## History
 
 - Section 4 *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4 *Crown entity subsidiary*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 4 *good employer*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 4 *portfolio investment entity*: inserted, on 1 October 2007, by section 229 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 4 *Public Trust*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
