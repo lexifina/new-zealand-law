@@ -10,7 +10,7 @@ In sections 49B to 49K,—
 
 - **(a)** a department specified in Schedule 1 of the State Sector Act 1988:
 
-- **(b)** a Crown entity specified in Schedule 4 of the Public Finance Act 1989
+- **(b)** a Crown entity specified in Schedule 4 or 4A of the Public Finance Act 1989
 
 **interested government agency** means a government agency that, in the opinion of the Authority, is likely to have an interest in the approval of an agricultural compound or medicine in a special emergency
 
@@ -37,3 +37,4 @@ In sections 49B to 49K,—
 ## History
 
 - Section 49A: inserted, on 30 October 2003, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 49A *government agency* paragraph (b): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).

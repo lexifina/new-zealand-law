@@ -60,7 +60,7 @@
 
   - **(a)** has the same meaning as in section 7(1) of the Crown Entities Act 2004; and
 
-  - **(b)** includes an organisation named or described in Schedule 4 of the Public Finance Act 1989
+  - **(b)** includes an organisation named or described in Schedule 4, or a company named in Schedule 4A, of the Public Finance Act 1989
 
   **Customs officer** means any person holding office as a Customs officer appointed under the Customs and Excise Act 1996
 
@@ -402,6 +402,7 @@
 - Section 2(1) *containment facility* paragraph (b): amended, on 30 October 2003, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *containment structure*: inserted, on 28 May 2002, by section 5 of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
 - Section 2(1) *Crown entity*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) *Crown entity* paragraph (b): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) *Customs officer*: amended, on 1 October 1996, pursuant to section 294(2) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *department*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *develop*: substituted, on 9 April 2008, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
