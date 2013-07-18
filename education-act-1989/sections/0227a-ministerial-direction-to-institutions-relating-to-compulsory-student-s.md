@@ -20,7 +20,7 @@
 
   - **(d)** requires the institution or institutions to include in the institution’s annual report (under section 220) a description of the services funded out of the student services fee and a statement of the fee income and expenditure for each type of student service.
 
-- **(2)** If the Minister lists under subsection (1)﻿(a) categories of student services that may be made available to students (*listed categories*),—
+- **(2)** If the Minister lists under subsection (1)﻿(a) categories of student services that may be made available to students (**listed categories**),—
 
   - **(a)** the types of student services described in subsection (1)﻿(c)﻿(i) must fall within the listed categories; and
 

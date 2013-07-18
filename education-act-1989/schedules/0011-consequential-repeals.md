@@ -2,7 +2,7 @@
 
 *Made under s 142(3)*
 
-### Education Act 1964 (1964 No 135) (Reprinted 1975, Vol 3, p 1699)
+### Education Act 1964 (1964 No 135) (Reprinted 1975, Vol 3, p 1699)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -14,7 +14,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act 1968 (1968 No 11)
+### Education Amendment Act 1968 (1968 No 11)
 
 *(Reprinted 1975, Vol 3, p 1881)*
 
@@ -24,7 +24,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act (No 2) 1974 (1974 No 136)
+### Education Amendment Act (No 2) 1974 (1974 No 136)
 
 *(Reprinted 1975, Vol 3, p 1888)*
 
@@ -50,11 +50,11 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act 1979 (1979 No 148)
+### Education Amendment Act 1979 (1979 No 148)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act (No 2) 1982 (1982 No 155)
+### Education Amendment Act (No 2) 1982 (1982 No 155)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -62,7 +62,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act (No 2) 1987 (1987 No 177)
+### Education Amendment Act (No 2) 1987 (1987 No 177)
 
 *Amendment(s) incorporated in the Act(s)*.
 

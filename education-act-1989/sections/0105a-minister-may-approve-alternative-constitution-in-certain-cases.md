@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 105A: inserted, on 8 July 2000, by section 18 of the Education Amendment Act 2000 (2000 No 21).
+- Section 105A: inserted, on 8 July 2000, by section 18 of the Education Amendment Act 2000 (2000 No 21).
 - Section 105A(1): replaced, on 13 June 2013, by section 21 of the Education Amendment Act 2013 (2013 No 34).
 - Section 105A(1A): inserted, on 13 June 2013, by section 21 of the Education Amendment Act 2013 (2013 No 34).
 - Section 105A(1B): inserted, on 13 June 2013, by section 21 of the Education Amendment Act 2013 (2013 No 34).

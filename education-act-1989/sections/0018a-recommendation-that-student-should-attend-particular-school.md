@@ -15,5 +15,5 @@
 ## History
 
 - Section 18A: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 18A(1): amended, on 8 July 2000, by section 5 of the Education Amendment Act 2000 (2000 No 21).
-- Section 18A(3): substituted, on 8 July 2000, by section 26(4) of the Education Amendment Act 2000 (2000 No 21).
+- Section 18A(1): amended, on 8 July 2000, by section 5 of the Education Amendment Act 2000 (2000 No 21).
+- Section 18A(3): substituted, on 8 July 2000, by section 26(4) of the Education Amendment Act 2000 (2000 No 21).

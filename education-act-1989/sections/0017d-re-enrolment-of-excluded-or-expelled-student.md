@@ -24,7 +24,7 @@
 
 ## History
 
-- Sections 17D: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Sections 17D: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 17D(2): replaced, on 13 June 2013, by section 8(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 17D(3)﻿(a): amended, on 13 June 2013, by section 8(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 17D(3A): inserted, on 13 June 2013, by section 8(3) of the Education Amendment Act 2013 (2013 No 34).

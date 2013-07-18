@@ -49,7 +49,7 @@
 ## History
 
 - Section 206: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 206(2): amended, on 1 January 2008, by section 29 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 206(2): amended, on 1 January 2008, by section 29 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 206(8): repealed, on 23 July 1993, by section 2 of the Education Amendment Act (No 2) 1993 (1993 No 77).
 - Section 206(9): repealed, on 23 July 1993, by section 2 of the Education Amendment Act (No 2) 1993 (1993 No 77).
 - Section 206(10): amended, on 20 May 2010, by section 46(a) of the Education Amendment Act 2010 (2010 No 25).

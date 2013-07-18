@@ -52,7 +52,7 @@
 
 - **(4)** The annual financial statements must be accompanied by a statement of responsibility that complies with section 155 of the Crown Entities Act 2004 but that is signed by the chair of the board and principal instead of 2 members.
 
-- **(5)** In subsection (2), *trustee* and *employee* include a person who was a trustee or employee at any time during the applicable financial year but who is no longer a trustee or employee.
+- **(5)** In subsection (2), **trustee** and **employee** include a person who was a trustee or employee at any time during the applicable financial year but who is no longer a trustee or employee.
 
 - **(6)** The requirements of this section and section 87A as to annual financial statements also apply to a Crown entity subsidiary of a board as if the subsidiary were a board and with all necessary modifications.
 
@@ -63,17 +63,17 @@
 ## History
 
 - Section 87(1): amended, on 25 October 2001, by section 23(1)﻿(a) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2): added, on 8 July 2000, by section 6 of the Education Amendment Act 2000 (2000 No 21).
+- Section 87(2): added, on 8 July 2000, by section 6 of the Education Amendment Act 2000 (2000 No 21).
 - Section 87(2)﻿(b): amended, on 25 October 2001, by section 23(1)﻿(b) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2)﻿(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(2)﻿(ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(2)﻿(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(2)﻿(ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(2)﻿(d): added, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(2)﻿(e): added, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(3): added, on 25 October 2001, by section 23(3) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(7): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(8): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(7): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(8): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

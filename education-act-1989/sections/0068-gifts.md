@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 68 heading: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 68(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 68(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 68(1B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68 heading: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(1B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

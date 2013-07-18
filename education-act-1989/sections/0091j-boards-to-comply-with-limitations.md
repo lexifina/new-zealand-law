@@ -4,4 +4,4 @@ Subject to section 91I, the board of a school in relation to which a limitation 
 
 ## History
 
-- Section 91J: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+- Section 91J: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).

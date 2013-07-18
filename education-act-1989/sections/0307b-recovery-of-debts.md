@@ -27,8 +27,8 @@
 ## History
 
 - Section 307B: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 307B(1): substituted, on 1 November 1999, by section 9(1) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307B(2)﻿(a): substituted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307B(2)﻿(aa): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307B(2)﻿(ab): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(1): substituted, on 1 November 1999, by section 9(1) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)﻿(a): substituted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)﻿(aa): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)﻿(ab): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)﻿(ab): amended, on 20 August 2012, by section 28(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

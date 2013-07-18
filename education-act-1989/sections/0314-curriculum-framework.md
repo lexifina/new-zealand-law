@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 314: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
-- Section 314(5): added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 314: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 314(5): added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

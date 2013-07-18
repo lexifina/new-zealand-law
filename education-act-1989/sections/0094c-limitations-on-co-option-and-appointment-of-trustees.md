@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 94C: inserted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 94C(1): repealed, on 17 May 2006, by section 10(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 94C(2): amended, on 17 May 2006, by section 10(2) of the Education Amendment Act 2006 (2006 No 19).
-- Section 94C(3): amended, on 17 May 2006, by section 10(2) of the Education Amendment Act 2006 (2006 No 19).
-- Section 94C(4): added, on 17 May 2006, by section 10(3) of the Education Amendment Act 2006 (2006 No 19).
+- Section 94C: inserted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 94C(1): repealed, on 17 May 2006, by section 10(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 94C(2): amended, on 17 May 2006, by section 10(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 94C(3): amended, on 17 May 2006, by section 10(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 94C(4): added, on 17 May 2006, by section 10(3) of the Education Amendment Act 2006 (2006 No 19).

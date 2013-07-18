@@ -10,7 +10,7 @@
 
 - **(3)** For the purposes of section 65A and subsection (2)—
 
-  - **(a)** on any day, a school is open for instruction for a *half-day* only, if—
+  - **(a)** on any day, a school is open for instruction for a **half-day** only, if—
 
     - **(i)** it is in fact open for instruction for 2 hours or more before noon; but is not in fact open for instruction for 2 hours or more after noon; or
 

@@ -8,4 +8,4 @@ In determining for the purposes of section 79 the amount of any grant payable to
 
 ## History
 
-- Section 91K: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+- Section 91K: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).

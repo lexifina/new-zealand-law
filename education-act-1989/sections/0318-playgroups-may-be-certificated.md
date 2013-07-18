@@ -4,4 +4,4 @@ A service provider who operates a playgroup may, but need not, apply for a certi
 
 ## History
 
-- Section 318: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 318: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

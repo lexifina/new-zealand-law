@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 87C: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87C: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 87C(2): replaced, on 13 June 2013, by section 18 of the Education Amendment Act 2013 (2013 No 34).
 - Section 87C(3): replaced, on 13 June 2013, by section 18 of the Education Amendment Act 2013 (2013 No 34).

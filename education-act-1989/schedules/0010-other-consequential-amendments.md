@@ -10,11 +10,11 @@
 
 *Amendment(s) incorporated in the Act(s)*
 
-### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Official Information Act 1982 (1982 No 156)
+### Official Information Act 1982 (1982 No 156)
 
 *Amendment(s) incorporated in the Act(s)*.
 

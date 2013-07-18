@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of the Acts specified in the Schedule of the Tax Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge—
 
-  - **(a)** the Board referred to in section 295(2)﻿(a) (in this section referred to as the *Board*) and the Qualifications Authority shall be deemed to be the same person with effect on and from the date on which the real and personal property of the Board vests in that Authority pursuant to that section; and
+  - **(a)** the Board referred to in section 295(2)﻿(a) (in this section referred to as the **Board**) and the Qualifications Authority shall be deemed to be the same person with effect on and from the date on which the real and personal property of the Board vests in that Authority pursuant to that section; and
 
   - **(b)** in respect of the liability under any such enactment for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the Board so vests in the Qualifications Authority, all transactions entered into by, and acts of, the Board before the vesting effected by section 295(2)﻿(a) shall be deemed to have been entered into by, or to be those of, that Authority and to have been entered into or performed by that Authority at the time when they were entered into or performed by the Board.
 
@@ -23,10 +23,10 @@
 ## History
 
 - Section 296: added, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
-- Section 296(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 296(2)﻿(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 296(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 296(2)﻿(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 296(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 296(2)﻿(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 296(2)﻿(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 296(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 296(2)﻿(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 296(2)﻿(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 296(2)﻿(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

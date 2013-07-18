@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 101B: inserted, on 8 July 2000, by section 15 of the Education Amendment Act 2000 (2000 No 21).
+- Section 101B: inserted, on 8 July 2000, by section 15 of the Education Amendment Act 2000 (2000 No 21).

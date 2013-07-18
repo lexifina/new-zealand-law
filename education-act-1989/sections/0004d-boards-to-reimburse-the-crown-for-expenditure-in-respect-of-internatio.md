@@ -20,11 +20,11 @@
 
 ## History
 
-- Section 4D: inserted, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4D: inserted, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 4D heading: amended, on 30 August 2011, by section 10(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4D(1): amended, on 30 August 2011, by section 10(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4D(2)﻿(b): amended, on 30 August 2011, by section 10(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4D(3): amended, on 30 August 2011, by section 10(3) of the Education Amendment Act 2011 (2011 No 66).
-- Section 4D(3A): inserted, on 17 May 2006, by section 4 of the Education Amendment Act 2006 (2006 No 19).
-- Section 4D(3B): inserted, on 17 May 2006, by section 4 of the Education Amendment Act 2006 (2006 No 19).
+- Section 4D(3A): inserted, on 17 May 2006, by section 4 of the Education Amendment Act 2006 (2006 No 19).
+- Section 4D(3B): inserted, on 17 May 2006, by section 4 of the Education Amendment Act 2006 (2006 No 19).
 - Section 4D(4): amended, on 30 August 2011, by section 10(2) of the Education Amendment Act 2011 (2011 No 66).

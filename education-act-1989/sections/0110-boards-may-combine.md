@@ -32,9 +32,9 @@
 
 ## History
 
-- Section 110(1): amended, on 17 May 2006, by section 16(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 110(1): amended, on 17 May 2006, by section 16(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 110(1)﻿(ba): repealed, on 13 June 2013, by section 22 of the Education Amendment Act 2013 (2013 No 34).
-- Section 110(1)﻿(c): repealed, on 19 December 1998, by section 30 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 110(1)﻿(d): repealed, on 19 December 1998, by section 30 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 110(3)﻿(b): amended, on 17 May 2006, by section 16(2) of the Education Amendment Act 2006 (2006 No 19).
-- Section 110(4): amended, on 17 May 2006, by section 16(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 110(1)﻿(c): repealed, on 19 December 1998, by section 30 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 110(1)﻿(d): repealed, on 19 December 1998, by section 30 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 110(3)﻿(b): amended, on 17 May 2006, by section 16(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 110(4): amended, on 17 May 2006, by section 16(2) of the Education Amendment Act 2006 (2006 No 19).

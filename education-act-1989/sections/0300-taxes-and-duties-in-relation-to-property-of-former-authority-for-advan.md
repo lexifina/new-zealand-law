@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of the Acts specified in the Schedule of the Tax Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge—
 
-  - **(a)** the previous Authority referred to in section 299(1) (in this section referred to as the *previous Authority*) and the Qualifications Authority shall be deemed to be the same person with effect on and from the date on which the real and personal property of the previous Authority vests in the Qualifications Authority pursuant to that section; and
+  - **(a)** the previous Authority referred to in section 299(1) (in this section referred to as the **previous Authority**) and the Qualifications Authority shall be deemed to be the same person with effect on and from the date on which the real and personal property of the previous Authority vests in the Qualifications Authority pursuant to that section; and
 
   - **(b)** in respect of the liability under any such enactment for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the previous Authority so vests in the Qualifications Authority, all transactions entered into by, and acts of, the previous Authority before the vesting effected by section 299(2)﻿(a) shall be deemed to have been entered into by, or to be those of, the Qualifications Authority and to have been entered into or performed by that Authority at the time when they were entered into or performed by the previous Authority.
 

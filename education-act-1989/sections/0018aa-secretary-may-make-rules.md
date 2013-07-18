@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 18AA: inserted, on 19 December 1998, by section 8 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 18AA: inserted, on 19 December 1998, by section 8 of the Education Amendment Act (No 2) 1998 (1998 No 118).

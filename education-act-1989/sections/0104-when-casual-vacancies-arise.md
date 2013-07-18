@@ -43,4 +43,4 @@
 ## History
 
 - Section 104(1A): inserted, on 10 September 2008, by section 4(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 104(6): amended, on 19 December 1998, by section 28 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 104(6): amended, on 19 December 1998, by section 28 of the Education Amendment Act (No 2) 1998 (1998 No 118).

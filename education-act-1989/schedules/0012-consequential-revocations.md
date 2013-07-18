@@ -6,13 +6,13 @@
 
 ### Education Board Administration Regulations 1979 (SR 1979/86)
 
-### Education Board Administration Regulations 1979, Amendment No 1 (SR 1980/92)
+### Education Board Administration Regulations 1979, Amendment No 1 (SR 1980/92)
 
 ### Education Board Administration Regulations 1979, Amendment No 2 (SR 1980/40)
 
 ### Education Board Grants Regulations 1973 (SR 1973/5)
 
-### Education Board Grants Regulations 1973, Amendment No 1 (SR 1977/229)
+### Education Board Grants Regulations 1973, Amendment No 1 (SR 1977/229)
 
 ### Education (Committees of Management) Regulations 1981 (SR 1981/3)
 
@@ -26,23 +26,23 @@
 
 ### Manual and Technical Instruction Regulations 1925 (*Gazette* Vol III 1925, p 3245)
 
-### Manual and Technical Instruction Regulations 1925, Amendment No 1 (*Gazette* Vol II 1927, p 2743)
+### Manual and Technical Instruction Regulations 1925, Amendment No 1 (*Gazette* Vol II 1927, p 2743)
 
 ### Manual and Technical Instruction Regulations 1925, Amendment No 5 (*Gazette* Vol I 1931, p 1047)
 
 ### Manual and Technical Instruction Regulations 1925, Amendment No 8 (*Gazette* Vol III 1932, p 2781)
 
-### Manual and Technical Instruction Regulations 1925, Amendment No 10 (*Gazette* Vol II 1934, p 1448)
+### Manual and Technical Instruction Regulations 1925, Amendment No 10 (*Gazette* Vol II 1934, p 1448)
 
-### Manual and Technical Instruction Regulations 1925, Amendment No 13 (*Gazette* Vol I 1935, p 287)
+### Manual and Technical Instruction Regulations 1925, Amendment No 13 (*Gazette* Vol I 1935, p 287)
 
-### Manual and Technical Instruction Regulations 1925, Amendment No 14
+### Manual and Technical Instruction Regulations 1925, Amendment No 14
 
-### Manual and Technical Instruction Regulations 1925, Amendment No 18 (SR 1973/68)
+### Manual and Technical Instruction Regulations 1925, Amendment No 18 (SR 1973/68)
 
 ### Organisation and Inspection of State Primary Schools' Regulations 1963 (SR 1963/46)
 
-### Organisation and Inspection of State Primary Schools' Regulations 1963, Amendment No 1 (SR 1981/161)
+### Organisation and Inspection of State Primary Schools' Regulations 1963, Amendment No 1 (SR 1981/161)
 
 ### Organisation and Inspection of State Primary Schools' Regulations 1963, Amendment No 2 (SR 1986/157)
 
@@ -50,7 +50,7 @@
 
 ### School Committees' Administration Regulations 1965 (SR 1965/149)
 
-### School Committees' Administration Regulations 1965, Amendment No 1 (SR 1967/60)
+### School Committees' Administration Regulations 1965, Amendment No 1 (SR 1967/60)
 
 ### School Committees' Administration Regulations 1965, Amendment No 2 (SR 1969/97)
 

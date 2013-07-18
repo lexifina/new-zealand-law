@@ -1,6 +1,6 @@
 # Section 139AC: New Zealand Teachers Council established
 
-- **(1)** The New Zealand Teachers Council (*Teachers Council*) is established.
+- **(1)** The New Zealand Teachers Council (**Teachers Council**) is established.
 
 - **(2)** The Teachers Council is owned by the Crown.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 139AC: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AC: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

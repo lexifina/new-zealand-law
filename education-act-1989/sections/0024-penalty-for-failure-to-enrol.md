@@ -7,4 +7,4 @@
 ## History
 
 - Section 24(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 24(1): amended, on 17 December 2008, by section 4 of the Education (National Standards) Amendment Act 2008 (2008 No 108).
+- Section 24(1): amended, on 17 December 2008, by section 4 of the Education (National Standards) Amendment Act 2008 (2008 No 108).

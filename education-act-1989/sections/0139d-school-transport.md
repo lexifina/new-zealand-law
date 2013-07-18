@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 139D: inserted, on 17 May 2006, by section 36 of the Education Amendment Act 2006 (2006 No 19).
+- Section 139D: inserted, on 17 May 2006, by section 36 of the Education Amendment Act 2006 (2006 No 19).

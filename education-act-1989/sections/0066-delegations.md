@@ -62,5 +62,5 @@
 
 ## History
 
-- Section 66: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 66(8): amended, on 17 May 2006, by section 7 of the Education Amendment Act 2006 (2006 No 19).
+- Section 66: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 66(8): amended, on 17 May 2006, by section 7 of the Education Amendment Act 2006 (2006 No 19).

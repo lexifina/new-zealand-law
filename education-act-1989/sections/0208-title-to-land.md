@@ -8,7 +8,7 @@
 
 - **(2)** The powers conferred by subsection (1) may be exercised in respect of an estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or has been determined.
 
-- **(3)** A District Land Registrar shall, on written application by any person authorised by the Minister and on payment of the prescribed fee, issue a certificate of title for land vested in an institution pursuant to section 207(1) in form No 1 in Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
+- **(3)** A District Land Registrar shall, on written application by any person authorised by the Minister and on payment of the prescribed fee, issue a certificate of title for land vested in an institution pursuant to section 207(1) in form No 1 in Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
 
 - **(4)** As soon as registration is accomplished in accordance with subsection (1) or a certificate of title is issued in accordance with subsection (3), the institution shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
 

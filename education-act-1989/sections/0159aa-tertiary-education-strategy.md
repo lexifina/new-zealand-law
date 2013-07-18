@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 159AA: substituted, on 1 January 2008, by section 7 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AA: substituted, on 1 January 2008, by section 7 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

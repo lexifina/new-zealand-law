@@ -50,8 +50,8 @@
 - Section 120B(3): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(3)﻿(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(3)﻿(b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3)﻿(c): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Section 120B(3)﻿(c): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
 - Section 120B(3)﻿(c): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(4): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(4)﻿(b): amended, on 17 May 2006, by section 18 of the Education Amendment Act 2006 (2006 No 19).
+- Section 120B(4)﻿(b): amended, on 17 May 2006, by section 18 of the Education Amendment Act 2006 (2006 No 19).
 - Section 120B(5): repealed, on 1 February 2002, by section 27 of the Education Standards Act 2001 (2001 No 88).

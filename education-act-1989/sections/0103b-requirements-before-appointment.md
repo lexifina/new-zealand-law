@@ -4,4 +4,4 @@ Before a person is elected, co-opted, or appointed as a trustee, the person must
 
 ## History
 
-- Section 103B: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 103B: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

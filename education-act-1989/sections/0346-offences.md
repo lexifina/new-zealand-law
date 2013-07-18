@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 346: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
+- Section 346: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
 - Section 346(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 346(2): replaced, on 13 June 2013, by section 39 of the Education Amendment Act 2013 (2013 No 34).

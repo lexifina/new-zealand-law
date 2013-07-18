@@ -21,4 +21,4 @@
 ## History
 
 - Section 159I: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159I(1): substituted, on 1 January 2008, by section 15 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159I(1): substituted, on 1 January 2008, by section 15 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

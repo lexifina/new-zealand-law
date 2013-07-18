@@ -12,7 +12,7 @@
 
     - **(ii)** in which the charter of the school requires the school to operate in accordance with Te Aho Matua (as defined in section 155A); and
 
-    - **(iii)** that has the special characteristics (if any) set out in its charter that will give the school a particular character (in this section called *special characteristics*); and
+    - **(iii)** that has the special characteristics (if any) set out in its charter that will give the school a particular character (in this section called **special characteristics**); and
 
   - **(b)** if a school of that type is established, students enrolled at the school will get an education of a kind not available at any other State school that children of the parents concerned can conveniently attend.
 
@@ -49,4 +49,4 @@
 ## History
 
 - Section 155: substituted, on 17 July 1999, by section 2 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
-- Section 155(3A): inserted, on 17 May 2006, by section 39 of the Education Amendment Act 2006 (2006 No 19).
+- Section 155(3A): inserted, on 17 May 2006, by section 39 of the Education Amendment Act 2006 (2006 No 19).

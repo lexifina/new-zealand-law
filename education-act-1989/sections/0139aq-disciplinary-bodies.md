@@ -25,8 +25,8 @@
 ## History
 
 - Section 139AQ: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AQ(2): substituted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3): substituted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3A): inserted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3B): inserted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3C): inserted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ(2): substituted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ(3): substituted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ(3A): inserted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ(3B): inserted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ(3C): inserted, on 17 May 2006, by section 27 of the Education Amendment Act 2006 (2006 No 19).

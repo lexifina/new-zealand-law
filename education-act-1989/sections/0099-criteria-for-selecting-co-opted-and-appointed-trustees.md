@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 99(1): substituted, on 1 January 1992, by section 15 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 99(1): substituted, on 1 January 1992, by section 15 of the Education Amendment Act (No 4) 1991 (1991 No 136).

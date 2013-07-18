@@ -16,7 +16,7 @@
 
 - **(2)** If there are more applicants in the second, third, fourth, fifth, or sixth priority groups than there are places available, selection within the priority group must be by ballot conducted in accordance with instructions issued by the Secretary under section 11G.
 
-- **(3)** For the purposes of this section, child A is the *sibling* of child B if—
+- **(3)** For the purposes of this section, child A is the **sibling** of child B if—
 
   - **(a)** both children share a common parent; or
 
@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 11F: substituted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11F: substituted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
 - Section 11F(1)﻿(d): substituted, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 11F(1)﻿(e): substituted, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 11F(1)﻿(f): added, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).

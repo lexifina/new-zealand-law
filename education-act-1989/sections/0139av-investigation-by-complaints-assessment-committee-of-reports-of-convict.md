@@ -27,6 +27,6 @@
 ## History
 
 - Section 139AV: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AV heading: amended, on 17 May 2006, by section 30(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AV(2): substituted, on 17 May 2006, by section 30(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AV heading: amended, on 17 May 2006, by section 30(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AV(2): substituted, on 17 May 2006, by section 30(2) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139AV(2)﻿(c): substituted, on 20 May 2010, by section 41 of the Education Amendment Act 2010 (2010 No 25).

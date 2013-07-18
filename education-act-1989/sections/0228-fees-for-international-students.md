@@ -67,31 +67,31 @@
 - Section 228: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
 - Section 228 heading: amended, on 30 August 2011, by section 30(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(1): amended, on 30 August 2011, by section 30(3) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(2): substituted, on 1 January 1992, by section 25(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(2): substituted, on 1 January 1992, by section 25(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 228(2): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2): amended, on 30 August 2011, by section 30(4) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2)﻿(a)﻿(i): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2)﻿(a)﻿(ii): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2)﻿(b): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2)﻿(b): amended, on 30 August 2011, by section 30(4) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(2A): inserted, on 1 January 1992, by section 25(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(2A): inserted, on 1 January 1992, by section 25(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 228(2A): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2A): amended, on 30 August 2011, by section 30(3) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(2A): amended, on 1 January 2008, by section 32 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 228(2A): amended, on 1 January 2008, by section 32 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 228(2A): amended, on 1 January 2004, by section 17(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 228(2A)﻿(a): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2A)﻿(b): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2A)﻿(c): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2A)﻿(d): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(2B): inserted, on 1 January 1992, by section 25(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(2B): inserted, on 1 January 1992, by section 25(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 228(3): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(3): amended, on 30 August 2011, by section 30(3) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(3): amended, on 1 January 1992, by section 25(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(3): amended, on 1 January 1992, by section 25(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 228(4): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(4): amended, on 30 August 2011, by section 30(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(7)﻿(a): amended, on 30 August 2011, by section 30(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(7)﻿(a): amended, on 30 August 2011, by section 30(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(7)﻿(b): amended, on 30 August 2011, by section 30(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(7)﻿(c): amended, on 30 August 2011, by section 30(4) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(8): added, on 1 January 1992, by section 25(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 228(9): added, on 1 January 1992, by section 25(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(8): added, on 1 January 1992, by section 25(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(9): added, on 1 January 1992, by section 25(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).

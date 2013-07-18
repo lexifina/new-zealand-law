@@ -46,7 +46,7 @@
 
   - **(e)** in the case of liabilities, the assumption of the liabilities by an institution.
 
-- **(2)** In this section and in sections 206 to 215, a reference to *transfer*, *authorise*, or *grant* includes entering into an agreement to transfer, authorise, or grant, as the case may be.
+- **(2)** In this section and in sections 206 to 215, a reference to **transfer**, **authorise**, or **grant** includes entering into an agreement to transfer, authorise, or grant, as the case may be.
 
 - **(3)** This section and sections 206 to 215 shall have effect, and assets and liabilities may be transferred pursuant to those sections, notwithstanding any restriction, prohibition, or other provision contained in any Act, rule of law, or agreement that would otherwise apply.
 

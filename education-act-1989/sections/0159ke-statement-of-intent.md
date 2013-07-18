@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 159KE: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 159KE(1)﻿(a)﻿(i): amended, on 1 January 2008, by section 18 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159KE: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 159KE(1)﻿(a)﻿(i): amended, on 1 January 2008, by section 18 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

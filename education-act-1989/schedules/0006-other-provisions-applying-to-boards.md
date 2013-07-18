@@ -12,7 +12,7 @@
 
   - **(b)** continues in existence until it is dissolved in accordance with this Act.
 
-> Schedule 6 clause 1: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1A: Things board can do
 
@@ -26,11 +26,11 @@
 
 - **(5)** References in this clause to *this Act* include the provisions of the Crown Entities Act 2004 that are applied by Schedule 5A of this Act.
 
-> Schedule 6 clause 1A: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1A: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ### Validity of Acts
 
-> Heading: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Heading: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1B: Acts in breach of statute are invalid
 
@@ -42,7 +42,7 @@
 
 - **(2)** Subclause (1) does not limit any discretion of a court to grant relief in respect of a minor or technical breach.
 
-> Schedule 6 clause 1B: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1B: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1C: Some natural person acts protected
 
@@ -72,13 +72,13 @@
 
 - **(5)** For the avoidance of doubt, this section does not affect any person's remedies (for example, remedies in contract) under the general law.
 
-> Schedule 6 clause 1C: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1C: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1D: Acts that are not in best interests of board
 
 It is irrelevant to the validity of an act that the act is not, or would not be, in the best interests of a board.
 
-> Schedule 6 clause 1D: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1D: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1E: Dealings between boards and other persons
 
@@ -98,7 +98,7 @@ It is irrelevant to the validity of an act that the act is not, or would not be,
 
 - **(3)** Nothing in this clause affects a person's right to apply, in accordance with the law, for judicial review.
 
-> Schedule 6 clause 1E: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1E: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1F: Interpretation
 
@@ -120,19 +120,23 @@ In clauses 1B to 1E, unless the context otherwise requires,—
 
 - **(b)** includes a person who has acquired property, rights, or interests from a board.
 
-> Schedule 6 clause 1F: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1F: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-### Whole of government directions
+### Directions under section 107 of Crown Entities Act 2004
 
-> Heading: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Heading: replaced, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 
-## 1G: Whole of government directions
+## 1G: Directions under section 107 of Crown Entities Act 2004
 
-- **(1)** A board must comply with any whole of government direction given under section 107 of the Crown Entities Act 2004.
+- **(1)** A board must comply with any direction given under section 107 of the Crown Entities Act 2004.
 
 - **(2)** The board may be dissolved under section 78I(1)﻿(e) if it does not.
 
-> Schedule 6 clause 1G: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1G: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 6 clause 1G heading: replaced, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+> Schedule 6 clause 1G(1): amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 ## 2: Boards exempt from taxation
 
@@ -188,7 +192,7 @@ The powers of a board are not affected by—
 
   - **(c)** when the person for the time being appointed ceases to be a trustee, or resigns the task by notice in writing to the board.
 
-> Schedule 6 clause 7: substituted, on 17 May 2006, by section 55 of the Education Amendment Act 2006 (2006 No 19).
+> Schedule 6 clause 7: substituted, on 17 May 2006, by section 55 of the Education Amendment Act 2006 (2006 No 19).
 
 ## 8: Meetings
 
@@ -252,13 +256,13 @@ The powers of a board are not affected by—
 
 > Schedule 6 clause 8(3): substituted, on 20 May 2010, by section 72 of the Education Amendment Act 2010 (2010 No 25).
 
-> Schedule 6 clause 8(8): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 8(8): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 6 clause 8(11A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 8(11A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 6 clause 8(11B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 8(11B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 6 clause 8(11C): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 8(11C): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 9: Validation and invalidation of elections of boards
 
@@ -294,8 +298,8 @@ The powers of a board are not affected by—
 
 - **(4)** Every notice under this clause shall have effect according to its tenor.
 
-> Schedule 6 clause 9 heading: amended, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Schedule 6 clause 9 heading: amended, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Schedule 6 clause 9(3): substituted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Schedule 6 clause 9(3): substituted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Schedule 6 clause 9(3A): inserted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Schedule 6 clause 9(3A): inserted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).

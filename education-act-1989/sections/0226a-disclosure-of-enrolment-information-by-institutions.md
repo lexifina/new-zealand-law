@@ -76,13 +76,13 @@
 - Section 226A(1) *student loan*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(1) *student loan scheme*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(2)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(2)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(3)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(3)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(c) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(2)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(3)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(3)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(c) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)﻿(c): substituted, on 30 August 2011, by section 26(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)﻿(d): amended, on 30 August 2011, by section 26(2) of the Education Amendment Act 2011 (2011 No 66).
-- Section 226A(6)﻿(d): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)﻿(d): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)﻿(e): amended, on 30 August 2011, by section 26(2) of the Education Amendment Act 2011 (2011 No 66).
-- Section 226A(6)﻿(h): added, on 1 November 1999, by section 2(3) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)﻿(h): added, on 1 November 1999, by section 2(3) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)﻿(h): amended, on 30 August 2011, by section 26(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(9): amended, on 20 May 2010, by section 49 of the Education Amendment Act 2010 (2010 No 25).

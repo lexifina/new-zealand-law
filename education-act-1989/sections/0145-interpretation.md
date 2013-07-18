@@ -54,10 +54,10 @@
 
 ## History
 
-- Section 145: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 145: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
 - Section 145(1) *community education convener*: repealed, on 20 June 1991, by section 11(3) of the Education Amendment Act 1991 (1991 No 43).
-- Section 145(1) *correspondence school*: inserted, on 19 December 1998, by section 33 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 145(1) *Minister*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 145(1) *Ministry*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 145(1) *correspondence school*: inserted, on 19 December 1998, by section 33 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 145(1) *Minister*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 145(1) *Ministry*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 145(1) *single sex school*: inserted, on 25 October 2001, by section 40 of the Education Standards Act 2001 (2001 No 88).
 - Section 145(2)﻿(aa): inserted, on 20 June 1991, by section 9(3) of the Education Amendment Act 1991 (1991 No 43).

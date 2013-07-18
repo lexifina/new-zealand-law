@@ -32,6 +32,6 @@ In this Part,—
 
 ## History
 
-- Section 342: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
+- Section 342: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
 - Section 342 *early childhood service*: inserted, on 13 June 2013, by section 35(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 342 *education provider* paragraph (a): amended, on 13 June 2013, by section 35(2) of the Education Amendment Act 2013 (2013 No 34).

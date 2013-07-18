@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 25A: inserted, on 1 January 1992, by section 6(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 25A: inserted, on 1 January 1992, by section 6(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 25A(1): substituted, on 25 October 2001, by section 10(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(1A): inserted, on 25 October 2001, by section 10(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(1B): inserted, on 25 October 2001, by section 10(1) of the Education Standards Act 2001 (2001 No 88).

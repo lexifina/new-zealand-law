@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 22(1): amended, on 1 January 1993, by section 5(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 22(1): amended, on 1 January 1993, by section 5(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 22(3): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).

@@ -1,6 +1,6 @@
 # Section 156A: Minister may merge schools
 
-- **(1)** Subject to sections 156B and 157, the Minister may, by notice in the *Gazette*, merge 1 or more State schools (**merging schools**) that are not integrated schools with another State school (the *continuing school*) that is not an integrated school, if the Minister is satisfied that—
+- **(1)** Subject to sections 156B and 157, the Minister may, by notice in the *Gazette*, merge 1 or more State schools (**merging schools**) that are not integrated schools with another State school (the **continuing school**) that is not an integrated school, if the Minister is satisfied that—
 
   - **(a)** each board of a school concerned has made reasonable efforts to consult the parents of students (other than adult students) enrolled full-time at the school about the proposed merger; and
 
@@ -24,11 +24,11 @@
 
 - **(4)** Before a notice under subsection (1) takes effect, the Minister must give notice in the *Gazette* of whether—
 
-  - **(a)** during the period between a date specified in the notice and the date on which new trustees take office following an election (the *interim period*), the board of the continuing school is to be—
+  - **(a)** during the period between a date specified in the notice and the date on which new trustees take office following an election (the **interim period**), the board of the continuing school is to be—
 
-    - **(i)** the board of the continuing school plus co-opted trustees representing each merging school (a *continuing board*); or
+    - **(i)** the board of the continuing school plus co-opted trustees representing each merging school (a **continuing board**); or
 
-    - **(ii)** a board appointed by the Minister (an *appointed board*); or
+    - **(ii)** a board appointed by the Minister (an **appointed board**); or
 
   - **(b)** the board of the continuing school is to have an alternative constitution approved under section 105A.
 

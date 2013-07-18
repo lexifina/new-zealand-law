@@ -4,4 +4,4 @@ If a student has been suspended, the student, the student's parents, and their r
 
 ## History
 
-- Sections 17B: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Sections 17B: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).

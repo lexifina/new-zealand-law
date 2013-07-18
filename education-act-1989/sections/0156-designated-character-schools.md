@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 156: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
-- Section 156(7): substituted, on 19 December 1998, by section 6(3)﻿(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 156(8): amended, on 8 July 2000, by section 26(5) of the Education Amendment Act 2000 (2000 No 21).
-- Section 156(8): amended, on 19 December 1998, by section 6(3)﻿(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 156: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 156(7): substituted, on 19 December 1998, by section 6(3)﻿(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 156(8): amended, on 8 July 2000, by section 26(5) of the Education Amendment Act 2000 (2000 No 21).
+- Section 156(8): amended, on 19 December 1998, by section 6(3)﻿(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).

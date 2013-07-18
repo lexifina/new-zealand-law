@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 28(2)﻿(b): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 28(2)﻿(b): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 28(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

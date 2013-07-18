@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 18: substituted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 18: substituted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).

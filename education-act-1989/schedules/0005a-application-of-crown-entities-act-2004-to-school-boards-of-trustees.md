@@ -8,7 +8,7 @@
 | Section 10 |  | Interpretation |
 | Section 99 |  | Application to multi-parent subsidiaries |
 | Section 102 |  | Interface with Companies Act 1993 and other Acts |
-| Section 107 |  | Whole of government directions |
+| Section 107 |  | Directions under section 107 |
 | Section 113 |  | Safeguarding independence of Crown entities |
 | Section 114 |  | Crown entity must comply with directions given under statutory power of direction |
 | Section 115 |  | Procedure for all Ministerial directions |
@@ -33,9 +33,11 @@
 | Section 180 |  | Local Authorities (Members' Interests) Act 1968 does not apply |
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
 
+> Schedule 5A: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
+
 > Schedule 5A: amended, on 20 May 2010, by section 71(2) of the Education Amendment Act 2010 (2010 No 25).
 
 ## History
 
-- Schedule 5A: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 5A: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 5A heading: amended, on 20 May 2010, by section 71(1) of the Education Amendment Act 2010 (2010 No 25).

@@ -21,9 +21,9 @@
 ## History
 
 - Section 65D: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 65D(3): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(3): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 65D(3): amended, on 20 May 2010, by section 19 of the Education Amendment Act 2010 (2010 No 25).
-- Section 65D(4): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 65D(5): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(4): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(5): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 65D(5): amended, on 20 May 2010, by section 19 of the Education Amendment Act 2010 (2010 No 25).
-- Section 65D(6): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(6): added, on 19 December 1998, by section 21 of the Education Amendment Act (No 2) 1998 (1998 No 118).

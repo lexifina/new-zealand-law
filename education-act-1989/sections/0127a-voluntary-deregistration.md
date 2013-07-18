@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 127A: inserted, on 17 May 2006, by section 21 of the Education Amendment Act 2006 (2006 No 19).
+- Section 127A: inserted, on 17 May 2006, by section 21 of the Education Amendment Act 2006 (2006 No 19).

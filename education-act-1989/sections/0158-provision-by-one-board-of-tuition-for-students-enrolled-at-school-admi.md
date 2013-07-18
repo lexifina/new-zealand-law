@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 158: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
-- Section 158(4): repealed, on 19 December 1998, by section 41(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 158: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 158(4): repealed, on 19 December 1998, by section 41(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).

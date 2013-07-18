@@ -57,15 +57,15 @@
 ## History
 
 - Section 307A: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 307A(1) *allowance*: amended, on 17 May 2006, by section 51 of the Education Amendment Act 2006 (2006 No 19).
+- Section 307A(1) *allowance*: amended, on 17 May 2006, by section 51 of the Education Amendment Act 2006 (2006 No 19).
 - Section 307A(1) *benefit* paragraph (b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 307A(1) *tax file number*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 307A(2)﻿(a): amended, on 1 November 1999, by section 8(1)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307A(2)﻿(b): amended, on 1 November 1999, by section 8(1)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307A(2)﻿(c)﻿(i): amended, on 1 November 1999, by section 8(1)﻿(c) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307A(2)﻿(c)﻿(ii): amended, on 1 November 1999, by section 8(1)﻿(d) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307A(2)﻿(d)﻿(i): amended, on 1 November 1999, by section 8(1)﻿(e) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307A(2)﻿(d)﻿(ii): amended, on 1 November 1999, by section 8(1)﻿(e) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307A(2)﻿(da): inserted, on 1 November 1999, by section 8(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(a): amended, on 1 November 1999, by section 8(1)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(b): amended, on 1 November 1999, by section 8(1)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(c)﻿(i): amended, on 1 November 1999, by section 8(1)﻿(c) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(c)﻿(ii): amended, on 1 November 1999, by section 8(1)﻿(d) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(d)﻿(i): amended, on 1 November 1999, by section 8(1)﻿(e) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(d)﻿(ii): amended, on 1 November 1999, by section 8(1)﻿(e) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(da): inserted, on 1 November 1999, by section 8(2) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)﻿(e): amended, on 20 May 2010, by section 67 of the Education Amendment Act 2010 (2010 No 25).
-- Section 307A(2)﻿(e): amended, on 1 November 1999, by section 8(1)﻿(f) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307A(2)﻿(e): amended, on 1 November 1999, by section 8(1)﻿(f) of the Education Amendment Act 1999 (1999 No 107).

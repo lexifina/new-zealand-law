@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 154: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
-- Section 154(2A): inserted, on 19 December 1998, by section 39(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 154(3A): inserted, on 19 December 1998, by section 39(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 154: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 154(2A): inserted, on 19 December 1998, by section 39(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 154(3A): inserted, on 19 December 1998, by section 39(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 154(3A)﻿(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 154(3A)﻿(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

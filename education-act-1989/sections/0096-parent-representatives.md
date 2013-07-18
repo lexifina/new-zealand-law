@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 96(1): amended, on 1 January 1992, by section 14(a) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 96(1): amended, on 1 January 1992, by section 14(b) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 96(2): amended, on 1 January 1992, by section 14(a) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 96(2): amended, on 1 January 1992, by section 14(b) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 96(3): amended, on 1 January 1992, by section 14(a) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 96(3): amended, on 1 January 1992, by section 14(b) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 96(1): amended, on 1 January 1992, by section 14(a) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 96(1): amended, on 1 January 1992, by section 14(b) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 96(2): amended, on 1 January 1992, by section 14(a) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 96(2): amended, on 1 January 1992, by section 14(b) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 96(3): amended, on 1 January 1992, by section 14(a) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 96(3): amended, on 1 January 1992, by section 14(b) of the Education Amendment Act (No 4) 1991 (1991 No 136).

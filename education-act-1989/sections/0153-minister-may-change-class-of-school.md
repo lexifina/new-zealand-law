@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 153: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
-- Section 153(1A): inserted, on 19 December 1998, by section 38(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 153(4): amended, on 17 May 2006, by section 11(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 153: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 153(1A): inserted, on 19 December 1998, by section 38(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 153(4): amended, on 17 May 2006, by section 11(2) of the Education Amendment Act 2006 (2006 No 19).

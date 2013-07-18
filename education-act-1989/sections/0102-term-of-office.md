@@ -40,17 +40,17 @@
 
 ## History
 
-- Section 102(1): substituted, on 17 May 2006, by section 13(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 102(1): substituted, on 17 May 2006, by section 13(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 102(2): amended, on 20 May 2010, by section 28 of the Education Amendment Act 2010 (2010 No 25).
-- Section 102(3): repealed, on 17 May 2006, by section 13(2) of the Education Amendment Act 2006 (2006 No 19).
-- Section 102(6): amended, on 8 July 2000, by section 16(1) of the Education Amendment Act 2000 (2000 No 21).
-- Section 102(6)﻿(a): amended, on 15 December 1994, by section 3(2)﻿(b) of the Education Amendment Act 1994 (1994 No 148).
-- Section 102(7): amended, on 8 July 2000, by section 16(3)﻿(a) of the Education Amendment Act 2000 (2000 No 21).
-- Section 102(8): amended, on 8 July 2000, by section 16(3)﻿(b) of the Education Amendment Act 2000 (2000 No 21).
-- Section 108(8): amended, on 15 December 1994, by section 3(2)﻿(c) of the Education Amendment Act 1994 (1994 No 148).
-- Section 102(8A): inserted, on 8 July 2000, by section 16(2) of the Education Amendment Act 2000 (2000 No 21).
-- Section 102(9): amended, on 8 July 2000, by section 16(3)﻿(c) of the Education Amendment Act 2000 (2000 No 21).
-- Section 102(9): amended, on 15 December 1994, by section 3(2)﻿(d) of the Education Amendment Act 1994 (1994 No 148).
+- Section 102(3): repealed, on 17 May 2006, by section 13(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 102(6): amended, on 8 July 2000, by section 16(1) of the Education Amendment Act 2000 (2000 No 21).
+- Section 102(6)﻿(a): amended, on 15 December 1994, by section 3(2)﻿(b) of the Education Amendment Act 1994 (1994 No 148).
+- Section 102(7): amended, on 8 July 2000, by section 16(3)﻿(a) of the Education Amendment Act 2000 (2000 No 21).
+- Section 102(8): amended, on 8 July 2000, by section 16(3)﻿(b) of the Education Amendment Act 2000 (2000 No 21).
+- Section 108(8): amended, on 15 December 1994, by section 3(2)﻿(c) of the Education Amendment Act 1994 (1994 No 148).
+- Section 102(8A): inserted, on 8 July 2000, by section 16(2) of the Education Amendment Act 2000 (2000 No 21).
+- Section 102(9): amended, on 8 July 2000, by section 16(3)﻿(c) of the Education Amendment Act 2000 (2000 No 21).
+- Section 102(9): amended, on 15 December 1994, by section 3(2)﻿(d) of the Education Amendment Act 1994 (1994 No 148).
 - Section 102(9)﻿(b): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 102(10)﻿(a): amended, on 8 July 2000, by section 16(3)﻿(d) of the Education Amendment Act 2000 (2000 No 21).
-- Section 102(11): amended, on 8 July 2000, by section 16(3)﻿(e) of the Education Amendment Act 2000 (2000 No 21).
+- Section 102(10)﻿(a): amended, on 8 July 2000, by section 16(3)﻿(d) of the Education Amendment Act 2000 (2000 No 21).
+- Section 102(11): amended, on 8 July 2000, by section 16(3)﻿(e) of the Education Amendment Act 2000 (2000 No 21).

@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 70C: inserted, on 17 May 2006, by section 8(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 70C: inserted, on 17 May 2006, by section 8(1) of the Education Amendment Act 2006 (2006 No 19).

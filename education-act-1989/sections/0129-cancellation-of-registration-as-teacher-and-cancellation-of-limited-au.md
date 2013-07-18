@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 129: substituted, on 17 May 2006, by section 23 of the Education Amendment Act 2006 (2006 No 19).
+- Section 129: substituted, on 17 May 2006, by section 23 of the Education Amendment Act 2006 (2006 No 19).
 - Section 129(1)﻿(d): amended, on 21 December 2010, by section 18(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 129(4): amended, on 21 December 2010, by section 18(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).

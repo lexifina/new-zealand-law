@@ -42,15 +42,15 @@
 
 ## History
 
-- Section 19 heading: amended, on 19 December 1998, by section 9 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(1): amended, on 19 December 1998, by section 9(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(2): amended, on 19 December 1998, by section 9(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(2): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(2)﻿(c): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(3): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(3): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(4): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(4): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(5)﻿(a)﻿(i): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(5)﻿(a)﻿(ii): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(5)﻿(b): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19 heading: amended, on 19 December 1998, by section 9 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(1): amended, on 19 December 1998, by section 9(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(2): amended, on 19 December 1998, by section 9(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(2): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(2)﻿(c): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(3): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(3): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(4): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(4): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(5)﻿(a)﻿(i): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(5)﻿(a)﻿(ii): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(5)﻿(b): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).

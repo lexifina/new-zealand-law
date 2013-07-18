@@ -8,4 +8,4 @@ The chief executive of the Commission—
 
 ## History
 
-- Section 159KBA: inserted, on 1 January 2008, by section 17 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159KBA: inserted, on 1 January 2008, by section 17 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

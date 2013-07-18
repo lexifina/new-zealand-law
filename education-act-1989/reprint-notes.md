@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Crown Entities Amendment Act 2013 (2013 No 51): section 42
+
 Education Amendment Act 2013
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 114, 129
@@ -61,9 +63,9 @@ Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Education Amendment Act 2007
 
-Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18): section 6(2)
+Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18): section 6(2)
 
-Student Loan Scheme Amendment Act 2007 (2007 No 13): section 42
+Student Loan Scheme Amendment Act 2007 (2007 No 13): section 42
 
 Securities Amendment Act 2006 (2006 No 46): section 25
 
@@ -73,13 +75,13 @@ Public Records Act 2005 (2005 No 40): section 67(1)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-State-Owned Enterprises Amendment Act 2004 (2004 No 116): section 5
+State-Owned Enterprises Amendment Act 2004 (2004 No 116): section 5
 
-Crown Entities Act 2004 (2004 No 115): section 200
+Crown Entities Act 2004 (2004 No 115): section 200
 
-State Sector Amendment Act (No 2) 2004 (2004 No 114): section 18
+State Sector Amendment Act (No 2) 2004 (2004 No 114): section 18
 
-Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
+Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 Education (Export Education Levy) Amendment Act 2004
 
@@ -87,7 +89,7 @@ Building Act 2004 (2004 No 72): section 414
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 
-State Sector Amendment Act 2004 (2004 No 15): section 6
+State Sector Amendment Act 2004 (2004 No 15): section 6
 
 Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004
 
@@ -99,7 +101,7 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Education (Tertiary Reform) Amendment Act 2002
 
-Public Trust Act 2001 (2001 No 100): section 170(1)
+Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Education Standards Act Commencement Order 2001
 
@@ -107,7 +109,7 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
 Education Standards Act 2001 (2001 No 88)
 
-Social Security Amendment Act 2001 (2001 No 1): section 45
+Social Security Amendment Act 2001 (2001 No 1): section 45
 
 Employment Relations Act 2000 (2000 No 24): section 240
 
@@ -137,9 +139,9 @@ Education Amendment Act 1996
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 
-Income Tax Act 1994 (1994 No 164): section YB 1
+Income Tax Act 1994 (1994 No 164): section YB 1
 
-Education Amendment Act 1994 (1994 No 148)
+Education Amendment Act 1994 (1994 No 148)
 
 Education Amendment Act (No 2) 1993 (1993 No 77)
 
@@ -149,9 +151,9 @@ Foreign Affairs Amendment Act 1993 (1993 No 48): section 9(2)
 
 Public Finance Amendment Act 1992 (1992 No 142): section 42
 
-Education Amendment Act 1992 (1992 No 107)
+Education Amendment Act 1992 (1992 No 107)
 
-Building Act 1991 (1991 No 150): section 92(1)
+Building Act 1991 (1991 No 150): section 92(1)
 
 Education Amendment Act (No 4) 1991
 

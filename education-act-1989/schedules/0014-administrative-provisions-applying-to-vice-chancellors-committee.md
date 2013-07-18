@@ -104,7 +104,7 @@ The Committee may borrow money for the purposes only of any trust of which the C
 
 Subject to any other enactment, the Committee may invest any of its money in any manner in which the Treasury may invest public money under section 65I(1) and (2) of the Public Finance Act 1989.
 
-> Schedule 14 clause 9: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 14 clause 9: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 10: Annual report
 
@@ -114,9 +114,9 @@ Subject to any other enactment, the Committee may invest any of its money in any
 
 - **(3)** The Minister must present a copy of the report to the House of Representatives in accordance with section 150 of the Crown Entities Act 2004.
 
-> Schedule 14 clause 10(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 14 clause 10(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 14 clause 10(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 14 clause 10(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## History
 

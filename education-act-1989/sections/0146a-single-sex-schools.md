@@ -15,6 +15,6 @@
 ## History
 
 - Section 146A: inserted, on 20 June 1991, by section 9(1) of the Education Amendment Act 1991 (1991 No 43).
-- Section 146A(1): amended, on 17 May 2006, by section 37 of the Education Amendment Act 2006 (2006 No 19).
+- Section 146A(1): amended, on 17 May 2006, by section 37 of the Education Amendment Act 2006 (2006 No 19).
 - Section 146A(3): added, on 25 October 2001, by section 41 of the Education Standards Act 2001 (2001 No 88).
 - Section 146A(4): added, on 25 October 2001, by section 41 of the Education Standards Act 2001 (2001 No 88).

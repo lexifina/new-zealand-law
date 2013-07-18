@@ -52,13 +52,13 @@ In this Part, Part 7A, and Part 8, unless the context otherwise requires,—
 - Section 60 *exempt student*: repealed, on 30 August 2011, by section 15(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 *foreign student*: repealed, on 30 August 2011, by section 15(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 *international student*: inserted, on 30 August 2011, by section 15(2) of the Education Amendment Act 2011 (2011 No 66).
-- Section 60 *Minister*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 *Ministry*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 *national curriculum objective*: repealed, on 1 January 1992, by section 9(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 *national education guidelines*: substituted, on 1 January 1992, by section 9(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 60 *Minister*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 60 *Ministry*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 60 *national curriculum objective*: repealed, on 1 January 1992, by section 9(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 60 *national education guidelines*: substituted, on 1 January 1992, by section 9(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 *national education guidelines*: amended, on 17 December 2008, by section 7 of the Education (National Standards) Amendment Act 2008 (2008 No 108).
-- Section 60 *national education guidelines*: amended, on 19 December 1998, by section 18 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 60 *national education guidelines*: amended, on 19 December 1998, by section 18 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 60 *review officer*: inserted, on 23 July 1990, by section 15 of the Education Amendment Act 1990 (1990 No 60).
-- Section 60 *Secretary*: added, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 60 *Secretary*: added, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 *Teachers Council*: added, on 20 May 2010, by section 16(5) of the Education Amendment Act 2010 (2010 No 25).
 - Section 60 *unsupervised access to students*: added, on 20 May 2010, by section 16(5) of the Education Amendment Act 2010 (2010 No 25).

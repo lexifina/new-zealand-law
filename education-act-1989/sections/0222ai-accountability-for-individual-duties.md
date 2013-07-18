@@ -1,6 +1,6 @@
 # Section 222AI: Accountability for individual duties
 
-- **(1)** The duties of a member of the council of a designated polytechnic (**council member**) under section 222AH (*individual duties*) are duties owed to the Minister and the council.
+- **(1)** The duties of a member of the council of a designated polytechnic (**council member**) under section 222AH (**individual duties**) are duties owed to the Minister and the council.
 
 - **(2)** A council member who does not comply with his or her individual duties may be removed from office under section 222AJ.
 

@@ -1,6 +1,6 @@
 # Section 31A: Nature of secondary-tertiary programme
 
-A *secondary-tertiary programme* means a full-time programme for a participating student that—
+A **secondary-tertiary programme** means a full-time programme for a participating student that—
 
 - **(a)** consists of a secondary component and a tertiary component; and
 

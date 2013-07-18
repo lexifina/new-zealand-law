@@ -20,7 +20,7 @@
 
   - **(d)** requires the establishment or establishments to provide each year to students a written report describing the services that have been funded out of the student services fee and a statement of the fee income and expenditure on each type of student service.
 
-- **(2)** If the Minister lists under subsection (1)﻿(a) categories of student services that may be made available to students (*listed categories*),—
+- **(2)** If the Minister lists under subsection (1)﻿(a) categories of student services that may be made available to students (**listed categories**),—
 
   - **(a)** the types of student services described in subsection (1)﻿(c)﻿(i) must fall within the listed categories; and
 

@@ -54,5 +54,5 @@
 
 ## History
 
-- Section 317: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 317: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 - Section 317(2)﻿(j): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

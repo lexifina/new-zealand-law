@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 311: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 311: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

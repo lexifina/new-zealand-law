@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 154A: inserted, on 17 May 2006, by section 38 of the Education Amendment Act 2006 (2006 No 19).
+- Section 154A: inserted, on 17 May 2006, by section 38 of the Education Amendment Act 2006 (2006 No 19).

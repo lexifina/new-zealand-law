@@ -23,4 +23,4 @@
 ## History
 
 - Section 240: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
-- Section 240(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 240(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -48,7 +48,7 @@
 
 ## History
 
-- Section 4B: inserted, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4B: inserted, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 4B heading: amended, on 30 August 2011, by section 8(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4B(1): amended, on 30 August 2011, by section 8(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4B(2): amended, on 30 August 2011, by section 8(2) of the Education Amendment Act 2011 (2011 No 66).
