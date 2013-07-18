@@ -1,6 +1,6 @@
 # Section 77C: Performance of teachers
 
-- **(1)** The chief executive of the Ministry of Education may from time to time, with the agreement of the State Services Commissioner, prescribe matters that are to be taken into account by employers in assessing the performance of teachers.
+- **(1)** The chief executive of the Ministry of Education may from time to time prescribe matters that are to be taken into account by employers in assessing the performance of teachers.
 
 - **(2)** Before the chief executive of the Ministry of Education prescribes any matters under subsection (1), the chief executive of the Ministry shall consult with—
 
@@ -19,7 +19,7 @@
 ## History
 
 - Section 77C: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
-- Section 77C(1): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment (No 2) Act 1989 (1989 No 136).
+- Section 77C(1): amended, on 18 July 2013, by section 56 of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 77C(2)(a): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 77C(4): added, on 19 December 1989, by section 20 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 77C(4): amended, on 17 May 2006, by section 58 of the Education Amendment Act 2006 (2006 No 19).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the State Sector Act 1988.
-The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+State Sector Amendment Act 2013
+
 State Sector (Ministry of Business, Innovation, and Employment) Order 2012
 
 State Sector (Ministry for Primary Industries) Order 2012
@@ -98,10 +100,6 @@ Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
 State Sector (New Zealand Food Safety Authority) Order 2010
 
-Policing Act 2008 (2008 No 72): section 125
-
-State Sector Amendment Act 2007
-
 State Sector (Department of Child, Youth and Family Services) Order 2006
 
 Education Amendment Act 2006 (2006 No 19): section 58
@@ -111,8 +109,6 @@ Public Records Act 2005 (2005 No 40): section 67(1)
 State Sector Amendment Act (No 2) 2004
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
-
-Employment Relations Amendment Act (No 2) 2004 (2004 No 86): section 72
 
 State Sector (Department of Building and Housing) Order 2004
 
@@ -182,7 +178,7 @@ State Sector Order 1991
 
 State Sector Amendment Act 1991 (1991 No 31)
 
-State Sector Amendment Act 1990
+State Sector Amendment Act 1990
 
 State Insurance Act 1990 (1990 No 36): section 23(1)
 

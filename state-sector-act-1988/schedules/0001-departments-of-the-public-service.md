@@ -62,11 +62,11 @@ The Treasury
 
 > Schedule 1 Archives New Zealand: repealed, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
 
-> Schedule 1 Archives New Zealand (Te Rua Mahara o te Kāwanatanga): repealed, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+> Schedule 1 Archives New Zealand (Te Rua Mahara o te Kāwanatanga): repealed, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 
 > Schedule 1 Audit Department: repealed, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
 
-> Schedule 1 Canterbury Earthquake Recovery Authority: inserted, on 29 March 2011, by clause 3 of the State Sector (Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/65).
+> Schedule 1 Canterbury Earthquake Recovery Authority: inserted, on 29 March 2011, by clause 3 of the State Sector (Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/65).
 
 > Schedule 1 Customs Department: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
@@ -108,13 +108,13 @@ The Treasury
 
 > Schedule 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
-> Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+> Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
 
 > Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by section 4 of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
 > Schedule 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by section 5 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
-> Schedule 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by clause 3(1) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+> Schedule 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by clause 3(1) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
 
 > Schedule 1 Ministry of Business, Innovation, and Employment: inserted, on 1 July 2012, by clause 4(2) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
@@ -144,11 +144,11 @@ The Treasury
 
 > Schedule 1 Ministry of Maori Affairs: repealed, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
-> Schedule 1 Ministry of Maori Development: inserted, on 1 January 1992, by clause 2 of the State Sector Order 1991 (SR 1991/95).
+> Schedule 1 Ministry of Maori Development: inserted, on 1 January 1992, by clause 2 of the State Sector Order 1991 (SR 1991/95).
 
 > Schedule 1 Ministry of Pacific Island Affairs: inserted, on 1 July 1990, by clause 2 of the State Sector Order 1990 (SR 1990/97).
 
-> Schedule 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
+> Schedule 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 > Schedule 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
@@ -158,13 +158,13 @@ The Treasury
 
 > Schedule 1 National Library Department: repealed, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 
-> Schedule 1 National Library of New Zealand Te Puna Mātauranga o Aotearoa: repealed, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+> Schedule 1 National Library of New Zealand Te Puna Mātauranga o Aotearoa: repealed, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 
 > Schedule 1 National Provident Fund Department: repealed, on 17 April 1992, by section 16 of the Finance Act 1991 (1991 No 93).
 
 > Schedule 1 New Zealand Customs Service: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
-> Schedule 1 New Zealand Food Safety Authority: repealed, on 1 July 2010, by clause 3 of the State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93).
+> Schedule 1 New Zealand Food Safety Authority: repealed, on 1 July 2010, by clause 3 of the State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93).
 
 > Schedule 1 New Zealand Tourism Department: repealed, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 

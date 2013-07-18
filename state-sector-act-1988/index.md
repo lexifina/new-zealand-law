@@ -5,19 +5,24 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Status of examples](sections/0002a-status-of-examples.md)
 
 ### Part 1: State Services Commissioner
 
-> Part 1: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+> Part 1: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 > Heading: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
+> Heading: amended, on 18 July 2013, by section 8 of the State Sector Amendment Act 2013 (2013 No 49).
+
 - [Section 3: State Services Commissioner](sections/0003-state-services-commissioner.md)
 
-*Duties, functions, and powers of Commissioner*
+*Role, functions, duties, and powers of Commissioner*
 
 - [Section 4: Commissioner to be chief executive of State Services Commission](sections/0004-commissioner-to-be-chief-executive-of-state-services-commission.md)
+- [Section 4A: Role of Commissioner](sections/0004a-role-of-commissioner.md)
 - [Section 5: Duty of Commissioner to act independently](sections/0005-duty-of-commissioner-to-act-independently.md)
 - [Section 6: Functions of Commissioner](sections/0006-functions-of-commissioner.md)
 - [Section 7: Powers of Commissioner](sections/0007-powers-of-commissioner.md)
@@ -44,17 +49,19 @@
 ### Part 2: The Public Service
 
 - [Section 27: Public Service defined](sections/0027-public-service-defined.md)
+- [Section 27A: Meaning of department, host department, and departmental agency](sections/0027a-meaning-of-department-host-department-and-departmental-agency.md)
+- [Section 27B: Relationship between departments and departmental agencies](sections/0027b-relationship-between-departments-and-departmental-agencies.md)
 - [Section 28: Delegation of functions or powers of appropriate Minister](sections/0028-delegation-of-functions-or-powers-of-appropriate-minister.md)
 - [Section 29: Revocation of delegations](sections/0029-revocation-of-delegations.md)
 - [Section 30: Annual reports of departments](sections/0030-annual-reports-of-departments.md) *(repealed)*
-- [Section 30A: Amendment of Schedule 1 to reflect reorganisations within Public Service](sections/0030a-amendment-of-schedule-1-to-reflect-reorganisations-within-public-servi.md)
+- [Section 30A: Amendment of Schedule 1 and Schedule 1A to reflect reorganisations within Public Service](sections/0030a-amendment-of-schedule-1-and-schedule-1a-to-reflect-reorganisations-wit.md)
 - [Section 30B: Effect of reorganisations within Public Service on employees](sections/0030b-effect-of-reorganisations-within-public-service-on-employees.md)
-- [Section 30C: Application of employee provisions to reorganisations between departments](sections/0030c-application-of-employee-provisions-to-reorganisations-between-departme.md)
-- [Section 30D: Application of employee provisions to transfers from Crown entities to departments](sections/0030d-application-of-employee-provisions-to-transfers-from-crown-entities-to.md)
-- [Section 30E: Restriction of compensation for technical redundancy arising from reorganisations](sections/0030e-restriction-of-compensation-for-technical-redundancy-arising-from-reor.md)
-- [Section 30F: Reappointment of employees following reorganisations](sections/0030f-reappointment-of-employees-following-reorganisations.md)
-- [Section 30G: Application of collective agreements to employees following reorganisations](sections/0030g-application-of-collective-agreements-to-employees-following-reorganisa.md)
-- [Section 30H: Consequential changes to references to departments following reorganisations](sections/0030h-consequential-changes-to-references-to-departments-following-reorganis.md)
+- [Section 30C: Application of employee provisions to reorganisations between departments](sections/0030c-application-of-employee-provisions-to-reorganisations-between-departme.md) *(repealed)*
+- [Section 30D: Application of employee provisions to transfers from Crown entities to departments](sections/0030d-application-of-employee-provisions-to-transfers-from-crown-entities-to.md) *(repealed)*
+- [Section 30E: Restriction of compensation for technical redundancy arising from reorganisations](sections/0030e-restriction-of-compensation-for-technical-redundancy-arising-from-reor.md) *(repealed)*
+- [Section 30F: Reappointment of employees following reorganisations](sections/0030f-reappointment-of-employees-following-reorganisations.md) *(repealed)*
+- [Section 30G: Application of collective agreements to employees following reorganisations](sections/0030g-application-of-collective-agreements-to-employees-following-reorganisa.md) *(repealed)*
+- [Section 30H: Consequential changes to references to departments or departmental agencies or employees of departments following reorganisations](sections/0030h-consequential-changes-to-references-to-departments-or-departmental-age.md)
 - [Section 30I: Consequential changes to references to chief executives following reorganisations](sections/0030i-consequential-changes-to-references-to-chief-executives-following-reor.md)
 - [Section 30J: Application of consequential changes to references](sections/0030j-application-of-consequential-changes-to-references.md)
 - [Section 30K: Other saving and transitional matters arising from reorganisations within Public Service](sections/0030k-other-saving-and-transitional-matters-arising-from-reorganisations-wit.md)
@@ -69,6 +76,7 @@
 - [Section 35: Appointment of chief executives](sections/0035-appointment-of-chief-executives.md)
 - [Section 36: Reappointment of chief executives](sections/0036-reappointment-of-chief-executives.md)
 - [Section 37: Appointment and reappointment of Government Statistician](sections/0037-appointment-and-reappointment-of-government-statistician.md)
+- [Section 37A: Transfer of chief executives](sections/0037a-transfer-of-chief-executives.md)
 - [Section 38: Conditions of employment of chief executives](sections/0038-conditions-of-employment-of-chief-executives.md)
 - [Section 39: Removal from office](sections/0039-removal-from-office.md)
 - [Section 40: Acting chief executive](sections/0040-acting-chief-executive.md)
@@ -84,16 +92,32 @@
 
 - [Section 46: Object](sections/0046-object.md)
 - [Section 47: Responsibilities of Commissioner](sections/0047-responsibilities-of-commissioner.md)
-- [Section 48: Responsibilities of Public Service chief executives](sections/0048-responsibilities-of-public-service-chief-executives.md)
+- [Section 48: Responsibilities of chief executives](sections/0048-responsibilities-of-chief-executives.md)
 - [Section 49: Secondments](sections/0049-secondments.md)
-- [Section 50: Other organisations in State services](sections/0050-other-organisations-in-state-services.md)
+- [Section 50: Key positions in Public Service](sections/0050-key-positions-in-public-service.md)
 - [Section 51: Appointments to positions in the senior executive service](sections/0051-appointments-to-positions-in-the-senior-executive-service.md) *(repealed)*
 - [Section 52: Conditions of employment for senior executive service](sections/0052-conditions-of-employment-for-senior-executive-service.md) *(repealed)*
 - [Section 53: Removal from office](sections/0053-removal-from-office.md) *(repealed)*
 - [Section 54: Conditions where person not reappointed](sections/0054-conditions-where-person-not-reappointed.md) *(repealed)*
 - [Section 55: Training for senior executive service](sections/0055-training-for-senior-executive-service.md) *(repealed)*
 
-### Part 5: Personnel provisions
+### Part 5: Government workforce policy and personnel provisions
+
+> Part 5 heading: replaced, on 18 July 2013, by section 43 of the State Sector Amendment Act 2013 (2013 No 49).
+
+
+#### Subpart 1: Government workforce policy
+
+> Subpart 1: inserted, on 18 July 2013, by section 44 of the State Sector Amendment Act 2013 (2013 No 49).
+
+- [Section 55A: Commissioner's functions in relation to this subpart](sections/0055a-commissioner-s-functions-in-relation-to-this-subpart.md)
+- [Section 55B: Government workforce policy](sections/0055b-government-workforce-policy.md)
+- [Section 55C: Government Workforce Policy Statement: process](sections/0055c-government-workforce-policy-statement-process.md)
+- [Section 55D: Government Workforce Policy Statement: implementation](sections/0055d-government-workforce-policy-statement-implementation.md)
+
+#### Subpart 2: Personnel provisions
+
+> Subpart 2 heading: inserted, on 18 July 2013, by section 44 of the State Sector Amendment Act 2013 (2013 No 49).
 
 - [Section 56: General principles](sections/0056-general-principles.md)
 - [Section 57: Commissioner may set minimum standards of integrity and conduct](sections/0057-commissioner-may-set-minimum-standards-of-integrity-and-conduct.md)
@@ -104,14 +128,16 @@
 - [Section 59: Employees of departments](sections/0059-employees-of-departments.md)
 - [Section 60: Appointments on merit](sections/0060-appointments-on-merit.md)
 - [Section 61: Obligation to notify vacancies](sections/0061-obligation-to-notify-vacancies.md)
-- [Section 61A: Power to transfer employees](sections/0061a-power-to-transfer-employees.md)
-- [Section 61B: Protection of conditions of employment upon transfer of duties](sections/0061b-protection-of-conditions-of-employment-upon-transfer-of-duties.md)
+- [Section 61A: Restriction of redundancy payments in certain situations](sections/0061a-restriction-of-redundancy-payments-in-certain-situations.md)
+- [Section 61AB: Transitional provision relating to restriction of redundancy payments](sections/0061ab-transitional-provision-relating-to-restriction-of-redundancy-payments.md)
+- [Section 61B: Application of employee provisions to transfers of functions between Crown entities and departments](sections/0061b-application-of-employee-provisions-to-transfers-of-functions-between-c.md)
 - [Section 61C: Union coverage where department ceases to be part of Public Service](sections/0061c-union-coverage-where-department-ceases-to-be-part-of-public-service.md)
+- [Section 61D: Application of collective agreements to employees following reorganisations](sections/0061d-application-of-collective-agreements-to-employees-following-reorganisa.md)
 - [Section 62: Acting appointments](sections/0062-acting-appointments.md)
 - [Section 63: Evidence of appointments](sections/0063-evidence-of-appointments.md)
 - [Section 64: Obligation to notify appointments](sections/0064-obligation-to-notify-appointments.md)
 - [Section 65: Review of appointments](sections/0065-review-of-appointments.md)
-- [Section 66: Redundancy](sections/0066-redundancy.md) *(repealed)*
+- [Section 66: Certain sections do not apply in relation to ministerial staff](sections/0066-certain-sections-do-not-apply-in-relation-to-ministerial-staff.md)
 
 ### Part 6: Application of Employment Relations Act 2000
 
@@ -142,7 +168,7 @@
 - [Section 74D: Senior positions at tertiary education institutions](sections/0074d-senior-positions-at-tertiary-education-institutions.md)
 - [Section 75: Actual conditions of employment](sections/0075-actual-conditions-of-employment.md)
 - [Section 76: Offence to attempt to influence employer](sections/0076-offence-to-attempt-to-influence-employer.md)
-- [Section 77: Protection from liability](sections/0077-protection-from-liability.md)
+- [Section 77: Immunity for education service chief executives and employees](sections/0077-immunity-for-education-service-chief-executives-and-employees.md)
 - [Section 77AA: Offence to attempt to influence employer](sections/0077aa-offence-to-attempt-to-influence-employer.md) *(repealed)*
 - [Section 77AB: Protection from liability](sections/0077ab-protection-from-liability.md) *(repealed)*
 
@@ -197,7 +223,7 @@
 - [Section 84C: Obligation to obtain confirmation from Government Actuary that scheme meets requirements](sections/0084c-obligation-to-obtain-confirmation-from-government-actuary-that-scheme.md) *(repealed)*
 - [Section 84D: Contributions to superannuation schemes](sections/0084d-contributions-to-superannuation-schemes.md) *(repealed)*
 - [Section 85: Offence to attempt to influence Commissioner or chief executive](sections/0085-offence-to-attempt-to-influence-commissioner-or-chief-executive.md)
-- [Section 86: Protection from liability](sections/0086-protection-from-liability.md)
+- [Section 86: Immunity for Public Service chief executives and employees](sections/0086-immunity-for-public-service-chief-executives-and-employees.md)
 - [Section 87: Amendments to other enactments](sections/0087-amendments-to-other-enactments.md)
 - [Section 88: Repeals and transitional provision](sections/0088-repeals-and-transitional-provision.md)
 - [Section 89: Revocations](sections/0089-revocations.md)
@@ -205,7 +231,7 @@
 
 *Transitional provisions and savings*
 
-- [Section 91: Transitional provisions for permanent heads](sections/0091-transitional-provisions-for-permanent-heads.md)
+- [Section 91: Transitional provisions for permanent heads](sections/0091-transitional-provisions-for-permanent-heads.md) *(repealed)*
 - [Section 92: Transitional provisions for senior executive service](sections/0092-transitional-provisions-for-senior-executive-service.md) *(repealed)*
 - [Section 93: Transitional provisions in respect of appointments to Public Service](sections/0093-transitional-provisions-in-respect-of-appointments-to-public-service.md)
 - [Section 94: Identical conditions of employment in respect of State services](sections/0094-identical-conditions-of-employment-in-respect-of-state-services.md)

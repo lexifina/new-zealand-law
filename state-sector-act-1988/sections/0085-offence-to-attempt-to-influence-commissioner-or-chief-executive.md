@@ -1,6 +1,6 @@
 # Section 85: Offence to attempt to influence Commissioner or chief executive
 
-- **(1)** Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence the Commissioner or any Commissioner or any chief executive or any other person or persons to whom the Commissioner or the chief executive has delegated powers under section 23 or section 41 with respect to decisions on the matters described in section 5 or section 33.
+- **(1)** Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence the Commissioner or any chief executive or any other person or persons to whom the Commissioner or the chief executive has delegated powers under section 23 or section 41 with respect to decisions on the matters described in section 5 or section 33.
 
 - **(2)** Every person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
 
@@ -13,7 +13,7 @@
 ## History
 
 - Section 85 heading: amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 85(1): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 85(1): amended, on 18 July 2013, by section 57 of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 85(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 85(3): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 85(4): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

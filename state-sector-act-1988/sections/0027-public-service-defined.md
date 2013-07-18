@@ -1,9 +1,7 @@
 # Section 27: Public Service defined
 
-- **(1)** The Public Service shall comprise the departments specified in Schedule 1.
-
-- **(2)**
+The Public Service comprises departments (and any departmental agencies that are part of those departments).
 
 ## History
 
-- Section 27(2): repealed, on 2 August 2003, by section 5 of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 27: replaced, on 18 July 2013, by section 17 of the State Sector Amendment Act 2013 (2013 No 49).
