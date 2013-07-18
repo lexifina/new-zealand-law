@@ -6,9 +6,9 @@
 
   provided that, if the order provides for the payment of money, the court by which the order is made or any court to which an appeal against the order lies may direct that, pending an appeal or otherwise, payment of the money so payable, or any part thereof, shall be suspended, and (if the certificate has not been issued) may order any such directions to be inserted therein.
 
-- **(3)** On receipt of any such certificate the Governor-General, without further appropriation than this section, may cause to be paid to the person therein named the amount payable by the Crown under the order, together with any costs allowed him by the court and the interest, if any, lawfully due thereon, and may also perform or give effect to the terms of the order so far as it is to be satisfied by the Crown.
+- **(3)** On receipt of any such certificate the Governor-General, without further appropriation than this section, may cause to be paid to the person therein named the amount payable by the Crown under the order, together with any costs allowed him or her by the court and the interest, if any, lawfully due thereon, and may also perform or give effect to the terms of the order so far as it is to be satisfied by the Crown.
 
-- **(4)** The Minister of Finance shall, forthwith after the end of each financial year, cause to be prepared, in such form as he approves or directs, a statement showing all amounts paid under this section without appropriation other than this section; and shall, as soon as practicable, cause the statement (duly audited by the Auditor-General) to be laid before Parliament.
+- **(4)** The Minister of Finance shall, forthwith after the end of each financial year, cause to be prepared, in such form as he or she approves or directs, a statement showing all amounts paid under this section without appropriation other than this section; and shall, as soon as practicable, cause the statement (duly audited by the Auditor-General) to be laid before Parliament.
 
 ## History
 

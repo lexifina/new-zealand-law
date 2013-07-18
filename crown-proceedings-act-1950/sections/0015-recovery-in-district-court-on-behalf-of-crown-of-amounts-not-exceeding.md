@@ -4,7 +4,7 @@
 
 - **(1A)** The Attorney-General or the Solicitor-General may from time to time delegate the power of appointment conferred by subsection (1) to a barrister or solicitor of the High Court holding an appointment as Crown Counsel in the office of the Solicitor-General, and judicial notice shall be taken of the signature of any such barrister or solicitor.
 
-- **(1B)** Where any Crown Counsel purports to act pursuant to any delegation under this section he shall be presumed to be acting in accordance with the delegation in the absence of proof to the contrary.
+- **(1B)** Where any Crown Counsel purports to act pursuant to any delegation under this section he or she shall be presumed to be acting in accordance with the delegation in the absence of proof to the contrary.
 
 - **(1C)** Every such delegation shall be revocable at will, and no such delegation shall prevent the exercise of the power of appointment by the Attorney-General or the Solicitor-General.
 
@@ -13,11 +13,11 @@
 
 - **(1E)** Any warrant of appointment under the foregoing provisions of this section may relate to 1 or more debts or claims for damages, or to all debts and claims for damages, or to any class or classes of debts or claims for damages or both.
 
-- **(1F)** Where, pursuant to any warrant of appointment under the foregoing provisions of this section, any person sues on behalf of the Crown for any debt or damages, he shall evidence his authority in that behalf by filing in the proceedings either—
+- **(1F)** Where, pursuant to any warrant of appointment under the foregoing provisions of this section, any person sues on behalf of the Crown for any debt or damages, he or she shall evidence his or her authority in that behalf by filing in the proceedings either—
 
-  - **(a)** the warrant relating to his appointment; or
+  - **(a)** the warrant relating to his or her appointment; or
 
-  - **(b)** a certificate by him as to his appointment and as to the non-revocation of his warrant of appointment.
+  - **(b)** a certificate by him or her as to his or her appointment and as to the non-revocation of his or her warrant of appointment.
 
 - **(1G)** In any proceedings for the recovery of a debt or damages, being proceedings in which a warrant of appointment is so filed, if the warrant purports to have been given within 1 year of the date on which it is filed and relates only to the debt or damages sought to be recovered, it shall be presumed, in the absence of proof to the contrary, that the warrant has not been revoked.
 
@@ -25,13 +25,13 @@
 
 - **(1I)** Every person commits an offence and is liable on conviction to a fine not exceeding $100 who wilfully or negligently signs any such certificate if the certificate is false in a material respect.
 
-- **(2)** Every person so appointed to sue on behalf of the Crown shall sue in his own name with the addition of the words suing on behalf of the Crown, or words to the like effect.
+- **(2)** Every person so appointed to sue on behalf of the Crown shall sue in his or her own name with the addition of the words suing on behalf of the Crown, or words to the like effect.
 
 - **(3)** Nothing in this section shall be so construed as to prevent the recovery of moneys payable to the Crown in any manner in which those moneys are recoverable independently of this section.
 
 ## History
 
-- Section 15 heading: replaced, on 8 November 1974, by section 2 of the Crown Proceedings Amendment Act 1974 (1974 No 81).
+- Section 15 heading: amended, on 8 November 1974, by section 2 of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15 heading: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 15(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 15(1): amended, on 8 November 1974, by section 2(1) of the Crown Proceedings Amendment Act 1974 (1974 No 81).

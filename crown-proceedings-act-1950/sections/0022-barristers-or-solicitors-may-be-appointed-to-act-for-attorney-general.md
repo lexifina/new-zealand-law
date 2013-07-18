@@ -4,9 +4,9 @@
 
 - **(2)** On any such appointment being made and published in the *Gazette* and while the appointment remains in force—
 
-  - **(a)** all certificates under section 20 of fines imposed within the district for which the person is appointed shall be sent to him instead of to the Attorney-General, and he shall cause final judgment to be signed thereon in the form mentioned in that section:
+  - **(a)** all certificates under section 20 of fines imposed within the district for which the person is appointed shall be sent to him or her instead of to the Attorney-General, and he or she shall cause final judgment to be signed thereon in the form mentioned in that section:
 
-  - **(b)** all recognisances forfeited within the district for which the person is appointed shall, together with the certificate mentioned in section 21, be sent to him, and he shall cause final judgment to be signed thereon on behalf of the Attorney-General in the form mentioned in that section.
+  - **(b)** all recognisances forfeited within the district for which the person is appointed shall, together with the certificate mentioned in section 21, be sent to him or her, and he or she shall cause final judgment to be signed thereon on behalf of the Attorney-General in the form mentioned in that section.
 
 ## History
 

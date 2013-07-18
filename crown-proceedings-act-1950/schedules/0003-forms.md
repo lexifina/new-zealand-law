@@ -8,11 +8,10 @@ This is to certify to the Attorney-General that, at the [*specify*] this day hel
 
 ### Schedule
 
-| *Full name* |  | *Place of abode or business* |  | *Cause of fine* |  | *Amount* |
+| *Full name* |  | *Place of abode or business* |  | *Cause of fine* |  | *Amount ($)* |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | *$* |
-|  |  |  |  | *Behaving and conducting himself in a disorderly manner in court* |  |  |
-|  |  |  |  | Total |  | $ |
+|  |  |  |  | *Behaving and conducting himself or herself in a disorderly manner in court* |  |  |
+|  |  |  |  |  | Total | $ |
 
 Given under my hand:Date:Signature:(Judge *or* District Court Judge)
 
@@ -26,7 +25,7 @@ No:
 
 In the High Court of New Zealand at [*place*].
 
-Be it remembered that the Attorney- (*or* Solicitor-) General has informed the court that at the [*specify*] held at [*place*] on [*date*], before [*specify*] a fine of $[*amount*] was imposed and inflicted upon [*name*] because he, the said [*name*] (*behaved and conducted himself in a disorderly manner in the said court, or as the case may be*) as by the certificate of the said [*name*] now filed of record appears.
+Be it remembered that the Attorney- (*or* Solicitor-) General has informed the court that at the [*specify*] held at [*place*] on [*date*], before [*specify*] a fine of $[*amount*] was imposed and inflicted upon [*name*] because he or she, the said [*name*] (*behaved and conducted himself or herself in a disorderly manner in the said court, or as the case may be*) as by the certificate of the said [*name*] now filed of record appears.
 Therefore, on [*date*], it is adjudged by the court here that the Crown do recover against the said [*name*] the sum of $[*amount*], and also the sum of $[*amount*] for costs, making together the sum of $[*amount*].
 
 Dated at: [*place, date*]Signature:(Registrar)
@@ -53,8 +52,8 @@ Given under my hand:Date:Signature:(Judge, District Court Judge, Justice, *or* C
 
 In the High Court of New Zealand at [*place*].
 
-Be it remembered that the Attorney- (*or* Solicitor-) General has informed the court that at the [*specify*] held at [*place*] on [*date*], before [*specify*], the recognisance of one [*specify*], by which he acknowledged to owe to the Crown the sum of $[*amount*], was forfeited and estreated as by the said recognisance and the certificate of the said [*specify*] now filed of record appears.
-Therefore, on [*date*], it is adjudged by the court here that the Crown do recover against the said [*name*] the sum of $[*amount*], and also the sum of $[*amount*] for costs, making together the sum of $[*amount*].
+Be it remembered that the Attorney- (*or* Solicitor-) General has informed the court that at the [*specify*] held at [*place*] on [*date*], before [*specify*], the recognisance of one [*specify*], by which he or she acknowledged to owe to the Crown the sum of $[*amount*], was forfeited and estreated as by the said recognisance and the certificate of the said [*specify*] now filed of record appears.
+Therefore, on [*date*], it is adjudged by the court here that the Crown do recover against the said [*name*] the said sum of $[*amount*], and also the sum of $[*amount*] for costs, making together the sum of $[*amount*].
 
 Dated at: [*place, date*]Signature:(Registrar)
 
@@ -74,7 +73,7 @@ Between [*name*], plaintiff,
 
 and [*name*], defendant.
 
-I hereby certify that [*name*], of [*place*], did on [*date*], in the High Court (*or* the District Court) at [*place*], obtain a judgment (order, decree, *or* declaration); and that by the judgment (order, decree, *or* declaration) the Crown was ordered to pay to him the sum of $[*amount*] (*or as the case may be*).
+I hereby certify that [*name*], of [*place*], did on [*date*], in the High Court (*or* the District Court) at [*place*], obtain a judgment (order, decree, *or* declaration); and that by the judgment (order, decree, *or* declaration) the Crown was ordered to pay to him or her the sum of $[*amount*] (*or as the case may be*).
 
 Dated at: [*place, date*]Signature:(Registrar)
 

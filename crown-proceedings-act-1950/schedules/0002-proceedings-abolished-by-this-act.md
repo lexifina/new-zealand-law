@@ -4,7 +4,7 @@
 
 ## 1
 
-Proceedings by Her Majesty by way of—
+Proceedings by the Sovereign by way of—
 
 - **(a)** writs of *capias ad respondendum*:
 
@@ -18,4 +18,4 @@ Proceedings by Her Majesty by way of—
 
 ## 2
 
-Proceedings against Her Majesty by way of petition of right, including proceedings by way of petition of right under section 52 of the Naval Prize Act 1864 of the United Kingdom Parliament.
+Proceedings against the Sovereign by way of petition of right, including proceedings by way of petition of right under section 52 of the Naval Prize Act 1864 of the United Kingdom Parliament.

@@ -4,7 +4,7 @@
 
   **agent**, in relation to the Crown, includes an independent contractor employed by the Crown
 
-  **Attorney-General**, in respect of any power, duty, authority, or function imposed upon or vested in him by virtue of his office as Attorney-General otherwise than under section 14, includes the Solicitor-General
+  **Attorney-General**, in respect of any power, duty, authority, or function imposed upon or vested in him or her by virtue of his or her office as Attorney-General otherwise than under section 14, includes the Solicitor-General
 
   **civil proceedings** means any proceedings in any court other than criminal proceedings; but does not include proceedings in relation to habeas corpus, mandamus, prohibition, or certiorari or proceedings by way of an application for review under Part 1 of the Judicature Amendment Act 1972 to the extent that any relief sought in the application is in the nature of mandamus, prohibition, or certiorari
 
@@ -18,23 +18,23 @@
 
   - **(b)** includes the Māori Trustee
 
-  **Her Majesty** or **the Crown** means Her Majesty in right of Her Government in New Zealand
-
   **member of a visiting force** includes a member of any other force who is attached to a visiting force
 
   **New Zealand armed forces** means the New Zealand Naval Forces, the New Zealand Army, and the Royal New Zealand Air Force
 
-  **officer**, in relation to the Crown, includes any servant of Her Majesty, and accordingly (but without prejudice to the generality of the foregoing provision) includes a Minister of the Crown; and a member of the New Zealand armed forces; but does not include the Governor-General, or any Judge, District Court Judge, Justice of the Peace, Community Magistrate, or other judicial officer
+  **officer**, in relation to the Crown, includes any servant of the Sovereign, and accordingly (but without prejudice to the generality of the foregoing provision) includes a Minister of the Crown; and a member of the New Zealand armed forces; but does not include the Governor-General, or any Judge, District Court Judge, Justice of the Peace, Community Magistrate, or other judicial officer
 
   **order** includes a judgment, decree, rule, award, or declaration
 
   **proceedings against the Crown** includes a claim by way of set-off or counterclaim raised in proceedings by the Crown
 
-  **servant**, in relation to the Crown, means any servant of Her Majesty, and accordingly (but without prejudice to the generality of the foregoing provision) includes a Minister of the Crown, and a member of the New Zealand armed forces; but does not include the Governor-General, or any Judge, District Court Judge, Justice of the Peace, Community Magistrate, or other judicial officer
+  **servant**, in relation to the Crown, means any servant of the Sovereign, and accordingly (but without prejudice to the generality of the foregoing provision) includes a Minister of the Crown, and a member of the New Zealand armed forces; but does not include the Governor-General, or any Judge, District Court Judge, Justice of the Peace, Community Magistrate, or other judicial officer
 
   **service aircraft** means any aircraft within the meaning of the Civil Aviation Act 1990 which is being used exclusively for the purposes of the Armed Forces of New Zealand
 
   **ship** includes every description of vessel used in navigation not propelled by oars
+
+  **the Sovereign** or **the Crown** means the Sovereign in right of his or her Government in New Zealand
 
   **visiting force** means any naval, military, or air force of any country other than New Zealand which has been granted a right of entry into or passage through or over New Zealand.
 

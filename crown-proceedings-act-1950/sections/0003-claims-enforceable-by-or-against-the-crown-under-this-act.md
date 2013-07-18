@@ -4,7 +4,7 @@
 
   provided that nothing in this subsection shall interfere with or restrict any special power or authority vested in the Crown, or in any person on its behalf, with respect to all or any of the matters mentioned in this subsection.
 
-- **(2)** Subject to the provisions of this Act and any other Act, any person (whether a subject of Her Majesty or not) may enforce as of right, by civil proceedings taken against the Crown for that purpose in accordance with the provisions of this Act, any claim or demand against the Crown in respect of any of the following causes of action:
+- **(2)** Subject to the provisions of this Act and any other Act, any person (whether a subject of the Sovereign or not) may enforce as of right, by civil proceedings taken against the Crown for that purpose in accordance with the provisions of this Act, any claim or demand against the Crown in respect of any of the following causes of action:
 
   - **(a)** the breach of any contract or trust:
 
