@@ -24,7 +24,7 @@
 - [Section 15: Collective employment contracts](sections/0015-collective-employment-contracts.md)
 - [Section 16: Contributors to Government Superannuation Fund](sections/0016-contributors-to-government-superannuation-fund.md)
 - [Section 17: Application of Income Tax Act 1976](sections/0017-application-of-income-tax-act-1976.md) *(repealed)*
-- [Section 18: Application of Public Finance Act 1989](sections/0018-application-of-public-finance-act-1989.md)
+- [Section 18: Application of Public Finance Act 1989](sections/0018-application-of-public-finance-act-1989.md) *(repealed)*
 - [Section 18A: Half-yearly reports](sections/0018a-half-yearly-reports.md)
 - [Section 19: Application of Ombudsmen Act 1975 and Official Information Act 1982](sections/0019-application-of-ombudsmen-act-1975-and-official-information-act-1982.md)
 - [Section 20: Corporation not to acquire Crown land without consent](sections/0020-corporation-not-to-acquire-crown-land-without-consent.md)

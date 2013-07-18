@@ -4,7 +4,7 @@
 
 - **(*1*)** For the purposes of section 40 of this Act, the following provisions of Part 2 of the Public Works Act 1981 and of Schedule 3 of that Act shall not apply, namely,—
 
-  - **((a))** section 23(1)(b)(iv):
+  - **((a))** section 23(1)﻿(b)﻿(iv):
 
   - **((b))** section 23(3):
 
@@ -12,14 +12,14 @@
 
   - **((d))** form B of Schedule 3.
 
-- **(*2*)** For the purposes of section 40 of this Act, section 23(1)(b) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
+- **(*2*)** For the purposes of section 40 of this Act, section 23(1)﻿(b) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
 
 |  | “(ii) | a statement that the land is to be resumed under section 40 of the New Zealand Railways Corporation Restructuring Act 1990 pursuant to a recommendation of the Waitangi Tribunal; and”. |
 | --- | --- | --- |
 
 - **(*3*)** For the purposes of section 40 of this Act, section 26 of the Public Works Act 1981 shall have effect as if, for subsection (1), there was substituted the following subsection:
 
-| “(1) | After the expiration of the period of 20 working days specified in the notice served under section 23(1)(c) of this Act, the land intended to be taken shall be taken in the following manner: |  |  |
+| “(1) | After the expiration of the period of 20 working days specified in the notice served under section 23(1)﻿(c) of this Act, the land intended to be taken shall be taken in the following manner: |  |  |
 | --- | --- | --- | --- |
 |  | “(a) | subject to the provisions of section 32 of this Act— |  |
 |  |  | “(i) | a survey plan shall be prepared, in duplicate, showing accurately the position and extent of the land proposed to be taken; and |

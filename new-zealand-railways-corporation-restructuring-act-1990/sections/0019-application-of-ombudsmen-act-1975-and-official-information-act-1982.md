@@ -4,7 +4,7 @@
 
   - **(a)** a person named in Part 2 of Schedule 1 of the Ombudsmen Act 1975; and
 
-  - **(b)** a person named in Schedule 1 of the Official Information Act 1982; and
+  - **(b)** a person named in Schedule 1 of the Official Information Act 1982.
 
   - **(c)**
 
@@ -12,6 +12,5 @@
 
 ## History
 
-- Section 19(1)(b): amended, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).
-- Section 19(1)(c): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 19(1)﻿(c): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 19(2): 1 October 1993 specified as the date on which the Crown ceased to hold 50% or more of the ordinary shares in New Zealand Rail Limited, on 20 October 1993, by the New Zealand Railways Corporation Restructuring Order 1993 (SR 1993/350).

@@ -34,7 +34,7 @@
 
 - **(5C)** On the date specified in the Order in Council, the Crown transferee company shall issue to the Minister of Finance debt securities of such kind, number, nominal value, and terms as are specified in the order.
 
-- **(6)** Nothing in subsections (1)(b) and (2) of section 60 of the Companies Act 1955 shall apply in respect of shares issued pursuant to subsection (5) or subsection (5A) of this Act.
+- **(6)** Nothing in subsections (1)﻿(b) and (2) of section 60 of the Companies Act 1955 shall apply in respect of shares issued pursuant to subsection (5) or subsection (5A) of this Act.
 
 - **(7)** Nothing in this section prevents railways assets or railways liabilities vesting in a Crown transferee company for a consideration other than the issue of equity securities or debt securities.
 
@@ -50,7 +50,7 @@
 
 ## History
 
-- Section 6(4)(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 6(4)﻿(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 6(5): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 6(5A): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 6(5B): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

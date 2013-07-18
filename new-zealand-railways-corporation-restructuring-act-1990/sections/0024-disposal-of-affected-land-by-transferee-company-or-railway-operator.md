@@ -26,7 +26,7 @@
 
   - **(a)** an offer made under subsection (4) is not accepted within 40 working days after the making of the offer, or if an application has been made to the Land Valuation Tribunal, within 20 working days after the determination of the Tribunal, whichever is later, and the parties have not agreed on other terms for the sale of the land; or
 
-  - **(b)** the Director-General gives notice to the transferee company or railway operator under subsection (4)(a) or subsection (4)(b);—
+  - **(b)** the Director-General gives notice to the transferee company or railway operator under subsection (4)﻿(a) or subsection (4)﻿(b);—
 
   the transferee company or the railway operator may sell or otherwise dispose of the land to any person on such terms and conditions as it thinks fit.
 

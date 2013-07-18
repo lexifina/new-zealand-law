@@ -1,6 +1,6 @@
 # Section 39: Resumption of land on recommendation of Waitangi Tribunal
 
-- **(1)** Where the Waitangi Tribunal has, under section 8A(2)(a) of the Treaty of Waitangi Act 1975 (as applied by section 8HJ of that Act), recommended the return to Maori ownership of any land or interest in land that, immediately before being vested in a Crown transferee company pursuant to section 6 of this Act, was, land owned by the Crown or an interest owned by the Crown in land, as the case may be, that land or interest in land shall, if the recommendation has been confirmed with or without modifications under section 8B of that Act (as so applied) be resumed by the Crown in accordance with section 40 of this Act and returned to Maori ownership.
+- **(1)** Where the Waitangi Tribunal has, under section 8A(2)﻿(a) of the Treaty of Waitangi Act 1975 (as applied by section 8HJ of that Act), recommended the return to Maori ownership of any land or interest in land that, immediately before being vested in a Crown transferee company pursuant to section 6 of this Act, was land owned by the Crown or an interest owned by the Crown in land, as the case may be, that land or interest in land shall, if the recommendation has been confirmed with or without modifications under section 8B of that Act (as so applied) be resumed by the Crown in accordance with section 40 of this Act and returned to Maori ownership.
 
 - **(2)** This section shall not apply in relation to any piece of land that, at the date of its vesting in a Crown transferee company under section 6, was subject to—
 

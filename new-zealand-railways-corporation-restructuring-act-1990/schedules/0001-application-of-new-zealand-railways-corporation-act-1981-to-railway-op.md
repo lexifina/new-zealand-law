@@ -4,7 +4,7 @@
 
 ## *1*
 
-Sections 115, and 116 of the New Zealand Railways Corporation Act 1981 shall apply to a railway operator and to every railway or service operated by a railway operator in the same way as they apply in relation to the Corporation and to the Corporation railway.
+Sections 115 and 116 of the New Zealand Railways Corporation Act 1981 shall apply to a railway operator and to every railway or service operated by a railway operator in the same way as they apply in relation to the Corporation and to the Corporation railway.
 Notwithstanding the foregoing provisions of this clause, nothing in paragraphs (f) to (l) of subsection (1) of section 115 of the New Zealand Railways Corporation Act 1981 shall apply in relation to a railway operator that is not a Crown transferee company.
 
 > Schedule 1 clause 1: amended, on 1 April 1993, by section 28(1) of the Railway Safety and Corridor Management Act 1992 (1992 No 111).
