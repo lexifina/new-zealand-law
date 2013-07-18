@@ -40,7 +40,7 @@
 
   **Crown entity group** has the meaning set out in section 136
 
-  **Crown entity subsidiary** has the meaning set out in section 8(2)
+  **Crown entity subsidiary** has the meaning given in the second column of section 7(1)(c)
 
   **direction** means a direction given by a Minister under this Act or the entity's Act to an entity or to a member or employee or office holder of an entity (for example, a direction on government policy, a direction to perform an additional function, or a direction relating to the entity's statement of intent)
 
@@ -112,7 +112,13 @@
 
   **Minister** means a Minister of the Crown
 
-  **multi-parent subsidiary** means a Crown entity that is a Crown entity subsidiary only because 2 or more Crown entities are treated as 1 entity under paragraph (b) of the definition of the term Crown entity subsidiaries in column 2 of section 7(1)(c)
+  **monitor** means, in relation to a monitored Crown entity, 1 or more of the following that performs the role described in section 27A or 88A:
+
+  - **(a)** a department (within the meaning of that term in the Public Finance Act 1989):
+
+  - **(b)** another Crown entity
+
+  **multi-parent subsidiary** has the meaning given in section 7A
 
   **natural person act** has the meaning set out in section 24
 
@@ -120,7 +126,7 @@
 
   **outputs** has the meaning set out in section 136
 
-  **parent Crown entity** or **parent** has the meaning set out in section 8(1)
+  **parent Crown entity** or **parent** has the meaning set out in section 8
 
   **responsible Minister** means,—
 
@@ -149,3 +155,10 @@
   **tertiary education institution** has the meaning set out in section 7(1)(e).
 
 - **(2)** In this Act, unless the context otherwise requires, references to a person performing functions and exercising powers, or carrying out responsibilities, includes carrying out duties.
+
+## History
+
+- Section 10(1) *Crown entity subsidiary*: replaced, on 18 July 2013, by section 7(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) *monitor*: inserted, on 18 July 2013, by section 7(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) *multi-parent subsidiary*: replaced, on 18 July 2013, by section 7(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) *parent Crown entity* or *parent*: amended, on 18 July 2013, by section 7(4) of the Crown Entities Amendment Act 2013 (2013 No 51).

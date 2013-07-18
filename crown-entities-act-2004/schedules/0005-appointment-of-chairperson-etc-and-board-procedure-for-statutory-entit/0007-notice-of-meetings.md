@@ -12,10 +12,14 @@
 
   - **(b)** may be given by post, delivery, or electronic communication; and
 
-  - **(c)** must be sent to the member's last known address in New Zealand.
+  - **(c)** must be given or sent to each member's current postal or electronic address.
 
 - **(5)** An irregularity in a notice of a meeting is waived if all members entitled to receive the notice either—
 
   - **(a)** attend the meeting without protesting about the irregularity; or
 
   - **(b)** do not attend the meeting, but agree before the meeting is held to the waiver of the irregularity.
+
+## History
+
+- Schedule 5 clause 7(4)(c): replaced, on 18 July 2013, by section 41(3) of the Crown Entities Amendment Act 2013 (2013 No 51).

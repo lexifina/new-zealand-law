@@ -12,4 +12,8 @@
 
   - **(b)** functions that are carried out by a person acting judicially in relation to a particular matter in accordance with an entity's Act.
 
-- **(3)** This section applies to all Ministerial directions given under this Act, including whole of government directions.
+- **(3)** This section applies to all Ministerial directions given under this Act, including directions under section 107.
+
+## History
+
+- Section 113(3): amended, on 18 July 2013, by section 26 of the Crown Entities Amendment Act 2013 (2013 No 51).

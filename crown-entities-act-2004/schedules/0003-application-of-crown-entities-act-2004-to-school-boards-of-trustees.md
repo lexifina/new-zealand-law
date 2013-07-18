@@ -8,7 +8,7 @@
 | Section 10 |  | Interpretation |
 | Section 99 |  | Application to multi-parent subsidiaries |
 | Section 102 |  | Interface with Companies Act 1993 and other Acts |
-| Section 107 |  | Whole of government directions |
+| Section 107 |  | Directions to support a whole of government approach |
 | Section 113 |  | Safeguarding independence of Crown entities |
 | Section 114 |  | Crown entity must comply with directions given under statutory power of direction |
 | Section 115 |  | Procedure for all Ministerial directions |
@@ -32,3 +32,5 @@
 | Section 179 |  | Public Bodies Contracts Act 1959 does not apply |
 | Section 180 |  | Local Authorities (Members' Interests) Act 1968 does not apply |
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
+
+> Schedule 3: amended, on 18 July 2013, by section 40 of the Crown Entities Amendment Act 2013 (2013 No 51).

@@ -14,9 +14,12 @@
 - [Section 5: Application of this Act to school boards of trustees](sections/0005-application-of-this-act-to-school-boards-of-trustees.md)
 - [Section 6: Application of this Act to tertiary education institutions](sections/0006-application-of-this-act-to-tertiary-education-institutions.md)
 - [Section 7: Meaning of Crown entity and categories of Crown entities](sections/0007-meaning-of-crown-entity-and-categories-of-crown-entities.md)
-- [Section 8: Meaning of parent Crown entity and Crown entity subsidiary](sections/0008-meaning-of-parent-crown-entity-and-crown-entity-subsidiary.md)
+- [Section 7A: Meaning of multi-parent subsidiary](sections/0007a-meaning-of-multi-parent-subsidiary.md)
+- [Section 8: Meaning of parent Crown entity](sections/0008-meaning-of-parent-crown-entity.md)
 - [Section 9: Power to amend Schedules 1 and 2](sections/0009-power-to-amend-schedules-1-and-2.md)
 - [Section 10: Interpretation](sections/0010-interpretation.md)
+- [Section 10A: Provisions affecting application of amendments to this Act](sections/0010a-provisions-affecting-application-of-amendments-to-this-act.md)
+- [Section 10B: Status of examples](sections/0010b-status-of-examples.md)
 - [Section 11: Act binds the Crown](sections/0011-act-binds-the-crown.md)
 - [Section 12: Outline of main Crown entity provisions](sections/0012-outline-of-main-crown-entity-provisions.md)
 
@@ -24,6 +27,8 @@
 
 
 #### Subpart 1: Statutory entities
+
+> Heading: inserted, on 18 July 2013, by section 10 of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 
 *Establishment of statutory entity*
@@ -52,6 +57,10 @@
 *Responsible Minister's role*
 
 - [Section 27: Responsible Minister's role](sections/0027-responsible-minister-s-role.md)
+
+*Monitor's role*
+
+- [Section 27A: Monitor's role](sections/0027a-monitor-s-role.md)
 
 *Appointment, removal, and conditions of members*
 
@@ -83,7 +92,7 @@
 *Collective duties of board*
 
 - [Section 49: Entity must act consistently with objectives, functions, statement of intent, and output agreement](sections/0049-entity-must-act-consistently-with-objectives-functions-statement-of-in.md)
-- [Section 50: Functions must be performed efficiently, effectively, and consistently with spirit of service to public](sections/0050-functions-must-be-performed-efficiently-effectively-and-consistently-w.md)
+- [Section 50: Manner in which functions must be performed](sections/0050-manner-in-which-functions-must-be-performed.md)
 - [Section 51: Entity must operate in financially responsible manner](sections/0051-entity-must-operate-in-financially-responsible-manner.md)
 - [Section 52: Subsidiaries and other interests](sections/0052-subsidiaries-and-other-interests.md)
 
@@ -129,9 +138,11 @@
 *Miscellaneous provisions relating to board*
 
 - [Section 77: Vacancies in membership of board](sections/0077-vacancies-in-membership-of-board.md)
-- [Section 78: Board procedure](sections/0078-board-procedure.md)
+- [Section 78: Appointment of chairperson, etc, and board procedure](sections/0078-appointment-of-chairperson-etc-and-board-procedure.md)
 
 #### Subpart 2: Crown entity companies
+
+> Heading: inserted, on 18 July 2013, by section 17 of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 
 *Formation and shareholding of Crown entity companies*
@@ -152,6 +163,10 @@
 *Shareholding Ministers' role*
 
 - [Section 88: Shareholding Ministers' role](sections/0088-shareholding-ministers-role.md)
+
+*Monitor's role*
+
+- [Section 88A: Monitor's role](sections/0088a-monitor-s-role.md)
 
 *Appointment and removal of members*
 
@@ -187,25 +202,30 @@
 
 #### Subpart 1: Provisions applying generally to Crown entities
 
+> Heading: amended, on 18 July 2013, by section 20 of the Crown Entities Amendment Act 2013 (2013 No 51).
 
-*Directions on government policy to statutory entities and Crown entity companies*
+> Heading: repealed, on 18 July 2013, by section 27 of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+
+*Directions to statutory entities and Crown entity companies*
 
 - [Section 103: Power to direct Crown agents to give effect to government policy](sections/0103-power-to-direct-crown-agents-to-give-effect-to-government-policy.md)
 - [Section 104: Power to direct autonomous Crown entities to have regard to government policy](sections/0104-power-to-direct-autonomous-crown-entities-to-have-regard-to-government.md)
 - [Section 105: No power to direct independent Crown entities or Crown entity companies on government policy unless provided in another Act](sections/0105-no-power-to-direct-independent-crown-entities-or-crown-entity-companie.md)
 - [Section 106: Directions to members and office holders of entities](sections/0106-directions-to-members-and-office-holders-of-entities.md)
-- [Section 107: Whole of government directions](sections/0107-whole-of-government-directions.md)
-- [Section 108: Process for giving whole of government directions](sections/0108-process-for-giving-whole-of-government-directions.md)
-- [Section 109: House of Representatives may resolve to disapply whole of government direction](sections/0109-house-of-representatives-may-resolve-to-disapply-whole-of-government-d.md)
+- [Section 107: Directions to support whole of government approach](sections/0107-directions-to-support-whole-of-government-approach.md)
+- [Section 108: Process for giving directions under section 107](sections/0108-process-for-giving-directions-under-section-107.md)
+- [Section 109: House of Representatives may resolve to disapply direction under section 107](sections/0109-house-of-representatives-may-resolve-to-disapply-direction-under-secti.md)
 - [Section 110: Obligation to give effect to direction](sections/0110-obligation-to-give-effect-to-direction.md)
-- [Section 111: Publication of whole of government direction](sections/0111-publication-of-whole-of-government-direction.md)
+- [Section 111: Publication of direction under section 107](sections/0111-publication-of-direction-under-section-107.md)
 - [Section 112: Power to add functions if authorised by entity's Act or constitution](sections/0112-power-to-add-functions-if-authorised-by-entity-s-act-or-constitution.md)
 - [Section 113: Safeguarding independence of Crown entities](sections/0113-safeguarding-independence-of-crown-entities.md)
 
 *Government directions to Crown entities*
 
 - [Section 114: Crown entities must comply with directions given under statutory power of direction](sections/0114-crown-entities-must-comply-with-directions-given-under-statutory-power.md)
-- [Section 115: Procedure for all Ministerial directions](sections/0115-procedure-for-all-ministerial-directions.md)
+- [Section 115: Procedure for ministerial directions on government policy](sections/0115-procedure-for-ministerial-directions-on-government-policy.md)
+- [Section 115A: Review and expiry of all directions](sections/0115a-review-and-expiry-of-all-directions.md)
 
 *Employees*
 
@@ -344,6 +364,7 @@
 - [Section 197: Continuation of pre-1 April 2005 securities, borrowing, guarantees, indemnities, and derivative transactions](sections/0197-continuation-of-pre-1-april-2005-securities-borrowing-guarantees-indem.md)
 - [Section 198: Reporting obligations in respect of financial years ending before 1 July 2006](sections/0198-reporting-obligations-in-respect-of-financial-years-ending-before-1-ju.md)
 - [Section 199: Regulations for transitional, savings, and general purposes](sections/0199-regulations-for-transitional-savings-and-general-purposes.md)
+- [Section 199A: Application, savings, and transitional provisions relating to amendments to Act](sections/0199a-application-savings-and-transitional-provisions-relating-to-amendments.md)
 
 *Amendments to other enactments*
 
@@ -352,9 +373,10 @@
 
 ### Schedules
 
+- [Schedule 1AAA: Application, savings, and transitional provisions relating to amendments made to Act after 1 January 2013](schedules/0001aaa-application-savings-and-transitional-provisions-relating-to-amendments/index.md)
 - [Schedule 1: Statutory entities](schedules/0001-statutory-entities.md)
 - [Schedule 2: Crown entity companies](schedules/0002-crown-entity-companies.md)
 - [Schedule 3: Application of Crown Entities Act 2004 to school boards of trustees](schedules/0003-application-of-crown-entities-act-2004-to-school-boards-of-trustees.md)
 - [Schedule 4: Application of Crown Entities Act 2004 to tertiary education institutions](schedules/0004-application-of-crown-entities-act-2004-to-tertiary-education-instituti.md)
-- [Schedule 5: Board procedure for statutory entities (other than corporations sole)](schedules/0005-board-procedure-for-statutory-entities-other-than-corporations-sole/index.md)
+- [Schedule 5: Appointment of chairperson, etc, and board procedure for statutory entities (other than corporations sole)](schedules/0005-appointment-of-chairperson-etc-and-board-procedure-for-statutory-entit/index.md)
 - [Schedule 6: Amendments to other Acts arising from Crown entity reforms](schedules/0006-amendments-to-other-acts-arising-from-crown-entity-reforms.md)

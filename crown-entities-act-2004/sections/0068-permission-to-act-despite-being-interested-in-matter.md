@@ -4,10 +4,15 @@
 
 - **(2)** The permission may state conditions that the member must comply with.
 
-- **(3)** The deputy or temporary chairperson may give the permission if there is no chairperson, or if the chairperson is unavailable or interested.
+- **(3)** The deputy or temporary deputy chairperson may give the permission if there is no chairperson, or if the chairperson is unavailable or interested.
 
-- **(4)** The responsible Minister may give the permission if there is neither a chairperson nor a deputy or temporary chairperson, or if both the chairperson and the deputy or temporary chairperson are unavailable or interested.
+- **(4)** The responsible Minister may give the permission if there is neither a chairperson nor a deputy or temporary deputy chairperson, or if both the chairperson and the deputy or temporary deputy chairperson are unavailable or interested.
 
 - **(5)** The permission may be amended or revoked in the same way as it may be given.
 
 - **(6)** The board must disclose an interest to which a permission relates in its annual report, together with a statement of who gave the permission and any conditions or amendments to, or revocation of, the permission.
+
+## History
+
+- Section 68(3): amended, on 18 July 2013, by section 14 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 68(4): amended, on 18 July 2013, by section 14 of the Crown Entities Amendment Act 2013 (2013 No 51).

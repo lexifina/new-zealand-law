@@ -1,4 +1,4 @@
-# Schedule 5: Board procedure for statutory entities (other than corporations sole)
+# Schedule 5: Appointment of chairperson, etc, and board procedure for statutory entities (other than corporations sole)
 
 *Made under s 78*
 
@@ -25,3 +25,7 @@
 - [Clause 13: Unanimous written resolutions](0013-unanimous-written-resolutions.md)
 - [Clause 14: Board may appoint committees](0014-board-may-appoint-committees.md)
 - [Clause 15: Provisions relating to committee members](0015-provisions-relating-to-committee-members.md)
+
+## History
+
+- Schedule 5 heading: amended, on 18 July 2013, by section 41(1) of the Crown Entities Amendment Act 2013 (2013 No 51).

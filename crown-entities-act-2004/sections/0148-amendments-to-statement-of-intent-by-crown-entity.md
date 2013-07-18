@@ -8,7 +8,7 @@
 
   - **(b)** the intentions and undertakings in the statement of intent are significantly altered or affected by—
 
-    - **(i)** a direction given to the Crown entity by a Minister or by a whole of government direction; or
+    - **(i)** a direction given to the Crown entity by a Minister or by a direction under section 107; or
 
     - **(ii)** any change in the law; or
 
@@ -25,3 +25,7 @@
   - **(c)** the entity must consider the comments (if any) and must provide the final amendment to its responsible Minister as soon as practicable; and
 
   - **(d)** the final amendment to the statement of intent is in force from the date on which the final amendment is provided to the responsible Minister.
+
+## History
+
+- Section 148(2)(b)(i): amended, on 18 July 2013, by section 35 of the Crown Entities Amendment Act 2013 (2013 No 51).

@@ -1,9 +1,7 @@
 # Section 122: Indemnities in relation to excluded act or omission
 
-- **(1)** A statutory entity may only indemnify a member, office holder, or employee in respect of an excluded act or omission.
+A statutory entity may only indemnify a member, an office holder, or an employee in respect of an excluded act or omission (including costs incurred in defending or settling any claim or proceeding relating to that excluded act or omission).
 
-- **(2)** An indemnity under subsection (1) is limited to—
+## History
 
-  - **(a)** liability for conduct; and
-
-  - **(b)** costs incurred in defending or settling any claim or proceeding relating to that liability.
+- Section 122: replaced, on 18 July 2013, by section 31 of the Crown Entities Amendment Act 2013 (2013 No 51).

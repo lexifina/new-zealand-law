@@ -20,7 +20,7 @@
 
 | *What are they?* |  | *Definition* |
 | --- | --- | --- |
-| These are companies incorporated under the Companies Act 1993 that are controlled by Crown entities |  | A company that, under sections 5 to 8 (except section 5(3) of the Companies Act 1993),—ais a subsidiary of another Crown entity; orbwould be a subsidiary of other Crown entities if those Crown entities were treated as 1 entity (with their rights, entitlements, and interests in relation to the company taken together) for the purposes of those sections |
+| These are companies incorporated under the Companies Act 1993 that are controlled by Crown entities |  | A company that is—aa subsidiary of another Crown entity under sections 5 to 8 of the Companies Act 1993; orba multi-parent subsidiary of 2 or more Crown entities |
 
   - **(d)** school boards of trustees:
 
@@ -34,4 +34,11 @@
 | --- | --- | --- |
 | These are tertiary institutions (for example, colleges of education, polytechnics, specialist colleges, universities, or wananga) that are bodies corporate established under the Education Act 1989 |  | An institution established under Part 14 of the Education Act 1989 |
 
+- **(1A)** Despite section 5(3) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
+
 - **(2)** The words in brackets in subsection (1) about the effect of the different types of statutory entities are intended only as a guide.
+
+## History
+
+- Section 7(1)(c): amended, on 18 July 2013, by section 4(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 7(1A): inserted, on 18 July 2013, by section 4(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

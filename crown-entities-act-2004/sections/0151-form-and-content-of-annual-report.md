@@ -12,7 +12,7 @@
 
   - **(e)** the audit report in accordance with section 156; and
 
-  - **(f)** any direction given to the entity by a Minister in writing under any enactment during that financial year; and
+  - **(f)** any new direction given to the entity by a Minister in writing under any enactment during that financial year, as well as other such directions that remain current; and
 
   - **(g)** information on compliance with its obligation to be a good employer (including its equal employment opportunities programme); and
 
@@ -27,3 +27,7 @@
 - **(2)** The annual report must provide the information that is necessary to enable an informed assessment to be made of the entity's operations and performance for that financial year, including an assessment against the intentions, measures, and standards set out in the statement of intent prepared at the beginning of the financial year.
 
 - **(3)** An annual report must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member.
+
+## History
+
+- Section 151(1)(f): replaced, on 18 July 2013, by section 37 of the Crown Entities Amendment Act 2013 (2013 No 51).
