@@ -14,8 +14,9 @@
 
   - **(b)** revoke the Schedule, and substitute a new schedule setting out in an up-to-date form the text of the Convention set out in that schedule.
 
-- **(3)** Any order made under subsection (2) shall be deemed to be a regulation for the purpose of the Regulations (Disallowance) Act 1989.
+- **(3)** An order made under subsection (2) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 29(1)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 29(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
