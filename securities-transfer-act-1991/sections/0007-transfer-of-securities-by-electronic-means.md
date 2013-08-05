@@ -18,9 +18,10 @@
 
 - **(7)** A failure to comply with subsection (6) does not affect the validity of any Order in Council made under this section.
 
-- **(8)** Every Order in Council made under this section shall be deemed to be a regulation within the meaning of section 2 of the Regulations (Disallowance) Act 1989.
+- **(8)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 7(1): amended, on 1 May 2011, by section 84(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 7(6): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 7(8): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
