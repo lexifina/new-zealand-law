@@ -1,13 +1,21 @@
 # Section 40: Incorporation by reference
 
-- **(1)** Any written material or document that, in the opinion of the Minister, is too large or otherwise impractical to be printed as part of a national civil defence emergency management plan may be incorporated by reference.
+- **(1)** This section applies if section 49 of the Legislation Act 2012 is relied on to incorporate material by reference in a national civil defence emergency plan.
 
-- **(2)** Any material incorporated by reference under this section is to be treated for all purposes as forming part of the plan.
+- **(2)** When this section applies, subpart 2 of Part 3 of the Legislation Act 2012 applies with the following modifications:
 
-- **(3)** If any amendment to the material incorporated by reference under this section is made, the amendment does not come into force as part of the plan until—
+  - **(a)** section 51 does not apply:
 
-  - **(a)** an amendment to that effect to the plan has been made under this Act; or
+  - **(b)** section 52 must be read as if—
 
-  - **(b)** a date specified by the Minister by notice in the *Gazette*.
+    - **(i)** references to the chief executive were references to the Director; and
 
-- **(4)** All material incorporated by reference under this section must be available at the office of the Director and copies of that material must be available for purchase for a reasonable charge.
+    - **(ii)** references to the inspection sites were references to the office of the Director:
+
+  - **(c)** section 54 must be read as if references to the chief executive were references to the Director:
+
+  - **(d)** section 56 does not apply.
+
+## History
+
+- Section 40: replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

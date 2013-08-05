@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 12(1)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 12(1)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 12(2): amended, on 25 March 2012, by section 4 of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
-- Section 12(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 12(1)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 12(1)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 12(2): amended, on 25 March 2012, by section 4 of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
+- Section 12(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

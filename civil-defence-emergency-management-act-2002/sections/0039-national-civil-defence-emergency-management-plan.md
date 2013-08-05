@@ -16,4 +16,8 @@
 
 - **(3)** The national civil defence emergency management plan may authorise a person to exercise the power in section 88.
 
-- **(4)** A national civil defence emergency management plan made under this section is a regulation for the purposes of the Acts and Regulations Publication Act 1989, but is not a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(4)** A national civil defence emergency management plan made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 39(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

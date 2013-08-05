@@ -2,7 +2,13 @@
 
 - **(1)** The Minister must not recommend to the Governor-General the making of a national civil defence emergency management plan unless the Minister—
 
-  - **(a)** has publicly notified the proposed plan by—
+  - **(a)** has made copies of the proposed plan available for inspection at the office of the Director, free of charge, for a reasonable period; and
+
+  - **(b)** has stated where copies of the proposed plan are available for purchase; and
+
+  - **(c)** has made copies of the proposed plan available, free of charge, on an Internet site maintained by or on behalf of the Director, except any part of the proposed plan where making it available in this manner would infringe copyright; and
+
+  - **(d)** has publicly notified the proposed plan by—
 
     - **(i)** publishing a notice in the *Gazette*; and
 
@@ -10,7 +16,7 @@
 
     - **(iii)** giving any other notification that the Minister considers appropriate, having regard to the persons likely to have an interest in the proposal; and
 
-  - **(b)** has presented the proposed plan to the House of Representatives at least 90 days before making the recommendation.
+  - **(e)** has presented the proposed plan to the House of Representatives at least 90 days before making the recommendation.
 
 - **(2)** Every notice under this section must include—
 
@@ -18,7 +24,7 @@
 
   - **(b)** a statement that submissions on the proposed plan may be made in writing to the Minister by any person:
 
-  - **(c)** a closing date for submissions (which must not be earlier than 40 working days after notification under this section):
+  - **(c)** a closing date for submissions (which must not be earlier than 40 working days after the notification under this section):
 
   - **(d)** a statement that every submission should state—
 
@@ -30,6 +36,16 @@
 
     - **(iv)** any specific alternatives to the proposed plan that the person making the submission wishes to recommend:
 
-  - **(e)** a list of the places where a copy of the proposal for the plan may be obtained or inspected:
+  - **(e)** a list of places where a copy of the proposed plan may be purchased or inspected:
 
   - **(f)** an address for submissions.
+
+- **(3)** The Minister may comply with subsection (1)(c) by providing a hypertext link from an Internet site maintained by or on behalf of the responsible department to a copy of the proposed plan that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
+
+- **(4)** For the purposes of subsection (1)(c), the Minister may not rely on section 66 of the Copyright Act 1994 as authority to make available on an Internet site any material that is proposed to be incorporated by reference.
+
+- **(5)** In this section, **proposed plan** includes material incorporated by reference in the plan under section 40, together with a translation in an official New Zealand language, where that material is not in an official New Zealand language.
+
+## History
+
+- Section 41: replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -12,7 +12,7 @@
 
   - **(b)** the termination of a state of emergency under section 72.
 
-- **(5)** For the purposes of this section, *7 days after the time and date on which the state of emergency comes into force* means immediately after a period that—
+- **(5)** For the purposes of this section, **7 days after the time and date on which the state of emergency comes into force** means immediately after a period that—
 
   - **(a)** begins immediately after the time of the day on which the state of emergency comes into force; and
 

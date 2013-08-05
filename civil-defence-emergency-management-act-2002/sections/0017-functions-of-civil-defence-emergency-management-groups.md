@@ -60,5 +60,5 @@
 
 ## History
 
-- Section 17(3)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 17(3)(ha): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 17(3)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 17(3)(ha): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
