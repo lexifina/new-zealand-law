@@ -26,6 +26,7 @@
 - [Section 10: Park land administered under certain other Acts](sections/0010-park-land-administered-under-certain-other-acts.md)
 - [Section 11: Exclusion of land from national park](sections/0011-exclusion-of-land-from-national-park.md)
 - [Section 12: Specially protected areas in national parks](sections/0012-specially-protected-areas-in-national-parks.md)
+- [Section 12A: Orders in Council to be published in *Gazette*](sections/0012a-orders-in-council-to-be-published-in-gazette.md)
 - [Section 13: Permits for access to specially protected areas](sections/0013-permits-for-access-to-specially-protected-areas.md)
 - [Section 14: Wilderness areas](sections/0014-wilderness-areas.md)
 - [Section 14A: Special provisions relating to wilderness areas under Reserves Act 1977 or Conservation Act 1987](sections/0014a-special-provisions-relating-to-wilderness-areas-under-reserves-act-197.md)
