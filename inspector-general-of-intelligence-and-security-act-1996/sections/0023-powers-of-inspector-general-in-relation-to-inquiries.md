@@ -8,7 +8,7 @@
 
 - **(4)** Subject to subsection (5), every person who appears as a witness before the Inspector-General shall have the same privileges in relation to the giving of information, the answering of questions, and the production of documents and papers and things as witnesses have in courts of law.
 
-- **(5)** Where any person is bound by the provisions of any enactment (being an Act of Parliament or any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter, compliance by that person with a requirement of the Inspector-General (being a requirement made pursuant to subsection (1)) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
+- **(5)** Where any person is bound by the provisions of any enactment (being an Act of Parliament or any regulations made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter, compliance by that person with a requirement of the Inspector-General (being a requirement made pursuant to subsection (1)) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
 - **(6)** Witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Criminal Procedure Act 2011—
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 23(5): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 23(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

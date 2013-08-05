@@ -17,3 +17,7 @@
   - **(d)** the offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
 
 - **(3)** Anything said or any information given or any document or thing produced by any person in the course of any inquiry by or proceedings before the Inspector-General under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
+
+## History
+
+- Section 23(5): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

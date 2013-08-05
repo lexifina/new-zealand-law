@@ -72,8 +72,9 @@
 
 - **(2)** The Governor-General may from time to time by Order in Council declare any agency to be an intelligence and security agency for the purposes of this Act.
 
-- **(3)** Every Order in Council made under subsection (2) shall be deemed to be a regulation for the purposes of the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989.
+- **(3)** An Order in Council made under subsection (2) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 2(1) *overseas person*: amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
