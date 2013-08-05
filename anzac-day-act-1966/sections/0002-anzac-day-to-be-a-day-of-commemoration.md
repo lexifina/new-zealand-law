@@ -16,8 +16,9 @@
 
 - **(2)** The Governor-General may from time to time, by Order in Council, amend subsection (1) by adding to the list of conflicts referred to in that subsection.
 
-- **(3)** Every Order in Council made under subsection (2) shall be deemed to be a regulation for the purpose of the Regulations (Disallowance) Act 1989.
+- **(3)** An Order in Council made under subsection (2) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 2: substituted, on 2 September 1996, by section 2 of the Anzac Day Amendment Act 1996 (1996 No 107).
+- Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
