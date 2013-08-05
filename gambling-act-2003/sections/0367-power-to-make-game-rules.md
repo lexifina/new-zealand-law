@@ -22,13 +22,10 @@
 
 - **(6)** An application under subsection (5) must include a full description of the gambling activity.
 
-- **(7)** A game rule made, amended, or revoked under subsection (1)—
-
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
-
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(7)** A rule, amendment, or revocation made under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 367(1)(a): amended, on 15 December 2005, by section 11 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 367(1)(b): amended, on 15 December 2005, by section 11 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 367(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

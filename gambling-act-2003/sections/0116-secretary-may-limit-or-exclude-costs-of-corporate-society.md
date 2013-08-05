@@ -30,8 +30,8 @@
 
 - **(5)** A contract or other arrangement or obligation entered into by a corporate society, whether before or after the passage of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of the Illegal Contracts Act 1970.
 
-- **(6)** A notice by the Secretary under subsection (1)—
+- **(6)** A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
+## History
 
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- Section 116(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

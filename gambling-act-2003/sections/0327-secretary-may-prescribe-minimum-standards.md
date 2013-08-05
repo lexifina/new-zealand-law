@@ -12,8 +12,8 @@
 
 - **(4)** If a principle, statement, standard, specification, or requirement that is incorporated by reference into a minimum standard is amended, the amendment does not become part of the minimum standard until it is notified, by the Secretary, in the *Gazette*.
 
-- **(5)** Minimum standards prescribed by the Secretary under this section—
+- **(5)** Minimum standards prescribed by the Secretary under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-  - **(a)** are regulations for the purposes of the Regulations (Disallowance) Act 1989; but
+## History
 
-  - **(b)** are not regulations for the purposes of the Acts and Regulations Publication Act 1989.
+- Section 327(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -26,13 +26,10 @@
 
   - **(b)** against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $1,000.
 
-- **(7)** A notice issued by the Minister under subsection (1)(c)—
-
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
-
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(7)** A notice given under subsection (1)(c) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 301(6)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 301(6)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 301(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

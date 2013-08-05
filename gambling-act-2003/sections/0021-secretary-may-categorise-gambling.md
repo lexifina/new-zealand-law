@@ -6,8 +6,8 @@
 
   - **(b)** the Secretary considers that the level of risk associated with the gambling justifies the declaration.
 
-- **(2)** A notice under subsection (1)—
+- **(2)** A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
+## History
 
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- Section 21(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
