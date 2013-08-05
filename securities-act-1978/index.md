@@ -445,8 +445,8 @@
 - [Section 70AA: Regulations may require compliance with generally accepted accounting practice and incorporate financial reporting standards by reference](sections/0070aa-regulations-may-require-compliance-with-generally-accepted-accounting.md)
 - [Section 70AAB: Effect of amendments to, or replacement of, material incorporated by reference in regulations](sections/0070aab-effect-of-amendments-to-or-replacement-of-material-incorporated-by-ref.md)
 - [Section 70AAC: Access to material incorporated by reference](sections/0070aac-access-to-material-incorporated-by-reference.md)
-- [Section 70AAD: Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference](sections/0070aad-acts-and-regulations-publication-act-1989-not-applicable-to-material-i.md)
-- [Section 70AAE: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0070aae-application-of-regulations-disallowance-act-1989-to-material-incorpora.md)
+- [Section 70AAD: Application of Legislation Act 2012 to material incorporated by reference](sections/0070aad-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Section 70AAE: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0070aae-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
 - [Section 70AAF: Application of Standards Act 1988 not affected](sections/0070aaf-application-of-standards-act-1988-not-affected.md)
 - [Section 70A: Fees and charges](sections/0070a-fees-and-charges.md)
 - [Section 70B: FMA may grant exemptions](sections/0070b-fma-may-grant-exemptions.md)
