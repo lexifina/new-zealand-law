@@ -50,7 +50,7 @@
 
 - **(10)** Every rule made under this section shall come into force on the 28th day after the date of its publication or notification, as the case may be, in the *Gazette* in accordance with the provisions of this section, or on such later date as may be specified in the rule.
 
-- **(11)** Every rule made under subsection (1) is hereby deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989, but shall not be a regulation or an instrument for the purposes of the Acts and Regulations Publication Act 1989.
+- **(11)** Every rule made under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(12)** The chief executive may, from time to time, amend or revoke any rules made under subsection (1), and the provisions of this section, with all necessary modifications, shall apply in respect of any such amendment or revocation.
 
@@ -62,3 +62,4 @@
 - Section 288(1)(i): added, on 9 October 2002, by section 27 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 288(1)(i): amended, on 2 July 2004, by section 45(c) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 288(5): amended, on 6 March 2007, by section 24(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 288(11): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -205,7 +205,6 @@
 - [Section 54: Prohibited imports](sections/0054-prohibited-imports.md)
 - [Section 55: Duration of Orders in Council prohibiting imports](sections/0055-duration-of-orders-in-council-prohibiting-imports.md)
 - [Section 56: Prohibited exports](sections/0056-prohibited-exports.md)
-- [Section ](sections/9999.md)
 - [Section 57: Duration of Orders in Council prohibiting exports](sections/0057-duration-of-orders-in-council-prohibiting-exports.md)
 - [Section 58: Production of licence or permit for goods](sections/0058-production-of-licence-or-permit-for-goods.md)
 
@@ -248,7 +247,7 @@
 - [Section 76A: Interpretation](sections/0076a-interpretation.md)
 - [Section 76B: Certification of 2010 Excise and Excise-equivalent Duties Document](sections/0076b-certification-of-2010-excise-and-excise-equivalent-duties-document.md)
 - [Section 76C: Access to Excise and Excise-equivalent Duties Table](sections/0076c-access-to-excise-and-excise-equivalent-duties-table.md)
-- [Section 76D: Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989](sections/0076d-regulations-disallowance-act-1989-and-acts-and-regulations-publication.md)
+- [Section 76D: Application of Legislation Act 2012](sections/0076d-application-of-legislation-act-2012.md)
 - [Section 76E: Judicial notice of Table](sections/0076e-judicial-notice-of-table.md)
 - [Section 76F: Evidence of Table](sections/0076f-evidence-of-table.md)
 - [Section 76G: Table may be amended, and must be interpreted, as if it were an enactment](sections/0076g-table-may-be-amended-and-must-be-interpreted-as-if-it-were-an-enactmen.md)
@@ -638,8 +637,8 @@
 - [Section 287B: Effect of amendments to, or replacement of, provisions incorporated by reference](sections/0287b-effect-of-amendments-to-or-replacement-of-provisions-incorporated-by-r.md)
 - [Section 287C: Proof of provisions incorporated by reference](sections/0287c-proof-of-provisions-incorporated-by-reference.md)
 - [Section 287D: Access to provisions incorporated by reference](sections/0287d-access-to-provisions-incorporated-by-reference.md)
-- [Section 287E: Acts and Regulations Publication Act 1989 not applicable to provisions incorporated by reference](sections/0287e-acts-and-regulations-publication-act-1989-not-applicable-to-provisions.md)
-- [Section 287F: Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference](sections/0287f-application-of-regulations-disallowance-act-1989-to-provisions-incorpo.md)
+- [Section 287E: Application of Legislation Act 2012 to provisions incorporated by reference](sections/0287e-application-of-legislation-act-2012-to-provisions-incorporated-by-refe.md)
+- [Section 287F: Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference](sections/0287f-application-of-regulations-disallowance-act-1989-to-provisions-incorpo.md) *(repealed)*
 - [Section 288: Chief executive may make rules for certain purposes](sections/0288-chief-executive-may-make-rules-for-certain-purposes.md)
 - [Section 288A: Use of reasonable force must be reported](sections/0288a-use-of-reasonable-force-must-be-reported.md)
 - [Section 289: Acts and regulations amended](sections/0289-acts-and-regulations-amended.md)
