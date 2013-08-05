@@ -66,7 +66,7 @@
 
   - **(d)** fix the fees payable for any licence to fish for sports fish.
 
-- **(2B)** Any notice in the *Gazette* made under subsection (2A) shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(2B)** A notice in the *Gazette* made under subsection (2A) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(3)** Subject to subsection (4), for the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)(j), any person authorised in that behalf by the Controller and Auditor-General may, during the usual working hours of the Council, enter upon the premises of any Fish and Game Council and there inspect any books or papers belonging to or in the possession of the Council.
 
@@ -84,4 +84,4 @@
 - Section 48A(1)(l)(iv): substituted, on 25 November 1994, by section 23 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 48A(1)(q): substituted, on 13 March 1996, by section 36(2) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
-- Section 48A(2B): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
+- Section 48A(2B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
