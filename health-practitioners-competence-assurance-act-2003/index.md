@@ -96,7 +96,7 @@
 - [Section 60: Exceptions to prohibition on disclosure](sections/0060-exceptions-to-prohibition-on-disclosure.md)
 - [Section 61: Minister may authorise disclosure of information](sections/0061-minister-may-authorise-disclosure-of-information.md)
 - [Section 62: Exclusion of liability](sections/0062-exclusion-of-liability.md)
-- [Section 63: Notices deemed to be regulations](sections/0063-notices-deemed-to-be-regulations.md)
+- [Section 63: Application of Legislation Act 2012 to notices under section 54](sections/0063-application-of-legislation-act-2012-to-notices-under-section-54.md)
 
 ### Part 4: Complaints and discipline
 

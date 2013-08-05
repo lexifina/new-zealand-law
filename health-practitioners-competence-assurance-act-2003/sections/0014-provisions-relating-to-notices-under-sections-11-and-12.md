@@ -22,6 +22,10 @@
 
     - **(ii)** obtain a photocopy of the notice for a reasonable fee.
 
-- **(4)** Each notice published under section 11 or section 12 is a regulation for the purposes of the Regulations (Disallowance) Act 1989 but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(4)** A notice published under section 11 or 12 is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(5)** Before the commencement of section 114(1), this section and sections 11 to 13 apply to each body that is referred to in column 1 of Schedule 2 as if it were already appointed as an authority under this Act in respect of the profession specified opposite to it in column 2 of that schedule.
+
+## History
+
+- Section 14(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
