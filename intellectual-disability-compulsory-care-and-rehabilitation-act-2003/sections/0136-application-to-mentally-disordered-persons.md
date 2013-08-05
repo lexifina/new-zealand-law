@@ -10,7 +10,7 @@
 
   - **(b)** the care recipient's care manager must keep a record of the date of the suspension and of the unexpired term of the care recipient's compulsory care order.
 
-- **(4)** A compulsory care order that is suspended in accordance with subsection (3)(a) is revived and continues to run on the date on which the care recipient ceases to be a proposed patient within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or is released from compulsory status under that Act.
+- **(4)** A compulsory care order that is suspended in accordance with subsection (3)﻿(a) is revived and continues to run on the date on which the care recipient ceases to be a proposed patient within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or is released from compulsory status under that Act.
 
 - **(5)** When a special care recipient becomes subject to compulsory status under the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
 

@@ -22,11 +22,11 @@
 
   **Code of Rights** means the Code of Health and Disability Services Consumers' Rights for the time being in force under the Health and Disability Commissioner Act 1994
 
-  **compulsory care order** means an order made under section 45 or an order made under section 25(1)(b) or section 34(1)(b)(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and includes the order as varied from time to time
+  **compulsory care order** means an order made under section 45 or an order made under section 25(1)﻿(b) or section 34(1)﻿(b)﻿(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and includes the order as varied from time to time
 
   **co-ordinator** means a compulsory care co-ordinator appointed under section 140; and, in relation to a function, duty, or power, means the person appointed under that section who is responsible for the geographical area in which the function is to be performed, or the duty or power is to be exercised
 
-  **court order** means a compulsory care order or an order under section 24(2)(b) or section 34(1)(a)(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and includes the order as varied from time to time
+  **court order** means a compulsory care order or an order under section 24(2)﻿(b) or section 34(1)﻿(a)﻿(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and includes the order as varied from time to time
 
   **district inspector** means a person designated as district inspector or deputy district inspector under section 144
 
@@ -40,7 +40,7 @@
 
   **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **mental disorder** has the same meaning as in the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
@@ -58,7 +58,7 @@
 
   **proposed care recipient** has the meaning given to it by section 6(4)
 
-  **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+  **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
   **responsible district inspector**, in relation to a care recipient, means the district inspector designated in respect of the geographical area in which the care recipient is staying
 

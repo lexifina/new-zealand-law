@@ -10,4 +10,4 @@
 
   - **(b)** report the matter together with any recommendations to the care manager.
 
-- **(4)** The district inspector must send a copy of any report prepared under subsection (3)(b) to the Director-General of Health.
+- **(4)** The district inspector must send a copy of any report prepared under subsection (3)﻿(b) to the Director-General of Health.

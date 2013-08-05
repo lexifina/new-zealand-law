@@ -6,8 +6,8 @@
 
   - **(b)** who is a care recipient no longer subject to the criminal justice system and who is required to receive secure care.
 
-- **(2)** A care recipient to whom this section applies must—
+- **(2)** A care recipient to whom this section applies—
 
-  - **(a)** stay in a secure facility that the co-ordinator designates by written notice given to the care recipient and the care recipient's care manager; and
+  - **(a)** must stay in a secure facility that the co-ordinator designates by written notice given to the care recipient and the care recipient's care manager; and
 
   - **(b)** may not leave the facility without authority given under this Act.

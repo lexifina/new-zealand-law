@@ -14,7 +14,7 @@
 
   - **(f)** the care recipient's principal caregiver:
 
-  - **(g)** the specialist assessor who gave the certificate referred to in section 72(3)(a):
+  - **(g)** the specialist assessor who gave the certificate referred to in section 72(3)﻿(a):
 
   - **(h)** the responsible district inspector:
 

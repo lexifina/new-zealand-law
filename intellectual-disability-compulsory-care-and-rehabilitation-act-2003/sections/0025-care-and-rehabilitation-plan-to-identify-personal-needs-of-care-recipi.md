@@ -18,7 +18,7 @@
 
   - **(h)** any other special needs of the care recipient.
 
-- **(2)** The identification, under subsection (1)(a), of the care recipient's needs must take into account any cultural assessment completed under section 23.
+- **(2)** The identification, under subsection (1)﻿(a), of the care recipient's needs must take into account any cultural assessment completed under section 23.
 
 - **(3)** Every care and rehabilitation plan must indicate the extent to which, and the manner in which, the needs identified under subsection (1) can be met.
 

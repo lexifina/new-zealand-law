@@ -22,8 +22,8 @@
 
   - **(j)** any other person the court considers should be entitled to appear and be heard because of that person's interest in the welfare of the care recipient.
 
-- **(2)** Subsection (1)(a) is subject to sections 122 and 123.
+- **(2)** Subsection (1)﻿(a) is subject to sections 122 and 123.
 
 ## History
 
-- Section 117(1)(f): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 117(1)﻿(f): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

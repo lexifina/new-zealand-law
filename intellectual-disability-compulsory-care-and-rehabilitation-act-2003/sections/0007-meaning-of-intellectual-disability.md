@@ -10,13 +10,13 @@
 
 - **(2)** Wherever practicable, a person's general intelligence must be assessed by applying standard psychometric tests generally used by clinicians.
 
-- **(3)** For the purposes of subsection (1)(a), an assessment of a person's general intelligence is indicative of significantly sub-average general intelligence if it results in an intelligence quotient that is expressed—
+- **(3)** For the purposes of subsection (1)﻿(a), an assessment of a person's general intelligence is indicative of significantly sub-average general intelligence if it results in an intelligence quotient that is expressed—
 
   - **(a)** as 70 or less; and
 
   - **(b)** with a confidence level of not less than 95%.
 
-- **(4)** The skills referred to in subsection (1)(b) are—
+- **(4)** The skills referred to in subsection (1)﻿(b) are—
 
   - **(a)** communication:
 
@@ -36,6 +36,6 @@
 
   - **(i)** leisure and work.
 
-- **(5)** For the purposes of subsection (1)(c), the developmental period of a person generally finishes when the person turns 18 years.
+- **(5)** For the purposes of subsection (1)﻿(c), the developmental period of a person generally finishes when the person turns 18 years.
 
 - **(6)** This section is subject to section 8.

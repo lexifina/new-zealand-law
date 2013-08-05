@@ -4,7 +4,7 @@
 
   - **(a)** in accordance with a compulsory care order made under section 45; or
 
-  - **(b)** in accordance with an order under section 34(1)(a)(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+  - **(b)** in accordance with an order under section 34(1)﻿(a)﻿(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 - **(2)** The term of a sentence applicable to a person to whom this section applies—
 
@@ -18,6 +18,6 @@
 
   - **(a)** if on that date he or she is subject to a compulsory care order made under section 45, he or she remains subject to the compulsory care order:
 
-  - **(b)** if on that date he or she is subject to an order under section 34(1)(a)(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, then for the purposes of this Act that order becomes a compulsory care order under section 45 that must be regarded as having been made on that date in respect of that person for a term of 6 months.
+  - **(b)** if on that date he or she is subject to an order under section 34(1)﻿(a)﻿(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, then for the purposes of this Act that order becomes a compulsory care order under section 45 that must be regarded as having been made on that date in respect of that person for a term of 6 months.
 
-- **(4)** To avoid doubt, a compulsory care order resulting from the operation of subsection (3)(b) may be varied and extended under this Act.
+- **(4)** To avoid doubt, a compulsory care order resulting from the operation of subsection (3)﻿(b) may be varied and extended under this Act.
