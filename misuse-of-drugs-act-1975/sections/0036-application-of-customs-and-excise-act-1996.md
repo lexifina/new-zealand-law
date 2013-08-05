@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 36: substituted, on 22 June 2005, by section 19 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 36: amended, on 1 October 2012, by section 333 of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 36: replaced, on 22 June 2005, by section 19 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 36(1): amended, on 1 October 2012, by section 333 of the Search and Surveillance Act 2012 (2012 No 24).

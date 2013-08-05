@@ -2,10 +2,13 @@
 
 *Made under ss 2(1A), 6(1)(f)*
 
-## **1**: *The controlled drugs listed in the first column are presumed to be for supply at and over the amount, level, or quantity listed in the second column.*
+## **1**
 
-| Amphetamine |  | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+The controlled drugs listed in the first column are presumed to be for supply at and over the amount, level, or quantity listed in the second column.
+
+|  |  |  |
 | --- | --- | --- |
+| Amphetamine |  | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Morphine |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Cocaine |  | half a gram, whether or not contained in a substance, preparation, or mixture |
 | Heroin |  | half a gram, whether or not contained in a substance, preparation, or mixture |
@@ -28,15 +31,11 @@
 | Ephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
 | Pseudoephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
 
-> Schedule 5 clause 1 Ephedrine: added, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-
-> Schedule 5 clause 1 Pseudoephedrine: added, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-
 > Schedule 5 clause 1 Amphetamine: inserted, on 9  September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 
-> Schedule 5 clause 1 BZP: inserted, on 1 April 2008, by section 5 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+> Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256).
 
-> Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
+> Schedule 5 clause 1 BZP: inserted, on 1 April 2008, by section 5 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 > Schedule 5 clause 1 TFMPP: inserted, on 1 April 2008, by section 5 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
@@ -48,10 +47,14 @@
 
 > Schedule 5 clause 1 MBZP: inserted, on 1 April 2008, by section 5 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
+> Schedule 5 clause 1 Ephedrine: inserted, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
+> Schedule 5 clause 1 Pseudoephedrine: inserted, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
 ## *2*
 
 Any controlled drug not specified in clause 1 is presumed to be for supply at and over the level of 56 grams.
 
 ## History
 
-- Schedule 5: added, on 22 June 2005, by section 22 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Schedule 5: inserted, on 22 June 2005, by section 22 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

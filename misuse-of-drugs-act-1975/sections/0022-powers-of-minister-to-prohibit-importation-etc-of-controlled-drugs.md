@@ -36,7 +36,7 @@
 
   that person is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
 
-- **(6)** Every notice issued under subsection (1A) is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(6)** A notice issued under subsection (1A) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
@@ -44,10 +44,10 @@
 - Section 22(1A): inserted, on 13 January 1988, by section 4(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 22(1A): amended, on 9 August 2011, by section 6(1)(a) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(1A): amended, on 9 August 2011, by section 6(1)(b) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 22(2): substituted, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
-- Section 22(3): substituted, on 9 August 2011, by section 6(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 22(4): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(2): replaced, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(3): replaced, on 9 August 2011, by section 6(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 22(4): inserted, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 22(5): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(5): inserted, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 22(6): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -42,21 +42,24 @@
 
   **served** means served as if the certificate were a document required to be served in accordance with rules made under the Criminal Procedure Act 2011.
 
-- **(6)** Any notice given by the Minister in the *Gazette* for the purposes of subsection (1) shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Interpretation Act 1999.
+- **(6)** A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
+
+  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+
+  - **(b)** a regulation for the purposes of the Interpretation Act 1999.
 
 ## History
 
-- Section 31(1): substituted, on 1 July 1992, by section 5(1) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 31(2): substituted, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 31(1): replaced, on 1 July 1992, by section 5(1) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(2): replaced, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 31(2): amended, on 7 July 2010, by section 4(1) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(2): amended, on 12 May 1998, by section 8 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 31(2): amended, on 1 July 1992, by section 5(2) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 31(2A): substituted, on 1 July 1992, by section 5(3) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(2A): replaced, on 1 July 1992, by section 5(3) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(2A): amended, on 7 July 2010, by section 4(2) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
-- Section 31(5): added, on 7 January 1981, by section 3(2) of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
-- Section 31(5) *member of the Police*: substituted, on 22 October 2003, by section 5 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 31(5) *member of the Police* paragraph (c): substituted, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
-- Section 31(5) *member of the Police* paragraph (d): substituted, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5): inserted, on 7 January 1981, by section 3(2) of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
+- Section 31(5) *member of the Police*: replaced, on 22 October 2003, by section 5 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 31(5) *member of the Police* paragraph (c): replaced, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5) *member of the Police* paragraph (d): replaced, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) *served*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 31(6): added, on 1 July 1992, by section 5(4) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 31(6): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
+- Section 31(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

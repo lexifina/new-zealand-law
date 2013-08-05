@@ -36,31 +36,31 @@ The following substances:
 
 **MBZP** (1-methyl-4-benzylpiperazine).
 
-> Schedule 3 Part 1 clause 2: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+> Schedule 3 Part 1 clause 2: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 ## *3*
 
 The isomers of the substances mentioned in clause 2 whenever the existence of such isomers is possible within the specific chemical designation.
 
-> Schedule 3 Part 1 clause 3: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+> Schedule 3 Part 1 clause 3: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 ## *4*
 
 The esters and ethers of the substances mentioned in clause 2 and the esters and the ethers of the isomers mentioned in clause 3 whenever the existence of such esters or ethers is possible.
 
-> Schedule 3 Part 1 clause 4: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+> Schedule 3 Part 1 clause 4: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 ## *5*
 
 The salts of the substances mentioned in clause 2 and the salts of the isomers, esters, and ethers mentioned in clause 3 or 4.
 
-> Schedule 3 Part 1 clause 5: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+> Schedule 3 Part 1 clause 5: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 ## *6*
 
 Substances containing any proportion of a substance mentioned in clause 2, 3, 4, or 5.
 
-> Schedule 3 Part 1 clause 6: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+> Schedule 3 Part 1 clause 6: inserted, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 ### Part 2
 
@@ -74,7 +74,7 @@ Substances containing any proportion of a substance mentioned in clause 2, 3, 4,
 
 > Schedule 3 Part 2 *Dihydrocodeine* amended, on 15 November 2000, by section 10 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 
-> Schedule 3 Part 2 *Propoxyphene*: substituted, on 20 December 1984, by clause 2(1) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+> Schedule 3 Part 2 *Propoxyphene*: replaced, on 20 December 1984, by clause 2(1) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
 ### Part 3
 
@@ -86,7 +86,7 @@ Substances containing any proportion of a substance mentioned in clause 2, 3, 4,
 
 **Nicocodine** (6-nicotinylcodeine)
 
-**Nicodicodine** (6-nicotinyldihydrocodeine or nicotinic acid ester of dihydrocodeine
+**Nicodicodine** (6-nicotinyldihydrocodeine or nicotinic acid ester of dihydrocodeine)
 
 **Norcodeine** (*N*-demethylcodeine)
 
@@ -148,15 +148,15 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > Schedule 3 Part 4 clause 1 *Allobarbital*: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Schedule 3 Part 4 clause 1 *Buprenorphine*: substituted, on 26 April 1984, by clause 2 of the Misuse of Drugs Order 1984 (SR 1984/101).
+> Schedule 3 Part 4 clause 1 *Buprenorphine*: replaced, on 26 April 1984, by clause 2 of the Misuse of Drugs Order 1984 (SR 1984/101).
 
 > Schedule 3 Part 4 clause 1 *Butalbital*: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Schedule 3 Part 4 clause 1 *Ketamine*: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
+> Schedule 3 Part 4 clause 1 *Ketamine*: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Classification of Ketamine) Order 2009 (SR 2009/255).
 
 > Schedule 3 Part 4 clause 1 *Secbutabarbital*: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Schedule 3 Part 4 clause 1 *Vinylbital*: added, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+> Schedule 3 Part 4 clause 1 *Vinylbital*: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 ## *2*
 
@@ -328,7 +328,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > Schedule 3 Part 5 clause 1 *Lormetazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
-> Schedule 3 Part 5 clause 1 *Mazindol*: substituted, on 20 December 1984, by clause 2(2) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+> Schedule 3 Part 5 clause 1 *Mazindol*: replaced, on 20 December 1984, by clause 2(2) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
 > Schedule 3 Part 5 clause 1 *Medazepam*: inserted, on 1  January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
@@ -376,19 +376,19 @@ The salts of the substances mentioned in this Part and the salts of the isomers,
 
 Mixtures of a derivative of barbituric acid named or described in Part 4 compounded with 1 or more other pharmacologically active ingredients not named or described in Part 4.
 
-> Schedule 3 Part 5 clause 5: substituted, on 25 May 1978, by clause 2(2) of the Misuse of Drugs Order 1978 (SR 1978/143).
+> Schedule 3 Part 5 clause 5: replaced, on 25 May 1978, by clause 2(2) of the Misuse of Drugs Order 1978 (SR 1978/143).
 
 ## *5A*
 
 Preparations of propoxyphene, its isomers, esters, and ethers, if any, its salts, and the salts of its isomers, esters, or ethers, if any, for oral use containing not more than the equivalent of 135 milligrams of propoxyphene base per dosage unit or with a concentration of not more than 2.5% in undivided preparations, being preparations whereof none of the other ingredients is a substance named or described in Schedules 1 or 2 or in Parts 1 to 5 of this schedule.
 
-> Schedule 3 Part 5 clause 5A: substituted, on 20 December 1984, by clause 2(3) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+> Schedule 3 Part 5 clause 5A: replaced, on 20 December 1984, by clause 2(3) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
 ## *6*
 
 Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, clause 4, clause 5 or clause 5A, other than a preparation or mixture named or described in Part 6.
 
-> Schedule 3 Part 5 clause 6: added, on 25 May 1978, by clause 2(2) of the Misuse of Drugs Order 1978 (SR 1978/143).
+> Schedule 3 Part 5 clause 6: inserted, on 25 May 1978, by clause 2(2) of the Misuse of Drugs Order 1978 (SR 1978/143).
 
 > Schedule 3 Part 5 clause 6: amended, on 16 December 1982, by clause 2(4) of the Misuse of Drugs Order 1982 (SR 1982/259).
 
@@ -426,7 +426,7 @@ The following preparations and mixtures, namely:
 
 ### Part 7
 
-> Schedule 3 Part 7: added, on 13 January 1988, by section 10 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+> Schedule 3 Part 7: inserted, on 13 January 1988, by section 10 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
 *Amphetamine analogues*, in which the 1-amino-2-phenylethane nucleus carries any of the following radicals, either alone or in combination:
 

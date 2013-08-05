@@ -102,9 +102,9 @@
 - Section 12B(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(1) *serious offence*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(1) *specified drug offence* paragraph (a): amended, on 22 June 2005, by section 11 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 12B(2): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(2): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12B(3): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(3): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(5)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(5)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

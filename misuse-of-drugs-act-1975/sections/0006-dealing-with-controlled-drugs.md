@@ -50,16 +50,16 @@
 
 ## History
 
-- Section 6(1)(a): substituted, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
-- Section 6(2): substituted, on 16 October 1978, by section 3(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
+- Section 6(1)(a): replaced, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
+- Section 6(2): replaced, on 16 October 1978, by section 3(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(2A): inserted, on 16 October 1978, by section 4(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(3): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 6(4): substituted, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 6(4): replaced, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
 - Section 6(4): amended on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 6(4A): substituted, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 6(4A): replaced, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
 - Section 6(4A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(4A): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 6(6): substituted, on 22 June 2005, by section 8 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 6(6): replaced, on 22 June 2005, by section 8 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 6(7): repealed, on 22 June 2005, by section 8 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

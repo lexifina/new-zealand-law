@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 4A: substituted, on 15 November 2000, by section 4 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 4A: replaced, on 15 November 2000, by section 4 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 4A heading: amended, on 22 June 2005, by section 5(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4A(1): amended, on 22 June 2005, by section 5(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4A(2): amended, on 22 June 2005, by section 5(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

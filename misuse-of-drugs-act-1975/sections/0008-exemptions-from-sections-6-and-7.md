@@ -36,7 +36,7 @@
 
   - **(j)** any person who is licensed or otherwise permitted under this Act to cultivate a prohibited plant may possess any controlled drug derived from that plant in the manner and for the purposes expressed or implied in that authority:
 
-  - **(k)** any person who is permitted by or under this Act to possess a controlled drug may procure that drug from a person lawfully entitled to supply it, and may supply or use that drug in the manner and for the purposes expressed or implied in that authority.
+  - **(k)** any person who is permitted by or under this Act to possess a controlled drug may procure that drug from a person lawfully entitled to supply it, and may supply or use that drug in the manner and for the purposes expressed or implied in that authority:
 
   - **(l)** a person may, while entering or leaving New Zealand, possess a controlled drug required for treating the medical condition of the person or any other person in his or her care or control, if the quantity of drug is no greater than that required for treating the medical condition for 1 month, and the drug was—
 
@@ -74,17 +74,17 @@
 - Section 8(2)(a): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 8(2)(aa): inserted, on 28 August 1990, by section 14(2) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(2)(aa): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2)(b): substituted, on 22 October 2003, by section 3(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 8(2)(b): replaced, on 22 October 2003, by section 3(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 8(2)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2)(ba): inserted, on 28 August 1990, by section 14(3) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(2)(ba): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2)(da): inserted, on 28 August 1990, by section 14(4) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(2)(da): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2)(e): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)(f): substituted, on 1 July 1983, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 8(2)(f): replaced, on 1 July 1983, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
 - Section 8(2)(f): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 8(2)(g): substituted, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 8(2)(l): added, on 15 November 2000, by section 8 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 8(2)(g): replaced, on 1 July 1993, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
+- Section 8(2)(l): inserted, on 15 November 2000, by section 8 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 8(2A): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 8(2A)(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2B): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).

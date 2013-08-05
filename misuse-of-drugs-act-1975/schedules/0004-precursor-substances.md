@@ -30,7 +30,7 @@
 
 > Schedule 4 Part 1 clause 1 *Acetic anhydride*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
-> Schedule 4 Part 1 clause 1 *ephedrine*: repealed, on 8 September 2011, by section 10 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+> Schedule 4 Part 1 clause 1 *Ephedrine*: repealed, on 8 September 2011, by section 10 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 4 Part 1 clause 1 *Potassium permanganate*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
@@ -72,7 +72,7 @@ The salts of the substances listed in clause 1 (other than the salts of hydrochl
 
 ### Part 3
 
-> Schedule 4 Part 3: added, on 22 June 2005, by section 20 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+> Schedule 4 Part 3: inserted, on 22 June 2005, by section 20 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 ## *1*: *The following substances:*
 
@@ -86,4 +86,4 @@ The salts of the substances listed in clause 1 whenever the existence of such sa
 
 ## History
 
-- Schedule 4: added, on 12 May 1998, by section 12 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Schedule 4: inserted, on 12 May 1998, by section 12 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).

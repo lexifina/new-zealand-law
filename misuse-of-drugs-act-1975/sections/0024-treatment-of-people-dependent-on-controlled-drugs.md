@@ -70,7 +70,7 @@
 
 ## History
 
-- Section 24: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 24: replaced, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 24(1A): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 24(1A): amended, on 22 October 2003, by section 4(1) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 24(7)(a): amended, on 22 October 2003, by section 4(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).

@@ -49,14 +49,14 @@
 - Section 23(2)(ca): inserted, on 28 August 1990, by section 16(2) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 23(2)(ca): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(2)(d): amended, on 22 June 2005, by section 15 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 23(2)(e): added, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 23(2)(e): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(4): amended, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 23(5): substituted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 23(5): replaced, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(5A): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(6): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(6): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(6): amended, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 23(7): added, on 28 August 1990, by section 16(3) of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 23(7): inserted, on 28 August 1990, by section 16(3) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 23(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(7): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

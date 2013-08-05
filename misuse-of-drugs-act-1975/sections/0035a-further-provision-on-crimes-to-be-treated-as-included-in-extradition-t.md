@@ -14,4 +14,4 @@
 - Section 35A(1): amended, on 22 June 2005, by section 17 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 35A(1): amended, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
 - Section 35A(2): amended, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
-- Section 35A(3): substituted, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
+- Section 35A(3): replaced, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).

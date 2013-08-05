@@ -15,11 +15,10 @@
 ## History
 
 - Section 11(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 11(1)(c): substituted, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 11(1)(c): replaced, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 11(1)(c): amended, on 1 July 2013, by section 4(1)(a) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(1)(c): amended, on 1 July 2013, by section 4(1)(b) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(2): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 11(3): amended, on 1 July 2013, by section 4(2)(a) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(3): amended, on 1 July 2013, by section 4(2)(b) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(3): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 11(3): amended, on 1 September 1995, by section 4(3) of the Crimes Amendment Act 1995 (1995 No 49).

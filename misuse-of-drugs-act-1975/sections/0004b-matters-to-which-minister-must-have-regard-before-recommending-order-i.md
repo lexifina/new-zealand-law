@@ -43,5 +43,5 @@
 - Section 4B: inserted, on 15 November 2000, by section 4 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 4B heading: amended, on 22 June 2005, by section 6(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4B(2): amended, on 22 June 2005, by section 6(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4B(3): added, on 22 June 2005, by section 6(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4B(4): added, on 22 June 2005, by section 6(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4B(3): inserted, on 22 June 2005, by section 6(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4B(4): inserted, on 22 June 2005, by section 6(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

@@ -22,7 +22,7 @@
 
 > Schedule 2 Part 1 clause 1 *Amphetamine*: inserted, on 9 September 2005, by clause 4(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
-> Schedule 2 Part 1 clause 1 *Cannabis*: substituted, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
+> Schedule 2 Part 1 clause 1 *Cannabis*: replaced, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
 
 > Schedule 2 Part 1 clause 1 *Cocaine*: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
@@ -30,7 +30,7 @@
 
 > Schedule 2 Part 1 clause 1 *Methcathinone*: inserted, on 30 May 2003, by clause 5(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-> Schedule 2 Part 1 clause 1 *Tetrahydrocannabinols*: added, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+> Schedule 2 Part 1 clause 1 *Tetrahydrocannabinols*: inserted, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 ## *2*
 
@@ -74,7 +74,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 - **(d)** any substance, preparation, or mixture containing any proportion of GHB or any substance referred to in any of paragraphs (a) to (c).
 
-> Schedule 2 Part 1 clause 6: added, on 31 May 2002, by clause 3(1) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
+> Schedule 2 Part 1 clause 6: inserted, on 31 May 2002, by clause 3(1) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 ### Part 2
 
@@ -118,7 +118,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **Pyrovalerone** (1-(4-methylphenyl)-2-(1-pyrrolidinyl)-1-pentanone).
 
-> Schedule 2 Part 2 clause 1: substituted, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+> Schedule 2 Part 2 clause 1: replaced, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
 > Schedule 2 Part 2 clause 1 *Amphetamine*: repealed, on 9 September 2005, by clause 4(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
@@ -136,7 +136,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 > Schedule 2 Part 2 clause 1 *4-methylthioamphetamine*: inserted, on 30 May 2003, by clause 5(3) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-> Schedule 2 Part 2 clause 1 *Norpseudoephedrine*: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+> Schedule 2 Part 2 clause 1 *Norpseudoephedrine*: replaced, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 2 Part 2 clause 1 *Pseudoephedrine*: inserted, on 8 September 2011, by section 8 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
@@ -330,7 +330,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Phendimetrazine** (3,4-dimethyl-2-phenylmorpholine)
 
-**1-phenethyl-4-phenyl-4-piperidinol**.
+**1-phenethyl-4-phenyl-4-piperidinol**
 
 **Phenmetrazine** (3-methyl-2-phenylmorpholine)
 
