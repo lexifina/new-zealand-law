@@ -67,7 +67,7 @@
 
 ### Part 2: Tenure reviews
 
-> Heading: amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+> Heading: amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
 
 *General*
