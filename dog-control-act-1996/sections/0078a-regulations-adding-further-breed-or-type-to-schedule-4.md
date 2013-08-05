@@ -8,8 +8,9 @@
 
 - **(2)** An Order in Council made under subsection (1) may not come into force except in accordance with a commencement order made under section 78B.
 
-- **(3)** Sections 5 to 10 of the Regulations (Disallowance) Act 1989 do not apply to any Order in Council made under subsection (1).
+- **(3)** An order made under subsection (1) is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 78A: inserted, on 1 December 2003, by section 46 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 78A(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
