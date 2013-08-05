@@ -80,7 +80,7 @@
 
   - **(b)** in relation to any money it acquires in exchange or part exchange for that asset, as if that money has been paid to the organisation under a levy order as levy.
 
-- **(4)** Every levy order, and every order under section 13(2), shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(4)** Levy orders and orders made under section 13(2) are legislative instruments and disallowable instruments for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
@@ -90,3 +90,4 @@
 - Section 2(1) *support referendum*: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) *supporter*: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) *thing*: inserted, on 15 December 1995, by section 2 of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 2(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

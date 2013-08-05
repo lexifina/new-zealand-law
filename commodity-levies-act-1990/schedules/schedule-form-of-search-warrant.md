@@ -1,5 +1,7 @@
 # Schedule: Form of search warrant
 
+*[repealed]*
+
 *Made under s 19(1)*
 
 ## History

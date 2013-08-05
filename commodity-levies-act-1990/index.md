@@ -39,4 +39,4 @@
 
 ### Schedules
 
-- [Schedule: Form of search warrant](schedules/schedule-form-of-search-warrant.md)
+- [Schedule: Form of search warrant](schedules/schedule-form-of-search-warrant.md) *(repealed)*
