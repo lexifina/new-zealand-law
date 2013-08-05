@@ -40,7 +40,7 @@
 
 - **(8)** In this section **registered superannuation scheme** means any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
 
-- **(9)** Every determination to which subsection (1) or subsection (2) applies shall be deemed to be a regulation for the purposes of the Acts and Regulations Publication Act 1989 but not for the purposes of the Regulations (Disallowance) Act 1989.
+- **(9)** A determination to which subsection (1) or (2) applies is a legislative instrument for the purposes of the Legislation Act 2012, but is not required to be presented to the House of Representatives under section 41 of that Act and is not a disallowable instrument for the purposes of that Act.
 
 ## History
 
@@ -57,3 +57,4 @@
 - Section 12B(2)(b): substituted, on 1 October 1995, by section 32(2) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12B(3): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(5): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12B(9): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
