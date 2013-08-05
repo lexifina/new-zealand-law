@@ -1,7 +1,7 @@
 # Section 11I: Food standards subject to disallowance
 
-Every food standard is hereby deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989, but shall not be a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+A food standard is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
-- Section 11I: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+- Section 11I: replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
