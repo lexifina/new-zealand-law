@@ -81,7 +81,7 @@ For the purpose of giving effect to an agreement entered into under the provisio
 
   - **(c)** fix the fees payable for any fishing licence.
 
-- **(12)** Any notice made under subsection (11) shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(12)** A notice made under subsection (11) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
@@ -101,4 +101,4 @@ For the purpose of giving effect to an agreement entered into under the provisio
 - Section 14(9)(d): amended, on 15 October 1950, pursuant to section 269(1) of the Harbours Act 1950 (1950 No 34).
 - Section 14(10): amended, on 1 September 1978, pursuant to section 16(2) of the Maori Purposes Act 1975 (1975 No 135).
 - Section 14(11): inserted, on 2 September 1996, by section 2 of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 1996 (1996 No 152).
-- Section 14(12): inserted, on 2 September 1996, by section 2 of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 1996 (1996 No 152).
+- Section 14(12): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
