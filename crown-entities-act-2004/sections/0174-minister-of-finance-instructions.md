@@ -12,6 +12,10 @@
 
 - **(4)** The Minister of Finance may exempt any Crown entities, or categories or types of Crown entities, from provisions of any instruction, and may amend or revoke that exemption in the same way.
 
-- **(5)** The instructions are regulations for the purpose of the Regulations (Disallowance) Act 1989 but not the Acts and Regulations Publication Act 1989.
+- **(5)** The instructions are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(6)** The Minister must notify the instruction in the *Gazette*, and publish it on the Internet, as soon as practicable after issuing it.
+
+## History
+
+- Section 174(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
