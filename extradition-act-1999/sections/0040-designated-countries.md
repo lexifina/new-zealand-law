@@ -38,8 +38,9 @@
 
   - **(b)** the Order in Council ceases to have effect when the treaty ceases to be in force.
 
-- **(7)** An Order in Council made under this section is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(7)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 40(2): amended, on 18 June 2002, by section 4 of the Extradition Amendment Act 2002 (2002 No 21).
+- Section 40(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
