@@ -6,7 +6,7 @@
 
 - **(3)** The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
 
-- **(4)** Every emergency rule is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation or an instrument for the purposes of the Acts and Regulations Publication Act 1989.
+- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
@@ -14,3 +14,4 @@
 - Section 162(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 162(2): amended, on 10 May 2011, by section 84 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 162(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 162(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

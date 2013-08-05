@@ -40,12 +40,14 @@
 
 - **(6)** All material incorporated by reference under subsection (1) or (2) must be made available at the Agency for inspection by the public free of charge.
 
-- **(7)** The Acts and Regulations Publication Act 1989 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+- **(7)** The Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
 
-- **(8)** Nothing in section 4 of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+- **(8)**
 
 - **(9)** Subsections (1) to (8) do not affect the application of sections 22 to 25 of the Standards Act 1988.
 
 ## History
 
 - Section 165: substituted, on 10 May 2011, by section 86 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 165(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 165(8): repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

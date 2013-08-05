@@ -842,7 +842,7 @@
 
 - **(1A)** If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
 
-- **(2)** A notice or replacement notice given by any Minister in the *Gazette* for any purpose specified in subsection (1) or in section 75A(5), and a corresponding notice given under any former enactment and continued in force by this Act, is a regulation for the purposes of the Acts and Regulations Publication Act 1989 and may be amended from time to time, or revoked or replaced, by the responsible Minister in the same manner.
+- **(2)** A notice or replacement notice given by any Minister in the *Gazette* for any purpose specified in subsection (1) or in section 75A(5), and a corresponding notice given under any former enactment and continued in force by this Act, is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and may be amended from time to time, or revoked or replaced, by the responsible Minister in the same manner.
 
 - **(3)** A notice or replacement notice under subsection (1) that is given by the Minister of Police in the *Gazette* for the purposes of approving a kind of device or a test may—
 
@@ -1028,6 +1028,7 @@
 - Section 2(1) *work time*: substituted, on 10 May 2011, by section 4(16) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *zero alcohol licence*: added, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1A): inserted, on 1 October 2007, by section 4(13) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(2): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 2(2): amended, on 10 May 2011, by section 4(19) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(2): amended, on 10 May 2011, by section 4(20) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(2): amended, on 29 December 2001, by section 4(4) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
