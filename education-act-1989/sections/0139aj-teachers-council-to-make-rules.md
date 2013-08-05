@@ -34,8 +34,9 @@
 
   - **(d)** the Teachers Council must take all reasonable steps to ensure that those affected by the rules hear of them and are able to obtain copies of them.
 
-- **(5)** Rules made under this section are regulations for the purposes of the Regulations (Disallowance) Act 1989.
+- **(5)** Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 139AJ: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AJ(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

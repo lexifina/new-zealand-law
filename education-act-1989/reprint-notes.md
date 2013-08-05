@@ -25,6 +25,8 @@ Education Amendment Act 2013
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 114, 129
 
+Legislation Act 2012 (2012 No 119): section 77(3)
+
 Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012
 
 Education (Extension of Application Period) Order 2012 (SR 2012/204): clause 3

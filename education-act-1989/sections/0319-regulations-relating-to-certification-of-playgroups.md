@@ -34,8 +34,9 @@
 
   - **(b)** different standards.
 
-- **(3)** Criteria prescribed by the Minister for use in assessing compliance with minimum standards imposed by regulations made under this section are deemed to be regulations for the purposes of the Regulations (Disallowance) Act 1989 but not for the purposes of the Acts and Regulations Publication Act 1989.
+- **(3)** Criteria prescribed by the Minister for use in assessing compliance with minimum standards imposed by regulations made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 319: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 319(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -1465,6 +1465,7 @@
 - [Section 317: Regulations relating to licensing](sections/0317-regulations-relating-to-licensing.md)
 - [Section 318: Playgroups may be certificated](sections/0318-playgroups-may-be-certificated.md)
 - [Section 319: Regulations relating to certification of playgroups](sections/0319-regulations-relating-to-certification-of-playgroups.md)
+- [Section 319AA: Application of Legislation Act 2012 to certain material incorporated by reference](sections/0319aa-application-of-legislation-act-2012-to-certain-material-incorporated-b.md)
 
 *Powers of entry and inspection*
 
