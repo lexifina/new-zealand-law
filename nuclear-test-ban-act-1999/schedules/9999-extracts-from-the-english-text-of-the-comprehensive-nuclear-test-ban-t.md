@@ -1,44 +1,41 @@
-# Schedule: Extracts from the English text of the Comprehensive Nuclear-Test-Ban Treaty
+# Schedule : Extracts from the English text of the Comprehensive Nuclear-Test-Ban Treaty
 
 *Made under s 2(1)*
 
-| *Contents* |
-| --- |
-| [*This table is not part of the Treaty and is included for convenience*] |
+### Contents
 
-|  |  |  | *Page* |
-| --- | --- | --- | --- |
-|  | Preamble |  | 16 |
-| 1. | Basic obligations |  | 17 |
-| 2. | The Organization |  | 18 |
-| 3. | National implementation measures |  | 31 |
-| 4. | Verification |  | 32 |
-| 5. | Measures to redress a situation and to ensure compliance including sanctions |  | 51 |
-| 6. | Settlement of disputes |  | 52 |
-| 7. | Amendments |  | 53 |
-| 8. | Review of the Treaty |  | 55 |
-| 9. | Duration and withdrawal |  | 56 |
-| 10. | Status of the Protocol and the Annexes |  | 56 |
-| 11. | Signature |  | 57 |
-| 12. | Ratification |  | 57 |
-| 13. | Accession |  | 57 |
-| 14. | Entry into force |  | 57 |
-| 15. | Reservations |  | 58 |
-| 16. | Depositary |  | 58 |
-| 17. | Authentic texts |  | 58 |
-| Annex 1 to the Treaty – List of States pursuant to Article II, paragraph 28 |  | 59 |  |
-| Annex 2 to the Treaty – List of States pursuant to Article XIV |  | 60 |  |
-|  |  |  |  |
-| Protocol |  | 61 |  |
-| 1. | The International Monitoring System and International Data Centre functions |  | 61 |
-| 2. | On-site inspections |  | 69 |
-| 3. | Confidence-building measures |  | 95 |
-| Annex 1 to the Protocol (*extracts only*) – Tables listing stations and laboratories |  | 96 |  |
-| Annex 2 to the Protocol – List of characterization parameters for International Data Centre standard event screening |  | 98 |  |
-|  |  |  |  |
+*[*This table is not part of the Treaty and is included for convenience*]*
 
-| *The Comprehensive Nuclear-Test-Ban Treaty* |
-| --- |
+|  | Preamble |  |
+| --- | --- | --- |
+| 1. | Basic obligations |  |
+| 2. | The Organization |  |
+| 3. | National implementation measures |  |
+| 4. | Verification |  |
+| 5. | Measures to redress a situation and to ensure compliance including sanctions |  |
+| 6. | Settlement of disputes |  |
+| 7. | Amendments |  |
+| 8. | Review of the Treaty |  |
+| 9. | Duration and withdrawal |  |
+| 10. | Status of the Protocol and the Annexes |  |
+| 11. | Signature |  |
+| 12. | Ratification |  |
+| 13. | Accession |  |
+| 14. | Entry into force |  |
+| 15. | Reservations |  |
+| 16. | Depositary |  |
+| 17. | Authentic texts |  |
+| Annex 1 to the Treaty – List of States pursuant to Article II, paragraph 28 |  |  |
+| Annex 2 to the Treaty – List of States pursuant to Article XIV |  |  |
+|  |  |  |
+| Protocol |  |  |
+| 1. | The International Monitoring System and International Data Centre functions |  |
+| 2. | On-site inspections |  |
+| 3. | Confidence-building measures |  |
+| Annex 1 to the Protocol (*extracts only*) – Tables listing stations and laboratories |  |  |
+| Annex 2 to the Protocol – List of characterization parameters for International Data Centre standard event screening |  |  |
+
+### *The Comprehensive Nuclear-Test-Ban Treaty*
 
 ### Preamble
 

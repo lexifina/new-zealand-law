@@ -85,4 +85,4 @@
 
 ### Schedules
 
-- [Schedule: Extracts from the English text of the Comprehensive Nuclear-Test-Ban Treaty](schedules/schedule-extracts-from-the-english-text-of-the-comprehensive-nuclear-test-ban-t.md)
+- [Schedule : Extracts from the English text of the Comprehensive Nuclear-Test-Ban Treaty](schedules/9999-extracts-from-the-english-text-of-the-comprehensive-nuclear-test-ban-t.md)
