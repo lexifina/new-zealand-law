@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 221: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 221: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 221(2): substituted, on 8 December 2009, by section 80 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

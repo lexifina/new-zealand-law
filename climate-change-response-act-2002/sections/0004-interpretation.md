@@ -168,7 +168,7 @@
 
   **eligible agricultural activity** means an activity or subclass of an activity listed in Part 5 of Schedule 3 in respect of which a person is required to surrender units for emissions under this Act
 
-  **eligible industrial activity** means an activity that is specified as an eligible industrial activity in regulations made under section 161A
+  **eligible industrial activity** means an activity that is specified as an eligible industrial activity in regulations made under section 161A
 
   **eligible land** means pre-1990 forest land (other than land that has been declared to be exempt land under section 183 or 184)
 
@@ -658,51 +658,51 @@
 
 ## History
 
-- Section 4(1) *account number*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *account number*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *agency*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *allocate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *allocation plan*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *allocation plan*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *allocation plan*: amended, on 8 December 2009, by section 8(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *animal material*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *animal product*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *animal material*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *animal product*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *animal welfare export certificate*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *annual financial statements of the Government*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *approved overseas unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *assigned amount unit*: amended, on 26 September 2008, by section 6(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *associated person*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *approved overseas unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *assigned amount unit*: amended, on 26 September 2008, by section 6(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *associated person*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Australian eligible industrial activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *cancel*: substituted, on 26 September 2008, by section 6(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *carbon accounting area*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *cancel*: substituted, on 26 September 2008, by section 6(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carbon accounting area*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carbon accounting area* paragraph (b): amended, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *carbon accounting area* paragraph (c): added, on 8 December 2009, by section 8(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *carbon dioxide equivalent*: amended, on 1 January 2013, by section 7(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *carbon dioxide equivalent*: amended, on 26 September 2008, by section 6(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carbon dioxide equivalent*: amended, on 26 September 2008, by section 6(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carbon equivalence*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(a) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(b) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *carry-over*: amended, on 1 August 2003, by section 5(1)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *certified emission reduction unit*: amended, on 26 September 2008, by section 6(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(a) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(b) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carry-over*: amended, on 1 August 2003, by section 5(1)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *certified emission reduction unit*: amended, on 26 September 2008, by section 6(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *chief executive*: substituted, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *chief executive responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 4(1) *clean development mechanism project*: amended, on 1 August 2003, by section 5(1)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *clean development mechanism project*: amended, on 1 August 2003, by section 5(1)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *clear*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *coal*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *commitment period*: repealed, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *commitment period reserve*: amended, on 26 September 2008, by section 6(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *commitment period reserve* paragraph (b): amended, on 26 September 2008, by section 6(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *commitment period*: repealed, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *commitment period reserve*: amended, on 26 September 2008, by section 6(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *commitment period reserve* paragraph (b): amended, on 26 September 2008, by section 6(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *consolidated group*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *Convention*: substituted, on 8 December 2009, by section 8(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *conversion account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *convert*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *Crown conservation contract*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *conversion account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *convert*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Crown conservation contract*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Crown holding account*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *Crown land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *dairy processing*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *deforest*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Crown land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *dairy processing*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *deforest*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *designated operational entity*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *disposal facility*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *dispose*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *document*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *disposal facility*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *dispose*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *document*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *draft allocation plan*: repealed, on 8 December 2009, by section 8(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *electrical switchgear*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *eligible activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -710,117 +710,117 @@
 - Section 4(1) *eligible industrial activity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *eligible land*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *eligible person*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *emission reduction unit*: amended, on 26 September 2008, by section 6(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *emissions*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *emission reduction unit*: amended, on 26 September 2008, by section 6(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *emissions*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *emissions return*: replaced, on 1 January 2013, by section 7(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *entity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *entity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Environmental Protection Authority* or *EPA*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 4(1) *executive board*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *exempt land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *exotic forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *expire* or *expiry*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *export*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *farm dairy*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *executive board*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *exempt land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *exotic forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *expire* or *expiry*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *export*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *farm dairy*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *financial year*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *first commitment period*: inserted, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *first commitment period*: inserted, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *fishing allocation plan*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *Food Standards Code*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Food Standards Code*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest land* paragraph (a): amended, on 8 December 2009, by section 8(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *forest land* paragraph (c)(i): amended, on 8 December 2009, by section 8(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *forest land* paragraph (c)(ii): amended, on 8 December 2009, by section 8(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest species*: amended, on 8 December 2009, by section 8(10) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *fugitive coal seam gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *goods*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *goods levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *group*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *import*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *group*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *import*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *importer*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *independent transaction log*: repealed, on 26 September 2008, by section 6(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *indigenous forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *initial assigned amount*: amended, on 26 September 2008, by section 6(13) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *international transaction log*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *independent transaction log*: repealed, on 26 September 2008, by section 6(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *indigenous forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *initial assigned amount*: amended, on 26 September 2008, by section 6(13) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *international transaction log*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *inventory agency*: substituted, on 5 December 2011, by section 4(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 4(1) *Kyoto units*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Kyoto units*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *landowner*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *landowner* paragraph (a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 4(1) *leviable goods*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *leviable motor vehicle*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *levy year*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1): *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 4(1) *long-term certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *long-term certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *long-term certified emission reduction unit*: amended, on 26 September 2008, by section 6(15) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *Maori land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1): *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4(1) *long-term certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *long-term certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *long-term certified emission reduction unit*: amended, on 26 September 2008, by section 6(15) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Maori land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *member*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *merchantable timber*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *mining*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *merchantable timber*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *mining*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Minister*: substituted, on 5 December 2011, by section 4(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Minister responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 4(1) *Minister responsible for the inventory agency*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *Minister responsible for the Registry*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Minister responsible for the inventory agency*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Minister responsible for the Registry*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *motor vehicle*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *motor vehicle levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *natural gas*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *natural gas*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *New Zealand Customs Service* and *the Customs*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *New Zealand unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *New Zealand unit*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *nominated entity*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *obligation fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *obligation jet fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *obligation fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *obligation jet fuel*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *offsetting forest land*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *operating*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *overseas registry* paragraph (c): added, on 26 September 2008, by section 6(16) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *participant*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *post-1989 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *operating*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *overseas registry* paragraph (c): added, on 26 September 2008, by section 6(16) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *participant*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *post-1989 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *post-1989 forest land* paragraph (b): amended, on 8 December 2009, by section 8(11) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *post-1989 forest land* paragraph (ca): inserted, on 1 January 2013, by section 7(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *post-1989 forest land* paragraph (cb): inserted, on 1 January 2013, by section 7(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *pre-1990 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *pre-1990 forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *pre-1990 forest land allocation plan*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *pre-1990 offsetting forest land*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *previous commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *primary representative*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *primary representative*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Protocol*: substituted, on 8 December 2009, by section 8(12) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *provisional allocation*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *public notice*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *recover*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *recycle*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *public notice*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *recover*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *recycle*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *registered*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *registered forestry right*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *registered lease*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *registered forestry right*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *registered lease*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Registrar*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Registrar of Motor Vehicles*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *relevant commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *relevant commitment period* paragraph (b): amended, on 26 September 2008, by section 6(17) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *removal activity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *removal unit* paragraph (b): amended, on 26 September 2008, by section 6(18) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *removals*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *representative identifier*: repealed, on 26 September 2008, by section 6(19) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *retire*: substituted, on 26 September 2008, by section 6(20) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *retirement account*: amended, on 26 September 2008, by section 6(21) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *reuse*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *relevant commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *relevant commitment period* paragraph (b): amended, on 26 September 2008, by section 6(17) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *removal activity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *removal unit* paragraph (b): amended, on 26 September 2008, by section 6(18) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *removals*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *representative identifier*: repealed, on 26 September 2008, by section 6(19) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *retire*: substituted, on 26 September 2008, by section 6(20) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *retirement account*: amended, on 26 September 2008, by section 6(21) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *reuse*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *solid biofuel*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *specified synthetic greenhouse gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *subsequent commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *surrender*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *surrender account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *surrender*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *surrender account*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *synthetic greenhouse gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *synthetic greenhouse gas levy* or *levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *temporary certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *temporary certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 4(1) *temporary certified emission reduction unit*: amended, on 26 September 2008, by section 6(22) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *temporary certified emission reduction replacement account*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *temporary certified emission reduction unit*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *temporary certified emission reduction unit*: amended, on 26 September 2008, by section 6(22) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *tree weed*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *tree weed spread*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *unincorporated body*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *unit*: substituted, on 26 September 2008, by section 6(23) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *unit*: substituted, on 26 September 2008, by section 6(23) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *usual rotation period*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *waste*: substituted, on 8 December 2009, by section 8(13) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *year*: added, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(3): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(4): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *year*: added, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(3): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(4): added, on 26 September 2008, by section 6(24) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(5): substituted, on 8 December 2009, by section 8(14) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(6): inserted, on 1 January 2013, by section 7(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(7): inserted, on 1 January 2013, by section 7(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

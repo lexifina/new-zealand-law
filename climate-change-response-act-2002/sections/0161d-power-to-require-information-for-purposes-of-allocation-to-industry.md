@@ -8,9 +8,9 @@
 
   - **(c)** specify in respect of the activity—
 
-    - **(i)** the emissions that must be included in any information provided under paragraph (e) (the *included emissions*); and
+    - **(i)** the emissions that must be included in any information provided under paragraph (e) (the **included emissions**); and
 
-    - **(ii)** the emissions that may not be included in any information provided under paragraph (e) (the *excluded emissions*):
+    - **(ii)** the emissions that may not be included in any information provided under paragraph (e) (the **excluded emissions**):
 
   - **(d)** specify the financial years for which information must be provided under paragraph (e):
 
@@ -58,7 +58,7 @@
 
   - **(d)** whether any matter should be considered by a review under section 160.
 
-- **(4)** A *Gazette* notice under subsection (1) is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but not for the purposes of the Acts and Regulations Publication Act 1989.
+- **(4)** A *Gazette* notice under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(5)** Following the provision of information by any person in accordance with subsection (1)(e), the Minister may give notice to the person—
 
@@ -77,3 +77,4 @@
 ## History
 
 - Section 161D: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161D(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

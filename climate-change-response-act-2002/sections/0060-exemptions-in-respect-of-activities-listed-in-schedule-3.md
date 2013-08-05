@@ -54,7 +54,7 @@
 
 ## History
 
-- Section 60: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 60: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 60(1)(a): amended, on 8 December 2009, by section 27(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 60(1)(b): amended, on 8 December 2009, by section 27(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 60(1)(c): amended, on 8 December 2009, by section 27(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -52,19 +52,19 @@
 
 ## History
 
-- Section 7(1)(a)(v): added, on 19 November 2007, by section 6(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 7(1)(a)(vi): added, on 19 November 2007, by section 6(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(a)(v): added, on 19 November 2007, by section 6(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(a)(vi): added, on 19 November 2007, by section 6(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 7(1)(a)(vii): added, on 26 September 2008, by section 7(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 7(1)(a)(viii): added, on 26 September 2008, by section 7(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 7(1)(b): substituted, on 19 November 2007, by section 6(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 7(1)(d): substituted, on 19 November 2007, by section 6(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 7(1)(d): amended, on 26 September 2008, by section 7(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 7(1)(d): amended, on 26 September 2008, by section 7(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 7(1)(da): inserted, on 19 November 2007, by section 6(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(b): substituted, on 19 November 2007, by section 6(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(d): substituted, on 19 November 2007, by section 6(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(d): amended, on 26 September 2008, by section 7(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 7(1)(d): amended, on 26 September 2008, by section 7(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 7(1)(da): inserted, on 19 November 2007, by section 6(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 7(1)(db): inserted, on 1 January 2013, by section 10 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 7(1)(e): substituted, on 19 November 2007, by section 6(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 7(1)(e): amended, on 26 September 2008, by section 7(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 7(2): added, on 19 November 2007, by section 6(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(e): substituted, on 19 November 2007, by section 6(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(e): amended, on 26 September 2008, by section 7(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 7(2): added, on 19 November 2007, by section 6(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 7(2)(b): substituted, on 26 September 2008, by section 7(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 7(2)(c): added, on 26 September 2008, by section 7(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 7(3): added, on 19 November 2007, by section 6(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(2)(c): added, on 26 September 2008, by section 7(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 7(3): added, on 19 November 2007, by section 6(5) of the Climate Change Response Amendment Act 2006 (2006 No 59).

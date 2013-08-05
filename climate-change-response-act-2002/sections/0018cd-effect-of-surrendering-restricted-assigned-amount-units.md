@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 18CD: inserted, on 26 September 2008, by section 20 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18CD: inserted, on 26 September 2008, by section 20 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 18CD(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 18CD(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 18CD(3)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

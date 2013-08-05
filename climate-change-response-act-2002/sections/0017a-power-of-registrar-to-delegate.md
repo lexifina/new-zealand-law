@@ -12,7 +12,7 @@
 
 - **(6)** Every delegation under this section, until revoked, continues in force according to its tenor, even if the Registrar by whom it was made has ceased to hold office.
 
-- **(7)** For the purposes of this section, *State services* has the same meaning as in section 2 of the State Sector Act 1988.
+- **(7)** For the purposes of this section, **State services** has the same meaning as in section 2 of the State Sector Act 1988.
 
 ## History
 

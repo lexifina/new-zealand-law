@@ -48,7 +48,7 @@
 
 ## History
 
-- Section 137: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 137: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 137(1): substituted, on 8 December 2009, by section 46(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 137(1)(a)(i): amended, on 1 January 2013, by section 54(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 137(1)(a)(ii): amended, on 1 January 2013, by section 54(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

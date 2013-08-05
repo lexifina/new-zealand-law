@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 23A: inserted, on 26 September 2008, by section 27 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 23A: inserted, on 26 September 2008, by section 27 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

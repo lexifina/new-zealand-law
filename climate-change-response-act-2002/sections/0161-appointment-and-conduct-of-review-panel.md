@@ -1,6 +1,6 @@
 # Section 161: Appointment and conduct of review panel
 
-- **(1)** If the Minister appoints a review panel under section 160, the Minister must—
+- **(1)** If the Minister appoints a review panel under section 160, the Minister must—
 
   - **(a)** ensure that there are a minimum of 3 and a maximum of 7 members; and
 

@@ -98,7 +98,7 @@
 
 ## History
 
-- Section 30G: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30G: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 30G(1)(p): inserted, on 1 January 2013, by section 16 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 30G(1)(q): inserted, on 1 January 2013, by section 16 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 30G(3A): inserted, on 5 December 2011, by section 9 of the Climate Change Response Amendment Act 2011 (2011 No 15).

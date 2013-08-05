@@ -8,7 +8,7 @@
 
     - **(i)** landowners, or former landowners, of eligible land who are eligible persons; or
 
-    - **(ii)** a person appointed in accordance with section 73 to hold any New Zealand units allocated in respect of the eligible land specified in paragraph (b)(i)(A); and
+    - **(ii)** a person appointed in accordance with section 73 to hold any New Zealand units allocated in respect of the eligible land specified in paragraph (b)(i)(A); and
 
   - **(b)** an allocation of New Zealand units of—
 
@@ -40,7 +40,7 @@
 
     - **(ii)** 24 units for each hectare of eligible land after 31 December 2012; and
 
-  - **(c)** a person allocated 60 units for each hectare of eligible land in accordance with subsection (2)(b)(iii) receives—
+  - **(c)** a person allocated 60 units for each hectare of eligible land in accordance with subsection (2)(b)(iii) receives—
 
     - **(i)** 23 units for each hectare of eligible land by 31 December 2012; and
 

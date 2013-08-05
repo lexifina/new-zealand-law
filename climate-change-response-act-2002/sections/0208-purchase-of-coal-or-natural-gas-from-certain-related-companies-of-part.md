@@ -8,7 +8,7 @@
 
   - **(c)** another wholly owned subsidiary of a holding company of which a participant who mines coal or natural gas is the wholly owned subsidiary.
 
-- **(2)** In subsection (1), *subsidiary* and *holding company* have the same meaning as in section 5 of the Companies Act 1993.
+- **(2)** In subsection (1), **subsidiary** and **holding company** have the same meaning as in section 5 of the Companies Act 1993.
 
 ## History
 

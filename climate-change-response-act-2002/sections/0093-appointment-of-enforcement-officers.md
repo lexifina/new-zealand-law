@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 93: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 93: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 93(1): substituted, on 5 December 2011, by section 15(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 93(2): substituted, on 5 December 2011, by section 15(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 93(3): substituted, on 5 December 2011, by section 15(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).

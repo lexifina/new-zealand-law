@@ -1,6 +1,6 @@
 # Section 74: Allocation to owners of fishing quota
 
-- **(1)** The Minister must recommend to the Governor-General that an allocation plan be issued under section 70 in relation to fishing.
+- **(1)** The Minister must recommend to the Governor-General that an allocation plan be issued under section 70 in relation to fishing.
 
 - **(2)** The fishing allocation plan must provide for—
 

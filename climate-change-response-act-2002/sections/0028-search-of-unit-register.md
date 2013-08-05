@@ -4,4 +4,4 @@ A person may, by using the form and paying the fees (if any) prescribed by regul
 
 ## History
 
-- Section 28: substituted, on 14 November 2006, by section 23 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 28: substituted, on 14 November 2006, by section 23 of the Climate Change Response Amendment Act 2006 (2006 No 59).

@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 30B: inserted, on 14 November 2006, by section 24 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 30B: inserted, on 14 November 2006, by section 24 of the Climate Change Response Amendment Act 2006 (2006 No 59).

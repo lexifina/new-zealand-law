@@ -20,7 +20,7 @@
 
   - **(c)** the intended time frame for any allocation of New Zealand units, or the sale of New Zealand units and the method of sale.
 
-- **(3)** The Minister must present a copy of the report under section 160(7)(b) to the House of Representatives before notice may be given under this section.
+- **(3)** The Minister must present a copy of the report under section 160(7)(b) to the House of Representatives before notice may be given under this section.
 
 - **(4)** The Minister must ensure that a copy of any notice given under subsection (1) is accessible via the Internet site of the EPA.
 

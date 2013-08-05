@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 54: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 54: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 54(1)(a)(i): amended, on 8 December 2009, by section 22(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 54(1)(b)(ii): amended, on 8 December 2009, by section 22(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 54(2): amended, on 8 December 2009, by section 22(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

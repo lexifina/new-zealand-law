@@ -80,5 +80,5 @@ Purchasing natural gas from 1 or more participants who mine natural gas where th
 
 ## History
 
-- Schedule 4: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Schedule 4: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Schedule 4 heading: amended, on 8 December 2009, by section 86(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -28,7 +28,7 @@
 
 - **(5)** If an entity referred to in section 150(2) has elected by notice under subsection (1) to join a consolidated group, that entity must be treated for the purposes of this Part as being a member of that consolidated group from the date of receipt by the EPA of the notice, or from any later date that may be specified in the notice.
 
-- **(6)** An entity may, if the entity elects to be treated as a member of a consolidated group on and after the date the entity is registered as a participant in respect of an activity, give notice to the EPA under subsection (1)—
+- **(6)** An entity may, if the entity elects to be treated as a member of a consolidated group on and after the date the entity is registered as a participant in respect of an activity, give notice to the EPA under subsection (1)—
 
   - **(a)** at the same time as giving notice to the EPA under section 56 in respect of that activity; or
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 151: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 151: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 151(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(2)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 151(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

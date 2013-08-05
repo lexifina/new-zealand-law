@@ -1,6 +1,6 @@
 # Section 171: Proof of material incorporated by reference
 
-- **(1)** A copy of any material incorporated by reference in regulations, including any amendment to, or replacement of, the material (*material*) must be—
+- **(1)** A copy of any material incorporated by reference in regulations, including any amendment to, or replacement of, the material (**material**) must be—
 
   - **(a)** certified as a correct copy of the material by the chief executive; and
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 171: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 171: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

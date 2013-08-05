@@ -10,5 +10,5 @@ Every person to whom section 99(1) applies who knowingly acts in contravention o
 
 ## History
 
-- Section 130: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 130: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 130: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

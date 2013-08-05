@@ -14,7 +14,7 @@
 
     - **(i)** the person is considering entering into a transaction described in section 192(1)(a) or (b); or
 
-    - **(ii)** the expiry of an interest referred to in section 192(1)(c) is imminent; or
+    - **(ii)** the expiry of an interest referred to in section 192(1)(c) is imminent; or
 
     - **(iii)** within 20 working days of applying under section 188(3)(a)(i) to remove a carbon accounting area from the land in respect of which the person is recorded as carrying out an activity listed in Part 1 of Schedule 4 or being removed from the register as a participant in respect of all the land in respect of an activity listed in Part 1 of Schedule 4, the person applies to—
 
@@ -166,7 +166,7 @@
 
 ## History
 
-- Section 189: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 189: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 189(2)(c): amended, on 8 December 2009, by section 65(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(2)(d): added, on 8 December 2009, by section 65(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(2)(d)(iii): amended, on 1 January 2013, by section 86(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

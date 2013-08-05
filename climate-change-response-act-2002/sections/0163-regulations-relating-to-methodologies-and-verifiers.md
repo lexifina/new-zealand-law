@@ -60,13 +60,13 @@
 
 - **(5)** In making a recommendation in relation to a regulation under subsection (1)(a) or (b), the Minister must have regard to New Zealand’s international obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
 
-- **(6)** Any guidelines or standards issued by the EPA under regulations made under subsection (1)(d) are regulations for the purposes of the Regulations (Disallowance) Act 1989, but not for the purposes of the Acts and Regulations Publication Act 1989.
+- **(6)** Any guidelines or standards issued by the chief executive under regulations made under subsection (1)(d) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(7)** A person who has complied with guidelines or standards issued by the EPA in regulations made under subsection (1)(d) is, in the absence of proof to the contrary, presumed to have complied with the relevant requirements specified in regulations corresponding to those guidelines or standards.
 
 ## History
 
-- Section 163: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 163: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 163(1)(ab): inserted, on 8 December 2009, by section 57 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 163(1)(ab): amended, on 1 January 2013, by section 66(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 163(1)(ab): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -75,5 +75,5 @@
 - Section 163(1)(e)(v): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(1)(e)(vii): amended, on 5 December 2011, by section 18(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 163(4)(b): amended, on 5 December 2011, by section 18(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 163(6): amended, on 1 January 2013, by section 66(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 163(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 163(7): inserted, on 1 January 2013, by section 66(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

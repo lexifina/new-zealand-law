@@ -4,4 +4,4 @@ No document or other information obtained from a person under section 100 or 101
 
 ## History
 
-- Section 104: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 104: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

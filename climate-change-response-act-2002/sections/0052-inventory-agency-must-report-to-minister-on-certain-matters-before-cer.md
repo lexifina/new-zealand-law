@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 52 heading: amended, on 26 September 2008, by section 49(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 52(1): amended, on 26 September 2008, by section 49(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 52(3): amended, on 26 September 2008, by section 49(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 52(4): amended, on 26 September 2008, by section 49(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 52 heading: amended, on 26 September 2008, by section 49(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 52(1): amended, on 26 September 2008, by section 49(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 52(3): amended, on 26 September 2008, by section 49(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 52(4): amended, on 26 September 2008, by section 49(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

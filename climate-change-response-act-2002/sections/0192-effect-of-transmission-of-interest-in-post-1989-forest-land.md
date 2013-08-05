@@ -44,15 +44,15 @@
 
   - **(d)** **transmitted interest** means,—
 
-    - **(i)** in the circumstances described in subsection (1)(a), the post-1989 forest land, registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is transferred:
+    - **(i)** in the circumstances described in subsection (1)(a), the post-1989 forest land, registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is transferred:
 
-    - **(ii)** in the circumstances described in subsection (1)(b), the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is granted or entered into:
+    - **(ii)** in the circumstances described in subsection (1)(b), the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is granted or entered into:
 
-    - **(iii)** in the circumstances described in subsection (1)(c), the interest in the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that has expired or been terminated:
+    - **(iii)** in the circumstances described in subsection (1)(c), the interest in the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that has expired or been terminated:
 
   - **(e)** **date of transmission** means,—
 
-    - **(i)** in the circumstances described in subsection (1)(a), the date of transfer of—
+    - **(i)** in the circumstances described in subsection (1)(a), the date of transfer of—
 
       - **(A)** the post-1989 forest land:
 
@@ -62,9 +62,9 @@
 
       - **(D)** the Crown conservation contract:
 
-    - **(ii)** in the circumstances described in subsection (1)(b), the date of registration of the registered forestry right over post-1989 forest land, the date of registration of the registered lease of post-1989 forest land, or the date the Crown conservation contract is entered into:
+    - **(ii)** in the circumstances described in subsection (1)(b), the date of registration of the registered forestry right over post-1989 forest land, the date of registration of the registered lease of post-1989 forest land, or the date the Crown conservation contract is entered into:
 
-    - **(iii)** in the circumstances described in subsection (1)(c), the date that the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract expires or is terminated.
+    - **(iii)** in the circumstances described in subsection (1)(c), the date that the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract expires or is terminated.
 
 - **(3)** If this section applies, then,—
 
@@ -84,7 +84,7 @@
 
 - **(4)** If this section applies because a transmitted interest has been transmitted by operation of law, then—
 
-  - **(a)** the notice given under subsection (3)(a)(i) must be given as soon as practicable after the date of transmission; and
+  - **(a)** the notice given under subsection (3)(a)(i) must be given as soon as practicable after the date of transmission; and
 
   - **(b)** the emissions return required under section 193 must be submitted as soon as possible after the date of the transmission.
 

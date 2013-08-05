@@ -1,6 +1,6 @@
 # Section 2B: Orders in Council in relation to Part 5 of Schedule 3
 
-- **(1)** An Order in Council made under section 2A(8) or (9) appointing a date on and after which subpart 2 or 4 of Part 5 of Schedule 3 applies must—
+- **(1)** An Order in Council made under section 2A(8) or (9) appointing a date on and after which subpart 2 or 4 of Part 5 of Schedule 3 applies must—
 
   - **(a)** be made on the recommendation of the Minister responsible for the administration of this Act; and
 

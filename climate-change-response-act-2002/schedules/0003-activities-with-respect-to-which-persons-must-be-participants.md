@@ -144,5 +144,5 @@ Operating a disposal facility.
 
 ## History
 
-- Schedule 3: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Schedule 3: added, on 26 September 2008, by section 52 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Schedule 3 heading: amended, on 8 December 2009, by section 85(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

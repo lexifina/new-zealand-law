@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 154: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 154: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 154(1)(a): amended, on 8 December 2009, pursuant to section 52(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 154(1)(ab): inserted, on 8 December 2009, by section 52(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 154(2): amended, on 8 December 2009, by section 52(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 138: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 138: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 138(1): substituted, on 8 December 2009, by section 47(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 138(1): amended, on 1 January 2013, by section 55 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 138(2): substituted, on 8 December 2009, by section 47(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

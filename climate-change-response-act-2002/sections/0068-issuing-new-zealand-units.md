@@ -20,15 +20,15 @@
 
     - **(i)** New Zealand's annual emissions for the 5 years (on record) before the year of the direction under consideration; and
 
-    - **(ii)** the report of the most recent review completed under section 160(1); and
+    - **(ii)** the report of the most recent review completed under section 160(1); and
 
     - **(iii)** New Zealand's obligations under the Convention (if any); and
 
     - **(iv)** New Zealand's anticipated future international obligations.
 
-- **(3)** The Registrar must give effect to a direction given by the Minister under subsection (1).
+- **(3)** The Registrar must give effect to a direction given by the Minister under subsection (1).
 
-- **(4)** As soon as practicable after giving a direction under subsection (1), the Minister must—
+- **(4)** As soon as practicable after giving a direction under subsection (1), the Minister must—
 
   - **(a)** publish a copy of the direction in the *Gazette*; and
 
@@ -36,7 +36,7 @@
 
   - **(c)** present a copy of the direction to the House of Representatives.
 
-- **(5)** Each copy of the direction under subsection (4) must be accompanied by a statement setting out how the Minister has had regard to the matters specified in subsection (2)(b) and, if relevant, subsection (2)(c).
+- **(5)** Each copy of the direction under subsection (4) must be accompanied by a statement setting out how the Minister has had regard to the matters specified in subsection (2)(b) and, if relevant, subsection (2)(c).
 
 ## History
 

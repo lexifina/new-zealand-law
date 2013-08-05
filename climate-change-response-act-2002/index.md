@@ -40,9 +40,9 @@
 
 #### Subpart 2: Registry
 
-> Heading: inserted, on 14 November 2006, by section 24 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+> Heading: inserted, on 14 November 2006, by section 24 of the Climate Change Response Amendment Act 2006 (2006 No 59).
 
-> Heading: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 *Purpose of Registry*
@@ -110,9 +110,9 @@
 
 ### Part 3: Inventory agency
 
-> Part 3 heading: inserted, on 26 September 2008, by section 35 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Part 3 heading: inserted, on 26 September 2008, by section 35 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: substituted, on 26 September 2008, by section 38 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: substituted, on 26 September 2008, by section 38 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 31: Meaning of greenhouse gas](sections/0031-meaning-of-greenhouse-gas.md)
 - [Section 32: Primary functions of inventory agency](sections/0032-primary-functions-of-inventory-agency.md)
@@ -151,12 +151,12 @@
 
 ### Part 4: New Zealand greenhouse gas emissions trading scheme
 
-> Part 4: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Part 4: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 #### Subpart 1: Participants
 
-> Subpart 1: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 1: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 54: Participants](sections/0054-participants.md)
 - [Section 55: Associated persons](sections/0055-associated-persons.md)
@@ -222,13 +222,13 @@
 
 > Subpart 3 heading: substituted, on 5 December 2011, by section 11 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 *General administrative provisions*
@@ -288,7 +288,7 @@
 
 #### Subpart 4: Offences and penalties
 
-> Subpart 4: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 4: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 129: Offences in relation to failure to comply with various provisions](sections/0129-offences-in-relation-to-failure-to-comply-with-various-provisions.md)
 - [Section 130: Offence for breach of section 99](sections/0130-offence-for-breach-of-section-99.md)
@@ -310,7 +310,7 @@
 
 #### Subpart 5: Review and appeal provisions
 
-> Subpart 5: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 5: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 144: Request for review of decisions](sections/0144-request-for-review-of-decisions.md)
 - [Section 145: Right of appeal to District Court](sections/0145-right-of-appeal-to-district-court.md)
@@ -318,7 +318,7 @@
 
 #### Subpart 6: Miscellaneous provisions
 
-> Subpart 6: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 6: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 147: Giving of notices by EPA](sections/0147-giving-of-notices-by-epa.md)
 - [Section 148: Giving of notices to EPA](sections/0148-giving-of-notices-to-epa.md)
@@ -359,8 +359,8 @@
 - [Section 172: Effect of expiry of material incorporated by reference](sections/0172-effect-of-expiry-of-material-incorporated-by-reference.md)
 - [Section 173: Requirement to consult](sections/0173-requirement-to-consult.md)
 - [Section 174: Public access to material incorporated by reference](sections/0174-public-access-to-material-incorporated-by-reference.md)
-- [Section 175: Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference](sections/0175-acts-and-regulations-publication-act-1989-not-applicable-to-material-i.md)
-- [Section 176: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0176-application-of-regulations-disallowance-act-1989-to-material-incorpora.md)
+- [Section 175: Application of Legislation Act 2012 to material incorporated by reference](sections/0175-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Section 176: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0176-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
 - [Section 177: Application of Standards Act 1988 not affected](sections/0177-application-of-standards-act-1988-not-affected.md)
 - [Section 178: Recovery of fees or charges](sections/0178-recovery-of-fees-or-charges.md)
 - [Section 178A: Option to pay money instead of surrendering units to cover emissions](sections/0178a-option-to-pay-money-instead-of-surrendering-units-to-cover-emissions.md)
@@ -369,24 +369,24 @@
 
 ### Part 5: Sector specific provisions
 
-> Part 5: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Part 5: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 #### Subpart 1: Forestry sector
 
-> Subpart 1: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 1: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 > Heading: inserted, on 1 January 2013, by section 81 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 *General*
@@ -443,7 +443,7 @@
 
 #### Subpart 2: Liquid fossil fuels sector
 
-> Subpart 2: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 2: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 198: Registration as participant by purchasers of obligation fuel](sections/0198-registration-as-participant-by-purchasers-of-obligation-fuel.md)
 - [Section 199: Historical information sufficient to satisfy EPA](sections/0199-historical-information-sufficient-to-satisfy-epa.md)
@@ -454,7 +454,7 @@
 
 #### Subpart 3: Stationary energy sector
 
-> Subpart 3: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 3: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 204: Participant with respect to mining coal or natural gas](sections/0204-participant-with-respect-to-mining-coal-or-natural-gas.md)
 - [Section 205: Mining natural gas in exclusive economic zone and continental shelf](sections/0205-mining-natural-gas-in-exclusive-economic-zone-and-continental-shelf.md)
@@ -477,7 +477,7 @@
 
 #### Subpart 5: Transitional provisions
 
-> Subpart 5: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 5: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 217: Transitional provision for penalties](sections/0217-transitional-provision-for-penalties.md)
 - [Section 218: Transitional provision for voluntary reporting](sections/0218-transitional-provision-for-voluntary-reporting.md)
@@ -496,7 +496,7 @@
 
 ### Part 6: Targets
 
-> Part 6: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Part 6: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 > Part 6 heading: replaced, on 1 January 2013, by section 98 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 

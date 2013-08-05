@@ -12,7 +12,7 @@
 
 - **(2)** If the EPA is satisfied that the criteria specified in subsection (1)(a) and (b) are met, the third party is to be treated as the person carrying out the activity.
 
-- **(3)** To avoid doubt, for the purposes of this Act, no person, other than a landowner or, in the circumstances specified in subsection (2), a third party, is to be treated as carrying out an activity listed in subpart 4 of Part 5 of Schedule 3.
+- **(3)** To avoid doubt, for the purposes of this Act, no person, other than a landowner or, in the circumstances specified in subsection (2), a third party, is to be treated as carrying out an activity listed in subpart 4 of Part 5 of Schedule 3.
 
 ## History
 

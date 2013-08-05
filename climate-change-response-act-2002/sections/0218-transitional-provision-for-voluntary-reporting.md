@@ -24,7 +24,7 @@
 
   - **(a)** may (but is not required to), if the person carries out an activity in subsection (1)(a)(i) to (iii) during the relevant period, notify the EPA under section 56 that the person is a participant in respect of the activity:
 
-  - **(ab)** must, if the person carries out an activity specified in subsection (1)(a)(iv) during the relevant period, notify the EPA under section 56 that the person is a participant in respect of the activity:
+  - **(ab)** must, if the person carries out an activity specified in subsection (1)(a)(iv) during the relevant period, notify the EPA under section 56 that the person is a participant in respect of the activity:
 
   - **(b)** may (but is not required to), if the person has notified the EPA that the person carries out an activity in subsection (1)(a), or is a person to whom subsection (1)(b) applies, submit an annual emissions return under section 65 or an emissions return under section 66 or 118 in respect of the activity and the period in subsection (1):
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 218: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 218: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 218(1)(a)(ii): amended, on 8 December 2009, by section 77(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 218(1)(a)(iii): amended, on 8 December 2009, by section 77(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 218(1)(a)(iv): added, on 8 December 2009, by section 77(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

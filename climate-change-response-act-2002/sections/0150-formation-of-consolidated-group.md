@@ -14,7 +14,7 @@
 
     - **(ii)** the activities in respect of which the members elect to be treated as a consolidated group; and
 
-  - **(b)** nominate one of the entities listed in the notice (the *nominated entity*) as the agent of the consolidated group in respect of the activities specified in the notice and this Part and Part 5; and
+  - **(b)** nominate one of the entities listed in the notice (the **nominated entity**) as the agent of the consolidated group in respect of the activities specified in the notice and this Part and Part 5; and
 
   - **(c)** contain an agreement by each entity listed in the notice as a member of the consolidated group—
 
@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 150: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 150: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 150(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 150(6)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

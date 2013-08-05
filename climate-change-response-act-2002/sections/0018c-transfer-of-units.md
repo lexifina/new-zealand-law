@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 18C: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18C: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 18C(3): amended, on 26 September 2008, by section 19(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 18C(3): amended, on 26 September 2008, by section 19(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18C(3)(a): amended, on 26 September 2008, by section 19(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18C(3)(b): amended, on 26 September 2008, by section 19(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18C(3)(a): amended, on 26 September 2008, by section 19(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18C(3)(b): amended, on 26 September 2008, by section 19(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

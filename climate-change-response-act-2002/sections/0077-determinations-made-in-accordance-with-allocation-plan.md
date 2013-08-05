@@ -40,7 +40,7 @@
 
   - **(c)** the final date by which any further information must be received by the Minister (which must, in the case of a pre-1990 forest land allocation plan, be no earlier than 20 working days after the date on which the notice is given, and in the case of a fishing allocation plan, be no earlier than 10 working days after the date on which the notice is given).
 
-- **(7)** Following the expiry of the date referred to in subsection (6)(c), the Minister must, taking into account any information received by the due date in response to the notice, make a final determination of the matters specified in subsection (5).
+- **(7)** Following the expiry of the date referred to in subsection (6)(c), the Minister must, taking into account any information received by the due date in response to the notice, make a final determination of the matters specified in subsection (5).
 
 - **(8)** As soon as practicable after making a final determination under subsection (7), the Minister must—
 

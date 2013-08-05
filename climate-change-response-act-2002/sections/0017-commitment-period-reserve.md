@@ -7,4 +7,4 @@
 ## History
 
 - Section 17(1): substituted, on 26 September 2008, by section 15(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 17(2): amended, on 26 September 2008, by section 15(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 17(2): amended, on 26 September 2008, by section 15(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

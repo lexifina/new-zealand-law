@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 18E: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18E: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 18E(1): substituted, on 8 December 2009, by section 14 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 18E(1A): inserted, on 8 December 2009, by section 14 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

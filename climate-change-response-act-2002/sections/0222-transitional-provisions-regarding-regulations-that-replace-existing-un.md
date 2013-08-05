@@ -8,4 +8,4 @@ Section 30H(1) and (3) do not apply to any regulations that—
 
 ## History
 
-- Section 222: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 222: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

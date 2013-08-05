@@ -18,6 +18,6 @@ Every person—
 
 ## History
 
-- Section 47 heading: amended, on 26 September 2008, by section 43(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 47 heading: amended, on 26 September 2008, by section 43(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 47(a)(i): amended, on 26 September 2008, by section 43(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 47(a)(ii): amended, on 26 September 2008, by section 43(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 47(a)(ii): amended, on 26 September 2008, by section 43(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

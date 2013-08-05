@@ -24,12 +24,12 @@
 
 ## History
 
-- Section 36(1): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(1): amended, on 26 September 2008, by section 39(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(1): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(1): amended, on 26 September 2008, by section 39(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 36(1)(b): amended, on 1 January 2013, by section 21 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 36(1)(c): amended, on 5 December 2011, by section 10 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 36(1)(d): added, on 5 December 2011, by section 10 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 36(2): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(3): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(4): amended, on 26 September 2008, by section 39(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 36(5): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(2): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(3): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(4): amended, on 26 September 2008, by section 39(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 36(5): amended, on 26 September 2008, by section 39(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

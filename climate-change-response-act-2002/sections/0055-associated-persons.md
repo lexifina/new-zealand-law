@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 55: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 55: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 55(3)(b)(ii): substituted, on 8 December 2009, by section 23(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 55(3)(b)(iii): amended, on 8 December 2009, by section 23(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

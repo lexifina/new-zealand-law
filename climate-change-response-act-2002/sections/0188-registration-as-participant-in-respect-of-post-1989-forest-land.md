@@ -114,7 +114,7 @@
 
 ## History
 
-- Section 188: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 188: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 188(1)(c): substituted, on 8 December 2009, by section 64(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(1)(c)(ii): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 188(2): substituted, on 8 December 2009, by section 64(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

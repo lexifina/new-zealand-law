@@ -8,4 +8,4 @@ Every person who signs a declaration that is required by regulations made under 
 
 ## History
 
-- Section 48 heading: amended, on 26 September 2008, by section 44 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 48 heading: amended, on 26 September 2008, by section 44 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

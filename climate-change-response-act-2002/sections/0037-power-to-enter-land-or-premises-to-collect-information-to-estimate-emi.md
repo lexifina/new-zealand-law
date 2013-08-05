@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 37(1): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 37(2): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 37(1): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 37(2): amended, on 26 September 2008, by section 40 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

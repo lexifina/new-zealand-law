@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 16: substituted, on 19 November 2007, by section 12 of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 16 heading: amended, on 26 September 2008, by section 14(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 16(1): amended, on 26 September 2008, by section 14(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 16(2): amended, on 26 September 2008, by section 14(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 16: substituted, on 19 November 2007, by section 12 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 16 heading: amended, on 26 September 2008, by section 14(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 16(1): amended, on 26 September 2008, by section 14(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 16(2): amended, on 26 September 2008, by section 14(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

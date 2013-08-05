@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 19: substituted, on 26 September 2008, by section 21 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 19: substituted, on 26 September 2008, by section 21 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
