@@ -350,7 +350,7 @@
 
 - **(3)** The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
-- **(4)** Any notice in the *Gazette* made for the purposes of paragraph (d) of the definition of primary processor is to be treated as a regulation for the purposes of both the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989.
+- **(4)** A notice in the *Gazette* made for the purposes of paragraph (d) of the definition of **primary processor** in subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(5)** Unless the context otherwise requires, parts of speech and grammatical forms of terms defined in this section have corresponding meanings in this Act.
 
@@ -388,3 +388,4 @@
 - Section 4(1) *verification*: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *verification*: amended, on 26 September 2002, by section 5(9) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *verification* paragraph (a): amended, on 7 July 2010, by section 4 of the Animal Products Amendment Act 2010 (2010 No 47).
+- Section 4(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

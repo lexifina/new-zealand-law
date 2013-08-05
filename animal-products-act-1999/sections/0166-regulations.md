@@ -10,13 +10,13 @@
 
   - **(d)** prescribing exemptions for any class of consignment, animal material or product, or person for the purposes of section 50, including prescribing conditions in respect of any such exemption and authorising the Director-General to exempt or impose conditions in relation to any consignment, animal material or product, or person of a prescribed class:
 
-  - **(e)** prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under Part 8:
+  - **(e)** prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under Part 8:
 
   - **(ea)** prescribing competencies, qualifications, experience, or other requirements that must be met—
 
-    - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under Part 8:
+    - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under Part 8:
 
-    - **(ii)** in order for a class of persons to be recognised as a recognised class under Part 8:
+    - **(ii)** in order for a class of persons to be recognised as a recognised class under Part 8:
 
     - **(iii)** by a recognised agency, recognised person, or recognised class:
 

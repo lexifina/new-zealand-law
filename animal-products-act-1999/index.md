@@ -369,4 +369,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/9999.md)
+- [Schedule](schedules/9999.md) *(repealed)*

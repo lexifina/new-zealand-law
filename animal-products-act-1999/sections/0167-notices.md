@@ -40,13 +40,13 @@
 
   - **(ld)** requiring the making of declarations under section 81A, and specifying matters in relation to the declarations:
 
-  - **(m)** specifying requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under Part 8:
+  - **(m)** specifying requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under Part 8:
 
   - **(maa)** specifying competencies, qualifications, experience, or other requirements that must be met—
 
-    - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under Part 8:
+    - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under Part 8:
 
-    - **(ii)** in order for a class of persons to be recognised as a recognised class under Part 8:
+    - **(ii)** in order for a class of persons to be recognised as a recognised class under Part 8:
 
     - **(iii)** by a recognised agency, recognised person, or recognised class:
 
@@ -66,11 +66,7 @@
 
 - **(2)** Any notice under subsection (1) must be notified in accordance with section 164.
 
-- **(3)** A notice under subsection (1)(ma)—
-
-  - **(a)** is to be treated as a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
-
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(3)** A notice made under subsection (1)(ma) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
@@ -89,4 +85,4 @@
 - Section 167(1)(ma): inserted, on 26 September 2002, by section 48(4) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 167(1)(p): repealed, on 31 August 2012, by section 17(3) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 167(1)(q): repealed, on 31 August 2012, by section 17(3) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(3): added, on 26 September 2002, by section 48(5) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
