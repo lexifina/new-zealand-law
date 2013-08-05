@@ -14,11 +14,12 @@
 
 - **(5)** The Registrar of Companies may vary or revoke an exemption in the same way as an exemption may be granted under this section.
 
-- **(6)** Each notice published in the *Gazette* under this section is a regulation for the purposes of the Regulations (Disallowance) Act 1989 but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(6)** A notice published in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(7)** The Registrar of Companies' reasons for granting an exemption (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
 
 ## History
 
 - Section 35B: inserted, on 18 June 2007, by section 18 of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 35B(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 35B(7): added, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
