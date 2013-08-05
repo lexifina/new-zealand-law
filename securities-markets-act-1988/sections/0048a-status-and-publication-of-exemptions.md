@@ -2,11 +2,11 @@
 
 - **(1)** An exemption granted under section 48—
 
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989; and
+  - **(a)** is a disallowable instrument for the purposes of the Legislation Act 2012; and
 
-  - **(b)** must be presented to the House of Representatives under section 4 of that Act.
+  - **(b)** must be presented to the House of Representatives under section 41 of that Act.
 
-- **(2)** A class exemption (but not any other exemption granted under section 48) is a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(2)** A class exemption (but not any other exemption granted under section 48) is a legislative instrument for the purposes of the Legislation Act 2012.
 
 - **(3)** An exemption granted under section 48 that is not a class exemption must, as soon as practicable after it is granted, be—
 
@@ -33,3 +33,5 @@
 ## History
 
 - Section 48A: substituted, on 1 May 2011, by section 47 of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 48A(1): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 48A(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -148,6 +148,8 @@
 
 - **(10)** The FMA may, by notice in the *Gazette*, vary or revoke any declaration made under this section.
 
+- **(11)** Declarations to which subsection (7)(b) applies (but no other declarations made under this section) are legislative instruments for the purposes of the Legislation Act 2012, and all declarations made under this section are disallowable instruments for the purposes of that Act and must be presented to the House of Representatives under section 41 of that Act.
+
 ## History
 
 - Section 37(1) *authorised dealer in foreign exchange*: repealed, on 3 June 1998, by section 2(1)(a) of the Securities Amendment Act 1998 (1998 No 59).
@@ -182,3 +184,4 @@
 - Section 37(9): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(10): added, on 3 June 1998, by section 2(3) of the Securities Amendment Act 1998 (1998 No 59).
 - Section 37(10): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37(11): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
