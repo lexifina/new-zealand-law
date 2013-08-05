@@ -116,7 +116,7 @@
 - [Section 71: Approval of revised rule](sections/0071-approval-of-revised-rule.md)
 - [Section 72: Review of rules](sections/0072-review-of-rules.md)
 - [Section 73: Requirements relating to amendments and revocations](sections/0073-requirements-relating-to-amendments-and-revocations.md)
-- [Section 74: Application of Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989 to rules](sections/0074-application-of-regulations-disallowance-act-1989-and-acts-and-regulati.md)
+- [Section 74: Application of Legislation Act 2012 to rules](sections/0074-application-of-legislation-act-2012-to-rules.md)
 
 ### Part 4: Miscellaneous provisions
 
