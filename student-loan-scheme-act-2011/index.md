@@ -432,7 +432,7 @@
 
 - [Section 215: Regulations](sections/0215-regulations.md)
 - [Section 216: Transitional regulations](sections/0216-transitional-regulations.md)
-- [Section 217: Application of Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989](sections/0217-application-of-regulations-disallowance-act-1989-and-acts-and-regulati.md)
+- [Section 217: Application of Legislation Act 2012](sections/0217-application-of-legislation-act-2012.md)
 
 *Savings and transitional provisions*
 
