@@ -10,10 +10,11 @@
 
 - **(3)** Every determination under this section shall come into force on a day to be specified in the determination, whether on or before or after the date of the determination.
 
-- **(4)** Every determination under this section shall be deemed to be a regulation for the purposes of the Regulations Act 1936.
+- **(4)** A determination made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
-- Section 22 heading: amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 22(1)(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 22(1)(b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 22 heading: amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 22(1)(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 22(1)(b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 22(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

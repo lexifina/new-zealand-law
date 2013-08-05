@@ -24,8 +24,9 @@
 
   - **(c)** any other means of meeting the travel, accommodation, attendance, and communications needs or obligations of members of Parliament.
 
-- **(8)** A determination under this section is deemed to be a regulation for the purposes of the Acts and Regulations Publication Act 1989 but not for the purposes of the Regulations (Disallowance) Act 1989.
+- **(8)** A determination made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
-- Section 20A: inserted, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 20A: inserted, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 20A(8): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -21,11 +21,11 @@
 
 ### Part 2: Ministers of the Crown and Parliamentary Under-Secretaries
 
-> Part 2: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+> Part 2: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 
-> Heading: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+> Heading: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 
-> Heading: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+> Heading: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 
 
 *Ministers of the Crown*

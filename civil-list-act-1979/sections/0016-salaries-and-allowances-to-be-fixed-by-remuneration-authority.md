@@ -9,6 +9,6 @@
 ## History
 
 - Section 16 heading: amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 16(1): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 16(2): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 16(3): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 16(1): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 16(2): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 16(3): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).

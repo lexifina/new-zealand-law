@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 27: added, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 27: added, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

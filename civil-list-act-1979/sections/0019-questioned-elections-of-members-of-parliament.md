@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 19: substituted, on 1 July 1994, by section 272 of the Electoral Act 1993 (1993 No 87).
+- Section 19: substituted, on 1 July 1994, by section 272 of the Electoral Act 1993 (1993 No 87).

@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 23 heading: amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 23(1)(a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 23(1)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 23(2): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 23 heading: amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 23(1)(a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 23(1)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 23(2): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).

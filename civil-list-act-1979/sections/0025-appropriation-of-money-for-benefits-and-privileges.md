@@ -26,4 +26,4 @@
 
 - Section 25(1)(a): repealed, on 23 November 2010, by section 20(1) of the Governor-General Act 2010 (2010 No 122).
 - Section 25(1)(f): amended, on 23 November 2010, by section 20(2) of the Governor-General Act 2010 (2010 No 122).
-- Section 25(1)(f): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 25(1)(f): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

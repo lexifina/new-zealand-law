@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 18(3): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
-- Section 18(3)(a): amended, on 8 March 1985, by section 6 of the Civil List Amendment Act 1985 (1985 No 48).
+- Section 18(3): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+- Section 18(3)(a): amended, on 8 March 1985, by section 6 of the Civil List Amendment Act 1985 (1985 No 48).

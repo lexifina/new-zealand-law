@@ -4,6 +4,6 @@ Notwithstanding anything in this Act, no payment shall be made under this Part t
 
 ## History
 
-- Section 21A: substituted, on 1 April 1988, by section 11 of the Foreign Affairs Amendment Act 1988 (1988 No 34).
-- Section 21A: amended, on 1 July 1993, pursuant to section 2(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
-- Section 21A: amended, on 1 December 1988, by section 14(1) of the Foreign Affairs Act 1988 (1988 No 159).
+- Section 21A: substituted, on 1 April 1988, by section 11 of the Foreign Affairs Amendment Act 1988 (1988 No 34).
+- Section 21A: amended, on 1 July 1993, pursuant to section 2(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 21A: amended, on 1 December 1988, by section 14(1) of the Foreign Affairs Act 1988 (1988 No 159).
