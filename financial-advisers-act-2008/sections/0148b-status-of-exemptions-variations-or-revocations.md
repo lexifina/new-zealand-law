@@ -1,6 +1,10 @@
 # Section 148B: Status of exemptions, variations, or revocations
 
-- **(1)** An exemption under section 148, or a variation or revocation of an exemption under section 148A, is a regulation for the purposes of the Regulations Disallowance Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989 unless it is a class exemption.
+- **(1)** For the purposes of the Legislation Act 2012, an exemption under section 148, or a variation or revocation of an exemption under section 148A,—
+
+  - **(a)** is a disallowable instrument and must be presented to the House of Representatives under section 41 of that Act; and
+
+  - **(b)** is a legislative instrument only if it is a class exemption.
 
 - **(2)** An exemption that is not a class exemption must, as soon as practicable after being granted, be—
 
@@ -21,4 +25,5 @@
 ## History
 
 - Section 148B: inserted, on 1 July 2010, by section 42 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 148B(1): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 148B(2)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

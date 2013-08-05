@@ -6,9 +6,10 @@
 
 - **(3)** Each provision in the code comes into force on the date stated in the notice that applies to the provision.
 
-- **(4)** The code and the notice are each regulations for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+- **(4)** The code and the notice are each disallowable instruments, but not legislative instruments, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 94: substituted, on 1 July 2010, by section 27 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 94(1): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
+- Section 94(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
