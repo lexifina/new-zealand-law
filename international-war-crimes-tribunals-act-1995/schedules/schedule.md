@@ -400,7 +400,7 @@ The International Tribunal for Rwanda shall have the power to prosecute persons 
 
 ### Article 3: Crimes against humanity
 
-The International Tribunal for Rwanda shall have the power to prosecute persons responsible for the following crimes when committed as part of a widespread or systematic attack against any civilian population on national, political, ethic, racial or religious grounds:
+The International Tribunal for Rwanda shall have the power to prosecute persons responsible for the following crimes when committed as part of a widespread or systematic attack against any civilian population on national, political, ethnic, racial or religious grounds:
 
 - **(a)** Murder;
 

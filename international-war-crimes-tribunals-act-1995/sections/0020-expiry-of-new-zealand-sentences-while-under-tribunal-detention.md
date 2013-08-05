@@ -6,7 +6,7 @@ If—
 
 - **(b)** the sentence of imprisonment that the person was serving at that time expires while the person is being detained by, or on the order of, the Tribunal,—
 
-the Attorney-General must without delay inform the Tribunal of the expiry, and, if the Tribunal was required to give undertakings in accordance with section 15(1)(b), that the undertakings are no longer required to be complied with.
+the Attorney-General must without delay inform the Tribunal of the expiry, and, if the Tribunal was required to give undertakings in accordance with section 15(1)﻿(b), that the undertakings are no longer required to be complied with.
 
 ## History
 

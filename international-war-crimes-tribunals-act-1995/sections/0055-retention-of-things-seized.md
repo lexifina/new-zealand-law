@@ -22,11 +22,11 @@
 
   unless the thing seized is the subject of a dispute as to who is entitled to it.
 
-- **(6)** Subject to sections 154 and 155 of the Search and Surveillance Act 2012 (which apply with any necessary modifications), if no direction is given by the Attorney-General before the expiry of the period referred to in subsection (2)(b), the Commissioner of Police or designated constable shall arrange for the thing to be returned to the person from whose possession it was seized as soon as practicable after that period has expired unless the thing seized is the subject of a dispute as to who is entitled to it.
+- **(6)** Subject to sections 154 and 155 of the Search and Surveillance Act 2012 (which apply with any necessary modifications), if no direction is given by the Attorney-General before the expiry of the period referred to in subsection (2)﻿(b), the Commissioner of Police or designated constable shall arrange for the thing to be returned to the person from whose possession it was seized as soon as practicable after that period has expired unless the thing seized is the subject of a dispute as to who is entitled to it.
 
 ## History
 
-- Section 55(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 55(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 55(1): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 55(2): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 55(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).

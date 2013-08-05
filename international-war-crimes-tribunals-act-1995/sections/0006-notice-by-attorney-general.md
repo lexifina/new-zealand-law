@@ -10,7 +10,7 @@
 
 - **(2)** Where any notice is sent to a Judge under subsection (1), a copy of—
 
-  - **(a)** the arrest warrant referred to in subsection (1)(b); and
+  - **(a)** the arrest warrant referred to in subsection (1)﻿(b); and
 
   - **(b)** the request made under section 4—
 

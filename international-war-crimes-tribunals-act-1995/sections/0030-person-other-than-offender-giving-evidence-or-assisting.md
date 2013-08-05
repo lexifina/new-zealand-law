@@ -8,7 +8,7 @@
 
     - **(ii)** in a foreign country to assist an investigation being conducted by the Tribunal; and
 
-  - **(b)** the person is in New Zealand and is not a person described in section 31(1)(b).
+  - **(b)** the person is in New Zealand and is not a person described in section 31(1)﻿(b).
 
 - **(2)** Where, on receipt of a request to which this section applies, the Attorney-General is satisfied—
 

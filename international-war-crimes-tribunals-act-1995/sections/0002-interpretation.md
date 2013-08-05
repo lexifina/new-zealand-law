@@ -16,7 +16,7 @@ In this Act, unless the context otherwise requires,—
 
 **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
 
-**prisoner** means a person who is for the time being in the legal custody under the Corrections Act 2004
+**prisoner** means a person who is for the time being in legal custody under the Corrections Act 2004
 
 **property** means real or personal property of every description, whether situated in New Zealand or elsewhere and whether tangible or intangible, and includes an interest in any such real or personal property
 
