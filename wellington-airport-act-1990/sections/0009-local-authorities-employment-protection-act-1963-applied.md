@@ -10,7 +10,7 @@
 
   - **(d)** in section 5(2) of that Act, for the words Minister, after consultation with the Minister charged with the administration of the Act under which the local authorities or any of them are constituted and after making such other inquiries as he thinks fit, determines, there were substituted the words Minister of Local Government and the Minister of Civil Aviation and Meteorological Services shall determine; and
 
-  - **(c)** every reference in that Act to the expression 2 years was a reference to the expression 1 year.
+  - **(e)** every reference in that Act to the expression 2 years was a reference to the expression 1 year.
 
 - **(2)** No person to whom the Local Authorities (Employment Protection) Act 1963 applies by virtue of subsection (1) shall be entitled to receive any payment or other benefit, not being a payment or benefit to which that person is entitled under that Act, by reason only of the application of that Act to that person.
 

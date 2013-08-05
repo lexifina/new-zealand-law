@@ -1,6 +1,6 @@
 # Section 4A: Provisions relating to holding of securities by Minister
 
-- **(1)** Equity securities and debt securities issued by the company and held in the name of a person described as one of the Ministers shall be held by the person from the time being holding the office of that Minister.
+- **(1)** Equity securities and debt securities issued by the company and held in the name of a person described as one of the Ministers shall be held by the person for the time being holding the office of that Minister.
 
 - **(2)** Notwithstanding any other enactment or rule of law, it shall not be necessary to complete or register a transfer of securities upon a change in the person holding the office of the shareholding Minister.
 

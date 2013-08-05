@@ -22,7 +22,7 @@
 
   - **(c)** specify the date on which the equity securities and debt securities shall be issued.
 
-- **(5)** On the date specified in the Order in Council pursuant to subsection (4)(c) the company shall—
+- **(5)** On the date specified in the Order in Council pursuant to subsection (4)﻿(c) the company shall—
 
   - **(a)** issue to the Ministers and the Council in accordance with subsection (6), and as fully paid up, equity securities of such kind, number, nominal value, and terms as are specified in the order:
 
@@ -42,12 +42,15 @@
 
   - **(b)** 34% to the Council.
 
-- **(8)** Nothing in subsections (1)(b) and (2) of section 60 of the Companies Act 1955 shall apply in respect of equity securities issued pursuant to subsection (5).
+- **(8)** Nothing in subsections (1)﻿(b) and (2) of section 60 of the Companies Act 1955 shall apply in respect of equity securities issued pursuant to subsection (5).
 
 - **(9)** Assets that are fixed to, or are under or over, any land may vest in the company under this Act notwithstanding that no interest in the land also vests in the company under this Act and in any such case the asset and the land shall be regarded as separate assets each capable of separate ownership.
 
 - **(10)** Land to which any assets are fixed, and land under or over which are any assets, may vest in the company under this Act notwithstanding that no interest in the assets also vests in the company under this Act and in any such case the asset and the land shall be regarded as separate assets each capable of separate ownership.
 
+- **(11)** An Order in Council made under subsection (3) is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+
 ## History
 
-- Section 7(2)(d): amended, on 1 February 1998, by section 3 of the Wellington Airport Amendment Act 1996 (1996 No 95).
+- Section 7(2)﻿(d): amended, on 1 February 1998, by section 3 of the Wellington Airport Amendment Act 1996 (1996 No 95).
+- Section 7(11): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
