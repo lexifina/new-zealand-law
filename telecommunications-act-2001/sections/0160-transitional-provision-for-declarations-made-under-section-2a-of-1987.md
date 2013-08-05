@@ -12,4 +12,8 @@
 
   - **(b)** facilities for broadcasting to 500 or more other persons that enable programmes to be transmitted along a line or lines to each of those persons.
 
-- **(3)** A notice in the *Gazette* under subsection (1)(b) is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but not for the purposes of the Acts and Regulations Publication Act 1989.
+- **(3)** A notice in the *Gazette* under subsection (1)(b) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 160(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -20,10 +20,12 @@
 
   - **(b)** for purchase at a reasonable price.
 
-- **(4)** A determination is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 but not for the purpose of the Acts and Regulations Publication Act 1989.
+- **(4)** A determination is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(5)** The Minister must present a copy of the determination to the House of Representatives in accordance with section 4 of the Regulations (Disallowance) Act 1989.
+- **(5)**
 
 ## History
 
 - Section 156AG: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156AG(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 156AG(5): repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

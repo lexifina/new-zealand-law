@@ -4,9 +4,9 @@
 
 - **(2)** The order may refer to, but need not contain, the Code, and must be published in the *Gazette*.
 
-- **(3)** The order and the Code are regulations for the purposes of the Regulations (Disallowance) Act 1989.
+- **(3)** The order and the Code are disallowable instruments for the purposes of the Legislation Act 2012.
 
-- **(4)** The order, but not the Code, is a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(4)** The order, but not the Code, is a legislative instrument for the purposes of the Legislation Act 2012.
 
 - **(5)** The Code must be presented to the House of Representatives no later than 16 days after the date on which it is approved.
 
@@ -23,3 +23,5 @@
 ## History
 
 - Section 155K: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 155K(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 155K(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
