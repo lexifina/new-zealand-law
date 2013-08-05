@@ -178,7 +178,7 @@
 
   for the purposes of this Act.
 
-- **(3)** Every Order in Council made under subsection (2) is deemed to be a regulation for the purpose of the Regulations (Disallowance) Act 1989.
+- **(3)** An Order in Council made under subsection (2) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
@@ -202,3 +202,4 @@
 - Section 2(1) *recognised person*: replaced, on 31 August 2012, by section 4(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
