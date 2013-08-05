@@ -6,8 +6,9 @@
 
   - **(b)** a device for taking, or other means of providing, buccal samples.
 
-- **(2)** A notice issued under this section is deemed to be a regulation for the purposes of the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989.
+- **(2)** A notice in the *Gazette* made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 4B: inserted, on 31 October 2003, by section 9 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 4B(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
