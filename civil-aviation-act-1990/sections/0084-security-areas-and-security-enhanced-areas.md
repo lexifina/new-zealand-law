@@ -24,15 +24,15 @@
 
 ## History
 
-- Section 84 heading: amended, on 18 January 2008, by section 15(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 84(1): amended, on 18 January 2008, by section 15(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 84(1): amended, on 10 August 1992, by section 33 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 84(1A): inserted, on 18 January 2008, by section 15(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 84(2): substituted, on 18 January 2008, by section 15(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84 heading: amended, on 18 January 2008, by section 15(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(1): amended, on 18 January 2008, by section 15(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(1): amended, on 10 August 1992, by section 33 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 84(1A): inserted, on 18 January 2008, by section 15(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(2): substituted, on 18 January 2008, by section 15(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 84(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 84(3): amended, on 18 January 2008, by section 15(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 84(4): amended, on 18 January 2008, by section 15(6) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 84(5): amended, on 18 January 2008, by section 15(7) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(3): amended, on 18 January 2008, by section 15(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(4): amended, on 18 January 2008, by section 15(6) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(5): amended, on 18 January 2008, by section 15(7) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 84(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 84(7): substituted, on 18 January 2008, by section 15(8) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 84(8): added, on 18 January 2008, by section 15(8) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(7): substituted, on 18 January 2008, by section 15(8) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(8): added, on 18 January 2008, by section 15(8) of the Civil Aviation Amendment Act 2007 (2007 No 89).

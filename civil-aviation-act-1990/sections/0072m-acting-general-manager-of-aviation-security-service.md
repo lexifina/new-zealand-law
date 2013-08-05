@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 72M: inserted, on 20 August 1993, by section 14 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72M: inserted, on 20 August 1993, by section 14 of the Civil Aviation Amendment Act 1993 (1993 No 90).

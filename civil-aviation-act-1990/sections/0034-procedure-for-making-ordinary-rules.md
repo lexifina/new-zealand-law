@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 34(1): substituted, on 1 August 2010, by section 7(1) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 34(1)(b)(ii): substituted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 34(2): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 34(1): substituted, on 1 August 2010, by section 7(1) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 34(1)(b)(ii): substituted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 34(2): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 34(3): amended, on 1 August 2010, by section 7(2) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 34(4): repealed, on 1 August 2010, by section 7(3) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).

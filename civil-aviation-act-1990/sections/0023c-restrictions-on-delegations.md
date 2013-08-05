@@ -10,5 +10,5 @@ Notwithstanding sections 23 to 23B of this Act or section 73 of the Crown Entiti
 
 ## History
 
-- Section 23C: inserted, on 20 August 1993, by section 3 of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Section 23C: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23C: inserted, on 20 August 1993, by section 3 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 23C: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

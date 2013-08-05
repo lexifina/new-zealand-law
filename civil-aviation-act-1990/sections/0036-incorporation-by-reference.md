@@ -44,12 +44,14 @@
 
 - **(6)** All material incorporated by reference under subsection (1) or (2) must be made available at the Civil Aviation Registry for inspection by the public free of charge.
 
-- **(7)** The Acts and Regulations Publication Act 1989 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+- **(7)** Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
 
-- **(8)** Nothing in section 4 of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+- **(8)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 - **(9)** Subsections (1) to (8) do not affect the application of sections 22 to 25 of the Standards Act 1988.
 
 ## History
 
 - Section 36: substituted, on 1 August 2010, by section 9 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 36(7): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 36(8): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

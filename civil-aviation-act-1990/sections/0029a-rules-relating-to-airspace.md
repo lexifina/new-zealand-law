@@ -12,4 +12,4 @@ the Minister may make ordinary rules providing for the classification, designati
 
 ## History
 
-- Section 29A: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 29A: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).

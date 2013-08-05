@@ -18,9 +18,9 @@
 
 ## History
 
-- Section 26(1): substituted, on 10 August 1992, by section 16(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 26(1A): inserted, on 10 August 1992, by section 16(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 26(3): substituted, on 10 August 1992, by section 16(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 26(4): amended, on 13 August 1996, by section 9 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 26(4): amended, on 10 August 1992, by section 16(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 26(4): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(1): substituted, on 10 August 1992, by section 16(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(1A): inserted, on 10 August 1992, by section 16(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(3): substituted, on 10 August 1992, by section 16(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(4): amended, on 13 August 1996, by section 9 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 26(4): amended, on 10 August 1992, by section 16(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(4): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).

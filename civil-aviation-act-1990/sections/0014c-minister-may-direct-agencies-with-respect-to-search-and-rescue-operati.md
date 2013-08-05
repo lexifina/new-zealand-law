@@ -12,5 +12,5 @@ The Minister may direct the Civil Aviation Authority or Maritime New Zealand, or
 
 ## History
 
-- Section 14C: inserted, on 1 December 2004, by section 4 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 14C: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 14C: inserted, on 1 December 2004, by section 4 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 14C: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).

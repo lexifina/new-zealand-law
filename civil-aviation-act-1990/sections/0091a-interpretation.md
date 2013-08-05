@@ -2,9 +2,9 @@
 
 In this Part, unless the context otherwise requires,—
 
-**Additional Protocol No 1** means Additional Protocol No 1 to amend the Warsaw Convention which was opened for signature at Montreal on 25 September 1975
+**Additional Protocol No 1** means Additional Protocol No 1 to amend the Warsaw Convention which was opened for signature at Montreal on 25 September 1975
 
-**Additional Protocol No 2** means Additional Protocol No 2 to amend the Warsaw Convention and the Hague Protocol which was opened for signature at Montreal on 25 September 1975
+**Additional Protocol No 2** means Additional Protocol No 2 to amend the Warsaw Convention and the Hague Protocol which was opened for signature at Montreal on 25 September 1975
 
 **the amended Convention** means the Convention, the English text of which is set out in Schedule 4, being the Warsaw Convention as amended by the following protocols:
 
@@ -22,12 +22,12 @@ In this Part, unless the context otherwise requires,—
 
 **Montreal Convention** means the Convention, the English text of which is set out in Schedule 6, for the unification of certain rules for international carriage by air done at Montreal on 28 May 1999
 
-**Protocol No 4** means Protocol No 4 to amend the Warsaw Convention and the Hague Protocol which was opened for signature at Montreal on 25 September 1975
+**Protocol No 4** means Protocol No 4 to amend the Warsaw Convention and the Hague Protocol which was opened for signature at Montreal on 25 September 1975
 
 **the Warsaw Convention** means the Convention for the unification of certain rules relating to international carriage by air, which opened for signature at Warsaw on 12 October 1929; and includes the Additional Protocol to that Convention.
 
 ## History
 
-- Section 91A: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91A *court*: substituted, on 4 November 2003, by section 25(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91A *Montreal Convention*: inserted, on 4 November 2003, by section 25(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91A: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91A *court*: substituted, on 4 November 2003, by section 25(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91A *Montreal Convention*: inserted, on 4 November 2003, by section 25(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).

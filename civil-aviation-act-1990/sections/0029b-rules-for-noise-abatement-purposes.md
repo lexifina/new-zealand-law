@@ -4,4 +4,4 @@ Without limiting the power conferred by section 28, the Minister may make ordina
 
 ## History
 
-- Section 29B: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 29B: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).

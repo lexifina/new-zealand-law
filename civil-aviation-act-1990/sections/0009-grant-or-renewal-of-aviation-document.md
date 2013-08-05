@@ -28,12 +28,12 @@
 
 ## History
 
-- Section 9(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(1)(b)(i): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(1)(b)(iii): amended, on 10 August 1992, by section 6(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(1)(ba): inserted, on 30 March 2007, by section 6 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 9(1)(c): added, on 10 August 1992, by section 6(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(3): amended, on 13 August 1996, by section 6 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 9(3): amended, on 10 August 1992, by section 6(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(4): substituted, on 10 August 1992, by section 6(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(1)(b)(i): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(1)(b)(iii): amended, on 10 August 1992, by section 6(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(1)(ba): inserted, on 30 March 2007, by section 6 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 9(1)(c): added, on 10 August 1992, by section 6(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(3): amended, on 13 August 1996, by section 6 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 9(3): amended, on 10 August 1992, by section 6(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(4): substituted, on 10 August 1992, by section 6(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).

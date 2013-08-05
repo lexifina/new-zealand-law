@@ -68,9 +68,9 @@
 
   - **(b)** if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Director, after complying with subsection (3)(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-- **(5)** If a direction takes effect on a date on or after the notice is published in the *Gazette*, the notice is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(5)** A direction that takes effect on a date on or after the notice is published in the *Gazette* is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(5A)** A direction is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(5A)** No direction made under subsection (1) is a legislative instrument for the purposes of the Legislation Act 2012.
 
 - **(6)** The Director may rescind a direction made under subsection (1).
 
@@ -78,9 +78,10 @@
 
 ## History
 
-- Section 77B: inserted, on 1 June 2002, by section 18 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 77B heading: amended, on 18 January 2008, by section 10(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77B(1): substituted, on 18 January 2008, by section 10(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77B(1A): inserted, on 18 January 2008, by section 10(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77B(2): amended, on 18 January 2008, by section 10(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77B(5A): inserted, on 1 June 2004, by section 35 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 77B: inserted, on 1 June 2002, by section 18 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 77B heading: amended, on 18 January 2008, by section 10(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(1): substituted, on 18 January 2008, by section 10(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(1A): inserted, on 18 January 2008, by section 10(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(2): amended, on 18 January 2008, by section 10(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 77B(5A): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

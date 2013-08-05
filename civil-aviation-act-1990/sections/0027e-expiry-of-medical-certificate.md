@@ -4,4 +4,4 @@ The Director may, on receiving an application for a medical certificate from a l
 
 ## History
 
-- Section 27E: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27E: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).

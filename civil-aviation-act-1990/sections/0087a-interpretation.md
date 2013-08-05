@@ -26,6 +26,6 @@ In this Part,—
 
 ## History
 
-- Section 87A: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 87A *scheduled international air service*: amended, on 1 June 2002, by section 22(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 87A *seventh freedom service*: added, on 1 June 2002, by section 22(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 87A: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 87A *scheduled international air service*: amended, on 1 June 2002, by section 22(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 87A *seventh freedom service*: added, on 1 June 2002, by section 22(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).

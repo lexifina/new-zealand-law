@@ -4,4 +4,4 @@ In this Part, references to the amended Convention or to any Article of that Con
 
 ## History
 
-- Section 91B: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91B: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).

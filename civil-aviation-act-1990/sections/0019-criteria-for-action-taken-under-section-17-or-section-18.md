@@ -46,13 +46,13 @@
 
 ## History
 
-- Section 19(1): amended, on 1 June 2002, by section 8(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 19(2): amended, on 10 August 1992, by section 13(1)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(2): amended, on 10 August 1992, by section 13(1)(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(3): amended, on 10 August 1992, by section 13(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(4): amended, on 10 August 1992, by section 13(3)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(4)(a): amended, on 10 August 1992, by section 13(3)(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(5): amended, on 1 June 2002, by section 8(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 19(5): amended, on 10 August 1992, by section 13(4)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(6): substituted, on 1 June 2002, by section 8(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 19(7): substituted, on 1 June 2004, by section 12 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 19(1): amended, on 1 June 2002, by section 8(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 19(2): amended, on 10 August 1992, by section 13(1)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(2): amended, on 10 August 1992, by section 13(1)(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(3): amended, on 10 August 1992, by section 13(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(4): amended, on 10 August 1992, by section 13(3)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(4)(a): amended, on 10 August 1992, by section 13(3)(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(5): amended, on 1 June 2002, by section 8(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 19(5): amended, on 10 August 1992, by section 13(4)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(6): substituted, on 1 June 2002, by section 8(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 19(7): substituted, on 1 June 2004, by section 12 of the Civil Aviation Amendment Act 2004 (2004 No 8).

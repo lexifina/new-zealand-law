@@ -12,10 +12,10 @@
 
 ## History
 
-- Section 91C: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91C(1): amended, on 4 November 2003, by section 26(1)(a) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91C(1): amended, on 4 November 2003, by section 26(1)(b) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91C(2): amended, on 4 November 2003, by section 26(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91C(3): amended, on 4 November 2003, by section 26(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91C(4): amended, on 4 November 2003, by section 26(4) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91C(5): amended, on 4 November 2003, by section 26(5) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91C: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91C(1): amended, on 4 November 2003, by section 26(1)(a) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91C(1): amended, on 4 November 2003, by section 26(1)(b) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91C(2): amended, on 4 November 2003, by section 26(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91C(3): amended, on 4 November 2003, by section 26(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91C(4): amended, on 4 November 2003, by section 26(4) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91C(5): amended, on 4 November 2003, by section 26(5) of the Civil Aviation Amendment Act 2002 (2002 No 15).

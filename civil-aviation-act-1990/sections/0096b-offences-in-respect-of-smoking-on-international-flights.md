@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 96B: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 96B(3): repealed, on 1 June 2004, by section 40(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 96B: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 96B(3): repealed, on 1 June 2004, by section 40(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 96B(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 96B(5): repealed, on 1 June 2004, by section 40(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 96B(5): repealed, on 1 June 2004, by section 40(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).

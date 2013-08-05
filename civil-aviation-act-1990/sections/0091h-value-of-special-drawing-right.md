@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 91H: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91H(1): amended, on 4 November 2003, by section 30(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91H(4): amended, on 4 November 2003, by section 30(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91H: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91H(1): amended, on 4 November 2003, by section 30(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91H(4): amended, on 4 November 2003, by section 30(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).

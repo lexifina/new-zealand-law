@@ -52,23 +52,23 @@
 
 ## History
 
-- Section 24(1): amended, on 30 March 2007, by section 14(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 24(1A): inserted, on 30 March 2007, by section 14(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 24(2)(ab): inserted, on 30 March 2007, by section 14(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(2)(b): amended, on 30 March 2007, by section 14(4) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(3): substituted, on 1 June 2002, by section 9 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 24(3): amended, on 1 June 2004, by section 14(5) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(3)(a): amended, on 30 March 2007, by section 14(6) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(3)(b): substituted, on 30 March 2007, by section 14(7) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(3A): inserted, on 10 September 1999, by section 10 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 24(1): amended, on 30 March 2007, by section 14(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(1A): inserted, on 30 March 2007, by section 14(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(2)(ab): inserted, on 30 March 2007, by section 14(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(2)(b): amended, on 30 March 2007, by section 14(4) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(3): substituted, on 1 June 2002, by section 9 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 24(3): amended, on 1 June 2004, by section 14(5) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(3)(a): amended, on 30 March 2007, by section 14(6) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(3)(b): substituted, on 30 March 2007, by section 14(7) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(3A): inserted, on 10 September 1999, by section 10 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 24(4): amended, on 1 October 2012, by section 210(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 24(5): replaced, on 1 October 2012, by section 210(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 24(5A): inserted, on 1 October 2012, by section 210(3) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 24(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 24(6)(b): amended, on 30 March 2007, by section 14(8) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(6)(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 24(6)(c): added, on 30 March 2007, by section 14(8) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(8): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
-- Section 24(8): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(6)(b): amended, on 30 March 2007, by section 14(8) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(6)(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(6)(c): added, on 30 March 2007, by section 14(8) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 24(8): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 24(8): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

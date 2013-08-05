@@ -10,4 +10,4 @@ The pilot-in-command of an aircraft shall—
 
 ## History
 
-- Section 13: substituted, on 13 August 1996, by section 7 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 13: substituted, on 13 August 1996, by section 7 of the Civil Aviation Amendment Act 1996 (1996 No 91).

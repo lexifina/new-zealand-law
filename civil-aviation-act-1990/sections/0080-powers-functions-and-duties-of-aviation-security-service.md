@@ -30,11 +30,11 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 ## History
 
-- Section 80 heading: amended, on 26 September 2007, by section 13(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 80: amended, on 26 September 2007, by section 13(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 80(a): substituted, on 1 June 2002, by section 19 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 80(a)(ii): amended, on 26 September 2007, by section 13(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 80(ab): inserted, on 1 June 2002, by section 19 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 80(d): amended, on 20 August 1993, by section 17 of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Section 80(ea): inserted, on 24 March 2004, by section 36 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 80(eb): inserted, on 1 December 2004, by section 10 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 80 heading: amended, on 26 September 2007, by section 13(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80: amended, on 26 September 2007, by section 13(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80(a): substituted, on 1 June 2002, by section 19 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 80(a)(ii): amended, on 26 September 2007, by section 13(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80(ab): inserted, on 1 June 2002, by section 19 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 80(d): amended, on 20 August 1993, by section 17 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 80(ea): inserted, on 24 March 2004, by section 36 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 80(eb): inserted, on 1 December 2004, by section 10 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).

@@ -4,4 +4,4 @@ If the carrier proves that the damage was caused, or contributed to, by the negl
 
 ## History
 
-- Section 91ZB: inserted, on 1 June 2004, by section 37 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 91ZB: inserted, on 1 June 2004, by section 37 of the Civil Aviation Amendment Act 2004 (2004 No 8).

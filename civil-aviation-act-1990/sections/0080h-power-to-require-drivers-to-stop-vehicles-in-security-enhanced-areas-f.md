@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 80H: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80H: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 80H(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 80H(4): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

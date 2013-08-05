@@ -40,10 +40,10 @@
 
 ## History
 
-- Section 66: substituted, on 1 June 2002, by section 14 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 66(5)(e): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(f): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(g): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(h): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(i): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(j): added, on 30 March 2007, by section 29(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66: substituted, on 1 June 2002, by section 14 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 66(5)(e): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(f): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(g): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(h): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(i): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(j): added, on 30 March 2007, by section 29(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).

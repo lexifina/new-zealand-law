@@ -54,16 +54,16 @@
 
 ## History
 
-- Section 10(1): amended, on 10 August 1992, by section 7(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(1)(d): amended, on 10 August 1992, by section 7(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(1)(g): added, on 30 March 2007, by section 7(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 10(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(3): amended, on 10 August 1992, by section 7(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(3): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(3)(a): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(4): substituted, on 28 November 1991, by section 2 of the Civil Aviation Amendment Act 1991 (1991 No 116).
-- Section 10(4)(a): amended, on 30 March 2007, by section 7(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 10(5): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(7): substituted, on 1 June 2004, by section 7(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 10(1): amended, on 10 August 1992, by section 7(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(1)(d): amended, on 10 August 1992, by section 7(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(1)(g): added, on 30 March 2007, by section 7(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 10(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(3): amended, on 10 August 1992, by section 7(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(3): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(3)(a): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(4): substituted, on 28 November 1991, by section 2 of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 10(4)(a): amended, on 30 March 2007, by section 7(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 10(5): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(7): substituted, on 1 June 2004, by section 7(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 40(1): substituted, on 10 August 1992, by section 21(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 40(2)(a): amended, on 10 August 1992, by section 21(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 40(1): substituted, on 10 August 1992, by section 21(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 40(2)(a): amended, on 10 August 1992, by section 21(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

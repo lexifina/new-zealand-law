@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 102(2): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 102(4): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 102(7): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 102(2): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 102(4): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 102(7): repealed, on 10 August 1992, by section 37 of the Civil Aviation Amendment Act 1992 (1992 No 75).

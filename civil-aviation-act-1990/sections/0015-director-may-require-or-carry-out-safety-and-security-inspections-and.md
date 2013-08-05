@@ -20,9 +20,9 @@
 
 ## History
 
-- Section 15: substituted, on 13 August 1996, by section 8(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 15(1)(a): amended, on 30 March 2007, by section 9(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 15(1)(b): amended, on 1 April 2002, by section 11 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 15(1)(c): inserted, on 1 April 2002, by section 11 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 15(1A): inserted, on 30 March 2007, by section 9(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 15(2A): inserted, on 30 March 2007, by section 9(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 15: substituted, on 13 August 1996, by section 8(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 15(1)(a): amended, on 30 March 2007, by section 9(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 15(1)(b): amended, on 1 April 2002, by section 11 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 15(1)(c): inserted, on 1 April 2002, by section 11 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 15(1A): inserted, on 30 March 2007, by section 9(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 15(2A): inserted, on 30 March 2007, by section 9(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).

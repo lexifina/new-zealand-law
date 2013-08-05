@@ -4,4 +4,4 @@ If the Minister of Finance is satisfied at any time that in any financial year t
 
 ## History
 
-- Section 72CA: inserted, on 20 August 1993, by section 9 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72CA: inserted, on 20 August 1993, by section 9 of the Civil Aviation Amendment Act 1993 (1993 No 90).

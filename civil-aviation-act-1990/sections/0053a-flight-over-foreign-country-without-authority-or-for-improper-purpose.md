@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 53A: inserted, on 13 August 1996, by section 21 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 53A: inserted, on 13 August 1996, by section 21 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 53A(1)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

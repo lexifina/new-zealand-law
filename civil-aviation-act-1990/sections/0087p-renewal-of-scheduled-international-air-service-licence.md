@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 87P: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 87P(2): amended, on 1 June 2002, by section 24 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 87P: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 87P(2): amended, on 1 June 2002, by section 24 of the Civil Aviation Amendment Act 2002 (2002 No 15).

@@ -66,19 +66,19 @@
 
 ## History
 
-- Section 100(1)(ba): inserted, on 26 September 2007, by section 17(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(1)(ca): inserted, on 26 September 2007, by section 17(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(1)(d): amended, on 28 November 1991, by section 6(a) of the Civil Aviation Amendment Act 1991 (1991 No 116).
-- Section 100(1)(d)(i): amended, on 1 June 2004, by section 39(1)(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(d)(ii): amended, on 1 June 2004, by section 39(1)(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(d)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 100(1)(e): amended, on 28 November 1991, by section 6(b) of the Civil Aviation Amendment Act 1991 (1991 No 116).
-- Section 100(1)(e)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 100(1)(ea): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 100(1)(eb): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 100(1)(ec): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 100(1)(ed): inserted, on 1 June 2004, by section 39(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(ee): inserted, on 26 September 2007, by section 17(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(3): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(4): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(5): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(1)(ba): inserted, on 26 September 2007, by section 17(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(1)(ca): inserted, on 26 September 2007, by section 17(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(1)(d): amended, on 28 November 1991, by section 6(a) of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 100(1)(d)(i): amended, on 1 June 2004, by section 39(1)(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 100(1)(d)(ii): amended, on 1 June 2004, by section 39(1)(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 100(1)(d)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 100(1)(e): amended, on 28 November 1991, by section 6(b) of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 100(1)(e)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 100(1)(ea): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 100(1)(eb): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 100(1)(ec): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 100(1)(ed): inserted, on 1 June 2004, by section 39(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 100(1)(ee): inserted, on 26 September 2007, by section 17(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(3): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(4): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(5): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).

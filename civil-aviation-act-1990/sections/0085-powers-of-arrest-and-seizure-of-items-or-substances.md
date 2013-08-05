@@ -38,12 +38,12 @@
 
 ## History
 
-- Section 85 heading: amended, on 26 September 2007, by section 16(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1)(a): amended, on 26 September 2007, by section 16(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1A): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1B): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1C): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1D): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85 heading: amended, on 26 September 2007, by section 16(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1)(a): amended, on 26 September 2007, by section 16(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1A): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1B): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1C): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1D): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 85(3): amended, on 26 September 2007, by section 16(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(4): added, on 26 September 2007, by section 16(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(3): amended, on 26 September 2007, by section 16(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(4): added, on 26 September 2007, by section 16(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).

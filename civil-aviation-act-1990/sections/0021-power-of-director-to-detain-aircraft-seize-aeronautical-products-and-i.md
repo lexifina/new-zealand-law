@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 21(1)(c): amended, on 10 August 1992, by section 14(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 21(6): amended, on 10 August 1992, by section 14(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 21(7): repealed, on 10 August 1992, by section 14(c) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 21(1)(c): amended, on 10 August 1992, by section 14(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 21(6): amended, on 10 August 1992, by section 14(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 21(7): repealed, on 10 August 1992, by section 14(c) of the Civil Aviation Amendment Act 1992 (1992 No 75).

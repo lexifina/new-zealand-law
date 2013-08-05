@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 65E: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65E: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 65E(1): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65E(2): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65E(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

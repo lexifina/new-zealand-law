@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 35(5): amended, on 13 August 1996, by section 15(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 35(5): amended, on 20 August 1993, by section 5 of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Section 35(5A): inserted, on 13 August 1996, by section 15(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 35(5B): inserted, on 13 August 1996, by section 15(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 35(5): amended, on 13 August 1996, by section 15(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 35(5): amended, on 20 August 1993, by section 5 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 35(5A): inserted, on 13 August 1996, by section 15(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 35(5B): inserted, on 13 August 1996, by section 15(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).

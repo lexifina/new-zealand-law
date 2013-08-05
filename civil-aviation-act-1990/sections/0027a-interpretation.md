@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 27A: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 27A(1) *medical certificate*: substituted, on 1 June 2004, by section 15 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 27A: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27A(1) *medical certificate*: substituted, on 1 June 2004, by section 15 of the Civil Aviation Amendment Act 2004 (2004 No 8).

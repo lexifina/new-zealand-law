@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 72G: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 72G(5): amended, on 20 August 1993, by section 11 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72G: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 72G(5): amended, on 20 August 1993, by section 11 of the Civil Aviation Amendment Act 1993 (1993 No 90).

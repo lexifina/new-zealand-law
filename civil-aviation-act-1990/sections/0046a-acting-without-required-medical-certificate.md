@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 46A: inserted, on 1 April 2002, by section 9 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 46A: inserted, on 1 April 2002, by section 9 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 46A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

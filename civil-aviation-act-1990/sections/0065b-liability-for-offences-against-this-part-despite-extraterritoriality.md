@@ -4,4 +4,4 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 ## History
 
-- Section 65B: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65B: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).

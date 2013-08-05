@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 91I: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91I(3): substituted, on 4 November 2003, by section 31(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91I(4): amended, on 4 November 2003, by section 31(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91I: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91I(3): substituted, on 4 November 2003, by section 31(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91I(4): amended, on 4 November 2003, by section 31(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91I(5): substituted, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 - Section 91I(6): added, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 - Section 91I(7): added, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

@@ -4,4 +4,4 @@ The holder of an open aviation market licence under this Part shall be entitled 
 
 ## History
 
-- Section 87Z: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 87Z: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).

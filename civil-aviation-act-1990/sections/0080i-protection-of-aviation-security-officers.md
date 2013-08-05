@@ -8,4 +8,4 @@ Nothing done by an aviation security officer under sections 80B(3) to (7) and 80
 
 ## History
 
-- Section 80I: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80I: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).

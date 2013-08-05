@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 52B: inserted, on 10 August 1992, by section 27 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 52B(2): substituted, on 1 June 2004, by section 24 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 52B: inserted, on 10 August 1992, by section 27 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 52B(2): substituted, on 1 June 2004, by section 24 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 52B(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

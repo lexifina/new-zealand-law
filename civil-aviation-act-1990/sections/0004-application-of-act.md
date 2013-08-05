@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 4(1): amended, on 1 June 2004, by section 5 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 4(1): amended, on 13 August 1996, by section 3 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 4(2): substituted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 4(2A): inserted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4(1): amended, on 1 June 2004, by section 5 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 4(1): amended, on 13 August 1996, by section 3 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 4(2): substituted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4(2A): inserted, on 10 August 1992, by section 3 of the Civil Aviation Amendment Act 1992 (1992 No 75).

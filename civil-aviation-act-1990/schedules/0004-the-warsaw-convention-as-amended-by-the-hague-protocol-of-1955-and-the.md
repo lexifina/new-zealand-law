@@ -1,4 +1,4 @@
-# Schedule 4: The Warsaw Convention as amended by the Hague Protocol of 1955 and the Montreal Additional Protocols Nos 1 and 2 and Protocol No 4 of 1975
+# Schedule 4: The Warsaw Convention as amended by the Hague Protocol of 1955 and the Montreal Additional Protocols Nos 1 and 2 and Protocol No 4 of 1975
 
 *Made under s 91A*
 
@@ -752,4 +752,4 @@ In the case of any inconsistency, the text in the French language, in which lang
 
 ## History
 
-- Schedule 4: added, on 1 December 1999, by section 4 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Schedule 4: added, on 1 December 1999, by section 4 of the Civil Aviation Amendment Act 1999 (1999 No 70).

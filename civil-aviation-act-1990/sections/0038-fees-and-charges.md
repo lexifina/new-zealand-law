@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 38(1)(b): amended, on 10 August 1992, by section 20(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 38(1)(ba): inserted, on 1 April 2002, by section 8 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 38(4A): inserted, on 10 August 1992, by section 20(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 38(1)(b): amended, on 10 August 1992, by section 20(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 38(1)(ba): inserted, on 1 April 2002, by section 8 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 38(4A): inserted, on 10 August 1992, by section 20(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

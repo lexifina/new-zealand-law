@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 96A: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 96A(1) *to smoke*: amended, on 1 June 2004, by section 38 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 96A: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 96A(1) *to smoke*: amended, on 1 June 2004, by section 38 of the Civil Aviation Amendment Act 2004 (2004 No 8).

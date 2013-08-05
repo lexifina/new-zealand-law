@@ -4,4 +4,4 @@ An employee of the Authority may, subject to any directions from the Director of
 
 ## History
 
-- Section 11J: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 11J: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).

@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 61(1)(b): substituted, on 10 August 1992, by section 28 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 61(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 61(1)(b): substituted, on 10 August 1992, by section 28 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 61(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

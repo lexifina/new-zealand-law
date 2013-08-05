@@ -10,12 +10,9 @@
 
 - **(5)** The Minister may amend or revoke an ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) as if the Minister had made the ordinary rule or the amendment to the ordinary rule under this Part.
 
-- **(6)** An Order in Council made under subsection (1)—
-
-  - **(a)** is a regulation or an instrument for the purposes of the Regulations (Disallowance) Act 1989; but
-
-  - **(b)** is not a regulation or an instrument for the purposes of the Acts and Regulations Publication Act 1989.
+- **(6)** An Order in Council made under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 34A: inserted, on 1 August 2010, by section 8 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 34A(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

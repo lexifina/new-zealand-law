@@ -34,12 +34,12 @@
 
 ## History
 
-- Section 23B: inserted, on 10 August 1992, by section 15 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 23B heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(2A): inserted, on 30 March 2007, by section 13 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 23B(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(9): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(10): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(12): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B: inserted, on 10 August 1992, by section 15 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 23B heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(2A): inserted, on 30 March 2007, by section 13 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 23B(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(9): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(10): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(12): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

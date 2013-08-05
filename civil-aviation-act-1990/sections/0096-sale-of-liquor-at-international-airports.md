@@ -14,8 +14,8 @@
 
 ## History
 
-- Section 96(1): amended, on 1 April 2000, by section 119 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 96(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 96(2)(a): amended, on 1 April 2000, by section 119 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 96(1): amended, on 1 April 2000, by section 119 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 96(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 96(2)(a): amended, on 1 April 2000, by section 119 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 96(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 96(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

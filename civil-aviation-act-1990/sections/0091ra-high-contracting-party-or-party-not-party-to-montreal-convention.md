@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies if, by reason of the fact that any High Contracting Party or Party, as the case may be, is not a party to the Montreal Convention, the Montreal Convention does not apply.
 
-- **(2)** If this subsection applies and the High Contracting Party or Party referred to in subsection (1) is a party to the Warsaw Convention or to the Hague Protocol or to Additional Protocol No 1 or Additional Protocol No 2 or to Protocol 4, the law applicable to any carriage by air is the law referred to in whichever of the following sections that is applicable to that High Contracting Party or Party:
+- **(2)** If this subsection applies and the High Contracting Party or Party referred to in subsection (1) is a party to the Warsaw Convention or to the Hague Protocol or to Additional Protocol No 1 or Additional Protocol No 2 or to Protocol 4, the law applicable to any carriage by air is the law referred to in whichever of the following sections that is applicable to that High Contracting Party or Party:
 
   - **(a)** sections 91A to 91M (as they read immediately before the commencement of sections 25 to 37 of the Civil Aviation Amendment Act 2002); or
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 91RA: inserted, on 4 November 2003, by section 35 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91RA: inserted, on 4 November 2003, by section 35 of the Civil Aviation Amendment Act 2002 (2002 No 15).

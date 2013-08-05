@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 50A: inserted, on 13 August 1996, by section 20 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 50A: inserted, on 13 August 1996, by section 20 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 50A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

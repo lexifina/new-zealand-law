@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 65D: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 65D(3)(a): substituted, on 1 March 2007, by section 32(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 65D: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65D(3)(a): substituted, on 1 March 2007, by section 32(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

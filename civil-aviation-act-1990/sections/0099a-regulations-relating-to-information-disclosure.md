@@ -22,6 +22,6 @@ Without limiting section 100, the Governor-General may from time to time, by Ord
 
 ## History
 
-- Section 99A: inserted, on 10 August 1992, by section 36 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 99A: inserted, on 10 August 1992, by section 36 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 99A(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 99A(b): amended, on 1 October 1997, pursuant to section 6(2) of the Financial Reporting Amendment Act 1997 (1997 No 17).

@@ -54,7 +54,7 @@
 
 - **(6)** No breach of any ordinary rule shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act.
 
-- **(7)** Every ordinary rule is hereby deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989, but shall not be a regulation or an instrument for the purposes of the Acts and Regulations Publication Act 1989.
+- **(7)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(8)** So far as the bylaws of any local authority are inconsistent with or repugnant to any ordinary rule made under this Act in force in the same locality, the bylaws shall be construed subject to the rules.
 
@@ -62,12 +62,13 @@
 
 ## History
 
-- Section 28(1)(ab): inserted, on 30 March 2007, by section 16 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 28(1)(c): substituted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 28(1)(ca): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 28(1)(cb): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 28(1)(cc): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 28(1)(cd): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 28(1)(ce): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 28(1)(ab): inserted, on 30 March 2007, by section 16 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 28(1)(c): substituted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 28(1)(ca): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 28(1)(cb): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 28(1)(cc): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 28(1)(cd): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 28(1)(ce): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(5): substituted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 28(5A): inserted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 28(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

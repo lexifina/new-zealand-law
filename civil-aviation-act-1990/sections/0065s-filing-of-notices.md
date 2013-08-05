@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 65S: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 65S(1): substituted, on 1 March 2007, by section 32(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 65S(2): substituted, on 1 March 2007, by section 32(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 65S(3): repealed, on 1 March 2007, by section 32(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 65S: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65S(1): substituted, on 1 March 2007, by section 32(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 65S(2): substituted, on 1 March 2007, by section 32(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 65S(3): repealed, on 1 March 2007, by section 32(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

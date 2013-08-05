@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 80E: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80E: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 80E(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -6,15 +6,15 @@
 
 - **(3)** A certificate may be given by or on behalf of the Secretary of Foreign Affairs and Trade stating that a document to which the certificate is annexed is a true copy of the authentic text in the French language of 1 or more of the following:
 
-  - **(a)** Additional Protocol No 1:
+  - **(a)** Additional Protocol No 1:
 
-  - **(b)** Additional Protocol No 2:
+  - **(b)** Additional Protocol No 2:
 
   - **(c)** the Guadalajara Convention:
 
   - **(d)** the Hague Protocol:
 
-  - **(e)** Protocol No 4:
+  - **(e)** Protocol No 4:
 
   - **(f)** the Warsaw Convention.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 91D: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91D: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).

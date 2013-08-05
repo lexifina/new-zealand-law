@@ -522,4 +522,4 @@ This Convention shall remain deposited in the archives of the International Civi
 
 ## History
 
-- Schedule 6: added, on 4 November 2003, by section 37 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Schedule 6: added, on 4 November 2003, by section 37 of the Civil Aviation Amendment Act 2002 (2002 No 15).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 77BA: inserted, on 18 January 2008, by section 11 of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77BA: inserted, on 18 January 2008, by section 11 of the Civil Aviation Amendment Act 2007 (2007 No 89).

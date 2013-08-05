@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 91JA: inserted, on 4 November 2003, by section 32 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91JA: inserted, on 4 November 2003, by section 32 of the Civil Aviation Amendment Act 2002 (2002 No 15).

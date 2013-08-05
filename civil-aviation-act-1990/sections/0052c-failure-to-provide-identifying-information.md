@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 52C: inserted, on 1 June 2002, by section 13 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 52C: inserted, on 1 June 2002, by section 13 of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 52C(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 52C(2)(a): amended, on 1 June 2004, by section 25(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 52C(2)(b): amended, on 1 June 2004, by section 25(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 52C(2)(a): amended, on 1 June 2004, by section 25(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 52C(2)(b): amended, on 1 June 2004, by section 25(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).

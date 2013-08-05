@@ -62,19 +62,19 @@
 
 ## History
 
-- Section 11(1) *adverse decision*: substituted, on 10 August 1992, by section 8(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(1) *person on the basis of whose character the adverse decision arises*: amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2): amended, on 10 August 1992, by section 8(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(d): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(e): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(3): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(3)(a)(ii): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(a): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6): amended, on 10 August 1992, by section 8(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6)(b)(i): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6)(b)(iii): substituted, on 10 August 1992, by section 8(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(1) *adverse decision*: substituted, on 10 August 1992, by section 8(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(1) *person on the basis of whose character the adverse decision arises*: amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2): amended, on 10 August 1992, by section 8(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)(d): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)(e): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(3): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(3)(a)(ii): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)(a): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6): amended, on 10 August 1992, by section 8(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6)(b)(i): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6)(b)(iii): substituted, on 10 August 1992, by section 8(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).

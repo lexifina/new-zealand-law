@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 99C: inserted, on 10 August 1992, by section 36 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 99C: inserted, on 10 August 1992, by section 36 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 99C(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 99C(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

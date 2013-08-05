@@ -4,5 +4,5 @@ References in section 4 of the Deaths by Accidents Compensation Act 1952 to a wr
 
 ## History
 
-- Section 91E: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91E: amended, on 4 November 2003, by section 27 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91E: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91E: amended, on 4 November 2003, by section 27 of the Civil Aviation Amendment Act 2002 (2002 No 15).

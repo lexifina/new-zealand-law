@@ -24,14 +24,14 @@
 
 ## History
 
-- Section 91G: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91G(1): amended, on 4 November 2003, by section 29(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91G(1)(b): amended, on 4 November 2003, by section 29(2)(a) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91G(1)(b): amended, on 4 November 2003, by section 29(2)(b) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91G(2): amended, on 1 December 2004, by section 11(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 91G(2): amended, on 4 November 2003, by section 29(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91G(2)(a): amended, on 1 December 2004, by section 11(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 91G(2)(a): amended, on 4 November 2003, by section 29(4)(a) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91G(2)(a): amended, on 4 November 2003, by section 29(4)(b) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91G(3): substituted, on 1 December 2004, by section 11(2) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 91G(5): amended, on 4 November 2003, by section 29(6) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91G(1): amended, on 4 November 2003, by section 29(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G(1)(b): amended, on 4 November 2003, by section 29(2)(a) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G(1)(b): amended, on 4 November 2003, by section 29(2)(b) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G(2): amended, on 1 December 2004, by section 11(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 91G(2): amended, on 4 November 2003, by section 29(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G(2)(a): amended, on 1 December 2004, by section 11(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 91G(2)(a): amended, on 4 November 2003, by section 29(4)(a) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G(2)(a): amended, on 4 November 2003, by section 29(4)(b) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G(3): substituted, on 1 December 2004, by section 11(2) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 91G(5): amended, on 4 November 2003, by section 29(6) of the Civil Aviation Amendment Act 2002 (2002 No 15).

@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 14B: inserted, on 1 December 2004, by section 4 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 14B: inserted, on 1 December 2004, by section 4 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).

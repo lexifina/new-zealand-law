@@ -10,6 +10,6 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### International Air Services Licensing Act 1947 (1947 No 17) (RS Vol 7, p 501)
+### International Air Services Licensing Act 1947 (1947 No 17) (RS Vol 7, p 501)
 
 *Amendment(s) incorporated in the Act(s)*.

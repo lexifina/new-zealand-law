@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 72J: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 72J(3): added, on 20 August 1993, by section 13 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72J: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 72J(3): added, on 20 August 1993, by section 13 of the Civil Aviation Amendment Act 1993 (1993 No 90).

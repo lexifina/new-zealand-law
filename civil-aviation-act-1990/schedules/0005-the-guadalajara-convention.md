@@ -143,4 +143,4 @@ This Convention shall be deposited with the Government of the United States of M
 
 ## History
 
-- Schedule 5: added, on 1 December 1999, by section 4 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Schedule 5: added, on 1 December 1999, by section 4 of the Civil Aviation Amendment Act 1999 (1999 No 70).

@@ -236,48 +236,48 @@
 
 ## History
 
-- Section 2(1) *accident* paragraph (b): amended, on 1 June 2002, by section 4(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 2(1) *air traffic service* paragraph (g): amended, on 10 August 1992, by section 2(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *air transport operations*: repealed, on 13 August 1996, by section 2 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 2(1) *ANZA*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *ANZA mutual recognition agreements*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *Australia*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *Australian AOC with ANZA privileges*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *Australian temporary stop notice*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *Authority*: inserted, on 10 August 1992, by section 2(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *aviation examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 2(1) *accident* paragraph (b): amended, on 1 June 2002, by section 4(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 2(1) *air traffic service* paragraph (g): amended, on 10 August 1992, by section 2(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *air transport operations*: repealed, on 13 August 1996, by section 2 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 2(1) *ANZA*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *ANZA mutual recognition agreements*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *Australia*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *Australian AOC with ANZA privileges*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *Australian temporary stop notice*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *Authority*: inserted, on 10 August 1992, by section 2(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *aviation examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *aviation examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *Aviation Security Service*: amended, on 20 August 1993, by section 2(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Section 2(1) *CASA*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 2(1) *convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *Convention*: substituted, on 1 June 2002, by section 4(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 2(1) *dangerous goods*: substituted, on 1 June 2004, by section 4(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *deputy convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 2(1) *Aviation Security Service*: amended, on 20 August 1993, by section 2(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) *CASA*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 2(1) *convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *Convention*: substituted, on 1 June 2002, by section 4(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 2(1) *dangerous goods*: substituted, on 1 June 2004, by section 4(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *deputy convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *deputy convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *Director*: substituted, on 10 August 1992, by section 2(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *General Manager*: inserted, on 20 August 1993, by section 2(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) *Director*: substituted, on 10 August 1992, by section 2(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *General Manager*: inserted, on 20 August 1993, by section 2(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2(1) *health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 2(1) *medical examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 2(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 2(1) *medical examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *medical examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *member*: inserted, on 10 August 1992, by section 2(5) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *member*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 2(1) *Ministry*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 2(1) *New Zealand AOC with ANZA privileges*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *New Zealand registered aircraft*: amended, on 10 August 1992, by section 2(6) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *member*: inserted, on 10 August 1992, by section 2(5) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *member*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 2(1) *Ministry*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 2(1) *New Zealand AOC with ANZA privileges*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *New Zealand registered aircraft*: amended, on 10 August 1992, by section 2(6) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 2(1) *New Zealand temporary stop notice*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *rules*: amended, on 1 August 2010, by section 4 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 2(1) *Secretary*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 2(1) *security area*: amended, on 20 August 1993, by section 2(3) of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Section 2 *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 2(1) *service charter*: added, on 10 August 1992, by section 2(8) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *specified examination*: added, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 2(1) *sterile area*: added, on 26 September 2007, by section 4(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 2(1) *unruly passenger offence*: added, on 1 June 2004, by section 4(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 2(2): added, on 11 April 2008, by section 4(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *rules*: amended, on 1 August 2010, by section 4 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 2(1) *Secretary*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 2(1) *security area*: amended, on 20 August 1993, by section 2(3) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2 *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2(1) *service charter*: added, on 10 August 1992, by section 2(8) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *specified examination*: added, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 2(1) *sterile area*: added, on 26 September 2007, by section 4(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2(1) *unruly passenger offence*: added, on 1 June 2004, by section 4(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(2): added, on 11 April 2008, by section 4(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).

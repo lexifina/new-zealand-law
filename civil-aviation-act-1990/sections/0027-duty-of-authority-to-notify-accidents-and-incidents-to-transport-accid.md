@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 27: substituted, on 13 August 1996, by section 10(1) the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 27: substituted, on 13 August 1996, by section 10(1) the Civil Aviation Amendment Act 1996 (1996 No 91).

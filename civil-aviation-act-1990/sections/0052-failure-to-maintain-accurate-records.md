@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 52(1)(c): amended, on 10 August 1992, by section 40(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 52(1)(c): amended, on 10 August 1992, by section 40(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 52(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 52(2)(b): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 52(2)(b): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).

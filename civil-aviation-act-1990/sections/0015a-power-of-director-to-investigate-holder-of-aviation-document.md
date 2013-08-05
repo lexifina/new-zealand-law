@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 15A: inserted, on 1 June 2002, by section 5 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 15A: inserted, on 1 June 2002, by section 5 of the Civil Aviation Amendment Act 2002 (2002 No 15).

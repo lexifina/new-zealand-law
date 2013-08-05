@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 91M: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91M(2): amended, on 4 November 2003, by section 34 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91M: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+- Section 91M(2): amended, on 4 November 2003, by section 34 of the Civil Aviation Amendment Act 2002 (2002 No 15).

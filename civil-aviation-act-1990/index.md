@@ -21,13 +21,13 @@
 
 ### Part 1A: ANZA mutual recognition
 
-> Part 1A: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Part 1A: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
-> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
-> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
-> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 
 *Preliminary provisions*
@@ -79,7 +79,7 @@
 
 ### Part 2A: Medical certification
 
-> Part 2A: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+> Part 2A: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 
 - [Section 27A: Interpretation](sections/0027a-interpretation.md)
 - [Section 27B: Power of Director to issue medical certificate](sections/0027b-power-of-director-to-issue-medical-certificate.md)
@@ -118,7 +118,7 @@
 
 ### Part 4: Fees and charges
 
-> Heading: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+> Heading: inserted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 - [Section 38: Fees and charges](sections/0038-fees-and-charges.md)
 - [Section 39: Rebates](sections/0039-rebates.md)
@@ -197,11 +197,11 @@
 
 ### Part 5A: Unruly passenger offences
 
-> Part 5A: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Part 5A: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
-> Heading: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Heading: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
-> Heading: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Heading: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 
 *Preliminary provisions*
@@ -242,7 +242,7 @@
 
 ### Part 6A: Civil Aviation Authority of New Zealand
 
-> Part 6A: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+> Part 6A: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 - [Section 72A: Civil Aviation Authority of New Zealand established](sections/0072a-civil-aviation-authority-of-new-zealand-established.md)
 - [Section 72AA: Objective of Authority](sections/0072aa-objective-of-authority.md)
@@ -303,21 +303,21 @@
 
 ### Part 8A: International air services licensing
 
-> Part 8A: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Part 8A: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
-> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
-> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
-> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
-> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
-> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
-> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
-> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
 - [Section 87A: Interpretation](sections/0087a-interpretation.md)
 - [Section 87B: Scheduled international air service not to be carried on except pursuant to licence](sections/0087b-scheduled-international-air-service-not-to-be-carried-on-except-pursua.md)
@@ -383,9 +383,9 @@
 
 ### Part 9A: International carriage by air
 
-> Part 9A: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+> Part 9A: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
 
-> Heading: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+> Heading: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
 
 - [Section 91A: Interpretation](sections/0091a-interpretation.md)
 - [Section 91B: Application of Guadalajara Convention](sections/0091b-application-of-guadalajara-convention.md)
@@ -407,15 +407,15 @@
 - [Section 91N: Occurrences before commencement of this Part](sections/0091n-occurrences-before-commencement-of-this-part.md)
 - [Section 91O: High Contracting Parties not Party to Hague Protocol](sections/0091o-high-contracting-parties-not-party-to-hague-protocol.md)
 - [Section 91P: High Contracting Parties not Party to Montreal Protocols](sections/0091p-high-contracting-parties-not-party-to-montreal-protocols.md)
-- [Section 91Q: High Contracting Parties not Party to Protocol No 4](sections/0091q-high-contracting-parties-not-party-to-protocol-no-4.md)
-- [Section 91R: High Contracting Parties not Party to Protocol No 2](sections/0091r-high-contracting-parties-not-party-to-protocol-no-2.md)
+- [Section 91Q: High Contracting Parties not Party to Protocol No 4](sections/0091q-high-contracting-parties-not-party-to-protocol-no-4.md)
+- [Section 91R: High Contracting Parties not Party to Protocol No 2](sections/0091r-high-contracting-parties-not-party-to-protocol-no-2.md)
 - [Section 91RA: High Contracting Party or Party not Party to Montreal Convention](sections/0091ra-high-contracting-party-or-party-not-party-to-montreal-convention.md)
 - [Section 91S: Currency equivalent notices](sections/0091s-currency-equivalent-notices.md)
 - [Section 91T: Regulations](sections/0091t-regulations.md)
 
 ### Part 9B: Domestic carriage by air
 
-> Part 9B: inserted, on 1 June 2004, by section 37 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+> Part 9B: inserted, on 1 June 2004, by section 37 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 - [Section 91U: Interpretation](sections/0091u-interpretation.md)
 - [Section 91V: Application of this Part](sections/0091v-application-of-this-part.md)
@@ -486,7 +486,7 @@
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Provisions relating to Civil Aviation Authority of New Zealand](schedules/0003-provisions-relating-to-civil-aviation-authority-of-new-zealand.md)
-- [Schedule 4: The Warsaw Convention as amended by the Hague Protocol of 1955 and the Montreal Additional Protocols Nos 1 and 2 and Protocol No 4 of 1975](schedules/0004-the-warsaw-convention-as-amended-by-the-hague-protocol-of-1955-and-the.md)
+- [Schedule 4: The Warsaw Convention as amended by the Hague Protocol of 1955 and the Montreal Additional Protocols Nos 1 and 2 and Protocol No 4 of 1975](schedules/0004-the-warsaw-convention-as-amended-by-the-hague-protocol-of-1955-and-the.md)
 - [Schedule 5: The Guadalajara Convention](schedules/0005-the-guadalajara-convention.md)
 - [Schedule 6: The Montreal Convention](schedules/0006-the-montreal-convention.md)
 - [Schedule 7: Convention on International Interests in Mobile Equipment](schedules/0007-convention-on-international-interests-in-mobile-equipment.md)
