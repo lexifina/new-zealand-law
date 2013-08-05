@@ -22,7 +22,7 @@
 
 - **(2A)** The Governor-General may from time to time, by Order in Council, amend any of paragraphs (a) to (d) of subsection (2) to provide for a change of name of any organisation referred to in those paragraphs or for another organisation to be a nominating organisation if the Governor-General considers that the other organisation is a clear successor to the first-mentioned organisation.
 
-- **(2B)** Every Order in Council made under subsection (2A) shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(2B)** An Order in Council made under subsection (2A) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(3)** The members of the trust board other than the chief executive of the new Ministry shall be appointed by the Minister, they shall be appointed for a term of 4 years, and shall be eligible for reappointment:
 
@@ -40,6 +40,6 @@
 - Section 3(2)(g): amended, on 1 March 1998, pursuant to section 5(1)(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 3(2)(h): substituted, on 2 September 1996, by section 2(1)(c) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2A): inserted, on 2 September 1996, by section 2(2) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
-- Section 3(2B): inserted, on 2 September 1996, by section 2(2) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
+- Section 3(2B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 3(3): amended, on 1 March 1998, pursuant to section 5(1)(a) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 3(4): repealed, on 12 December 2000, by section 3(2) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2000 (2000 No 83).
