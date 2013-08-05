@@ -18,7 +18,7 @@
 
   either generally or in any particular case or cases.
 
-- **(4)** Every State enterprise shall comply with a notice given under subsection (3); and every such notice shall be deemed to be a regulation for the purposes of the Regulations Act 1936.
+- **(4)** A State enterprise must comply with a notice given under subsection (3), and the notice is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(5)**
 
@@ -29,6 +29,7 @@
 ## History
 
 - Section 32(2) proviso: added (with effect on 1 April 1987), on 1 July 1987, by section 9(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 32(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 32(5): repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 32(6): added (with effect on 1 April 1987), on 1 July 1987, by section 9(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 32(7): added, on 10 December 1988, by section 2 of the State-Owned Enterprises Amendment Act (No 5) 1988 (1988 No 169).
