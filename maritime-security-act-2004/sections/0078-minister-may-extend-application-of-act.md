@@ -40,7 +40,7 @@
 
 - **(7)** A *Gazette* notice issued under subsection (4)(a)—
 
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989; and
+  - **(a)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
 
   - **(b)** expires 90 days after the day on which it is published in the *Gazette*.
 
@@ -71,3 +71,7 @@
     - **(ii)** used on government non-commercial service; or
 
   - **(d)** pleasure craft (as defined in section 2(1) of the Maritime Transport Act 1994).
+
+## History
+
+- Section 78(7)(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

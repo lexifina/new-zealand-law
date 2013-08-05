@@ -24,7 +24,7 @@
 
     - **(ii)** the chief executive, after complying with subsection (2)(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-- **(4)** If a direction takes effect on a date on or after the notice is published in the *Gazette*, the notice is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(4)** The notice is not a legislative instrument for the purposes of the Legislation Act 2012, but if the direction in the notice takes effect on a date on or after the notice is published in the *Gazette*, the notice is a disallowable instrument for the purposes of that Act and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(5)** A direction may,—
 
@@ -33,3 +33,7 @@
   - **(b)** if made under section 48(1), be rescinded by the chief executive.
 
 - **(6)** Subject to subsection (3), a direction remains in effect until it is rescinded.
+
+## History
+
+- Section 49(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
