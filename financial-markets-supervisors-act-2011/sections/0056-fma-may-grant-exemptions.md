@@ -14,9 +14,9 @@
 
 - **(3)** An exemption granted under subsection (1)(a)—
 
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989; and
+  - **(a)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012; and
 
-  - **(b)** must be presented to the House of Representatives under section 4 of the Regulations (Disallowance) Act 1989; and
+  - **(b)** must be presented to the House of Representatives under section 41 of that Act; and
 
   - **(c)** must, as soon as practicable after it is granted, be—
 
@@ -41,3 +41,8 @@
 - **(7)** A person does not commit an offence under section 8(1) or (2) if that person has been granted an exemption from section 6.
 
 - **(8)** To avoid doubt, section 54 does not apply to a person if that person has been granted an exemption from section 6.
+
+## History
+
+- Section 56(3)(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 56(3)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
