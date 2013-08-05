@@ -46,7 +46,7 @@
 
   - **(a)** set out the bylaw approved in a schedule to the order; and
 
-  - **(b)** be deemed to be a regulation for the purposes of the Regulations Act 1936.
+  - **(b)** be a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and be presented to the House of Representatives under section 41 of that Act.
 
 - **(7)** For the purposes of the Land Transport Act 1998, any bylaw made under subsection (1)(e) or (g) is to be treated as being made by the authority under section 22AB of the Land Transport Act 1998.
 
@@ -78,6 +78,7 @@
 - Section 9(4A): repealed, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(5): replaced, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(6): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
+- Section 9(6)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 9(7): replaced, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 9(8): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

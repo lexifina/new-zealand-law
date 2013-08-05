@@ -42,10 +42,11 @@
 
 - **(3)** No guidelines are permitted to be made pursuant to regulations made under subsection (1)(h) except after consultation with such persons, representative groups within the aviation industry or elsewhere, substantial customers of airport companies, government departments, and Crown agencies as the person or persons making the guidelines think appropriate.
 
-- **(4)** Any guidelines made by any person or persons pursuant to regulations made under subsection (1)(h) are deemed to be regulations for the purposes of the Regulations (Disallowance) Act 1989, but are not regulations for the purposes of the Acts and Regulations Publication Act 1989.
+- **(4)** Any guidelines made under subsection (1)(h) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 9A: inserted, on 26 November 1998, by section 6 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 9A(1AAA): inserted, on 14 October 2008, by section 32(3) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 9A(1AAB): inserted, on 14 October 2008, by section 32(3) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 9A(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
