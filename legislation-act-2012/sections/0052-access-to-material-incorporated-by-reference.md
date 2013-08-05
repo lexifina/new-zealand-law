@@ -1,6 +1,6 @@
 # Section 52: Access to material incorporated by reference
 
-- **(1)** This section applies if an instrument incorporating material by reference in reliance on section 49 is made.
+- **(1)** This section applies if an instrument incorporating material by reference in reliance on section 49 is made.
 
 - **(2)** The chief executive must—
 
@@ -26,7 +26,7 @@
 
   - **(b)** must, if paragraph (a) applies, give notice in the *Gazette* stating that the incorporated material is available in other ways and giving details of where or how it can be accessed or obtained.
 
-- **(4)** The chief executive may comply with subsection (2)(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the administering department to a copy of the incorporated material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
+- **(4)** The chief executive may comply with subsection (2)(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the administering department to a copy of the incorporated material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
 
 - **(5)** The references in this section to material are to—
 

@@ -20,7 +20,7 @@
 
   - **(b)** does not include anything incorporated by reference by that material
 
-  **parent Act** means an Act that is a parent Act for the purpose of section 49.
+  **parent Act** means an Act that is a parent Act for the purpose of section 49.
 
 - **(2)** For the purposes of this subpart, unless the context otherwise requires, an instrument incorporates material by reference if the instrument does 1 or more of the following:
 

@@ -30,7 +30,7 @@ Section 81L: omit the Regulations (Disallowance) Act 1989 in each place where it
 
 Section 9(6)(b): repeal and substitute:
 
-- **(b)** be a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and be presented to the House of Representatives under section 41 of that Act.
+- **(b)** be a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and be presented to the House of Representatives under section 41 of that Act.
 
 Section 9A(4): repeal and substitute:
 
@@ -88,7 +88,7 @@ Section 157(4): repeal and substitute:
 
 - **(4)** An exemption under this section is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(5)** A class exemption under this section must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption**—
+- **(5)** A class exemption under this section must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption**—
 
   - **(a)** means an exemption of general application that applies to a class of reporting entities or transactions; but
 
@@ -102,7 +102,7 @@ Section 157(4): repeal and substitute:
 
   - **(c)** made available in printed form for purchase on request by members of the public.
 
-- **(7)** A notification in the *Gazette* for the purpose of subsection (6)(b) does not have to incorporate the exemption.
+- **(7)** A notification in the *Gazette* for the purpose of subsection (6)(b) does not have to incorporate the exemption.
 
 Section 159(3): repeal.
 
@@ -190,7 +190,7 @@ Section 362: repeal and substitute:
 
 ## 362: Status of rules
 
-The rules are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+The rules are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Sections 411 and 412: repeal and substitute:
 
@@ -234,7 +234,7 @@ Section 42: repeal and substitute:
 
 ## 42: Application of Legislation Act 2012 to rules
 
-The rules are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+The rules are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### Chemical Weapons (Prohibition) Act 1996 (1996 No 37)
 
@@ -246,11 +246,11 @@ Section 29(3): repeal and substitute:
 
 Section 28(7): repeal and substitute:
 
-- **(7)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 31(4): repeal and substitute:
 
-- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 34A(6): repeal and substitute:
 
@@ -442,7 +442,7 @@ Section 2(4): repeal and substitute:
 
 Section 12: omit the Regulations (Disallowance) Act 1989 in each place where it appears and substitute in each case Part 3 of the Legislation Act 2012.
 
-Section 13(1)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
+Section 13(1)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
 
 ### Conservation Act 1987 (1987 No 65)
 
@@ -484,7 +484,7 @@ Section 4B(2): repeal and substitute:
 
 Section 174(5): repeal and substitute:
 
-- **(5)** The instructions are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** The instructions are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### Crown Minerals Act 1991 (1991 No 70)
 
@@ -714,9 +714,9 @@ Section 4B(4): repeal and substitute:
 
 - **(4)** An exemption is a disallowable instrument under the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(5)** A class exemption must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption** means an exemption of general application that applies to a class of persons.
+- **(5)** A class exemption must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption** means an exemption of general application that applies to a class of persons.
 
-- **(6)** An exemption that is not a class exemption under subsection (5) must, as soon as practicable after being granted, be—
+- **(6)** An exemption that is not a class exemption under subsection (5) must, as soon as practicable after being granted, be—
 
   - **(a)** published on an Internet site maintained by or on behalf of the FMA; and
 
@@ -724,7 +724,7 @@ Section 4B(4): repeal and substitute:
 
   - **(c)** made available in printed form for purchase on request by members of the public.
 
-- **(7)** A notification in the *Gazette* for the purpose of subsection (6)(b) does not have to incorporate the exemption.
+- **(7)** A notification in the *Gazette* for the purpose of subsection (6)(b) does not have to incorporate the exemption.
 
 Section 4D: omit in the *Gazette*.
 
@@ -782,13 +782,13 @@ Section 11I: repeal and substitute:
 
 ## 11I: Food standards subject to disallowance
 
-A food standard is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+A food standard is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### Forests Act 1949 (1949 No 19)
 
 Section 67ZM(2): repeal and substitute:
 
-- **(2)** A levy order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(2)** A levy order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 67ZT: omit the Regulations (Disallowance) Act 1989 in each place where it appears and substitute in each case Part 3 of the Legislation Act 2012.
 
@@ -820,7 +820,7 @@ Section 301(7): repeal and substitute:
 
 Section 327(5): repeal and substitute:
 
-- **(5)** Minimum standards prescribed by the Secretary under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** Minimum standards prescribed by the Secretary under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 367(7): repeal and substitute:
 
@@ -976,7 +976,7 @@ Section 39: repeal and substitute:
 
 ## 39: Application of Legislation Act 2012 to code and standards
 
-The code of conduct and competency standards, and any amendment, revocation, or replacement of the code or standards, are disallowable instruments, but not legislative instruments, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+The code of conduct and competency standards, and any amendment, revocation, or replacement of the code or standards, are disallowable instruments, but not legislative instruments, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### Imperial Laws Application Act 1988 (1988 No 112)
 
@@ -996,11 +996,11 @@ Section 36: omit gazetted.
 
 Section 26(4): repeal and substitute:
 
-- **(4)** A levy order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** A levy order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 51: omit the Regulations (Disallowance) Act 1989 in each place where it appears and substitute in each case Part 3 of the Legislation Act 2012.
 
-Section 52(1)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
+Section 52(1)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
 
 ### Inspector-General of Intelligence and Security Act 1996 (1996 No 47)
 
@@ -1084,11 +1084,11 @@ Section 152A(6): repeal and substitute:
 
 Section 160(6): repeal and substitute:
 
-- **(6)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(6)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 162(4): repeal and substitute:
 
-- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 165(7) and (8): repeal and substitute:
 
@@ -1112,7 +1112,7 @@ Section 85: repeal and substitute:
 
 ## 85: Status of GPS
 
-To avoid doubt, a GPS is not a direction for the purposes of Part 3 of the Crown Entities Act 2004 and is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 (and does not have to be presented to the House of Representatives under section 41 of that Act).
+To avoid doubt, a GPS is not a direction for the purposes of Part 3 of the Crown Entities Act 2004 and is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 (and does not have to be presented to the House of Representatives under section 41 of that Act).
 
 ### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
@@ -1240,7 +1240,7 @@ Section 2(3): repeal and substitute:
 
 - **(3)** A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
 
-  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
 
   - **(b)** a regulation for the purposes of the Interpretation Act 1999.
 
@@ -1270,7 +1270,7 @@ Section 5A(3): repeal and substitute:
 
 - **(3)** A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
 
-  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
 
   - **(b)** a regulation for the purposes of the Interpretation Act 1999.
 
@@ -1282,7 +1282,7 @@ Section 31(6): repeal and substitute:
 
 - **(6)** A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
 
-  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
 
   - **(b)** a regulation for the purposes of the Interpretation Act 1999.
 
@@ -1332,7 +1332,7 @@ Section 35: repeal and substitute:
 
 ## 35: Application of Legislation Act 2012 to requirements
 
-A requirement is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+A requirement is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### National Parks Act 1980 (1980 No 66)
 
@@ -1546,11 +1546,11 @@ Clause 7 of Schedule 8: repeal.
 
 Section 54(5): repeal and substitute:
 
-- **(5)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 Section 56(4): repeal and substitute:
 
-- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### Rating Valuations Act 1998 (1998 No 69)
 
@@ -1620,9 +1620,9 @@ Section 157G(5) to (7): repeal and substitute:
 
 - **(5)** An exemption is a disallowable instrument under the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(6)** A class exemption must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption** means an exemption of general application that applies to a class of deposit takers.
+- **(6)** A class exemption must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption** means an exemption of general application that applies to a class of deposit takers.
 
-- **(7)** An exemption that is not a class exemption under subsection (6) must, as soon as practicable after being granted, be—
+- **(7)** An exemption that is not a class exemption under subsection (6) must, as soon as practicable after being granted, be—
 
   - **(a)** published on an Internet site maintained by or on behalf of the Bank; and
 
@@ -1634,7 +1634,7 @@ Section 157G(5) to (7): repeal and substitute:
 
 - **(9)** However, the Bank may defer publishing, and need not publish, the reasons for granting an exemption if the Bank is satisfied on reasonable grounds that it is proper to do so on the ground of commercial confidentiality.
 
-- **(10)** A notification in the *Gazette* for the purpose of subsection (7)(b) does not have to incorporate the exemption.
+- **(10)** A notification in the *Gazette* for the purpose of subsection (7)(b) does not have to incorporate the exemption.
 
 ### Resource Management Act 1991 (1991 No 69)
 
@@ -1646,7 +1646,7 @@ Section 46A(4): repeal and substitute:
 
 Section 92(1): repeal and substitute:
 
-- **(1)** A code of practice is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(1)** A code of practice is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### Securities Act 1978 (1978 No 103)
 
@@ -1700,13 +1700,13 @@ Section 36E: add:
 
 - **(7)** An exemption under this section is a disallowable instrument under the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(8)** A class exemption under this section must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption**—
+- **(8)** A class exemption under this section must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption**—
 
   - **(a)** means an exemption of general application that applies to a class of securities markets or class of futures markets; but
 
   - **(b)** does not include an exemption granted in relation to a particular securities market or futures market.
 
-- **(9)** An exemption that is not a class exemption under subsection (8) must, as soon as practicable after being granted, be—
+- **(9)** An exemption that is not a class exemption under subsection (8) must, as soon as practicable after being granted, be—
 
   - **(a)** published on an Internet site maintained by or on behalf of the FMA; and
 
@@ -1714,7 +1714,7 @@ Section 36E: add:
 
   - **(c)** made available in printed form for purchase on request by members of the public.
 
-- **(10)** A notification in the *Gazette* for the purpose of subsection (9)(b) does not have to incorporate the exemption.
+- **(10)** A notification in the *Gazette* for the purpose of subsection (9)(b) does not have to incorporate the exemption.
 
 Section 36FA(1)(c): repeal and substitute:
 
@@ -1778,7 +1778,7 @@ Section 29: repeal and substitute:
 
 ## 29: Application of Legislation Act 2012
 
-An Order in Council made under section 24 is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+An Order in Council made under section 24 is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ### Social Security Act 1964 (1964 No 136)
 
@@ -1802,7 +1802,7 @@ Section 24: repeal and substitute:
 
 ## 24: Application of Legislation Act 2012 to rules
 
-- **(1)** The rules are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(1)** The rules are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(2)** However, section 41 of the Legislation Act 2012 does not apply to material incorporated by reference in the rules.
 
@@ -2006,7 +2006,7 @@ Section 75C(3): repeal and substitute:
 
 Section 75C(4): repeal and substitute:
 
-- **(4)** Every Order in Council made under this section and presented to the House of Representatives under section 41 of the Legislation Act 2012, and revoked by a subsequent Order in Council before the close of 31 December in the calendar year following the calendar year during which it was presented to the House, must be treated as being invalid in respect of the period for which it purported to have effect except so far as it is expressly validated and confirmed in respect of that period by an Act passed before that date.
+- **(4)** Every Order in Council made under this section and presented to the House of Representatives under section 41 of the Legislation Act 2012, and revoked by a subsequent Order in Council before the close of 31 December in the calendar year following the calendar year during which it was presented to the House, must be treated as being invalid in respect of the period for which it purported to have effect except so far as it is expressly validated and confirmed in respect of that period by an Act passed before that date.
 
 ### Wellington Airport Act 1990 (1990 No 56)
 
@@ -2022,9 +2022,9 @@ Section 72(3B): repeal and substitute:
 
 ### Wine Act 2003 (2003 No 114)
 
-Section 96(1)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
+Section 96(1)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
 
-Section 96(2)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
+Section 96(2)(b): omit the Regulations (Disallowance) Act 1989 and substitute Part 3 of the Legislation Act 2012.
 
 Section 120(3): repeal and substitute:
 

@@ -8,4 +8,4 @@
 
   - **(b)** any date specified in the resolution as the date on which the instrument or provisions cease to have effect.
 
-- **(3)** This section does not apply to any resolution to which section 46 applies.
+- **(3)** This section does not apply to any resolution to which section 46 applies.

@@ -12,7 +12,7 @@
 
   .
 
-- **(5)** The repeal of the Statutes Drafting and Compilation Act 1920 by subsection (1) does not affect the application of section 59 of the Copyright Act 1994 to the PCO.
+- **(5)** The repeal of the Statutes Drafting and Compilation Act 1920 by subsection (1) does not affect the application of section 59 of the Copyright Act 1994 to the PCO.
 
 - **(6)** Despite the repeal of the Acts and Regulations Publication Act 1989 by subsection (2),—
 

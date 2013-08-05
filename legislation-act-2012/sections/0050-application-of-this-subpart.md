@@ -1,6 +1,6 @@
 # Section 50: Application of this subpart
 
-- **(1)** This subpart applies in relation to the making of an instrument that incorporates material by reference in reliance on section 49, except where the parent Act expressly provides to the contrary.
+- **(1)** This subpart applies in relation to the making of an instrument that incorporates material by reference in reliance on section 49, except where the parent Act expressly provides to the contrary.
 
 - **(2)** This subpart applies, subject to the exception stated in subsection (1), regardless of whether the parent Act—
 

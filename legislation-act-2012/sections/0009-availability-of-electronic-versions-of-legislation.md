@@ -6,4 +6,4 @@
 
 - **(3)** This section applies to all enacted legislation other than legislation that ceased to be in force before the commencement of this section.
 
-- **(4)** This section is subject to any regulations made under section 22.
+- **(4)** This section is subject to any regulations made under section 22.

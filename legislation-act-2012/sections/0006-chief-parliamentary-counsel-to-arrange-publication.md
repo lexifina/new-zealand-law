@@ -22,7 +22,7 @@
 
 - **(5)** When an Act or a legislative instrument is amended after the commencement of this section, the Chief Parliamentary Counsel—
 
-  - **(a)** must arrange for a reprint of the Act or legislative instrument to be published in electronic form so that an up-to-date version of the legislation is available in accordance with section 9 as soon as practicable; and
+  - **(a)** must arrange for a reprint of the Act or legislative instrument to be published in electronic form so that an up-to-date version of the legislation is available in accordance with section 9 as soon as practicable; and
 
   - **(b)** may also arrange for the reprint to be published in printed form.
 

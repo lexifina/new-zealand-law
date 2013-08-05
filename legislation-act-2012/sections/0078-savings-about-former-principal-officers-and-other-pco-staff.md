@@ -2,13 +2,13 @@
 
 - **(1)** On the commencement of this section,—
 
-  - **(a)** the person holding the offices of Chief Parliamentary Counsel and Compiler of Statutes under the Statutes Drafting and Compilation Act 1920 becomes the Chief Parliamentary Counsel under section 66 of this Act:
+  - **(a)** the person holding the offices of Chief Parliamentary Counsel and Compiler of Statutes under the Statutes Drafting and Compilation Act 1920 becomes the Chief Parliamentary Counsel under section 66 of this Act:
 
   - **(b)** the office of Compiler of Statutes is abolished:
 
   - **(c)** the Parliamentary Counsel (other than the Chief Parliamentary Counsel) in the PCO become parliamentary counsel under section 67:
 
-  - **(d)** the other members of the staff of the PCO become employees under section 69.
+  - **(d)** the other members of the staff of the PCO become employees under section 69.
 
 - **(2)** The person to whom subsection (1)(a) applies continues to be engaged on the same terms and conditions applying to that person immediately before the commencement of this section.
 
