@@ -12,8 +12,9 @@
 
   - **(c)** more than 1 industry training organisation, jointly, by all qualifying members of an industry that is covered by those industry training organisations.
 
-- **(4)** Every levy order is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(4)** A levy order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 26: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+- Section 26(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
