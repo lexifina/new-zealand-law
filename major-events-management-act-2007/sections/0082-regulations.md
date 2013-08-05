@@ -2,7 +2,7 @@
 
 The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- **(a)** prescribing the information that an event organiser must provide when applying under section 7(3)(a) for an event to be declared to be a major event under this Act:
+- **(a)** prescribing the information that an event organiser must provide when applying under section 7(3)﻿(a) for an event to be declared to be a major event under this Act:
 
 - **(b)** prescribing the form of a warrant of appointment of an enforcement officer and any particulars that the warrant must contain for the purposes of section 39:
 

@@ -24,7 +24,7 @@
 
       - **(C)** an existing registered trade mark.
 
-- **(2)** Nothing in subsection (1)(d)(iii) authorises a person to make a representation in a way likely to suggest to a reasonable person that there is an association between news, information, criticism, or a review about a major event and—
+- **(2)** Nothing in subsection (1)﻿(d)﻿(iii) authorises a person to make a representation in a way likely to suggest to a reasonable person that there is an association between news, information, criticism, or a review about a major event and—
 
   - **(a)** goods or services; or
 
@@ -47,7 +47,7 @@
 >
 > The World's Best Cup Makers Limited does not have the written authorisation of the major event organiser for the use of its company name, its advertising, its slogan, or its logo.
 >
-> This is not a breach of section 10 because of the exception in section 12(1)(d)(ii).
+> This is not a breach of section 10 because of the exception in section 12(1)﻿(d)﻿(ii).
 >
 > *Example 2*
 >
@@ -58,5 +58,5 @@
 >
 > Neither Daily Newspaper A nor Company B has the written authorisation of the major event organiser for Company B's statement on the cover of the supplement.
 >
-> The content of the supplement and the advertising within it does not breach section 10 because of the exception in section 12(1)(d)(iii).
+> The content of the supplement and the advertising within it does not breach section 10 because of the exception in section 12(1)﻿(d)﻿(iii).
 > However, both Daily Newspaper A and Company B are in breach of section 10 because of Company B's statement on the cover of the supplement.

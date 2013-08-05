@@ -53,4 +53,4 @@ Sections 18 to 20 do not apply to advertising—
 >
 > Amy does not have the written authorisation of the major event organiser for this advertising.
 >
-> This is not a breach of section 18, 19, or 20 because of the exceptions in section 22(b)(i) and (c).
+> This is not a breach of section 18, 19, or 20 because of the exceptions in section 22(b)﻿(i) and (c).

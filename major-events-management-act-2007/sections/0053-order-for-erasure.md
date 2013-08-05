@@ -14,7 +14,7 @@
 
   - **(e)** to cover the unauthorised representation or advertisement on any land, building, structure, or surface (including the surface of an aircraft, boat, train, or vehicle).
 
-- **(3)** If an order under subsection (2)(a), (b), or (c) is not complied with, or it appears to the court likely that the order would not be complied with, the court may order that the relevant goods, material, or object be delivered to any person whom the court may direct—
+- **(3)** If an order under subsection (2)﻿(a), (b), or (c) is not complied with, or it appears to the court likely that the order would not be complied with, the court may order that the relevant goods, material, or object be delivered to any person whom the court may direct—
 
   - **(a)** to erase, remove, or obliterate the unauthorised representation or advertisement from the goods, material, or object; or
 

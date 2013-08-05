@@ -20,4 +20,4 @@
 
   - **(b)** prevent unauthorised commercial exploitation at the expense of either a major event organiser or a major event sponsor.
 
-- **(4)** A failure to comply with subsection (2)(c) does not affect the validity of an Order in Council made under subsection (1).
+- **(4)** A failure to comply with subsection (2)﻿(c) does not affect the validity of an Order in Council made under subsection (1).

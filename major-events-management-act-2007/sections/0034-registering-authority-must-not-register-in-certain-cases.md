@@ -6,7 +6,7 @@
 
   - **(b)** an emblem on the application of any person if the use of that emblem by that person would be an offence against section 28.
 
-- **(2)** However, a registering authority may authorise the registration of an incorporated or unincorporated body under a name to which subsection (1)(a) applies if the Registrar is satisfied that in the context in which it is intended to be used—
+- **(2)** However, a registering authority may authorise the registration of an incorporated or unincorporated body under a name to which subsection (1)﻿(a) applies if the Registrar is satisfied that in the context in which it is intended to be used—
 
   - **(a)** it is not likely to deceive any person; and
 
