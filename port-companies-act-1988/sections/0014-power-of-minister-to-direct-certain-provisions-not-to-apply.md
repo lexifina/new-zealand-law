@@ -20,8 +20,11 @@
 
 - **(3)** Any direction under this section may be revoked at any time by the Minister, by notice in the *Gazette*, if the Minister is satisfied that the circumstances that led to the giving of the direction no longer exist.
 
+- **(4)** A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
 ## History
 
 - Section 14: substituted, on 31 August 1990, by section 6 of the Port Companies Amendment Act 1990 (1990 No 120).
 - Section 14(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 14(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 14(4): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
