@@ -20,8 +20,9 @@
 
 - **(5)** The Minister may approve government workforce policy as a Government Workforce Policy Statement.
 
-- **(6)** A Government Workforce Policy Statement is not a regulation for the purposes of the Regulations (Disallowance) Act 1989 or the Acts and Regulations Publication Act 1989.
+- **(6)** A Government Workforce Policy Statement is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 55B: inserted, on 18 July 2013, by section 44 of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 55B(6): replaced, on 5 August 2013, by section 65 of the State Sector Amendment Act 2013 (2013 No 49).
