@@ -16,7 +16,7 @@
 
   provided further that this subsection shall not apply to require a public authority to alter any amount agreed to be paid by the authority in respect of any supply of goods and services where the consideration for that supply is in the nature of a grant or subsidy.
 
-- **(3)** Where an alteration in the law is made, any fee, charge, or other amount, prescribed by, or determined pursuant to, any Act or by any regulation (within the meaning of the Regulations Act 1936), in respect of any supply of goods and services shall, unless provision to the contrary is contained in that Act or regulation, be deemed to be modified as follows:
+- **(3)** Where an alteration in the law is made, any fee, charge, or other amount, prescribed by, or determined pursuant to, any Act or by any legislative instrument (within the meaning of the Legislation Act 2012) or by any regulation (within the meaning of the Regulations Act 1936), in respect of any supply of goods and services shall, unless provision to the contrary is contained in that Act or regulation, be deemed to be modified as follows:
 
   - **(a)** where the alteration in the law renders the fee, charge, or other amount prescribed by, or determined pursuant to, that Act or regulation liable to be charged with tax or increases the amount of tax charged or chargeable, the said fee, charge, or other amount so prescribed or determined shall be increased by that amount of tax charged or chargeable; or
 
@@ -38,6 +38,7 @@
 - Section 78(2): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(2) first proviso: substituted, on 23 March 1989, by section 20 of the Finance Act 1989 (1989 No 13).
 - Section 78(2) second proviso: added, on 23 March 1989, by section 20 of the Finance Act 1989 (1989 No 13).
+- Section 78(3): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 78(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) first proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) second proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
