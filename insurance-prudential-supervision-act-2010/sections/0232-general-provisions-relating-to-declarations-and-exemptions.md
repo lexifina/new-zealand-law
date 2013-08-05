@@ -34,8 +34,13 @@
 
 - **(8)** A declaration—
 
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989 but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989; and
+  - **(a)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012; and
 
-  - **(b)** must be presented to the House of Representatives in accordance with section 4 of the Regulations (Disallowance) Act 1989.
+  - **(b)** must be presented to the House of Representatives under section 41 of that Act.
 
-- **(9)** An exemption is not a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+- **(9)** An exemption is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 232(8): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 232(9): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
