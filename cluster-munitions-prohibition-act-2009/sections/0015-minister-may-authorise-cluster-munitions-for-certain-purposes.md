@@ -6,4 +6,8 @@
 
 - **(3)** The Minister must from time to time specify, by notice in the *Gazette*, the number of cluster munitions determined by the Minister to be the number that for the time being is the minimum number that is absolutely necessary for the purposes referred to in subsection (1).
 
-- **(4)** A notice made under subsection (1) or (3) is not a regulation for the purposes of the Acts and Regulations Publication Act 1989 or the Regulations (Disallowance) Act 1989.
+- **(4)** A notice under subsection (1) or (3) is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012.
+
+## History
+
+- Section 15(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

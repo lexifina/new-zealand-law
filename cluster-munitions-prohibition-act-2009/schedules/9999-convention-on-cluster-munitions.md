@@ -408,7 +408,7 @@ Each State Party shall take all appropriate legal, administrative and other meas
 
 ### Article 15: Signature
 
-This Convention, done at Dublin on 30 May 2008, shall be open for signature at Oslo by all States on 3 December 2008 and thereafter at United Nations Headquarters in New York until its entry into force.
+This Convention, done at Dublin on 30 May 2008, shall be open for signature at Oslo by all States on 3 December 2008 and thereafter at United Nations Headquarters in New York until its entry into force.
 
 ### Article 16: Ratification, acceptance, approval or accession
 
