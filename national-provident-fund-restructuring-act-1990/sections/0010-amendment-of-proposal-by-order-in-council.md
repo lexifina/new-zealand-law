@@ -12,4 +12,8 @@
 
   - **(a)** shall identify the amendment approved, but need not incorporate it in the order; and
 
-  - **(b)** shall be deemed to be a regulation within the meaning of the Regulations (Disallowance) Act 1989.
+  - **(b)** is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 10(3)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
