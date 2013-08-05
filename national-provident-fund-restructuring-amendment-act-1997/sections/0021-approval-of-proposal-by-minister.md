@@ -10,4 +10,8 @@
 
   - **(b)** State the appointed day for that proposal.
 
-- **(4)** The Regulations (Disallowance) Act 1989 applies to the notice as if it were a regulation within the meaning of that Act.
+- **(4)** The notice is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 21(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

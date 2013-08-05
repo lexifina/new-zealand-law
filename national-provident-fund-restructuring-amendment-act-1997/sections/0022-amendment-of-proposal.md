@@ -12,4 +12,8 @@
 
   - **(b)** State the day on and from which the amendment has effect, which may be the appointed day or any later day.
 
-- **(5)** The Regulations (Disallowance) Act 1989 applies to the notice as if it were a regulation within the meaning of that Act.
+- **(5)** The notice is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 22(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
