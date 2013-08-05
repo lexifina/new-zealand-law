@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 31(5)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 31(5)(c): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 31(5)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 31(5)﻿(c): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

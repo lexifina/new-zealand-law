@@ -36,9 +36,9 @@
 
     - **(iii)** a requirement or condition stated in a notice under section 23; or
 
-    - **(iv)** if the services are rest home care, or geriatric services that are hospital care, any applicable regulations under section 53(1)(a).
+    - **(iv)** if the services are rest home care, or geriatric services that are hospital care, any applicable regulations under section 53(1)﻿(a).
 
-- **(4)** Subsection (2) does not limit the circumstances in which the Director-General may cancel the certification of a person to provide health care services of any kind under subsection (3)(a).
+- **(4)** Subsection (2) does not limit the circumstances in which the Director-General may cancel the certification of a person to provide health care services of any kind under subsection (3)﻿(a).
 
 - **(5)** The cancellation of a person's certification must be effected by written notice to the person, stating—
 

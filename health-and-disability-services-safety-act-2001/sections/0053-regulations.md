@@ -12,4 +12,4 @@
 
   - **(c)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** While there are in force service standards for providing health care services of any kind that state minimum levels of staffing in premises in which services of that kind are being provided, regulations under subsection (1)(a) do not apply in respect of services of that kind.
+- **(2)** While there are in force service standards for providing health care services of any kind that state minimum levels of staffing in premises in which services of that kind are being provided, regulations under subsection (1)﻿(a) do not apply in respect of services of that kind.

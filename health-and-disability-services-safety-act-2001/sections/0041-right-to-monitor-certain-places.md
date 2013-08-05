@@ -1,6 +1,6 @@
 # Section 41: Right to monitor certain places
 
-- **(1)** In addition to the powers stated in paragraphs (b) to (e) of section 42(1), an authorised person may at any time exercise any of the powers stated in subsection (2) if he or she has entered and inspected a place under section 40(1)(a) and is satisfied that health care services of any kind are being provided there—
+- **(1)** In addition to the powers stated in paragraphs (b) to (e) of section 42(1), an authorised person may at any time exercise any of the powers stated in subsection (2) if he or she has entered and inspected a place under section 40(1)﻿(a) and is satisfied that health care services of any kind are being provided there—
 
   - **(a)** by a person not certified by the Director-General to provide services of that kind; or
 

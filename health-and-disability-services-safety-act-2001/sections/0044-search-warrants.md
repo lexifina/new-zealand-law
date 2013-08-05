@@ -1,6 +1,6 @@
 # Section 44: Search warrants
 
-- **(1)** An authorised person may not under section 42(1)(a) enter any place that is a dwellinghouse, except—
+- **(1)** An authorised person may not under section 42(1)﻿(a) enter any place that is a dwellinghouse, except—
 
   - **(a)** with the consent of an occupier; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 44(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 44(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

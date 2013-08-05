@@ -12,6 +12,6 @@
 
 - **(2)** Until the commencement of an order under section 7(1) declaring mental health services provided otherwise than as part of hospital care, residential disability care, or rest home care to be services to which this Act applies,—
 
-  - **(a)** the standards referred to in subsection (1)(d) have effect only as standards for providing mental health services provided as part of hospital care, residential disability care, or rest home care; and
+  - **(a)** the standards referred to in subsection (1)﻿(d) have effect only as standards for providing mental health services provided as part of hospital care, residential disability care, or rest home care; and
 
   - **(b)** the application of section 9 to persons providing mental health services is limited accordingly.

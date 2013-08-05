@@ -10,4 +10,4 @@ A person providing health care services of any kind must do so—
 
 - **(d)** in compliance with this Act; and
 
-- **(e)** if the services are rest home care, or geriatric services that are hospital care, in compliance with any applicable regulations under section 53(1)(a).
+- **(e)** if the services are rest home care, or geriatric services that are hospital care, in compliance with any applicable regulations under section 53(1)﻿(a).

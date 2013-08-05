@@ -1,6 +1,6 @@
 # Section 28: Conditions
 
-- **(1)** Conditions stated under section 26(2)(d) may be any conditions the Director-General thinks necessary or desirable to help achieve the purpose of this Act.
+- **(1)** Conditions stated under section 26(2)﻿(d) may be any conditions the Director-General thinks necessary or desirable to help achieve the purpose of this Act.
 
 - **(2)** The conditions may include—
 

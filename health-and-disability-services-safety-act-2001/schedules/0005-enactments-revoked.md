@@ -18,9 +18,9 @@
 
 ### Obstetric Regulations 1986 (SR 1986/75)
 
-### Obstetric Regulations 1986, Amendment No 2 (SR 1993/158)
+### Obstetric Regulations 1986, Amendment No 1 (SR 1990/223)
 
-### Obstetric Regulations 1990, Amendment No 1 (SR 1990/223)
+### Obstetric Regulations 1986, Amendment No 2 (SR 1993/158)
 
 ### Old People's Homes Regulations 1987 (SR 1987/336)
 

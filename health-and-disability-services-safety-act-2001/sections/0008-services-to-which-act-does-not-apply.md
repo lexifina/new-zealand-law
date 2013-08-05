@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 8(1)(a): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 8(1)﻿(a): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

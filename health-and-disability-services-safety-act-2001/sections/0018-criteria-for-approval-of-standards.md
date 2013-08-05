@@ -22,6 +22,6 @@
 
     - **(ii)** the likely costs to providers of compliance.
 
-- **(2)** The Minister may consult under subsection (1)(a)(ii) by reference to an existing document or documents relating to providing health or disability services.
+- **(2)** The Minister may consult under subsection (1)﻿(a)﻿(ii) by reference to an existing document or documents relating to providing health or disability services.
 
-- **(3)** Consultation under section 24 in relation to service standards for providing health care services of any kind is compliance with subsection (1)(a)(ii) for the purpose of approving new standards for providing some or all of the health care services of that kind.
+- **(3)** Consultation under section 24 in relation to service standards for providing health care services of any kind is compliance with subsection (1)﻿(a)﻿(ii) for the purpose of approving new standards for providing some or all of the health care services of that kind.
