@@ -246,7 +246,11 @@
 
 - **(2)** Any approval by the Minister of a laboratory as an approved laboratory for the purposes of this Act may be given on such terms and conditions as the Minister thinks fit and as are specified in the notice approving that laboratory.
 
-- **(3)** Any notice given by the Minister in the *Gazette* for the purposes of subsection (1) shall be deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Acts Interpretation Act 1924.
+- **(3)** A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
+
+  - **(a)** a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
+
+  - **(b)** a regulation for the purposes of the Interpretation Act 1999.
 
 ## History
 
@@ -288,4 +292,4 @@
 - Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) *veterinary surgeon*: repealed, on 15 October 1999, by section 2(2) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(2): added, on 1 July 1992, by section 2(3) of the Medicines Amendment Act 1992 (1992 No 50).
-- Section 2(3): added, on 1 July 1992, by section 2(3) of the Medicines Amendment Act 1992 (1992 No 50).
+- Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
