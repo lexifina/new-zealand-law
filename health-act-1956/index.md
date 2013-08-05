@@ -468,8 +468,8 @@
 - [Section 112ZJ: Effect of expiry or revocation of standards incorporated by reference](sections/0112zj-effect-of-expiry-or-revocation-of-standards-incorporated-by-reference.md)
 - [Section 112ZK: Requirement to consult](sections/0112zk-requirement-to-consult.md)
 - [Section 112ZL: Access to standards incorporated by reference](sections/0112zl-access-to-standards-incorporated-by-reference.md)
-- [Section 112ZM: Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference](sections/0112zm-acts-and-regulations-publication-act-1989-not-applicable-to-standards.md)
-- [Section 112ZN: Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference](sections/0112zn-application-of-regulations-disallowance-act-1989-to-standards-incorpor.md)
+- [Section 112ZM: Application of Legislation Act 2012 to standards incorporated by reference](sections/0112zm-application-of-legislation-act-2012-to-standards-incorporated-by-refer.md)
+- [Section 112ZN: Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference](sections/0112zn-application-of-regulations-disallowance-act-1989-to-standards-incorpor.md) *(repealed)*
 - [Section 112ZO: Application of Standards Act 1988 not affected](sections/0112zo-application-of-standards-act-1988-not-affected.md)
 - [Section 112ZP: Offences](sections/0112zp-offences.md)
 
@@ -523,8 +523,8 @@
 - [Section 137D: Effect of expiry of material incorporated by reference](sections/0137d-effect-of-expiry-of-material-incorporated-by-reference.md)
 - [Section 137E: Requirement to consult](sections/0137e-requirement-to-consult.md)
 - [Section 137F: Access to material incorporated by reference](sections/0137f-access-to-material-incorporated-by-reference.md)
-- [Section 137G: Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference](sections/0137g-acts-and-regulations-publication-act-1989-not-applicable-to-material-i.md)
-- [Section 137H: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0137h-application-of-regulations-disallowance-act-1989-to-material-incorpora.md)
+- [Section 137G: Application of Legislation Act 2012 to material incorporated by reference](sections/0137g-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Section 137H: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0137h-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
 - [Section 138: Other Acts not affected](sections/0138-other-acts-not-affected.md)
 - [Section 139: Consequential amendments](sections/0139-consequential-amendments.md)
 - [Section 140: Repeals and savings](sections/0140-repeals-and-savings.md)

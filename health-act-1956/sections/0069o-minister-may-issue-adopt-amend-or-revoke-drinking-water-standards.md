@@ -40,8 +40,9 @@
 
 - **(4)** Despite section 28 of the State Sector Act 1988, the Minister may not delegate any of the powers conferred by subsection (1).
 
-- **(5)** Standards issued or adopted under subsection (1) are regulations for the purposes of the Regulations (Disallowance) Act 1989, but are not regulations for the purposes of the Acts and Regulations Publication Act 1989.
+- **(5)** Standards issued or adopted under subsection (1) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 69O: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69O(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

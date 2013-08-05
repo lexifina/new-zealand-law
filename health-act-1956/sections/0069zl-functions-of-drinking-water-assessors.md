@@ -34,8 +34,9 @@
 
 - **(2)** The functions referred to in subsection (1)﻿(e) and (f) do not apply in relation to any recognised laboratory.
 
-- **(3)** A notice under subsection (1)﻿(j)﻿(ii) is not a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(3)** A notice under subsection (1)﻿(j)﻿(ii) is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 69ZL: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZL(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
