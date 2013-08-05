@@ -28,4 +28,8 @@
 
   - **(c)** any other matter considered relevant by the Minister.
 
-- **(6)** Every Order in Council made under this section is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+- **(6)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 16(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

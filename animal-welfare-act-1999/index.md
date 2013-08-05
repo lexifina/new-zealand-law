@@ -146,7 +146,7 @@
 - [Section 77: Availability of codes of welfare](sections/0077-availability-of-codes-of-welfare.md)
 - [Section 78: Review of code of welfare](sections/0078-review-of-code-of-welfare.md)
 - [Section 78A: Review date may be extended](sections/0078a-review-date-may-be-extended.md)
-- [Section 79: Codes of welfare deemed to be regulations for purposes of disallowance](sections/0079-codes-of-welfare-deemed-to-be-regulations-for-purposes-of-disallowance.md)
+- [Section 79: Codes of welfare treated as legislative instruments for purposes of disallowance](sections/0079-codes-of-welfare-treated-as-legislative-instruments-for-purposes-of-di.md)
 
 ### Part 6: Use of animals in research, testing, and teaching
 

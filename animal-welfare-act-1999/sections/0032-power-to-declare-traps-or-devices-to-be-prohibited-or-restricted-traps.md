@@ -30,9 +30,10 @@
 
 - **(7)** The consultation required by section 184(1) is in addition to the consultation required by subsections (1) and (6) of this section.
 
-- **(8)** Every Order in Council made under this section is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+- **(8)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 32(5): substituted, on 19 December 2002, by section 7 of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 32(5A): inserted, on 19 December 2002, by section 7 of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 32(8): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

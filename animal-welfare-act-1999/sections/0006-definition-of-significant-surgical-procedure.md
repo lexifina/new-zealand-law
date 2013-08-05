@@ -36,4 +36,8 @@
 
   - **(b)** that the question whether a surgical procedure should or should not be able to be performed on an animal by any person is a matter of public concern and that concern is so great that it needs to be removed by the making of an Order in Council under subsection (2).
 
-- **(7)** Every Order in Council made under this section is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+- **(7)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 6(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
