@@ -2,7 +2,7 @@
 
 - **(1)** As soon as practicable after making or altering any rules under section 52 or section 54, the Board must send a copy of the rules or amended rules to the Minister.
 
-- **(2)** The Regulations (Disallowance) Act 1989 (but not the Acts and Regulations Publication Act 1989) applies to rules made under section 52 or section 54 as if those rules were regulations within the meaning of the Regulations (Disallowance) Act 1989.
+- **(2)** Rules made under section 52 or 54 are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(3)** Rules made under section 52 or section 54 must be notified in the *Gazette*, and come into force on the date specified for the purpose in the rules (which must not be earlier than the date of their notification) or, if no date is specified, on the date of notification.
 
@@ -11,3 +11,7 @@
   - **(a)** for inspection free of charge at each of its offices; and
 
   - **(b)** for purchase by any person at a reasonable price.
+
+## History
+
+- Section 59(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
