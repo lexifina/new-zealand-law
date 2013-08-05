@@ -42,8 +42,8 @@
 - [Section 21: Method of making rules](sections/0021-method-of-making-rules.md)
 - [Section 22: Public access to rules and material incorporated by reference](sections/0022-public-access-to-rules-and-material-incorporated-by-reference.md)
 - [Section 23: Review of rules](sections/0023-review-of-rules.md)
-- [Section 24: Acts and Regulations Publication Act 1989 not applicable](sections/0024-acts-and-regulations-publication-act-1989-not-applicable.md)
-- [Section 25: Application of Regulations (Disallowance) Act 1989](sections/0025-application-of-regulations-disallowance-act-1989.md)
+- [Section 24: Application of Legislation Act 2012 to rules](sections/0024-application-of-legislation-act-2012-to-rules.md)
+- [Section 25: Application of Regulations (Disallowance) Act 1989](sections/0025-application-of-regulations-disallowance-act-1989.md) *(repealed)*
 - [Section 26: Application of Standards Act 1988 not affected](sections/0026-application-of-standards-act-1988-not-affected.md)
 
 #### Subpart 4: Miscellaneous matters concerning Drug Free Sport NZ
