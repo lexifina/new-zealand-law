@@ -270,6 +270,7 @@
 > Part 4 heading: substituted, on 25 October 2006, by section 25 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 - [Section 45: Panel may grant exemptions](sections/0045-panel-may-grant-exemptions.md)
+- [Section 45A: Deferral of obligations, and variation or revocation of exemptions](sections/0045a-deferral-of-obligations-and-variation-or-revocation-of-exemptions.md)
 - [Section 46: Regulations](sections/0046-regulations.md)
 - [Section 47: Amendment to Official Information Act 1982](sections/0047-amendment-to-official-information-act-1982.md) *(repealed)*
 - [Section 48: Amendment to Public Finance Act 1989](sections/0048-amendment-to-public-finance-act-1989.md) *(repealed)*
