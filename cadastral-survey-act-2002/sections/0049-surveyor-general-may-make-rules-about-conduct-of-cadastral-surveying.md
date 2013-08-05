@@ -30,7 +30,7 @@
 
   - **(a)** apply subject to regulations made under this Part; and
 
-  - **(b)** are regulations for the purposes of the Regulations (Disallowance) Act 1989.
+  - **(b)** are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(5)** The Surveyor-General must—
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 49(1)(a): amended, on 15 December 2005, by section 4 of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 49(4)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

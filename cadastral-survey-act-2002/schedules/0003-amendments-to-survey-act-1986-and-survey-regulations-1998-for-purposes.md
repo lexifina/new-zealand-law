@@ -8,4 +8,4 @@
 
 ### Part 2: Amendments to Survey Regulations 1998
 
-*Amendment(s) incorporated in the regulation(s)*.
+*Amendment(s) incorporated in the regulations*.
