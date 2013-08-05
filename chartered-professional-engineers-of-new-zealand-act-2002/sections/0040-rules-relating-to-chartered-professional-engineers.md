@@ -58,7 +58,7 @@
 
 ## History
 
-- Section 40(1)(a): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 40(1)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 40(2)(ba) heading: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 40(2)(ba): inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(1)(a): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(1)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(2)(ba) heading: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(2)(ba): inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

@@ -16,4 +16,4 @@ The following persons are disqualified from being a member:
 
 ## History
 
-- Schedule 1 clause 2(b): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Schedule 1 clause 2(b): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).

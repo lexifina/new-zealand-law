@@ -4,4 +4,4 @@ Any money that belongs to the Council and that is not immediately required may b
 
 ## History
 
-- Schedule 1 clause 42: amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 1 clause 42: amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

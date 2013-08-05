@@ -1,6 +1,6 @@
 # Section 75: Repeal of Engineers Registration Act 1924 at end of transitional period
 
-- **(1)** On the end of the transitional period, the Engineers Registration Act 1924 (1924 No 16) is repealed.
+- **(1)** On the end of the transitional period, the Engineers Registration Act 1924 (1924 No 16) is repealed.
 
 - **(2)** On the end of the transitional period, the Engineers Registration Regulations 1999 (SR 1999/129) are revoked.
 

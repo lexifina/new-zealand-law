@@ -4,15 +4,15 @@
 
 ### Part 1: Acts amended
 
-### Auckland Metropolitan Drainage Act 1960 (1960 No 15 (L))
+### Auckland Metropolitan Drainage Act 1960 (1960 No 15 (L))
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Electricity Act 1992 (1992 No 122)
+### Electricity Act 1992 (1992 No 122)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Fire Service Act 1975 (1975 No 42)
+### Fire Service Act 1975 (1975 No 42)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -20,7 +20,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### North Shore Drainage Act 1963 (1963 No 15 (L))
+### North Shore Drainage Act 1963 (1963 No 15 (L))
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -28,15 +28,15 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Securities Act 1978 (1978 No 103)
+### Securities Act 1978 (1978 No 103)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
+### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transit New Zealand Act 1989 (1989 No 75)
+### Transit New Zealand Act 1989 (1989 No 75)
 
 *Amendment(s) incorporated in the Act(s).*
 

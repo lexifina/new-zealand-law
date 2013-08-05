@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 22(5): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 22(6): added, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 22(5): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 22(6): added, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
