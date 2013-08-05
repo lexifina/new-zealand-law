@@ -34,9 +34,9 @@
 
   - **(n)** prescribing standards of fire safety:
 
-  - **(na)** prescribing the design, siting, installation, dimensions, markings, and recommended distance from buildings of fire hydrants, whether by reference to a New Zealand Standard or otherwise:
+  - **(na)** prescribing the design, siting, installation, dimensions, markings, and recommended distance from buildings of fire hydrants:
 
-  - **(nb)** prescribing the design, installation, dimensions, and markings of riser mains, whether by reference to a New Zealand Standard or otherwise:
+  - **(nb)** prescribing the design, installation, dimensions, and markings of riser mains:
 
   - **(nc)** prescribing, for the purposes of section 21A, the minimum amounts of hazardous substances stored or processed in a relevant building:
 
@@ -77,7 +77,9 @@
 - Section 92(2)(j): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 92(2)(k): repealed, on 1 January 1991, by section 34(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 92(2)(na): inserted, on 1 January 1991, by section 63(6) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(na): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 92(2)(nb): inserted, on 1 January 1991, by section 63(6) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(nb): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section (2)(nc): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(nd): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(ne): inserted, on 1 October 2006, by section 11(1) of the Fire Service Amendment Act 2005 (2005 No 52).
