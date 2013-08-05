@@ -387,7 +387,7 @@
 - [Section 141F: Requirement to consult on proposal to amend or replace material incorporated by reference](sections/0141f-requirement-to-consult-on-proposal-to-amend-or-replace-material-incorp.md)
 - [Section 141G: Access to material incorporated by reference in regulations](sections/0141g-access-to-material-incorporated-by-reference-in-regulations.md)
 - [Section 141H: Access to material incorporated by reference in group standard, notice of transfer, or code of practice](sections/0141h-access-to-material-incorporated-by-reference-in-group-standard-notice.md)
-- [Section 141I: Application of Acts and Regulations Publication Act 1989 and Regulations (Disallowance) Act 1989](sections/0141i-application-of-acts-and-regulations-publication-act-1989-and-regulatio.md)
+- [Section 141I: Application of Legislation Act 2012](sections/0141i-application-of-legislation-act-2012.md)
 - [Section 142: Relationship to other Acts](sections/0142-relationship-to-other-acts.md)
 - [Section 142A: Exemptions from approval requirements](sections/0142a-exemptions-from-approval-requirements.md) *(repealed)*
 - [Section 143: Notification of hazardous substances injuries](sections/0143-notification-of-hazardous-substances-injuries.md)

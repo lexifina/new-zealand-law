@@ -6,7 +6,7 @@
 
   - **(a)** must be notified or published in the *Gazette* as soon as practicable after the special emergency is declared; and
 
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+  - **(b)** is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
 
 - **(3)** A special emergency expires—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 49B: inserted, on 30 October 2003, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 49B(2)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
