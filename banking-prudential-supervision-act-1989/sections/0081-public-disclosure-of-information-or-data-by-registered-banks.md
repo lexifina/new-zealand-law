@@ -24,8 +24,9 @@
 
 - **(4)** The Order in Council must be published in the *Gazette*.
 
-- **(5)** The Regulations (Disallowance) Act 1989 applies to the Order in Council as if the order were a regulation within the meaning of section 2 of that Act.
+- **(5)** An Order in Council made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 81: substituted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
