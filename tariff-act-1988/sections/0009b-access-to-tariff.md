@@ -4,7 +4,7 @@
 
   - **(a)** ensure that copies of the documents referred to in subsection (2) are published on an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places designated under section 9 of the Acts and Regulations Publication Act 1989.
+  - **(b)** ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places designated under section 7 of the Legislation Act 2012.
 
 - **(2)** The documents are—
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 9B: inserted, on 1 January 2010, by section 8 of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 9B(1)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

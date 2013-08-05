@@ -8,10 +8,11 @@
 
 - **(4)** Nothing in this Act limits or affects the application of—
 
-  - **(a)** the Acts and Regulations Publication Act 1989 and the Interpretation Act 1999 to an Act amending, revoking, or revoking and replacing the Tariff, this Act (either alone or with other enactments), or both; or
+  - **(a)** Part 2 of the Legislation Act 2012 and the Interpretation Act 1999 to an Act amending, revoking, or revoking and replacing the Tariff, this Act (either alone or with other enactments), or both; or
 
   - **(b)** the Interpretation Act 1999 to an Order in Council made under section 9 or 10.
 
 ## History
 
 - Section 9F: inserted, on 1 January 2010, by section 8 of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 9F(4)(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
