@@ -1,10 +1,10 @@
 # Section 8: Process for designating NAIT organisation
 
-- **(1)** The Minister must, on or before 1 July 2013 and by notice in the *Gazette*,—
+- **(1)** The Minister must, on or before 1 July 2013 and by notice in the *Gazette*,—
 
   - **(a)** designate a suitable entity to be the NAIT organisation; and
 
-  - **(b)** specify the date on which the entity must begin to perform the functions and duties, and exercise the powers, of the NAIT organisation, which date must be no later than 1 July 2013.
+  - **(b)** specify the date on which the entity must begin to perform the functions and duties, and exercise the powers, of the NAIT organisation, which date must be no later than 1 July 2013.
 
 - **(2)** The Minister must, before making the designation,—
 
