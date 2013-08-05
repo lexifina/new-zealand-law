@@ -136,7 +136,7 @@
 - [Section 73: Function of Canterbury Earthquake Recovery Review Panel](sections/0073-function-of-canterbury-earthquake-recovery-review-panel.md)
 - [Section 74: Procedure for recommending Order in Council](sections/0074-procedure-for-recommending-order-in-council.md)
 - [Section 75: Further provisions about Orders in Council](sections/0075-further-provisions-about-orders-in-council.md)
-- [Section 76: Regulations (Disallowance) Act 1989 applies](sections/0076-regulations-disallowance-act-1989-applies.md)
+- [Section 76: Application of Legislation Act 2012](sections/0076-application-of-legislation-act-2012.md)
 
 #### Subpart 8: Miscellaneous provisions
 
