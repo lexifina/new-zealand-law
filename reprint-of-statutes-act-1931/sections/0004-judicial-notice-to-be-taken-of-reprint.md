@@ -1,7 +1,7 @@
 # Section 4: Judicial notice to be taken of reprint
 
-Judicial notice of the reprint shall be taken by all courts and persons acting judicially and the provisions of section 16C of the Acts and Regulations Publication Act 1989 shall extend and apply thereto.
+All courts and persons acting judicially must take judicial notice of the reprint, and all copies of the reprint printed or published under the authority of the New Zealand Government must be treated as being correct copies of the enactments reprinted and as having been so printed or published, unless the contrary is shown.
 
 ## History
 
-- Section 4: amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
+- Section 4: replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
