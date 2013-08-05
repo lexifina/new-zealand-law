@@ -12,7 +12,7 @@
 
     - **(i)** whether the rule applies principally to a particular group (eg, industry participants) rather than the general public:
 
-    - **(ii)** whether the benefits of publication in accordance with section 43R rather than the Acts and Regulations Publication Act 1989 outweigh the costs of publication by that method:
+    - **(ii)** whether the benefits of publication in accordance with section 43R rather than the Legislation Act 2012 outweigh the costs of publication by that method:
 
   - **(d)** the expertise and rule-making procedures of the recommending body.
 
@@ -20,7 +20,7 @@
 
 - **(4)** Section 43R applies to the method of making the rule.
 
-- **(5)** A rule is a regulation for the purposes of the Regulations (Disallowance) Act 1989 (but not for the purposes of the Acts and Regulations Publication Act 1989).
+- **(5)** A rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(6)** To the extent that a rule is inconsistent with a gas governance regulation, the rule is subject to the gas governance regulation.
 
@@ -29,3 +29,5 @@
 ## History
 
 - Section 43Q: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43Q(2)(c)(ii): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 43Q(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
