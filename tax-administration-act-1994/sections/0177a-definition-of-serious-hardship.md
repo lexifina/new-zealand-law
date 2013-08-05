@@ -28,7 +28,7 @@
 
   - **(b)** a shareholder-employee of a close company in serious hardship.
 
-- **(3)** For the purpose of subsection (2), **close company** means a company that satisfies paragraphs (a) and (c) of the definition of *close company* in section YA 1 of the Income Tax Act 2007.
+- **(3)** For the purpose of subsection (2), **close company** means a company that satisfies paragraphs (a) and (c) of the definition of close company in section YA 1 of the Income Tax Act 2007.
 
 ## History
 

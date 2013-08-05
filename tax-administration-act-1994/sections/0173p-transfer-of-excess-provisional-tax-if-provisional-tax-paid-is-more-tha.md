@@ -16,9 +16,9 @@
 
   - **(provisional tax paid)** is the provisional tax paid for a tax year on or before date A, including:
 
-  - **(a)** voluntary payments made under section RC 12 of the Income Tax Act 2007; and
+    - **(a)** voluntary payments made under section RC 12 of the Income Tax Act 2007; and
 
-  - **(b)** tax transferred to the taxpayer:
+    - **(b)** tax transferred to the taxpayer:
 
   - **(refunds)** are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax
 

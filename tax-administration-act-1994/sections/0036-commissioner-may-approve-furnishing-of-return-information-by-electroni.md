@@ -20,6 +20,8 @@
 
   - **(b)** if no electronic form under paragraph (a)﻿(ii) of a return is retained, and the return is not an employer monthly schedule or annual reconciliation statement under section 57B, the hard-copy transcript must be signed under section 40 and held by the taxpayer or registered person on behalf of the Commissioner; and
 
+  - **(ba)**
+
   - **(c)** the information transmitted to the Commissioner shall be treated for the purposes of this Act and the Goods and Services Tax Act 1985 as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
 
 - **(4)** In this section, **registered person** has the same meaning as in section 2(1) of the Goods and Services Tax Act 1985.

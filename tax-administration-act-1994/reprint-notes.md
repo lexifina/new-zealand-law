@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation Act 2012 (2012 No 119): section 77(3)
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 107, 110, 111, 113, 115–118
 
 State Sector Amendment Act 2013 (2013 No 49): section 61
