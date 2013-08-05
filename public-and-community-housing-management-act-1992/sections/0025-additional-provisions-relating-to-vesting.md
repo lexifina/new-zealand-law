@@ -18,10 +18,14 @@
 
 - **(4)** Where State housing assets or liabilities or Corporation assets or liabilities vest in the company pursuant to this Part,—
 
-  - **(a)** the publication under the Acts and Regulations Publication Act 1989 of any Order in Council made under section 24 of this Act relating to those State housing assets or liabilities or Corporation assets or liabilities shall be deemed to be notice of the vesting and any third party shall, after the date of such publication, deal with the company in place of the Crown or the Corporation, as the case may be:
+  - **(a)** the publication under the Acts and Regulations Publication Act 1989 or the Legislation Act 2012 of any Order in Council made under section 24 of this Act relating to those State housing assets or liabilities or Corporation assets or liabilities shall be deemed to be notice of the vesting and any third party shall, after the date of such publication, deal with the company in place of the Crown or the Corporation, as the case may be:
 
   - **(b)** the Crown or the Corporation, as the case may be, shall remain liable to any third party as if the asset or liability had not been vested but shall be indemnified by the company in respect of any liability to any third party:
 
   - **(c)** any satisfaction or performance by the company in respect of the asset or liability shall be deemed to be also satisfaction or performance by the Crown or the Corporation, as the case may be:
 
   - **(d)** any satisfaction or performance in respect of the asset or liability by any third party to the benefit of the company shall be deemed to be also to the benefit of the Crown or the Corporation, as the case may be.
+
+## History
+
+- Section 25(4)(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
