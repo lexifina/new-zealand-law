@@ -48,7 +48,7 @@
 - [Section 23: Fencing of State forest land](sections/0023-fencing-of-state-forest-land.md) *(repealed)*
 - [Section 24: State forest land not to be dealt with except pursuant to this Act](sections/0024-state-forest-land-not-to-be-dealt-with-except-pursuant-to-this-act.md) *(repealed)*
 - [Section 25: Maps of State forest land to be prepared and recorded](sections/0025-maps-of-state-forest-land-to-be-prepared-and-recorded.md) *(repealed)*
-- [Section 26: Working plans](sections/0026-working-plans.md) *(repealed)*
+- [Section 26: Management plans](sections/0026-management-plans.md) *(repealed)*
 - [Section 27: Forest produce presumed to be the property of the Crown](sections/0027-forest-produce-presumed-to-be-the-property-of-the-crown.md) *(repealed)*
 - [Section 28: Property in forest produce not to pass until paid for](sections/0028-property-in-forest-produce-not-to-pass-until-paid-for.md) *(repealed)*
 - [Section 29: Power to sell by auction without licence as auctioneer](sections/0029-power-to-sell-by-auction-without-licence-as-auctioneer.md) *(repealed)*

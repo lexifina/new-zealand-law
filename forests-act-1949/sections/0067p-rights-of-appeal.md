@@ -2,7 +2,7 @@
 
 - **(1)** An owner may appeal to the Environment Court against a decision of the Secretary under section 67O not to grant the approval sought by the owner under that section.
 
-- **(2)** Any person or organisation having any interest in the decision greater than the public generally may, within 15 working days after the date on which the decision is notified under section 67G, appeal against a decision of the Secretary to the Environment Court if—
+- **(2)** Any person or organisation having any interest in the decision greater than the public generally may, within 15 working days after the date on which the decision is notified under section 67G, appeal against a decision of the Secretary to the Environment Court if—
 
   - **(a)** the decision is to approve a beech coupe size exceeding 0.5 hectares; or
 

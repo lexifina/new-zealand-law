@@ -1,4 +1,4 @@
-# Section 26: Working plans
+# Section 26: Management plans
 
 *[repealed]*
 

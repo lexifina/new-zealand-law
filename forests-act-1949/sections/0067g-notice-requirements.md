@@ -8,7 +8,7 @@ Where the Secretary—
 
 - **(c)** grants any exemption in respect of,—
 
-the beech coupe size provisions in a sustainable forest management plan, and that approval, amendment, or exemption enables beech to be harvested in coupes of more than 0.5 hectares, he or she shall notify that approval, amendment, or exemption by a notice in writing to the owner and by a notice to the public published in 1 or more daily newspapers circulating in the area concerned.
+the beech coupe size provisions in a sustainable forest management plan, and that approval, amendment, or exemption enables beech to be harvested in coupes of more than 0.5 hectares, he or she shall notify that approval, amendment, or exemption by a notice in writing to the owner and by a notice to the public published in 1 or more daily newspapers circulating in the area concerned.
 
 ## History
 
