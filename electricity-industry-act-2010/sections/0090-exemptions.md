@@ -20,4 +20,8 @@
 
 - **(6)** The Authority must make publicly available a list of all current exemptions under this section.
 
-- **(7)** An exemption under this section is not a regulation for the purposes of the Regulations (Disallowance) Act 1989 or the Acts and Regulations Publication Act 1989.
+- **(7)** An exemption under this section is neither a disallowable instrument nor a legislative instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 90(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

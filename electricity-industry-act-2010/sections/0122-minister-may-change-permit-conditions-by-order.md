@@ -22,6 +22,10 @@
 
   - **(c)** takes effect as if it were a change to a condition that had been made by the consent authority; and
 
-  - **(d)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989 but not for the purposes of the Acts and Regulations Publication Act 1989.
+  - **(d)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(4)** The Minister must present a copy of the order to the House of Representatives in accordance with section 4 of the Regulations (Disallowance) Act 1989.
+
+## History
+
+- Section 122(3)(d): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

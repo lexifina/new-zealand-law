@@ -1,3 +1,7 @@
 # Clause 8: Application of Regulations (Disallowance) Act 1989
 
-The Regulations (Disallowance) Act 1989, except section 4, applies to material incorporated by reference in the main document, or to any amendment to, or replacement of, the material.
+*[repealed]*
+
+## History
+
+- Schedule 1 clause 8: repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
