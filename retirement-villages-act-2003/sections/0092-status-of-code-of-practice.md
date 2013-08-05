@@ -1,6 +1,6 @@
 # Section 92: Status of code of practice
 
-- **(1)** A code of practice is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but not for the purposes of the Acts and Regulations Publication Act 1989.
+- **(1)** A code of practice is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(2)** While a code of practice is in force, it—
 
@@ -19,3 +19,7 @@
 - **(4)** The operator of a retirement village must make a copy of the code of practice available to every resident and intending resident on request.
 
 - **(5)** Subsection (2) is subject to section 93.
+
+## History
+
+- Section 92(1): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
