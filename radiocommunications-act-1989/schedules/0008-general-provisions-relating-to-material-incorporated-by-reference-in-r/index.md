@@ -9,8 +9,8 @@
 - [Clause 3: Proof of material incorporated by reference](0003-proof-of-material-incorporated-by-reference.md)
 - [Clause 4: Effect of expiry or revocation of material incorporated by reference](0004-effect-of-expiry-or-revocation-of-material-incorporated-by-reference.md)
 - [Clause 5: Access to material incorporated by reference](0005-access-to-material-incorporated-by-reference.md)
-- [Clause 6: Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference](0006-acts-and-regulations-publication-act-1989-not-applicable-to-material-i.md)
-- [Clause 7: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](0007-application-of-regulations-disallowance-act-1989-to-material-incorpora.md)
+- [Clause 6: Application of Legislation Act 2012 to material incorporated by reference](0006-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
+- [Clause 7: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](0007-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
 - [Clause 8: Application of Standards Act 1988 not affected](0008-application-of-standards-act-1988-not-affected.md)
 
 ## History

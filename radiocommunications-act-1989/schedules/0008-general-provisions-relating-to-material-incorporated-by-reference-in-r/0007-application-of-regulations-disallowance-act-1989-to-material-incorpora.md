@@ -1,5 +1,7 @@
 # Clause 7: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference
 
-- **(1)** Nothing in section 4 of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in regulations to be laid before the House of Representatives.
+*[repealed]*
 
-- **(2)** The Regulations (Disallowance) Act 1989, apart from the modification to the application of section 4 of that Act made by subclause (1), applies to regulations that incorporate material by reference.
+## History
+
+- Schedule 8 clause 7: repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
