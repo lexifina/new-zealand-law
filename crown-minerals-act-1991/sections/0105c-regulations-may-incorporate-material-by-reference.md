@@ -50,16 +50,19 @@
 
 - **(10)** A failure to comply with subsection (9) does not invalidate regulations that incorporate any material incorporated by reference in regulations made under section 105 or 105A.
 
-- **(11)** The Acts and Regulations Publication Act 1989 does not apply to—
+- **(11)** Part 2 of the Legislation Act 2012 does not apply to—
 
-  - **(a)** material incorporated by reference in regulations made under section 105 or 105A; or
+  - **(a)** standards or terms incorporated by reference in regulations made under this section; or
 
-  - **(b)** an amendment to, or replacement of, that material.
+  - **(b)** an amendment to or replacement of those standards or terms.
 
-- **(12)** Nothing in section 4 of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in regulations made under this section to be presented to the House of Representatives.
+- **(12)** Subpart 1 of Part 3 of the Legislation Act 2012 applies to regulations made under this section that incorporate standards or terms by reference.
 
-- **(13)** The Regulations (Disallowance) Act 1989, apart from the modification to the application of section 4 of that Act made by subsection (12) of this section, applies to regulations that incorporate material by reference.
+- **(13)** However, nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in regulations made under this section to be presented to the House of Representatives.
 
 ## History
 
 - Section 105C: inserted, on 24 May 2013, by section 58 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105C(11): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105C(12): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105C(13): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
