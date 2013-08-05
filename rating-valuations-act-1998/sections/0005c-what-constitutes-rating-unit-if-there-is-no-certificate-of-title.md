@@ -10,7 +10,7 @@
 
     - **(ii)** if an instrument does not exist, the land that it would be appropriate, in the opinion of the Valuer-General, to sell or transfer as a separate property.
 
-- **(2)** The Valuer-General must make rules under section 5(1)(c) for the purposes of determining whether particular land, for which there is no certificate of title, constitutes a rating unit.
+- **(2)** The Valuer-General must make rules under section 5(1)﻿(c) for the purposes of determining whether particular land, for which there is no certificate of title, constitutes a rating unit.
 
 - **(3)** The rules must be consistent with the principles in subsection (1).
 
@@ -22,7 +22,7 @@
 
 - **(5)** The Valuer-General may make rules—
 
-  - **(a)** under subsection (4)(a) only for land—
+  - **(a)** under subsection (4)﻿(a) only for land—
 
     - **(i)** that is owned by the same person or persons; and
 
@@ -30,7 +30,7 @@
 
     - **(iii)** that is contiguous or separated only by a road, railway, drain, water race, river, or stream; and
 
-  - **(b)** under subsection (4)(b) only for land—
+  - **(b)** under subsection (4)﻿(b) only for land—
 
     - **(i)** that is—
 

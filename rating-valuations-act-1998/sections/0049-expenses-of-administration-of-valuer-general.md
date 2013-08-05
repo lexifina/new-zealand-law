@@ -4,7 +4,7 @@
 
   - **(a)** any appropriation by Parliament for the purpose; and
 
-  - **(b)** any charges or levies imposed on local authorities pursuant to regulations made under section 52(1)(b).
+  - **(b)** any charges or levies imposed on local authorities pursuant to regulations made under section 52(1)﻿(b).
 
 - **(2)** All monies received by the Valuer-General under this Act are to be paid into a Departmental Bank Account.
 

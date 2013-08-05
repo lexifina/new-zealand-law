@@ -18,9 +18,9 @@
 
   - **(h)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-- **(2)** Different fees and charges, or different methods or rates for assessing fees and charges, may be prescribed under subsection (1)(a) in respect of different classes of person.
+- **(2)** Different fees and charges, or different methods or rates for assessing fees and charges, may be prescribed under subsection (1)﻿(a) in respect of different classes of person.
 
-- **(3)** Any charge or levy imposed by regulations made under subsection (1)(b)—
+- **(3)** Any charge or levy imposed by regulations made under subsection (1)﻿(b)—
 
   - **(a)** must be reasonable having regard to the expenses incurred or to be incurred by the Valuer-General in the exercise of his or her functions and powers under this Act in relation to the local authority on whom the charge or levy is imposed; and
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 52(1)(f): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 52(1)﻿(f): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

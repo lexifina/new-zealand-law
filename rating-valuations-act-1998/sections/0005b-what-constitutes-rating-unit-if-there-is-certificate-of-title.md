@@ -2,7 +2,7 @@
 
 - **(1)** For land for which there is a certificate of title, the land comprised in the certificate of title constitutes a rating unit.
 
-- **(2)** However, the Valuer-General may make rules under section 5(1)(c) for the purposes of determining whether particular land comprised in the following constitutes a rating unit:
+- **(2)** However, the Valuer-General may make rules under section 5(1)﻿(c) for the purposes of determining whether particular land comprised in the following constitutes a rating unit:
 
   - **(a)** 2 or more certificates of title:
 
@@ -10,7 +10,7 @@
 
 - **(3)** The Valuer-General may make rules—
 
-  - **(a)** under subsection (2)(a) only for land—
+  - **(a)** under subsection (2)﻿(a) only for land—
 
     - **(i)** that is owned by the same person or persons; and
 
@@ -18,7 +18,7 @@
 
     - **(iii)** that is contiguous or separated only by a road, railway, drain, water race, river, or stream; and
 
-  - **(b)** under subsection (2)(b) only for land—
+  - **(b)** under subsection (2)﻿(b) only for land—
 
     - **(i)** that is—
 

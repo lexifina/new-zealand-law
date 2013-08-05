@@ -6,7 +6,7 @@
 
   - **(b)** in the case of a valuation roll of a local authority other than a territorial authority, the roll is revised in accordance with this Act.
 
-- **(2)** Until a district valuation roll that continues in force under subsection (1)(a) ceases to be in force by reason of a general revaluation taking effect,—
+- **(2)** Until a district valuation roll that continues in force under subsection (1)﻿(a) ceases to be in force by reason of a general revaluation taking effect,—
 
   - **(a)** every valuation roll of a special purpose authority that is compiled from the district valuation roll pursuant to any enactment and is in force immediately before the commencement of this Act continues in force; and
 

@@ -6,6 +6,8 @@
 
 - **(3)** The formula referred to in subsection (2) is as follows:
 
+> [b ÷ (a + b)] × c
+
   where—
 
   - **(a)** is the average annual gross revenue generated from rates for the last 3 financial years by the territorial authority; and
