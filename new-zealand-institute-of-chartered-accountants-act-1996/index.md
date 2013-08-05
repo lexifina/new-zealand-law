@@ -14,7 +14,7 @@
 - [Section 5: Functions of Institute](sections/0005-functions-of-institute.md)
 - [Section 6: Rules of Institute](sections/0006-rules-of-institute.md)
 - [Section 7: Code of ethics](sections/0007-code-of-ethics.md)
-- [Section 8: Application of Regulations (Disallowance) Act 1989 to certain rules and code of ethics](sections/0008-application-of-regulations-disallowance-act-1989-to-certain-rules-and.md)
+- [Section 8: Application of Part 3 of Legislation Act 2012 to certain rules and code of ethics](sections/0008-application-of-part-3-of-legislation-act-2012-to-certain-rules-and-cod.md)
 
 *Matters relating to disciplining of members*
 
