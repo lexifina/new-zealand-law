@@ -37,6 +37,6 @@
 - [Section 9: General effect of certain judgments](sections/0009-general-effect-of-certain-judgments.md)
 - [Section 10: Power to make judgments unenforceable in New Zealand if no reciprocity](sections/0010-power-to-make-judgments-unenforceable-in-new-zealand-if-no-reciprocity.md)
 - [Section 11: Issue of certificates of judgments obtained in New Zealand](sections/0011-issue-of-certificates-of-judgments-obtained-in-new-zealand.md)
-- [Section 11A: Orders in Council deemed to be regulations](sections/0011a-orders-in-council-deemed-to-be-regulations.md)
+- [Section 11A: Application of Legislation Act 2012 to orders](sections/0011a-application-of-legislation-act-2012-to-orders.md)
 - [Section 12: Repeal and savings](sections/0012-repeal-and-savings.md)
 - [Section 13: Section 56 of Judicature Act 1908 modified](sections/0013-section-56-of-judicature-act-1908-modified.md)
