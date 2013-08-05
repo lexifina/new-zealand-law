@@ -16,4 +16,8 @@
 
 - **(4)** The salary of the Governor-General must not be reduced during the Governor-General's term of office.
 
-- **(5)** A determination made under this section is deemed to be a regulation for the purposes of the Acts and Regulations Publication Act 1989 but not for the purposes of the Regulations (Disallowance) Act 1989.
+- **(5)** A determination made under this section is a legislative instrument, but not a disallowable instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 5(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
