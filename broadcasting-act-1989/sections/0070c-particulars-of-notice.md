@@ -22,9 +22,9 @@ Every notice given under section 70A(3) shall state, among other things,—
 
 ## History
 
-- Section 70C: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70C heading: amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 70C(d): repealed, on 7 December 2004, by section 8(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70C(e): amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 70C(f)(ii): substituted, on 7 December 2004, by section 8(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70C(g): substituted, on 7 December 2004, by section 8(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70C: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70C heading: amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 70C(d): repealed, on 7 December 2004, by section 8(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70C(e): amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 70C(f)(ii): substituted, on 7 December 2004, by section 8(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70C(g): substituted, on 7 December 2004, by section 8(3) of the Broadcasting Amendment Act 2004 (2004 No 100).

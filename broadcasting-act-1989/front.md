@@ -16,4 +16,4 @@ An Act—
 
 - **(g)** to provide for matters incidental thereto
 
-> Title paragraph (e): repealed, on 28 February 2003, by section 30 of the Television New Zealand Act 2003 (2003 No 1).
+> Title paragraph (e): repealed, on 28 February 2003, by section 30 of the Television New Zealand Act 2003 (2003 No 1).

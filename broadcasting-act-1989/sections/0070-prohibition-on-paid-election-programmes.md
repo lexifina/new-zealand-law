@@ -36,14 +36,14 @@
 
 ## History
 
-- Section 70: substituted, on 8 July 1993, by section 9 of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 70(1): amended, on 1 July 1996, by section 18(1) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70(2)(a): substituted, on 7 December 2004, by section 6(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70(2)(c)(ii): substituted, on 7 December 2004, by section 6(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70(2)(c)(iv): amended, on 20 December 2007, by section 8 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 70(2)(d): substituted, on 1 July 1996, by section 18(2) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70: substituted, on 8 July 1993, by section 9 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 70(1): amended, on 1 July 1996, by section 18(1) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(2)(a): substituted, on 7 December 2004, by section 6(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70(2)(c)(ii): substituted, on 7 December 2004, by section 6(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70(2)(c)(iv): amended, on 20 December 2007, by section 8 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 70(2)(d): substituted, on 1 July 1996, by section 18(2) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 70(2)(d): amended, on 1 July 2012, by section 53(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 70(2)(d): amended, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 70(2A): inserted, on 1 July 1996, by section 18(3) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70(2B): inserted, on 1 July 1996, by section 18(3) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70(4): added, on 7 December 2004, by section 6(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70(2A): inserted, on 1 July 1996, by section 18(3) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(2B): inserted, on 1 July 1996, by section 18(3) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(4): added, on 7 December 2004, by section 6(3) of the Broadcasting Amendment Act 2004 (2004 No 100).

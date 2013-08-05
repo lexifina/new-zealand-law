@@ -26,7 +26,7 @@ The Commission shall, in the exercise of its functions under sections 36(1)(a) a
 
 ## History
 
-- Section 37: amended, on 14 March 2008, by section 6(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 37(a)(ia): inserted, on 14 March 2008, by section 6(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 37(a)(ii): amended, on 14 March 2008, by section 6(3) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 37(b): substituted, on 14 March 2008, by section 6(4) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 37: amended, on 14 March 2008, by section 6(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 37(a)(ia): inserted, on 14 March 2008, by section 6(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 37(a)(ii): amended, on 14 March 2008, by section 6(3) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 37(b): substituted, on 14 March 2008, by section 6(4) of the Broadcasting Amendment Act 2008 (2008 No 3).

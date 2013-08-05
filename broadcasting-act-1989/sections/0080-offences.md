@@ -14,6 +14,6 @@ other than pursuant to, and in conformity with, this Part.
 
 ## History
 
-- Section 80: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 80: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 80: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 80(a): amended, on 7 December 2004, by section 18 of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 80(a): amended, on 7 December 2004, by section 18 of the Broadcasting Amendment Act 2004 (2004 No 100).

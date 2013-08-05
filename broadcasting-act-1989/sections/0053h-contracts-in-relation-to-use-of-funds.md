@@ -10,4 +10,4 @@ In making funds available under section 53B, Te Reo Whakapuaki Irirangi shall, t
 
 ## History
 
-- Section 53H: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53H: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).

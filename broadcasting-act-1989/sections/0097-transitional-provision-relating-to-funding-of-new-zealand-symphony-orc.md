@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 97: repealed, on 6 April 2004, by section 36 of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
+- Section 97: repealed, on 6 April 2004, by section 36 of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).

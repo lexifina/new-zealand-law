@@ -4,5 +4,5 @@ The Commission shall require from recipients of funding from the Commission in r
 
 ## History
 
-- Section 40: amended, on 14 March 2008, by section 8(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 40: amended, on 14 March 2008, by section 8(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 40: amended, on 14 March 2008, by section 8(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 40: amended, on 14 March 2008, by section 8(2) of the Broadcasting Amendment Act 2008 (2008 No 3).

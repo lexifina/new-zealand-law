@@ -4,4 +4,4 @@ Te Reo Whakapuaki Irirangi shall require from recipients of funding from Te Reo 
 
 ## History
 
-- Section 53F: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53F: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).

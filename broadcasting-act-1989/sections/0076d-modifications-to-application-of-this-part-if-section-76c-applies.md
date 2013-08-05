@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 76D: inserted, on 7 December 2004, by section 15 of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76D: inserted, on 7 December 2004, by section 15 of the Broadcasting Amendment Act 2004 (2004 No 100).

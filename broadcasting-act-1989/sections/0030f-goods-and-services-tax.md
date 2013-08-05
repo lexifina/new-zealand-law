@@ -4,4 +4,4 @@ The amount of the levy calculated under section 30B is exclusive of any goods an
 
 ## History
 
-- Section 30F: inserted, on 1  July 1996, by section 13 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30F: inserted, on 1  July 1996, by section 13 of the Broadcasting Amendment Act 1996 (1996 No 53).

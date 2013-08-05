@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 30B: inserted, on 1 July 1996, by section 13 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 30B(1): amended, on 20 September 2007, by section 6 of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30B: inserted, on 1 July 1996, by section 13 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30B(1): amended, on 20 September 2007, by section 6 of the Broadcasting Amendment Act 2007 (2007 No 42).

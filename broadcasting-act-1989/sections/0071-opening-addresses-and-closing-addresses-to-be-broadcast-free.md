@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 71: substituted, on 7 December 2004, by section 10 of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 71(4): amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 71: substituted, on 7 December 2004, by section 10 of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 71(4): amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).

@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 79B: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 79B(1): amended, on 7 December 2004, by section 16 of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 79B: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 79B(1): amended, on 7 December 2004, by section 16 of the Broadcasting Amendment Act 2004 (2004 No 100).

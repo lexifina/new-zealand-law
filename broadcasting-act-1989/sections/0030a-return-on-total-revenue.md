@@ -14,9 +14,9 @@
 
 ## History
 
-- Section 30A: inserted, on 1 July 1996, by section 13 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 30A heading: amended, on 20 September 2007, by section 5(1) of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 30A(1): amended, on 20 September 2007, by section 5(2) of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 30A(2)(b): amended, on 20 September 2007, by section 5(3) of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 30A(3): amended, on 20 September 2007, by section 5(4) of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 30A(4): amended, on 20 September 2007, by section 5(5) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A: inserted, on 1 July 1996, by section 13 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30A heading: amended, on 20 September 2007, by section 5(1) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(1): amended, on 20 September 2007, by section 5(2) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(2)(b): amended, on 20 September 2007, by section 5(3) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(3): amended, on 20 September 2007, by section 5(4) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(4): amended, on 20 September 2007, by section 5(5) of the Broadcasting Amendment Act 2007 (2007 No 42).

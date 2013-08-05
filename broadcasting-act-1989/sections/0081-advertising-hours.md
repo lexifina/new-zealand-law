@@ -41,5 +41,5 @@
 ## History
 
 - Section 81(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 81(5): added, on 8 July 1993, by section 20 of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 81(6): added, on 8 July 1993, by section 20 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 81(5): added, on 8 July 1993, by section 20 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 81(6): added, on 8 July 1993, by section 20 of the Broadcasting Amendment Act 1993 (1993 No 69).

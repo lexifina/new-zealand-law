@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 76A: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 76A(1)(da): inserted, on 7 December 2004, by section 14(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(1)(f): repealed, on 7 December 2004, by section 14(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(4)(b): substituted, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(4)(c): repealed, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 76A(1)(da): inserted, on 7 December 2004, by section 14(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(1)(f): repealed, on 7 December 2004, by section 14(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(4)(b): substituted, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(4)(c): repealed, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).

@@ -18,9 +18,9 @@ The Commission, in assessing any proposal for the Commission to make funds avail
 
 ## History
 
-- Section 39: amended, on 14 March 2008, by section 7(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 39(d): amended, on 14 March 2008, by section 7(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 39(d): amended, on 14 March 2008, by section 7(3) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 39(d)(i): amended, on 14 March 2008, by section 7(4) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 39(d)(ii): amended, on 14 March 2008, by section 7(5) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 39(e): substituted, on 14 March 2008, by section 7(6) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39: amended, on 14 March 2008, by section 7(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d): amended, on 14 March 2008, by section 7(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d): amended, on 14 March 2008, by section 7(3) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d)(i): amended, on 14 March 2008, by section 7(4) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d)(ii): amended, on 14 March 2008, by section 7(5) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(e): substituted, on 14 March 2008, by section 7(6) of the Broadcasting Amendment Act 2008 (2008 No 3).

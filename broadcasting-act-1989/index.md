@@ -90,7 +90,7 @@
 
 ### Part 4A: Te Reo Whakapuaki Irirangi
 
-> Part 4A: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
+> Part 4A: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 - [Section 53A: Establishment of Te Reo Whakapuaki Irirangi](sections/0053a-establishment-of-te-reo-whakapuaki-irirangi.md)
 - [Section 53B: Functions of Te Reo Whakapuaki Irirangi](sections/0053b-functions-of-te-reo-whakapuaki-irirangi.md)
@@ -114,7 +114,7 @@
 
 ### Part 5: Restrictions on broadcasting by overseas persons
 
-> Part 5: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
+> Part 5: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 - [Section 54: Interpretation](sections/0054-interpretation.md) *(repealed)*
 - [Section 55: Shareholding interests](sections/0055-shareholding-interests.md) *(repealed)*
@@ -134,7 +134,7 @@
 
 ### Part 6: Parliamentary election programmes
 
-> Part 6: substituted, on 28 August 1990, by section 8 of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+> Part 6: substituted, on 28 August 1990, by section 8 of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 - [Section 69: Interpretation](sections/0069-interpretation.md)
 - [Section 69A: Limited application of this Part to by-elections](sections/0069a-limited-application-of-this-part-to-by-elections.md)

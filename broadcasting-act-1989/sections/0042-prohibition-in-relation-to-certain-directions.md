@@ -4,4 +4,4 @@ Nothing in this Act or the Crown Entities Act 2004 authorises the Commission to 
 
 ## History
 
-- Section 42: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 42: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

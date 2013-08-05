@@ -4,4 +4,4 @@ Te Reo Whakapuaki Irirangi may decline to make funds available under section 53B
 
 ## History
 
-- Section 53G: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53G: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).

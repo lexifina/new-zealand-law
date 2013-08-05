@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 36(1): amended, on 14 March 2008, by section 5(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 36(1)(c): substituted, on 1 July 2000, by section 6(1) of the Broadcasting Amendment Act 2000 (2000 No 3).
-- Section 36(1)(ca): inserted, on 1 July 2000, by section 6(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
-- Section 36(2): added, on 14 March 2008, by section 5(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 36(1): amended, on 14 March 2008, by section 5(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 36(1)(c): substituted, on 1 July 2000, by section 6(1) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 36(1)(ca): inserted, on 1 July 2000, by section 6(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 36(2): added, on 14 March 2008, by section 5(2) of the Broadcasting Amendment Act 2008 (2008 No 3).

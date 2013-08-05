@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 74B: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 74B(2): substituted, on 7 December 2004, by section 11(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 74B(2A): inserted, on 7 December 2004, by section 11(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 74B(5): added, on 7 December 2004, by section 11(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 74B: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 74B(2): substituted, on 7 December 2004, by section 11(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 74B(2A): inserted, on 7 December 2004, by section 11(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 74B(5): added, on 7 December 2004, by section 11(2) of the Broadcasting Amendment Act 2004 (2004 No 100).

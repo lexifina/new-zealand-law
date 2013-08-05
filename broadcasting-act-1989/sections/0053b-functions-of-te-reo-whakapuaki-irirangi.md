@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 53B: substituted, on 14 March 2008, by section 10 of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53B: substituted, on 14 March 2008, by section 10 of the Broadcasting Amendment Act 2008 (2008 No 3).

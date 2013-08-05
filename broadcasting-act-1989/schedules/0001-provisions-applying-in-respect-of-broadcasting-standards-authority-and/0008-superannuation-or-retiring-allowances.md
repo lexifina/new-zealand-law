@@ -4,4 +4,4 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 ## History
 
-- Schedule 1 clause 8: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 8: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

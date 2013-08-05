@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 76: substituted, on 7 December 2004, by section 13 of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76: substituted, on 7 December 2004, by section 13 of the Broadcasting Amendment Act 2004 (2004 No 100).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 72: substituted, on 7 December 2004, by section 10 of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 72: substituted, on 7 December 2004, by section 10 of the Broadcasting Amendment Act 2004 (2004 No 100).

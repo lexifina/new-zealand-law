@@ -50,9 +50,9 @@
 
 ## History
 
-- Section 69: substituted, on 1 July 1996, by section 17 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 69(1) *by-election*: inserted, on 7 December 2004, by section 4(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 69(1) *election*: substituted, on 7 December 2004, by section 4(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69: substituted, on 1 July 1996, by section 17 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 69(1) *by-election*: inserted, on 7 December 2004, by section 4(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69(1) *election*: substituted, on 7 December 2004, by section 4(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
 - Section 69(1) *Electoral Commission*: amended, on 1 July 2012, by section 53(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 69(1) *RNZ*: added, on 7 December 2004, by section 4(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 69(1) *TVNZ*: added, on 7 December 2004, by section 4(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69(1) *RNZ*: added, on 7 December 2004, by section 4(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69(1) *TVNZ*: added, on 7 December 2004, by section 4(1) of the Broadcasting Amendment Act 2004 (2004 No 100).

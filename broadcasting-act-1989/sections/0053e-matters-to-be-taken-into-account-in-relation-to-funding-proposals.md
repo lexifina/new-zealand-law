@@ -20,8 +20,8 @@ Te Reo Whakapuaki Irirangi, in assessing any proposal for Te Reo Whakapuaki Irir
 
 ## History
 
-- Section 53E: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 53E: amended, on 14 March 2008, by section 12(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 53E(d): substituted, on 14 March 2008, by section 12(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 53E(e): substituted, on 14 March 2008, by section 12(3) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 53E(f): added, on 8 May 2003, by section 59 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
+- Section 53E: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53E: amended, on 14 March 2008, by section 12(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53E(d): substituted, on 14 March 2008, by section 12(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53E(e): substituted, on 14 March 2008, by section 12(3) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53E(f): added, on 8 May 2003, by section 59 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
