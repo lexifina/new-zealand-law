@@ -58,5 +58,5 @@
 - [Section 26: When approved code comes into force](sections/0026-when-approved-code-comes-into-force.md)
 - [Section 27: Availability of approved code](sections/0027-availability-of-approved-code.md)
 - [Section 28: Proof of approved code](sections/0028-proof-of-approved-code.md)
-- [Section 29: Disallowance of approved code](sections/0029-disallowance-of-approved-code.md)
+- [Section 29: Application of Legislation Act 2012 to approved code](sections/0029-application-of-legislation-act-2012-to-approved-code.md)
 - [Section 30: Amendment, revocation, and replacement of approved code](sections/0030-amendment-revocation-and-replacement-of-approved-code.md)
