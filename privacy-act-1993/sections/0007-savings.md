@@ -10,7 +10,7 @@
 
 - **(3)** Nothing in principle 6 or principle 11 derogates from any provision—
 
-  - **(a)** that is contained in any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council and in force—
+  - **(a)** that is contained in any legislative instrument within the meaning of the Legislation Act 2012 made by Order in Council and in force—
 
     - **(i)** in so far as those principles apply to a department, a Minister, an organisation, or a public sector agency (as defined in paragraph (b) of the definition of that term in section 2(1)) that is established for the purposes of assisting or advising, or performing functions connected with, a department, a Minister, or an organisation, immediately before 1 July 1983; and
 
@@ -29,3 +29,7 @@
 - **(5)** Nothing in principle 7 applies in respect of any information held by the Department of Statistics, where that information was obtained pursuant to the Statistics Act 1975.
 
 - **(6)** Subject to the provisions of Part 7, nothing in any of the information privacy principles shall apply in respect of a public register.
+
+## History
+
+- Section 7(3)(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

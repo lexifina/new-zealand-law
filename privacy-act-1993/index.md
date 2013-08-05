@@ -74,7 +74,7 @@
 - [Section 47: Proposal for issuing of code of practice](sections/0047-proposal-for-issuing-of-code-of-practice.md)
 - [Section 48: Notification of intention to issue code](sections/0048-notification-of-intention-to-issue-code.md)
 - [Section 49: Notification, availability, and commencement of code](sections/0049-notification-availability-and-commencement-of-code.md)
-- [Section 50: Codes deemed to be regulations for purposes of disallowance](sections/0050-codes-deemed-to-be-regulations-for-purposes-of-disallowance.md)
+- [Section 50: Application of Legislation Act 2012 to codes](sections/0050-application-of-legislation-act-2012-to-codes.md)
 - [Section 51: Amendment and revocation of codes](sections/0051-amendment-and-revocation-of-codes.md)
 - [Section 52: Urgent issue of code](sections/0052-urgent-issue-of-code.md)
 - [Section 53: Effect of code](sections/0053-effect-of-code.md)
@@ -214,7 +214,7 @@
 - [Section 96J: Governor-General may approve information sharing agreement by Order in Council](sections/0096j-governor-general-may-approve-information-sharing-agreement-by-order-in.md)
 - [Section 96K: Requirements for Order in Council](sections/0096k-requirements-for-order-in-council.md)
 - [Section 96L: Further provisions about Order in Council](sections/0096l-further-provisions-about-order-in-council.md)
-- [Section 96M: Application of Acts and Regulations Publication Act 1989 and Regulations (Disallowance) Act 1989](sections/0096m-application-of-acts-and-regulations-publication-act-1989-and-regulatio.md)
+- [Section 96M: Application of Legislation Act 2012](sections/0096m-application-of-legislation-act-2012.md)
 
 *Procedure for recommending Order in Council*
 

@@ -64,7 +64,7 @@
 
   - **(a)** any Act of Parliament; or
 
-  - **(b)** any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council
+  - **(b)** any legislative instrument within the meaning of the Legislation Act 2012 made by Order in Council
 
   **Human Rights Review Tribunal** or **Tribunal** means the Human Rights Review Tribunal continued by section 93 of the Human Rights Act 1993
 
@@ -198,6 +198,7 @@
 - Section 2(1) *Commissioner*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) *Complaints Review Tribunal* or *Tribunal*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *Director of Human Rights Proceedings*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) *enactment* paragraph (b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) *Human Rights Review Tribunal* or *Tribunal*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *news medium*: amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Section 2(1) *permanent resident of New Zealand*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
