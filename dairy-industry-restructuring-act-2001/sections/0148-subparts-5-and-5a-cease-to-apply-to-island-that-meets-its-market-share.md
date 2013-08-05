@@ -50,7 +50,7 @@
 
   - **(b)** must come into force on or before the date specified in paragraph (a); and
 
-  - **(c)** may not be amended or revoked (except under section 16 of the Acts and Regulations Publication Act 1989).
+  - **(c)** may not be amended or revoked (except under section 15 of the Legislation Act 2012).
 
 - **(7)** Any failure to comply with subsection (2) or (3), or any error or omission in the report produced by the Commerce Commission or other relevant government agency (as the case may be), does not affect the validity of an Order in Council made under subsection (4) or (5).
 
@@ -81,3 +81,4 @@
 - Section 148(4)(b): amended, on 27 July 2012, by section 12(4) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 148(5): amended, on 27 July 2012, by section 12(5) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 148(6)(a): amended, on 27 July 2012, by section 12(6) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 148(6)(c): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

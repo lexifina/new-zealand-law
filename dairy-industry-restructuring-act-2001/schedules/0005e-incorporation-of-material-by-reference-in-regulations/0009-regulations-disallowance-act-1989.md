@@ -1,5 +1,7 @@
 # Clause 9: Regulations (Disallowance) Act 1989
 
-- **(1)** The Regulations (Disallowance) Act 1989 applies to regulations that incorporate material.
+*[repealed]*
 
-- **(2)** However, nothing in section 4 of that Act requires material incorporated in regulations to be presented to the House of Representatives.
+## History
+
+- Schedule 5E clause 9: repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
