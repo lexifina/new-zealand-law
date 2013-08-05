@@ -32,7 +32,7 @@
 
 - **(3)** A reporting entity must conduct enhanced customer due diligence in accordance with sections 27 and 28 if it is an ordering institution, an intermediary institution, or a beneficiary institution in relation to a wire transfer.
 
-- **(4)** A reporting entity must conduct enhanced customer due diligence in accordance with section 29 if it has, or proposes to have, a correspondent banking relationship.
+- **(4)** A reporting entity must conduct enhanced customer due diligence in accordance with section 29 if it has, or proposes to have, a correspondent banking relationship.
 
 - **(5)** A reporting entity must conduct enhanced due diligence in accordance with section 30 if—
 

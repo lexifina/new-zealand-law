@@ -28,4 +28,27 @@
 
   - **(g)** the overall impact that the exemption would have on the integrity of, and compliance with, the AML/CFT regulatory regime.
 
-- **(4)** Every exemption made under this section is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(4)** An exemption under this section is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+- **(5)** A class exemption under this section must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption**—
+
+  - **(a)** means an exemption of general application that applies to a class of reporting entities or transactions; but
+
+  - **(b)** does not include an exemption granted in relation to a particular reporting entity or transaction.
+
+- **(6)** An exemption under this section that is not a class exemption under subsection (5) must, as soon as practicable after being granted, be—
+
+  - **(a)** published on an Internet site maintained by or on behalf of the chief executive; and
+
+  - **(b)** notified in the *Gazette*; and
+
+  - **(c)** made available in printed form for purchase on request by members of the public.
+
+- **(7)** A notification in the *Gazette* for the purpose of subsection (6)(b) does not have to incorporate the exemption.
+
+## History
+
+- Section 157(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 157(5): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 157(6): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 157(7): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

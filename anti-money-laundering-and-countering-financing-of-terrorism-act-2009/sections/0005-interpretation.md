@@ -66,7 +66,7 @@ In this Act, unless the context otherwise requires,—
 
 **constable** has the same meaning as in section 4 of the Policing Act 2008
 
-**correspondent banking relationship** has the meaning set out in section 29(3)
+**correspondent banking relationship** has the meaning set out in section 29(3)
 
 **country** includes any State, territory, province, or other part of a country
 
@@ -114,7 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** each member of the group satisfies any conditions that may be prescribed by regulations and that apply to that member
 
-**domestic wire transfer** has the meaning set out in section 27(7)
+**domestic wire transfer** has the meaning set out in section 27(7)
 
 **existing customer**, in relation to a reporting entity, means a person who was in a business relationship with the reporting entity immediately before the commencement of Part 2
 
@@ -387,5 +387,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *designated business group* paragraph (d)(v): amended, on 12 December 2012, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
-- Section 5 *financial institution* paragraph (a)(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 5 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *financial institution* paragraph (a)(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

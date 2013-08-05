@@ -6,7 +6,7 @@
 
   - **(b)** contain the details prescribed by regulations; and
 
-  - **(c)** contain a statement of the grounds on which the reporting entity holds the suspicions referred to in section 40(1)(b); and
+  - **(c)** contain a statement of the grounds on which the reporting entity holds the suspicions referred to in section 40(1)(b); and
 
   - **(d)** be signed by a person authorised by the reporting entity to sign suspicious transaction reports (unless the report is forwarded by email or another similar means of communication); and
 

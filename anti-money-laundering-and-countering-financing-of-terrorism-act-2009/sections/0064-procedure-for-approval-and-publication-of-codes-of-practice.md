@@ -32,4 +32,8 @@
 
   - **(a)** must either set out the code of practice or state where copies of the code of practice in hard copy or electronic format may be obtained or viewed:
 
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989, but is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+  - **(b)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 64(6)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

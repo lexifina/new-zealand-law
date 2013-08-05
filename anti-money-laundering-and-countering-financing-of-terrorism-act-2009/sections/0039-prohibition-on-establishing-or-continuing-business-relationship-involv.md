@@ -32,7 +32,7 @@
 
   - **(c)** both corporations are declared to be affiliated in accordance with regulations (if any).
 
-- **(4)** For the purposes of the definition of **shell bank** in subsection (2), a corporation has a physical presence in a country if, and only if,—
+- **(4)** For the purposes of the definition of **shell bank** in subsection (2), a corporation has a physical presence in a country if, and only if,—
 
   - **(a)** the corporation carries on banking business at a place in that country; and
 

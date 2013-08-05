@@ -4,7 +4,7 @@
 
   - **(a)** conduct the verification of identity requirements for standard customer due diligence set out in section 16; and
 
-  - **(b)** according to the level of risk involved, take reasonable steps to verify the information obtained under section 23(a); and
+  - **(b)** according to the level of risk involved, take reasonable steps to verify the information obtained under section 23(a); and
 
   - **(c)** verify any other information prescribed by regulations.
 

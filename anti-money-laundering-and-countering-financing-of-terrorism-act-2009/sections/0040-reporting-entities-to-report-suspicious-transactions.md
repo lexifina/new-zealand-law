@@ -1,6 +1,6 @@
 # Section 40: Reporting entities to report suspicious transactions
 
-- **(1)** Despite any other enactment or any rule of law, but subject to section 42 of this Act and to section 44(4) of the Terrorism Suppression Act 2002, this section applies if—
+- **(1)** Despite any other enactment or any rule of law, but subject to section 42 of this Act and to section 44(4) of the Terrorism Suppression Act 2002, this section applies if—
 
   - **(a)** a person conducts or seeks to conduct a transaction through a reporting entity; and
 

@@ -20,4 +20,4 @@
 
 - **(4)** A reporting entity that is required to conduct customer due diligence in the circumstances described in sections 14, 18, and 22 is not required to obtain or verify any documents, data, or information that it has previously obtained and verified for the purposes of carrying out customer due diligence in accordance with this Act, unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the documents, data, or information previously obtained.
 
-- **(5)** Nothing in subsection (4) affects the obligation to conduct ongoing customer due diligence in accordance with section 31.
+- **(5)** Nothing in subsection (4) affects the obligation to conduct ongoing customer due diligence in accordance with section 31.

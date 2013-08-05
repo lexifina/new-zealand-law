@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to personal information that is either—
 
-  - **(a)** identity or verification information received for the purposes of section 32(1)(a); or
+  - **(a)** identity or verification information received for the purposes of section 32(1)(a); or
 
-  - **(b)** information received for the purposes of section 32(1)(b).
+  - **(b)** information received for the purposes of section 32(1)(b).
 
 - **(2)** Any information supplied by any member of a designated business group to another member of that group must be subject to privacy protections at least equivalent to those set out in privacy principles 5 to 11 in section 6 of the Privacy Act 1993.
 
@@ -14,6 +14,6 @@
 
 - **(5)** A reporting entity may use or disclose information to which this section applies only as follows:
 
-  - **(a)** it may use identity and verification information received for the purposes of section 32(1)(a) in a suspicious transactions report:
+  - **(a)** it may use identity and verification information received for the purposes of section 32(1)(a) in a suspicious transactions report:
 
   - **(b)** it may disclose information for the purposes of section 32(1)(b) to another member of the designated business group unless such disclosure is likely to result in a suspicious transaction report being filed in an overseas jurisdiction by the member to whom the information is disclosed.

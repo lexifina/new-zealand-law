@@ -12,4 +12,4 @@
 
   - **(e)** relevant to the investigation or prosecution of a serious offence within the meaning of section 243(1) of the Crimes Act 1961.
 
-- **(2)** A person may report a transaction referred to in subsection (1) to the Commissioner.
+- **(2)** A person may report a transaction referred to in subsection (1) to the Commissioner.
