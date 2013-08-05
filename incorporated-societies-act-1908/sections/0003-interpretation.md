@@ -6,6 +6,8 @@ In this Act, except where a contrary intention appears,—
 
 **Registrar** means the Registrar of Incorporated Societies under this Act
 
-**regulations** means regulations made by the Governor-General under the authority of this Act by Order in Council gazetted
-
 **Society** means a society incorporated under this Act.
+
+## History
+
+- Section 3 *regulations*: repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
