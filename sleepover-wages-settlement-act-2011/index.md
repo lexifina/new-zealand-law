@@ -65,7 +65,7 @@
 - [Section 26: Modifications or extensions to subpart 2](sections/0026-modifications-or-extensions-to-subpart-2.md)
 - [Section 27: Limitations on modifications or extensions to subparts 1 and 2 if settlement cannot be reached](sections/0027-limitations-on-modifications-or-extensions-to-subparts-1-and-2-if-sett.md)
 - [Section 28: Limitations on modifications or extensions to subparts 1 and 2 in relation to health and disability sector](sections/0028-limitations-on-modifications-or-extensions-to-subparts-1-and-2-in-rela.md)
-- [Section 29: Application of Acts and Regulations Publication Act 1989 and Regulations (Disallowance) Act 1989](sections/0029-application-of-acts-and-regulations-publication-act-1989-and-regulatio.md)
+- [Section 29: Application of Legislation Act 2012](sections/0029-application-of-legislation-act-2012.md)
 
 *Dispute resolution under Act*
 
