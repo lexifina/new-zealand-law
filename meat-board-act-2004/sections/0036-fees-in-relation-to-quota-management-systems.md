@@ -17,13 +17,10 @@
 
 - **(6)** In subsection (1), **adequate funding** includes funding for and in relation to any liability or possible liability of the Board in respect of its quota management function arising from events occurring after the commencement of this Act.
 
-- **(7)** A notice under subsection (2)—
-
-  - **(a)** is to be treated as a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
-
-  - **(b)** is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(7)** A notice under subsection (2) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 36(1): amended (with effect on 1 July 2004), on 6 September 2006, by section 6(1) of the Meat Board Amendment Act 2006 (2006 No 39).
 - Section 36(3): amended (with effect on 1 July 2004), on 6 September 2006, by section 6(2) of the Meat Board Amendment Act 2006 (2006 No 39).
+- Section 36(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
