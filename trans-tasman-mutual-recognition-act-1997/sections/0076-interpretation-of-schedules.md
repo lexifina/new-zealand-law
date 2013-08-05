@@ -30,12 +30,15 @@
 
 - **(4)** In subsection (3), **regulations**—
 
-  - **(a)** has the same meaning as it has in section 2 of the Acts and Regulations Publication Act 1989; and
+  - **(a)** has the same meaning as it has in the Interpretation Act 1999; and
 
-  - **(b)** includes any instruments that have, under section 6A of the Regulations Act 1936 or section 14 of the Acts and Regulations Publication Act 1989 or any other Act, been printed or published as if they were regulations.
+  - **(b)** includes legislative instruments within the meaning of the Legislation Act 2012 ; and
+
+  - **(c)** includes any instruments that have, under any Act, been printed or published as if they were regulations or legislative instruments.
 
 - **(5)** A law specified in Schedules 1, 2, or 3, that deals not only with requirements described in section 10(2) relating to the sale of goods but also with the registration of an occupation, is excluded or exempted only to the extent that it deals with requirements described in section 10(2) relating to the sale of goods.
 
 ## History
 
 - Section 76(3): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
+- Section 76(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
