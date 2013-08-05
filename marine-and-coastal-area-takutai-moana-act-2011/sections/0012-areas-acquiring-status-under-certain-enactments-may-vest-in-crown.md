@@ -12,4 +12,8 @@
 
 - **(3)** When an Order in Council made under this section comes into force, the defined area to which it relates ceases to be part of the common marine and coastal area.
 
-- **(4)** Every Order in Council made under this section is a regulation for the purposes of the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989.
+- **(4)** Every Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 12(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
