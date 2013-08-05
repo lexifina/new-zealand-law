@@ -12,4 +12,12 @@
 
     - **(ii)** fines for committing the offences of up to $1,000 for each offence.
 
-- **(2)** Bylaws made under this section are regulations for the purposes of the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989.
+- **(2)** Bylaws made under this section—
+
+  - **(a)** are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012; and
+
+  - **(b)** must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 28(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
