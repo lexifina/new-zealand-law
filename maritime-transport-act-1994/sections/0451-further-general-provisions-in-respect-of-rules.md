@@ -10,7 +10,7 @@
 
 - **(5)** No breach of any rule made under this Act shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act or is expressly specified by this Act to be an offence against this Act.
 
-- **(6)** Every rule made under this Act is hereby deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989, but shall not be a regulation or an instrument for the purposes of the Acts and Regulations Publication Act 1989.
+- **(6)** A rule made under this Act is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(7)** So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
@@ -21,3 +21,4 @@
 - Section 451(4): amended, on 9 June 1999, by section 36(1)(a) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(4): amended, on 9 June 1999, by section 36(1)(b) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(5): amended, on 9 June 1999, by section 36(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 451(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
