@@ -13,9 +13,9 @@
 
 - **(2A)** The Order in Council must, for lump sum payments on death, state that it applies in respect of persons who die on or after the date that is specified in the Order in Council.
 
-- **(3)** Every Order in Council made under this section and laid before the House of Representatives pursuant to the Regulations (Disallowance) Act 1989 shall expire on the close of the period of 12 months commencing with the date on which it was so laid, except so far as it is expressly validated and confirmed by an Act of Parliament passed before that date.
+- **(3)** Every Order in Council made under this section and presented to the House of Representatives under section 41 of the Legislation Act 2012 expires on the close of the period of 12 months commencing with the date on which it was presented to the House, except so far as it is expressly validated and confirmed by an Act passed before that date.
 
-- **(4)** Every such Order in Council which is laid before the House of Representatives pursuant to the Regulations (Disallowance) Act 1989, and which has been revoked by a subsequent Order in Council before the close of 31 December in the calendar year following the calendar year during which it was so laid, shall be deemed to be invalid in respect of the period it purported to have effect except so far as it is expressly validated and confirmed in respect of that period by an Act of Parliament passed before that date.
+- **(4)** Every Order in Council made under this section and presented to the House of Representatives under section 41 of the Legislation Act 2012, and revoked by a subsequent Order in Council before the close of 31 December in the calendar year following the calendar year during which it was presented to the House, must be treated as being invalid in respect of the period for which it purported to have effect except so far as it is expressly validated and confirmed in respect of that period by an Act passed before that date.
 
 - **(5)** Every Order in Council made under this section shall have the force of law as if it was enacted by this Act.
 
@@ -30,3 +30,5 @@
 - Section 75C(1)(ab): amended, on 1 July 2006, by section 8 of the War Pensions Amendment Act 2006 (2006 No 32).
 - Section 75C(2): amended, on 15 April 2003, by section 9(3) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 75C(2A): inserted, on 15 April 2003, by section 9(4) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 75C(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 75C(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
