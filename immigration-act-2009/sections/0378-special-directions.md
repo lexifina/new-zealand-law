@@ -27,3 +27,9 @@
 - **(7)** Nothing in this section limits or affects the powers of the Minister to give all such instructions to the chief executive as the Minister thinks fit in the ordinary course of the administration of the immigration portfolio and of this Act.
 
 - **(8)** The decision whether to grant a special direction is in the absolute discretion of the Minister.
+
+- **(9)** A special direction is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act, unless this Act otherwise provides.
+
+## History
+
+- Section 378(9): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

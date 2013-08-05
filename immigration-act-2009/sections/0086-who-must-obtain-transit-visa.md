@@ -32,7 +32,9 @@
 
   - **(a)** must be published in the *Gazette* and notified in writing through diplomatic channels to any country concerned; and
 
-  - **(b)** expires at the end of the period of 3 months following the day on which it was made, unless sooner cancelled by the Minister by a further special direction, or by regulations.
+  - **(b)** expires at the end of the period of 3 months following the day on which it was made, unless sooner cancelled by the Minister by a further special direction, or by regulations; and
+
+  - **(c)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(6)** A special direction made under subsection (4) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
@@ -47,3 +49,8 @@
     - **(ii)** in an immigration control area; or
 
     - **(iii)** in the custody of the Police.
+
+## History
+
+- Section 86(5)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 86(5)(c): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
