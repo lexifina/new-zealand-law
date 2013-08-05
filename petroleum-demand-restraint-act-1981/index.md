@@ -18,7 +18,7 @@
 - [Section 9: Special provisions as to regulations](sections/0009-special-provisions-as-to-regulations.md)
 - [Section 10: Suspension of petroleum demand restraint regulations](sections/0010-suspension-of-petroleum-demand-restraint-regulations.md)
 - [Section 11: Certain stabilisation regulations to continue in force as petroleum demand restraint regulations](sections/0011-certain-stabilisation-regulations-to-continue-in-force-as-petroleum-de.md) *(repealed)*
-- [Section 12: Publication or notification in *Gazette* to be notice to all persons concerned](sections/0012-publication-or-notification-in-gazette-to-be-notice-to-all-persons-con.md)
+- [Section 12: Publication or notification is sufficient notice](sections/0012-publication-or-notification-is-sufficient-notice.md)
 
 *Miscellaneous provisions*
 
