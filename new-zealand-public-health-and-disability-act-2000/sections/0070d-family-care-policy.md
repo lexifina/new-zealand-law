@@ -44,10 +44,12 @@
 
   - **(c)** a determination cancelling a family care policy.
 
-- **(6)** Before the commencement of section 38 of the Legislation Act 2012, subsection (5) must be read as if the reference to a disallowable instrument for the purposes of the Legislation Act 2012 were a reference to a regulation within the meaning of the Regulations (Disallowance) Act 1989.
+- **(6)**
 
-- **(7)** Subsection (6) and this subsection are repealed on the day after the commencement of section 38 of the Legislation Act 2012.
+- **(7)**
 
 ## History
 
 - Section 70D: inserted, on 21 May 2013, by section 4 of the New Zealand Public Health and Disability Amendment Act 2013 (2013 No 22).
+- Section 70D(6): repealed, on 6 August 2013, by section 70D(7).
+- Section 70D(7): repealed, on 6 August 2013, by section 70D(7).
