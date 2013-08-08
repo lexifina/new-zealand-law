@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Crown Entities (Crown Irrigation Investments Limited) Order 2013
+
 Crown Entities Amendment Act 2013 (2013 No 51):
 Part 1
 
