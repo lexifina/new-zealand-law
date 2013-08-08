@@ -300,6 +300,8 @@ Companies named in Schedule 4A of the Public Finance Act 1989
 
 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
+Crown Irrigation Investments Limited
+
 Crown Research Institutes
 
 District health boards
@@ -641,6 +643,8 @@ Te Waka Toi
 > Schedule 1 Part 2 Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 
 > Schedule 1 Part 2 Crown Health Financing Agency: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+
+> Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by clause 3 of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
 
 > Schedule 1 Part 2 Crown Research Institutes: inserted, on 15 June 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 
