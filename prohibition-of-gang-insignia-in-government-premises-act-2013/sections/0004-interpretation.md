@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(xxv)** Red Devils MC:
 
-  - **(xxvi)** Road Nights MC:
+  - **(xxvi)** Road Knights MC:
 
   - **(xxvii)** Satans Slaves MC:
 

@@ -20,7 +20,7 @@
 
   - **(a)** search the vehicle to locate a person referred to in subsection (1):
 
-  - **(b)** search the vehicle to locate gang insignia that the constable may seize under section 7(1)(b):
+  - **(b)** search the vehicle to locate gang insignia that the constable may seize under section 7(1)﻿(b):
 
   - **(c)** require any person in or on the vehicle to state his or her name, address, and date of birth, or any of those particulars that the constable may specify:
 
@@ -34,4 +34,4 @@
 
   - **(a)** fails to stop as soon as practicable when required to do so by a constable exercising the power conferred by this section; or
 
-  - **(b)** fails to comply with a requirement of a constable under subsection (4)(c) or (d).
+  - **(b)** fails to comply with a requirement of a constable under subsection (4)﻿(c) or (d).
