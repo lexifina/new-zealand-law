@@ -1,6 +1,6 @@
 # Section 151: Conjugal status for purpose of means assessment
 
-- **(1)** The chief executive's discretion under section 63 to regard certain people as husband and wife, or as single, and to determine the date on which they may be so regarded, applies for the purposes of this Part to a resident assessed as requiring care as if the resident were an applicant for a benefit.
+- **(1)** The chief executive's discretion under section 63 to regard certain people as married, or as single, and to determine the date on which they may be so regarded, applies for the purposes of this Part to a resident assessed as requiring care as if the resident were an applicant for a benefit.
 
 - **(2)** The chief executive may not determine that, for the purposes of this Part, a person is single by reason only that the person or his or her spouse or partner—
 
@@ -11,3 +11,4 @@
 ## History
 
 - Section 151: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 151(1): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).

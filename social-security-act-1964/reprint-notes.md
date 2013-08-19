@@ -22,6 +22,8 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 
 Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013
 
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
+
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013
 
 Social Security (Rates of Benefits and Allowances) Order 2013

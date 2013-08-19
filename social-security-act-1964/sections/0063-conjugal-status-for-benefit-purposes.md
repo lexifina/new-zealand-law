@@ -4,7 +4,7 @@ For the purposes of determining any application for any benefit, or of reviewing
 
 - **(a)** regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
 
-- **(b)** regard as husband and wife any man and woman who, not being legally married or in a civil union, have entered into a relationship in the nature of marriage—
+- **(b)** regard as married any 2 people who, not being legally married or in a civil union, have entered into a relationship in the nature of marriage—
 
 and may determine a date on which they shall be regarded as having commenced to live apart or a date on which they shall be regarded as having entered into such a relationship, as the case may be, and may then in the chief executive's discretion grant a benefit, refuse to grant a benefit, or terminate, reduce, or increase any benefit already granted, from that date accordingly.
 
@@ -17,4 +17,5 @@ and may determine a date on which they shall be regarded as having commenced to 
 - Section 63: amended, on 1 August 1991, by section 17 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 63: amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 63(a): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 63(b): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 63(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
