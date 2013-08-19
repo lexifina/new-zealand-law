@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **adoption order** means an adoption order made under this Act; and does not include an interim order
 
-**adoptive parent** means any person who adopts a child in accordance with an adoption order; and, in the case of an order made in favour of a husband and wife on their joint application, means both the husband and wife; but does not include a spouse who merely consents to an adoption
+**adoptive parent** means any person who adopts a child in accordance with an adoption order; and, in the case of an order made in favour of a married couple on their joint application, means both the spouses; but does not include a spouse who merely consents to an adoption
 
 **chief executive** means the chief executive of the department
 
@@ -52,6 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *adoption order*: amended, on 24 September 1965, by section 5(2) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 2 *adoption order*: amended, on 1 April 1963, by section 2(a) of the Adoption Amendment Act 1962 (1962 No 134).
+- Section 2 *adoptive parent*: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 *chief executive*: inserted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *child*: amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
 - Section 2 *child welfare officer*: repealed, on 1 April 1972, by section 23(1) of the Department of Social Welfare Act 1971 (1971 No 60).

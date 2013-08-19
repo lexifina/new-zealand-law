@@ -10,7 +10,7 @@
 
   - **(a)** the adopted child shall be deemed to become the child of the adoptive parent, and the adoptive parent shall be deemed to become the parent of the child, as if the child had been born to that parent in lawful wedlock:
 
-    provided that, where the adopted child is adopted by his mother either alone or jointly with her husband, the making of the adoption order shall not prevent the making of an affiliation order or maintenance order, or of an application for an affiliation order or maintenance order, in respect of the child:
+    provided that, where the adopted child is adopted by his mother either alone or jointly with her spouse, the making of the adoption order shall not prevent the making of an affiliation order or maintenance order, or of an application for an affiliation order or maintenance order, in respect of the child:
 
   - **(b)** the adopted child shall be deemed to cease to be the child of his existing parents (whether his natural parents or his adoptive parents under any previous adoption), and the existing parents of the adopted child shall be deemed to cease to be his parents, and any existing adoption order in respect of the child shall be deemed to be discharged under section 20:
 
@@ -30,7 +30,7 @@
 
   - **(i)** any affiliation order or maintenance order in respect of the adopted child and any agreement (not being in the nature of a trust) which provides for payments for the maintenance of the adopted child shall cease to have effect:
 
-    provided that, where the adopted child is adopted by his mother either alone or jointly with her husband, the order or agreement shall not cease to have effect by reason of the making of the adoption order:
+    provided that, where the adopted child is adopted by his mother either alone or jointly with her spouse, the order or agreement shall not cease to have effect by reason of the making of the adoption order:
 
     provided also that nothing in this paragraph shall prevent the recovery of any arrears which are due under any order or agreement at the date on which it ceases to have effect as aforesaid.
 
@@ -55,10 +55,12 @@
 - Section 16(1): replaced, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 16(1A): inserted, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 16(1B): inserted, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
+- Section 16(2)(a) proviso: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 16(2)(b) proviso: amended, on 26 April 2005, by section 40(1) of the Civil Union Act 2004 (2004 No 102).
 - Section 16(2)(e): replaced, on 1 January 1978, by section 30(2) of the Citizenship Act 1977 (1977 No 61).
 - Section 16(2)(f) proviso: repealed, on 1 January 1981, by section 14(2) of the Domicile Act 1976 (1976 No 17).
 - Section 16(2)(g): repealed, on 1 January 1981, by section 14(2) of the Domicile Act 1976 (1976 No 17).
+- Section 16(2)(i) proviso: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 16(4): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).
 - Section 16(5): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).
 - Section 16(6): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).

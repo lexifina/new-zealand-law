@@ -6,7 +6,7 @@
 
   - **(a)** the parents and guardians of the child as provided in subsections (3) to (5); and
 
-  - **(b)** the spouse of the applicant in any case where the application is made by either a husband or a wife alone.
+  - **(b)** the spouse of the applicant in any case where the application is made by either spouse alone.
 
 - **(3)** The parents and guardians whose consents to any such order in respect of any child are required as aforesaid, unless they are dispensed with by the court under section 8, shall be,—
 
@@ -50,6 +50,7 @@
 
 ## History
 
+- Section 7(2)(b): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 7(3)(a): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
 - Section 7(3)(a): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 7(3)(b): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
