@@ -16,7 +16,7 @@
 
 - **(3)** The parties to a voluntary agreement for domestic maintenance may be—
 
-  - **(a)** a husband and wife or civil union partners; or
+  - **(a)** a married couple or civil union partners; or
 
   - **(b)** the parties to a marriage, civil union or de facto relationship that has ended; or
 
@@ -30,6 +30,7 @@
 
 - Section 47(1)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 47(3): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 47(3)(a): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 47(3)(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 47(3)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 47(3)(c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
