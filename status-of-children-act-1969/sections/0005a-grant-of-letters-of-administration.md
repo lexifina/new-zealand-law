@@ -2,7 +2,7 @@
 
 - **(1)** Letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof shall not be granted to any applicant therefor unless the applicant shows—
 
-  - **(a)** that he has made reasonable inquiries to determine whether there exists (in addition to any parent or child of the deceased person already known to him) any parent or child of the deceased person who could claim an interest in the estate or part by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will (such parent or child being hereafter in this section referred to as **any such claimant**); or
+  - **(a)** that he has made reasonable inquiries to determine whether there exists (in addition to any parent or child of the deceased person already known to him) any parent or child of the deceased person who could claim an interest in the estate or part by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will (such parent or child being hereafter in this section referred to as any such claimant); or
 
   - **(b)** that no useful purpose would be served in the particular case by making the inquiries specified in paragraph (a); or
 

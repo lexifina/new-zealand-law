@@ -10,7 +10,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Births and Deaths Registration Act 1951 (1951 No 22) (1957 Reprint, Vol. 1, p 591)
+### Births and Deaths Registration Act 1951 (1951 No 22) (1957 Reprint, Vol 1, p 591)
 
 *Amendment(s) incorporated in the Act(s).*
 

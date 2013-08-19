@@ -6,9 +6,9 @@
 
   **partner**,—
 
-  - **(a)** in relation to a woman who is married or in a civil union and to whom paragraph (b) does not apply, means the woman's husband or civil union partner; and
+  - **(a)** in relation to a woman who is married or in a civil union and to whom paragraph (b) does not apply, means the woman's spouse or civil union partner; and
 
-  - **(b)** in relation to a woman (*woman A*) who is married or in a civil union but is living with a man, or with another woman, as a de facto partner, means the man or other woman who is living with woman A as a de facto partner (and so does not mean woman A's husband or civil union partner); and
+  - **(b)** in relation to a woman (*woman A*) who is married or in a civil union but is living with a man, or with another woman, as a de facto partner, means the man or other woman who is living with woman A as a de facto partner (and so does not mean woman A's spouse or civil union partner); and
 
   - **(c)** in relation to a woman (*woman A*) who is not married or in a civil union but is living with a man, or with another woman, as a de facto partner, means the man or other woman who is living with woman A as a de facto partner
 
@@ -36,4 +36,6 @@
 - Section 14(1) *AHR procedure*: amended, on 20 September 2007, by section 4 of the Status of Children Amendment Act 2007 (2007 No 83).
 - Section 14(1) *de facto partner*: repealed, on 1 July 2005, by section 6(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 14(1) *partner*: replaced, on 1 July 2005, by section 6(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14(1) *partner* paragraph (a): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 14(1) *partner* paragraph (b): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 14(1) *partnered woman*: replaced, on 1 July 2005, by section 6(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
