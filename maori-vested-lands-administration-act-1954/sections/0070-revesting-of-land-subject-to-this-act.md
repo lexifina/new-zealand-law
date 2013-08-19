@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 70(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 70(4) proviso: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 70(5): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 70(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 70(4) proviso: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 70(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 70(6): inserted, on 27 November 1970, by section 17 of the Maori Purposes Act 1970 (1970 No 120).
-- Section 70(6): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 70(6): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

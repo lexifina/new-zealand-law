@@ -158,7 +158,7 @@ The lessor may at all reasonable times during the continuance of the term hereby
 
 That subject to the provisions of section 29 of the Act there are hereby excepted and reserved from this demise all milling timber flax coal lignite stone clay kauri-gum and other metals or minerals whatsoever in or upon the land hereby demised with full power and liberty to the said lessor its agents servants grantees or licensees to enter upon the said land for the purpose of searching for working winning getting and carrying away all such metals minerals and other things so reserved as aforesaid and for this purpose to make such roads erect such buildings sink such shafts, and do all such things as may be necessary:
 
-provided that in the exercise of such rights the lessor shall cause as little interference as possible with the lessee's user of the said land and provided further that the lessor shall pay a fair compensation to the lessee for all loss or damage sustained by the lessee by the exercise of any such powers by the lessor.
+provided that in the exercise of such rights the lessor shall cause as little interference as possible with the lessee's use of the said land and provided further that the lessor shall pay a fair compensation to the lessee for all loss or damage sustained by the lessee by the exercise of any such powers by the lessor.
 The amount of any such compensation shall in default of agreement be determined by 2 arbitrators and in case the arbitrators cannot agree, by their umpire, in accordance with the provisions of the Arbitration Act 1908; and these presents shall for the purpose be deemed to be a submission under that Act.
 
 ## 31
@@ -183,7 +183,7 @@ I, [*specify*], do hereby accept this lease of the above-described land to be he
 
 Date:
 
-| Signed by the Māori Trustee as lessor by [*specify*] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953 and sealed with the Māori Trustee's Seal of Office in the presence of: |  | The Māori Trustee by [*specify*] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953. |
+| Signed by the Māori Trustee as lessor by [*specify*] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953 and sealed with the Māori Trustee's Seal of Office in the presence of: | |||||| | The Māori Trustee by [*specify*] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953. |
 | --- | --- | --- |
 
 Signature:
@@ -202,7 +202,7 @@ Occupation:
 
 Address:
 
-> Schedule 1: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+> Schedule 1: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 > Schedule 1: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 

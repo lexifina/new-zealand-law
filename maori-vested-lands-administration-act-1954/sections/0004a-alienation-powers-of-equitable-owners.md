@@ -29,7 +29,7 @@
 ## History
 
 - Section 4A: inserted, on 1 April 1968, by section 150 of the Maori Affairs Amendment Act 1967 (1967 No 124).
-- Section 4A(1)(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4A(1)(c): repealed, on 10 October 1975, by section 9(c) of the Maori Purposes Act 1975 (1975 No 135).
-- Section 4A(1)(d)(iii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 4A(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4A(1)﻿(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4A(1)﻿(c): repealed, on 10 October 1975, by section 9(c) of the Maori Purposes Act 1975 (1975 No 135).
+- Section 4A(1)﻿(d)﻿(iii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4A(2): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

@@ -105,7 +105,7 @@
 - [Section 72: Land subject to Part 16 of Maori Land Act 1931 no longer so subject](sections/0072-land-subject-to-part-16-of-maori-land-act-1931-no-longer-so-subject.md)
 - [Section 73: Protection of leases of Otiranui Nos 2 and 3](sections/0073-protection-of-leases-of-otiranui-nos-2-and-3.md)
 - [Section 74: Validation of leases granted by former Maori Land Boards](sections/0074-validation-of-leases-granted-by-former-maori-land-boards.md)
-- [Section 75: Restrictions on removal of timber by lessees under Maori Vested Lands Administration Act 1954](sections/0075-restrictions-on-removal-of-timber-by-lessees-under-maori-vested-lands.md)
+- [Section 75: Restrictions on removal of timber by lessees](sections/0075-restrictions-on-removal-of-timber-by-lessees.md)
 - [Section 76: Regulations](sections/0076-regulations.md)
 - [Section 77: Repeals](sections/0077-repeals.md)
 

@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 47(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 47(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 47(1): amended, on 1 September 1977, by section 6(6) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).

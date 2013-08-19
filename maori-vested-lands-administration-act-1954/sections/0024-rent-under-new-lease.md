@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 24(2)(a): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 24(2)(b): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 24(2)﻿(a): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 24(2)﻿(b): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).

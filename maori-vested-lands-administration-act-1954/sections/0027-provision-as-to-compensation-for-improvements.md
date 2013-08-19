@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 27(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 27(1): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 27(1): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
