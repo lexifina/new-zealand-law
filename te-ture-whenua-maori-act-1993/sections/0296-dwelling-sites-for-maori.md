@@ -4,7 +4,7 @@
 
 - **(2)** The court shall make a vesting order for the purpose of giving effect to any such partition.
 
-- **(3)** An order may be made under this section vesting any land or interest in land in a husband and wife or civil union partners or de facto partners, as joint tenants or as tenants in common in equal shares, if the parties or either of the parties to the marriage, civil union, or de facto relationship is a person to whom the land or interest in land may be alienated in accordance with the provisions of Part 7.
+- **(3)** An order may be made under this section vesting any land or interest in land in a married couple or civil union partners or de facto partners, as joint tenants or as tenants in common in equal shares, if the parties or either of the parties to the marriage, civil union, or de facto relationship is a person to whom the land or interest in land may be alienated in accordance with the provisions of Part 7.
 
 - **(4)** Where the court has made an order under this section, or under section 440 of the Maori Affairs Act 1953, and after the expiry of 5 years after the date of the order, it is shown to the satisfaction of the court that the land has not been used as a site for a dwelling, the court may, with the consent of any mortgagee or other encumbrancer, make an order cancelling the vesting order unless it is shown to the satisfaction of the court that the failure to use the land as a site for a dwelling was due to circumstances over which the person in whom the land was vested had no control, or that for any other reason that person should not be deprived of the title to that land.
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 296(3): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 296(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 296(5): substituted, on 1 July 2002, by section 44 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 296(6): substituted, on 1 July 2002, by section 44 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
