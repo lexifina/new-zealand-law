@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** Any person having lawful custody of a register book shall keep the book safely, and any such person who negligently loses the book, or wilfully or negligently destroys or defaces any entry in the book, or wilfully or negligently allows any entry in the book to be destroyed or defaced while the book is in his custody, commits an offence and shall be liable on conviction to a fine not exceeding $100.
+- **(2)** Any person having lawful custody of a register book shall keep the book safely, and any such person who negligently loses the book, or wilfully or negligently destroys or defaces any entry in the book, or wilfully or negligently allows any entry in the book to be destroyed or defaced while the book is in his or her custody, commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 ## History
 

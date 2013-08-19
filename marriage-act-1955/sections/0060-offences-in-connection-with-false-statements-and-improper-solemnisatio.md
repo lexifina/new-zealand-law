@@ -1,4 +1,4 @@
-# Section 60: Offences in connection with false statements and improper solemnization of marriages
+# Section 60: Offences in connection with false statements and improper solemnisation of marriages
 
 Every person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $400, or to both, who knowingly and wilfully—
 

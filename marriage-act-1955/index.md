@@ -16,7 +16,7 @@
 
 ### Part 2: Marriage celebrants
 
-> Part 2 heading: amended, on 1 January 1977, by section 2(1) of the Marriage Amendment Act 1976 (1976 No 8).
+> Part 2 heading: replaced, on 1 January 1977, by section 2(1) of the Marriage Amendment Act 1976 (1976 No 8).
 
 - [Section 7: List of marriage celebrants](sections/0007-list-of-marriage-celebrants.md)
 - [Section 8: Marriage celebrants of specified religious bodies](sections/0008-marriage-celebrants-of-specified-religious-bodies.md)
@@ -31,7 +31,7 @@
 ### Part 3: Restrictions on marriage
 
 - [Section 15: Marriage of persons within prohibited degrees of relationship void](sections/0015-marriage-of-persons-within-prohibited-degrees-of-relationship-void.md)
-- [Section 16: Validation of certain marriages already solemnized](sections/0016-validation-of-certain-marriages-already-solemnized.md)
+- [Section 16: Validation of certain marriages already solemnised](sections/0016-validation-of-certain-marriages-already-solemnised.md)
 - [Section 17: Marriage of persons under 16 years of age](sections/0017-marriage-of-persons-under-16-years-of-age.md)
 - [Section 18: Consent to marriage of minors](sections/0018-consent-to-marriage-of-minors.md)
 - [Section 19: Application to Family Court Judge where consent refused](sections/0019-application-to-family-court-judge-where-consent-refused.md)
@@ -47,11 +47,11 @@
 - [Section 26: Discharge of caveat](sections/0026-discharge-of-caveat.md)
 - [Section 27: Vexatious caveat](sections/0027-vexatious-caveat.md)
 - [Section 28: Registrar to issue licence unless satisfied marriage unlawful](sections/0028-registrar-to-issue-licence-unless-satisfied-marriage-unlawful.md)
-- [Section 29: Licence authorizes but not obliges marriage celebrant to solemnize marriage](sections/0029-licence-authorizes-but-not-obliges-marriage-celebrant-to-solemnize-mar.md)
+- [Section 29: Licence authorises but not obliges marriage celebrant to solemnise marriage](sections/0029-licence-authorises-but-not-obliges-marriage-celebrant-to-solemnise-mar.md)
 
-### Part 5: Solemnization of marriage
+### Part 5: Solemnisation of marriage
 
-- [Section 30: When marriage may be solemnized](sections/0030-when-marriage-may-be-solemnized.md)
+- [Section 30: When marriage may be solemnised](sections/0030-when-marriage-may-be-solemnised.md)
 - [Section 31: Place and form of marriage before marriage celebrant](sections/0031-place-and-form-of-marriage-before-marriage-celebrant.md)
 - [Section 32: Marriage of Quakers](sections/0032-marriage-of-quakers.md)
 - [Section 32A: Marriage in accordance with rules and procedures of exempt religious bodies](sections/0032a-marriage-in-accordance-with-rules-and-procedures-of-exempt-religious-b.md)
@@ -79,7 +79,7 @@
 - [Section 42: Notice of intended marriage outside New Zealand](sections/0042-notice-of-intended-marriage-outside-new-zealand.md)
 - [Section 43: New Zealand representative may attend marriage abroad of New Zealand citizen and give certificate](sections/0043-new-zealand-representative-may-attend-marriage-abroad-of-new-zealand-c.md)
 - [Section 44: Validity of service marriages](sections/0044-validity-of-service-marriages.md)
-- [Section 45: Record of service marriages solemnized outside New Zealand](sections/0045-record-of-service-marriages-solemnized-outside-new-zealand.md) *(repealed)*
+- [Section 45: Record of service marriages solemnised outside New Zealand](sections/0045-record-of-service-marriages-solemnised-outside-new-zealand.md) *(repealed)*
 - [Section 46: Special register of service marriages](sections/0046-special-register-of-service-marriages.md) *(repealed)*
 
 ### Part 8: General
@@ -99,11 +99,11 @@
 - [Section 54: Convictions for bigamy to be recorded](sections/0054-convictions-for-bigamy-to-be-recorded.md) *(repealed)*
 - [Section 55: Records of dissolution of marriage or bigamy to be made in record book](sections/0055-records-of-dissolution-of-marriage-or-bigamy-to-be-made-in-record-book.md) *(repealed)*
 - [Section 55A: Recording of changes of name in marriage record book](sections/0055a-recording-of-changes-of-name-in-marriage-record-book.md) *(repealed)*
-- [Section 56: Offence to deny or impugn validity of lawful marriage](sections/0056-offence-to-deny-or-impugn-validity-of-lawful-marriage.md)
+- [Section 56: Offence to deny or impugn validity of lawful marriage](sections/0056-offence-to-deny-or-impugn-validity-of-lawful-marriage.md) *(repealed)*
 - [Section 57: Offence to alter register book without authority](sections/0057-offence-to-alter-register-book-without-authority.md)
-- [Section 58: Offence to solemnize marriage contrary to provisions of this Act](sections/0058-offence-to-solemnize-marriage-contrary-to-provisions-of-this-act.md)
-- [Section 59: Offence to solemnize marriage falsely pretending to be marriage celebrant](sections/0059-offence-to-solemnize-marriage-falsely-pretending-to-be-marriage-celebr.md)
-- [Section 60: Offences in connection with false statements and improper solemnization of marriages](sections/0060-offences-in-connection-with-false-statements-and-improper-solemnizatio.md)
+- [Section 58: Offence to solemnise marriage contrary to provisions of this Act](sections/0058-offence-to-solemnise-marriage-contrary-to-provisions-of-this-act.md)
+- [Section 59: Offence to solemnise marriage falsely pretending to be marriage celebrant](sections/0059-offence-to-solemnise-marriage-falsely-pretending-to-be-marriage-celebr.md)
+- [Section 60: Offences in connection with false statements and improper solemnisation of marriages](sections/0060-offences-in-connection-with-false-statements-and-improper-solemnisatio.md)
 - [Section 61: Offences generally](sections/0061-offences-generally.md) *(repealed)*
 - [Section 62: Magistrate to have summary jurisdiction](sections/0062-magistrate-to-have-summary-jurisdiction.md) *(repealed)*
 - [Section 63: Limitation on prosecutions](sections/0063-limitation-on-prosecutions.md)
@@ -116,6 +116,6 @@
 ### Schedules
 
 - [Schedule 1: Religious bodies](schedules/0001-religious-bodies.md)
-- [Schedule 2: Forbidden marriages](schedules/0002-forbidden-marriages.md)
+- [Schedule 2: Prohibited degrees of marriage](schedules/0002-prohibited-degrees-of-marriage.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Enactments ceasing to have effect in New Zealand](schedules/0004-enactments-ceasing-to-have-effect-in-new-zealand.md)

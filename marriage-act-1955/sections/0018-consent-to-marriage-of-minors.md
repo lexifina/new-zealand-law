@@ -1,12 +1,12 @@
 # Section 18: Consent to marriage of minors
 
-- **(1)** If either of the parties to an intended marriage is a minor, the Registrar shall not issue a licence authorizing the marriage or solemnize the marriage unless it has been consented to in accordance with this section.
+- **(1)** If either of the parties to an intended marriage is a minor, the Registrar shall not issue a licence authorising the marriage or solemnise the marriage unless it has been consented to in accordance with this section.
 
 - **(2)** Subject to the provisions of this section, consents to the marriage of a minor shall be obtained in accordance with the following provisions:
 
   - **(a)** if both the minor's parents are alive and living together, consents shall be obtained from both parents:
 
-  - **(b)** if the minor's parents are living apart and he is living with one parent, consent shall be obtained from the parent with whom he is living:
+  - **(b)** if the minor's parents are living apart and he or she is living with one parent, consent shall be obtained from the parent with whom he or she is living:
 
   - **(c)** if the parents are living apart and the minor is not living with either, consent shall be obtained:
 

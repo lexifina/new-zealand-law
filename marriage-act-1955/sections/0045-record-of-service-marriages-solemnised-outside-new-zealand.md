@@ -1,4 +1,4 @@
-# Section 45: Record of service marriages solemnized outside New Zealand
+# Section 45: Record of service marriages solemnised outside New Zealand
 
 *[repealed]*
 

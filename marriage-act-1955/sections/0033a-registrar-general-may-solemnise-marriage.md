@@ -1,6 +1,6 @@
 # Section 33A: Registrar-General may solemnise marriage
 
-With his prior consent, notice of an intended marriage may be given to the Registrar-General or Deputy Registrar-General, and the marriage may be solemnised before him, in the same manner and subject to the same requirements and conditions as if he were a Registrar.
+With his or her prior consent, notice of an intended marriage may be given to the Registrar-General or Deputy Registrar-General, and the marriage may be solemnised before him or her, in the same manner and subject to the same requirements and conditions as if he or she were a Registrar.
 
 ## History
 

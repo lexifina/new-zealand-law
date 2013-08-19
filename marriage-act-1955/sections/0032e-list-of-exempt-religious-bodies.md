@@ -2,7 +2,7 @@
 
 - **(1)** The Registrar-General must, in each year,—
 
-  - **(a)** prepare a list of exempt religious bodies (in this section referred to as the **list**); and
+  - **(a)** prepare a list of exempt religious bodies (in this section referred to as the list); and
 
   - **(b)** ensure that the list is published in the *Gazette*.
 
