@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 12(2): substituted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 12(2): replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 12(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

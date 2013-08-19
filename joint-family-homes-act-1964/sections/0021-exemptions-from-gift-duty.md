@@ -4,7 +4,7 @@
 
   - **(a)** subject to subsection (2), any settlement:
 
-  - **(b)** upon the cancellation of a settlement under paragraph (a), paragraph (c), paragraph (d), paragraph (e), or paragraph (f) of section 10(1) while the husband and wife are both living,—
+  - **(b)** upon the cancellation of a settlement under paragraph (a), paragraph (c), paragraph (d), paragraph (e), or paragraph (f) of section 10(1) while the husband and wife are both living,—
 
     - **(i)** any vesting of the property in the husband and wife as tenants in common in equal shares:
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 21: substituted, on 8 November 1974 (with subsection (2) applying with respect to any settlement under this Act where the settlement of any immediately preceding settlement is cancelled on or after the commencement of the Joint Family Homes Amendment Act 1974), by section 11(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 21: replaced, on 8 November 1974 (with subsection (2) applying with respect to any settlement under this Act where the settlement of any immediately preceding settlement is cancelled on or after that date), by section 11(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

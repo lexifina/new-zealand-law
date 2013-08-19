@@ -40,8 +40,8 @@
 ## History
 
 - Section 5(1) proviso paragraph (d): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 5(1) proviso paragraph (e): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(1) proviso paragraph (f): added, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) proviso paragraph (e): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) proviso paragraph (f): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(4): amended, on 8 November 1974, by section 3(1)(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4): amended, on 8 November 1974, by section 3(1)(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4A): inserted, on 8 November 1974, by section 3(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

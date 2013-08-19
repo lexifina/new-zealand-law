@@ -53,13 +53,13 @@
 - Section 16(1)(b) proviso: amended, on 8 November 1974, by section 9(1)(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 16(2)(a): amended, on 8 November 1974, by section 9(1)(c) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(2)(b): substituted, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(2)(c): added, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(2)(b): replaced, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(2)(c): inserted, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(2)(c) proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(3)(a): substituted, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(3)(a): replaced, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(3)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(3)(b): substituted, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(3)(b): replaced, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(3)(b)(i) proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(5): added, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(5): inserted, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(5): amended, on 12 December 2002, pursuant to clause 3 of the Joint Family Homes (Specified Sum) Order 2002 (SR 2002/364).
-- Section 16(6): added, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(6): inserted, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

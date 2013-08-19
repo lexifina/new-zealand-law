@@ -38,9 +38,9 @@
 
 - Section 20(1): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 20(2): substituted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 20(3): substituted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 20(2): replaced, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 20(3): replaced, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(4): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 20(5): substituted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 20(5): replaced, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(5A): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(5B): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).

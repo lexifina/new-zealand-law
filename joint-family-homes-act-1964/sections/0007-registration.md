@@ -18,15 +18,15 @@
 
   - **(b)** the date on which the settlement takes effect in respect of the estate or interest, which shall be deemed to be the date of settlement of the previous settlement to which the present settlement of a new, substituted, or different estate or interest relates.
 
-- **(3)** All the provisions of this Act shall apply to any memorandum entered by the Registrar pursuant to subsection (2) as if it were entered by him pursuant to subsection (1), except that, where the estate or interest to which the memorandum relates is settled on the survivor of the husband and wife on whom the land was originally settled, the provisions of this Act shall where necessary be modified accordingly.
+- **(3)** All the provisions of this Act shall apply to any memorandum entered by the Registrar pursuant to subsection (2) as if it were entered by him pursuant to subsection (1), except that, where the estate or interest to which the memorandum relates is settled on the survivor of the husband and wife on whom the land was originally settled, the provisions of this Act shall where necessary be modified accordingly.
 
 ## History
 
 - Section 7(1): amended, on 8 November 1974, by section 4(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(a) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(b) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
-- Section 7(2): added (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
+- Section 7(2): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
 - Section 7(2): amended, on 8 November 1974, by section 4(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(2): amended, on 8 November 1974, by section 4(c) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(2)(b): amended, on 8 November 1974, by section 4(d) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 7(3): added (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
+- Section 7(3): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).

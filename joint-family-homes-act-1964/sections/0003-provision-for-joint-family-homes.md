@@ -25,4 +25,4 @@
 ## History
 
 - Section 3(2A): inserted, on 6 October 1965, by section 2 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
-- Section 3(3): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 3(3): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

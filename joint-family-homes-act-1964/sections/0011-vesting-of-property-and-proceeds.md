@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 11: substituted, on 8 November 1974, by section 7(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 11: replaced, on 8 November 1974, by section 7(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

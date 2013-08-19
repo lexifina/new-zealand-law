@@ -35,10 +35,10 @@
 - Section 8(1): amended, on 15 November 1968, by section 2(2) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 8(1)(a): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(1)(b): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(1)(c): substituted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(2): substituted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(1)(c): replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(2): replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(3): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(3A): inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(4): substituted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(4): replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

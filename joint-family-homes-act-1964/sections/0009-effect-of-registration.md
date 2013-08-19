@@ -1,6 +1,6 @@
 # Section 9: Effect of registration
 
-- **(1)** Upon the signing by the Registrar, in accordance with section 7, of a memorandum in terms of paragraph (a) or paragraph (b) of that section in respect of any land, and (where that land is comprised in a lease or licence from a flat-owning company to the holder of the relative shares) a memorandum in terms of paragraph (c) of that section in respect of the relative shares,—
+- **(1)** Upon the signing by the Registrar, in accordance with section 7, of a memorandum in terms of paragraph (a) or paragraph (b) of that section in respect of any land, and (where that land is comprised in a lease or licence from a flat-owning company to the holder of the relative shares) a memorandum in terms of paragraph (c) of that section in respect of the relative shares,—
 
   - **(a)** the land to which the memorandum relates shall become settled as a joint family home under this Act and, where that land is comprised in a lease or licence from a flat-owning company to the holder of the relative shares as aforesaid, the relative shares shall be deemed to have become settled as part of the property included in the settlement for the purposes of this Act, notwithstanding any prohibition or restriction in the constitution of the company relating to the transfer or ownership of shares:
 
@@ -55,7 +55,7 @@
 - Section 9(1): amended, on 15 November 1968, by section 2(3) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 9(1)(a): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 9(1)(a): amended, on 15 November 1968, by section 2(3) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
-- Section 9(2)(d) first proviso subparagraph (iii): substituted, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 9(2)(d) second proviso: inserted, on 8 November 1974 (applying with respect to any interest that a husband and wife or either of them may have in a joint family home, whether the home is settled before or after the commencement of the Joint Family Homes Amendment Act 1974), by section 5(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 9(2)(d) first proviso subparagraph (iii): replaced, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 9(2)(d) second proviso: inserted, on 8 November 1974 (applying with respect to any interest that a husband and wife or either of them may have in a joint family home, whether the home is settled before or after that date), by section 5(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 9(2)(d) second proviso: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 9(2)(d) third proviso: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

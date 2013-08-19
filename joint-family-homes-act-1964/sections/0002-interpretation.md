@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **flat-owning company** means a flat-owning company within the meaning of Part 7A of the Land Transfer Act 1952
 
-**husband and wife**, in relation to any settled property, means the husband and wife on whom the property is settled under this Act
+**husband and wife**, in relation to any settled property, means the husband and wife on whom the property is settled under this Act; and every reference in this Act to a husband and wife must be taken to include any 2 people (of any sex) who are married
 
 **joint family home** means any land settled as a joint family home under this Act
 
@@ -45,9 +45,10 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *constitution*: inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 2 *flat-owning company*: substituted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *flat-owning company*: replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *husband and wife*: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 *land*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *registered proprietor*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *relative shares*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *share certificate*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 2 *share register*: added, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *share register*: inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
