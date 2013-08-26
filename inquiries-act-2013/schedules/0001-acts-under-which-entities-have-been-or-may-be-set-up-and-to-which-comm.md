@@ -1,0 +1,62 @@
+# Schedule 1: Acts under which entities have been, or may be, set up and to which Commissions of Inquiry Act 1908 applies
+
+*Made under s 38(2)(b)*
+
+| *Act under which commission of inquiry powers derived* |  | *Relevant provisions* |
+| --- | --- | --- |
+| Broadcasting Act 1989 |  | s 12 |
+| Cadastral Survey Act 2002 |  | s 40 |
+| Charitable Trusts Act 1957 |  | s 58 |
+| Electricity Act 1992 |  | s 147X |
+| Engineering Associates Act 1961 |  | s 25 |
+| Environment Act 1986 |  | s 16 |
+| Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 |  | s 55 |
+| Fire Service Act 1975 |  | s 86 |
+| Fisheries Act 1996 |  | ss 181, 221 |
+| Forest and Rural Fires Act 1977 |  | ss 59, 64A |
+| Gambling Act 2003 |  | s 225 |
+| Hawke's Bay Earthquake Act 1931 |  | s 43 |
+| Hazardous Substances and New Organisms Act 1996 |  | ss 3, 61 |
+| Health Act 1956 |  | s 124 |
+| Health and Safety in Employment Act 1992 |  | s 27 |
+| Independent Police Conduct Authority Act 1988 |  | s 23 |
+| Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 |  | s 101 |
+| Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 |  | s 26 |
+| Land Drainage Act 1908 |  | ss 15, 65 |
+| Land Drainage Amendment Act 1913 |  | s 6 |
+| Land Drainage Amendment Act 1922 |  | s 2 |
+| Land Valuation Proceedings Act 1948 |  | s 19 |
+| Lawyers and Conveyancers Act 2006 |  | s 47(d) |
+| Legal Services Act 2011 |  | s 7 |
+| Local Government Act 2002 |  | s 34, and cl 1 of Schedule 5 |
+| Maori Reserved Land Act 1955 |  | s 74 |
+| Maritime Transport Act 1994 |  | ss 58, 235, 246E, 246F, and cl 10 of Schedule 2 |
+| Mental Health (Compulsory Assessment and Treatment) Act 1992 |  | ss 95, 104 |
+| Mortgagors and Lessees Rehabilitation Act 1936 |  | s 24 |
+| New Zealand Public Health and Disability Act 2000 |  | s 71 |
+| Niue Act 1966 |  | s 75 |
+| Petroleum Demand Restraint Act 1981 |  | s 4 |
+| Plumbers, Gasfitters, and Drainlayers Act 2006 |  | s 118 |
+| Private Security Personnel and Private Investigators Act 2010 |  | s 93 |
+| Remuneration Authority Act 1977 |  | s 25 |
+| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 |  | s 38 |
+| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 |  | ss 110, 129 |
+| Reserves and Other Lands Disposal and Public Bodies Empowering Act 1920 |  | ss 91, 108 |
+| Resource Management Act 1991 |  | s 41 |
+| River Boards Amendment Act 1913 |  | s 4 |
+| Rotorua Borough Act 1922 |  | s 10 |
+| Sale and Supply of Alcohol Act 2012 |  | s 201 |
+| Sale of Liquor Act 1989 |  | s 110 |
+| Secondhand Dealers and Pawnbrokers Act 2004 |  | s 27 |
+| Shipping Act 1987 |  | s 5 |
+| Social Security Act 1964 |  | s 12M |
+| Soil Conservation and Rivers Control Act 1941 |  | s 33A |
+| Soil Conservation and Rivers Control Amendment Act 1946 |  | s 9 |
+| State Sector Act 1988 |  | ss 25, 26 |
+| Taupiri Drainage and River District Act 1929 |  | ss 3, 11 |
+| Taxation Review Authorities Act 1994 |  | s 15 |
+| Temporary Safeguard Authority Act 1987 |  | s 4 |
+| Transport Accident Investigation Commission Act 1990 |  | s 11 |
+| Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
+| Veterinarians Act 2005 |  | s 48 |
+| War Pensions Act 1954 |  | s 13 |
