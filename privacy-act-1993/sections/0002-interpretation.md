@@ -34,7 +34,9 @@
 
     - **(xii)** a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, pursuant to, and not by, any provision of an Act, to inquire into a specified matter; or
 
-    - **(xiii)** in relation to its news activities, any news medium
+    - **(xiii)** in relation to its news activities, any news medium; or
+
+    - **(xiv)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
   **collect** does not include receipt of unsolicited information
 
@@ -195,6 +197,7 @@
 ## History
 
 - Section 2(1) *agency* paragraph (b)(viii): amended, on 3 September 1996, by section 2(1) of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 2(1) *agency* paragraph (b)(xiv): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
 - Section 2(1) *Commissioner*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) *Complaints Review Tribunal* or *Tribunal*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *Director of Human Rights Proceedings*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
