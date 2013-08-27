@@ -118,7 +118,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(m)** the Transport Accident Investigation Commission established by section 3 of the Transport Accident Investigation Commission Act 1990:
 
-- **(n)** a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908, or a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, pursuant to, or by, any provision of an Act
+- **(n)** a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908, or a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, pursuant to, or by, any provision of an Act:
+
+- **(o)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
 **pathologist**—
 
@@ -149,3 +151,4 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *body* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 9 *other investigating authority* paragraph (i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 9 *other investigating authority* paragraph (o): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
