@@ -6,7 +6,8 @@
 
 - [Section 1: Short Title and savings](sections/0001-short-title-and-savings.md)
 - [Section 1A: Interpretation](sections/0001a-interpretation.md)
-- [Section 2: Appointment of Commissions of Inquiry](sections/0002-appointment-of-commissions-of-inquiry.md)
+- [Section 2: Appointment of Commissions of Inquiry](sections/0002-appointment-of-commissions-of-inquiry.md) *(repealed)*
+- [Section 2A: Application of this Act and relationship to Inquiries Act 2013](sections/0002a-application-of-this-act-and-relationship-to-inquiries-act-2013.md)
 - [Section 3: Members of Commissions protected](sections/0003-members-of-commissions-protected.md)
 - [Section 4: Commissioners' powers](sections/0004-commissioners-powers.md)
 - [Section 4A: Persons entitled to be heard](sections/0004a-persons-entitled-to-be-heard.md)
@@ -27,7 +28,7 @@
 - [Section 13C: Right of appeal against order made in respect of contempt of Commission](sections/0013c-right-of-appeal-against-order-made-in-respect-of-contempt-of-commissio.md)
 - [Section 13D: Jurisdiction of High Court during incapacity of Commissioner or following completion of inquiry](sections/0013d-jurisdiction-of-high-court-during-incapacity-of-commissioner-or-follow.md)
 - [Section 14: Power to prescribe scale of costs](sections/0014-power-to-prescribe-scale-of-costs.md)
-- [Section 15: Extent of Act](sections/0015-extent-of-act.md)
+- [Section 15: Extent of Act](sections/0015-extent-of-act.md) *(repealed)*
 
 ### Schedules
 
