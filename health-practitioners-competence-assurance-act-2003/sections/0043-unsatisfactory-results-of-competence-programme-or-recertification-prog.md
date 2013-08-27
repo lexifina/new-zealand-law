@@ -20,10 +20,10 @@
 
   - **(b)** a copy of any information on which the authority is relying in proposing to make the order.
 
-- **(3)** The notice under subsection (2)(a)(i) must contain sufficient detail to inform the person clearly of the particular grounds for the proposal to make the order.
+- **(3)** The notice under subsection (2)﻿(a)﻿(i) must contain sufficient detail to inform the person clearly of the particular grounds for the proposal to make the order.
 
 - **(4)** Any order made under subsection (1) remains in effect until the health practitioner concerned has satisfied all the requirements of the competence programme or, as the case requires, the recertification programme, and for that purpose the authority may, on the application of the practitioner, extend the period within which the practitioner is required to satisfy those requirements.
 
 - **(5)** The failure of a health practitioner to satisfy the requirements of any competence programme or recertification programme that applies to the health practitioner is not, of itself, a ground for taking disciplinary action under Part 4 against that health practitioner.
 
-- **(6)** Subsection (2)(b) is subject to section 154.
+- **(6)** Subsection (2)﻿(b) is subject to section 154.

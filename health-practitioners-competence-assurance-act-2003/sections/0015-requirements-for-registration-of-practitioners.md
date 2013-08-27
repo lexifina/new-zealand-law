@@ -8,7 +8,7 @@
 
   - **(c)** is competent to practise within that scope of practice.
 
-- **(2)** An authority may, for the purposes of subsection (1)(b), treat any overseas qualification as a prescribed qualification if, in the opinion of the authority, that qualification is equivalent to, or as satisfactory as, a prescribed qualification.
+- **(2)** An authority may, for the purposes of subsection (1)﻿(b), treat any overseas qualification as a prescribed qualification if, in the opinion of the authority, that qualification is equivalent to, or as satisfactory as, a prescribed qualification.
 
 - **(3)** An authority may vary a prescribed qualification in any case where the authority—
 

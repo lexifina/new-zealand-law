@@ -10,4 +10,4 @@
 
   - **(c)** a reasonable opportunity to make written submissions and be heard, either personally or by his or her representative, in respect of the application.
 
-- **(3)** Subsection (2)(b) is subject to section 154.
+- **(3)** Subsection (2)﻿(b) is subject to section 154.

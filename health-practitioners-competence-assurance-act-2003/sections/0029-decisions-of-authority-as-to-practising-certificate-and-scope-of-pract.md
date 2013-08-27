@@ -22,4 +22,4 @@
 
 - **(6)** As soon as practicable after the authority makes a decision under subsection (5), the Registrar must notify the applicant in writing of the decision and the reasons for it.
 
-- **(7)** If the authority declines an application for an annual practising certificate under subsection (5)(a), it may, nevertheless, authorise the issue of an interim practising certificate to the applicant under section 31, pending fulfilment of the conditions imposed.
+- **(7)** If the authority declines an application for an annual practising certificate under subsection (5)﻿(a), it may, nevertheless, authorise the issue of an interim practising certificate to the applicant under section 31, pending fulfilment of the conditions imposed.

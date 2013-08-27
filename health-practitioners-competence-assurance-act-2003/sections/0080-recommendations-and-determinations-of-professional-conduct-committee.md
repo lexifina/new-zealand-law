@@ -8,7 +8,7 @@
 
   - **(c)** both.
 
-- **(2)** The recommendations referred to in subsection (1)(a) are—
+- **(2)** The recommendations referred to in subsection (1)﻿(a) are—
 
   - **(a)** that the authority review the competence of the health practitioner to practise his or her profession:
 
@@ -20,7 +20,7 @@
 
   - **(e)** that the authority counsel the practitioner.
 
-- **(3)** The determinations referred to in subsection (1)(b) are—
+- **(3)** The determinations referred to in subsection (1)﻿(b) are—
 
   - **(a)** that no further steps be taken under this Act in relation to the subject matter of the investigation:
 

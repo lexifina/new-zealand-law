@@ -12,6 +12,8 @@
 
   - **(a)** the proceedings of a Royal Commission or a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908:
 
+  - **(aa)** an inquiry to which section 6 of the Inquiries Act 2013 applies:
+
   - **(b)** the proceedings of an inquiry board appointed under the New Zealand Public Health and Disability Act 2000:
 
   - **(c)** an inquiry required by the Director of Mental Health under section 95 of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
@@ -57,3 +59,7 @@
   - **(c)** information is not to be taken to have become known solely as a result of a protected quality assurance activity if, after a person has been requested to respond to, or give evidence in, a judicial proceeding or an investigation, the information is disclosed in the course of a protected quality assurance activity wholly or partly for the purpose of preventing its disclosure in the judicial proceeding or the investigation:
 
   - **(d)** information that has become known solely as a result of a protected quality assurance activity (not being information of the kind described in paragraph (c)) may be disclosed in a judicial proceeding or an investigation only if its disclosure is permitted by section 59 or section 60.
+
+## History
+
+- Section 53(1) *investigation* paragraph (aa): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).

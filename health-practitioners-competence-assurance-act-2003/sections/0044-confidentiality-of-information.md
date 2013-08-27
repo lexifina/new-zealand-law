@@ -12,7 +12,7 @@
 
     - **(ii)** the person requests access to the information.
 
-- **(2)** Subsection (1)(c)(ii) does not affect the Privacy Act 1993.
+- **(2)** Subsection (1)﻿(c)﻿(ii) does not affect the Privacy Act 1993.
 
 - **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who discloses any information in contravention of subsection (1).
 

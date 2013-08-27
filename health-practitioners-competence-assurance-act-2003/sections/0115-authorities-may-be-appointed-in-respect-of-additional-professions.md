@@ -10,7 +10,7 @@
 
     - **(ii)** provide that the profession designated under paragraph (a) is to be added to the profession or professions in respect of which an existing authority is appointed.
 
-- **(2)** If an Order in Council contains a provision of the kind authorised by subsection (1)(b)(ii), the order may also—
+- **(2)** If an Order in Council contains a provision of the kind authorised by subsection (1)﻿(b)﻿(ii), the order may also—
 
   - **(a)** change the name of the authority concerned to reflect the change made by the order; and
 

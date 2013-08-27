@@ -4,7 +4,7 @@
 
 - **(2)** Section 95(1) is subject to section 97.
 
-- **(3)** Orders cannot be made under section 95(2)(d) in respect of—
+- **(3)** Orders cannot be made under section 95(2)﻿(d) in respect of—
 
   - **(a)** any communication by or on behalf of the Health and Disability Commissioner under the Health and Disability Commissioner Act 1994; or
 

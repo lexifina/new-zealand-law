@@ -16,7 +16,7 @@ No applicant for registration may be registered as a health practitioner of a he
 
 - **(g)** he or she—
 
-  - **(i)** is subject to an order of a professional disciplinary tribunal (whether in New Zealand or in another country) or to an order of an educational institution accredited under section 12(2)(a) or to an order of an authority or of a similar body in another country; and
+  - **(i)** is subject to an order of a professional disciplinary tribunal (whether in New Zealand or in another country) or to an order of an educational institution accredited under section 12(2)﻿(a) or to an order of an authority or of a similar body in another country; and
 
   - **(ii)** does not satisfy the responsible authority that that order does not reflect adversely on his or her fitness to practise as a health practitioner of that profession; or
 

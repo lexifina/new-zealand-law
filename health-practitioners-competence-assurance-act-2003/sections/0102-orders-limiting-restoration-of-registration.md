@@ -16,6 +16,6 @@
 
   - **(d)** any other condition designed to address the matter that gave rise to the cancellation of the person's registration.
 
-- **(3)** The Tribunal must not impose a condition under subsection (2)(b) or (c) unless the person consents to the examination, treatment, counselling, or therapy concerned.
+- **(3)** The Tribunal must not impose a condition under subsection (2)﻿(b) or (c) unless the person consents to the examination, treatment, counselling, or therapy concerned.
 
 - **(4)** Subsection (2) does not limit subsection (1).

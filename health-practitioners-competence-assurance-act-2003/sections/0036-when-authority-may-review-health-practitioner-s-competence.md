@@ -4,7 +4,7 @@
 
 - **(2)** The notices referred to in subsection (1) are—
 
-  - **(a)** a notice of a professional conduct committee's recommendation under section 80(2)(a) or section 79(b), so far as that recommendation relates to competence; or
+  - **(a)** a notice of a professional conduct committee's recommendation under section 80(2)﻿(a) or section 79(b), so far as that recommendation relates to competence; or
 
   - **(b)** a notice given under section 34.
 

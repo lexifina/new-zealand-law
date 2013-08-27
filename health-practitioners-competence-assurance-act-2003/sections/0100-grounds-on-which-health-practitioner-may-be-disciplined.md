@@ -16,7 +16,7 @@
 
   - **(g)** the practitioner has breached an order of the Tribunal under section 101.
 
-- **(2)** The Tribunal may make a finding under subsection (1)(c) only if the conviction concerned—
+- **(2)** The Tribunal may make a finding under subsection (1)﻿(c) only if the conviction concerned—
 
   - **(a)** is for an offence against—
 
@@ -48,12 +48,12 @@
 
   - **(b)** has been entered by any court in New Zealand or elsewhere for an offence punishable by imprisonment for a term of 3 months or longer.
 
-- **(3)** The Tribunal may not make an order under section 101 on the basis of a finding under subsection (1)(c) if the responsible authority was aware of the conviction concerned at the date of the practitioner's registration.
+- **(3)** The Tribunal may not make an order under section 101 on the basis of a finding under subsection (1)﻿(c) if the responsible authority was aware of the conviction concerned at the date of the practitioner's registration.
 
 - **(4)** No person may be found guilty of a disciplinary offence under this Part merely because that person has adopted and practised any theory of medicine or healing if, in doing so, the person has acted honestly and in good faith.
 
 ## History
 
-- Section 100(2)(a)(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 100(2)(a)(iv): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 100(2)(a)(vii): amended, on 1 November 2008, pursuant to section 92 of the Human Tissue Act 2008 (2008 No 28).
+- Section 100(2)﻿(a)﻿(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 100(2)﻿(a)﻿(iv): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 100(2)﻿(a)﻿(vii): amended, on 1 November 2008, pursuant to section 92 of the Human Tissue Act 2008 (2008 No 28).

@@ -16,4 +16,4 @@
 
 - **(3)** A notice under subsection (1) may state that 1 or more qualifications or experience of 1 or more kinds, or both, is required for each scope of practice that the authority describes under section 11.
 
-- **(4)** An authority must monitor every New Zealand educational institution that it accredits for the purpose of subsection (2)(a), and may monitor any overseas educational institution that it accredits for that purpose.
+- **(4)** An authority must monitor every New Zealand educational institution that it accredits for the purpose of subsection (2)﻿(a), and may monitor any overseas educational institution that it accredits for that purpose.

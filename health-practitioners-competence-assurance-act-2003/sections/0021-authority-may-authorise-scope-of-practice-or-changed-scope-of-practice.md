@@ -6,4 +6,4 @@
 
 - **(3)** A change determined under subsection (2) may consist of any 1 or more of the matters described in section 22(2).
 
-- **(4)** If an applicant is, under section 20(4)(b), entitled to an opportunity to make written submissions and be heard, an authorisation under subsection (1) or subsection (2) may be determined only after the applicant has had that opportunity.
+- **(4)** If an applicant is, under section 20(4)﻿(b), entitled to an opportunity to make written submissions and be heard, an authorisation under subsection (1) or subsection (2) may be determined only after the applicant has had that opportunity.

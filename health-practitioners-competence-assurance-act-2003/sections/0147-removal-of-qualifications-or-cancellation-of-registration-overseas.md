@@ -20,7 +20,7 @@
 
   - **(c)** a reasonable opportunity to make written submissions and be heard on the matter, either personally or by his or her representative.
 
-- **(3)** Subsection (2)(b) is subject to section 154.
+- **(3)** Subsection (2)﻿(b) is subject to section 154.
 
 - **(4)** Except as provided in subsection (2), the form of the review is at the authority's discretion.
 

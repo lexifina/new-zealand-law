@@ -14,7 +14,7 @@
 
   - **(f)** any other matters (for example, any address of the health practitioner) the authority thinks appropriate.
 
-- **(2)** Information entered in the register under subsection (1)(f) does not form part of the register for the purposes of section 139 or section 149.
+- **(2)** Information entered in the register under subsection (1)﻿(f) does not form part of the register for the purposes of section 139 or section 149.
 
 - **(3)** If the registration of a health practitioner is suspended, the fact that it is suspended and any current conditions relating to its suspension must be entered on the relevant register.
 

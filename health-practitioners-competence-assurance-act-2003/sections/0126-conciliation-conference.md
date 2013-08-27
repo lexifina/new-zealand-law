@@ -22,7 +22,7 @@
 
     - **(ii)** up to 3 representatives of the Minister; and
 
-  - **(c)** by the chairperson of the authority and the members nominated under subsection (3)(c).
+  - **(c)** by the chairperson of the authority and the members nominated under subsection (3)﻿(c).
 
 - **(5)** The aim of the conference is to—
 

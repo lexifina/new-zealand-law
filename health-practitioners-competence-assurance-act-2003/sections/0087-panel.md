@@ -6,7 +6,7 @@
 
   - **(b)** laypersons.
 
-- **(2)** The numbers of persons appointed under subsection (1)(a) and (b) must be sufficient to enable the Tribunal to be constituted in accordance with section 88.
+- **(2)** The numbers of persons appointed under subsection (1)﻿(a) and (b) must be sufficient to enable the Tribunal to be constituted in accordance with section 88.
 
 - **(3)** In considering the suitability of any person for inclusion on the panel, the Minister must have regard not only to the person's personal attributes but also to the person's knowledge and experience of matters likely to come before the Tribunal.
 
@@ -24,8 +24,8 @@
 
   - **(f)** the person requests by writing addressed to the Minister that his or her name be removed.
 
-- **(5)** If subsection (4)(d) or (e) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Tribunal have concluded.
+- **(5)** If subsection (4)﻿(d) or (e) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Tribunal have concluded.
 
 ## History
 
-- Section 87(4)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 87(4)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

@@ -12,7 +12,7 @@
 
     - **(i)** grant or refuse the application; or
 
-    - **(ii)** in the case of conditions imposed under section 93(1)(b), amend or replace the conditions.
+    - **(ii)** in the case of conditions imposed under section 93(1)﻿(b), amend or replace the conditions.
 
 - **(4)** The Tribunal may also revoke or vary an order under section 93(1) on its own initiative.
 

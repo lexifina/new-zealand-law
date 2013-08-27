@@ -28,4 +28,4 @@
 
   - **(a)** the completion of the review; or
 
-  - **(b)** the attainment of a pass in any examination or assessment specified in the order under section 38(1)(c).
+  - **(b)** the attainment of a pass in any examination or assessment specified in the order under section 38(1)﻿(c).

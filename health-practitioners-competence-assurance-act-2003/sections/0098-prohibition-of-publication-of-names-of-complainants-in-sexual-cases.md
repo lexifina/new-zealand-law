@@ -12,7 +12,7 @@
 
   - **(b)** the Tribunal makes an order permitting the publication.
 
-- **(3)** However, the Tribunal must make an order under subsection (2)(b) if—
+- **(3)** However, the Tribunal must make an order under subsection (2)﻿(b) if—
 
   - **(a)** the complainant—
 
@@ -22,7 +22,7 @@
 
   - **(b)** the Tribunal is satisfied that the complainant understands the nature and effect of the application.
 
-- **(4)** If it thinks that the interests of the complainant require it to do so, the Tribunal may make an order under section 95(2)(b) forbidding publication of any report or account of any part of the evidence relating to the particulars of the acts referred to in subsection (1).
+- **(4)** If it thinks that the interests of the complainant require it to do so, the Tribunal may make an order under section 95(2)﻿(b) forbidding publication of any report or account of any part of the evidence relating to the particulars of the acts referred to in subsection (1).
 
 - **(5)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who contravenes subsection (2).
 

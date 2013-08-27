@@ -1,6 +1,6 @@
 # Schedule 8: Regulations revoked
 
-*Made under s 175(4)*
+*Made under s 175(5)*
 
 ### Chiropractors Amendment Act Commencement Order 1996 (SR 1996/111)
 
