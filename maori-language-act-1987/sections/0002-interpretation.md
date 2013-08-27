@@ -14,13 +14,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** proceedings before any Coroner; and
 
-- **(c)** proceedings before—
+- **(c)** proceedings to inquire into and report on any matter of particular interest to the Māori people or any tribe or group of Māori people before—
 
-  - **(i)** any commission of inquiry under the Commissions of Inquiry Act 1908; or
+  - **(i)** a commission of inquiry under the Commissions of Inquiry Act 1908; or
 
-  - **(ii)** any tribunal or other body having, by or pursuant to any enactment, the powers or any of the powers of such a commission of inquiry,—
+  - **(ii)** a tribunal or other body having any of the powers of a commission of inquiry under any other enactment; or
 
-  that is required to inquire into and report upon any matter of particular interest to the Māori people or to any tribe or group of Māori people
+  - **(iii)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
 **Minister** means the Minister of Māori Affairs
 
@@ -30,4 +30,4 @@ In this Act, unless the context otherwise requires,—
 
 > Section 2 *Commission*: substituted, on 20 June 1991, by section 2(3) of the Maori Language Amendment Act 1991 (1991 No 40).
 
-> Section 2 *legal proceedings* paragraph (c): substituted, on 20 June 1991, by section 3(1) of the Maori Language Amendment Act 1991 (1991 No 40).
+> Section 2 *legal proceedings* paragraph (c): replaced, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
