@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Inquiries Act 2013 (2013 No 60): section 39
+
 Crown Entities Amendment Act 2013 (2013 No 51): section 42
 
 New Zealand Public Health and Disability Amendment Act 2013

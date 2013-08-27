@@ -4,7 +4,9 @@
 
   - **(a)** for the purposes of the investigation and prosecution of offences:
 
-  - **(b)** for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908.
+  - **(b)** for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908:
+
+  - **(c)** for the purposes of an inquiry to which section 6 of the Inquiries Act 2013 applies.
 
 - **(2)** However, a ministerial authority may be given for information of a non-factual nature (for example, expressions of opinion) only if that information consists only of matter contained in a report or advice prepared by the mortality review committee.
 
@@ -19,3 +21,7 @@
   - **(a)** require the disclosure of that information; or
 
   - **(b)** create a duty to disclose that information.
+
+## History
+
+- Schedule 5 clause 6(1)(c): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
