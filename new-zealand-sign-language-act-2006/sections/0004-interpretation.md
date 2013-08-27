@@ -22,11 +22,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** proceedings before any coroner; and
 
-- **(c)** proceedings before—
+- **(c)** proceedings to inquire into and report on any matter of particular interest to the Deaf community before—
 
-  - **(i)** a Commission of Inquiry under the Commissions of Inquiry Act 1908; or
+  - **(i)** a commission of inquiry under the Commissions of Inquiry Act 1908; or
 
-  - **(ii)** a tribunal or other body having, by or pursuant to an enactment, the powers or any of the powers of a Commission of Inquiry under the Commissions of Inquiry Act 1908,—
+  - **(ii)** a tribunal or other body having any of the powers of a commission of inquiry under any other enactment; or
+
+  - **(iii)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
 that is required to inquire into and report upon any matter of particular interest to the Deaf community
 
@@ -41,3 +43,7 @@ that is required to inquire into and report upon any matter of particular intere
 - **(a)** the written expression in English or Maori or both of messages expressed in New Zealand Sign Language; and
 
 - **(b)** the signed expression in New Zealand Sign Language of words written in English or Maori or both.
+
+## History
+
+- Section 4 *legal proceedings* paragraph (c): replaced, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
