@@ -20,9 +20,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
-State-Owned Enterprises Amendment Act 2012
-
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 3
+
+State-Owned Enterprises Amendment Act 2012
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 

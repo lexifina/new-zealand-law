@@ -20,8 +20,6 @@ Landcorp Farming Limited
 
 Learning Media Limited
 
-Meridian Energy Limited
-
 Meteorological Service of New Zealand Limited
 
 New Zealand Post Limited
@@ -82,7 +80,7 @@ Transpower New Zealand Limited
 
 > Schedule 1 MCS Limited: repealed, on 1 July 2010, by section 16(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 
-> Schedule 1 Meridian Energy Limited: inserted, on 16 April 1999, by clause 2 of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+> Schedule 1 Meridian Energy Limited: repealed, on 30 August 2013, by section 4(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by clause 2 of the State-Owned Enterprises Order 1992 (SR 1992/181).
 
