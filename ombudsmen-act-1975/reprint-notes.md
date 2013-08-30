@@ -20,7 +20,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
 
-Psychoactive Substances Act 2013 (2013 No 53): section 110
+Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 
@@ -38,7 +38,7 @@ Biosecurity Law Reform Act 2012 (2012 No 73): section 89
 
 Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): section 6
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): section 6(3), (4)
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): section 16(2)
 
@@ -48,19 +48,13 @@ New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): secti
 
 Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012
 
-Ombudsmen Act (Schedule 1—Southern Response Earthquake Services Limited) Order 2012
-
 Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012
-
-Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): section 75
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Education Amendment Act 2011 (2011 No 66): section 49
-
-Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011
 
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
@@ -88,15 +82,9 @@ Electricity Industry Act 2010 (2010 No 116): section 166
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): section 121(1)
 
-Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010
-
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
-Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010
-
 Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010
-
-Ombudsmen Act (Schedule 1) Order (No 2) 2009
 
 Ombudsmen Act (Schedule 1) Order 2009
 
@@ -176,7 +164,7 @@ Business Development Boards Act Repeal Act 2003 (2003 No 64): section 4(1)
 
 Gambling Act 2003 (2003 No 51): section 374
 
-State Sector Amendment Act 2003 (2003 No 41): section 12
+State Sector Amendment Act 2003 (2003 No 41): section 12(1), (2)
 
 New Zealand Trade and Enterprises Act 2003 (2003 No 27): section 84
 
@@ -204,7 +192,7 @@ Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
 Education Standards Act 2001 (2001 No 88): sections 83, 94(b)
 
-New Zealand Superannuation Act 2001 (2001 No 84): section 74
+New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section 74
 
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 36
 
@@ -236,7 +224,7 @@ Children's Health Camps Board Dissolution Act 1999 (1999 No 141): section 7
 
 State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65): section 4(7)
 
-Ombudsmen Amendment Act 1999 (1999 No 44)
+Ombudsmen Amendment Act 1999
 
 State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102): clause 3
 
@@ -248,7 +236,7 @@ State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikat
 
 State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99): section 3(7)
 
-Local Government Amendment Act 1998 (1998 No 89): section 11
+Local Government Amendment Act 1998 (1998 No 89): section 11(1)
 
 Health Amendment Act 1998 (1998 No 86): section 10
 
@@ -346,7 +334,7 @@ Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102): sectio
 
 Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)): section 20(2), (5)
 
-Housing Restructuring Act 1992 (1992 No 76): section 41
+Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76): section 41
 
 Civil Aviation Amendment Act 1992 (1992 No 75): section 39
 
@@ -374,7 +362,7 @@ New Zealand Tourism Board Act 1991 (1991 No 110): section 18(2)
 
 Finance Act 1991 (1991 No 93): sections 5, 9(1), 11(1), 18, 22
 
-Local Government Amendment Act 1991 (1991 No 49): section 25
+Local Government Amendment Act 1991 (1991 No 49): section 25(1), (2), (4)
 
 Maori Language Amendment Act 1991 (1991 No 40): section 2(6)
 
@@ -404,7 +392,7 @@ Ombudsmen Act Schedule 1 Order 1989
 
 Acts and Regulations Publication Act 1989 (1989 No 142): section 30
 
-Ministry of Energy (Abolition) Act 1989 (1989 No 140): section 3(3)
+Energy (Fuels, Levies, and References) Act 1989 (1989 No 140): section 3(3)
 
 Survey Amendment Act (No 3) 1989 (1989 No 139): section 6
 
@@ -444,7 +432,7 @@ Ombudsmen Amendment Act 1988 (1988 No 77)
 
 State Sector Act 1988 (1988 No 20): section 90(a), (d)
 
-Police Complaints Authority Act 1988 (1988 No 2): section 39(1)
+Independent Police Conduct Authority Act 1988 (1988 No 2): section 39(1)
 
 Finance Act 1987 (1987 No 200): section 2(1)(e)
 

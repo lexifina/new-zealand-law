@@ -6,7 +6,7 @@
 
   - **(b)** refuse to investigate any such complaint further if in the course of the investigation of the complaint it appears to him that, having regard to all the circumstances of the case, any further investigation is unnecessary.
 
-- **(2)** Without limiting the generality of the powers conferred on Ombudsmen by this Act, it is hereby declared that an Ombudsman may in his discretion decide not to investigate, or, as the case may require, not to investigate further, any complaint if it relates to any decision, recommendation, act, or omission of which the complainant has had knowledge for more than 12 months before the complaint is received by the Ombudsman, or if in his opinion—
+- **(2)** Without limiting the generality of the powers conferred on Ombudsmen by this Act, it is hereby declared that an Ombudsman may in his discretion decide not to investigate, or, as the case may require, not to investigate further, any complaint if it relates to any decision, recommendation, act, or omission of which the complainant has had knowledge for more than 12 months before the complaint is received by the Ombudsman, or if in his opinion—
 
   - **(a)** the subject matter of the complaint is trivial; or
 

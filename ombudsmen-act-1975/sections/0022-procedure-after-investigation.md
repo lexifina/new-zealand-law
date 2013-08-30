@@ -36,7 +36,7 @@
 
 - **(5)** The Ombudsman shall attach to every report sent or made under subsection (4) a copy of any comments made by or on behalf of the department or organisation affected.
 
-- **(6)** Subsections (4) and (5) shall not apply in the case of an investigation relating to an organisation named or specified in Part 3 of Schedule 1.
+- **(6)** Subsections (4) and (5) shall not apply in the case of an investigation relating to an organisation named or specified in Part 3 of Schedule 1.
 
 - **(7)** Notwithstanding anything in this section, an Ombudsman shall not, in any report made under this Act, make any comment that is adverse to any person unless the person has been given an opportunity to be heard.
 

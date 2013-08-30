@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 13(7)(d): replaced, on 1 April 1989, by section 39(1) of the Police Complaints Authority Act 1988 (1988 No 2).
+- Section 13(7)(d): replaced, on 1 April 1989, by section 39(1) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)(d): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 13(9): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
