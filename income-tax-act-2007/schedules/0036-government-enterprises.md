@@ -30,8 +30,6 @@ Landcorp Farming Limited
 
 Learning Media Limited
 
-Meridian Energy Limited
-
 Meteorological Service of New Zealand Limited
 
 New Zealand Post Limited
@@ -52,6 +50,8 @@ Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
 
+> Schedule 36 Part A: amended, on 30 August 2013, by section 10(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
+
 > Schedule 36 Part A: amended, on 8 March 2013, by section 10(3) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 36 Part A: amended, on 31 December 2012, by clause 5 of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
@@ -62,7 +62,11 @@ Works and Development Services Corporation (NZ)
 
 Air New Zealand Limited
 
+Meridian Energy Limited
+
 Mighty River Power Limited
+
+> Schedule 36 Part B: amended, on 30 August 2013, by section 11(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 36 Part B: amended, on 8 March 2013, by section 11(3) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
