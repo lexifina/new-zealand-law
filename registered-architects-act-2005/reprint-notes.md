@@ -20,4 +20,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
+Registered Architects Amendment Act 2012
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
