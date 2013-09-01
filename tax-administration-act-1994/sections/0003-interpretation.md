@@ -388,7 +388,7 @@
 
   **IR5 taxpayer** is defined in section 37(6) for the purposes of that section
 
-  **Judicial officer** is defined in section 16(7) for the purposes of that section and section 16C
+  **issuing officer** is defined in sections 16(7) and 16C(8) for the purposes of those sections
 
   **late filing penalty** means a civil penalty imposed under section 139A or 139AAA for not providing on time a tax return described in section 139A(1) or 139AAA(1), as applicable
 
@@ -1034,7 +1034,8 @@
 - Section 3(1) *interest paid to a taxpayer*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(32) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *interest period*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(32) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *issuer*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) *judicial officer*: amended, on 18 December 2006, by section 169(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1) *issuing officer*: inserted, on 1 September 2013, by section 302(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 3(1) *judicial officer*: repealed, on 1 September 2013, by section 302(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1) *late filing penalty*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 596(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *late payment penalty*: substituted, on 20 May 1999 (applying on and after 1 April 1997), by section 62(1)﻿(d) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *late payment penalty* paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by section 44(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

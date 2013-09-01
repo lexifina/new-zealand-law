@@ -19,15 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Legislation Act 2012 (2012 No 119): section 77(3)
-
-Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 107, 110, 111, 113, 115–118
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 107, 108, 109, 110, 111, 113, 115–118
 
 State Sector Amendment Act 2013 (2013 No 49): section 61
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): section 52
 
 Tax Administration Amendment Act 2013
+
+Legislation Act 2012 (2012 No 119): section 77(3)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): sections 170(1)–(3), (5), (6), 171(1), (2), (4), 172–175, 178, 182, 186–188, 194–196, 199, 202–205
 
@@ -40,6 +40,8 @@ Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34):
 Part 2
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): section 58
+
+Search and Surveillance Act 2012 (2012 No 24): section 302
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
@@ -172,8 +174,6 @@ Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): se
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): section 30
-
-District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Rating Valuations Act 1998 (1998 No 69): section 54(1)
 
