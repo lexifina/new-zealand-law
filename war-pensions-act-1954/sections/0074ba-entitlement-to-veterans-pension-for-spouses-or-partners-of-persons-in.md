@@ -8,12 +8,14 @@
 
 - **(2)** A person to whom this section applies is entitled to receive a veteran’s pension at the rate payable to a person who is single—
 
-  - **(a)** stated in clause 1(a) of Schedule 11, if the person has been granted a living alone payment under section 74U; or
+  - **(a)** stated in clause 1(a) of Schedule 11, if the person is living alone; or
 
-  - **(b)** stated in clause 1(b) of Schedule 11, if the person has not been granted a living alone payment under section 74U.
+  - **(b)** stated in clause 1(b) of Schedule 11, if the person is not living alone.
 
 - **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under Part 4 of the Social Security Act 1964.
 
 ## History
 
 - Section 74BA: inserted, on 1 July 2006, by section 5 of the War Pensions Amendment Act 2006 (2006 No 32).
+- Section 74BA(2)(a): amended, on 2 September 2013, by section 20(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 74BA(2)(b): amended, on 2 September 2013, by section 20(2) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).

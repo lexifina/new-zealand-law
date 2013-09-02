@@ -20,9 +20,9 @@
 
   - **(a)** a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension is not less than 65% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by Statistics New Zealand before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings):
 
-  - **(b)** a single person who has been granted a living alone payment is 65% of the weekly amount of the veteran’s pension (before any abatement under section 74D but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension:
+  - **(b)** a single person who is living alone is 65% of the weekly amount of the veteran’s pension (before any abatement under section 74D but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension:
 
-  - **(c)** a single person who has not been granted a living alone payment is 60% of the weekly amount of the veteran’s pension (before any abatement under section 74D but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension.
+  - **(c)** a single person who is not living alone is 60% of the weekly amount of the veteran’s pension (before any abatement under section 74D but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension.
 
 - **(4)** Every Order in Council made under subsection (2) must adjust the annual rates of the veterans’ pensions so that the rate of the veteran’s pension specified in clause 2(b) of Schedule 11 preserves its proportional relationship (before any abatement under section 74D or before any calculation is made under Income Test 3, as the case may be, but after the deduction of standard tax) to the rates specified in clause 1 of that schedule.
 
@@ -40,7 +40,9 @@
 - Section 74C(2A): amended, on 24 October 2012, by section 3 of the War Pensions (Indexation—Budget Measures) Amendment Act 2012 (2012 No 83).
 - Section 74C(3)(a): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(a): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74C(3)(b): amended, on 2 September 2013, by section 21(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 74C(3)(b): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(b): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74C(3)(c): amended, on 2 September 2013, by section 21(2) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 74C(3)(c): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(c): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).

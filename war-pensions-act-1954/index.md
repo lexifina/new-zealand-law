@@ -217,6 +217,7 @@
 > Heading: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
 
 - [Section 67: Interpretation](sections/0067-interpretation.md)
+- [Section 67A: Meaning of living alone](sections/0067a-meaning-of-living-alone.md)
 - [Section 68: Administration of veterans’ pensions](sections/0068-administration-of-veterans-pensions.md)
 - [Section 69: Delegation of Secretary’s powers](sections/0069-delegation-of-secretarys-powers.md)
 
@@ -254,8 +255,8 @@
 - [Section 74R: Effect on other benefits](sections/0074r-effect-on-other-benefits.md)
 - [Section 74S: Application of this Act and Social Security Act 1964](sections/0074s-application-of-this-act-and-social-security-act-1964.md)
 - [Section 74T: Certain former economic pensioners may be paid up to the full rate of veteran’s pension overseas](sections/0074t-certain-former-economic-pensioners-may-be-paid-up-to-the-full-rate-of.md)
-- [Section 74U: Living alone payments](sections/0074u-living-alone-payments.md)
-- [Section 74V: Commencement of living alone payments](sections/0074v-commencement-of-living-alone-payments.md)
+- [Section 74U: Living alone payments](sections/0074u-living-alone-payments.md) *(repealed)*
+- [Section 74V: Commencement of living alone payments](sections/0074v-commencement-of-living-alone-payments.md) *(repealed)*
 - [Section 74W: Transitional provision for existing veteran’s pension entitlements](sections/0074w-transitional-provision-for-existing-veterans-pension-entitlements.md)
 - [Section 75: Lump sum payment on death of wife of war veteran](sections/0075-lump-sum-payment-on-death-of-wife-of-war-veteran.md) *(repealed)*
 

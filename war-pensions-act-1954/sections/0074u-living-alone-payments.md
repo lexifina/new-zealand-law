@@ -1,35 +1,7 @@
 # Section 74U: Living alone payments
 
-- **(1)** Any single person who receives a veteran’s pension and who is living alone in his or her principal place of residence is entitled to receive a living alone payment.
-
-- **(2)** The living alone payment is included in the appropriate rate specified in clause 1(a) of Schedule 11.
-
-- **(3)** A person is considered to be living alone only if he or she—
-
-  - **(a)** occupies a principal place of residence that is referred to in subsection (4); and
-
-  - **(b)** does not share that residence with any person of, or over the age of, 18 years, other than—
-
-    - **(i)** a dependent child of or over that age; or
-
-    - **(ii)** a temporary visitor who stays less than 13 weeks in any period of 26 weeks.
-
-- **(4)** The principal places of residence are—
-
-  - **(a)** a house or flat; or
-
-  - **(b)** a boat or craft moored within—
-
-    - **(i)** the territorial sea of New Zealand or any internal waters of New Zealand, whether or not it is from time to time travelling within that sea or any of those waters; or
-
-    - **(ii)** any waters within New Zealand, being any lake, estuary, lagoon, river, stream, creek, or other waters, whether or not it is from time to time travelling within any of those waters; or
-
-  - **(c)** a hotel room, motel unit, room in a licensed boarding-house, or unit of accommodation in a caravan park.
-
-- **(5)** In this section, **territorial sea of New Zealand** and **internal waters** have the same meanings as in the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
+*[repealed]*
 
 ## History
 
-- Section 74U: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 74U(1): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74U(3)(b): amended, on 1 July 2006, by section 7 of the War Pensions Amendment Act 2006 (2006 No 32).
+- Section 74U: repealed, on 2 September 2013, by section 24 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).

@@ -30,6 +30,8 @@
 
   **Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran’s pension and his or her spouse or civil union partner or de facto partner in excess of $100 per week
 
+  **living alone**, in relation to a single person, has the meaning given to it by section 67A
+
   **New Zealand superannuation** means New Zealand superannuation paid or payable under the New Zealand Superannuation and Retirement Income Act 2001
 
   **ordinarily resident**, in relation to any person, does not include being unlawfully resident in New Zealand
@@ -39,6 +41,10 @@
   **Secretary** means the Secretary for War Pensions; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Secretary
 
   **single** means not married or in a civil union or a de facto relationship
+
+  **single living alone rate** means the rate of a veteran's pension specified in clause 1(a) of Schedule 11 that is payable to a single person who is living alone
+
+  **single sharing accommodation rate** means the rate of a veteran's pension specified in clause 1(b) of Schedule 11 that is payable to a single person who is not living alone
 
   **spouse** means the husband or wife of an applicant or person in receipt of a veteran’s pension, as the case may require.
 
@@ -55,6 +61,9 @@
 - Section 67(1) *Income Test 3*: amended, on 27 September 2010, by section 4 of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
 - Section 67(1) *Income Test 3*: amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) *Income Test 3*: amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 67(1) *living alone*: inserted, on 2 September 2013, by section 18 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 67(1) *New Zealand superannuation*: amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 67(1) *partner*: inserted, on 1 July 2006, by section 4 of the War Pensions Amendment Act 2006 (2006 No 32).
 - Section 67(1) *single*: substituted, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 67(1) *single living alone rate*: inserted, on 2 September 2013, by section 18 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 67(1) *single sharing accommodation rate*: inserted, on 2 September 2013, by section 18 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
