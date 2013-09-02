@@ -30,7 +30,7 @@
 
     - **(ia)**
 
-    - **(ii)** a living alone payment payable under the New Zealand Superannuation and Retirement Income Act 2001 and a living alone payment payable under Part 6 of the War Pensions Act 1954:
+    - **(ii)**
 
     - **(iia)** an incentive payment, a youth payment, and a young parent payment:
 
@@ -686,8 +686,7 @@
 - Section 3(1) *benefit* paragraph (b)(i): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) *benefit* paragraph (b)(i): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) *benefit* paragraph (b)(ia): repealed, on 15 April 2005, by section 3(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 3(1) *benefit* paragraph (b)(ii): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 3(1) *benefit* paragraph (b)(ii): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 3(1) *benefit* paragraph (b)(ii): repealed, on 2 September 2013, by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 3(1) *benefit* paragraph (b)(iia): inserted, on 20 August 2012, by section 5(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *benefit* paragraph (b)(iii): replaced, on 1 July 1993, by section 2(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) *benefit* paragraph (b)(iv): replaced, on 1 September 1998, by section 11(2) of the Social Security Amendment Act 1998 (1998 No 19).
