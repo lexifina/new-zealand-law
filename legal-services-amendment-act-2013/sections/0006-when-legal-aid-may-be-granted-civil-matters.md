@@ -18,4 +18,4 @@
 
     - **(b)** the application made by the applicant does not come within any of paragraphs (b) to (d) and (f) to (h) of the definition of specified application in section 4(1).
 
-- **(3)** Section 10(6)(c) is repealed.
+- **(3)** Section 10(6)﻿(c) is repealed.

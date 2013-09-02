@@ -4,9 +4,7 @@
 
   - **(c)** the provider takes an unauthorised payment from or in respect of a person in relation to any legal aid service or specified legal service provided to that person:
 
-  .
-
-- **(2)** Section 103(4)(a) is amended by inserting or will be deemed to have received it by virtue of section 115(2) after receive the notice.
+- **(2)** Section 103(4)﻿(a) is amended by inserting or will be deemed to have received it by virtue of section 115(2) after receive the notice.
 
 - **(3)** Section 103 is amended by adding the following subsection:
 

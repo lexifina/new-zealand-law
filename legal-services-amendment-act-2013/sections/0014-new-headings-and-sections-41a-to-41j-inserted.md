@@ -1,6 +1,6 @@
 # Section 14: New headings and sections 41A to 41J inserted
 
-The following headings and sections are inserted after section 41:
+The following headings and sections are inserted after section 41:
 
 ### Deduction notices
 
@@ -138,7 +138,7 @@ In any case where a third party deducts, under a deduction notice, any money pay
 
 - **(2)** For the purposes of this section, the aided person's net ordinary weekly pay for a week is the balance left after deducting from the aided person's ordinary weekly pay (as defined in section 8 of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the Income Tax Act 2007 if that ordinary weekly pay were the only salary or wages paid to the aided person by the employer in respect of a week.
 
-- **(3)** For the purposes of this section, where deductions are required to be made from a payment of a kind described in any of paragraphs (b) to (d) of the definition of payment in section 41A, then—
+- **(3)** For the purposes of this section, where deductions are required to be made from a payment of a kind described in any of paragraphs (b) to (d) of the definition of payment in section 41A, then—
 
   - **(a)** the payment is deemed to be salary or wages; and
 
@@ -169,5 +169,3 @@ In any case where a third party deducts, under a deduction notice, any money pay
 The provisions of section 115 apply to a deduction notice given to a third party under section 41B except that if the third party is an agency, such as a business, government department, Crown entity or other instrument of the Crown, the notice may be left at, or posted to, the head office of the agency or to the office of the agency responsible for making the payment to which the deduction notice relates.
 
 ### Decisions not to recover debt, write-offs, and refunds
-
-.

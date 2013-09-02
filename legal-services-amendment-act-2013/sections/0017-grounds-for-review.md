@@ -2,9 +2,7 @@
 
 - **(1)** Section 52(2) is amended by inserting the following paragraph after paragraph (d):
 
-  - **(da)** any decision to depart from, or to refuse to depart from, fees prescribed by regulations under section 114(1)(cc):
-
-  .
+  - **(da)** any decision to depart from, or to refuse to depart from, fees prescribed by regulations under section 114(1)﻿(cc):
 
 - **(2)** Section 52 is amended by inserting the following subsection after subsection (3):
 

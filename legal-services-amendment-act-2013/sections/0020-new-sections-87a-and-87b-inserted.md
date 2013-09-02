@@ -22,7 +22,7 @@ The following sections are inserted after section 87:
 
     - **(ii)** the perception of, or any actual, conflict of interest or other impropriety.
 
-- **(2)** If there are 2 or more Deputy Review Authorities, the Review Authority must nominate 1 Deputy Review Authority (the **nominated deputy**) to exercise the power under subsection (1)(c) and that nominated deputy may then exercise that power when the Review Authority is absent from duty (for any reason) or when there is a vacancy in the office of the Review Authority.
+- **(2)** If there are 2 or more Deputy Review Authorities, the Review Authority must nominate 1 Deputy Review Authority (the **nominated deputy**) to exercise the power under subsection (1)﻿(c) and that nominated deputy may then exercise that power when the Review Authority is absent from duty (for any reason) or when there is a vacancy in the office of the Review Authority.
 
 - **(3)** A nomination—
 
@@ -36,6 +36,6 @@ The following sections are inserted after section 87:
 
   - **(a)** that Deputy Review Authority is the nominated deputy; or
 
-  - **(b)** the decision has been, or is part of a class of decision that has been, assigned to that Deputy Review Authority under subsection (1)(c).
+  - **(b)** the decision has been, or is part of a class of decision that has been, assigned to that Deputy Review Authority under subsection (1)﻿(c).
 
-- **(5)** The fact that a Deputy Review Authority purports to exercise or perform, or to have exercised or performed, any function, duty, or power under this section or under an assignment under subsection (1)(c) or under a nomination under subsection (2) is, in the absence of proof to the contrary, sufficient evidence of the person’s authority to do so.
+- **(5)** The fact that a Deputy Review Authority purports to exercise or perform, or to have exercised or performed, any function, duty, or power under this section or under an assignment under subsection (1)﻿(c) or under a nomination under subsection (2) is, in the absence of proof to the contrary, sufficient evidence of the person’s authority to do so.

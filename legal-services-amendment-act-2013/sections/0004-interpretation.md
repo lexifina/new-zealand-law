@@ -18,7 +18,7 @@
 
     - **(i)** an inquest held by a coroner for the purposes of Part 3 of the Coroners Act 2006; or
 
-    - **(ii)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)(i)) that concerns an offender and is a hearing at which the victim may appear as of right or with the Board’s leave; or
+    - **(ii)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)﻿(i)) that concerns an offender and is a hearing at which the victim may appear as of right or with the Board’s leave; or
 
     - **(iii)** any victims' claims proceedings; or
 
@@ -30,8 +30,6 @@
 
   - **(g)** in respect of a proceeding under Part 2 or 3A of the Children, Young Persons, and Their Families Act 1989; or
 
-  - **(h)** in respect of a proceeding that is specified in section 7(1)(j) to (n) and that involves, or is connected with, the recognition of a person as a refugee or protected person
+  - **(h)** in respect of a proceeding that is specified in section 7(1)﻿(j) to (n) and that involves, or is connected with, the recognition of a person as a refugee or protected person
 
   **user charge** means the amount that aided persons are required to pay by section 18A
-
-  .

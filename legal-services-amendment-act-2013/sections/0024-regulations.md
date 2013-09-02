@@ -14,13 +14,9 @@
 
   - **(cd)** prescribing criteria for the purposes of any authorisation that the Commissioner is empowered to give under paragraph (cc):
 
-  .
-
 - **(2)** Section 114(1) is amended by inserting the following paragraph after paragraph (e):
 
   - **(ea)** prescribing the amount of the user charge, including different amounts for user charges relating to different classes of proceeding:
-
-  .
 
 - **(3)** Section 114(1) is amended by inserting the following paragraph after paragraph (i):
 
@@ -30,15 +26,11 @@
 
   - **(k)** prescribing the way or ways in which the interest under section 40 is to be calculated and, in particular and without limitation, the rate or rates of interest, the periods during which interest accrues, and the circumstances in which, and the intervals at which, interest is compounded:
 
-  .
-
-- **(5)** Section 114(1)(o)(ii) is amended by inserting or 18A after section 18.
+- **(5)** Section 114(1)﻿(o)﻿(ii) is amended by inserting or 18A after section 18.
 
 - **(6)** Section 114(1) is amended by repealing paragraph (w) and substituting the following paragraph:
 
   - **(w)** prescribing the time frame or time frames in which claims for payment for legal aid services or specified legal services may be made, and different time frames may be prescribed for different classes, stages, or levels of complexity of services provided:
-
-  .
 
 - **(7)** Section 114(2) is amended by inserting including the calculation of interest, after calculating amounts,.
 
