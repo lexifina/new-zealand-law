@@ -14,6 +14,18 @@
 
   - **(c)** prescribing for the purposes of section 23(4) the amount of the maximum grant to be specified for every grant of legal aid in respect of victims' claims proceedings:
 
+  - **(ca)** prescribing fees, whether by specifying amounts or providing for 1 or more methods of calculating amounts, for items of work undertaken by providers for the purposes of proceedings (other than victims' claims proceedings) described in the regulations, which fees may differ depending on factors stated in the regulations, including, without limitation, 1 or more of the following:
+
+    - **(i)** the subject matter of the proceeding:
+
+    - **(ii)** the court or tribunal in which the proceeding or an application or a matter in the proceeding is to be determined:
+
+  - **(cb)** exempting, in accordance with subsection (8), any class of proceeding from any specified regulation made under paragraph (ca):
+
+  - **(cc)** providing for the Commissioner to authorise fees that depart from the fees prescribed under paragraph (ca) if, and only if, criteria prescribed under paragraph (cd) apply:
+
+  - **(cd)** prescribing criteria for the purposes of any authorisation that the Commissioner is empowered to give under paragraph (cc):
+
   - **(d)** determining whether a person is eligible for legal aid by—
 
     - **(i)** prescribing maximum levels of income and disposable capital:
@@ -21,6 +33,8 @@
     - **(ii)** prescribing a method of assessing financial means:
 
   - **(e)** prescribing allowances for use in calculating a person's disposable capital:
+
+  - **(ea)** prescribing the amount of the user charge, including different amounts for user charges relating to different classes of proceeding:
 
   - **(f)** prescribing deductions that may be made from the cost of services for the purpose of determining the repayment payable by an aided person under a grant of legal aid:
 
@@ -40,9 +54,11 @@
 
   - **(i)** prescribing matters relating to the way in which the Commissioner administers charges, including prescribing maximum rates of interest that may be charged:
 
+  - **(ia)** specifying kinds of expenses or payments for the purposes of section 33(d):
+
   - **(j)** prescribing amounts or methods for calculating the cost of services:
 
-  - **(k)** prescribing the rate of interest that may be charged for the purposes of section 40:
+  - **(k)** prescribing the way or ways in which the interest under section 40 is to be calculated and, in particular and without limitation, the rate or rates of interest, the periods during which interest accrues, and the circumstances in which, and the intervals at which, interest is compounded:
 
   - **(l)** increasing, or prescribing a method for increasing, the maximum amount of income or disposable capital for the purposes of determining a person's eligibility for legal aid:
 
@@ -54,7 +70,7 @@
 
     - **(i)** section 10(2) and (4)(a) and (b):
 
-    - **(ii)** section 18:
+    - **(ii)** section 18 or 18A:
 
   - **(p)** in relation to an approval to provide legal aid services or specified legal services,—
 
@@ -86,13 +102,13 @@
 
   - **(v)** prescribing transitional or savings provisions relating to the coming into force of this Act:
 
-  - **(w)** prescribing the time frame in which a claim for payment for legal aid services or specified legal services may be made:
+  - **(w)** prescribing the time frame or time frames in which claims for payment for legal aid services or specified legal services may be made, and different time frames may be prescribed for different classes, stages, or levels of complexity of services provided:
 
   - **(x)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 ### Regulations prescribing amounts
 
-- **(2)** When prescribing amounts, or methods of calculating amounts, regulations made under this section may—
+- **(2)** When prescribing amounts, or methods of calculating amounts, including the calculation of interest, regulations made under this section may—
 
   - **(a)** distinguish between applicants for legal aid on any grounds, for example, the type of proceedings to which the application relates, or the level of income or disposable capital of the applicant; or
 
@@ -110,15 +126,11 @@
 
   - **(b)** any dependent children, and the number of dependent children.
 
-- **(5)** If regulations made under subsection (1) prescribe maximum levels of income and disposable capital for the purpose of determining an applicant's eligibility for legal aid, the limits so prescribed must be adjusted, by regulations made under subsection (1), by an amount equal to the percentage movement referred to in paragraph (a) or (b), as the case requires, if—
+- **(5)**
 
-  - **(a)** the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index from that applying on the date that this Act comes into force is 5% or more:
+- **(6)**
 
-  - **(b)** the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index from that applying on the date when the requirement to make the immediately preceding adjustment under this subsection arose is 5% or more.
-
-- **(6)** For the purposes of any adjustment required under subsection (5), the amount of any increase must be rounded up to the nearest whole dollar amount, but any subsequent adjustment must be calculated on the amount of the increase without the rounding.
-
-- **(7)** Any adjustment required by subsection (5) contained in regulations made under subsection (1) takes effect on the first day of April following the making of those regulations.
+- **(7)**
 
 ### Regulations exempting class of person or proceedings
 
@@ -135,3 +147,19 @@
 - **(9)** Any transitional or savings provisions prescribed in regulations made under subsection (1)(v) are in addition to the provisions of sections 117 to 137.
 
 - **(10)** All regulations made under subsection (1)(v) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
+
+## History
+
+- Section 114(1)(ca): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(cb): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(cc): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(cd): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(ea): inserted, on 2 September 2013, by section 24(2) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(ia): inserted, on 2 September 2013, by section 24(3) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(k): replaced, on 2 September 2013, by section 24(4) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(o)(ii): amended, on 2 September 2013, by section 24(5) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(w): replaced, on 2 September 2013, by section 24(6) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(2): amended, on 2 September 2013, by section 24(7) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(5): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(6): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(7): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).

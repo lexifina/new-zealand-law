@@ -2,7 +2,7 @@
 
 - **(1)** The Secretary may give a person approval to provide 1 or more legal aid services or specified legal services if the Secretary is satisfied that the person meets the criteria prescribed in regulations.
 
-- **(2)** The Secretary may impose any conditions on the approval.
+- **(2)** The Secretary may impose conditions on the approval.
   The conditions that may be imposed are those prescribed in regulations.
 
 - **(3)** The approval—
@@ -28,3 +28,7 @@
 - **(6)** Subsections (2) and (3) apply to a temporary approval as if it were an approval.
 
 - **(7)** The Secretary must, after giving an approval or temporary approval, give a copy of it to the New Zealand Law Society.
+
+## History
+
+- Section 77(2): amended, on 2 September 2013, by section 18 of the Legal Services Amendment Act 2013 (2013 No 43).

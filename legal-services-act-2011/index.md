@@ -32,8 +32,10 @@
 - [Section 14: Application for grant of legal aid](sections/0014-application-for-grant-of-legal-aid.md)
 - [Section 15: Special provisions relating to minors and mentally disordered persons](sections/0015-special-provisions-relating-to-minors-and-mentally-disordered-persons.md)
 - [Section 16: Decision on application for legal aid](sections/0016-decision-on-application-for-legal-aid.md)
+- [Section 16A: Use of automated electronic systems for certain grants of legal aid](sections/0016a-use-of-automated-electronic-systems-for-certain-grants-of-legal-aid.md)
 - [Section 17: Commissioner must notify applicant when legal aid declined](sections/0017-commissioner-must-notify-applicant-when-legal-aid-declined.md)
 - [Section 18: Conditions on grant of legal aid](sections/0018-conditions-on-grant-of-legal-aid.md)
+- [Section 18A: User charge payable by aided person](sections/0018a-user-charge-payable-by-aided-person.md)
 - [Section 19: Special provisions about conditions on grants to persons involved in proceedings under Domestic Violence Act 1995](sections/0019-special-provisions-about-conditions-on-grants-to-persons-involved-in-p.md)
 - [Section 20: Interim repayments payable](sections/0020-interim-repayments-payable.md)
 - [Section 21: Amount of repayment payable](sections/0021-amount-of-repayment-payable.md)
@@ -54,8 +56,12 @@
 
 #### Subpart 4: How Commissioner may enforce conditions of grant
 
+> Heading: inserted, on 2 September 2013, by section 14 of the Legal Services Amendment Act 2013 (2013 No 43).
+
+> Heading: inserted, on 2 September 2013, by section 14 of the Legal Services Amendment Act 2013 (2013 No 43).
+
 - [Section 33: Amount payable by aided person to Commissioner](sections/0033-amount-payable-by-aided-person-to-commissioner.md)
-- [Section 34: Amounts payable under conditions of grant are debts due to Commissioner](sections/0034-amounts-payable-under-conditions-of-grant-are-debts-due-to-commissione.md)
+- [Section 34: Amounts payable in respect of grant are debts due to Commissioner](sections/0034-amounts-payable-in-respect-of-grant-are-debts-due-to-commissioner.md)
 - [Section 35: Commissioner may adjust rate of payment of debt, etc](sections/0035-commissioner-may-adjust-rate-of-payment-of-debt-etc.md)
 - [Section 36: Charges on proceeds of proceedings](sections/0036-charges-on-proceeds-of-proceedings.md)
 - [Section 37: Commissioner may exempt property from charge](sections/0037-commissioner-may-exempt-property-from-charge.md)
@@ -63,6 +69,22 @@
 - [Section 39: Enforcement of charge](sections/0039-enforcement-of-charge.md)
 - [Section 40: Interest on unpaid legal aid debt](sections/0040-interest-on-unpaid-legal-aid-debt.md)
 - [Section 41: Aided person to enforce judgment or out-of-court settlement](sections/0041-aided-person-to-enforce-judgment-or-out-of-court-settlement.md)
+
+*Deduction notices*
+
+- [Section 41A: Interpretation](sections/0041a-interpretation.md)
+- [Section 41B: Deduction of overdue amounts](sections/0041b-deduction-of-overdue-amounts.md)
+- [Section 41C: Issue of deduction notice to State sector employer](sections/0041c-issue-of-deduction-notice-to-state-sector-employer.md)
+- [Section 41D: Discharge of obligation](sections/0041d-discharge-of-obligation.md)
+- [Section 41E: Deduction notices issued to banks](sections/0041e-deduction-notices-issued-to-banks.md)
+- [Section 41F: Making of deductions](sections/0041f-making-of-deductions.md)
+- [Section 41G: Offences in relation to deduction notices](sections/0041g-offences-in-relation-to-deduction-notices.md)
+- [Section 41H: Protected earnings](sections/0041h-protected-earnings.md)
+- [Section 41I: Penalty for late deductions](sections/0041i-penalty-for-late-deductions.md)
+- [Section 41J: Notices given to third parties](sections/0041j-notices-given-to-third-parties.md)
+
+*Decisions not to recover debt, write-offs, and refunds*
+
 - [Section 42: Commissioner may decide not to recover debt in certain circumstances](sections/0042-commissioner-may-decide-not-to-recover-debt-in-certain-circumstances.md)
 - [Section 43: Commissioner may write off amounts payable](sections/0043-commissioner-may-write-off-amounts-payable.md)
 - [Section 44: Commissioner to refund excess payments](sections/0044-commissioner-to-refund-excess-payments.md)
@@ -151,6 +173,8 @@
 - [Section 85: Function of Review Authority](sections/0085-function-of-review-authority.md)
 - [Section 86: Decisions of Review Authority](sections/0086-decisions-of-review-authority.md)
 - [Section 87: Further provisions in Schedule 3](sections/0087-further-provisions-in-schedule-3.md)
+- [Section 87A: Deputy Review Authority](sections/0087a-deputy-review-authority.md)
+- [Section 87B: Scope of functions of Deputy Review Authority](sections/0087b-scope-of-functions-of-deputy-review-authority.md)
 
 *Quality assurance checks*
 

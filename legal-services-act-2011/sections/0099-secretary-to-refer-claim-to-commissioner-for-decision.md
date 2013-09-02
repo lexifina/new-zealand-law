@@ -16,12 +16,21 @@
 
   - **(b)** an aided person has requested an examination of the cost of services under section 90.
 
-- **(4)** The Commissioner may decline some or all of a claim on any 1 or more of the following grounds:
+- **(4)** The Commissioner must decline—
 
-  - **(a)** the claim exceeds the maximum grant specified in the grant:
+  - **(a)** any claim to the extent that it exceeds the maximum grant specified in the grant; and
 
-  - **(b)** the claim or part of a claim is for disbursements of a type not approved for payment by the Commissioner:
+  - **(b)** where a claim or part of a claim is for, or is determined by the Commissioner to be for, work of a kind for which a fee is prescribed by regulations pursuant to section 114(1)(ca) or authorised pursuant to section 114(1)(cc), so much of that claim as exceeds the fee so prescribed or authorised; and
 
-  - **(c)** an examination of the claim or part of a claim under subsection (2) has determined that the claim is excessive or inaccurate:
+  - **(c)** any claim to the extent to which it is for a disbursement of a type not approved for payment by the Commissioner; and
 
-  - **(d)** the claim was not made in accordance with the time frame referred to in section 98.
+  - **(d)** any claim or any part of a claim that has been determined to be excessive or inaccurate by an examination under subsection (2); and
+
+  - **(e)** if the user charge has not been paid by the aided person, an amount of the claim that is the equivalent of that charge.
+
+- **(5)** The Commissioner may decline any claim that was not made in accordance with the time frame referred to in section 98.
+
+## History
+
+- Section 99(4): replaced, on 2 September 2013, by section 22 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 99(5): inserted, on 2 September 2013, by section 22 of the Legal Services Amendment Act 2013 (2013 No 43).

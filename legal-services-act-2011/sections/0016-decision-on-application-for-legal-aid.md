@@ -33,3 +33,9 @@
     - **(ii)** section 32 applies to it with any necessary modifications and a reference to withdrawal of legal aid under that section must be read as a reference to the grant ceasing.
 
 - **(4)** This section does not apply to applications under section 47 for legal aid in respect of certain proceedings before the Waitangi Tribunal.
+
+- **(5)** This section is subject to section 16A.
+
+## History
+
+- Section 16(5): inserted, on 2 September 2013, by section 7 of the Legal Services Amendment Act 2013 (2013 No 43).

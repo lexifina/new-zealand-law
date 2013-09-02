@@ -18,20 +18,16 @@
 
 - **(7)** This section does not apply to—
 
-  - **(a)** applications for legal aid under section 47 in respect of certain proceedings before the Waitangi Tribunal; or
+  - **(a)** applications for legal aid that come within any of paragraphs (a) to (e)(ii) of the definition of specified application in section 4(1); or
 
-  - **(b)** applications for legal aid by the patient or proposed patient in proceedings under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+  - **(b)** applications for legal aid by a person of a class specified in regulations as exempted from the application of this section; or
 
-  - **(c)** applications for legal aid by the care recipient or proposed care recipient in proceedings under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
+  - **(c)** applications for legal aid in respect of a proceeding of a class specified in regulations as exempted from the application of this section; or
 
-  - **(d)** applications for legal aid by a victim in respect of—
+  - **(d)** a grant made in the manner authorised by section 16A(1); or
 
-    - **(i)** an inquest held by a coroner for the purposes of Part 3 of the Coroners Act 2006; or
+  - **(e)** applications for legal aid by a person who is charged with or convicted of a prescribed offence and to whom section 9(2) does not apply.
 
-    - **(ii)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)(i)) that concerns an offender and is a hearing at which the victim may appear as of right or with the Board's leave; or
+## History
 
-  - **(e)** applications for legal aid by a person of a class specified in regulations as exempted from the application of this section; or
-
-  - **(f)** applications for legal aid in respect of a proceeding of a class specified in regulations as exempted from the application of this section; or
-
-  - **(g)** applications for legal aid by a person who is charged with or convicted of a prescribed offence and to whom section 9(2) does not apply.
+- Section 18(7): replaced, on 2 September 2013, by section 9 of the Legal Services Amendment Act 2013 (2013 No 43).
