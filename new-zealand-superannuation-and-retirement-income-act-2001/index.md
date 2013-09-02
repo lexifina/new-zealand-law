@@ -8,11 +8,14 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation of Part 1 and Schedule 1](sections/0004-interpretation-of-part-1-and-schedule-1.md)
+- [Section 4A: Meaning of living alone](sections/0004a-meaning-of-living-alone.md)
 - [Section 5: Interpretation of Parts 2 and 3 and Schedule 3](sections/0005-interpretation-of-parts-2-and-3-and-schedule-3.md)
 - [Section 5A: Interpretation of Part 4 and Schedule 6](sections/0005a-interpretation-of-part-4-and-schedule-6.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 1: Entitlements to New Zealand superannuation
+
+> Heading: repealed, on 2 September 2013, by section 6 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 
 *Standard New Zealand superannuation entitlements*
@@ -26,8 +29,8 @@
 
 *Living alone payments*
 
-- [Section 13: Living alone payments](sections/0013-living-alone-payments.md)
-- [Section 14: Commencement of living alone payments](sections/0014-commencement-of-living-alone-payments.md)
+- [Section 13: Living alone payments](sections/0013-living-alone-payments.md) *(repealed)*
+- [Section 14: Commencement of living alone payments](sections/0014-commencement-of-living-alone-payments.md) *(repealed)*
 
 *Annual adjustment of New Zealand superannuation*
 
@@ -37,7 +40,7 @@
 *Non-standard New Zealand superannuation entitlements*
 
 - [Section 17: Entitlement to benefits for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0017-entitlement-to-benefits-for-spouses-or-partners-of-persons-in-long-ter.md)
-- [Section 18: Living alone rate of payment for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0018-living-alone-rate-of-payment-for-spouses-or-partners-of-persons-in-lon.md)
+- [Section 18: Single living alone rate for spouses or partners of persons in long-term residential care in hospital or rest home](sections/0018-single-living-alone-rate-for-spouses-or-partners-of-persons-in-long-te.md)
 - [Section 19: Hospital rates of New Zealand superannuation](sections/0019-hospital-rates-of-new-zealand-superannuation.md)
 - [Section 20: Special disability allowance](sections/0020-special-disability-allowance.md)
 

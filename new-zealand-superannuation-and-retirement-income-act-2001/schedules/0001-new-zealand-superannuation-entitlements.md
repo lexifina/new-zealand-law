@@ -6,8 +6,8 @@ The following rates are before deduction of tax:
 
 |  |  |  | *$* |
 | --- | --- | --- | --- |
-| 1 | (a)to a single person who has been granted a living alone payment under section 13 |  | $410.32 a week |
-|  | (b)to a single person who has not been granted a living alone payment under section 13 |  | $377.05 a week |
+| 1 | (a)to a person at the single living alone rate |  | $410.32 a week |
+|  | (b)to a person at the single sharing accommodation rate |  | $377.05 a week |
 |  | (c)to a person who is married or in a civil union or in a de facto relationship |  | $310.34 a week |
 | 2Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |  |
 |  | (a)to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 |  | $620.68 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
@@ -15,11 +15,15 @@ The following rates are before deduction of tax:
 | 3Hospital rate payable under section 19 to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in section 24B of the Tax Administration Act 1994) is equal to $42.64 a week |  |
 | 4Rate of special disability allowance under section 20 |  | $37.76 a week |  |
 
+> Schedule 1 clause 1(a) : amended, on 2 September 2013, by section 11(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+
 > Schedule 1 clause 1(a): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by clause 6(2) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 > Schedule 1 clause 1(a): amended, on 1 April 2013, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 > Schedule 1 clause 1(a): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+
+> Schedule 1 clause 1(b) : amended, on 2 September 2013, by section 11(2) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 > Schedule 1 clause 1(b): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by clause 6(2) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
