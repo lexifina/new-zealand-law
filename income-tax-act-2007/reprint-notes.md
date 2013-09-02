@@ -29,6 +29,8 @@ Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 86, 97, 114, 129, 138
 
+Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16
+
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 5
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88):

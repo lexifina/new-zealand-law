@@ -10,7 +10,7 @@
 
   - **(c)** an income-tested benefit:
 
-  - **(d)** a living alone payment:
+  - **(d)**
 
   - **(e)** a New Zealand superannuation payment:
 
@@ -60,16 +60,18 @@
 
   - **(b)** does not include a payment made to the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant.
 
-*Defined in this Act: accident compensation payment, amount, chief executive of the administering department, education grant, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, pension, personal service rehabilitation payment, veteran’s pension, year*
+*Defined in this Act: accident compensation payment, amount, chief executive of the administering department, education grant, income, income-tested benefit, New Zealand superannuation, pay, pension, personal service rehabilitation payment, veteran’s pension, year*
 
 ## History
 
-- Section CF 1(2)(a) *accident compensation payment*: amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section CF 1(2)(b) *accident compensation payment*: amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section CF 1(2)(f) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(f) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CF 1(2)(g) *accident compensation payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(g) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CF 1(2)(h) *accident compensation payment*: added (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(h) *accident compensation payment*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1(2) *accident compensation payment* paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CF 1(2) *accident compensation payment* paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CF 1(2) *accident compensation payment* paragraph (f): substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2) *accident compensation payment* paragraph (f): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1(2) *accident compensation payment* paragraph (g): substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2) *accident compensation payment* paragraph (g): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1(2) *accident compensation payment* paragraph (h): added (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2) *accident compensation payment* paragraph (h): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

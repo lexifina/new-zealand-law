@@ -70,7 +70,7 @@
 
   - **(bc)** New Zealand superannuation, other than New Zealand superannuation paid under section 26(2)(b) of the New Zealand Superannuation and Retirement Income Act 2001:
 
-  - **(bd)** a living alone payment:
+  - **(bd)**
 
   - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections.
 
@@ -86,7 +86,7 @@
 
 - **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
 
-*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
+*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
 
 ## History
 
@@ -105,7 +105,7 @@
 - Section RD 5(6)(b): substituted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bc): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 5(6)(bd): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(bd): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 122(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -114,3 +114,4 @@
 - Section RD 5(9): added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
