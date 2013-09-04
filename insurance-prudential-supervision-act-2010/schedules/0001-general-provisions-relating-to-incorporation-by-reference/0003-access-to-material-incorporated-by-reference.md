@@ -2,7 +2,7 @@
 
 - **(1)** The Bank—
 
-  - **(a)** must make copies of all material incorporated by reference in a solvency standard available for inspection during normal working hours at the head office of the Bank; and
+  - **(a)** must make copies of all material incorporated by reference in a specified instrument available for inspection during normal working hours at the head office of the Bank; and
 
   - **(b)** must make copies of the material available for purchase at a reasonable price from the head office of the Bank; and
 
@@ -10,6 +10,13 @@
 
   - **(d)** must give notice in the *Gazette* of how the material is available for inspection and purchase.
 
-- **(2)** Subclause (1) applies to material when it is first incorporated into a solvency standard, and to any subsequent amendment or replacement of material that is incorporated into the standard.
+- **(2)** Subclause (1) applies to material when it is first incorporated into a specified instrument, and to any subsequent amendment or replacement of material that is incorporated into the instrument.
 
-- **(3)** A failure to comply with this clause does not invalidate a solvency standard.
+- **(3)** A failure to comply with this clause does not invalidate a specified instrument.
+
+## History
+
+- Schedule 1 clause 3(1)(a): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 3(2): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 3(2): amended, on 4 September 2013, by section 17(6) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 3(3): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

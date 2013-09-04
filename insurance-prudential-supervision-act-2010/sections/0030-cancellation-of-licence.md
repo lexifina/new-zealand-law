@@ -24,7 +24,7 @@
 
   - **(b)** the licensed insurer has no liabilities under any contracts of insurance in respect of insurance business carried on by it in New Zealand.
 
-- **(2)** The Bank must not, in the case of subsection (1)(a)(i) to (vi), cancel a licence unless—
+- **(2)** The Bank must not, in the case of subsection (1)(a)(ii) to (vi), cancel a licence unless—
 
   - **(a)** the Bank sends notice of the Bank's intention to cancel the licence to the insurer; and
 
@@ -45,3 +45,7 @@
   - **(a)** in 1 or more daily newspapers circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
 
   - **(b)** on the Bank's Internet site.
+
+## History
+
+- Section 30(2): amended, on 4 September 2013, by section 6 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

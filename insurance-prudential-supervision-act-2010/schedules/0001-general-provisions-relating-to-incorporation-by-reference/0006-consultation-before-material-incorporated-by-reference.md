@@ -2,9 +2,9 @@
 
 - **(1)** This clause applies if—
 
-  - **(a)** the Bank proposes to incorporate material by reference into any solvency standard; or
+  - **(a)** the Bank proposes to incorporate material by reference into any specified instrument; or
 
-  - **(b)** the Bank proposes to issue a solvency standard adopting amended or replacement material.
+  - **(b)** the Bank proposes to issue a specified instrument adopting amended or replacement material.
 
 - **(2)** If any of the things referred to in subclause (1) are proposed, the Bank—
 
@@ -20,4 +20,10 @@
 
   - **(f)** must consider any comments made within the time allowed.
 
-- **(3)** A failure to comply with this clause does not invalidate a solvency standard.
+- **(3)** A failure to comply with this clause does not invalidate a specified instrument.
+
+## History
+
+- Schedule 1 clause 6(1)(a): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 6(1)(b): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 6(3): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

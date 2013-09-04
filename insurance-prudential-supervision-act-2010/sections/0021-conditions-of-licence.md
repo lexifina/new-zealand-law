@@ -18,7 +18,13 @@
 
     - **(ii)** a condition that specifies an amount of insurance business in New Zealand that the insurer must have within a specified period (whether that amount is defined in terms of premium revenue, amount of insurance liability, a combination of premium revenue and amount of insurance liability, or in any other way):
 
-  - **(f)** a condition that requires the licensed insurer or the directors of the insurer (or both) to certify that any conditions have been complied with (being certification that is given at the time or times and in the manner specified in the condition):
+  - **(f)** a condition that requires the licensed insurer or the directors of the insurer (or both) to certify that 1 or more of the following have been complied with (being certification that is given at the time or times and in the manner specified in the condition):
+
+    - **(i)** any conditions of the licence:
+
+    - **(ii)** any requirements of this Act or the regulations:
+
+    - **(iii)** any requirements of any other enactment imposed on the insurer as a licensed insurer (for example, financial reporting obligations):
 
   - **(g)** a condition that requires a certificate given under paragraph (f) to be verified by the appointed actuary or another person specified in the condition (being verification that is given at the time or times and in the manner specified in the condition):
 
@@ -31,3 +37,7 @@
   - **(a)** specify the amount of the solvency margin; or
 
   - **(b)** set the level of the solvency margin by means of a ratio, percentage of another amount, or in any other way.
+
+## History
+
+- Section 21(2)(f): replaced, on 4 September 2013, by section 4 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

@@ -32,7 +32,7 @@
 
   - **(i)** prescribing types of risk for the purposes of section 73:
 
-  - **(j)** prescribing auditing and registration requirements in respect of interim financial statements referred to in section 81:
+  - **(j)** prescribing auditing and registration requirements in respect of interim financial information referred to in section 81:
 
   - **(k)** declaring a class or classes of contracts not to be life policies for the purposes of section 84:
 
@@ -74,7 +74,7 @@
 
   - **(u)** prescribing fees payable in respect of any matter under this Act or the manner in which fees may be calculated:
 
-  - **(v)** prescribing procedures, requirements, and other matters for the register kept under section 226, including matters relating to the operation of that register, access to that register, and the location of, and hours of access to, that register:
+  - **(v)** prescribing procedures, requirements, and other matters for the register kept under section 54A or 226, including matters relating to the operation of that register, access to that register, and the location of, and hours of access to, that register:
 
   - **(w)** prescribing transitional or savings provisions relating to the coming into force of subpart 3 of Part 2 (in addition to any other transitional provisions in this Act):
 
@@ -95,3 +95,8 @@
 - **(6)** Any Order in Council made under subsection (1) may authorise the Bank to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee or amount payable in relation to any person or class of persons.
 
 - **(7)** Any fee or amount payable to the Bank is recoverable by the Bank in any court of competent jurisdiction as a debt due to the Bank.
+
+## History
+
+- Section 237(1)(j): amended, on 4 September 2013, by section 14(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(1)(v): amended, on 4 September 2013, by section 14(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

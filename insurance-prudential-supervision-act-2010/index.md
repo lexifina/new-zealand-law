@@ -42,6 +42,8 @@
 
 #### Subpart 1: Licensing of insurers
 
+> Heading: inserted, on 4 September 2013, by section 7 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+
 
 *Requirement to be licensed*
 
@@ -64,7 +66,7 @@
 
 *Notification of decision*
 
-- [Section 25: Bank must notify applicant of decision and give notice on its Internet site](sections/0025-bank-must-notify-applicant-of-decision-and-give-notice-on-its-internet.md)
+- [Section 25: Bank must notify applicant of decision and give notice on register](sections/0025-bank-must-notify-applicant-of-decision-and-give-notice-on-register.md)
 
 *Bank must be notified before control is obtained and before corporate form is changed*
 
@@ -110,6 +112,10 @@
 
 - [Section 54: Publication of policies](sections/0054-publication-of-policies.md)
 
+*Register*
+
+- [Section 54A: Register](sections/0054a-register.md)
+
 #### Subpart 2: Prudential regulation of insurers
 
 
@@ -118,7 +124,7 @@
 - [Section 55: Bank may issue solvency standards](sections/0055-bank-may-issue-solvency-standards.md)
 - [Section 56: Matters that may be contained in solvency standards](sections/0056-matters-that-may-be-contained-in-solvency-standards.md)
 - [Section 57: Offence to fail to comply with reporting and disclosure requirements](sections/0057-offence-to-fail-to-comply-with-reporting-and-disclosure-requirements.md)
-- [Section 58: Incorporation by reference](sections/0058-incorporation-by-reference.md)
+- [Section 58: Incorporation by reference](sections/0058-incorporation-by-reference.md) *(repealed)*
 - [Section 59: Bank may exempt overseas insurers from compliance](sections/0059-bank-may-exempt-overseas-insurers-from-compliance.md)
 
 *Financial strength ratings*
@@ -156,7 +162,7 @@
 
 *Supply of financial statements*
 
-- [Section 81: Financial statements must be given to Bank](sections/0081-financial-statements-must-be-given-to-bank.md)
+- [Section 81: Financial statements and interim financial information must be given to Bank](sections/0081-financial-statements-and-interim-financial-information-must-be-given-t.md)
 
 #### Subpart 3: Statutory funds of life insurers
 
@@ -380,6 +386,8 @@
 
 ### Part 5: Miscellaneous provisions
 
+> Heading: inserted, on 4 September 2013, by section 15 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+
 
 *Provisions relating to Lloyd's*
 
@@ -407,6 +415,7 @@
 - [Section 215: False declarations and representations](sections/0215-false-declarations-and-representations.md)
 - [Section 216: Liability of directors](sections/0216-liability-of-directors.md)
 - [Section 217: Defence for offences against this Act](sections/0217-defence-for-offences-against-this-act.md)
+- [Section 217A: Time for filing charging document](sections/0217a-time-for-filing-charging-document.md)
 
 *Prohibition against falsely holding out New Zealand connection*
 
@@ -452,6 +461,10 @@
 
 - [Section 237: Regulations](sections/0237-regulations.md)
 - [Section 238: Regulations may provide for exemptions](sections/0238-regulations-may-provide-for-exemptions.md)
+
+*Incorporation by reference*
+
+- [Section 238A: Incorporation by reference](sections/0238a-incorporation-by-reference.md)
 
 *Repeals and consequential amendments*
 
