@@ -68,9 +68,10 @@ Section 84O is repealed and the following sections are substituted:
 
   - **(d)** section 168 of the Criminal Procedure Act 2011 and Parts 1 to 3 of the Bail Act 2000 apply, with any modifications that may be necessary, as if the hearing of the application referred to in subsection (1) were the hearing of a charge:
 
-  - **(e)** if the judgment debtor cannot practicably be brought immediately before a Judge or Registrar, then any Police employee or any bailiff may take the bail bond of the judgment debtor, and Parts 1 to 3 of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under section 21(1) of that Act.
+  - **(e)** if the judgment debtor cannot practicably be brought immediately before a Judge or Registrar, then a Police employee or bailiff may grant bail to the judgment debtor, and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under section 21(1) of that Act.
 
 ## History
 
+- Section 23: amended, on 4 September 2013, by section 44(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 23: amended, on 1 July 2013, by section 9(1)(b) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 23: amended, on 1 July 2013, by section 11(1)(c) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
