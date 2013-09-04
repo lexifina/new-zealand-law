@@ -76,6 +76,6 @@ In this Act, unless the context requires another meaning,—
 
   - **(a)** means a proposed plan, a variation to a proposed plan or change, or a change to a plan proposed by a local authority that has been notified under clause 5 of Schedule 1 but has not become operative in terms of clause 20 of Schedule 1; and
 
-  - **(b)** includes a proposed plan or a change to a plan proposed by a person under Part 2 of Schedule 1 that has been adopted by the local authority under clause 25(2)(a) of Schedule 1.
+  - **(b)** includes a proposed plan or a change to a plan proposed by a person under Part 2 of Schedule 1 that has been adopted by the local authority under clause 25(2)﻿(a) of Schedule 1.
 
 - **(2)** Subsection (1) is subject to section 86B and clause 10(5) of Schedule 1.

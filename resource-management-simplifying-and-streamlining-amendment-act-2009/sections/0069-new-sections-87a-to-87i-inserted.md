@@ -52,7 +52,7 @@ The following sections are inserted after section 87:
 
 - **(3)** Subsection (2) does not apply to prospecting, exploring, or mining activities set out in section 61(1A) of the Crown Minerals Act 1991.
 
-- **(4)** An activity prohibited by section 105(2)(b) of the Historic Places Act 1993 must be treated as a prohibited activity.
+- **(4)** An activity prohibited by section 105(2)﻿(b) of the Historic Places Act 1993 must be treated as a prohibited activity.
 
 ### Streamlining decision-making on resource consents
 
@@ -97,7 +97,7 @@ The following sections are inserted after section 87:
 
 - **(8)** If the consent authority returns or declines the request, it must give the applicant its reasons, in writing or electronically, at the same time as it gives the applicant its decision.
 
-- **(9)** If the consent authority declines the request under subsection (5) or (6) the applicant may object to the consent authority under section 357A(1)(e).
+- **(9)** If the consent authority declines the request under subsection (5) or (6) the applicant may object to the consent authority under section 357A(1)﻿(e).
 
 ## 87F: Consent authority's subsequent processing
 
@@ -143,7 +143,7 @@ The following sections are inserted after section 87:
 
   - **(c)** tell the Registrar of the Environment Court when the copies have been served.
 
-- **(3)** A consent authority served under subsection (2)(b)(i) must, without delay, provide the Environment Court with—
+- **(3)** A consent authority served under subsection (2)﻿(b)﻿(i) must, without delay, provide the Environment Court with—
 
   - **(a)** the application to which the notice of motion relates; and
 

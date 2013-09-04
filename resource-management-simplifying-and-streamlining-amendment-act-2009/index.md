@@ -125,7 +125,7 @@
 - [Section 116: Land subject to existing heritage order or designation](sections/0116-land-subject-to-existing-heritage-order-or-designation.md)
 - [Section 117: New section 194 substituted](sections/0117-new-section-194-substituted.md)
 - [Section 118: New section 195A inserted](sections/0118-new-section-195a-inserted.md)
-- [Section 119: New sections 198A to 198N and heading inserted](sections/0119-new-sections-198a-to-198n-and-heading-inserted.md)
+- [Section 119: New sections 198A to 198M and heading inserted](sections/0119-new-sections-198a-to-198m-and-heading-inserted.md)
 - [Section 120: Special tribunal](sections/0120-special-tribunal.md)
 - [Section 121: Submissions to special tribunal](sections/0121-submissions-to-special-tribunal.md)
 - [Section 122: Conduct of hearing](sections/0122-conduct-of-hearing.md)
@@ -164,7 +164,7 @@
 #### Subpart 1: Transitional provisions
 
 - [Section 151: Legal effect of rules](sections/0151-legal-effect-of-rules.md)
-- [Section 152: Existing rules providing for protection of trees](sections/0152-existing-rules-providing-for-protection-of-trees.md)
+- [Section 152: Existing rules providing for protection of trees](sections/0152-existing-rules-providing-for-protection-of-trees.md) *(repealed)*
 - [Section 153: National environmental standards](sections/0153-national-environmental-standards.md)
 - [Section 154: National policy statements](sections/0154-national-policy-statements.md)
 - [Section 155: Proposals of national significance called in](sections/0155-proposals-of-national-significance-called-in.md)

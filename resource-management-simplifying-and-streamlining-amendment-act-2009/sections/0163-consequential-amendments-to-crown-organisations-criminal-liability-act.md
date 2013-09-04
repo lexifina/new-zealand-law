@@ -22,7 +22,7 @@
 
   - **(5)** This section is subject to section 54 of the Health and Safety in Employment Act 1992, sections 77A and 115A of the Summary Proceedings Act 1957, and section 4(9) of the Resource Management Act 1991.
 
-- **(6)** Section 10(1)(b) is amended by adding the following subparagraph:
+- **(6)** Section 10(1)﻿(b) is amended by adding the following subparagraph:
 
   - **(vii)** section 22 of the Resource Management Act 1991; or
 

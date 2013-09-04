@@ -30,7 +30,7 @@ Sections 77A and 77B are repealed and the following sections substituted:
 
   - **(f)** a prohibited activity.
 
-- **(3)** Subsection (1)(b) is subject to section 77B.
+- **(3)** Subsection (1)﻿(b) is subject to section 77B.
 
 ## 77B: Duty to include certain rules in relation to controlled or restricted discretionary activities
 

@@ -14,7 +14,7 @@
 
   - **(7)** If a territorial authority includes a requirement, or modification of a requirement, in its proposed district plan under subclause (6), it must make available for public inspection all information about the requirement that is required by the prescribed form for the notice of that requirement.
 
-- **(7)** Clause 5(1A)(a) is amended by omitting local and substituting territorial.
+- **(7)** Clause 5(1A)﻿(a) is amended by omitting local and substituting territorial.
 
 - **(8)** Clauses 6, 7, 8, and 8A are repealed and the following clauses substituted:
 
@@ -70,7 +70,7 @@
 
   - **(b)** the person who made the submission under clause 6 to which the further submission relates.
 
-- **(2)** The further submission must be served on the person referred to in subclause (1)(b) not later than 5 working days after the day on which the person provides the relevant local authority with the further submission.
+- **(2)** The further submission must be served on the person referred to in subclause (1)﻿(b) not later than 5 working days after the day on which the person provides the relevant local authority with the further submission.
 
 - **(9)** Clause 10 is repealed and the following clause substituted:
 
@@ -104,13 +104,13 @@
 
 - **(10)** Clause 11(1) and (2) are repealed and the following subclauses substituted:
 
-  - **(1)** At the same time as a local authority publicly notifies a decision under clause 10(4)(b), it must serve, on every person who made a submission on the proposed policy statement or plan concerned,—
+  - **(1)** At the same time as a local authority publicly notifies a decision under clause 10(4)﻿(b), it must serve, on every person who made a submission on the proposed policy statement or plan concerned,—
 
     - **(a)** a copy of the public notice; and
 
     - **(b)** a statement of the time within which an appeal may be lodged by the person.
 
-  - **(2)** Where a decision has been made under clause 9(2), the territorial authority, at the same time as it publicly notifies a decision under clause 10(4)(b), must serve a copy of the public notice on landowners and occupiers who, in the territorial authority's opinion, are directly affected by the decision.
+  - **(2)** Where a decision has been made under clause 9(2), the territorial authority, at the same time as it publicly notifies a decision under clause 10(4)﻿(b), must serve a copy of the public notice on landowners and occupiers who, in the territorial authority's opinion, are directly affected by the decision.
 
 - **(11)** Clause 11(3) is amended by omitting gives a notice summarising a decision, and substituting serves or provides a copy of the public notice under subclause (1) or (2),.
 
@@ -122,7 +122,7 @@
 
     - **(b)** the appeal does not seek the withdrawal of the proposed policy statement or plan as a whole.
 
-  - **(2A)** For the purposes of subclause (2)(b), **proposed plan** does not include a variation or a change.
+  - **(2A)** For the purposes of subclause (2)﻿(b), **proposed plan** does not include a variation or a change.
 
 - **(13)** Clause 16(1) is repealed and the following subclause substituted:
 
@@ -130,13 +130,13 @@
 
 - **(14)** Clause 16(3) is repealed.
 
-- **(15)** Clause 20(4)(b) is repealed.
+- **(15)** Clause 20(4)﻿(b) is repealed.
 
-- **(16)** Clause 25(2)(a)(iii) is amended by inserting legal after request has.
+- **(16)** Clause 25(2)﻿(a)﻿(iii) is amended by inserting legal after request has.
 
 - **(17)** Clause 25 is amended by inserting the following subclause after subclause (2):
 
-  - **(2A)** Subclause (2)(a)(iii) is subject to section 86B.
+  - **(2A)** Subclause (2)﻿(a)﻿(iii) is subject to section 86B.
 
 - **(18)** Clause 29(1) is amended by omitting (2) to (9) and substituting (1A) to (9).
 

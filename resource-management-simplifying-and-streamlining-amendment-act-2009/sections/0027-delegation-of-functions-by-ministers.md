@@ -1,6 +1,6 @@
 # Section 27: Delegation of functions by Ministers
 
-- **(1)** Section 29(1)(a) to (h) are repealed and the following paragraphs substituted:
+- **(1)** Section 29(1)﻿(a) to (h) are repealed and the following paragraphs substituted:
 
   - **(a)** certifying any work or activity under section 4:
 
@@ -14,9 +14,9 @@
 
     - **(i)** deciding whether to make a direction under section 142(2) or 147(1) in relation to a matter that is or is part of a proposal of national significance:
 
-    - **(ii)** appointing a board of inquiry under section 149J to consider a matter for which a direction has been made under section 142(2) or 147(1)(a):
+    - **(ii)** appointing a board of inquiry under section 149J to consider a matter for which a direction has been made under section 142(2) or 147(1)﻿(a):
 
-    - **(iii)** extending the time by which a board of inquiry must produce a final report on a matter for which a direction has been made under section 142(2) or 147(1)(a):
+    - **(iii)** extending the time by which a board of inquiry must produce a final report on a matter for which a direction has been made under section 142(2) or 147(1)﻿(a):
 
     - **(iv)** deciding whether to intervene in a matter under section 149ZA:
 
@@ -52,9 +52,9 @@
 
     - **(a)** deciding whether to make a direction under section 142(2) or 147(1) in relation to a matter that is or is part of a proposal of national significance:
 
-    - **(b)** appointing a board of inquiry under section 149J to consider a matter for which a direction has been made under section 142(2) or 147(1)(a):
+    - **(b)** appointing a board of inquiry under section 149J to consider a matter for which a direction has been made under section 142(2) or 147(1)﻿(a):
 
-    - **(c)** extending the time by which a board of inquiry must produce a final report on a matter for which a direction has been made under section 142(2) or 147(1)(a):
+    - **(c)** extending the time by which a board of inquiry must produce a final report on a matter for which a direction has been made under section 142(2) or 147(1)﻿(a):
 
     - **(d)** deciding whether to intervene in a matter under section 149ZA:
 

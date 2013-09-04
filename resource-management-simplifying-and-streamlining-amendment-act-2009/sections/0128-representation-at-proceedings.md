@@ -34,8 +34,8 @@
 
     - **(c)** the proceedings are commenced, in any other case.
 
-- **(2)** Section 274(3)(b) is amended by omitting relief sought and substituting proceedings.
+- **(2)** Section 274(3)﻿(b) is amended by omitting relief sought and substituting proceedings.
 
-- **(3)** Section 274(4B) is amended by omitting subsection (1)(e), evidence may only be called and substituting subsection (1)(e) or (f), evidence may be called only.
+- **(3)** Section 274(4B) is amended by omitting subsection (1)﻿(e), evidence may only be called and substituting subsection (1)﻿(e) or (f), evidence may be called only.
 
 - **(4)** Section 274(6) is amended by omitting public generally and substituting interest that the general public has.

@@ -8,4 +8,4 @@
 
 - **(4)** Section 10A is amended by inserting the rule in before the proposed plan.
 
-- **(5)** Section 10A(1)(a) and (b) are amended by omitting was notified in both places where the words appear and substituting took legal effect in accordance with section 86B or 149N(8) in both places.
+- **(5)** Section 10A(1)﻿(a) and (b) are amended by omitting was notified in both places where the words appear and substituting took legal effect in accordance with section 86B or 149N(8) in both places.

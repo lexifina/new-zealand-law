@@ -1,8 +1,8 @@
 # Section 141: Service of documents
 
-- **(1)** Section 352(1)(b) is amended by omitting , including by facsimile.
+- **(1)** Section 352(1)﻿(b) is amended by omitting , including by facsimile.
 
-- **(2)** Section 352(1)(ca) and (d) are repealed and the following paragraphs substituted:
+- **(2)** Section 352(1)﻿(ca) and (d) are repealed and the following paragraphs substituted:
 
   - **(d)** by posting it to the Post Office box address that the person has specified as an address for service; or
 

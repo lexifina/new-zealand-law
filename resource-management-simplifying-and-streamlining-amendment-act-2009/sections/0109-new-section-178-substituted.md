@@ -20,15 +20,15 @@ Section 178 is repealed and the following section substituted:
 
 - **(3)** The period starts,—
 
-  - **(a)** for the purposes of subsection (1)(a), on the day on which the requiring authority gives notice under section 145:
+  - **(a)** for the purposes of subsection (1)﻿(a), on the day on which the requiring authority gives notice under section 145:
 
-  - **(b)** for the purposes of subsection (1)(b), on the day on which the requiring authority gives notice of the requirement under section 168:
+  - **(b)** for the purposes of subsection (1)﻿(b), on the day on which the requiring authority gives notice of the requirement under section 168:
 
-  - **(c)** for the purposes of subsection (1)(c), on the day on which the territorial authority decides whether to notify the notice of requirement under section 168A:
+  - **(c)** for the purposes of subsection (1)﻿(c), on the day on which the territorial authority decides whether to notify the notice of requirement under section 168A:
 
-  - **(d)** for the purposes of subsection (1)(d), on the day on which the requiring authority gives notice of the requirement for the modified designation under clause 4 of Schedule 1:
+  - **(d)** for the purposes of subsection (1)﻿(d), on the day on which the requiring authority gives notice of the requirement for the modified designation under clause 4 of Schedule 1:
 
-  - **(e)** for the purposes of subsection (1)(e), on the day on which the territorial authority decides to include a requirement for a designation in its proposed district plan under clause 4 of Schedule 1.
+  - **(e)** for the purposes of subsection (1)﻿(e), on the day on which the territorial authority decides to include a requirement for a designation in its proposed district plan under clause 4 of Schedule 1.
 
 - **(4)** The period ends on the earliest of the following days:
 

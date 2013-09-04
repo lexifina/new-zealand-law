@@ -20,7 +20,7 @@
 
   **use**,—
 
-  - **(a)** in sections 9, 10, 10A, 10B, 81(2), 176(1)(b)(i), and 193(a), means—
+  - **(a)** in sections 9, 10, 10A, 10B, 81(2), 176(1)﻿(b)﻿(i), and 193(a), means—
 
     - **(i)** alter, demolish, erect, extend, place, reconstruct, remove, or use a structure or part of a structure in, on, under, or over land:
 
@@ -32,7 +32,7 @@
 
     - **(v)** any other use of land; and
 
-  - **(b)** in sections 9, 10A, 81(2), 176(1)(b)(i), and 193(a), also means to enter onto or pass across the surface of water in a lake or river
+  - **(b)** in sections 9, 10A, 81(2), 176(1)﻿(b)﻿(i), and 193(a), also means to enter onto or pass across the surface of water in a lake or river
 
   .
 
@@ -44,13 +44,13 @@
 
     - **(i)** for the purposes of a review of consent conditions, the consent holder; or
 
-    - **(ii)** for any matter described in section 39(1) except for section 39(1)(c), the person who initiates the matter:
+    - **(ii)** for any matter described in section 39(1) except for section 39(1)﻿(c), the person who initiates the matter:
 
   - **(b)** in section 96, means the person who—
 
-    - **(i)** initiates a matter described in section 39(1)(b) or (d); or
+    - **(i)** initiates a matter described in section 39(1)﻿(b) or (d); or
 
-    - **(ii)** holds a resource consent referred to in section 39(1)(c); or
+    - **(ii)** holds a resource consent referred to in section 39(1)﻿(c); or
 
     - **(iii)** initiates a requirement for a designation:
 

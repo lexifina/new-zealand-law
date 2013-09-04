@@ -8,7 +8,7 @@ Section 175 is repealed and the following section substituted:
 
   - **(a)** a requiring authority makes a decision under section 172 and one of the following applies:
 
-    - **(i)** no appeal is lodged against the requiring authority's decision within the time permitted by section 174(2)(c); or
+    - **(i)** no appeal is lodged against the requiring authority's decision within the time permitted by section 174(2)﻿(c); or
 
     - **(ii)** an appeal is lodged against the requiring authority's decision under section 174 but is withdrawn or dismissed; or
 

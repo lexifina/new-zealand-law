@@ -1,6 +1,6 @@
 # Section 40: Reports to local authority
 
-- **(1)** Section 42A(1) is amended by omitting as defined in section 42(6) and substituting (as local authority is defined in section 42(6)(b)).
+- **(1)** Section 42A(1) is amended by omitting as defined in section 42(6) and substituting (as local authority is defined in section 42(6)﻿(b)).
 
 - **(2)** Section 42A is amended by inserting the following subsections after subsection (1):
 
@@ -30,4 +30,4 @@
 
     - **(a)** subsection (3) if it is satisfied that there is no material prejudice, or is not aware of any material prejudice, to any person who should have been provided with a copy of the report under that subsection; or
 
-    - **(b)** subsection (4)(b) if it is satisfied that there is no material prejudice, or is not aware of any material prejudice, to any person who should have been given notice of the report under that paragraph.
+    - **(b)** subsection (4)﻿(b) if it is satisfied that there is no material prejudice, or is not aware of any material prejudice, to any person who should have been given notice of the report under that paragraph.

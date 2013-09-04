@@ -44,13 +44,13 @@ Section 44 is repealed and the following sections are substituted:
 
   - **(b)** the rule is more lenient than the provision.
 
-- **(3)** If the duplication or conflict is dealt with in the national environmental standard in one of the ways described in section 43A(1)(e), the local authority must amend the plan or proposed plan to remove the duplication or conflict—
+- **(3)** If the duplication or conflict is dealt with in the national environmental standard in one of the ways described in section 43A(1)﻿(e), the local authority must amend the plan or proposed plan to remove the duplication or conflict—
 
   - **(a)** without using the process in Schedule 1; and
 
   - **(b)** in accordance with the specification in the national environmental standard.
 
-- **(4)** If the duplication or conflict arises as described in section 43A(5)(c), the local authority must amend the plan or proposed plan to remove the duplication or conflict—
+- **(4)** If the duplication or conflict arises as described in section 43A(5)﻿(c), the local authority must amend the plan or proposed plan to remove the duplication or conflict—
 
   - **(a)** without using the process in Schedule 1; and
 

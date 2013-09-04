@@ -24,11 +24,11 @@ A consent authority must, within 10 working days after the day an application fo
 
   - **(c)** a rule or national environmental standard requires public notification of the application.
 
-- **(3)** Despite subsections (1) and (2)(a), a consent authority must not publicly notify the application if—
+- **(3)** Despite subsections (1) and (2)﻿(a), a consent authority must not publicly notify the application if—
 
   - **(a)** a rule or national environmental standard precludes public notification of the application; and
 
-  - **(b)** subsection (2)(b) does not apply.
+  - **(b)** subsection (2)﻿(b) does not apply.
 
 - **(4)** Despite subsection (3), a consent authority may publicly notify an application if it decides that special circumstances exist in relation to the application.
 
@@ -54,7 +54,7 @@ A consent authority must, within 10 working days after the day an application fo
 
   - **(b)** refuses to provide the information.
 
-- **(3)** This subsection applies if the consent authority notifies the applicant under section 92(2)(b) that it wants to commission a report, but the applicant—
+- **(3)** This subsection applies if the consent authority notifies the applicant under section 92(2)﻿(b) that it wants to commission a report, but the applicant—
 
   - **(a)** does not respond before the deadline concerned; or
 
@@ -64,7 +64,7 @@ A consent authority must, within 10 working days after the day an application fo
 
 ## 95D: Consent authority decides if adverse effects likely to be more than minor
 
-A consent authority that is deciding, for the purpose of section 95A(2)(a), whether an activity will have or is likely to have adverse effects on the environment that are more than minor—
+A consent authority that is deciding, for the purpose of section 95A(2)﻿(a), whether an activity will have or is likely to have adverse effects on the environment that are more than minor—
 
 - **(a)** must disregard any effects on persons who own or occupy—
 

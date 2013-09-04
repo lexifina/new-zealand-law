@@ -1,6 +1,6 @@
 # Section 39: Protection of sensitive information
 
-Section 42(6)(b) is repealed and the following paragraph substituted:
+Section 42(6)﻿(b) is repealed and the following paragraph substituted:
 
 - **(b)** **local authority** includes—
 

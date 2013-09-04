@@ -1,4 +1,4 @@
-# Section 119: New sections 198A to 198N and heading inserted
+# Section 119: New sections 198A to 198M and heading inserted
 
 The following heading and sections are inserted after section 198:
 
@@ -92,7 +92,7 @@ The following heading and sections are inserted after section 198:
 
   - **(c)** tell the Registrar of the Environment Court when the copies have been served.
 
-- **(3)** A territorial authority served under subsection (2)(b)(i) must, without delay, provide the Environment Court with—
+- **(3)** A territorial authority served under subsection (2)﻿(b)﻿(i) must, without delay, provide the Environment Court with—
 
   - **(a)** the requirement to which the notice of motion relates; and
 

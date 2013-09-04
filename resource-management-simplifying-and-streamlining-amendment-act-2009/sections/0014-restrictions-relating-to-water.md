@@ -18,4 +18,4 @@
 
 - **(2)** Section 14(3) is amended by omitting subsection (1) and substituting subsection (2).
 
-- **(3)** Section 14(3)(a) is amended by omitting use, damming, or diversion is expressly allowed by a rule in a regional plan and in any relevant proposed regional plan and substituting using, damming, or diverting is expressly allowed by a national environmental standard, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one),.
+- **(3)** Section 14(3)﻿(a) is amended by omitting use, damming, or diversion is expressly allowed by a rule in a regional plan and in any relevant proposed regional plan and substituting using, damming, or diverting is expressly allowed by a national environmental standard, a rule in a regional plan as well as a rule in a proposed regional plan for the same region (if there is one),.

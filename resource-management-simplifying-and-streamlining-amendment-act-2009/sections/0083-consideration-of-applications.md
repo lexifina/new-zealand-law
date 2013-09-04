@@ -1,6 +1,6 @@
 # Section 83: Consideration of applications
 
-- **(1)** Section 104(1)(b) is repealed and the following paragraph substituted:
+- **(1)** Section 104(1)﻿(b) is repealed and the following paragraph substituted:
 
   - **(b)** any relevant provisions of—
 
@@ -22,7 +22,7 @@
 
 - **(3)** Section 104(3) is amended by omitting not and substituting not,.
 
-- **(4)** Section 104(3)(a) and (b) are repealed and the following paragraph substituted:
+- **(4)** Section 104(3)﻿(a) and (b) are repealed and the following paragraph substituted:
 
   - **(a)** when considering an application, have regard to—
 
@@ -34,7 +34,7 @@
 
 - **(5)** Section 104(4) is repealed and the following subsection substituted:
 
-  - **(4)** A consent authority considering an application must ignore subsection (3)(a)(ii) if the person withdraws the approval in a written notice received by the consent authority before the date of the hearing, if there is one, or, if there is not, before the application is determined.
+  - **(4)** A consent authority considering an application must ignore subsection (3)﻿(a)﻿(ii) if the person withdraws the approval in a written notice received by the consent authority before the date of the hearing, if there is one, or, if there is not, before the application is determined.
 
 - **(6)** Section 104 is amended by adding the following subsections:
 

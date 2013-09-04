@@ -54,6 +54,6 @@ Section 80 is repealed and the following section substituted:
 
   - **(b)** when approved by a local authority is deemed, for the purposes of this Act, to be a plan or regional policy statement separately prepared and approved by that authority for its region or district, as the case may be.
 
-- **(10)** Subsection (9)(b) applies whether or not the combined document is approved by any of the other local authorities concerned.
+- **(10)** Subsection (9)﻿(b) applies whether or not the combined document is approved by any of the other local authorities concerned.
 
 - **(11)** Clause 30 of Schedule 7 of the Local Government Act 2002 applies to the appointment and conduct of any joint committee set up for the purposes of preparing, implementing, or administering a combined document under this section.

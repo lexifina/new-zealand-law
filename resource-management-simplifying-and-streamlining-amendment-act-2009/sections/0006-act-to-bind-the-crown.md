@@ -22,7 +22,7 @@
 
     - **(c)** the order is made against the Crown organisation in its own name.
 
-  - **(7)** Subsections (5) and (6) apply despite section 17(1)(a) of the Crown Proceedings Act 1950.
+  - **(7)** Subsections (5) and (6) apply despite section 17(1)﻿(a) of the Crown Proceedings Act 1950.
 
   - **(8)** An instrument of the Crown may be served with an infringement notice, in accordance with this Act, only if—
 

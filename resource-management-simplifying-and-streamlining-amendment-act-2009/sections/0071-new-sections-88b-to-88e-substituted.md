@@ -57,7 +57,7 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
     - **(ii)** if the applicant agrees within 15 working days to provide the information and provides the information, the date on which the applicant provides the information:
 
-    - **(iii)** if the applicant agrees within 15 working days to provide the information and does not provide the information, the date set under section 92A(2)(a):
+    - **(iii)** if the applicant agrees within 15 working days to provide the information and does not provide the information, the date set under section 92A(2)﻿(a):
 
     - **(iv)** if the applicant does not respond to the request within 15 working days, the date on which the period of 15 working days ends:
 
@@ -65,25 +65,25 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
 - **(3)** Subsection (4) applies when—
 
-  - **(a)** an authority has notified an applicant, under section 92(2)(b), of its wish to commission a report; and
+  - **(a)** an authority has notified an applicant, under section 92(2)﻿(b), of its wish to commission a report; and
 
   - **(b)** the applicant agrees, under section 92B(1), to the commissioning of the report.
 
 - **(4)** The period that must be excluded from every applicable provision listed in section 88B(2) is the period—
 
-  - **(a)** starting with the date of the notification under section 92(2)(b); and
+  - **(a)** starting with the date of the notification under section 92(2)﻿(b); and
 
   - **(b)** ending with the date on which the authority receives the report.
 
 - **(5)** Subsection (6) applies when—
 
-  - **(a)** an authority has notified an applicant, under section 92(2)(b), of its wish to commission a report; and
+  - **(a)** an authority has notified an applicant, under section 92(2)﻿(b), of its wish to commission a report; and
 
   - **(b)** the applicant does not agree, under section 92B(1), to the commissioning of the report.
 
 - **(6)** The period that must be excluded from every applicable provision listed in section 88B(2) is the period—
 
-  - **(a)** starting with the date of the notification under section 92(2)(b); and
+  - **(a)** starting with the date of the notification under section 92(2)﻿(b); and
 
   - **(b)** ending with the earlier of the following:
 
@@ -95,7 +95,7 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
 - **(1)** Subsection (2) applies when an applicant makes a request under section 87D(1).
 
-- **(2)** The period that must be excluded from every applicable provision listed in section 88B(2) (except section 88B(2)(a)) is the period—
+- **(2)** The period that must be excluded from every applicable provision listed in section 88B(2) (except section 88B(2)﻿(a)) is the period—
 
   - **(a)** starting with the date on which the consent authority receives the request; and
 
@@ -115,7 +115,7 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
   - **(b)** ending with the date on which the authority notifies the applicant of its decision on the objection.
 
-- **(5)** Subsection (6) applies when an applicant receives a report provided under section 87F(5)(a).
+- **(5)** Subsection (6) applies when an applicant receives a report provided under section 87F(5)﻿(a).
 
 - **(6)** The period that must be excluded from every applicable provision listed in section 88B(2) is the period—
 
@@ -123,13 +123,13 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
   - **(b)** ending with the earlier of the following:
 
-    - **(i)** the date on which the 10 working days referred to in section 87G(2)(a) end; and
+    - **(i)** the date on which the 10 working days referred to in section 87G(2)﻿(a) end; and
 
-    - **(ii)** the date on which the applicant notifies the authority, in writing or electronically, that the applicant does not intend to lodge a notice of motion under section 87G(2)(a) (if the applicant chooses to notify the authority of this).
+    - **(ii)** the date on which the applicant notifies the authority, in writing or electronically, that the applicant does not intend to lodge a notice of motion under section 87G(2)﻿(a) (if the applicant chooses to notify the authority of this).
 
 - **(7)** Subsection (8) applies when a requiring authority or heritage protection authority makes a request under section 198B(1).
 
-- **(8)** The period that must be excluded from every applicable provision listed in section 88B(2) (except section 88B(2)(a)) is the period—
+- **(8)** The period that must be excluded from every applicable provision listed in section 88B(2) (except section 88B(2)﻿(a)) is the period—
 
   - **(a)** starting with the date on which the territorial authority receives the request; and
 
@@ -149,7 +149,7 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
   - **(b)** ending with the date on which the authority notifies the requiring authority or heritage protection authority of its decision on the objection.
 
-- **(11)** Subsection (12) applies when a requiring authority or heritage protection authority receives a report provided under section 198D(5)(a).
+- **(11)** Subsection (12) applies when a requiring authority or heritage protection authority receives a report provided under section 198D(5)﻿(a).
 
 - **(12)** The period that must be excluded from every applicable provision listed in section 88B(2) is the period—
 
@@ -157,9 +157,9 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
   - **(b)** ending with the earlier of the following:
 
-    - **(i)** the date on which the 10 working days referred to in section 198E(2)(a) end; and
+    - **(i)** the date on which the 10 working days referred to in section 198E(2)﻿(a) end; and
 
-    - **(ii)** the date on which the requiring authority or heritage protection authority notifies the territorial authority, in writing or electronically, that the requiring authority or heritage protection authority does not intend to lodge a notice of motion under section 198E(2)(a) (if the requiring authority or heritage protection authority chooses to notify the territorial authority of this).
+    - **(ii)** the date on which the requiring authority or heritage protection authority notifies the territorial authority, in writing or electronically, that the requiring authority or heritage protection authority does not intend to lodge a notice of motion under section 198E(2)﻿(a) (if the requiring authority or heritage protection authority chooses to notify the territorial authority of this).
 
 - **(13)** Subsection (14) applies when a territorial authority provides a report under section 198J(4).
 
@@ -169,9 +169,9 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
   - **(b)** ending with the earlier of the following:
 
-    - **(i)** the date on which the 10 working days referred to in section 198K(1)(a) end; and
+    - **(i)** the date on which the 10 working days referred to in section 198K(1)﻿(a) end; and
 
-    - **(ii)** the date on which the territorial authority decides not to lodge a notice of motion under section 198K(1)(a) (if it decides this).
+    - **(ii)** the date on which the territorial authority decides not to lodge a notice of motion under section 198K(1)﻿(a) (if it decides this).
 
 ## 88E: Excluded time periods relating to other matters
 
@@ -183,7 +183,7 @@ Sections 88B and 88C are repealed and the following sections substituted:
 
   - **(b)** ending with—
 
-    - **(i)** the date of the receipt of applications for the resource consents that the authority considers, under section 91(1)(b), should be applied for; or
+    - **(i)** the date of the receipt of applications for the resource consents that the authority considers, under section 91(1)﻿(b), should be applied for; or
 
     - **(ii)** the date of an Environment Court order revoking the authority's determination.
 

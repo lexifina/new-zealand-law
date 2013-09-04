@@ -18,13 +18,13 @@ Section 194 is repealed and the following section substituted:
 
 - **(3)** The period starts,—
 
-  - **(a)** for the purposes of subsection (1)(a), on the day on which the heritage protection authority gives notice under section 145:
+  - **(a)** for the purposes of subsection (1)﻿(a), on the day on which the heritage protection authority gives notice under section 145:
 
-  - **(b)** for the purposes of subsection (1)(b), on the day on which the heritage protection authority gives notice of the requirement under section 189:
+  - **(b)** for the purposes of subsection (1)﻿(b), on the day on which the heritage protection authority gives notice of the requirement under section 189:
 
-  - **(c)** for the purposes of subsection (1)(c), on the day on which the territorial authority decides whether to notify the notice of requirement under section 189A:
+  - **(c)** for the purposes of subsection (1)﻿(c), on the day on which the territorial authority decides whether to notify the notice of requirement under section 189A:
 
-  - **(d)** for the purposes of subsection (1)(d), on the day on which the territorial authority decides to include a requirement for a heritage order in its proposed district plan under clause 4 of Schedule 1.
+  - **(d)** for the purposes of subsection (1)﻿(d), on the day on which the territorial authority decides to include a requirement for a heritage order in its proposed district plan under clause 4 of Schedule 1.
 
 - **(4)** The period ends on the earliest of the following days:
 

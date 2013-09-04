@@ -12,7 +12,7 @@ Section 357 is repealed and the following section substituted:
 
 - **(4)** A person whose application or submission is declined to be processed or considered by a board of inquiry exercising the powers of a consent authority under section 99(8) has a right of objection to the board.
 
-- **(5)** A person who requests a certificate of compliance from the EPA under section 139(13)(a) has a right of objection to the EPA about the EPA's decision on the request.
+- **(5)** A person who requests a certificate of compliance from the EPA under section 139(13)﻿(a) has a right of objection to the EPA about the EPA's decision on the request.
 
 - **(6)** A requiring authority whose notice to a territorial authority is declined under section 182(5) has a right of objection to the territorial authority.
 

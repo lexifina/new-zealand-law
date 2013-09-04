@@ -6,6 +6,6 @@ Section 92A(3) to (6) are repealed and the following subsection substituted:
 
   - **(a)** does not respond to the request; or
 
-  - **(b)** agrees to provide the information under subsection (1)(b) but does not do so; or
+  - **(b)** agrees to provide the information under subsection (1)﻿(b) but does not do so; or
 
-  - **(c)** refuses to provide the information under subsection (1)(c).
+  - **(c)** refuses to provide the information under subsection (1)﻿(c).

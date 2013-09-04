@@ -2,7 +2,7 @@
 
 - **(1)** Section 113(1) is amended by inserting that is notified after for a resource consent.
 
-- **(2)** Section 113(1)(ab)(i) is repealed and the following subparagraphs are substituted:
+- **(2)** Section 113(1)﻿(ab)﻿(i) is repealed and the following subparagraphs are substituted:
 
   - **(i)** a national environmental standard:
 
@@ -10,7 +10,7 @@
 
   .
 
-- **(3)** Section 113(1)(ae) is amended by omitting of fact and substituting on the principal issues that were in contention.
+- **(3)** Section 113(1)﻿(ae) is amended by omitting of fact and substituting on the principal issues that were in contention.
 
 - **(4)** Section 113 is amended by adding the following subsections:
 

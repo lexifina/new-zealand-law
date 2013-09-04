@@ -10,6 +10,6 @@ The following section is inserted after section 47:
 
   - **(b)** provide the board with additional material to consider.
 
-- **(2)** The Minister must give public notice of a direction under subsection (1)(a), including the reasons for the direction.
+- **(2)** The Minister must give public notice of a direction under subsection (1)﻿(a), including the reasons for the direction.
 
-- **(3)** A board of inquiry must suspend its inquiry in accordance with a direction under subsection (1)(a).
+- **(3)** A board of inquiry must suspend its inquiry in accordance with a direction under subsection (1)﻿(a).

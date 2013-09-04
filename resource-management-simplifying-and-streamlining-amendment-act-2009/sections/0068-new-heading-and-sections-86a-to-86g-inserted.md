@@ -20,7 +20,7 @@ The following heading and sections are inserted after section 86:
 
   - **(c)** the local authority concerned resolves that the rule has legal effect only once the proposed plan becomes operative in accordance with clause 20 of Schedule 1.
 
-- **(2)** However, subsection (1)(c) applies only if—
+- **(2)** However, subsection (1)﻿(c) applies only if—
 
   - **(a)** the local authority makes the decision before publicly notifying the proposed plan under clause 5 of Schedule 1; and
 
@@ -40,7 +40,7 @@ The following heading and sections are inserted after section 86:
 
   - **(e)** provides for or relates to an aquaculture management area.
 
-- **(4)** For the purposes of subsection (2)(c), a decision is **rescinded** if—
+- **(4)** For the purposes of subsection (2)﻿(c), a decision is **rescinded** if—
 
   - **(a)** the local authority publicly notifies that the decision is rescinded; and
 
@@ -48,11 +48,11 @@ The following heading and sections are inserted after section 86:
 
 - **(5)** For the purposes of subsection (3), **immediate legal effect** means legal effect on and from the date on which the proposed plan containing the rule is publicly notified under clause 5 of Schedule 1.
 
-- **(6)** A rule in a change to a plan proposed by a person under Part 2 of Schedule 1 that provides for or relates to an aquaculture management area and that has been accepted by the local authority under clause 25(2)(b) of Schedule 1 has legal effect on and from the date the change is publicly notified under clause 26(b) of that schedule.
+- **(6)** A rule in a change to a plan proposed by a person under Part 2 of Schedule 1 that provides for or relates to an aquaculture management area and that has been accepted by the local authority under clause 25(2)﻿(b) of Schedule 1 has legal effect on and from the date the change is publicly notified under clause 26(b) of that schedule.
 
 ## 86C: When rule has legal effect if decision to delay its effect is rescinded
 
-- **(1)** This section applies to a rule to which section 86B(1)(c) applies that is rescinded (within the meaning of subsection (4) of that section).
+- **(1)** This section applies to a rule to which section 86B(1)﻿(c) applies that is rescinded (within the meaning of subsection (4) of that section).
 
 - **(2)** The rule has legal effect from the later of—
 
@@ -66,7 +66,7 @@ The following heading and sections are inserted after section 86:
 
   - **(a)** in a proposed plan or change; and
 
-  - **(b)** that is not a rule of a type described in section 86B(3)(a) to (e) or (6).
+  - **(b)** that is not a rule of a type described in section 86B(3)﻿(a) to (e) or (6).
 
 - **(2)** A local authority may apply before or after the proposed plan is publicly notified under clause 5 of Schedule 1 to the Environment Court for a rule to have legal effect from a date other than the date on which the decision on submissions relating to the rule is made and publicly notified under clause 10(4) of Schedule 1.
 

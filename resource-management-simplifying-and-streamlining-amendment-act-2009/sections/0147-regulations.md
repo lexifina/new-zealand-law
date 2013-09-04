@@ -1,6 +1,6 @@
 # Section 147: Regulations
 
-- **(1)** Section 360(1)(ab) is repealed.
+- **(1)** Section 360(1)﻿(ab) is repealed.
 
 - **(2)** Section 360(1) is amended by inserting the following paragraphs after paragraph (hi):
 

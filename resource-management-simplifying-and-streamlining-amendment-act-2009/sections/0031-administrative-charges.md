@@ -20,16 +20,16 @@
 
   .
 
-- **(2)** Section 36(1)(b) is amended by inserting any 1 or more of after local authority of.
+- **(2)** Section 36(1)﻿(b) is amended by inserting any 1 or more of after local authority of.
 
-- **(3)** Section 36(1)(cb) is amended by inserting any 1 or more of after local authority of.
+- **(3)** Section 36(1)﻿(cb) is amended by inserting any 1 or more of after local authority of.
 
-- **(4)** Section 36(1)(cb) is also amended by adding ; or and also by adding the following subparagraph:
+- **(4)** Section 36(1)﻿(cb) is also amended by adding ; or and also by adding the following subparagraph:
 
   - **(iv)** the review is carried out under section 128(2).
 
-- **(5)** Section 36(1)(d) is amended by inserting any 1 or more of after local authority of.
+- **(5)** Section 36(1)﻿(d) is amended by inserting any 1 or more of after local authority of.
 
 - **(6)** Section 36 is amended by adding the following subsection:
 
-  - **(8)** However, subsection (7) does not apply to a charge to which subsection (1)(ab)(ii), (ad)(ii), or (cb)(iv) applies (relating to independent hearings commissioners requested by submitters or reviews required by a court order).
+  - **(8)** However, subsection (7) does not apply to a charge to which subsection (1)﻿(ab)﻿(ii), (ad)﻿(ii), or (cb)﻿(iv) applies (relating to independent hearings commissioners requested by submitters or reviews required by a court order).

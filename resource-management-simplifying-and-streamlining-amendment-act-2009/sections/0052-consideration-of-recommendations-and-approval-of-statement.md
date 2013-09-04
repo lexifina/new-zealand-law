@@ -10,7 +10,7 @@
 
     - **(b)** withdraw all or part of the proposed national policy statement and give public notice of the withdrawal, including the reasons for the withdrawal.
 
-- **(3)** Section 52(3)(c) is repealed and the following paragraph substituted:
+- **(3)** Section 52(3)﻿(c) is repealed and the following paragraph substituted:
 
   - **(c)** provide every person who made a submission on the statement with a summary of the recommendations and a summary of the Minister’s decision on the recommendations (including reasons for not adopting any recommendations); and
 

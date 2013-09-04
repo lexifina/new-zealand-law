@@ -48,11 +48,11 @@ Section 139 is repealed and the following section substituted:
 
 - **(12)** A certificate treated as a resource consent is subject to this Act as if it were a resource consent, except that the only sections in this Part that apply to it are sections 120, 121, 122, 125, 134, 135, 136, and 137.
 
-- **(13)** If an activity relates to a matter that is or is part of a proposal of national significance for which a direction has been made under section 142(2) or 147(1)(a) or (b), a person may request a certificate from the Environmental Protection Authority and this section applies with the following modifications:
+- **(13)** If an activity relates to a matter that is or is part of a proposal of national significance for which a direction has been made under section 142(2) or 147(1)﻿(a) or (b), a person may request a certificate from the Environmental Protection Authority and this section applies with the following modifications:
 
   - **(a)** a reference to a consent authority is to be treated as a reference to the EPA; and
 
-  - **(b)** subsection (5)(b) does not apply; and
+  - **(b)** subsection (5)﻿(b) does not apply; and
 
   - **(c)** the EPA may recover its actual and reasonable costs of dealing with the request from the person making the request.
 

@@ -4,4 +4,4 @@
 
 - **(2)** Section 205(2) is amended by adding ; and and also by adding the following paragraph:
 
-  - **(c)** the reference in section 96(6)(a) to section 97 were a reference to subsection (7) of this section.
+  - **(c)** the reference in section 96(6)﻿(a) to section 97 were a reference to subsection (7) of this section.

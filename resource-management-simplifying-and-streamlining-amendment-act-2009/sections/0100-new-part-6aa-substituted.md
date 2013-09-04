@@ -37,13 +37,13 @@ In this Part, unless the context requires another meaning,—
 
 - **(b)** the person making the request, for a matter that is a request for a change to a plan—
 
-  - **(i)** including a request that has been accepted by a board of inquiry under section 149M or the local authority under clause 25(2)(b) of Schedule 1; but
+  - **(i)** including a request that has been accepted by a board of inquiry under section 149M or the local authority under clause 25(2)﻿(b) of Schedule 1; but
 
   - **(ii)** excluding a request that has been adopted by the local authority:
 
 - **(c)** the person making the request, for a matter that is a request for the preparation of a regional plan—
 
-  - **(i)** including a request that has been accepted by a board of inquiry under section 149M or the local authority under clause 25(2)(b) of Schedule 1; but
+  - **(i)** including a request that has been accepted by a board of inquiry under section 149M or the local authority under clause 25(2)﻿(b) of Schedule 1; but
 
   - **(ii)** excluding a request that has been adopted by the local authority:
 
@@ -211,17 +211,17 @@ The Minister must not call in a matter (by making a direction under section 142(
 
 ## 146: EPA to recommend course of action to Minister
 
-- **(1)** No later than 20 working days after receiving a matter lodged under section 145, the EPA must recommend to the Minister that he or she make a direction under section 147(1)(a), (b), or (c).
+- **(1)** No later than 20 working days after receiving a matter lodged under section 145, the EPA must recommend to the Minister that he or she make a direction under section 147(1)﻿(a), (b), or (c).
 
 - **(2)** The EPA may also recommend to the Minister that he or she exercise 1 or more of the following powers:
 
-  - **(a)** if the EPA recommends that the Minister make a direction under section 147(1)(a) or (b),—
+  - **(a)** if the EPA recommends that the Minister make a direction under section 147(1)﻿(a) or (b),—
 
     - **(i)** to make a submission on the matter for the Crown:
 
     - **(ii)** to extend the 9-month period by which any board of inquiry appointed to determine the matter must report under section 149R(1) because special circumstances exist:
 
-  - **(b)** if the EPA recommends that the Minister make a direction under section 147(1)(c),—
+  - **(b)** if the EPA recommends that the Minister make a direction under section 147(1)﻿(c),—
 
     - **(i)** to make a submission on the matter for the Crown:
 
@@ -245,7 +245,7 @@ The Minister must not call in a matter (by making a direction under section 142(
 
   - **(c)** refer the matter to the local authority.
 
-- **(2)** The Minister may make a direction under subsection (1)(a) or (b) only if he or she considers that the matter is or is part of a proposal of national significance.
+- **(2)** The Minister may make a direction under subsection (1)﻿(a) or (b) only if he or she considers that the matter is or is part of a proposal of national significance.
 
 - **(3)** The Minister must apply section 142(3) in deciding whether the matter is or is part of a proposal of national significance.
 
@@ -273,13 +273,13 @@ The Minister must not call in a matter (by making a direction under section 142(
 
   - **(a)** references to the Minister must be read as references to the Minister of Conservation; and
 
-  - **(b)** sections 149Q(3)(e) and (f) and 149R(4)(e) and (f) must be read as 1 paragraph saying the Minister of Conservation.
+  - **(b)** sections 149Q(3)﻿(e) and (f) and 149R(4)﻿(e) and (f) must be read as 1 paragraph saying the Minister of Conservation.
 
 - **(2)** If a proposal of national significance relates partly to the coastal marine area, this Part applies with the following modifications:
 
   - **(a)** references to the Minister must be read as references to the Minister and the Minister of Conservation; and
 
-  - **(b)** sections 149Q(3)(e) and (f) and 149R(4)(e) and (f) must be read as 1 paragraph saying the Minister and the Minister of Conservation.
+  - **(b)** sections 149Q(3)﻿(e) and (f) and 149R(4)﻿(e) and (f) must be read as 1 paragraph saying the Minister and the Minister of Conservation.
 
 ## 149: EPA may request further information or commission report
 
@@ -295,7 +295,7 @@ The Minister must not call in a matter (by making a direction under section 142(
 
   - **(b)** require an EPA employee, or commission any person, to prepare a report on any issue relating to a matter (including in relation to information contained in the matter or provided under paragraph (a)).
 
-- **(3)** An applicant who receives a request under subsection (2)(a) must, within 15 working days after the date of the request, do 1 of the following things:
+- **(3)** An applicant who receives a request under subsection (2)﻿(a) must, within 15 working days after the date of the request, do 1 of the following things:
 
   - **(a)** provide the information; or
 
@@ -303,21 +303,21 @@ The Minister must not call in a matter (by making a direction under section 142(
 
   - **(c)** tell the EPA by written notice that the applicant refuses to provide the information.
 
-- **(4)** If the EPA receives a notice under subsection (3)(b), the EPA must—
+- **(4)** If the EPA receives a notice under subsection (3)﻿(b), the EPA must—
 
   - **(a)** set a reasonable time within which the applicant must provide the information; and
 
   - **(b)** tell the applicant by written notice the date by which the applicant must provide the information.
 
-- **(5)** If the EPA requests further information under subsection (2)(a) before making its recommendation to the Minister on a matter under section 146, the time frame referred to in section 146(1) (being the time within which the EPA must make its recommendation) begins on,—
+- **(5)** If the EPA requests further information under subsection (2)﻿(a) before making its recommendation to the Minister on a matter under section 146, the time frame referred to in section 146(1) (being the time within which the EPA must make its recommendation) begins on,—
 
   - **(a)** if the information is provided in accordance with this section, the day after the day on which the EPA receives the information; or
 
-  - **(b)** if the EPA receives a notice of refusal under subsection (3)(c), the day after the day on which the EPA receives the notice; or
+  - **(b)** if the EPA receives a notice of refusal under subsection (3)﻿(c), the day after the day on which the EPA receives the notice; or
 
   - **(c)** in any other case, the day after the day on which the deadline for providing the information expires.
 
-- **(6)** If the EPA requires a report under subsection (2)(b) before making its recommendation to the Minister on a matter under section 146, the time frame referred to in section 146(1) (being the time within which the EPA must make its recommendation) begins on the day after the day on which the EPA receives the report.
+- **(6)** If the EPA requires a report under subsection (2)﻿(b) before making its recommendation to the Minister on a matter under section 146, the time frame referred to in section 146(1) (being the time within which the EPA must make its recommendation) begins on the day after the day on which the EPA receives the report.
 
 - **(7)** The EPA must make its recommendation even if the applicant—
 
@@ -329,7 +329,7 @@ The Minister must not call in a matter (by making a direction under section 142(
 
 ## 149A: EPA must serve Minister's direction on local authority and applicant
 
-As soon as practicable after the Minister makes a direction under section 142(2) or 147(1)(a) or (b), the EPA must serve the direction on—
+As soon as practicable after the Minister makes a direction under section 142(2) or 147(1)﻿(a) or (b), the EPA must serve the direction on—
 
 - **(a)** the local authority; and
 
@@ -353,7 +353,7 @@ As soon as practicable after the Minister makes a direction under section 142(2)
 
 ## 149C: EPA must give public notice of Minister's direction
 
-- **(1)** The EPA must give public notice of a direction the Minister makes under section 142(2) or 147(1)(a) or (b).
+- **(1)** The EPA must give public notice of a direction the Minister makes under section 142(2) or 147(1)﻿(a) or (b).
 
 - **(2)** Subsection (1) does not apply if—
 
@@ -411,7 +411,7 @@ As soon as practicable after the Minister makes a direction under section 142(2)
 
 - **(1)** Any person (including the Minister, for the Crown) may make a submission to the EPA about a matter for which—
 
-  - **(a)** the Minister has made a direction under section 142(2) or 147(1)(a) or (b); and
+  - **(a)** the Minister has made a direction under section 142(2) or 147(1)﻿(a) or (b); and
 
   - **(b)** public notice has been given under section 149C.
 
@@ -463,7 +463,7 @@ As soon as practicable after the Minister makes a direction under section 142(2)
 
 ## 149F: EPA to receive further submissions if matter is request, change, or variation
 
-- **(1)** Subsection (2) applies if the matter for which the Minister makes a direction under section 142(2) or 147(1)(a) or (b) is a request for the preparation of a regional plan, a request for a change to a plan, a change to a plan, or a variation to a proposed plan.
+- **(1)** Subsection (2) applies if the matter for which the Minister makes a direction under section 142(2) or 147(1)﻿(a) or (b) is a request for the preparation of a regional plan, a request for a change to a plan, a change to a plan, or a variation to a proposed plan.
 
 - **(2)** The EPA must produce a summary of all the submissions on the matter received under section 149E and give public notice of—
 
@@ -527,7 +527,7 @@ As soon as practicable after the Minister makes a direction under section 142(2)
 
 ## 149H: Local authority may not notify further change or variation in certain circumstances
 
-If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to refer any of the following matters to a board of inquiry or the Environment Court, the local authority must not notify a further change or variation relating to the same issue until after the board or the Court, as the case may be, has made a decision on the matter:
+If the Minister makes a direction under section 142(2) or 147(1)﻿(a) or (b) to refer any of the following matters to a board of inquiry or the Environment Court, the local authority must not notify a further change or variation relating to the same issue until after the board or the Court, as the case may be, has made a decision on the matter:
 
 - **(a)** a matter that is a change to a plan; or
 
@@ -539,7 +539,7 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 - **(1)** A local authority may withdraw a change that was notified under clause 5 of Schedule 1, or a variation to a proposed plan, for which the Minister has made a direction under section 142(2) no later than 5 working days after the close of the last day on which further submissions may be made under section 149F.
 
-- **(2)** An applicant may withdraw the applicant's request for a proposed regional plan, or request for a change to a plan, for which the Minister has made a direction under section 142(2) or 147(1)(a) or (b) no later than 5 working days after the close of the last day on which further submissions may be made under section 149F.
+- **(2)** An applicant may withdraw the applicant's request for a proposed regional plan, or request for a change to a plan, for which the Minister has made a direction under section 142(2) or 147(1)﻿(a) or (b) no later than 5 working days after the close of the last day on which further submissions may be made under section 149F.
 
 ### 2: How matter decided if direction made to refer matter to board of inquiry or Court
 
@@ -547,7 +547,7 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 ## 149J: Minister to appoint board of inquiry
 
-- **(1)** This section applies if the Minister makes a direction under section 142(2)(a) or 147(1)(a) to refer a matter to a board of inquiry for decision.
+- **(1)** This section applies if the Minister makes a direction under section 142(2)﻿(a) or 147(1)﻿(a) to refer a matter to a board of inquiry for decision.
 
 - **(2)** As soon as practicable after making the direction, the Minister must appoint a board of inquiry to decide the matter.
 
@@ -615,7 +615,7 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 - **(2)** The board may only—
 
-  - **(a)** accept the request entirely under clause 25(2)(b) of Schedule 1; or
+  - **(a)** accept the request entirely under clause 25(2)﻿(b) of Schedule 1; or
 
   - **(b)** reject the request entirely under clause 25(4) of Schedule 1.
 
@@ -651,19 +651,19 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
   - **(a)** a board of inquiry has accepted a request for the preparation of a regional plan, or a request for a change to a plan, under section 149M; or
 
-  - **(b)** a local authority has accepted a request for the preparation of a regional plan, or a request for a change to a plan, under clause 25(2)(b) of Schedule 1 but, at the time the Minister made the direction under section 142(2) in relation to the request, the local authority had not yet prepared the proposed plan or change under clause 26(a) of Schedule 1.
+  - **(b)** a local authority has accepted a request for the preparation of a regional plan, or a request for a change to a plan, under clause 25(2)﻿(b) of Schedule 1 but, at the time the Minister made the direction under section 142(2) in relation to the request, the local authority had not yet prepared the proposed plan or change under clause 26(a) of Schedule 1.
 
 - **(2)** The local authority must prepare the proposed plan or change in consultation with the applicant as if clause 26(a) of Schedule 1 applied.
 
 - **(3)** The local authority must then serve a copy of the proposed plan or change on the EPA,—
 
-  - **(a)** if the circumstances in subsection (1)(a) apply, no later than 4 months after the local authority was served with notice of the board's decision under section 149M(4):
+  - **(a)** if the circumstances in subsection (1)﻿(a) apply, no later than 4 months after the local authority was served with notice of the board's decision under section 149M(4):
 
-  - **(b)** if the circumstances in subsection (1)(b) apply, no later than 4 months after the local authority was served with the Minister's direction under section 149A.
+  - **(b)** if the circumstances in subsection (1)﻿(b) apply, no later than 4 months after the local authority was served with the Minister's direction under section 149A.
 
 - **(4)** The local authority must also give notice to the EPA of any rules in the proposed plan or change that will have legal effect under subsection (9) on and from the date on which the EPA gives public notice of the proposed plan or change under section 149O.
 
-- **(5)** Subsections (6) to (8) apply if a local authority has adopted a request for the preparation of a regional plan, or a request for a change to a plan, under clause 25(2)(a) of Schedule 1 but, at the time the Minister made the direction under section 142(2) in relation to the request, the local authority had not yet notified the proposed plan or change under clause 5 of Schedule 1.
+- **(5)** Subsections (6) to (8) apply if a local authority has adopted a request for the preparation of a regional plan, or a request for a change to a plan, under clause 25(2)﻿(a) of Schedule 1 but, at the time the Minister made the direction under section 142(2) in relation to the request, the local authority had not yet notified the proposed plan or change under clause 5 of Schedule 1.
 
 - **(6)** The local authority must, no later than 4 months after the local authority was served with the Minister's direction under section 149A,—
 
@@ -835,7 +835,7 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 - **(2)** The board must do everything under subsection (1) no later than 9 months after—
 
-  - **(a)** the day on which the EPA gave public notice under section 149C of the Minister's direction under section 142(2) or 147(1)(a) in relation to the matter, unless paragraph (b) or (c) applies; or
+  - **(a)** the day on which the EPA gave public notice under section 149C of the Minister's direction under section 142(2) or 147(1)﻿(a) in relation to the matter, unless paragraph (b) or (c) applies; or
 
   - **(b)** the day on which the EPA gave public notice under section 149O of the proposed plan or change, if that section applies to the matter before the board; or
 
@@ -885,13 +885,13 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
   - **(b)** the time period as extended does not exceed 18 months from—
 
-    - **(i)** the day on which the EPA gives public notice under section 149C of the Minister's direction under section 142(2) or 147(1)(a) in relation to the matter, unless subparagraph (ii) or (iii) applies; or
+    - **(i)** the day on which the EPA gives public notice under section 149C of the Minister's direction under section 142(2) or 147(1)﻿(a) in relation to the matter, unless subparagraph (ii) or (iii) applies; or
 
     - **(ii)** the day on which the EPA gives public notice under section 149O of the proposed plan or change, if that section applies to the matter before the board; or
 
     - **(iii)** the day on which the EPA gives limited notification under section 149ZC(4), if the EPA gives that notice for the matter before the board.
 
-- **(3)** However, the Minister may grant an extension that results in a time period greater than that described in subsection (2)(b) if the applicant agrees.
+- **(3)** However, the Minister may grant an extension that results in a time period greater than that described in subsection (2)﻿(b) if the applicant agrees.
 
 - **(4)** The EPA must give written notice to the following persons if the Minister grants an extension under subsection (1), or each time the Minister grants an extension under subsection (1), as the case may be:
 
@@ -905,7 +905,7 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 ## 149T: Matter referred to Environment Court
 
-- **(1)** This section applies if the Minister makes a direction under section 142(2)(b) or 147(1)(b) to refer a matter to the Environment Court for decision.
+- **(1)** This section applies if the Minister makes a direction under section 142(2)﻿(b) or 147(1)﻿(b) to refer a matter to the Environment Court for decision.
 
 - **(2)** The matter is referred to the Environment Court by the applicant lodging with the Court—
 
@@ -993,9 +993,9 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 ## 149V: Appeal from decisions only on question of law
 
-- **(1)** A person described in section 149R(4)(a) to (f) may appeal to the High Court against a decision under section 149R(1) or 149U, but only on a question of law.
+- **(1)** A person described in section 149R(4)﻿(a) to (f) may appeal to the High Court against a decision under section 149R(1) or 149U, but only on a question of law.
 
-- **(2)** An applicant for a matter to which section 149M applies may appeal to the High Court against a decision under subsection (2)(b) of that section, but only on a question of law.
+- **(2)** An applicant for a matter to which section 149M applies may appeal to the High Court against a decision under subsection (2)﻿(b) of that section, but only on a question of law.
 
 - **(3)** If the appeal is from a decision of a board of inquiry, sections 300 to 307 apply to the appeal subject to the following:
 
@@ -1051,7 +1051,7 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
     - **(iii)** following approval of the change or variation by the Minister of Conservation, make the change operative by giving public notice in accordance with clause 20 of Schedule 1.
 
-- **(3)** For the purposes of subsection (2)(c)(ii), clause 19 of Schedule 1 must be read as if the reference to any direction of the Environment Court were a reference to any decision of the Environment Court or a board of inquiry.
+- **(3)** For the purposes of subsection (2)﻿(c)﻿(ii), clause 19 of Schedule 1 must be read as if the reference to any direction of the Environment Court were a reference to any decision of the Environment Court or a board of inquiry.
 
 - **(4)** A local authority must comply with section 175 if a board of inquiry or the Environment Court confirms a requirement under this Part.
 
@@ -1069,7 +1069,7 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 ## 149Y: EPA must refer matter to local authority if direction made by Minister
 
-- **(1)** This section applies if the Minister makes a direction under section 147(1)(c) to refer a matter lodged with the EPA to the local authority.
+- **(1)** This section applies if the Minister makes a direction under section 147(1)﻿(c) to refer a matter lodged with the EPA to the local authority.
 
 - **(2)** The EPA must give notice of the Minister's direction to the local authority and the applicant.
 
@@ -1139,13 +1139,13 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 - **(2)** In deciding whether to act under subsection (1), the Minister must consider the extent to which the matter is or is part of a proposal of national significance.
 
-- **(3)** If the Minister makes a direction under subsection (1)(c),—
+- **(3)** If the Minister makes a direction under subsection (1)﻿(c),—
 
   - **(a)** the local authorities must hold the joint hearing; and
 
   - **(b)** section 102 applies, with the necessary modifications, to the hearing.
 
-- **(4)** If the Minister appoints a hearings commissioner under subsection (1)(d), the commissioner has the same powers, functions, and duties as the commissioner or commissioners appointed by the local authority.
+- **(4)** If the Minister appoints a hearings commissioner under subsection (1)﻿(d), the commissioner has the same powers, functions, and duties as the commissioner or commissioners appointed by the local authority.
 
 - **(5)** To avoid doubt, if the matter has come before the Minister by way of an application lodged with the EPA, the Minister may exercise the powers under subsection (1) in relation to the matter whether or not the EPA made any recommendations about the matter to the Minister under section 146(2).
 
@@ -1155,11 +1155,11 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
 - **(1)** This section applies to a matter that is an application or notice of requirement described in subsection (2) if—
 
-  - **(a)** the activity that the application or notice relates to is part of a proposal of national significance in relation to which 1 or more matters have already been subject to a direction under section 142(2) or 147(1)(a) or (b); and
+  - **(a)** the activity that the application or notice relates to is part of a proposal of national significance in relation to which 1 or more matters have already been subject to a direction under section 142(2) or 147(1)﻿(a) or (b); and
 
   - **(b)** the application or notice was lodged with the EPA either—
 
-    - **(i)** before the board of inquiry or Environment Court, as the case may be, has determined the matter or matters already subject to a direction under section 142(2) or 147(1)(a) or (b); or
+    - **(i)** before the board of inquiry or Environment Court, as the case may be, has determined the matter or matters already subject to a direction under section 142(2) or 147(1)﻿(a) or (b); or
 
     - **(ii)** after the matter or matters have been determined by the board or the Court and the matter or matters have been granted or confirmed.
 
@@ -1173,11 +1173,11 @@ If the Minister makes a direction under section 142(2) or 147(1)(a) or (b) to re
 
   - **(d)** a notice of requirement to alter a heritage order.
 
-- **(3)** In addition to making a recommendation to the Minister under section 146 on whether to make a direction under section 147(1)(a), (b), or (c) in relation to the application or notice, the EPA must also recommend whether the application or notice should be notified under sections 95A to 95F.
+- **(3)** In addition to making a recommendation to the Minister under section 146 on whether to make a direction under section 147(1)﻿(a), (b), or (c) in relation to the application or notice, the EPA must also recommend whether the application or notice should be notified under sections 95A to 95F.
 
 ## 149ZC: Minister to decide whether application or notice of requirement to be notified
 
-- **(1)** If the Minister decides to make a direction under section 147(1)(a) or (b) for an application or notice of requirement to which section 149ZB applies, the Minister must also decide whether to notify the application or notice.
+- **(1)** If the Minister decides to make a direction under section 147(1)﻿(a) or (b) for an application or notice of requirement to which section 149ZB applies, the Minister must also decide whether to notify the application or notice.
 
 - **(2)** The Minister must apply sections 95A to 95F (but without the time limit specified by section 95), with all necessary modifications, in making his or her decision under subsection (1).
 

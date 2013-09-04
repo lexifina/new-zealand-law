@@ -6,7 +6,7 @@
 
   - **(3)** A consent authority may cancel a resource consent if—
 
-    - **(a)** it reviews the consent under section 128(1)(c); and
+    - **(a)** it reviews the consent under section 128(1)﻿(c); and
 
     - **(b)** the application for the consent contained inaccuracies that the consent authority considers materially influenced the decision made on the application; and
 
