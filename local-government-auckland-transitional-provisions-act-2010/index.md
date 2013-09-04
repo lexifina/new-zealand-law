@@ -260,6 +260,121 @@
 - [Section 113: Consequential amendments](sections/0113-consequential-amendments.md)
 - [Section 114: Repeal of Auckland Metropolitan Drainage Act 1960](sections/0114-repeal-of-auckland-metropolitan-drainage-act-1960.md)
 
+### Part 4: Process for development of first combined plan for Auckland Council
+
+> Part 4: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+> Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+
+- [Section 115: Overview of this Part](sections/0115-overview-of-this-part.md)
+- [Section 116: Interpretation](sections/0116-interpretation.md)
+- [Section 117: Application of this Part](sections/0117-application-of-this-part.md)
+- [Section 118: Certain early actions permitted](sections/0118-certain-early-actions-permitted.md)
+- [Section 119: Regulations relating to preparation of Auckland combined plan](sections/0119-regulations-relating-to-preparation-of-auckland-combined-plan.md)
+- [Section 120: Components of district plan for Auckland](sections/0120-components-of-district-plan-for-auckland.md)
+
+*Initial preparation of proposed Auckland combined plan*
+
+- [Section 121: Preparation of first Auckland combined plan](sections/0121-preparation-of-first-auckland-combined-plan.md)
+- [Section 122: Auckland combined plan to combine regional and district documents](sections/0122-auckland-combined-plan-to-combine-regional-and-district-documents.md)
+- [Section 123: Initial preparation of Auckland combined plan](sections/0123-initial-preparation-of-auckland-combined-plan.md)
+- [Section 124: Restriction on amendments or variations to Auckland combined plan](sections/0124-restriction-on-amendments-or-variations-to-auckland-combined-plan.md)
+- [Section 125: Variation to Auckland combined plan](sections/0125-variation-to-auckland-combined-plan.md)
+- [Section 126: Audit of evaluation report on proposed Auckland combined plan](sections/0126-audit-of-evaluation-report-on-proposed-auckland-combined-plan.md)
+- [Section 127: Auckland Council must provide relevant information to Hearings Panel](sections/0127-auckland-council-must-provide-relevant-information-to-hearings-panel.md)
+
+*Hearings Panel to hold Hearing into submissions on proposed plan*
+
+- [Section 128: Hearing by Hearings Panel](sections/0128-hearing-by-hearings-panel.md)
+- [Section 129: Who may be heard](sections/0129-who-may-be-heard.md)
+- [Section 130: Notice of hearing sessions](sections/0130-notice-of-hearing-sessions.md)
+- [Section 131: Pre-hearing session meetings](sections/0131-pre-hearing-session-meetings.md)
+- [Section 132: Consequences of submitter not attending pre-hearing session meeting](sections/0132-consequences-of-submitter-not-attending-pre-hearing-session-meeting.md)
+- [Section 133: Conference of experts](sections/0133-conference-of-experts.md)
+- [Section 134: Alternative dispute resolution](sections/0134-alternative-dispute-resolution.md)
+- [Section 135: Late submissions](sections/0135-late-submissions.md)
+
+*Hearing procedure*
+
+- [Section 136: Hearing procedure](sections/0136-hearing-procedure.md)
+- [Section 137: Council must attend hearing sessions](sections/0137-council-must-attend-hearing-sessions.md)
+- [Section 138: Other procedural matters](sections/0138-other-procedural-matters.md)
+- [Section 139: Directions to provide evidence within time limits](sections/0139-directions-to-provide-evidence-within-time-limits.md)
+- [Section 140: Directions and requests before or at hearing session](sections/0140-directions-and-requests-before-or-at-hearing-session.md)
+- [Section 141: Protection of sensitive information](sections/0141-protection-of-sensitive-information.md)
+- [Section 142: Hearings Panel may commission reports](sections/0142-hearings-panel-may-commission-reports.md)
+- [Section 143: Evidence and reports must be made available](sections/0143-evidence-and-reports-must-be-made-available.md)
+
+*Recommendations of Hearings Panel*
+
+- [Section 144: Hearings Panel must make recommendations to Council on proposed plan](sections/0144-hearings-panel-must-make-recommendations-to-council-on-proposed-plan.md)
+- [Section 145: Matters that affect recommendations](sections/0145-matters-that-affect-recommendations.md)
+- [Section 146: Deadline for recommendations](sections/0146-deadline-for-recommendations.md)
+- [Section 147: Extension of deadline for recommendations](sections/0147-extension-of-deadline-for-recommendations.md)
+
+*Council decisions on recommendations*
+
+- [Section 148: Auckland Council to consider recommendations and notify decisions on them](sections/0148-auckland-council-to-consider-recommendations-and-notify-decisions-on-t.md)
+- [Section 149: Extension of deadline for decisions](sections/0149-extension-of-deadline-for-decisions.md)
+- [Section 150: Auckland Council to release Hearings Panel report](sections/0150-auckland-council-to-release-hearings-panel-report.md)
+
+*Designations and heritage orders of requiring authorities other than Auckland Council*
+
+- [Section 151: Designations and heritage orders of requiring authorities other than Auckland Council](sections/0151-designations-and-heritage-orders-of-requiring-authorities-other-than-a.md)
+
+*Proposed plan deemed approved or adopted*
+
+- [Section 152: Proposed plan deemed approved or adopted on and from certain dates](sections/0152-proposed-plan-deemed-approved-or-adopted-on-and-from-certain-dates.md)
+
+*RMA provisions relating to legal effect of rules apply*
+
+- [Section 153: RMA provisions relating to legal effect of rules apply](sections/0153-rma-provisions-relating-to-legal-effect-of-rules-apply.md)
+
+*Objections, appeals, and judicial review*
+
+- [Section 154: Objection rights](sections/0154-objection-rights.md)
+- [Section 155: Appeal rights](sections/0155-appeal-rights.md)
+- [Section 156: Right of appeal to Environment Court](sections/0156-right-of-appeal-to-environment-court.md)
+- [Section 157: Right of appeal to Environment Court (designations and heritage orders)](sections/0157-right-of-appeal-to-environment-court-designations-and-heritage-orders.md)
+- [Section 158: Right of appeal to High Court on question of law](sections/0158-right-of-appeal-to-high-court-on-question-of-law.md)
+- [Section 159: Judicial review](sections/0159-judicial-review.md)
+
+*Auckland Council to notify when plan operative*
+
+- [Section 160: Auckland Council to notify when plan operative](sections/0160-auckland-council-to-notify-when-plan-operative.md)
+
+*Hearings Panel*
+
+- [Section 161: Minister for Environment and Minister of Conservation to establish Hearings Panel](sections/0161-minister-for-environment-and-minister-of-conservation-to-establish-hea.md)
+- [Section 162: How members appointed](sections/0162-how-members-appointed.md)
+- [Section 163: When member ceases to hold office](sections/0163-when-member-ceases-to-hold-office.md)
+- [Section 164: Functions of Hearings Panel](sections/0164-functions-of-hearings-panel.md)
+- [Section 165: Powers of chairperson](sections/0165-powers-of-chairperson.md)
+- [Section 166: Term of Hearings Panel](sections/0166-term-of-hearings-panel.md)
+- [Section 167: Liability of members](sections/0167-liability-of-members.md)
+- [Section 168: Funding of Hearings Panel and related activities](sections/0168-funding-of-hearings-panel-and-related-activities.md)
+- [Section 169: Application of Local Government Official Information and Meetings Act 1987](sections/0169-application-of-local-government-official-information-and-meetings-act.md)
+
 ### Schedules
 
 - [Schedule : Enactments amended, repealed, or revoked](schedules/9999-enactments-amended-repealed-or-revoked.md)

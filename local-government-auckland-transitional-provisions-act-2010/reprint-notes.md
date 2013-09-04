@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government (Auckland Transitional Provisions) Amendment Act 2013
+
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
 
 Legislation Act 2012 (2012 No 119): section 77(3)
