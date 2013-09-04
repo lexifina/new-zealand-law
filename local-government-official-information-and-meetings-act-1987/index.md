@@ -88,6 +88,7 @@
 ### Part 7: Local authority meetings
 
 - [Section 45: Interpretation](sections/0045-interpretation.md)
+- [Section 45A: Application of this Part to certain local authorities](sections/0045a-application-of-this-part-to-certain-local-authorities.md)
 - [Section 46: Meetings of local authorities to be publicly notified](sections/0046-meetings-of-local-authorities-to-be-publicly-notified.md)
 - [Section 46A: Availability of agendas and reports](sections/0046a-availability-of-agendas-and-reports.md)
 - [Section 47: Admission of public to meetings of local authorities](sections/0047-admission-of-public-to-meetings-of-local-authorities.md)
@@ -106,6 +107,7 @@
 - [Section 56: Power to amend Schedules 1 and 2 by Order in Council](sections/0056-power-to-amend-schedules-1-and-2-by-order-in-council.md)
 - [Section 57: Consequential amendments to other enactments](sections/0057-consequential-amendments-to-other-enactments.md)
 - [Section 58: Repeals and revocations](sections/0058-repeals-and-revocations.md)
+- [Section 59: Transitional provisions for amendments made on or after commencement of Local Government Official Information and Meetings Amendment Act 2013](sections/0059-transitional-provisions-for-amendments-made-on-or-after-commencement-o.md)
 
 ### Schedules
 
@@ -115,3 +117,4 @@
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)
 - [Schedule 5: Orders revoked](schedules/0005-orders-revoked.md)
+- [Schedule 6: Transitional provisions for amendments made on or after commencement of Local Government Official Information and Meetings Amendment Act 2013](schedules/0006-transitional-provisions-for-amendments-made-on-or-after-commencement-o/index.md)
