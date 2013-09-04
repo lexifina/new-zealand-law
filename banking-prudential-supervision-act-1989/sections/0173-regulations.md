@@ -14,6 +14,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(f)** providing for and regulating the issue, registration, transfer, control, and redemption of any securities issued by the Bank:
 
+- **(fa)** prescribing information for the purposes of section 69(2A)(c):
+
 - **(g)** pescribing forms for the purposes of this Act or of any such regulations, in any case where a form is not prescribed by this Act:
 
 - **(h)** providing for and regulating the giving or service of notices for the purposes of this Act or of any such regulations, and the effect of such notices:
@@ -23,3 +25,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - **(j)** prescribing offences against any such regulations, and prescribing fines not exceeding in respect of any such offence $5,000 and, in the case of a continuing offence, $200 for every day on which the offence has continued:
 
 - **(k)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+
+## History
+
+- Section 173(fa): inserted, on 4 September 2013, by section 5 of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).
