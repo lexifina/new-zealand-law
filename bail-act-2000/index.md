@@ -16,6 +16,7 @@
 - [Section 7: Rules as to granting bail](sections/0007-rules-as-to-granting-bail.md)
 - [Section 8: Consideration of just cause for continued detention](sections/0008-consideration-of-just-cause-for-continued-detention.md)
 - [Section 9: Restriction on bail if defendant charged with treason or espionage](sections/0009-restriction-on-bail-if-defendant-charged-with-treason-or-espionage.md)
+- [Section 9A: Restriction on bail if defendant charged with murder](sections/0009a-restriction-on-bail-if-defendant-charged-with-murder.md)
 - [Section 10: Restriction on bail if defendant with previous conviction for specified offence charged with further specified offence](sections/0010-restriction-on-bail-if-defendant-with-previous-conviction-for-specifie.md)
 - [Section 11: Restriction on bail if defendant with previous conviction for specified offence found guilty or pleads guilty to further specified offence](sections/0011-restriction-on-bail-if-defendant-with-previous-conviction-for-specifie.md)
 - [Section 12: Further restriction on bail in certain cases](sections/0012-further-restriction-on-bail-in-certain-cases.md)
@@ -24,12 +25,13 @@
 
 *Special provision as to bail of young persons remanded or committed for trial or sentence*
 
-- [Section 15: Granting of bail to defendant under 20 years of age](sections/0015-granting-of-bail-to-defendant-under-20-years-of-age.md)
+- [Section 15: Granting of bail to defendant who is 17 years of age](sections/0015-granting-of-bail-to-defendant-who-is-17-years-of-age.md)
 
 *Special provisions in respect of bail for drug dealing offences*
 
-- [Section 16: Bail allowable for drug dealing offence only by order of Judge](sections/0016-bail-allowable-for-drug-dealing-offence-only-by-order-of-judge.md)
-- [Section 17: Bail for drug dealing offence may be continued or renewed by District Court](sections/0017-bail-for-drug-dealing-offence-may-be-continued-or-renewed-by-district.md)
+- [Section 16: Judge only may grant bail for drug dealing offence](sections/0016-judge-only-may-grant-bail-for-drug-dealing-offence.md)
+- [Section 17: Bail for drug dealing offence may be continued or renewed by District Court](sections/0017-bail-for-drug-dealing-offence-may-be-continued-or-renewed-by-district.md) *(repealed)*
+- [Section 17A: Restriction on bail if defendant charged with serious Class A drug offence](sections/0017a-restriction-on-bail-if-defendant-charged-with-serious-class-a-drug-off.md)
 
 *General provisions relating to bail hearings*
 
@@ -39,11 +41,13 @@
 
 ### Part 2: Police bail
 
-- [Section 21: Defendant admitted to bail by Police employee](sections/0021-defendant-admitted-to-bail-by-police-employee.md)
-- [Section 22: Mode of taking bail bond by Police employee](sections/0022-mode-of-taking-bail-bond-by-police-employee.md)
+- [Section 21: Police employee may grant bail](sections/0021-police-employee-may-grant-bail.md)
+- [Section 21A: Notice of Police bail](sections/0021a-notice-of-police-bail.md)
+- [Section 21B: Conditions of Police bail](sections/0021b-conditions-of-police-bail.md)
+- [Section 22: Conditions of Police bail granted to defendant charged with domestic violence offence](sections/0022-conditions-of-police-bail-granted-to-defendant-charged-with-domestic-v.md)
 - [Section 23: Bail and breach of protection order](sections/0023-bail-and-breach-of-protection-order.md)
 - [Section 24: Failure to answer Police bail](sections/0024-failure-to-answer-police-bail.md)
-- [Section 25: Effect on bond of attendance or non-attendance of person bailed by constable](sections/0025-effect-on-bond-of-attendance-or-non-attendance-of-person-bailed-by-con.md)
+- [Section 25: Effect on bond of attendance or non-attendance of person bailed by constable](sections/0025-effect-on-bond-of-attendance-or-non-attendance-of-person-bailed-by-con.md) *(repealed)*
 - [Section 26: Breach of condition of Police bail](sections/0026-breach-of-condition-of-police-bail.md)
 
 ### Part 3: Court bail
@@ -55,6 +59,8 @@
 
 > Subpart 1 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
+> Heading: inserted, on 4 September 2013, by section 19 of the Bail Amendment Act 2013 (2013 No 66).
+
 > Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
 - [Section 27: Bail on adjournment](sections/0027-bail-on-adjournment.md)
@@ -62,14 +68,38 @@
 - [Section 29: Defendant, if bailable as of right, to be brought before court on request](sections/0029-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md)
 - [Section 30: Conditions of bail](sections/0030-conditions-of-bail.md)
 
+*Electronic monitoring condition*
+
+- [Section 30A: Purpose of EM condition](sections/0030a-purpose-of-em-condition.md)
+- [Section 30B: When court may grant bail with EM condition](sections/0030b-when-court-may-grant-bail-with-em-condition.md)
+- [Section 30C: Court must not grant bail with EM condition if less restrictive bail conditions suffice](sections/0030c-court-must-not-grant-bail-with-em-condition-if-less-restrictive-bail-c.md)
+- [Section 30D: Application for bail with EM condition](sections/0030d-application-for-bail-with-em-condition.md)
+- [Section 30E: Responsibility for management of EM bail](sections/0030e-responsibility-for-management-of-em-bail.md)
+- [Section 30F: EM reports](sections/0030f-em-reports.md)
+- [Section 30G: EM assessor must ascertain whether relevant occupants consent to defendant remaining at EM address](sections/0030g-em-assessor-must-ascertain-whether-relevant-occupants-consent-to-defen.md)
+- [Section 30H: Use of information obtained for EM report](sections/0030h-use-of-information-obtained-for-em-report.md)
+- [Section 30I: Court must be satisfied as to certain matters before granting bail with EM condition](sections/0030i-court-must-be-satisfied-as-to-certain-matters-before-granting-bail-wit.md)
+- [Section 30J: Court must specify EM address](sections/0030j-court-must-specify-em-address.md)
+- [Section 30K: EM assessor must define area of EM address to which defendant is confined](sections/0030k-em-assessor-must-define-area-of-em-address-to-which-defendant-is-confi.md)
+- [Section 30L: Defendant's obligations under EM condition](sections/0030l-defendant-s-obligations-under-em-condition.md)
+- [Section 30M: Authorised absence from EM address](sections/0030m-authorised-absence-from-em-address.md)
+- [Section 30N: EM assessor may approve temporary EM address](sections/0030n-em-assessor-may-approve-temporary-em-address.md)
+- [Section 30O: Use of information obtained from electronic monitoring](sections/0030o-use-of-information-obtained-from-electronic-monitoring.md)
+- [Section 30P: Court may remand defendant in custody pending installation of electronic monitoring equipment, etc](sections/0030p-court-may-remand-defendant-in-custody-pending-installation-of-electron.md)
+- [Section 30Q: Defendant on bail with EM condition not in custody](sections/0030q-defendant-on-bail-with-em-condition-not-in-custody.md)
+- [Section 30R: Bail with EM condition does not affect entitlements under Social Security Act 1964](sections/0030r-bail-with-em-condition-does-not-affect-entitlements-under-social-secur.md)
+- [Section 30S: Subsequent application for bail with EM condition](sections/0030s-subsequent-application-for-bail-with-em-condition.md)
+
 *Procedures after defendant granted bail*
 
 - [Section 31: Release of defendant granted bail](sections/0031-release-of-defendant-granted-bail.md)
-- [Section 32: Warrant of deliverance](sections/0032-warrant-of-deliverance.md)
-- [Section 33: Variation of conditions of bail imposed by the District Court](sections/0033-variation-of-conditions-of-bail-imposed-by-the-district-court.md)
-- [Section 34: Variation of conditions of bail imposed by the High Court](sections/0034-variation-of-conditions-of-bail-imposed-by-the-high-court.md)
+- [Section 32: Warrant of deliverance](sections/0032-warrant-of-deliverance.md) *(repealed)*
+- [Section 33: Variation of conditions of bail in District Court](sections/0033-variation-of-conditions-of-bail-in-district-court.md)
+- [Section 34: Variation of conditions of bail in High Court, Court of Appeal, or Supreme Court](sections/0034-variation-of-conditions-of-bail-in-high-court-court-of-appeal-or-supre.md)
+- [Section 34A: Surrender of defendant on bail with EM condition](sections/0034a-surrender-of-defendant-on-bail-with-em-condition.md)
 - [Section 35: Defendant on bail may be arrested without warrant in certain circumstances](sections/0035-defendant-on-bail-may-be-arrested-without-warrant-in-certain-circumsta.md)
 - [Section 36: Arrest of defendant charged with drug dealing offence](sections/0036-arrest-of-defendant-charged-with-drug-dealing-offence.md)
+- [Section 36A: Offence to refuse authorised person entry to EM address](sections/0036a-offence-to-refuse-authorised-person-entry-to-em-address.md)
 - [Section 37: Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail](sections/0037-issue-of-warrant-to-arrest-defendant-absconding-or-breaching-bail-cond.md)
 - [Section 38: Failure to answer bail](sections/0038-failure-to-answer-bail.md)
 - [Section 39: Non-performance of condition of bail may be certified and recorded](sections/0039-non-performance-of-condition-of-bail-may-be-certified-and-recorded.md)
@@ -93,6 +123,8 @@
 > Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
 > Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+
+> Heading: inserted, on 4 September 2013, by section 37 of the Bail Amendment Act 2013 (2013 No 66).
 
 
 *Appeals from decisions of Justices or Community Magistrates*
@@ -122,6 +154,10 @@
 - [Section 51: Appeal against entry by Justice or Community Magistrate of non-performance of condition of bail in court record](sections/0051-appeal-against-entry-by-justice-or-community-magistrate-of-non-perform.md)
 - [Section 52: Appeal against entry by District Court Judge or High Court Judge of non-performance of condition of bail in court record](sections/0052-appeal-against-entry-by-district-court-judge-or-high-court-judge-of-no.md)
 
+*Issue of warrant for detention in custody*
+
+- [Section 52A: Period for which warrant for detention in custody may be issued](sections/0052a-period-for-which-warrant-for-detention-in-custody-may-be-issued.md)
+
 #### Subpart Subpart 4: Bail pending appeal against conviction or sentence
 
 > Subpart 4 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
@@ -142,6 +178,7 @@
 ### Part 5: Miscellaneous provisions
 
 - [Section 73: Rules](sections/0073-rules.md)
+- [Section 73A: Authentication of documents](sections/0073a-authentication-of-documents.md)
 - [Section 74: Repeal and enactments amended](sections/0074-repeal-and-enactments-amended.md)
 - [Section 75: Savings](sections/0075-savings.md)
 

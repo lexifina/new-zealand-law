@@ -6,7 +6,13 @@
 
   - **(b)** at every time and place to which, during the course of the proceedings, the hearing may from time to time be adjourned.
 
-- **(2)** A judicial officer or Registrar may impose, as a further condition of the defendant's release, a condition that the defendant report to the Police at the time or times and at the place or places that the judicial officer or Registrar orders.
+- **(2)** A judicial officer or Registrar may impose, as further conditions of the defendant's release,—
+
+  - **(a)** an EM condition:
+
+  - **(b)** a condition that the defendant report to the Police at the time or times and at the place or places that the judicial officer or Registrar orders.
+
+- **(2A)** However, a Registrar must not impose an EM condition under subsection (2)(a) unless the prosecution agrees.
 
 - **(3)** When considering bail pending sentencing, a judicial officer or Registrar may impose any condition that the judicial officer or Registrar considers reasonably necessary to ensure that the defendant takes the steps necessary for the proceedings to be progressed within a reasonable timeframe.
 
@@ -25,3 +31,5 @@
 ## History
 
 - Section 30: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 30(2): replaced, on 4 September 2013, by section 18 of the Bail Amendment Act 2013 (2013 No 66).
+- Section 30(2A): inserted, on 4 September 2013, by section 18 of the Bail Amendment Act 2013 (2013 No 66).

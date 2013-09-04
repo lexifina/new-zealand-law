@@ -6,7 +6,7 @@
 
 - **(3)** If, in any case to which subsection (2) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to enter into a fresh bail bond, the Registrar must refer the matter to a High Court Judge who may issue a warrant for the arrest of the defendant.
 
-- **(4)** If, on an appeal to the Supreme Court against a decision of the Court of Appeal on an appeal under section 47 against a refusal to grant bail to a defendant, the Supreme Court determines that bail not be granted or, as the case may be, not be continued, a warrant for the detention in custody of the defendant must be issued out of the Supreme Court and signed by a Judge of the court.
+- **(4)** If, on an appeal to the Supreme Court against a decision of the Court of Appeal on an appeal under section 47 against a refusal to grant bail to a defendant, the Supreme Court determines that bail not be granted or, as the case may be, not be continued, a warrant for the detention in custody of the defendant must be issued out of the Supreme Court.
 
 - **(5)** The person who executes the warrant under subsection (4) must ensure that a copy of the notice of the result of the appeal is given to the defendant when the warrant is executed or as soon as practicable after the warrant is executed.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 50: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 50(4): amended, on 4 September 2013, by section 34 of the Bail Amendment Act 2013 (2013 No 66).

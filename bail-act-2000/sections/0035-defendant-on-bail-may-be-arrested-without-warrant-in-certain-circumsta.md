@@ -1,16 +1,16 @@
 # Section 35: Defendant on bail may be arrested without warrant in certain circumstances
 
-- **(1)** Any constable may arrest without warrant a defendant who has been released on bail by the Supreme Court or the Court of Appeal or the High Court or a District Court or Registrar or Police employee if the constable believes on reasonable grounds that—
+- **(1)** Any constable may arrest without warrant a defendant who has been released on bail by a court or Registrar or Police employee if the constable believes on reasonable grounds that—
 
   - **(a)** the defendant has absconded or is about to abscond for the purpose of evading justice; or
 
   - **(b)** the defendant has contravened or failed to comply with any condition of bail.
 
-- **(2)** A defendant who is arrested under subsection (1) must—
+- **(2)** A defendant who is arrested under subsection (1) must,—
 
-  - **(a)** be brought before a District Court as soon as possible if the defendant was released on bail by a District Court or Registrar in relation to a category 1 or 2 offence, or by a Police employee in relation to any offence; or
+  - **(a)** if released on bail by a District Court, Registrar, or Police employee in relation to a category 1, 2, or 3 offence, be brought before a District Court as soon as possible, unless the Solicitor-General has assumed responsibility for the proceedings in accordance with section 187 of the Criminal Procedure Act 2011; or
 
-  - **(b)** be brought before a High Court Judge or District Court Judge as soon as possible if the defendant was released on bail in any circumstances to which paragraph (a) does not apply.
+  - **(b)** if released on bail in any circumstances to which paragraph (a) does not apply, be brought before a High Court Judge or a District Court Judge as soon as possible.
 
 - **(3)** In any such case, the judicial officer, on being satisfied that the defendant had absconded or was about to abscond or has contravened or failed to comply with any condition of bail, must reconsider the question of bail.
 
@@ -23,3 +23,5 @@
 ## History
 
 - Section 35: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 35(1): amended, on 4 September 2013, by section 25(1) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 35(2): replaced, on 4 September 2013, by section 25(2) of the Bail Amendment Act 2013 (2013 No 66).

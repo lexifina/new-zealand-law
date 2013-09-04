@@ -1,6 +1,6 @@
 # Section 48: Procedure relating to appeal under section 47
 
-- **(1)** A defendant wishing to appeal under section 47 must file notice of appeal with the Registrar of the Court of Appeal within 10 days after the date of the decision to be appealed against.
+- **(1)** A defendant wishing to appeal under section 47 must file notice of appeal with the Registrar of the Court of Appeal within 20 working days after the date of the decision to be appealed against.
 
 - **(2)** An appeal under section 47 that is not heard before the date on which the decision appealed against ceases to have any effect—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 48: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 48(1): amended, on 4 September 2013, by section 32 of the Bail Amendment Act 2013 (2013 No 66).

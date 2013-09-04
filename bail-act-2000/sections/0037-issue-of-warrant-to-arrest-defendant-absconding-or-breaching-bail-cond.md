@@ -1,6 +1,6 @@
 # Section 37: Issue of warrant to arrest defendant absconding or breaching bail condition or who fails to answer bail
 
-- **(1)** A judicial officer or Registrar of the relevant court may issue a warrant in the prescribed form for the arrest of a defendant if—
+- **(1)** A judicial officer or Registrar may issue a warrant for the arrest of a defendant if—
 
   - **(a)** the judicial officer or Registrar is satisfied by evidence on oath that—
 
@@ -34,12 +34,16 @@
 
   - **(b)** in the case of a person who is charged with or convicted of a drug dealing offence and who has been released on bail in relation to that offence, section 36(2) to (6) apply as if the defendant had been arrested under section 36(1).
 
-- **(7)** In this section, **judicial officer or Registrar of the relevant court** means—
+- **(7)** In this section, **judicial officer or Registrar** means, in relation to proceedings for the offence with which the defendant is charged,—
 
-  - **(a)** if the court that is conducting the proceedings for the offence with which the defendant is charged is a District Court, a judicial officer or Registrar of a District Court; or
+  - **(a)** for proceedings in a District Court, a judicial officer or Registrar of a District Court:
 
-  - **(b)** if the court that is conducting the proceedings for the offence with which the defendant is charged is the High Court, a Judge or Registrar of that court.
+  - **(b)** for proceedings in the High Court, a Judge or Registrar of the High Court:
+
+  - **(c)** for proceedings in the Court of Appeal or the Supreme Court, a Judge or Registrar of the High Court.
 
 ## History
 
 - Section 37: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 37(1): amended, on 4 September 2013, by section 28(1) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 37(7): replaced, on 4 September 2013, by section 28(2) of the Bail Amendment Act 2013 (2013 No 66).

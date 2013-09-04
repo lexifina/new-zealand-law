@@ -6,27 +6,39 @@
 
   - **(a)** section 128B (sexual violation):
 
-  - **(b)** section 167 (murder):
+  - **(b)** section 132 (sexual conduct with child under 12):
 
-  - **(c)** section 168 (murder):
+  - **(c)** section 134 (sexual conduct with young person under 16):
 
-  - **(d)** section 171 (manslaughter):
+  - **(d)** section 167 (murder):
 
-  - **(e)** section 173 (attempt to murder):
+  - **(e)** section 168 (murder):
 
-  - **(f)** section 188 (wounding with intent):
+  - **(f)** section 171 (manslaughter):
 
-  - **(g)** section 189 (injuring with intent):
+  - **(g)** section 173 (attempt to murder):
 
-  - **(h)** section 191 (aggravated wounding or injury):
+  - **(h)** section 188 (wounding with intent):
 
-  - **(i)** section 198A (using any firearm against law enforcement officer, etc):
+  - **(i)** section 189 (injuring with intent):
 
-  - **(j)** section 198B (commission of crime with firearm):
+  - **(j)** section 191 (aggravated wounding or injury):
 
-  - **(k)** section 234 (robbery):
+  - **(k)** section 198A (using any firearm against law enforcement officer, etc):
 
-  - **(l)** section 235 (aggravated robbery).
+  - **(l)** section 198B (commission of crime with firearm):
+
+  - **(m)** section 208 (abduction for purposes of marriage or sexual connection):
+
+  - **(n)** section 209 (kidnapping):
+
+  - **(o)** section 232 (aggravated burglary):
+
+  - **(p)** section 234 (robbery):
+
+  - **(q)** section 235 (aggravated robbery):
+
+  - **(r)** section 236 (assault with intent to rob).
 
 - **(3)** No defendant to whom this section applies may be granted bail or allowed to go at large except by order of a High Court Judge or a District Court Judge.
 
@@ -38,4 +50,4 @@
 
 ## History
 
-- Section 10(2)(a): substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 10(2): replaced, on 4 September 2013, by section 8 of the Bail Amendment Act 2013 (2013 No 66).

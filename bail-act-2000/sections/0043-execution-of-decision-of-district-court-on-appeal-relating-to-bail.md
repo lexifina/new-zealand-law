@@ -1,6 +1,6 @@
 # Section 43: Execution of decision of District Court on appeal relating to bail
 
-- **(1)** If, on an appeal under section 41, a District Court presided over by a District Court Judge determines that bail should not be granted or, as the case may be, should not be continued, a warrant for the detention of the defendant in custody must be issued out of the District Court and signed by a District Court Judge.
+- **(1)** If, on an appeal under section 41, a District Court presided over by a District Court Judge determines that bail should not be granted or, as the case may be, should not be continued, a warrant for the detention of the defendant in custody must be issued out of the District Court.
 
 - **(2)** The person who executes the warrant must ensure that a copy of the notice of the result of the appeal is given to the defendant when the warrant is executed or as soon as practicable after the warrant is executed.
 
@@ -12,7 +12,7 @@
 
     - **(ii)** satisfy himself or herself that the defendant understands the conditions of bail; and
 
-    - **(iii)** require the defendant to sign the notice of bail:
+    - **(iii)** require the defendant to authenticate the notice of bail:
 
   - **(b)** if the defendant is not present at the District Court to which the appeal was made, the Registrar of the District Court appealed from must send written notice to the defendant requiring him or her to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions (if any) required to give effect to the decision on the appeal.
 
@@ -21,3 +21,5 @@
 ## History
 
 - Section 43: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 43(1): amended, on 4 September 2013, by section 30(1) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 43(3)(a)(iii): amended, on 4 September 2013, by section 30(2) of the Bail Amendment Act 2013 (2013 No 66).
