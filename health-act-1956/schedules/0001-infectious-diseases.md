@@ -110,6 +110,8 @@ Malaria
 
 Measles
 
+Middle East Respiratory Syndrome
+
 Mumps
 
 *Neisseria meningitidis* invasive disease
@@ -141,6 +143,8 @@ Verotoxin-producing or shiga toxin-producing *Escherichia coli*
 Viral heamorrhagic fevers
 
 Yellow fever
+
+> Schedule 1 Part 1 Section B: amended, on 6 September 2013, by clause 3(2) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
 
 > Schedule 1 Part 1 Section B: amended, on 13 December 2012, by clause 3(a) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
 
@@ -250,9 +254,13 @@ Venereal granuloma
 
 - **(5)** non-seasonal influenza (capable of being transmitted between human beings)
 
+- **(6)** Middle East Respiratory Syndrome
+
 > Schedule 1 Part 3: inserted, on 19 December 2006, by section 4(3) of the Health Amendment Act 2006 (2006 No 86).
 
-> Schedule 1 Part 3: amended, at 4 pm on 29 April 2009, by clause 3(b) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+> Schedule 1 Part 3 item 6: inserted, on 6 September 2013, by clause 3(3) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
+
+> Schedule 1 Part 3 item 5: inserted, at 4 pm on 29 April 2009, by clause 3(b) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
 
 ## History
 

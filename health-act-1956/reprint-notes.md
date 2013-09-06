@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infectious and Notifiable Diseases Order 2013
+
 Education Amendment Act 2013 (2013 No 34): section 44
 
 Legislation Act 2012 (2012 No 119): section 77(3)
