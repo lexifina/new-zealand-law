@@ -15,6 +15,9 @@ This schedule identifies—
 | Financial Markets Authority | Authorised financial advisers and qualifying financial entities | Financial Advisers Act 2008 |
 | Reserve Bank of New Zealand | Registered banks | Reserve Bank of New Zealand Act 1989 |
 | Financial Markets Authority | Licensed trustees in respect of debt securities, licensed statutory supervisors in respect of participatory securities, and licensed unit trustees | Securities Trustees and Statutory Supervisors Act 2011 |
+| Reserve Bank of New Zealand | Licensed insurers | Insurance (Prudential Supervision) Act 2010 |
+
+> Schedule 2: amended, on 7 September 2013, by section 242 of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 > Schedule 2: amended, on 1 October 2011, by section 61(3) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
