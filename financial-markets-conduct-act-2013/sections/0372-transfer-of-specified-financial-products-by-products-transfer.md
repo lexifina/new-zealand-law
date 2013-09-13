@@ -1,0 +1,29 @@
+# Section 372: Transfer of specified financial products by products transfer
+
+- **(1)** Specified financial products disposed of in an authorised transaction may be transferred by means of a products transfer that—
+
+  - **(a)** either—
+
+    - **(i)** is in the form prescribed for the purposes of this section; or
+
+    - **(ii)** contains the prescribed information; and
+
+  - **(b)** is duly completed; and
+
+  - **(c)** is executed, in New Zealand, by the transferor (whether or not it is also executed by the transferee).
+
+- **(2)** However, subsection (1) does not apply if the specified financial products impose a liability to the issuer on the transferee.
+
+- **(3)** In this subpart, **authorised transaction** means an acquisition or disposal of financial products in which each of the parties is, or is acting through the agency of, any of the following persons (who are acting in the ordinary course of business):
+
+  - **(a)** a person authorised to undertake trading activities on a licensed market:
+
+  - **(b)** a lawyer in practice on his or her own account:
+
+  - **(c)** a chartered accountant:
+
+  - **(d)** a trustee corporation (as defined in section 2(1) of the Trustee Act 1956):
+
+  - **(e)** a registered bank:
+
+  - **(f)** a person prescribed for the purposes of this definition.

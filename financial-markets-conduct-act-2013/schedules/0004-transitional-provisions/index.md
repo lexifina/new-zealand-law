@@ -1,0 +1,134 @@
+# Schedule 4: Transitional provisions
+
+*Made under s 597*
+
+## Contents
+
+- [Clause 1: Overview](0001-overview.md)
+- [Clause 2: Transitional provisions subject to transitional regulations and exemptions](0002-transitional-provisions-subject-to-transitional-regulations-and-exempt.md)
+- [Clause 3: Interpretation](0003-interpretation.md)
+
+### Part 1: Transitional provisions on enactment of this Act for offers of financial products
+
+- [Clause 4: Act applies to offer unless former enactments continue to apply](0004-act-applies-to-offer-unless-former-enactments-continue-to-apply.md)
+- [Clause 5: Former enactments continue to apply if prospectus registered before commencement](0005-former-enactments-continue-to-apply-if-prospectus-registered-before-co.md)
+- [Clause 6: Issuer may elect to comply with former enactments instead of this Act if prospectus registered within 12 months or 2 years of commencement](0006-issuer-may-elect-to-comply-with-former-enactments-instead-of-this-act.md)
+- [Clause 7: Former enactments apply if no prospectus required unless issuer elects otherwise](0007-former-enactments-apply-if-no-prospectus-required-unless-issuer-elects.md)
+- [Clause 8: This Act and 1978 Act are (on transitional basis) alternative means of compliance](0008-this-act-and-1978-act-are-on-transitional-basis-alternative-means-of-c.md)
+- [Clause 9: All offers and allotments under old law must cease after scheme registered](0009-all-offers-and-allotments-under-old-law-must-cease-after-scheme-regist.md)
+- [Clause 10: All offers and allotments under old law must cease within 2 years of commencement](0010-all-offers-and-allotments-under-old-law-must-cease-within-2-years-of-c.md)
+- [Clause 11: FMA may continue to perform and exercise functions, duties, and powers](0011-fma-may-continue-to-perform-and-exercise-functions-duties-and-powers.md)
+- [Clause 12: Part does not prevent PDS from being lodged](0012-part-does-not-prevent-pds-from-being-lodged.md)
+- [Clause 13: Part 2 applies even if former enactments apply to offer](0013-part-2-applies-even-if-former-enactments-apply-to-offer.md)
+- [Clause 14: Unsubstantiated representations prohibitions do not apply to prospectuses and investment statements](0014-unsubstantiated-representations-prohibitions-do-not-apply-to-prospectu.md)
+
+### Part 2: Transitional provisions on enactment of this Act relating to securities allotted under Securities Act 1978
+
+- [Clause 15: Part applies to securities allotted under Securities Act 1978](0015-part-applies-to-securities-allotted-under-securities-act-1978.md)
+- [Clause 16: Interpretation in this Part](0016-interpretation-in-this-part.md)
+
+*Until effective date*
+
+- [Clause 17: Former enactments continue to apply until effective date in accordance with regulations](0017-former-enactments-continue-to-apply-until-effective-date-in-accordance.md)
+- [Clause 18: KiwiSaver schemes, superannuation schemes, and unit trusts continue under former enactments until effective date](0018-kiwisaver-schemes-superannuation-schemes-and-unit-trusts-continue-unde.md)
+- [Clause 19: Transition period](0019-transition-period.md)
+
+*Transitional provisions on and after effective date*
+
+- [Clause 20: Ongoing requirements of this Act apply on and after effective date](0020-ongoing-requirements-of-this-act-apply-on-and-after-effective-date.md)
+- [Clause 21: Issuer of debt security must lodge trust deed and supply information](0021-issuer-of-debt-security-must-lodge-trust-deed-and-supply-information.md)
+- [Clause 22: Managed investment scheme treated as being registered and issuer must supply information](0022-managed-investment-scheme-treated-as-being-registered-and-issuer-must.md)
+- [Clause 23: Type of registration](0023-type-of-registration.md)
+- [Clause 24: Registrar to amend register](0024-registrar-to-amend-register.md)
+- [Clause 25: Restriction on making regulated offers and accepting contributions if requirements have not been complied with](0025-restriction-on-making-regulated-offers-and-accepting-contributions-if.md)
+- [Clause 26: Issuer may amend or replace governing document with FMA's consent](0026-issuer-may-amend-or-replace-governing-document-with-fma-s-consent.md)
+- [Clause 27: Conversion of governing documents to separate governing documents](0027-conversion-of-governing-documents-to-separate-governing-documents.md)
+- [Clause 28: Amalgamation of schemes](0028-amalgamation-of-schemes.md)
+- [Clause 29: Amended enactments continue to apply or have effect in connection with securities in accordance with regulations](0029-amended-enactments-continue-to-apply-or-have-effect-in-connection-with.md)
+- [Clause 30: Issuer must send notification to security holders](0030-issuer-must-send-notification-to-security-holders.md)
+- [Clause 31: PDS treated as having been given](0031-pds-treated-as-having-been-given.md)
+- [Clause 32: FMA may continue to perform and exercise functions, duties, and powers](0032-fma-may-continue-to-perform-and-exercise-functions-duties-and-powers.md)
+- [Clause 33: Certain requirements of former law continue for participatory securities that are not financial products](0033-certain-requirements-of-former-law-continue-for-participatory-securiti.md)
+
+### Part 3: Other transitional provisions on enactment of this Act
+
+
+*Unit trusts and superannuation schemes in relation to which offers to public have not been made*
+
+- [Clause 34: Unit trusts in relation to which offers to public have not been made](0034-unit-trusts-in-relation-to-which-offers-to-public-have-not-been-made.md)
+- [Clause 35: Superannuation schemes in relation to which offers to public have not been made](0035-superannuation-schemes-in-relation-to-which-offers-to-public-have-not.md)
+
+*Amended enactments continue to apply or have effect in connection with schemes*
+
+- [Clause 36: Amended enactments continue to apply or have effect in connection with schemes in accordance with regulations](0036-amended-enactments-continue-to-apply-or-have-effect-in-connection-with.md)
+- [Clause 37: KiwiSaver schemes and superannuation schemes are retirement schemes during transition period](0037-kiwisaver-schemes-and-superannuation-schemes-are-retirement-schemes-du.md)
+
+*Extra transitional provisions relating to managed investment schemes*
+
+- [Clause 38: Remaining trustees (if any) cease to hold office](0038-remaining-trustees-if-any-cease-to-hold-office.md)
+- [Clause 39: Restricted schemes have 3 years to sell investments so as to comply with related party asset 5% cap rule](0039-restricted-schemes-have-3-years-to-sell-investments-so-as-to-comply-wi.md)
+- [Clause 40: Savings related to Superannuation Schemes Act 1976](0040-savings-related-to-superannuation-schemes-act-1976.md)
+
+*Repealed enactments continue to be financial markets legislation*
+
+- [Clause 41: Repealed enactments continue to be financial markets legislation](0041-repealed-enactments-continue-to-be-financial-markets-legislation.md)
+
+*Licensing of financial product markets*
+
+- [Clause 42: Transition process for existing financial product markets](0042-transition-process-for-existing-financial-product-markets.md)
+
+*Substantial holding disclosure*
+
+- [Clause 43: Previous disclosure under former enactment has effect under this Act](0043-previous-disclosure-under-former-enactment-has-effect-under-this-act.md)
+- [Clause 44: Corporate trustees and nominee companies that opt in to substantial holding exemption](0044-corporate-trustees-and-nominee-companies-that-opt-in-to-substantial-ho.md)
+
+*Market services licences*
+
+- [Clause 45: Authorised dealers treated as holding market services licence](0045-authorised-dealers-treated-as-holding-market-services-licence.md)
+- [Clause 46: FMA may exercise powers in respect of licences](0046-fma-may-exercise-powers-in-respect-of-licences.md)
+
+*Approval of electronic transfer systems continues*
+
+- [Clause 47: Approval of electronic transfer systems continues](0047-approval-of-electronic-transfer-systems-continues.md)
+
+*Banning orders*
+
+- [Clause 48: References to banning orders under this Act include references to banning orders under former enactments](0048-references-to-banning-orders-under-this-act-include-references-to-bann.md)
+- [Clause 49: References to failing to comply with this Act include references to failing to comply with former enactments for purposes of banning orders](0049-references-to-failing-to-comply-with-this-act-include-references-to-fa.md)
+
+*Financial reporting*
+
+- [Clause 50: Issuers continue to be issuers under Financial Reporting Act 1993](0050-issuers-continue-to-be-issuers-under-financial-reporting-act-1993.md)
+- [Clause 51: Section 10A of Auditor Regulation Act 2011 also applies to exemptions granted under Securities Act 1978](0051-section-10a-of-auditor-regulation-act-2011-also-applies-to-exemptions.md)
+
+*Offences and contraventions under repealed, revoked, or amended enactments*
+
+- [Clause 52: Transitional provision for offences and contravention under repealed, revoked, or amended enactments](0052-transitional-provision-for-offences-and-contravention-under-repealed-r.md)
+
+*Contributory mortgages*
+
+- [Clause 53: Former law continues for contributory mortgages](0053-former-law-continues-for-contributory-mortgages.md)
+
+*Appointments as default KiwiSaver scheme providers*
+
+- [Clause 54: Appointments as default KiwiSaver scheme providers](0054-appointments-as-default-kiwisaver-scheme-providers.md)
+
+*Persons who participate in offer under Securities Act 1978 continue to be financial service providers*
+
+- [Clause 55: Persons who participate in offer under Securities Act 1978 continue to be financial service providers](0055-persons-who-participate-in-offer-under-securities-act-1978-continue-to.md)
+
+*Miscellaneous matters relating to Schedule 1*
+
+- [Clause 56: Sale offers under clauses 31 and 34 of Schedule 1](0056-sale-offers-under-clauses-31-and-34-of-schedule-1.md)
+- [Clause 57: Transitional disclosure exclusion](0057-transitional-disclosure-exclusion.md)
+- [Clause 58: Exclusions for employee share purchase schemes and small offers can take into account offers under former law](0058-exclusions-for-employee-share-purchase-schemes-and-small-offers-can-ta.md)
+- [Clause 59: Additional Securities Act 1978 exemption](0059-additional-securities-act-1978-exemption.md)
+
+*Recognition regime regulations*
+
+- [Clause 60: FMA may make order prohibiting recognition regime offer on basis of contravention of former regulations](0060-fma-may-make-order-prohibiting-recognition-regime-offer-on-basis-of-co.md)
+- [Clause 61: FMA may declare failure to meet preconditions of recognition regime under Securities Act 1978 to be non-material](0061-fma-may-declare-failure-to-meet-preconditions-of-recognition-regime-un.md)
+
+*Amendment to section 46 of Trustee Act 1956*
+
+- [Clause 62: Amendment to section 46 of Trustee Act 1956 does not affect existing proceedings](0062-amendment-to-section-46-of-trustee-act-1956-does-not-affect-existing-p.md)

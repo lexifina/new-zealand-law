@@ -1,0 +1,31 @@
+# Section 468: When FMA may make direction orders
+
+- **(1)** The FMA may make a direction order if it is satisfied that, by engaging in any conduct, a person (**the relevant person**) has contravened, or is likely to contravene,—
+
+  - **(a)** a Part 2 fair dealing provision:
+
+  - **(b)** a Part 3 offer provision:
+
+  - **(c)** a Part 4 governance provision:
+
+  - **(d)** a Part 5 market provision:
+
+  - **(e)** a Part 6 services provision:
+
+  - **(f)** a Part 7 financial reporting provision:
+
+  - **(g)** an infringement offence provision:
+
+  - **(h)** an obligation under Schedule 3 or under a trust deed for a Schedule 3 scheme:
+
+  - **(i)** clause 21, 22(1)(b) or (c), 25, or 39 of Schedule 4 (transitional requirements):
+
+  - **(j)** a term or condition of an exemption granted under subpart 2 of Part 9.
+
+- **(2)** If the FMA is satisfied that, by engaging in any conduct, the relevant person is likely to contravene a provision referred to in subsection (1) in the future, the FMA may make a direction order—
+
+  - **(a)** whether or not the relevant person has previously contravened the provision; and
+
+  - **(b)** whether or not there is an imminent danger of substantial damage to any person if the provision is contravened.
+
+- **(3)** In this section, an **infringement offence provision** is a provision in respect of which a contravention is an infringement offence.

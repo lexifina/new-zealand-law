@@ -1,0 +1,43 @@
+# Section 462: When FMA may make stop orders
+
+- **(1)** The FMA may make a stop order if it is satisfied that—
+
+  - **(a)** a PDS, a register entry, or a disclosure document under clause 26 of Schedule 1 for an offer of financial products—
+
+    - **(i)** is false or misleading, or is likely to mislead or confuse, in a material particular; or
+
+    - **(ii)** contains any material misdescription or material error or any material matter that is not clearly legible; or
+
+    - **(iii)** does not comply with this Act or the regulations; or
+
+  - **(b)** any provision of Part 3, clause 13, 17, 26, 27, or 28 of Schedule 1, or clause 25 of Schedule 4 has been, or is likely to be, contravened in respect of an offer of financial products; or
+
+  - **(c)** section 103 (need for governing document and supervisor) has been, or is likely to be, contravened in respect of debt securities; or
+
+  - **(d)** section 125 (need to register) has been, or is likely to be, contravened in respect of managed investment products; or
+
+  - **(e)** a registered scheme no longer meets the registration requirements in section 127 or the registration requirements for a particular type of scheme under sections 128 to 132; or
+
+  - **(f)** a restricted communication relating to an offer, or intended offer, of financial products, or the supply, or possible supply, of financial services,—
+
+    - **(i)** is false or misleading, or is likely to mislead or confuse, in a material particular; or
+
+    - **(ii)** is materially inconsistent with any disclosure document referred to in it; or
+
+    - **(iii)** contains any material misdescription or material error or any material matter that is not clearly legible; or
+
+    - **(iv)** does not comply with this Act or the regulations; or
+
+  - **(g)** disclosure relating to financial products under subpart 4 of Part 3, or a disclosure statement relating to market services required under subpart 4 of Part 6,—
+
+    - **(i)** is false or misleading, or is likely to mislead or confuse, in a material particular; or
+
+    - **(ii)** does not comply with this Act or the regulations; or
+
+  - **(h)** any provision of section 388, 391, or 423 has been, or is likely to be, contravened in respect of the supply of market services.
+
+- **(2)** If the FMA is satisfied that a provision referred to in subsection (1)(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
+
+  - **(a)** whether or not A has previously contravened the provision; and
+
+  - **(b)** whether or not there is an imminent danger of substantial damage to any person if the provision is contravened.
