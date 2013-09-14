@@ -185,6 +185,7 @@
 - [Section 95: Ministerial discretion to permit more gaming machines if clubs merge](sections/0095-ministerial-discretion-to-permit-more-gaming-machines-if-clubs-merge.md)
 - [Section 96: Ministerial discretion to permit more than 9 machines at certain class 4 venues](sections/0096-ministerial-discretion-to-permit-more-than-9-machines-at-certain-class.md)
 - [Section 97: Power to issue, renew, or amend class 4 licence may be overridden](sections/0097-power-to-issue-renew-or-amend-class-4-licence-may-be-overridden.md)
+- [Section 97A: Effect of relocation](sections/0097a-effect-of-relocation.md)
 
 *Territorial authority consent*
 

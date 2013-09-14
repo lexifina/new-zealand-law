@@ -12,4 +12,10 @@ A territorial authority consent is required in the following circumstances:
 
   - **(i)** to which section 92 does not apply; and
 
-  - **(ii)** for which there is a class 4 venue licence granted after 17 October 2001 and before the commencement of this section.
+  - **(ii)** for which there is a class 4 venue licence granted after 17 October 2001 and before the commencement of this section:
+
+- **(e)** a society proposes, in accordance with a relocation policy of the territorial authority, to change the venue to which a class 4 venue licence currently applies.
+
+## History
+
+- Section 98(e): inserted, on 14 September 2013, by section 8 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
