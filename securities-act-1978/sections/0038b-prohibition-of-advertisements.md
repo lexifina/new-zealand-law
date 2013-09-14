@@ -42,5 +42,5 @@
 - Section 38B(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 38B(7): substituted, on 1 May 2011, by section 18 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 38B(7): replaced, on 1 May 2011, by section 18 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 38B(8): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

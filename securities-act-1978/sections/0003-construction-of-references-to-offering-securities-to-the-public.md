@@ -62,10 +62,10 @@
 - Section 3(2)(c): repealed, on 1 July 2001, by section 12(2) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 3(2)(d): repealed, on 1 July 2001, by section 12(2) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 3(3): amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 3(4): substituted, on 1 September 1983, by section 3(1) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 3(4): replaced, on 1 September 1983, by section 3(1) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 3(6): repealed, on 15 April 2004, by section 5(3) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 3(7): added, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 3(8): added, on 15 April 2004, by section 5(4) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 3(7): inserted, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 3(8): inserted, on 15 April 2004, by section 5(4) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 3(8): amended, on 28 July 2009, by section 5(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 3(9): added, on 15 April 2004, by section 5(4) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 3(9): inserted, on 15 April 2004, by section 5(4) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 3(9): amended, on 28 July 2009, by section 5(3) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).

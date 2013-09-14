@@ -1,4 +1,4 @@
-# Section 37AH: When court may make relief order in respect of section 37
+# Section 37AH: When court may make relief order in respect of section 37
 
 - **(1)** The court may in the course of any proceedings, or on the application of the issuer under this section, make a relief order in respect of the application of section 37 to the allotment of a security if the court considers that it is just and equitable to do so.
 

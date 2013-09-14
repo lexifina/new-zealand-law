@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 59A: substituted, on 1 May 2011, by section 33 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 59A: replaced, on 1 May 2011, by section 33 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 59A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

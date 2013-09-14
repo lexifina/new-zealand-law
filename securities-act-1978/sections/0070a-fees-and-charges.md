@@ -29,8 +29,8 @@
 - Section 70A: inserted, on 21 December 1988, by section 52 of the Securities Markets Act 1988 (1988 No 234).
 - Section 70A(1)(b): amended, on 1 May 2011, by section 45(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1)(b): amended, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(c): added, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(d): added, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(c): inserted, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(d): inserted, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1A): inserted, on 1 May 2011, by section 45(3) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(3)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 70A(3)(a)(i): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

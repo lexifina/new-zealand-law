@@ -1,6 +1,6 @@
-# Section 73: Exemption from Part 2 and Regulations for New Zealand offers under recognition regime
+# Section 73: Exemption from Part 2 and regulations for New Zealand offers under recognition regime
 
-- **(1)** A provision of Part 2 or the Regulations does not apply to a security offered to a person in New Zealand if—
+- **(1)** A provision of Part 2 or the regulations does not apply to a security offered to a person in New Zealand if—
 
   - **(a)** a recognition regime set out in regulations made under section 74 applies to the security; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 73: substituted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 73: replaced, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).

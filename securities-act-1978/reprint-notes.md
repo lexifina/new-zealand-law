@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 4(2)
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -52,7 +54,7 @@ Securities (Local Authority Exemption) Amendment Act 2008
 
 Limited Partnerships Act 2008 (2008 No 1): section 121(3)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Securities Amendment Act 2007
 
@@ -72,7 +74,7 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Crown Entities Act 2004 (2004 No 115): section 200
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
 Securities Amendment Act 2004 (2004 No 31)
 

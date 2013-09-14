@@ -6,7 +6,7 @@
 
   - **(b)** the classes of securities to which the application regime applies (whether by reference to type of issuer, offer, or any other matter); and
 
-  - **(c)** the provisions of Part 2 and the Regulations that apply to those securities; and
+  - **(c)** the provisions of Part 2 and the regulations that apply to those securities; and
 
   - **(d)** whether or not, or the extent to which, exemptions from those provisions granted by the FMA under section 70B may also apply for those securities; and
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 79: added, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
-- Section 79(1)(d): substituted, on 1 May 2011, by section 47 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 79: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 79(1)(d): replaced, on 1 May 2011, by section 47 of the Securities Amendment Act 2011 (2011 No 6).

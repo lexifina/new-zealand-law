@@ -60,6 +60,6 @@
 
 ## History
 
-- Section 51: substituted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 51: replaced, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
 - Section 51(8)(ca): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 51(11): amended, on 15 April 2004, by section 18 of the Securities Amendment Act 2004 (2004 No 31).

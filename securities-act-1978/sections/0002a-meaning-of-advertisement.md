@@ -47,5 +47,5 @@
 ## History
 
 - Section 2A: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2A(2)(c): added, on 1 May 2011, by section 6 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 2A(2)(c): inserted, on 1 May 2011, by section 6 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2A(3)(b): repealed, on 15 April 2004, by section 4 of the Securities Amendment Act 2004 (2004 No 31).

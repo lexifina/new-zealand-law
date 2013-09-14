@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 58: substituted, on 15 December 1994, by section 2(1) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
+- Section 58: replaced, on 15 December 1994, by section 2(1) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
 - Section 58(3): amended, on 1 May 2011, by section 32 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 58(5): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

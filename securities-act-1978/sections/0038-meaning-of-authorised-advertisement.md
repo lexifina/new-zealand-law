@@ -20,6 +20,6 @@ In this Act, the term **authorised advertisement** means,—
 
 ## History
 
-- Section 38: substituted, on 1 October 1997, by section 16(1) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 38(b): substituted, on 1 October 1997, by section 5 of the Securities Amendment Act 1997 (1997 No 16).
-- Section 38(c): added, on 1 October 1997, by section 5 of the Securities Amendment Act 1997 (1997 No 16).
+- Section 38: replaced, on 1 October 1997, by section 16(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 38(b): replaced, on 1 October 1997, by section 5 of the Securities Amendment Act 1997 (1997 No 16).
+- Section 38(c): inserted, on 1 October 1997, by section 5 of the Securities Amendment Act 1997 (1997 No 16).

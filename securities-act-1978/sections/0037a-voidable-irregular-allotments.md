@@ -71,10 +71,10 @@
 ## History
 
 - Section 37A: inserted, on 1 September 1983, by section 16 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 37A(1): substituted, on 1 October 1997, by section 15(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 37A(1): replaced, on 1 October 1997, by section 15(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37A(1)(a): amended, on 1 October 1997, by section 4(1)(a) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37A(1)(ab): inserted, on 28 July 2009, by section 11(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 37A(1)(ab)(i)(B): substituted, on 1 May 2011, by section 17 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 37A(1)(ab)(i)(B): replaced, on 1 May 2011, by section 17 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37A(1)(ab)(ii): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37A(1)(b): amended, on 1 October 1997, by section 4(1)(b) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37A(1)(c)(i): amended, on 1 October 1997, by section 4(1)(c) of the Securities Amendment Act 1997 (1997 No 16).

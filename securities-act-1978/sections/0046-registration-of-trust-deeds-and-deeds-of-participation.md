@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 46: substituted, on 1 May 2011, by section 27 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 46: replaced, on 1 May 2011, by section 27 of the Securities Amendment Act 2011 (2011 No 6).

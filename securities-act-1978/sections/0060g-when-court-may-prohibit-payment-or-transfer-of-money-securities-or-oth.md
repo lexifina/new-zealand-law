@@ -41,7 +41,7 @@
 ## History
 
 - Section 60G: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 60G(1): substituted, on 1 May 2011, by section 37(1) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60G(1): replaced, on 1 May 2011, by section 37(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60G(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 60G(3) *civil proceedings*: inserted, on 1 May 2011, by section 37(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60G(3) *financial markets legislation*: inserted, on 1 May 2011, by section 37(2) of the Securities Amendment Act 2011 (2011 No 6).

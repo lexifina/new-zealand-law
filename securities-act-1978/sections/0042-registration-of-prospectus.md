@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 42: substituted, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 42: replaced, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).

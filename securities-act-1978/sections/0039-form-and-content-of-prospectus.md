@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 39: substituted, on 1 September 1983, by section 19 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 39(2): added, on 1 October 1997, by section 18 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 39(3): added, on 1 October 1997, by section 18 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 39: replaced, on 1 September 1983, by section 19 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 39(2): inserted, on 1 October 1997, by section 18 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 39(3): inserted, on 1 October 1997, by section 18 of the Securities Amendment Act 1996 (1996 No 100).

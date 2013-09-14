@@ -4,7 +4,7 @@
 
 - **(2)** All the provisions of this Act shall apply in respect of a security that has previously been allotted (whether in New Zealand or elsewhere) if the security was originally allotted with a view to its being offered for sale to the public in New Zealand and the security has not previously been offered for sale to the public in New Zealand or to the public outside New Zealand under an application regime under Part 5.
 
-- **(2AA)** A provision of Part 2 or the Regulations applies to a previously allotted security that is offered to a person outside New Zealand if—
+- **(2AA)** A provision of Part 2 or the regulations applies to a previously allotted security that is offered to a person outside New Zealand if—
 
   - **(a)** the provision applies to the security under section 77; and
 
@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 6: substituted, on 1 July 1994, by section 2(1) of the Securities Amendment Act 1993 (1993 No 120).
+- Section 6: replaced, on 1 July 1994, by section 2(1) of the Securities Amendment Act 1993 (1993 No 120).
 - Section 6(1): amended, on 1 May 2011, by section 9 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 6(1): amended, on 1 October 1997, by section 7(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 6(2): amended, on 1 December 2002, by section 5(1) of the Securities Amendment Act 2002 (2002 No 43).

@@ -40,13 +40,13 @@
 
 ## History
 
-- Section 37: substituted, on 1 September 1983, by section 15 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 37: replaced, on 1 September 1983, by section 15 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 37(1A): inserted, on 28 July 2009, by section 9 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37(1B): inserted, on 1 May 2011, by section 14 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37(2): amended, on 15 April 2004, by section 11(1) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37(2): amended, on 1 October 1997, by section 14(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37(2A): inserted, on 15 April 2004, by section 11(2) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37(3): substituted, on 15 April 2004, by section 11(3) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37(3): replaced, on 15 April 2004, by section 11(3) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37(5)(a): repealed, on 15 April 2004, by section 11(4) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37(6): amended, on 1 October 1997, by section 3 of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37(6) proviso: amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).

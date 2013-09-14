@@ -36,5 +36,5 @@
 
 - Section 5C: inserted, on 15 April 2004, by section 8 of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5C(1) *employer superannuation scheme* paragraph (a)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 5C(1) *manager*: substituted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 5C(1) *manager*: replaced, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 5C(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

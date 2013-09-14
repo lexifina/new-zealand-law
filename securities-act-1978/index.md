@@ -92,7 +92,7 @@
 
 > Heading: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> Heading: substituted, on 1 October 1997, by section 16(1) of the Securities Amendment Act 1996 (1996 No 100).
+> Heading: replaced, on 1 October 1997, by section 16(1) of the Securities Amendment Act 1996 (1996 No 100).
 
 > Heading: inserted, on 1 October 1997, by section 17 of the Securities Amendment Act 1996 (1996 No 100).
 
@@ -100,7 +100,7 @@
 
 > Heading: inserted, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).
 
-> Heading: inserted, on 1 July 2013, by section 22 of the Securities Amendment Act 2011 (2011 No 6).
+> Heading: repealed, on 14 September 2013, pursuant to section 4(2)(a) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Heading: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
@@ -120,7 +120,7 @@
 
 > Heading: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
 
-> Heading: substituted, on 25 October 2006, by section 15 of the Securities Amendment Act 2006 (2006 No 46).
+> Heading: replaced, on 25 October 2006, by section 15 of the Securities Amendment Act 2006 (2006 No 46).
 
 - [Section 33: Restrictions on offer of securities to the public](sections/0033-restrictions-on-offer-of-securities-to-the-public.md)
 - [Section 34: Restrictions on distribution of prospectuses](sections/0034-restrictions-on-distribution-of-prospectuses.md)
@@ -144,7 +144,7 @@
 
 *Discretionary relief orders*
 
-- [Section 37AH: When court may make relief order in respect of section 37](sections/0037ah-when-court-may-make-relief-order-in-respect-of-section-37.md)
+- [Section 37AH: When court may make relief order in respect of section 37](sections/0037ah-when-court-may-make-relief-order-in-respect-of-section-37.md)
 
 *Transitional provision for relief orders*
 
@@ -225,12 +225,12 @@
 
 *Register of securities offers*
 
-- [Section 43N: Register of securities offers](sections/0043n-register-of-securities-offers.md)
-- [Section 43O: Purpose of register](sections/0043o-purpose-of-register.md)
-- [Section 43P: Contents of register](sections/0043p-contents-of-register.md)
-- [Section 43Q: Duty to notify relevant matters and provide certain documents and information to Registrar](sections/0043q-duty-to-notify-relevant-matters-and-provide-certain-documents-and-info.md)
-- [Section 43R: Amendments to register](sections/0043r-amendments-to-register.md)
-- [Section 43S: Search of register](sections/0043s-search-of-register.md)
+- [Section 43N: Register of securities offers](sections/0043n-register-of-securities-offers.md) *(repealed)*
+- [Section 43O: Purpose of register](sections/0043o-purpose-of-register.md) *(repealed)*
+- [Section 43P: Contents of register](sections/0043p-contents-of-register.md) *(repealed)*
+- [Section 43Q: Duty to notify relevant matters and provide certain documents and information to Registrar](sections/0043q-duty-to-notify-relevant-matters-and-provide-certain-documents-and-info.md) *(repealed)*
+- [Section 43R: Amendments to register](sections/0043r-amendments-to-register.md) *(repealed)*
+- [Section 43S: Search of register](sections/0043s-search-of-register.md) *(repealed)*
 - [Section 44: Suspension and cancellation of registration of registered prospectus](sections/0044-suspension-and-cancellation-of-registration-of-registered-prospectus.md) *(repealed)*
 
 *Delayed allotment orders and prohibition orders concerning simplified disclosure prospectuses*
@@ -354,7 +354,7 @@
 - [Section 65F: No pecuniary penalty and fine for same conduct](sections/0065f-no-pecuniary-penalty-and-fine-for-same-conduct.md)
 - [Section 65G: Appeals against decisions of FMA on questions of law only](sections/0065g-appeals-against-decisions-of-fma-on-questions-of-law-only.md)
 - [Section 65H: Power of Registrar to delegate](sections/0065h-power-of-registrar-to-delegate.md)
-- [Section 66: Registers to be kept by Registrar for purposes of this Act](sections/0066-registers-to-be-kept-by-registrar-for-purposes-of-this-act.md) *(repealed)*
+- [Section 66: Registers to be kept by Registrar for purposes of this Act](sections/0066-registers-to-be-kept-by-registrar-for-purposes-of-this-act.md)
 
 ### Part 3: General investigation and enforcement powers
 
@@ -465,26 +465,26 @@
 - [Section 71: Purpose of this Part](sections/0071-purpose-of-this-part.md)
 - [Section 72: Definition of country in this Part](sections/0072-definition-of-country-in-this-part.md)
 
-#### Subpart 2: Exemption from Part 2 and Regulations for New Zealand offers under recognition regime
+#### Subpart 2: Exemption from Part 2 and regulations for New Zealand offers under recognition regime
 
 > Subpart 2 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
-- [Section 73: Exemption from Part 2 and Regulations for New Zealand offers under recognition regime](sections/0073-exemption-from-part-2-and-regulations-for-new-zealand-offers-under-rec.md)
-- [Section 74: Power to exempt from Part 2 and Regulations under recognition regime](sections/0074-power-to-exempt-from-part-2-and-regulations-under-recognition-regime.md)
+- [Section 73: Exemption from Part 2 and regulations for New Zealand offers under recognition regime](sections/0073-exemption-from-part-2-and-regulations-for-new-zealand-offers-under-rec.md)
+- [Section 74: Power to exempt from Part 2 and regulations under recognition regime](sections/0074-power-to-exempt-from-part-2-and-regulations-under-recognition-regime.md)
 - [Section 75: Matters that must be stated in regulations implementing recognition regime](sections/0075-matters-that-must-be-stated-in-regulations-implementing-recognition-re.md)
 - [Section 76: Offence for breach of regulations implementing recognition regime](sections/0076-offence-for-breach-of-regulations-implementing-recognition-regime.md)
 
-#### Subpart 3: Extension of Part 2 and Regulations to overseas offers under application regime
+#### Subpart 3: Extension of Part 2 and regulations to overseas offers under application regime
 
 > Subpart 3 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
-- [Section 77: Extension of Part 2 and Regulations to overseas offers under application regime](sections/0077-extension-of-part-2-and-regulations-to-overseas-offers-under-applicati.md)
-- [Section 78: Power to extend Part 2 and Regulations under application regime](sections/0078-power-to-extend-part-2-and-regulations-under-application-regime.md)
+- [Section 77: Extension of Part 2 and regulations to overseas offers under application regime](sections/0077-extension-of-part-2-and-regulations-to-overseas-offers-under-applicati.md)
+- [Section 78: Power to extend Part 2 and regulations under application regime](sections/0078-power-to-extend-part-2-and-regulations-under-application-regime.md)
 - [Section 79: Matters that must be stated in regulations implementing application regime](sections/0079-matters-that-must-be-stated-in-regulations-implementing-application-re.md)
 
 #### Subpart 4: Enforcement of overseas pecuniary penalties under application regime
 
-> Subpart 4 heading: added, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+> Subpart 4 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
 - [Section 80: Enforcement of overseas pecuniary penalties under application regime](sections/0080-enforcement-of-overseas-pecuniary-penalties-under-application-regime.md)
 - [Section 81: Power to enforce overseas pecuniary penalties under application regime](sections/0081-power-to-enforce-overseas-pecuniary-penalties-under-application-regime.md)

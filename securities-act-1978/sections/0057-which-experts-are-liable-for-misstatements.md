@@ -20,13 +20,13 @@
 
 ## History
 
-- Section 57: substituted, on 1 September 1983, by section 28 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 57 heading: substituted, on 25 October 2006, by section 8(1) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 57(1): substituted, on 25 October 2006, by section 8(2) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57: replaced, on 1 September 1983, by section 28 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 57 heading: replaced, on 25 October 2006, by section 8(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57(1): replaced, on 25 October 2006, by section 8(2) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 57(2): amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57(2)(a): amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57(2)(a): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 57(2)(b): substituted, on 1 May 2011, by section 30 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 57(2)(b): replaced, on 1 May 2011, by section 30 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 57(2)(b): amended, on 1 May 2011, pursuant to section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 57(2)(ba): inserted, on 25 October 2006, by section 8(3) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 57(2)(c): amended, on 25 October 2006, by section 8(4) of the Securities Amendment Act 2006 (2006 No 46).

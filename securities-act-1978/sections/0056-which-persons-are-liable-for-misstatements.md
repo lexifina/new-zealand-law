@@ -52,16 +52,16 @@
 
 ## History
 
-- Section 56: substituted, on 1 September 1983, by section 27 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 56 heading: substituted, on 25 October 2006, by section 7(1) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 56(1): substituted, on 25 October 2006, by section 7(2) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56: replaced, on 1 September 1983, by section 27 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 56 heading: replaced, on 25 October 2006, by section 7(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56(1): replaced, on 25 October 2006, by section 7(2) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 56(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 56(2): amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 56(2): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 56(3): amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(3)(a): substituted, on 1 May 2011, by section 29 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 56(3)(a): replaced, on 1 May 2011, by section 29 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 56(3)(a): amended, on 1 May 2011, pursuant to section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 56(3)(b): substituted, on 1 May 2011, by section 29 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 56(3)(b): replaced, on 1 May 2011, by section 29 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 56(3)(b): amended, on 1 May 2011, pursuant to section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 56(3)(ba): inserted, on 25 October 2006, by section 7(3) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 56(3)(c): amended, on 25 October 2006, by section 7(4) of the Securities Amendment Act 2006 (2006 No 46).

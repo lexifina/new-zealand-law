@@ -182,7 +182,7 @@
 
   - **(d)** the Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1964; or
 
-  - **(e)** Housing New Zealand Corporation established by the Housing Corporation Act 1974; or
+  - **(e)** Housing New Zealand Corporation established by the Housing Corporation Act 1974.
 
   - **(f)**
 
@@ -220,18 +220,18 @@
 
 - Section 5(1)(a): repealed, on 1 July 1989, by section 43(1) of the Securities Markets Act 1988 (1988 No 234).
 - Section 5(1)(b): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
-- Section 5(1)(d): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 5(1)(d): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 5(1)(d): amended, on 28 July 2009, by section 7(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(1)(g): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 5(1)(h): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 5(1)(h): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(1)(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwsie), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 5(1)(h): amended, on 15 April 2004, by section 7(1) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(1)(j): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(1)(k): added, on 1 May 2007, by section 110 of the Retirement Villages Act 2003 (2003 No 112).
-- Section 5(2): substituted, on 1 May 2011, by section 7(1) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(1)(k): inserted, on 1 May 2007, by section 110 of the Retirement Villages Act 2003 (2003 No 112).
+- Section 5(2): replaced, on 1 May 2011, by section 7(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2A): repealed, on 1 October 1997, by section 6(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2B): repealed, on 1 October 1997, by section 6(2) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 5(2C): substituted, on 1 October 1997, by section 6(3) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2C): replaced, on 1 October 1997, by section 6(3) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2C): amended, on 1 May 2011, by section 7(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2CA): inserted, on 15 April 2004, by section 7(2) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(2CA)(a)(ii): amended, on 28 July 2009, by section 7(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
@@ -244,7 +244,7 @@
 - Section 5(2CD): amended, on 28 July 2009, by section 7(6) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CDA): inserted, on 28 July 2009, by section 7(7) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CE): inserted, on 15 April 2004, by section 7(2) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 5(2CE)(c): substituted, on 28 July 2009, by section 7(8) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CE)(c): replaced, on 28 July 2009, by section 7(8) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CF): inserted, on 15 April 2004, by section 7(2) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(2CF) *investment advice*: amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 5(2CG): inserted, on 15 April 2004, by section 7(2) of the Securities Amendment Act 2004 (2004 No 31).
@@ -264,7 +264,7 @@
 - Section 5(3B): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3C): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3D): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
-- Section 5(4): substituted, on 1 September 1983, by section 5(5) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 5(4): replaced, on 1 September 1983, by section 5(5) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 5(4): amended, on 1 May 2011, by section 7(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 May 2011, by section 7(5) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 October 1997, by section 6(5) of the Securities Amendment Act 1996 (1996 No 100).

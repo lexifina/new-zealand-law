@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 49(1)(a): substituted, on 1 October 2011, by section 70(1) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 49(1)(a): replaced, on 1 October 2011, by section 70(1) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 49(3)(fa): inserted, on 1 October 2011, by section 70(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).

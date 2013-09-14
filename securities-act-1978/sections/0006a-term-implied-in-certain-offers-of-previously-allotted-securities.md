@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 6A: substituted, on 1 July 1994, by section 2 of the Securities Amendment Act 1994 (1994 No 15).
+- Section 6A: replaced, on 1 July 1994, by section 2 of the Securities Amendment Act 1994 (1994 No 15).
 - Section 6A(1)(a): amended, on 1 May 2011, by section 10 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 6A(1)(a): amended, on 1 October 1997, by section 8(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 6A(1)(b): amended, on 1 December 2002, by section 6(1) of the Securities Amendment Act 2002 (2002 No 43).

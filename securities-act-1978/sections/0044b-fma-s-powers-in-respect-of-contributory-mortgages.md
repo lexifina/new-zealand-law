@@ -47,7 +47,7 @@
 - Section 44B: inserted, on 1 September 1983, by section 24 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 44B heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44B(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 44B(2): substituted, on 1 May 2011, by section 26 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 44B(2): replaced, on 1 May 2011, by section 26 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44B(2A): inserted, on 1 May 2011, by section 26 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44B(2B): inserted, on 1 May 2011, by section 26 of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44B(2C): inserted, on 1 May 2011, by section 26 of the Securities Amendment Act 2011 (2011 No 6).

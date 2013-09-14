@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 34: substituted, on 1 September 1983, by section 14 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 34(1)(a): substituted, on 28 July 1997, by section 6 of the Securities Amendment Act (No 2) 1997 (1997 No 54).
+- Section 34: replaced, on 1 September 1983, by section 14 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 34(1)(a): replaced, on 28 July 1997, by section 6 of the Securities Amendment Act (No 2) 1997 (1997 No 54).
 - Section 34(1)(a): amended, on 1 May 2011, by section 13 of the Securities Amendment Act 2011 (2011 No 6).
-- Section 34(2): added, on 1 October 1997, by section 12 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 34(3): added, on 28 July 2009, by section 8 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 34(2): inserted, on 1 October 1997, by section 12 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 34(3): inserted, on 28 July 2009, by section 8 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).

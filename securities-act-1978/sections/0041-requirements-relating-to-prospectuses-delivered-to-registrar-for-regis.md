@@ -20,4 +20,4 @@
 
 - Section 41(1)(b)(i): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 41(1)(b)(ii): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 41(2): added, on 1 May 2011, by section 20 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 41(2): inserted, on 1 May 2011, by section 20 of the Securities Amendment Act 2011 (2011 No 6).

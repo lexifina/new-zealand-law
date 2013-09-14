@@ -388,90 +388,90 @@
 
 ## History
 
-- Section 2(1) *advertisement*: substituted, on 1 October 1997, by section 3(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *advertisement*: replaced, on 1 October 1997, by section 3(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *approved superannuation scheme*: repealed, on 22 March 1989, by section 31 of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 2(1) *associated persons* or *persons associated with each other*: substituted, on 1 October 1997, by section 3(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *associated persons* or *persons associated with each other*: replaced, on 1 October 1997, by section 3(2) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *associated persons* or *persons associated with each other* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *authorised advertisement*: amended, on 1 October 1997, by section 3(3) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *authorised life insurance company*: repealed, on 1 October 1997, by section 3(4) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *bonus bond*: inserted, on 1 October 1997, by section 3(5) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *books and papers* or *books or papers*: repealed, on 1 October 1997, by section 3(4) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *chattel*: substituted, on 15 April 2004, by section 3(1) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) *chattel*: replaced, on 15 April 2004, by section 3(1) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *chattel*: amended, on 24 November 2009, by section 4(1) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) *civil liability event*: inserted, on 25 October 2006, by section 6(2) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 2(1) *Commission*: repealed, on 1 May 2011, by section 5(1) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) *company*: substituted, on 15 April 2004, by section 3(2) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) *company*: replaced, on 15 April 2004, by section 3(2) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *contributory mortgage broker*: inserted, on 16 December 1982, by section 2(2) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) *convertible note*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *co-operative company* paragraph (a): substituted, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).
-- Section 2(1) *co-operative company* paragraph (b): substituted, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).
-- Section 2(1) *co-operative company* paragraph (c): substituted, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) *co-operative company* paragraph (d): added, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) *court*: substituted, on 1 December 2002, by section 3(1) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 2(1) *co-operative company* paragraph (a): replaced, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).
+- Section 2(1) *co-operative company* paragraph (b): replaced, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).
+- Section 2(1) *co-operative company* paragraph (c): replaced, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) *co-operative company* paragraph (d): inserted, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) *court*: replaced, on 1 December 2002, by section 3(1) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 2(1) *date of a balance sheet* or *date of an interim balance sheet*: repealed, on 1 October 1997, by section 2 of the Securities Amendment Act 1997 (1997 No 16).
 - Section 2(1) *date of a prospectus*: amended, on 15 April 2004, by section 3(4) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *date of a registered prospectus*: inserted, on 16 December 1982, by section 2(5) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) *date of a registered prospectus*: amended, on 15 April 2004, by section 3(4) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *date of a statement of financial position* or *date of an interim statement of financial position*: inserted, on 1 October 1997, by section 2 of the Securities Amendment Act 1997 (1997 No 16).
-- Section 2(1) *debt security*: substituted, on 1 October 1997, by section 3(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *debt security*: replaced, on 1 October 1997, by section 3(6) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *delayed allotment order*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) *delayed allotment order*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) *director*: substituted, on 16 December 1982, by section 2(7) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) *director*: replaced, on 16 December 1982, by section 2(7) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) *director* paragraph (b): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *director* paragraph (c): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *director* paragraph (d): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *disclosure obligation*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 2(1) *distribute*: substituted, on 1 October 1997, by section 3(7) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *document*: substituted, on 1 December 2002, by section 3(2) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 2(1) *distribute*: replaced, on 1 October 1997, by section 3(7) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *document*: replaced, on 1 December 2002, by section 3(2) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 2(1) *emissions units*: inserted, on 24 November 2009, by section 4(2) of the Securities Amendment Act 2009 (2009 No 56).
-- Section 2(1) *equity security*: substituted, on 1 October 1997, by section 3(8) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *equity security*: replaced, on 1 October 1997, by section 3(8) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *expert*: amended, on 15 April 2004, by section 3(5) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *expert*: amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) *expert*: amended, on 3 May 2001, by section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) *expert*: amended, on 3 May 2001, by section 5(f) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 5(2) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) *government department*: substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 2(1) *government department*: replaced, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) *government department* paragraph (a): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) *greenhouse gas*: inserted, on 24 November 2009, by section 4(2) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) *interest in a superannuation scheme*: inserted, on 1 October 1997, by section 3(9) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *investment statement*: inserted, on 1 October 1997, by section 3(9) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *issuer*: substituted, on 1 October 1997, by section 3(10) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *issuer*: replaced, on 1 October 1997, by section 3(10) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *issuer* paragraph (f): amended, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 2(1) *issuer* paragraph (g): added, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 2(1) *issuer* paragraph (g): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) *KiwiSaver scheme*: inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) *KiwiSaver trustee*: inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) *labour share*: repealed, on 15 April 2004, by section 3(6) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *life insurance company*: inserted, on 1 July 1989, by section 42(2) of the Securities Markets Act 1988 (1988 No 234).
-- Section 2(1) *life insurance policy*: substituted, on 1 October 1997, by section 3(11) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *local authority*: substituted, on 9 April 2008, by section 4 of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
-- Section 2(1) *manager*: substituted, on 1 October 1997, by section 3(12) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *manager* paragraph (a): substituted, on 15 April 2004, by section 3(7) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 2(1) *manager* paragraph (c): added, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) *life insurance policy*: replaced, on 1 October 1997, by section 3(11) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *local authority*: replaced, on 9 April 2008, by section 4 of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 2(1) *manager*: replaced, on 1 October 1997, by section 3(12) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *manager* paragraph (a): replaced, on 15 April 2004, by section 3(7) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) *manager* paragraph (c): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *offered in a simplified disclosure prospectus*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) *overseas regulator*: repealed, on 1 May 2011, by section 5(1) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) *participatory security*: substituted, on 1 October 1997, by section 3(13) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *participatory security*: replaced, on 1 October 1997, by section 3(13) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *participatory security trustee*: inserted, on 15 April 2004, by section 3(8) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *portfolio investment interest*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *principal officer* proviso: amended, on 3 May 2001, by section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) *prohibition order*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) *prohibition order*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) *promoter*: substituted, on 16 December 1982, by section 2(9) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) *promoter*: replaced, on 16 December 1982, by section 2(9) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) *promoter* paragraph (c): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) *prospective investor*: inserted, on 1 October 1997, by section 3(14) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *prospectus*: substituted, on 16 December 1982, by section 2(10) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) *qualified auditor*: substituted, on 1 October 1997, by section 3(15) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *prospectus*: replaced, on 16 December 1982, by section 2(10) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) *qualified auditor*: replaced, on 1 October 1997, by section 3(15) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *receive*: inserted, on 1 October 1997, by section 3(15) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *register*: inserted, on 1 July 2013, by section 5(3) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) *registered bank*: inserted, on 24 March 1995, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 2(1) *registered prospectus*: substituted, on 1 May 2011, by section 5(2) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) *Registrar*: substituted, on 1 May 2011, by section 5(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 2(1) *registered prospectus*: replaced, on 1 May 2011, by section 5(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 2(1) *Registrar*: replaced, on 1 May 2011, by section 5(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) *regulations*: inserted, on 1 October 1997, by section 3(16) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *relative*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *restricted KiwiSaver scheme* and *restricted scheme*: inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) *scheme*: inserted, on 1 October 1997, by section 3(17) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *security*: substituted, on 1 October 1997, by section 3(18) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *security*: replaced, on 1 October 1997, by section 3(18) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *send*: inserted, on 1 October 1997, by section 3(19) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *simplified disclosure prospectus*: inserted, on 28 July 2009, by section 4 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) *superannuation scheme*: inserted, on 1 October 1997, by section 3(20) of the Securities Amendment Act 1996 (1996 No 100).
@@ -481,9 +481,9 @@
 - Section 2(1) *trustee corporation*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) *trustee corporation*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) *trustee corporation*: amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
-- Section 2(1) *unit*: added, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *unit trust*: added, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *unit trustee*: added, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *working day*: added, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) *writing*: added, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *unit*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *unit trust*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *unit trustee*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *working day*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *writing*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(2): repealed, on 1 October 1997, by section 3(22) of the Securities Amendment Act 1996 (1996 No 100).

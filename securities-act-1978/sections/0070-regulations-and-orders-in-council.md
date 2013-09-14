@@ -84,16 +84,16 @@
 ## History
 
 - Section 70(1): amended, on 12 March 2009, by section 25(1) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 70(1)(b): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(b): replaced, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(b): amended, on 2 September 1996, by section 37(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(b)(i): amended, on 2 September 1996, by section 37(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(b)(ii): amended, on 2 September 1996, by section 37(1) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(b)(iii): amended, on 2 September 1996, by section 37(2) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(c): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(c): replaced, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(c): amended, on 2 September 1996, by section 37(3) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(ca): inserted, on 2 September 1996, by section 37(4) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(cb): inserted, on 1 May 2011, by section 43(1) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70(1)(d): substituted, on 28 July 2009, by section 15 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 70(1)(d): replaced, on 28 July 2009, by section 15 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(g): amended, on 1 October 2011, by section 73(1) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
@@ -101,7 +101,7 @@
 - Section 70(1)(hb): inserted, on 1 July 2013, by section 43(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70(1A): inserted, on 1 October 2011, by section 73(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 70(2): amended, on 12 March 2009, by section 25(2) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 70(3): substituted, on 12 March 2009, by section 25(3) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 70(3): replaced, on 12 March 2009, by section 25(3) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 70(3A): repealed, on 21 December 1988, by section 51(1) of the Securities Markets Act 1988 (1988 No 234).
 - Section 70(4): repealed, on 21 December 1988, by section 51(1) of the Securities Markets Act 1988 (1988 No 234).

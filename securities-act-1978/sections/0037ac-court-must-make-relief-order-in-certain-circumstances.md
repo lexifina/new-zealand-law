@@ -18,7 +18,7 @@
 
     - **(iii)** the subscriber has not objected to the court making a relief order by—
 
-      - **(A)** notifying the issuer in writing within 30 working days after the day on which the notice is given that the subscriber objects to the making of the relief order; and
+      - **(A)** notifying the issuer in writing within 30 working days after the day on which the notice is given that the subscriber objects to the making of the relief order; and
 
       - **(B)** including in the subscriber's objection a description as to how the contravention has materially prejudiced the interests of the subscriber.
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 37AC: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37AC(1)(e)(i): substituted, on 1 May 2011, by section 15 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 37AC(1)(e)(i): replaced, on 1 May 2011, by section 15 of the Securities Amendment Act 2011 (2011 No 6).

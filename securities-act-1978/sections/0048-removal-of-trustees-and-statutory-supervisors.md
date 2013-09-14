@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 48: substituted, on 1 October 2011, by section 69 of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 48: replaced, on 1 October 2011, by section 69 of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).

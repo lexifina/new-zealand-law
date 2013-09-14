@@ -21,5 +21,5 @@
 ## History
 
 - Section 54(1): amended, on 1 October 1997, by section 26 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 54(3): substituted, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 54(4): substituted, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 54(3): replaced, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 54(4): replaced, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

@@ -21,4 +21,4 @@
 ## History
 
 - Section 38E: inserted, on 1 October 1997, by section 17 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 38E(1)(c): substituted, on 1 October 1997, by section 7 of the Securities Amendment Act 1997 (1997 No 16).
+- Section 38E(1)(c): replaced, on 1 October 1997, by section 7 of the Securities Amendment Act 1997 (1997 No 16).

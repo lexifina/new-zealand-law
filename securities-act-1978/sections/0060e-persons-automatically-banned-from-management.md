@@ -19,6 +19,6 @@
 ## History
 
 - Section 60E: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 60E(1): substituted, on 1 May 2011, by section 36(1) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60E(1): replaced, on 1 May 2011, by section 36(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60E(2A): inserted, on 1 May 2011, by section 36(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60E(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

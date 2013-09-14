@@ -1,8 +1,8 @@
-# Section 74: Power to exempt from Part 2 and Regulations under recognition regime
+# Section 74: Power to exempt from Part 2 and regulations under recognition regime
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations, for the purpose of implementing a recognition regime for a designated country, that provide for—
 
-  - **(a)** exemptions from provisions of Part 2 and the Regulations; and
+  - **(a)** exemptions from provisions of Part 2 and the regulations; and
 
   - **(b)** the other matters set out in section 75.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 74: substituted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 74: replaced, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 - Section 74(2)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -22,7 +22,7 @@
 - Section 63(1): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 63(1): amended, on 3 May 2001, by section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 63(1)(a): amended, on 28 July 2009, by section 14(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 63(1)(b): substituted, on 1 September 1983, by section 33 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 63(1)(b): replaced, on 1 September 1983, by section 33 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 63(1)(b): amended, on 28 July 2009, by section 14(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 63(2): amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 63(2): amended, on 3 May 2001, by section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
