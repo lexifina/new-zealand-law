@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 91, 101(3), (6), (7), 105, 107
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 147
 
 Legislation Act 2012 (2012 No 119): section 77(3)

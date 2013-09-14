@@ -1,4 +1,4 @@
-# Section 233: Transitional provision: pre-1 July 2007 securities law documentation
+# Section 233: Transitional provision: pre-1 July 2007 securities law documentation
 
 - **(1)** This section applies to the following documents:
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 233: added, on 1 July 2007, by section 68 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 233: added, on 1 July 2007, by section 68 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

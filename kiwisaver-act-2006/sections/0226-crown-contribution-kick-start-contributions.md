@@ -25,10 +25,10 @@
 - Section 226 heading: amended, on 2 November 2012, by section 236 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1): amended, on 21 December 2010, by section 179 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by section 731(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by section 731(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1C): inserted, on 19 December 2007, by section 98(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(2B): inserted, on 19 December 2007, by section 98(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(4): substituted (with effect on 1 July 2007), on 6 October 2009, by section 731(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

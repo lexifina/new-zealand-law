@@ -105,7 +105,7 @@
 
 #### Subpart 3: Transfers between KiwiSaver schemes and between complying superannuation fund and KiwiSaver scheme
 
-> Subpart 3 heading: amended, on 1 July 2007, by section 222 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Subpart 3 heading: amended, on 1 July 2007, by section 222 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 - [Section 54: Application](sections/0054-application.md)
 
@@ -122,7 +122,7 @@
 
 #### Subpart 4: Initial and confirmed back-dated validation of invalid membership
 
-> Subpart 4: added (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Subpart 4: added (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 - [Section 59A: When this subpart applies](sections/0059a-when-this-subpart-applies.md)
 - [Section 59B: Initial back-dated validation](sections/0059b-initial-back-dated-validation.md)
@@ -502,7 +502,7 @@
 - [Section 230A: Regulations relating to compulsory employer contributions](sections/0230a-regulations-relating-to-compulsory-employer-contributions.md)
 - [Section 231: Amendments to other Acts](sections/0231-amendments-to-other-acts.md)
 - [Section 232: Transitional provision requiring all KiwiSaver contributions to be paid to Commissioner in first 3 months](sections/0232-transitional-provision-requiring-all-kiwisaver-contributions-to-be-pai.md)
-- [Section 233: Transitional provision: pre-1 July 2007 securities law documentation](sections/0233-transitional-provision-pre-1-july-2007-securities-law-documentation.md)
+- [Section 233: Transitional provision: pre-1 July 2007 securities law documentation](sections/0233-transitional-provision-pre-1-july-2007-securities-law-documentation.md)
 - [Section 234: Protection from non-compliance: Taxation (KiwiSaver) Act 2007](sections/0234-protection-from-non-compliance-taxation-kiwisaver-act-2007.md)
 - [Section 235: Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008](sections/0235-protection-from-non-compliance-taxation-urgent-measures-and-annual-rat.md)
 - [Section 236: Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009](sections/0236-protection-from-non-compliance-taxation-budget-tax-measures-act-2009.md)

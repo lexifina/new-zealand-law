@@ -5,4 +5,4 @@ Consequently, the private domestic worker may be both employer and employee.
 
 ## History
 
-- Section 63A: inserted (with effect on 1 July 2007), on 19 December 2007, by section 49 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 63A: inserted (with effect on 1 July 2007), on 19 December 2007, by section 49 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

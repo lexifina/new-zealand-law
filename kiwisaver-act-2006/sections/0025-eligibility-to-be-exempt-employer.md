@@ -34,7 +34,7 @@
 
 > Section 25(1): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 
-> Section 25(1)(b): substituted, on 6 October 2009, by section 718 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Section 25(1)(b): substituted, on 6 October 2009, by section 718 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Section 25(1)(b): amended (with effect on 7 October 2009), on 7 September 2010, by section 178(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 

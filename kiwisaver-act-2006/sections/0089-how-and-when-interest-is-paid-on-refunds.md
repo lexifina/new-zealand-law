@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 89(3): repealed, on 6 October 2009, by section 723 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 89(4): repealed, on 6 October 2009, by section 723 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89(3): repealed, on 6 October 2009, by section 723 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89(4): repealed, on 6 October 2009, by section 723 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

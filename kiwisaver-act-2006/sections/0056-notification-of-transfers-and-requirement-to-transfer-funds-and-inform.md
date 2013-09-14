@@ -52,10 +52,10 @@
 
 ## History
 
-- Section 56(3)(c)(i): amended, on 1 July 2007, by section 225 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 56(3)(c)(iii): amended, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 56(3)(c)(i): amended, on 1 July 2007, by section 225 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 56(3)(c)(iii): amended, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 56(3)(c)(iv): substituted, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)(c)(v): repealed, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 56(3)(c)(vi): added, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 56(3)(c)(vi): added, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 56(5): added, on 1 May 2011, by section 8 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 56(6): added, on 1 May 2011, by section 8 of the KiwiSaver Amendment Act 2011 (2011 No 8).

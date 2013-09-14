@@ -13,5 +13,5 @@
 ## History
 
 - Section 5(1): amended, on 1 May 2011, by section 5(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 5(1): amended (with effect on 1 July 2007), on 19 December 2007, by section 28 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 5(1): amended (with effect on 1 July 2007), on 19 December 2007, by section 28 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 5(1A): inserted, on 1 May 2011, by section 5(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).

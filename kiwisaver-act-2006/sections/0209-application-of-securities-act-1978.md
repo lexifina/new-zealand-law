@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 209(2): amended, on 1 July 2007, by section 67 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 209(2): amended, on 1 July 2007, by section 67 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 64(1)(a): substituted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(1)(a): substituted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(1)(a): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 231(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(a)(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 231(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 64(1)(ab): inserted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(1)(ab): inserted, on 1 April 2009, by section 43(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by section 721 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 64(2): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 231(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

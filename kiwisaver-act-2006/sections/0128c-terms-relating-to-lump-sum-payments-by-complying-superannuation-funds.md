@@ -11,5 +11,5 @@
 ## History
 
 - Section 128C: inserted, on 1 April 2008, by section 75 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128C(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 730 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 128C(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 730 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 128C(2)(b): amended, on 1 May 2011, by section 25 of the KiwiSaver Amendment Act 2011 (2011 No 8).

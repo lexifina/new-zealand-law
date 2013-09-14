@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 221(1): amended (with effect on 1 July 2007), on 19 December 2007, by section 96(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 221(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 96(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 221(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 96(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 221(1): amended (with effect on 1 July 2007), on 19 December 2007, by section 96(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 221(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 96(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 221(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 96(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

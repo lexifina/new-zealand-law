@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 219(2): added (with effect on 1 July 2007), on 19 December 2007, by section 95 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 219(2): added (with effect on 1 July 2007), on 19 December 2007, by section 95 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

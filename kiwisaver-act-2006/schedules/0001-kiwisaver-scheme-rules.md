@@ -138,7 +138,7 @@ If requested by the trustee, the manager must—
 
   - **(b)** the 5 year qualification date; or
 
-  - **(c)** the date on which the member has been a member of a complying superannuation fund (or of a complying superannuation fund and a KiwiSaver scheme) for 5 years.
+  - **(c)**
 
 - **(3)** A member is entitled to withdraw an amount not more than the member’s accumulation on the later date referred to in subclause (2).
 
@@ -150,19 +150,27 @@ If requested by the trustee, the manager must—
 
   - **(b)** the provider gives notice to the member that the person’s membership is terminated.
 
-- **(6)** For the purposes of these rules, **5 year qualification date** means the earlier of––
+- **(6)** For the purposes of these rules, **5 year qualification date** means the earliest of––
 
   - **(a)** the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
 
-  - **(b)** the date that is 5 years after the day, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member.
+  - **(b)** the date that is 5 years after the day, under section 85, on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member; or
+
+  - **(c)** the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
 
 > Schedule 1 clause 4(2)(b): replaced (with effect on 1 July 2012), on 2 November 2012, by section 238(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
-> Schedule 1 clause 4(2)(c): added, on 1 July 2007, by section 227(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Schedule 1 clause 4(2)(c): repealed, on 14 September 2013, by section 105(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 6: inserted (with effect on 1 July 2012), on 2 November 2012, by section 238(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Schedule 1 clause 4(6): inserted (with effect on 1 July 2012), on 2 November 2012, by section 238(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+> Schedule 1 clause 4(6): amended, on 14 September 2013, by section 105(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 4(6)(b): amended, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 4(6)(c): inserted, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 4B: Amounts from Australian complying superannuation schemes
 
@@ -244,9 +252,9 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 
 - **(7)** It is a condition of subclause (3) that—
 
-  - **(a)** any withdrawal made under that provision must be paid to the member’s solicitor; and
+  - **(a)** any withdrawal made under that provision must be paid to a practitioner (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
 
-  - **(b)** the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) may require from the member’s solicitor, before payment of the withdrawal,—
+  - **(b)** the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) may require from that practitioner, before payment of the withdrawal,—
 
     - **(i)** a copy of an agreement for the sale and purchase of the estate in land showing the member as purchaser; and
 
@@ -256,7 +264,7 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 
 - **(8)** This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
-> Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 8(4): replaced, on 1 July 2013, by section 189(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -265,6 +273,10 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 > Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by section 180(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 21 December 2010, by section 180(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Schedule 1 clause 8(7)(a): amended, on 14 September 2013, by section 107(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 8(7)(b): amended, on 14 September 2013, by section 107(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 8(7)(b): amended, on 1 May 2011, by section 54(8) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
@@ -282,7 +294,7 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 - **(b)** if the requirements of section 65 of the Administration Act 1969 are met, pay to the relevant person any sum authorised by that section, subject to that Act.
 
-> Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 9: amended, on 1 May 2011, by section 54(11) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
@@ -428,16 +440,16 @@ Despite rules 4 to 14, the amount of the Crown contribution arising from a tax c
 
 - **(b)** to the extent to which the provider has notice that their claim for a tax credit is wrong, because they have got the time for which the member meets the requirements of section MK 2 of the Income Tax Act 2007 wrong.
 
-> Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+> Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
-> Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 17(a): substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 17(a): amended, on 1 May 2011, by section 54(13) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
-> Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 17(b): amended, on 1 May 2011, by section 54(14) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
-> Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

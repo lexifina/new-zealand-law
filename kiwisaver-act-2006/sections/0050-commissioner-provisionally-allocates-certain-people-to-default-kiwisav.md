@@ -38,8 +38,8 @@
 
 ## History
 
-- Section 50(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 43(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 50(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 43(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 43(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 43(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 50(4): amended, on 21 December 2010, by section 173(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 50(4)(a): amended, on 21 December 2010, by section 173(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 50(4)(b): substituted, on 21 December 2010, by section 173(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
