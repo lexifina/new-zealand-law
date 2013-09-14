@@ -245,7 +245,7 @@
 - [Section 140: Registrar of Plumbers, Gasfitters, and Drainlayers](sections/0140-registrar-of-plumbers-gasfitters-and-drainlayers.md)
 - [Section 141: Other officers](sections/0141-other-officers.md)
 - [Section 142: Board may prescribe fees](sections/0142-board-may-prescribe-fees.md)
-- [Section 143: Disciplinary levy](sections/0143-disciplinary-levy.md)
+- [Section 143: Disciplinary and prosecution levy](sections/0143-disciplinary-and-prosecution-levy.md)
 - [Section 144: Board may prescribe forms](sections/0144-board-may-prescribe-forms.md)
 - [Section 145: Further provisions relating to fees, levy, and forms](sections/0145-further-provisions-relating-to-fees-levy-and-forms.md)
 - [Section 146: Application of money received by Board](sections/0146-application-of-money-received-by-board.md)
@@ -280,6 +280,8 @@
 
 - [Section 170: Notice and service of documents by Board, member, Registrar, or investigator](sections/0170-notice-and-service-of-documents-by-board-member-registrar-or-investiga.md)
 - [Section 171: Exclusion of liability](sections/0171-exclusion-of-liability.md)
+- [Section 171A: Validation of disciplinary levy](sections/0171a-validation-of-disciplinary-levy.md)
+- [Section 171B: Validation of offences fee](sections/0171b-validation-of-offences-fee.md)
 
 *Regulations*
 
