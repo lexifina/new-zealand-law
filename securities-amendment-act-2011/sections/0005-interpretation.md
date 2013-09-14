@@ -24,8 +24,8 @@
 
   .
 
-- **(3)** Section 2(1) is amended by inserting the following definition in its appropriate alphabetical order:
+- **(3)**
 
-  **register** means, except in respect of a register kept under section 51, the register of securities offers kept under sections 43N to 43S
+## History
 
-  .
+- Section 5(3): repealed, on 14 September 2013, by section 4(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

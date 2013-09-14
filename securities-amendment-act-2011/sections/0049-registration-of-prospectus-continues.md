@@ -16,26 +16,17 @@
 
   - **(c)** sections 43B and 43C of the principal Act (as substituted by this Act) apply to an instrument to amend a prospectus referred to in subsection (1) only if the instrument is registered after the commencement of this subsection.
 
-- **(3)** For the purpose of including information and documents in the register for a current prospectus, the issuer of the securities to which the prospectus relates must, within 40 working days after the commencement of this subsection, supply the prescribed information and documents to the Registrar in the prescribed manner.
+- **(3)**
 
-- **(4)** The Registrar is not required to include in the register information and documents for a prospectus registered before the commencement of this subsection if—
+- **(4)**
 
-  - **(a)** the period within which allotments of securities may be made under the prospectus in accordance with the principal Act finally ended before the commencement of this subsection (for example, as a result of section 37A(1)(c) of the principal Act); or
+- **(5)**
 
-  - **(b)** that information or those documents are of a kind that is prescribed as being information or documents that are not required to be included in the register.
-
-- **(5)** In subsection (3), **current prospectus**—
-
-  - **(a)** means a prospectus that was registered before the commencement of this subsection and under which allotments may still be made in accordance with the principal Act after that commencement; but
-
-  - **(b)** does not include a prospectus if no allotments of securities will be made under the prospectus after the date that is 40 working days after the commencement of this subsection.
-
-- **(6)** An issuer commits an offence and is liable on conviction to a fine not exceeding $30,000 if the issuer,—
-
-  - **(a)** without reasonable excuse, fails to comply with subsection (3); or
-
-  - **(b)** in purported compliance with that subsection, supplies information or a document knowing it to be false or misleading.
+- **(6)**
 
 ## History
 
-- Section 49(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 49(3): repealed, on 14 September 2013, by section 4(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(4): repealed, on 14 September 2013, by section 4(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(5): repealed, on 14 September 2013, by section 4(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(6): repealed, on 14 September 2013, by section 4(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

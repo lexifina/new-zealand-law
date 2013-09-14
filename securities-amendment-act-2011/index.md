@@ -25,7 +25,7 @@
 - [Section 19: Section 38F repealed](sections/0019-section-38f-repealed.md)
 - [Section 20: Requirements relating to prospectuses delivered to Registrar for registration](sections/0020-requirements-relating-to-prospectuses-delivered-to-registrar-for-regis.md)
 - [Section 21: New sections 42 to 43M substituted](sections/0021-new-sections-42-to-43m-substituted.md)
-- [Section 22: New heading and sections 43N to 43S inserted](sections/0022-new-heading-and-sections-43n-to-43s-inserted.md)
+- [Section 22: New heading and sections 43N to 43S inserted](sections/0022-new-heading-and-sections-43n-to-43s-inserted.md) *(repealed)*
 - [Section 23: Notices and submissions concerning delayed allotment orders](sections/0023-notices-and-submissions-concerning-delayed-allotment-orders.md)
 - [Section 24: Limited notice and submissions for urgent delayed allotment orders](sections/0024-limited-notice-and-submissions-for-urgent-delayed-allotment-orders.md)
 - [Section 25: Notices and submissions concerning prohibition orders](sections/0025-notices-and-submissions-concerning-prohibition-orders.md)
@@ -43,7 +43,7 @@
 - [Section 37: When Court may prohibit payment or transfer of money, securities, or other property](sections/0037-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
 - [Section 38: What orders may be made](sections/0038-what-orders-may-be-made.md)
 - [Section 39: New sections 65G and 65H inserted](sections/0039-new-sections-65g-and-65h-inserted.md)
-- [Section 40: Section 66 repealed](sections/0040-section-66-repealed.md)
+- [Section 40: Section 66 repealed](sections/0040-section-66-repealed.md) *(repealed)*
 - [Section 41: Part 3 repealed](sections/0041-part-3-repealed.md)
 - [Section 42: Heading to Part 4 amended](sections/0042-heading-to-part-4-amended.md)
 - [Section 43: Regulations and Orders in Council](sections/0043-regulations-and-orders-in-council.md)

@@ -6,32 +6,8 @@
 
   .
 
-- **(2)** Section 70(1) is amended by inserting the following paragraphs after paragraph (h):
+- **(2)**
 
-  - **(ha)** prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register, including matters that relate to—
+## History
 
-    - **(i)** the operation of the register:
-
-    - **(ii)** the form of the register:
-
-    - **(iii)** the information or documents to be contained in the register:
-
-    - **(iv)** prescribing information and documents for the purposes of section 43P(2):
-
-    - **(v)** the information and documents to be supplied under sections 41(2) and 43(2):
-
-    - **(vi)** access to the register:
-
-    - **(vii)** search criteria for the register:
-
-    - **(viii)** circumstances in which amendments must be made to the register:
-
-    - **(ix)** the manner in which the status of a registered prospectus is determined and manner in which that status is described in the register:
-
-  - **(hb)** prescribing matters for the purposes of section 43Q, including—
-
-    - **(i)** the manner in which information, documents, or other matters are notified or provided:
-
-    - **(ii)** changes for the purposes of section 43Q(2)(a)(iii) and (b)(iii):
-
-  .
+- Section 43(2): repealed, on 14 September 2013, by section 4(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

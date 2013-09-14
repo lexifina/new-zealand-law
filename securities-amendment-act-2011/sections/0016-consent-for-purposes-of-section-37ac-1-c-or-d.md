@@ -4,10 +4,10 @@
 
 - **(2)** Section 37AD(1)(b)(iv) is amended by omitting section 5 and substituting this Act.
 
-- **(3)** Section 37AD(1)(b) is amended by repealing subparagraph (vi) and substituting the following subparagraph:
-
-  - **(vi)** a statement that information concerning that prospectus can be obtained from the register:
-
-  .
+- **(3)**
 
 - **(4)** Section 37AD(2) is amended by omitting section 5 or section 5A and substituting this Act.
+
+## History
+
+- Section 16(3): repealed, on 14 September 2013, by section 4(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
