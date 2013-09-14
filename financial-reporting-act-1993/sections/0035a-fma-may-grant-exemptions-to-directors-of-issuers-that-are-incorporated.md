@@ -12,8 +12,9 @@
 
 - **(4)** The FMA may vary or revoke an exemption in the same way as an exemption may be granted under this section.
 
-- **(5)** The FMA must not grant an exemption under this section in respect of an issuer that is a licensed insurer.
+- **(5)**
 
 ## History
 
 - Section 35A: substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 35A(5): repealed, on 14 September 2013, by section 4(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
