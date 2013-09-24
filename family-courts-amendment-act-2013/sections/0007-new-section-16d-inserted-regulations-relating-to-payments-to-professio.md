@@ -1,0 +1,125 @@
+# Section 7: New section 16D inserted (Regulations relating to payments to professionals)
+
+After section 16C, insert:
+
+## 16D: Regulations relating to payments to professionals
+
+### Fees and expenses for lawyers for child and lawyers to assist court
+
+- **(1)** In subsections (2) to (5), **lawyer** means either of the following:
+
+  - **(a)** a lawyer appointed under any of the following provisions to represent a child or young person:
+
+    - **(i)** section 7 of the Care of Children Act 2004:
+
+    - **(ii)** section 226 of the Child Support Act 1991:
+
+    - **(iii)** section 159 of the Children, Young Persons, and Their Families Act 1989:
+
+    - **(iv)** section 81(1)(b) of the Domestic Violence Act 1995:
+
+    - **(v)** section 162 of the Family Proceedings Act 1980:
+
+    - **(vi)** section 37A of the Property (Relationships) Act 1976; or
+
+  - **(b)** a lawyer appointed under any of the following provisions to assist the court:
+
+    - **(i)** section 130 of the Care of Children Act 2004:
+
+    - **(ii)** section 226A of the Child Support Act 1991:
+
+    - **(iii)** section 160 of the Children, Young Persons, and Their Families Act 1989:
+
+    - **(iv)** section 81(1)(a) of the Domestic Violence Act 1995:
+
+    - **(v)** section 162A of the Family Proceedings Act 1980:
+
+    - **(vi)** section 65A of the Protection of Personal and Property Rights Act 1988.
+
+- **(2)** The Governor-General may, from time to time, by Order in Council, make regulations for determining—
+
+  - **(a)** the fees payable to a lawyer in respect of the lawyer's appointment:
+
+  - **(b)** the expenses payable to a lawyer in respect of the lawyer's appointment.
+
+- **(3)** Regulations under subsection (2)(a) may—
+
+  - **(a)** prescribe the maximum hourly rate or rates for the fee payable, and different rates may be prescribed depending on—
+
+    - **(i)** the complexity of the proceedings:
+
+    - **(ii)** the number of proceedings in which the lawyer is engaged during a specified period:
+
+  - **(b)** prescribe the maximum number of hours for which the fee is payable, and different numbers of hours may be prescribed depending on—
+
+    - **(i)** the complexity of the proceedings:
+
+    - **(ii)** the number of proceedings in which the lawyer is engaged during a specified period:
+
+  - **(c)** provide that any rate prescribed under paragraph (a), or any number of hours prescribed under paragraph (b), or both, may be increased by the court in a particular proceeding if the court is satisfied that the increase is justified because of exceptional circumstances.
+
+- **(4)** If no regulations are made under subsection (2)(a) in respect of any lawyer, the fees payable to that lawyer are to be determined by the Registrar of the court.
+
+- **(5)** Regulations under subsection (2)(b) may prescribe—
+
+  - **(a)** the types of expenses for which a lawyer may claim reimbursement:
+
+  - **(b)** the rate of reimbursement of those expenses:
+
+  - **(c)** the circumstances in which expenses may be reimbursed.
+
+### Fees and expenses for report writers under Care of Children Act 2004
+
+- **(6)** In subsections (7) to (10), **report writer** means any of the following:
+
+  - **(a)** a person who prepares a cultural report when requested to do so under section 133(2) of the Care of Children Act 2004:
+
+  - **(b)** a person who prepares a medical report when requested to do so under section 133(2) of the Care of Children Act 2004:
+
+  - **(c)** a person who prepares a psychiatric report when requested to do so under section 133(2) of the Care of Children Act 2004:
+
+  - **(d)** a person who prepares a psychological report when requested to do so under section 133(5) of the Care of Children Act 2004.
+
+- **(7)** The Governor-General may, from time to time, by Order in Council, make regulations for determining—
+
+  - **(a)** the fees payable to a report writer for doing either or both of the following:
+
+    - **(i)** preparing a report:
+
+    - **(ii)** attending as a witness in the proceedings for which the report writer prepared the report:
+
+  - **(b)** the expenses payable to a report writer for doing either or both of the following:
+
+    - **(i)** preparing a report:
+
+    - **(ii)** attending as a witness in the proceedings for which the report writer prepared the report.
+
+- **(8)** Regulations under subsection (7)(a) may—
+
+  - **(a)** prescribe the maximum hourly rate or rates for the fee payable, and different rates may be prescribed depending on—
+
+    - **(i)** the type of report:
+
+    - **(ii)** the complexity of the proceedings:
+
+    - **(iii)** the number of proceedings in which the report-writer is engaged during a specified period:
+
+  - **(b)** prescribe the maximum number of hours for which the fee is payable, and different numbers of hours may be prescribed depending on—
+
+    - **(i)** the type of report:
+
+    - **(ii)** the complexity of the proceedings:
+
+    - **(iii)** the number of proceedings in which the report-writer is engaged during a specified period:
+
+  - **(c)** provide that any rate prescribed under paragraph (a), or any number of hours prescribed under paragraph (b), or both, may be increased by the court in a particular proceeding if the court is satisfied that the increase is justified because of exceptional circumstances.
+
+- **(9)** If no regulations are made under subsection (7)(a) in respect of any report writer, the fees payable to that report writer are to be determined by the Registrar of the court.
+
+- **(10)** Regulations under subsection (7)(b) may prescribe the following:
+
+  - **(a)** the types of expenses for which a report writer may claim reimbursement:
+
+  - **(b)** the rate of reimbursement of those expenses:
+
+  - **(c)** the circumstances in which expenses may be reimbursed.
