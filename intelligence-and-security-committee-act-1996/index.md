@@ -14,6 +14,7 @@
 - [Section 5: Intelligence and Security Committee](sections/0005-intelligence-and-security-committee.md)
 - [Section 6: Functions of Committee](sections/0006-functions-of-committee.md)
 - [Section 7: Membership of Committee](sections/0007-membership-of-committee.md)
+- [Section 7A: Further provisions relating to chairperson and Leader of the Opposition](sections/0007a-further-provisions-relating-to-chairperson-and-leader-of-the-oppositio.md)
 - [Section 8: Endorsement of nominated members](sections/0008-endorsement-of-nominated-members.md)
 - [Section 9: Revocation of nomination](sections/0009-revocation-of-nomination.md)
 - [Section 10: Suspension and cessation of membership](sections/0010-suspension-and-cessation-of-membership.md)
@@ -30,3 +31,13 @@
 - [Section 18: Restrictions on reports to House of Representatives](sections/0018-restrictions-on-reports-to-house-of-representatives.md)
 - [Section 19: Secrecy](sections/0019-secrecy.md)
 - [Section 20: Offences](sections/0020-offences.md)
+
+*Periodic reviews*
+
+- [Section 21: Requirement to hold periodic reviews](sections/0021-requirement-to-hold-periodic-reviews.md)
+- [Section 22: Appointment of reviewers and related matters](sections/0022-appointment-of-reviewers-and-related-matters.md)
+- [Section 23: Provision of information](sections/0023-provision-of-information.md)
+- [Section 24: Report of reviewers](sections/0024-report-of-reviewers.md)
+- [Section 25: Remuneration of reviewers](sections/0025-remuneration-of-reviewers.md)
+- [Section 26: Provision of administrative and other support](sections/0026-provision-of-administrative-and-other-support.md)
+- [Section 27: Reviewers to determine own procedure](sections/0027-reviewers-to-determine-own-procedure.md)

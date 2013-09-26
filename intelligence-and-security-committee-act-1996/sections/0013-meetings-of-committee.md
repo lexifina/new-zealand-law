@@ -12,6 +12,12 @@
 
 - **(6)** No member of the Committee may be represented at any meeting of the Committee by any other person.
 
+- **(6A)** Subsection (6) applies subject to section 7A.
+
 - **(7)** The chief executive of the Department of the Prime Minister and Cabinet shall, with the concurrence of the Committee, appoint such officers as are required to assist the Committee in the conduct of its business.
 
 - **(8)** Only a person who has an appropriate security clearance may be appointed to assist the Committee.
+
+## History
+
+- Section 13(6A): inserted, on 26 September 2013, by section 7 of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).

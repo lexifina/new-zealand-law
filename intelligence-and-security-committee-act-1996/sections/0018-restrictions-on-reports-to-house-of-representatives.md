@@ -1,6 +1,6 @@
 # Section 18: Restrictions on reports to House of Representatives
 
-- **(1)** The Committee shall in discharging its function of reporting to the House of Representatives, have regard generally to the requirements of security.
+- **(1)** The Committee shall in discharging its function of presenting an annual report or other report to the House of Representatives, have regard generally to the requirements of security.
 
 - **(2)** The Committee shall not in a report to the House of Representatives disclose—
 
@@ -25,3 +25,7 @@
     - **(ii)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand,—
 
   unless the Committee considers that there are compelling reasons in the public interest why the information should be so disclosed or published.
+
+## History
+
+- Section 18(1): amended, on 26 September 2013, by section 8 of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
