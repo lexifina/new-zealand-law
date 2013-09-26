@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Government Communications Security Bureau Amendment Act 2013 (2013 No 57): section 29
+
 Search and Surveillance Act Commencement Order 2013
 
 Psychoactive Substances Act 2013 (2013 No 53): sections 108, 110(1)

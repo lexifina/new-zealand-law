@@ -14,8 +14,12 @@
 
     - **(i)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969; or
 
-    - **(ii)** section 17 of the Government Communications Security Bureau Act 2003:
+    - **(ii)** section 15A(1)(a) of the Government Communications Security Bureau Act 2003:
 
   - **(d)** activities carried out by the enforcement officer's use of a surveillance device, if that use is authorised under any enactment other than this Act.
 
 - **(2)** Subsection (1)(b) does not prevent an enforcement officer from applying for a warrant authorising covert audio recording in the circumstances set out in that subsection.
+
+## History
+
+- Section 47(1)(c)(ii): amended, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
