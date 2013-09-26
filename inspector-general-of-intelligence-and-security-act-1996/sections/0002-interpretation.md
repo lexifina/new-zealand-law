@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **advisory panel** means the advisory panel established by section 15A
+
   **chief executive**,—
 
   - **(a)** in relation to the New Zealand Security Intelligence Service, means the Director of Security holding office under the New Zealand Security Intelligence Service Act 1969:
@@ -9,6 +11,8 @@
   - **(b)** in relation to the Government Communications Security Bureau, means the Director of that Bureau:
 
   - **(c)** in relation to an agency that, by virtue of an Order in Council made under subsection (2), is an intelligence and security agency for the purposes of this Act, means the chief executive of that agency
+
+  **Deputy Inspector-General** means the Deputy Inspector-General of Intelligence and Security holding office under section 5
 
   **employee**, in relation to an intelligence and security agency, means a person employed in any capacity in that agency
 
@@ -21,6 +25,8 @@
   - **(b)** the Government Communications Security Bureau:
 
   - **(c)** any other agency declared by the Governor-General from time to time by Order in Council as an intelligence and security agency for the purposes of this Act
+
+  **Intelligence and Security Committee** means the Intelligence and Security Committee established by section 5 of the Intelligence and Security Committee Act 1996
 
   **Minister** means, in relation to an intelligence and security agency, the Minister of the Crown responsible for that intelligence and security agency
 
@@ -76,5 +82,8 @@
 
 ## History
 
+- Section 2(1) *advisory panel*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 2(1) *Deputy Inspector-General*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 2(1) *Intelligence and Security Committee*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 2(1) *overseas person*: amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

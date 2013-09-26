@@ -1,6 +1,6 @@
 # Section 28: Secrecy
 
-- **(1)** No person who is, or has at any time been, the Inspector-General or an employee of the Inspector-General or a person assisting the Inspector-General shall, either directly or indirectly, except in the performance of that person's functions or duties or in the exercise of that person's powers under this Act,—
+- **(1)** No person who is, or has at any time been, the Inspector-General or an appointed member of the advisory panel or an employee of the Inspector-General or a person assisting the Inspector-General shall, either directly or indirectly, except in the performance of that person's functions or duties or in the exercise of that person's powers under this Act,—
 
   - **(a)** make a record of, or disclose to any person, any information acquired by reason of the person holding or acting in that office; or
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 28(1): amended, on 26 September 2013, by section 16 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 28(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -9,9 +9,9 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Object](sections/0004-object.md)
 
-*Inspector-General of Intelligence and Security*
+*Inspector-General and Deputy Inspector-General of Intelligence and Security*
 
-- [Section 5: Inspector-General of Intelligence and Security](sections/0005-inspector-general-of-intelligence-and-security.md)
+- [Section 5: Inspector-General and Deputy Inspector-General of Intelligence and Security](sections/0005-inspector-general-and-deputy-inspector-general-of-intelligence-and-sec.md)
 - [Section 6: Term of office](sections/0006-term-of-office.md)
 - [Section 7: Removal of Inspector-General](sections/0007-removal-of-inspector-general.md)
 - [Section 8: Remuneration and allowances](sections/0008-remuneration-and-allowances.md)
@@ -25,6 +25,15 @@
 - [Section 13: Requirements of security](sections/0013-requirements-of-security.md)
 - [Section 14: Matters occurring before commencement of Act](sections/0014-matters-occurring-before-commencement-of-act.md)
 - [Section 15: Jurisdiction of courts and other agencies not affected](sections/0015-jurisdiction-of-courts-and-other-agencies-not-affected.md)
+
+*Advisory panel*
+
+- [Section 15A: Advisory panel established](sections/0015a-advisory-panel-established.md)
+- [Section 15B: Function of advisory panel](sections/0015b-function-of-advisory-panel.md)
+- [Section 15C: Membership of advisory panel](sections/0015c-membership-of-advisory-panel.md)
+- [Section 15D: Remuneration of appointed members of advisory panel](sections/0015d-remuneration-of-appointed-members-of-advisory-panel.md)
+- [Section 15E: Clerical and secretarial services](sections/0015e-clerical-and-secretarial-services.md)
+- [Section 15F: Advisory panel to determine own procedure](sections/0015f-advisory-panel-to-determine-own-procedure.md)
 
 *Complaints*
 
@@ -41,6 +50,7 @@
 - [Section 23: Powers of Inspector-General in relation to inquiries](sections/0023-powers-of-inspector-general-in-relation-to-inquiries.md)
 - [Section 24: Proceedings privileged](sections/0024-proceedings-privileged.md)
 - [Section 25: Reports in relation to inquiries](sections/0025-reports-in-relation-to-inquiries.md)
+- [Section 25A: Publication of Inspector-General's reports under section 25](sections/0025a-publication-of-inspector-general-s-reports-under-section-25.md)
 - [Section 26: Disclosure](sections/0026-disclosure.md)
 - [Section 27: Reports by Inspector-General](sections/0027-reports-by-inspector-general.md)
 - [Section 28: Secrecy](sections/0028-secrecy.md)

@@ -13,3 +13,23 @@
   - **(a)** on the compliance by an intelligence and security agency with the Inspector-General's recommendations as the result of an inquiry by the Inspector-General; and
 
   - **(b)** on the adequacy of any remedial or preventative measures taken by an intelligence and security agency following such inquiry.
+
+- **(6)** As soon as practicable after receiving a report from the Inspector-General, the Minister—
+
+  - **(a)** must provide his or her response to the Inspector-General and the chief executive of the intelligence and security agency concerned; and
+
+  - **(b)** may provide his or her response to the Intelligence and Security Committee.
+
+- **(7)** Subsection (6) does not apply to the extent that a report relates to employment matters or security clearance issues.
+
+- **(8)** For the purposes of this section,—
+
+  - **(a)** the Inspector-General may, after consulting the chief executive of the intelligence and security agency concerned, determine the security classification of a report prepared under this section; and
+
+  - **(b)** any matter quoted or summarised in the report must be given a security classification not less than the security classification of the matter quoted or summarised.
+
+## History
+
+- Section 25(6): inserted, on 26 September 2013, by section 12 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 25(7): inserted, on 26 September 2013, by section 12 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 25(8): inserted, on 26 September 2013, by section 12 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
