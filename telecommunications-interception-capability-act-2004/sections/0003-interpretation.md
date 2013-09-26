@@ -50,7 +50,7 @@
 
   - **(b)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
 
-  - **(c)** section 17 of the Government Communications Security Bureau Act 2003
+  - **(c)** section 15A(1)(a) of the Government Communications Security Bureau Act 2003
 
   **law enforcement agency** means—
 
@@ -94,7 +94,7 @@
 
     - **(i)** to intercept a private communication that is granted to any member of the New Zealand Police under section 216B(3) of the Crimes Act 1961; or
 
-    - **(ii)** to access a computer system of a specified foreign organisation or a foreign person (within the meaning of the Government Communications Security Bureau Act 2003) that is granted under section 19 of that Act; and
+    - **(ii)** to access an information infrastructure (within the meaning of the Government Communications Security Bureau Act 2003) that is granted under section 15A(1)(b) of that Act; and
 
   - **(b)** includes an authority to intercept a private communication (whether in an emergency situation or otherwise) that is granted to any member of a surveillance agency under any other enactment
 
@@ -147,3 +147,5 @@
 ## History
 
 - Section 3(1) *interception warrant*: replaced, on 1 October 2012, by section 340(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 3(1) *interception warrant* paragraph (c): amended, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 3(1) *other lawful interception authority* paragraph (a)(ii): replaced, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
