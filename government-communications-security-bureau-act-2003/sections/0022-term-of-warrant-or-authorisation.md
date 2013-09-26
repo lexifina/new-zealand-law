@@ -1,5 +1,7 @@
 # Section 22: Term of warrant or authorisation
 
-- **(1)** Every interception warrant and every computer access authorisation must specify a period not exceeding 12 months for which the warrant or authorisation is valid.
+*[repealed]*
 
-- **(2)** The expiry of an interception warrant or of an authorisation does not prevent a further application for an interception warrant or an authorisation in respect of the same subject matter.
+## History
+
+- Section 22: repealed, on 26 September 2013, by section 22 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
