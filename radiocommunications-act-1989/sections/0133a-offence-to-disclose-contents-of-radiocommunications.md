@@ -18,7 +18,7 @@
 
     - **(i)** the New Zealand Security Intelligence Service, for the purpose of obtaining intelligence relevant to security; or
 
-    - **(ii)** the Government Communications Security Bureau, for the purpose of obtaining foreign intelligence; or
+    - **(ii)** the Government Communications Security Bureau, for the purpose of obtaining intelligence about the capabilities, intentions, and activities of foreign persons and foreign organisations; or
 
   - **(d)** by a member of the New Zealand Defence Force, in connection with any of the purposes specified in section 5(a) to (d) of the Defence Act 1990; or
 
@@ -36,7 +36,7 @@
 
 - **(3)** For the purposes of this section,—
 
-  - **(a)** **foreign intelligence** has the same meaning as in section 4 of the Government Communications Security Bureau Act 2003:
+  - **(a)**
 
   - **(b)** **security** has the same meaning as in section 2(1) of the New Zealand Security Intelligence Service Act 1969.
 
@@ -46,7 +46,9 @@
 
 - Section 133A: inserted, on 12 October 2001, by section 46 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 133A(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 133A(2)(c)(ii): amended, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 133A(2)(e)(i): amended, on 20 December 2001, pursuant to section 159(3) of the Telecommunications Act 2001 (2001 No 103).
 - Section 133A(2)(e)(iia): inserted, on 2 April 2003, by section 32(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 133A(3): substituted, on 2 April 2003, by section 32(2) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 133A(3)(a): repealed, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 133A(4): amended, on 2 April 2003, by section 32(3) of the Government Communications Security Bureau Act 2003 (2003 No 9).
