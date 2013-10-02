@@ -363,6 +363,7 @@
 
 - [Schedule 1: Provisions applying in respect of Commissioner](schedules/0001-provisions-applying-in-respect-of-commissioner/index.md)
 - [Schedule 2: Public registers](schedules/0002-public-registers.md)
+- [Schedule 2A: Approved information sharing agreements](schedules/0002a-approved-information-sharing-agreements.md)
 - [Schedule 3: Information matching provisions](schedules/0003-information-matching-provisions.md)
 - [Schedule 4: Information matching rules](schedules/0004-information-matching-rules/index.md)
 - [Schedule 5: Law enforcement information](schedules/0005-law-enforcement-information.md)

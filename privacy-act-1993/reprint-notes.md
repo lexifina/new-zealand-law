@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374): clause 14
+
 Inquiries Act 2013 (2013 No 60): section 39
 
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
