@@ -18,7 +18,7 @@
 
     - **(iii)** the Registrar of Motor Vehicles in relation to a power conferred on him or her under the Land Transport Act 1998 in relation to the motor vehicle levy.
 
-- **(2)** Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+- **(2)** Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $25,000:
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 261: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 261(2): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
