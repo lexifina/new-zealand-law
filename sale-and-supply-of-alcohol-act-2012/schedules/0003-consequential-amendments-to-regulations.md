@@ -12,19 +12,19 @@ Regulation 21: omit paragraph (c) and substitute the following:
 
 ### Food Hygiene Regulations 1974 (SR 1974/169)
 
-Regulation 2(1): omit the definition of *Liquor* and substitute:
+Regulation 2(1): omit the definition of *liquor* and substitute:
 
 **liquor** means alcohol (within the meaning of section 5 of the Sale and Supply of Alcohol Act 2012
 
 .
 
-Definition of *Wine* in regulation 2(1): omit section 2 of the Sale of Liquor Act 1989 and substitute section 5 of the Sale and Supply of Alcohol Act 2012.
+Definition of *wine* in regulation 2(1): omit section 2 of the Sale of Liquor Act 1989 and substitute section 5 of the Sale and Supply of Alcohol Act 2012.
 
 Regulation 4(4)(g): omit section 2 of the Sale of Liquor Act 1962 and substitute section 5 of the Sale and Supply of Alcohol Act 2012.
 
-Definition of *Licensed premises* in regulation 28: omit section 2 of the Sale of Liquor Act 1962 and substitute section 5 of the Sale and Supply of Alcohol Act 2012.
+Definition of *licensed premises* in regulation 28: omit section 2 of the Sale of Liquor Act 1962 and substitute section 5 of the Sale and Supply of Alcohol Act 2012.
 
-Definition of *Occupier* in regulation 28: omit Sale of Liquor Act 1962 and substitute Sale and Supply of Alcohol Act 2012.
+Definition of *occupier* in regulation 28: omit Sale of Liquor Act 1962 and substitute Sale and Supply of Alcohol Act 2012.
 
 ### Gambling (Prohibited Property) Regulations 2005 (SR 2005/299)
 

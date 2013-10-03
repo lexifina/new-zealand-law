@@ -82,7 +82,7 @@ Section 96: repeal and substitute:
 
   - **(a)** prescribing the circumstances and conditions relating to the control of the sale of alcohol at international airports to passengers on aircraft departing from or arriving in New Zealand who are of or over the age referred to in subsection (1)(a) or (b) (as the case requires):
 
-  - **(b)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on summary conviction, be imposed in respect of any such offence.
+  - **(b)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on conviction, be imposed in respect of any such offence.
 
 - **(4)** A person commits an offence who—
 
@@ -314,3 +314,5 @@ Section 30(2A): omit (within the meaning of section 2A of the Sale of Liquor Act
 Section 30AA(3): omit (within the meaning of section 2A of the Sale of Liquor Act 1989).
 
 Section 36A(4): omit (within the meaning of section 2A of the Sale of Liquor Act 1989).
+
+> Schedule 2: amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

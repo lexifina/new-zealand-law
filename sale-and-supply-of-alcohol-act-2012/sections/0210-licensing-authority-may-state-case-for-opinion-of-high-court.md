@@ -2,4 +2,8 @@
 
 - **(1)** The licensing authority may state a case for the opinion of the High Court on any question of law arising in any proceedings before it.
 
-- **(2)** The provisions of section 78 of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, apply to any case stated under this section as if the reference in subsection (3) of that section to either party were a reference to any party to the proceedings before the licensing authority.
+- **(2)** The provisions of subpart 8 of Part 6 of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, apply to any case stated under this section.
+
+## History
+
+- Section 210(2): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
