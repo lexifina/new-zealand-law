@@ -4,7 +4,7 @@
 
   - **(a)** applies in respect of an offence against this Part that carries a penalty of a fine not exceeding $250,000; but
 
-  - **(b)** does not apply in respect of an alleged offence if an information or charge has been laid in respect of the alleged offence.
+  - **(b)** does not apply in respect of an alleged offence if a charging document has been filed in respect of the alleged offence.
 
 - **(2)** The chief executive may cause notice in writing, in the approved form, to be served on a person if the chief executive has reasonable cause to believe that—
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 113Z: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 113Z(1)(b): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
