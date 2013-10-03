@@ -1,9 +1,16 @@
 # Section 76: Proceedings for offences generally
 
-- **(1)** An offence against this Act is punishable on summary conviction.
+- **(1)**
 
-- **(2)** Despite section 14 of the Summary Proceedings Act 1957, an information for—
+- **(2)** Despite section 25 of the Criminal Procedure Act 2011, the limitation period for—
 
-  - **(a)** a specified offence may be laid at any time within 5 years after the time when the matter giving rise to the information arose:
+  - **(a)** a specified offence ends on the date that is 5 years after the date on which the offence was committed:
 
-  - **(b)** for any other offence against this Act may be laid within 1 year after the time when the matter giving rise to the information arose.
+  - **(b)** for any other offence against this Act ends on the date that is 1 year after the date on which the offence was committed.
+
+## History
+
+- Section 76(1): repealed, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 76(2): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 76(2)(a): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 76(2)(b): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
