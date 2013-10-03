@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+
 Crown Minerals Amendment Act 2013
 
 Ngāti Whare Claims Settlement Act 2012 (2012 No 28): sections 90(5), 105(6)

@@ -16,13 +16,13 @@
 
 - **(3)** In prosecuting an offence against subsection (2), it is not necessary for the prosecution to prove that the person intended to commit the offence.
 
-- **(4)** A person who commits an offence against subsection (1) is liable on summary conviction,—
+- **(4)** A person who commits an offence against subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $50,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $100,000.
 
-- **(5)** A person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $10,000.
+- **(5)** A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $10,000.
 
 - **(6)** For the purposes of subsection (2), the chief executive may specify a non-interference zone by notice published in a fortnightly edition of the *New Zealand Notices to Mariners* (under Part 25 of the Maritime Rules).
 
@@ -43,3 +43,5 @@
 ## History
 
 - Section 101B: inserted, on 24 May 2013, by section 55 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101B(4): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 101B(5): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
