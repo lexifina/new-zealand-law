@@ -78,7 +78,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(1)** A New Zealand operator whose activities give rise to an environmental emergency, or who discovers an environmental emergency, must immediately notify the Ministry of the emergency.
 
-- **(2)** A New Zealand operator who, knowing that the operator's activities have given rise to an environmental emergency, fails to comply with subsection (1) commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 12 months, a fine not exceeding $100,000, or both.
+- **(2)** A New Zealand operator who, knowing that the operator's activities have given rise to an environmental emergency, fails to comply with subsection (1) commits an offence and is liable on conviction to imprisonment for a term not exceeding 12 months, a fine not exceeding $100,000, or both.
 
 - **(3)** For the purposes of this section,—
 
@@ -90,7 +90,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(1)** A New Zealand operator whose activities give rise to an environmental emergency must take prompt and effective response action.
 
-- **(2)** A New Zealand operator who, knowing that, or being reckless as to whether, the operator's activities have given rise to an environmental emergency, fails to take prompt and effective response action commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years, a fine not exceeding $200,000, or both.
+- **(2)** A New Zealand operator who, knowing that, or being reckless as to whether, the operator's activities have given rise to an environmental emergency, fails to take prompt and effective response action commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years, a fine not exceeding $200,000, or both.
 
 - **(3)** However, a New Zealand operator is not liable to conviction under this section if the environmental emergency, or the failure to take prompt and effective response action, was a result of any of the circumstances described in section 37G(1)(a) to (d).
 
@@ -183,3 +183,7 @@ If an environmental emergency arises from the activities of 2 or more operators,
   .
 
 - **(2)** Schedule 2, which sets out the Protocol on Environmental Protection to the Antarctic Treaty, is amended by adding Annex VI, as set out in the Schedule.
+
+## History
+
+- Section 5(1): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
