@@ -48,9 +48,10 @@
 
 - **(8)** All costs and expenses incurred by an authority in carrying out any work under subsection (7) may be recovered from the person who failed to comply with the requirement as a debt due to the authority.
 
-- **(9)** The power of entry conferred by subsection (7) may be exercised in addition to or instead of the laying of an information for an offence under that subsection.
+- **(9)** The power of entry conferred by subsection (7) may be exercised in addition to or instead of the filing of a charging document for an offence under that subsection.
 
 ## History
 
 - Section 133(1) *authority* paragraph (a): substituted, on 1 April 1988, by section 36 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 133(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 133(9): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
