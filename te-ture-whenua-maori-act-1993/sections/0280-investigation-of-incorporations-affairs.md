@@ -38,7 +38,7 @@
 
   - **(g)** order the winding up of the incorporation:
 
-  - **(h)** refer any matter to the Attorney-General to consider whether any information should be laid or any prosecution commenced against any person or persons.
+  - **(h)** refer any matter to the Attorney-General to consider whether any charging document should be filed or any prosecution commenced against any person or persons.
 
 - **(8)** The court may, before appointing an examining officer in respect of a Maori incorporation, require security for the cost of the examination, to be given by the applicant; and may, on completion of the investigation or at any stage of it, make such order as it thinks fit for the payment, by the incorporation or by a shareholder or any other person, of a reasonable sum to defray the costs of the examination and of any inquiry before the court.
 
@@ -58,3 +58,4 @@
 
 - Section 280(3)(b): amended, on 1 July 2002, by section 41(a) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 280(3)(c): repealed, on 1 July 2002, by section 41(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 280(7)(h): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
