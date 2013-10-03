@@ -11,7 +11,7 @@
 - Section 139AU: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AU heading: amended, on 21 December 2010, by section 22(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139AU heading: amended, on 20 May 2010, by section 39(1) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AU(1): substituted, on 21 December 2010, by section 22(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AU(1): replaced, on 21 December 2010, by section 22(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139AU(1A): repealed, on 21 December 2010, by section 22(3) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AU(2): substituted, on 20 May 2010, by section 39(4) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AU(2): replaced, on 20 May 2010, by section 39(4) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AU(2): amended, on 21 December 2010, by section 22(4) of the Education Amendment Act (No 3) 2010 (2010 No 134).

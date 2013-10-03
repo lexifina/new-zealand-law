@@ -21,4 +21,4 @@
 - Section 195B(2): amended, on 1 January 2008, by section 25(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 195B(3): amended, on 1 January 2008, by section 25(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 195B(4): amended, on 1 January 2008, by section 25(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 195B(5): substituted, on 1 January 2008, by section 25(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(5): replaced, on 1 January 2008, by section 25(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

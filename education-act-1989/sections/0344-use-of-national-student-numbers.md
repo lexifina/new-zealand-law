@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 344: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
+- Section 344: inserted, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
 - Section 344(2)﻿(ab): inserted, on 13 June 2013, by section 37 of the Education Amendment Act 2013 (2013 No 34).

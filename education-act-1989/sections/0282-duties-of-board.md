@@ -14,6 +14,6 @@ It is the duty of the Board in managing the affairs of the Service—
 
 ## History
 
-- Section 282: added, on 23 July 1990, by section 44 of the Education Amendment Act 1990 (1990 No 60).
+- Section 282: inserted, on 23 July 1990, by section 44 of the Education Amendment Act 1990 (1990 No 60).
 - Section 282(a): amended, on 1 January 2008, by section 39 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 282(d): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

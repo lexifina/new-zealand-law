@@ -20,4 +20,4 @@ A proposed plan must—
 
 ## History
 
-- Section 159P: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159P: replaced, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

@@ -20,10 +20,10 @@ In this Part of this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 302: added, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
-- Section 302 *Minister*: added, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 302 *Ministry*: added, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 302 *Secretary*: added, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 302: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
+- Section 302 *Minister*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 302 *Ministry*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 302 *Secretary*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 *student loan*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 302 *student loan information*: added, on 1 November 1999, by section 5 of the Education Amendment Act 1999 (1999 No 107).
+- Section 302 *student loan information*: inserted, on 1 November 1999, by section 5 of the Education Amendment Act 1999 (1999 No 107).
 - Section 302 *student loan information*: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

@@ -10,4 +10,4 @@ The service provider of a licensed early childhood service must obtain a Police 
 
 ## History
 
-- Section 319D: substituted, on 20 May 2010, by section 69 of the Education Amendment Act 2010 (2010 No 25).
+- Section 319D: replaced, on 20 May 2010, by section 69 of the Education Amendment Act 2010 (2010 No 25).

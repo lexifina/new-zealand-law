@@ -25,6 +25,6 @@
 ## History
 
 - Section 139AZD: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AZD(1): substituted, on 20 May 2010, by section 43(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AZD(1): replaced, on 20 May 2010, by section 43(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AZD(3): repealed, on 20 May 2010, by section 43(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AZD(4): amended, on 20 May 2010, by section 43(3) of the Education Amendment Act 2010 (2010 No 25).

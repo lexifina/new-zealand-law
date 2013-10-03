@@ -4,4 +4,4 @@ Subject to section 157, and to section 33 of the Private Schools Conditional Int
 
 ## History
 
-- Section 151: substituted, on 19 December 1998, by section 37 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 151: replaced, on 19 December 1998, by section 37 of the Education Amendment Act (No 2) 1998 (1998 No 118).

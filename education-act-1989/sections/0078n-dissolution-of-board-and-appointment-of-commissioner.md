@@ -4,7 +4,7 @@
 
 - **(2)** On publication of a notice under subsection (1), the Secretary must, by notice in the *Gazette*, appoint a commissioner for the school, and state the date on which the appointment takes effect.
 
-- **(3)** The Secretary may, by notice in the *Gazette*, dissolve the board of a school and appoint a commissioner it its place, as from a specified date, if any of the following applies:
+- **(3)** The Secretary may, by notice in the *Gazette*, dissolve the board of a school and appoint a commissioner in its place, as from a specified date, if any of the following applies:
 
   - **(a)** the board has not held a meeting during the previous 3 months:
 
@@ -25,4 +25,4 @@
 ## History
 
 - Section 78N: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
-- Section 78N(4): added, on 20 May 2010, by section 23 of the Education Amendment Act 2010 (2010 No 25).
+- Section 78N(4): inserted, on 20 May 2010, by section 23 of the Education Amendment Act 2010 (2010 No 25).

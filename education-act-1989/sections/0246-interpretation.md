@@ -24,5 +24,5 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 246: substituted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 246: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
 - Section 246 *relevant school* paragraph (ba): inserted, on 13 June 2013, by section 32 of the Education Amendment Act 2013 (2013 No 34).

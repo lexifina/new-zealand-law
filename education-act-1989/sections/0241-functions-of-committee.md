@@ -30,6 +30,6 @@ The functions of the Committee are—
 
 ## History
 
-- Section 241: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
-- Section 241(b): substituted, on 30 August 2011, by section 37 of the Education Amendment Act 2011 (2011 No 66).
+- Section 241: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
+- Section 241(b): replaced, on 30 August 2011, by section 37 of the Education Amendment Act 2011 (2011 No 66).
 - Section 241(ba): inserted, on 30 August 2011, by section 37 of the Education Amendment Act 2011 (2011 No 66).

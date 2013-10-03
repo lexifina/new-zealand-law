@@ -46,11 +46,11 @@
 
 ## History
 
-- Section 174: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 174: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 174(1): amended, on 1 March 2010, by section 12(1) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 174(1A): inserted, on 1 March 2010, by section 12(2) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 174(2A): inserted, on 1 March 2010, by section 12(3) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 174(3)﻿(b): substituted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(3)﻿(b): replaced, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3)﻿(ba): inserted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3A): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3B): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

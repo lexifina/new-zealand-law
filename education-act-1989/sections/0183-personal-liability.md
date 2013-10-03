@@ -8,4 +8,4 @@ No member of the council of an institution is personally liable for any act done
 
 ## History
 
-- Section 183: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 183: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).

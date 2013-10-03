@@ -23,8 +23,8 @@
 ## History
 
 - Section 123(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 123(1)﻿(c): substituted, on 23 July 1990, by section 26(3) of the Education Amendment Act 1990 (1990 No 60).
+- Section 123(1)﻿(c): replaced, on 23 July 1990, by section 26(3) of the Education Amendment Act 1990 (1990 No 60).
 - Section 123(2): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 123(3): substituted, on 1 January 1997, by section 3(4) of the Education Amendment Act 1996 (1996 No 98).
+- Section 123(3): replaced, on 1 January 1997, by section 3(4) of the Education Amendment Act 1996 (1996 No 98).
 - Section 123(3): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 123(4): repealed, on 25 June 1993, by section 10(3) of the Education Amendment Act 1993 (1993 No 51).

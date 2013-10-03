@@ -34,7 +34,7 @@
 - Section 144A(1): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
 - Section 144A(1): amended, on 25 October 2001, by section 38(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 144A(1)﻿(ab): inserted, on 13 June 2013, by section 29(1) of the Education Amendment Act 2013 (2013 No 34).
-- Section 144A(1)﻿(b): substituted, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Section 144A(1)﻿(b): replaced, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
 - Section 144A(1)﻿(c): amended, on 21 December 2010, by section 28(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 144A(1A): inserted, on 25 October 2001, by section 38(3) of the Education Standards Act 2001 (2001 No 88).
-- Section 144A(2): substituted, on 21 December 2010, by section 28(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 144A(2): replaced, on 21 December 2010, by section 28(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).

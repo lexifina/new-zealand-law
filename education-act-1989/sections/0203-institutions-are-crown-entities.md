@@ -6,7 +6,7 @@
 
 - **(3)** The provisions of that Act set out in Schedule 4 of that Act and Schedule 13A of this Act apply to tertiary education institutions and their Crown entity subsidiaries (within the meaning of that Act).
 
-- **(4)** Section 65I(1) and (2) of the Public Finance Act 1989 applies, with all necessary modifications, to tertiary education institutions and, accordingly, every institution must invest in the same manner that Treasury invests money under that section.
+- **(4)** Section 65I(1) and (2)of the Public Finance Act 1989 applies, with all necessary modifications, to tertiary education institutions and, accordingly, every institution must invest in the same manner that Treasury invests money under that section.
 
 - **(5)** No instruction issued by the Minister of Finance under section 80A of the Public Finance Act 1989 applies to an institution.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 203: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 203: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

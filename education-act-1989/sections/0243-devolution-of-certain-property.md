@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 243: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
+- Section 243: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
 - Section 243(5): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

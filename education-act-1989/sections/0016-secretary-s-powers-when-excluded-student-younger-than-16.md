@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 16: substituted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 16: replaced, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 16(1)﻿(ba): inserted, on 13 June 2013, by section 7(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 16(2A): inserted, on 13 June 2013, by section 7(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 16(5): inserted, on 13 June 2013, by section 7(3) of the Education Amendment Act 2013 (2013 No 34).

@@ -10,4 +10,4 @@ The board of a State school, or the management of a school registered under sect
 
 ## History
 
-- Section 78C: substituted, on 20 May 2010, by section 21 of the Education Amendment Act 2010 (2010 No 25).
+- Section 78C: replaced, on 20 May 2010, by section 21 of the Education Amendment Act 2010 (2010 No 25).

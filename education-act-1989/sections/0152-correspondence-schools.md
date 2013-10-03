@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 152: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 152: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).

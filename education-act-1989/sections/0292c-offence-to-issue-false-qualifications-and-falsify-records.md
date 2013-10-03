@@ -10,8 +10,9 @@
 
   - **(b)** who, without reasonable excuse or lawful authority, causes entries or changes to be made on a student's record that have the effect of falsifying the student's record.
 
-- **(4)** A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+- **(4)** A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 ## History
 
 - Section 292C: inserted, on 30 August 2011, by section 42 of the Education Amendment Act 2011 (2011 No 66).
+- Section 292C(4): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

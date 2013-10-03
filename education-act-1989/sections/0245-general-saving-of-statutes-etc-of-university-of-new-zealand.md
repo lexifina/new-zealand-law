@@ -4,4 +4,4 @@ All statutes, regulations, rulings, and decisions, and all other acts of authori
 
 ## History
 
-- Section 245: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
+- Section 245: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).

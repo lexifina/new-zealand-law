@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 35A: substituted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35A: replaced, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).

@@ -1,8 +1,8 @@
 # Section 236: Offences concerning information requests
 
-- **(1)** A private training establishment that intentionally fails or refuses to comply with section 235F(7) commits an offence and is liable on summary conviction to the penalty specified in subsection (3).
+- **(1)** A private training establishment that intentionally fails or refuses to comply with section 235F(7) commits an offence and is liable on conviction to the penalty specified in subsection (3).
 
-- **(2)** A private training establishment commits an offence and is liable on summary conviction to the penalty specified in subsection (3) if, in response to any requirement to supply information under section 235F(7), the establishment intentionally—
+- **(2)** A private training establishment commits an offence and is liable on conviction to the penalty specified in subsection (3) if, in response to any requirement to supply information under section 235F(7), the establishment intentionally—
 
   - **(a)** makes a false or misleading statement; or
 
@@ -16,4 +16,6 @@
 
 ## History
 
-- Section 236: substituted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 236: replaced, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 236(1): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 236(2): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

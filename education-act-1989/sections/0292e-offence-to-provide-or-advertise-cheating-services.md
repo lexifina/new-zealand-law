@@ -16,7 +16,7 @@
 
   - **(d)** sitting an examination that a student is required to sit as part of a programme or training scheme or providing another person to sit the exam in place of the student.
 
-- **(5)** A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+- **(5)** A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 - **(6)** In this section,—
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 292E: inserted, on 30 August 2011, by section 42 of the Education Amendment Act 2011 (2011 No 66).
+- Section 292E(5): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

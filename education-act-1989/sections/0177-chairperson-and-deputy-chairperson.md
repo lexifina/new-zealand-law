@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 177: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 177(9): added, on 1 March 2010, by section 13 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 177: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 177(9): inserted, on 1 March 2010, by section 13 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).

@@ -21,7 +21,6 @@
 - Section 126(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 126(1): amended, on 1 January 1997, by section 6(a) of the Education Amendment Act 1996 (1996 No 98).
 - Section 126(1): amended, on 1 January 1997, by section 6(b) of the Education Amendment Act 1996 (1996 No 98).
-- Section 126(1): amended, on 1 January 1997, by section 7(3) of the Education Amendment Act 1996 (1996 No 98).
 - Section 126(2): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).
 - Section 126(3): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 126(4): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).

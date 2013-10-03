@@ -8,4 +8,4 @@ At the same time as a board gives the Secretary the annual report as required by
 
 ## History
 
-- Section 100: substituted, on 17 May 2006, by section 11(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 100: replaced, on 17 May 2006, by section 11(1) of the Education Amendment Act 2006 (2006 No 19).

@@ -48,5 +48,5 @@
 
 ## History
 
-- Section 155: substituted, on 17 July 1999, by section 2 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
+- Section 155: replaced, on 17 July 1999, by section 2 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
 - Section 155(3A): inserted, on 17 May 2006, by section 39 of the Education Amendment Act 2006 (2006 No 19).

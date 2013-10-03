@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 235: substituted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 235: replaced, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).

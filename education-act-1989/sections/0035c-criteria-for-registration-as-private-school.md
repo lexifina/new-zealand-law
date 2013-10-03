@@ -18,4 +18,4 @@ The criteria for registration as a private school under section 35A are that the
 
 ## History
 
-- Section 35C: substituted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35C: replaced, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).

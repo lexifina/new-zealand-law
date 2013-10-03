@@ -58,8 +58,6 @@
 - [Section 11PB: Enrolment schemes of certain State schools](sections/0011pb-enrolment-schemes-of-certain-state-schools.md)
 - [Section 11Q: Obligation to report to Parliament on enrolment schemes](sections/0011q-obligation-to-report-to-parliament-on-enrolment-schemes.md)
 - [Section 12: Enrolment schemes for certain other schools](sections/0012-enrolment-schemes-for-certain-other-schools.md) *(repealed)*
-- [Section 12A: Out-of-zone applicants for certain language courses](sections/0012a-out-of-zone-applicants-for-certain-language-courses.md) *(repealed)*
-- [Section 12B: Exemptions from enrolment schemes in exceptional cases](sections/0012b-exemptions-from-enrolment-schemes-in-exceptional-cases.md) *(repealed)*
 
 *Standing-down, suspension, exclusion, and expulsion of students*
 
@@ -179,15 +177,6 @@
 - [Section 37: Board continued for purposes of this Part](sections/0037-board-continued-for-purposes-of-this-part.md) *(repealed)*
 - [Section 38: Membership of Board](sections/0038-membership-of-board.md) *(repealed)*
 - [Section 39: Function of Board](sections/0039-function-of-board.md) *(repealed)*
-- [Section 39A: Minister may require Board to negotiate document of accountability](sections/0039a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
-- [Section 39B: Minister may prepare document where no agreement reached](sections/0039b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
-- [Section 39C: Contents of documents](sections/0039c-contents-of-documents.md) *(repealed)*
-- [Section 39D: Amendments to documents](sections/0039d-amendments-to-documents.md) *(repealed)*
-- [Section 39E: Revocation of documents](sections/0039e-revocation-of-documents.md) *(repealed)*
-- [Section 39F: Board to comply with document of accountability](sections/0039f-board-to-comply-with-document-of-accountability.md) *(repealed)*
-- [Section 39G: Non-compliance with document](sections/0039g-non-compliance-with-document.md) *(repealed)*
-- [Section 39H: Minister may dismiss Board where non-compliance not rectified](sections/0039h-minister-may-dismiss-board-where-non-compliance-not-rectified.md) *(repealed)*
-- [Section 39I: Minister to publish certain documents and directions](sections/0039i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
 - [Section 40: Board responsible to Minister](sections/0040-board-responsible-to-minister.md) *(repealed)*
 - [Section 41: Powers of Board](sections/0041-powers-of-board.md) *(repealed)*
 
@@ -199,15 +188,6 @@
 - [Section 43: Board continued for purposes of this Part](sections/0043-board-continued-for-purposes-of-this-part.md) *(repealed)*
 - [Section 44: Membership of Board](sections/0044-membership-of-board.md) *(repealed)*
 - [Section 45: Function of Board](sections/0045-function-of-board.md) *(repealed)*
-- [Section 45A: Minister may require Board to negotiate document of accountability](sections/0045a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
-- [Section 45B: Minister may prepare document where no agreement reached](sections/0045b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
-- [Section 45C: Contents of documents](sections/0045c-contents-of-documents.md) *(repealed)*
-- [Section 45D: Amendments to documents](sections/0045d-amendments-to-documents.md) *(repealed)*
-- [Section 45E: Revocation of documents](sections/0045e-revocation-of-documents.md) *(repealed)*
-- [Section 45F: Board to comply with document of accountability](sections/0045f-board-to-comply-with-document-of-accountability.md) *(repealed)*
-- [Section 45G: Non-compliance with document](sections/0045g-non-compliance-with-document.md) *(repealed)*
-- [Section 45H: Minister may dismiss Board where non-compliance not rectified](sections/0045h-minister-may-dismiss-board-where-non-compliance-not-rectified.md) *(repealed)*
-- [Section 45I: Minister to publish certain documents and directions](sections/0045i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
 - [Section 46: Board responsible to Minister](sections/0046-board-responsible-to-minister.md) *(repealed)*
 - [Section 47: Powers of Board](sections/0047-powers-of-board.md) *(repealed)*
 
@@ -470,7 +450,7 @@
 
 > Heading: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
 
-> Heading: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+> Heading: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
 
 > Heading: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
 
@@ -550,7 +530,7 @@
 
 ### Part 12: Establishment of schools
 
-> Part 12: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+> Part 12: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
 
 - [Section 145: Interpretation](sections/0145-interpretation.md)
 - [Section 146: Minister may establish schools](sections/0146-minister-may-establish-schools.md)
@@ -648,9 +628,9 @@
 
 ### Part 13: General provisions relating to tertiary education
 
-> Part 13: added, on 23 July 1990, by section 35 of the Education Amendment Act 1990 (1990 No 60).
+> Part 13: inserted, on 23 July 1990, by section 35 of the Education Amendment Act 1990 (1990 No 60).
 
-> Part 13 heading: substituted, on 1 January 2003, by section 5 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 13 heading: replaced, on 1 January 2003, by section 5 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 - [Section 159AAA: Object of provisions relating to tertiary education](sections/0159aaa-object-of-provisions-relating-to-tertiary-education.md)
 - [Section 159: Interpretation](sections/0159-interpretation.md)
@@ -671,7 +651,7 @@
 
 > Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+> Heading: replaced, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 > Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
@@ -796,7 +776,7 @@
 
 ### Part 14: Establishment and disestablishment of tertiary institutions
 
-> Part 14: added, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
+> Part 14: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
 
 - [Section 160: Object](sections/0160-object.md)
 - [Section 161: Academic freedom](sections/0161-academic-freedom.md)
@@ -806,29 +786,29 @@
 
 ### Part 15: Administration of tertiary institutions
 
-> Part 15: added, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Part 15: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: added, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 > Heading: repealed, on 1 January 2004, by section 15 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 > Heading: repealed, on 1 January 2008, by section 23 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 > Heading: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 > Heading: repealed, on 1 January 2004, by section 17(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 
 *Councils*
@@ -985,7 +965,7 @@
 
 ### Part 16: Programmes and students
 
-> Part 16: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
+> Part 16: inserted, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
 
 > Part 16 heading: amended, on 30 August 2011, by section 22 of the Education Amendment Act 2011 (2011 No 66).
 
@@ -1003,32 +983,13 @@
 
 ### Part 16A: Membership of associations of tertiary students
 
-> Part 16A heading: repealed, on 8 July 2000, by section 25 of the Education Amendment Act 2000 (2000 No 21).
-
-> Heading: repealed, on 20 May 2010, pursuant to section 50 of the Education Amendment Act 2010 (2010 No 25).
+> Part 16A: inserted, on 11 August 1998, by section 5 of the Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
 
 - [Section 229A: Membership of students association voluntary](sections/0229a-membership-of-students-association-voluntary.md)
 - [Section 229B: Undue influence](sections/0229b-undue-influence.md)
 - [Section 229C: Complaints](sections/0229c-complaints.md)
 - [Section 229CA: Students association membership fees](sections/0229ca-students-association-membership-fees.md)
 - [Section 229D: Sections 229A to 229CA apply to private training establishments](sections/0229d-sections-229a-to-229ca-apply-to-private-training-establishments.md)
-- [Section 229E: Councils to conduct referenda](sections/0229e-councils-to-conduct-referenda.md) *(repealed)*
-- [Section 229F: Voting slip](sections/0229f-voting-slip.md) *(repealed)*
-- [Section 229G: Disclosure, refund, and fixing of compulsory fees](sections/0229g-disclosure-refund-and-fixing-of-compulsory-fees.md) *(repealed)*
-- [Section 229H: Close, and declaration of result, of referendum](sections/0229h-close-and-declaration-of-result-of-referendum.md) *(repealed)*
-- [Section 229I: Campaign funding to be equalised](sections/0229i-campaign-funding-to-be-equalised.md) *(repealed)*
-- [Section 229J: Association to disclose value of resources used for campaign](sections/0229j-association-to-disclose-value-of-resources-used-for-campaign.md) *(repealed)*
-- [Section 229K: Group receiving equalisation money to account for its use](sections/0229k-group-receiving-equalisation-money-to-account-for-its-use.md) *(repealed)*
-- [Section 229L: Undue influence](sections/0229l-undue-influence.md) *(repealed)*
-- [Section 229M: Complaints](sections/0229m-complaints.md) *(repealed)*
-- [Section 229N: Provisions applying when membership of association of students is voluntary](sections/0229n-provisions-applying-when-membership-of-association-of-students-is-volu.md) *(repealed)*
-- [Section 229O: Association of students may prescribe fee for membership, and council may collect it](sections/0229o-association-of-students-may-prescribe-fee-for-membership-and-council-m.md) *(repealed)*
-- [Section 229P: Provisions applying when membership of association of students is compulsory](sections/0229p-provisions-applying-when-membership-of-association-of-students-is-comp.md) *(repealed)*
-- [Section 229Q: Association of students may prescribe fee for membership, and Council may collect it](sections/0229q-association-of-students-may-prescribe-fee-for-membership-and-council-m.md) *(repealed)*
-
-*Part to apply to private training establishments*
-
-- [Section 229R: Application to private training establishments](sections/0229r-application-to-private-training-establishments.md) *(repealed)*
 
 ### Part 17: Education Review Office
 
@@ -1039,7 +1000,7 @@
 
 ### Part 18: Private training establishments
 
-> Part 18: substituted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+> Part 18: replaced, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
 
 > Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
 
@@ -1149,7 +1110,7 @@
 
 ### Part 19: Vice-Chancellors Committee
 
-> Part 19: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
+> Part 19: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
 
 - [Section 239: Definitions](sections/0239-definitions.md)
 - [Section 240: Establishment of Committee](sections/0240-establishment-of-committee.md)
@@ -1161,7 +1122,7 @@
 
 ### Part 20: New Zealand Qualifications Authority
 
-> Part 20: substituted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+> Part 20: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
 
 > Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
 
@@ -1300,7 +1261,7 @@
 
 ### Part 21: Education New Zealand
 
-> Part 21: substituted, on 30 August 2011, by section 39 of the Education Amendment Act 2011 (2011 No 66).
+> Part 21: replaced, on 30 August 2011, by section 39 of the Education Amendment Act 2011 (2011 No 66).
 
 - [Section 269: Education New Zealand established](sections/0269-education-new-zealand-established.md)
 - [Section 269A: Interpretation](sections/0269a-interpretation.md)
@@ -1328,7 +1289,9 @@
 
 ### Part 22: Careers New Zealand
 
-> Part 22 heading: substituted, on 30 August 2011, by section 40 of the Education Amendment Act 2011 (2011 No 66).
+> Part 22: inserted, on 23 July 1990, by section 44 of the Education Amendment Act 1990 (1990 No 60).
+
+> Part 22 heading: replaced, on 30 August 2011, by section 40 of the Education Amendment Act 2011 (2011 No 66).
 
 - [Section 278: Interpretation](sections/0278-interpretation.md)
 - [Section 279: Careers New Zealand is service for purposes of this Part](sections/0279-careers-new-zealand-is-service-for-purposes-of-this-part.md)
@@ -1368,7 +1331,7 @@
 
 ### Part 24: Miscellaneous provisions
 
-> Part 24: added, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
+> Part 24: inserted, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
 
 - [Section 292: Offences relating to use of certain terms](sections/0292-offences-relating-to-use-of-certain-terms.md)
 - [Section 292A: Offences relating to false representations](sections/0292a-offences-relating-to-false-representations.md)
@@ -1392,7 +1355,7 @@
 
 ### Part 25: Student allowances and administration of student loans
 
-> Part 25: added, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
+> Part 25: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
 
 > Part 25 heading: amended, on 1 November 1999, by section 4 of the Education Amendment Act 1999 (1999 No 107).
 
@@ -1414,7 +1377,7 @@
 
 ### Part 26: Early childhood education and care
 
-> Part 26: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+> Part 26: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 
 > Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 
@@ -1507,7 +1470,7 @@
 
 ### Part 27: Recognition and funding of other services
 
-> Part 27: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+> Part 27: inserted, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 - [Section 320: Interpretation](sections/0320-interpretation.md)
 - [Section 321: Grants to educational bodies](sections/0321-grants-to-educational-bodies.md)
@@ -1515,7 +1478,7 @@
 
 ### Part 28: Review of educational services
 
-> Part 28: added, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
+> Part 28: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
 
 > Heading: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
@@ -1544,7 +1507,7 @@
 
 ### Part 29: Learning Media Limited
 
-> Part 29: added, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
+> Part 29: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
 
 - [Section 329: Interpretation](sections/0329-interpretation.md)
 - [Section 330: Incorporation of company](sections/0330-incorporation-of-company.md) *(repealed)*
@@ -1561,7 +1524,7 @@
 
 ### Part 30: National student numbers
 
-> Part 30: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
+> Part 30: inserted, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
 
 - [Section 341: Purpose](sections/0341-purpose.md)
 - [Section 342: Interpretation](sections/0342-interpretation.md)

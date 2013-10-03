@@ -4,4 +4,4 @@ The Secretary may require the managers of a school that is not registered under 
 
 ## History
 
-- Section 35B: substituted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35B: replaced, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).

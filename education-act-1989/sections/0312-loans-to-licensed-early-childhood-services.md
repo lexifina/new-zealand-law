@@ -4,4 +4,4 @@ The Minister may, on any terms and conditions the Minister considers appropriate
 
 ## History
 
-- Section 312: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 312: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

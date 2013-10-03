@@ -54,8 +54,8 @@
 
 ## History
 
-- Section 130(1): substituted, on 1 February 2002, by section 30(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 130(1): replaced, on 1 February 2002, by section 30(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 130(1A): inserted, on 1 February 2002, by section 30(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 130(6): added, on 1 February 2002, by section 30(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 130(7): added, on 21 December 2010, by section 19 of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 130(8): added, on 21 December 2010, by section 19 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 130(6): inserted, on 1 February 2002, by section 30(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 130(7): inserted, on 21 December 2010, by section 19 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 130(8): inserted, on 21 December 2010, by section 19 of the Education Amendment Act (No 3) 2010 (2010 No 134).

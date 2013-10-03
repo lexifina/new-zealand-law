@@ -34,9 +34,9 @@
 - Section 139A(1): amended, on 21 June 2007, by section 6(2) of the Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18).
 - Section 139A(1)﻿(b): amended, on 21 December 2010, by section 27(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139A(1)﻿(ba): inserted, on 13 June 2013, by section 27(1) of the Education Amendment Act 2013 (2013 No 34).
-- Section 139A(1)﻿(c): substituted, on 1 December 2008, by section 26(2) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139A(1)﻿(d): substituted, on 1 December 2008, by section 26(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(1)﻿(c): replaced, on 1 December 2008, by section 26(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(1)﻿(d): replaced, on 1 December 2008, by section 26(2) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139A(2): amended, on 21 June 2007, by section 6(2) of the Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18).
 - Section 139A(2)﻿(b): amended, on 21 December 2010, by section 27(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139A(2)﻿(ba): inserted, on 13 June 2013, by section 27(2) of the Education Amendment Act 2013 (2013 No 34).
-- Section 139A(2)﻿(c): substituted, on 1 December 2008, by section 26(4) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(2)﻿(c): replaced, on 1 December 2008, by section 26(4) of the Education Amendment Act 2006 (2006 No 19).

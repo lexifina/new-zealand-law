@@ -26,4 +26,4 @@ For the purposes of enabling any functions of the Chief Review Officer to be per
 
 ## History
 
-- Section 327: added, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
+- Section 327: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).

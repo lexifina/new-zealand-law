@@ -4,4 +4,4 @@ A service provider for a home-based education and care service or a hospital-bas
 
 ## History
 
-- Section 316: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 316: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 11D: substituted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11D: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
 - Section 11D(2)﻿(b): amended, on 25 October 2001, by section 5 of the Education Standards Act 2001 (2001 No 88).
-- Section 11D(2)﻿(c): added, on 25 October 2001, by section 5 of the Education Standards Act 2001 (2001 No 88).
+- Section 11D(2)﻿(c): inserted, on 25 October 2001, by section 5 of the Education Standards Act 2001 (2001 No 88).

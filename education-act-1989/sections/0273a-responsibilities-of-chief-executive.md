@@ -8,4 +8,4 @@ The chief executive is responsible for—
 
 ## History
 
-- Section 273A: substituted, on 30 August 2011, by section 39 of the Education Amendment Act 2011 (2011 No 66).
+- Section 273A: replaced, on 30 August 2011, by section 39 of the Education Amendment Act 2011 (2011 No 66).

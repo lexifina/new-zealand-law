@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 238H: substituted, on 12 December 2002, by section 30 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238H: replaced, on 12 December 2002, by section 30 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 238H(2)﻿(b): amended, on 30 August 2011, by section 36(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 238H(2)﻿(d): amended, on 20 May 2010, by section 51 of the Education Amendment Act 2010 (2010 No 25).
 - Section 238H(2)﻿(e): repealed, on 31 August 2004, by section 3 of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).

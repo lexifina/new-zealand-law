@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 65G: substituted, on 1 January 1992, by section 11 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 65G: replaced, on 1 January 1992, by section 11 of the Education Amendment Act (No 4) 1991 (1991 No 136).

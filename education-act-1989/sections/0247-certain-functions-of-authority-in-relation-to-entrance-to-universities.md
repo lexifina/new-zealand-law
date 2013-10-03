@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 247: substituted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 247: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).

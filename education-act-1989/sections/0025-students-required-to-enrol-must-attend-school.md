@@ -27,7 +27,7 @@
 ## History
 
 - Section 25(2): amended, on 13 June 2013, by section 9(1) of the Education Amendment Act 2013 (2013 No 34).
-- Section 25(4): substituted, on 21 December 2010, by section 7 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 25(4): replaced, on 21 December 2010, by section 7 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 25(5): inserted, on 13 June 2013, by section 9(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 25(6): inserted, on 13 June 2013, by section 9(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 25(7): inserted, on 13 June 2013, by section 9(2) of the Education Amendment Act 2013 (2013 No 34).

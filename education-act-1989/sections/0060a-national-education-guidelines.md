@@ -56,9 +56,9 @@
 
 - Section 60A: inserted, on 1 January 1992, by section 9(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60A(1): amended, on 25 June 1993, by section 7 of the Education Amendment Act 1993 (1993 No 51).
-- Section 60A(1)﻿(a): substituted, on 25 October 2001, by section 12(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 60A(1)﻿(a): replaced, on 25 October 2001, by section 12(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 60A(1)﻿(aa): inserted, on 19 December 1998, by section 19(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 60A(1)﻿(ba): inserted, on 17 December 2008, by section 8 of the Education (National Standards) Amendment Act 2008 (2008 No 108).
-- Section 60A(1)﻿(c): substituted, on 25 October 2001, by section 12(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 60A(1)﻿(c): replaced, on 25 October 2001, by section 12(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 60A(1)﻿(c)﻿(i): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 60A(2): added, on 19 December 1998, by section 19(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 60A(2): inserted, on 19 December 1998, by section 19(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).

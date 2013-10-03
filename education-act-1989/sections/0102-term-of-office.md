@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 102(1): substituted, on 17 May 2006, by section 13(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 102(1): replaced, on 17 May 2006, by section 13(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 102(2): amended, on 20 May 2010, by section 28 of the Education Amendment Act 2010 (2010 No 25).
 - Section 102(3): repealed, on 17 May 2006, by section 13(2) of the Education Amendment Act 2006 (2006 No 19).
 - Section 102(6): amended, on 8 July 2000, by section 16(1) of the Education Amendment Act 2000 (2000 No 21).

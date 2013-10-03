@@ -4,4 +4,4 @@ The Authority has power to carry out any research activities that it considers r
 
 ## History
 
-- Section 256: substituted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 256: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).

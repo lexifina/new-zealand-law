@@ -38,7 +38,7 @@
 
 - Section 139AT: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AT(2): amended, on 17 May 2006, by section 29(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AT(2)﻿(c): substituted, on 20 May 2010, by section 38 of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AT(2)﻿(d): substituted, on 17 May 2006, by section 29(2) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AT(4): substituted, on 17 May 2006, by section 29(3) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139(5): added, on 17 May 2006, by section 29(3) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AT(2)﻿(c): replaced, on 20 May 2010, by section 38 of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AT(2)﻿(d): replaced, on 17 May 2006, by section 29(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AT(4): replaced, on 17 May 2006, by section 29(3) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139(5): inserted, on 17 May 2006, by section 29(3) of the Education Amendment Act 2006 (2006 No 19).

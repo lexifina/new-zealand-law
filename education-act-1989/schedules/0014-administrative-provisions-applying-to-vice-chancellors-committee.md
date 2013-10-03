@@ -114,10 +114,10 @@ Subject to any other enactment, the Committee may invest any of its money in any
 
 - **(3)** The Minister must present a copy of the report to the House of Representatives in accordance with section 150 of the Crown Entities Act 2004.
 
-> Schedule 14 clause 10(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 14 clause 10(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 14 clause 10(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 14 clause 10(3): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## History
 
-- Schedule 14: added, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 14: inserted, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).

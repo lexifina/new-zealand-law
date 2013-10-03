@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 304: added, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
+- Section 304: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
 - Section 304(2A): inserted, on 17 May 2006, by section 48 of the Education Amendment Act 2006 (2006 No 19).
 - Section 304(3): amended, on 25 October 2001, by section 58 of the Education Standards Act 2001 (2001 No 88).

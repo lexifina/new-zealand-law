@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 319F: substituted, on 20 May 2010, by section 69 of the Education Amendment Act 2010 (2010 No 25).
+- Section 319F: replaced, on 20 May 2010, by section 69 of the Education Amendment Act 2010 (2010 No 25).

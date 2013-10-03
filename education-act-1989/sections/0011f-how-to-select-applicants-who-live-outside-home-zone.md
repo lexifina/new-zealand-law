@@ -36,11 +36,11 @@
 
 ## History
 
-- Section 11F: substituted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
-- Section 11F(1)﻿(d): substituted, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 11F(1)﻿(e): substituted, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 11F(1)﻿(f): added, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 11F: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11F(1)﻿(d): replaced, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 11F(1)﻿(e): replaced, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 11F(1)﻿(f): inserted, on 21 December 2010, by section 6(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 11F(2): amended, on 21 December 2010, by section 6(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 11F(3)﻿(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 11F(3)﻿(c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 11F(3)﻿(d): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11F(3)﻿(d): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

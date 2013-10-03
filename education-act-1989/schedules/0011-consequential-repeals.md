@@ -73,3 +73,7 @@
 ### School Trustees Act 1989 (1989 No 3)
 
 *Amendment(s) incorporated in the Act(s)*.
+
+## History
+
+- Schedule 11 heading: amended, on 23 July 1990, by section 34 of the Education Amendment Act 1990 (1990 No 60).

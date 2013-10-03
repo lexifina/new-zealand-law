@@ -44,6 +44,6 @@
 
 ## History
 
-- Section 61: substituted, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).
+- Section 61: replaced, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).
 - Section 61(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 61(4)﻿(a): amended, on 17 December 2008, by section 9 of the Education (National Standards) Amendment Act 2008 (2008 No 108).

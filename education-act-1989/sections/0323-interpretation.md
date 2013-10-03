@@ -22,7 +22,7 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 323: added, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
+- Section 323: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
 - Section 323 *applicable service*: amended, on 19 December 1998, by section 56(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 323 *hostel*: inserted, on 25 October 2001, by section 62(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 323 *parent*: inserted, on 19 December 1998, by section 56(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).

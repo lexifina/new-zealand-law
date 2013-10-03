@@ -8,4 +8,4 @@ In addition to the information required under section 141 of the Crown Entities 
 
 ## History
 
-- Section 283C: substituted, on 20 May 2010, by section 63 of the Education Amendment Act 2010 (2010 No 25).
+- Section 283C: replaced, on 20 May 2010, by section 63 of the Education Amendment Act 2010 (2010 No 25).

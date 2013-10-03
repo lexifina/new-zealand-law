@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 315: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 315: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 - Section 315(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

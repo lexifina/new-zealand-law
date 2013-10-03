@@ -45,5 +45,5 @@
 - Section 31(7): amended, on 13 June 2013, by section 10(4)﻿(b) of the Education Amendment Act 2013 (2013 No 34).
 - Section 31(7): amended, on 17 December 2008, by section 6 of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 - Section 31(8A): inserted, on 13 June 2013, by section 10(5) of the Education Amendment Act 2013 (2013 No 34).
-- Section 31(9): added, on 21 December 2010, by section 9 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31(9): inserted, on 21 December 2010, by section 9 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 31(10): inserted, on 13 June 2013, by section 10(6) of the Education Amendment Act 2013 (2013 No 34).

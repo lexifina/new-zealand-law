@@ -68,7 +68,7 @@
 
 ## History
 
-- Section 226A: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 226A: replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226A(1) *allowance*: amended, on 17 May 2006, by section 44 of the Education Amendment Act 2006 (2006 No 19).
 - Section 226A(1) *benefit*: amended, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 226A(1) *benefit*: amended, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -79,10 +79,10 @@
 - Section 226A(2)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(c) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(6)﻿(c): substituted, on 30 August 2011, by section 26(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 226A(6)﻿(c): replaced, on 30 August 2011, by section 26(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)﻿(d): amended, on 30 August 2011, by section 26(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)﻿(d): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)﻿(e): amended, on 30 August 2011, by section 26(2) of the Education Amendment Act 2011 (2011 No 66).
-- Section 226A(6)﻿(h): added, on 1 November 1999, by section 2(3) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)﻿(h): inserted, on 1 November 1999, by section 2(3) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)﻿(h): amended, on 30 August 2011, by section 26(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(9): amended, on 20 May 2010, by section 49 of the Education Amendment Act 2010 (2010 No 25).

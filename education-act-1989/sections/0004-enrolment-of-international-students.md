@@ -32,18 +32,18 @@
 
   - **(b)** without paying the amount required by section 4B;—
 
-  but in that case the student shall not be counted for the purpose of calculating or ascertaining the schools entitlement to teachers or funding.
+  but in that case the student shall not be counted for the purpose of calculating or ascertaining the school's entitlement to teachers or funding.
 
 ## History
 
-- Section 4: substituted, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4: replaced, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 4 heading: amended, on 30 August 2011, by section 6(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1): amended, on 30 August 2011, by section 6(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1)﻿(b): amended, on 20 May 2010, by section 5 of the Education Amendment Act 2010 (2010 No 25).
 - Section 4(2): amended, on 30 August 2011, by section 6(2) of the Education Amendment Act 2011 (2011 No 66).
-- Section 4(3): substituted, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
-- Section 4(4): substituted, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
-- Section 4(5): substituted, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(3): replaced, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(4): replaced, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(5): replaced, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(6): repealed, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(7): amended, on 30 August 2011, by section 6(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(8): amended, on 30 August 2011, by section 6(2) of the Education Amendment Act 2011 (2011 No 66).

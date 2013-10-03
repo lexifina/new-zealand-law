@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 78CB: substituted, on 20 May 2010, by section 21 of the Education Amendment Act 2010 (2010 No 25).
+- Section 78CB: replaced, on 20 May 2010, by section 21 of the Education Amendment Act 2010 (2010 No 25).

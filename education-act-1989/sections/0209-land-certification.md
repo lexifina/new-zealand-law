@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 209: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 209: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 209(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 209(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

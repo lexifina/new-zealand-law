@@ -8,6 +8,6 @@ Sections 229A to 229CA apply to private training establishments; and, for the pu
 
 ## History
 
-- Section 229D: substituted, on 8 July 2000, by section 25 of the Education Amendment Act 2000 (2000 No 21).
+- Section 229D: replaced, on 8 July 2000, by section 25 of the Education Amendment Act 2000 (2000 No 21).
 - Section 229D heading: amended, on 1 January 2012, by section 7(1) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 - Section 229D: amended, on 1 January 2012, by section 7(2) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).

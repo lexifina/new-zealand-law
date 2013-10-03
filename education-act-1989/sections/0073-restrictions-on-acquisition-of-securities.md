@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 73: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 73: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 73(2)﻿(c)﻿(ii): amended, on 20 May 2010, by section 20 of the Education Amendment Act 2010 (2010 No 25).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+
 Crown Entities Amendment Act 2013 (2013 No 51): section 42
 
 Education Amendment Act 2013
@@ -111,13 +113,9 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
 Education Standards Act 2001 (2001 No 88)
 
-Social Security Amendment Act 2001 (2001 No 1): section 45
-
-Employment Relations Act 2000 (2000 No 24): section 240
+Employment Relations Act 2000 (2000 No 24): sections 240, 241
 
 Education Amendment Act 2000
-
-Education (Change of Name of Education Entities) Order 2000
 
 Education (Specified Institutions) Order 2000
 
@@ -133,7 +131,7 @@ Education Amendment Act (No 2) 1998
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
-Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90): sections 4, 6
+Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90)
 
 Education Amendment Act 1998
 

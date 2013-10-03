@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 5(4): added, on 23 July 1990, by section 3(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 5(5): added, on 23 July 1990, by section 3(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 5(4): inserted, on 23 July 1990, by section 3(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 5(5): inserted, on 23 July 1990, by section 3(1) of the Education Amendment Act 1990 (1990 No 60).

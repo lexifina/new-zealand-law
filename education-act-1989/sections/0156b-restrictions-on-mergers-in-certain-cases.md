@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 156B: substituted, on 17 July 1999, by section 4 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
+- Section 156B: replaced, on 17 July 1999, by section 4 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).

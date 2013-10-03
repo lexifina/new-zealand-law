@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 11M: substituted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11M: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
 - Section 11M(3): amended, on 20 May 2010, by section 9 of the Education Amendment Act 2010 (2010 No 25).

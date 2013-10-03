@@ -24,7 +24,7 @@
 
     - **(ii)** has not completed work equivalent to the work of form 2,—
 
-  may be or continue to be enrolled at a secondary school, or in a class above form 2 at a composite school; and
+    may be or continue to be enrolled at a secondary school, or in a class above form 2 at a composite school; and
 
   - **(d)** a person under 21 may be or continue to be enrolled at a secondary school, or in a class above form 2 at a composite school, on or after 1 January after the person's 19th birthday,—
 

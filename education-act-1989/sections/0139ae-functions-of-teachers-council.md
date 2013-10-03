@@ -31,6 +31,6 @@ The functions of the Teachers Council are as follows:
 ## History
 
 - Section 139AE: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AE(g): substituted, on 25 January 2005, by section 18 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 139AE(g): replaced, on 25 January 2005, by section 18 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 139AE(k): amended, on 20 May 2010, by section 37 of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AE(m): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

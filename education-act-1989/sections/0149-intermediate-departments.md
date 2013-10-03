@@ -12,4 +12,4 @@ Subject to section 157, the Minister may, by notice in the *Gazette*,—
 
 ## History
 
-- Section 149: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 149: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).

@@ -4,4 +4,4 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 ## History
 
-- Section 301: added, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
+- Section 301: inserted, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).

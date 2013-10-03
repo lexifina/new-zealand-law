@@ -12,7 +12,7 @@
 
   - **(b)** continues in existence until it is dissolved in accordance with this Act.
 
-> Schedule 6 clause 1: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 6 clause 1: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1A: Things board can do
 
@@ -192,7 +192,7 @@ The powers of a board are not affected by—
 
   - **(c)** when the person for the time being appointed ceases to be a trustee, or resigns the task by notice in writing to the board.
 
-> Schedule 6 clause 7: substituted, on 17 May 2006, by section 55 of the Education Amendment Act 2006 (2006 No 19).
+> Schedule 6 clause 7: replaced, on 17 May 2006, by section 55 of the Education Amendment Act 2006 (2006 No 19).
 
 ## 8: Meetings
 
@@ -254,7 +254,7 @@ The powers of a board are not affected by—
 
 - **(12)** Except as provided in this Act, every board shall determine its own procedures.
 
-> Schedule 6 clause 8(3): substituted, on 20 May 2010, by section 72 of the Education Amendment Act 2010 (2010 No 25).
+> Schedule 6 clause 8(3): replaced, on 20 May 2010, by section 72 of the Education Amendment Act 2010 (2010 No 25).
 
 > Schedule 6 clause 8(8): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
@@ -300,6 +300,6 @@ The powers of a board are not affected by—
 
 > Schedule 6 clause 9 heading: amended, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Schedule 6 clause 9(3): substituted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+> Schedule 6 clause 9(3): replaced, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 > Schedule 6 clause 9(3A): inserted, on 19 December 1998, by section 59 of the Education Amendment Act (No 2) 1998 (1998 No 118).

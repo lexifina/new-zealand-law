@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 319: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 319: replaced, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 - Section 319(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

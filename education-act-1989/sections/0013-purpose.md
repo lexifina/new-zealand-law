@@ -10,4 +10,4 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 ## History
 
-- Section 13: substituted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 13: replaced, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).

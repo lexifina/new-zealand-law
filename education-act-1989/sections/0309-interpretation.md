@@ -60,7 +60,7 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 309: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
-- Section 309 *hospital-based education and care service*: substituted, on 20 May 2010, by section 68(1) of the Education Amendment Act 2010 (2010 No 25).
-- Section 309 *playgroup*: substituted, on 20 May 2010, by section 68(2) of the Education Amendment Act 2010 (2010 No 25).
-- Section 309 *unsupervised access to children*: added, on 20 May 2010, by section 68(3) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 309 *hospital-based education and care service*: replaced, on 20 May 2010, by section 68(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309 *playgroup*: replaced, on 20 May 2010, by section 68(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309 *unsupervised access to children*: inserted, on 20 May 2010, by section 68(3) of the Education Amendment Act 2010 (2010 No 25).

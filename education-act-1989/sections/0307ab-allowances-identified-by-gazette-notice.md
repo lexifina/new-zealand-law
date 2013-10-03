@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 307AB: substituted, on 20 September 2007, by section 6 of the Education Amendment Act 2007 (2007 No 52).
+- Section 307AB: replaced, on 20 September 2007, by section 6 of the Education Amendment Act 2007 (2007 No 52).

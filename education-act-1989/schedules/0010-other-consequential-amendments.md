@@ -2,13 +2,13 @@
 
 *Made under s 142(2)*
 
-### Civil Defence Act 1983
+### Civil Defence Act 1983 (1983 No 46)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 ### Education Lands Act 1949 (1949 No 24)
 
-*Amendment(s) incorporated in the Act(s)*
+*Amendment(s) incorporated in the Act(s)*.
 
 ### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 

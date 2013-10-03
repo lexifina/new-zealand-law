@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 147: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 147: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
 - Section 147(5): amended, on 1 January 1992, by section 21 of the Education Amendment Act (No 4) 1991 (1991 No 136).

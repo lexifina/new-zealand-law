@@ -70,7 +70,7 @@
 
 ## History
 
-- Section 307: substituted, on 19 December 1998, by section 53 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 307: replaced, on 19 December 1998, by section 53 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 307 heading: amended, on 20 May 2010, by section 64(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307 heading: amended, on 1 November 1999, by section 6 of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(1): amended, on 20 May 2010, by section 64(2) of the Education Amendment Act 2010 (2010 No 25).
@@ -83,8 +83,8 @@
 - Section 307(3)﻿(c)﻿(ii): amended, on 1 November 1999, by section 6(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(4)﻿(a): amended, on 1 November 1999, by section 6(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(4)﻿(b): amended, on 1 November 1999, by section 6(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(5): substituted, on 1 November 1999, by section 6(3) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(5): replaced, on 1 November 1999, by section 6(3) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(5): amended, on 20 May 2010, by section 64(4) of the Education Amendment Act 2010 (2010 No 25).
-- Section 307(6): substituted, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307(6): replaced, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(6A): repealed, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(7): repealed, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).

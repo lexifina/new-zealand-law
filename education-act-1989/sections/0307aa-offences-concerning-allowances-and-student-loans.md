@@ -32,8 +32,8 @@
 - Section 307AA heading: amended, on 1 November 1999, by section 7 of the Education Amendment Act 1999 (1999 No 107).
 - Section 307AA(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 307AA(1): amended, on 20 May 2010, by section 66(1) of the Education Amendment Act 2010 (2010 No 25).
-- Section 307AA(2): substituted, on 20 May 2010, by section 66(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307AA(2): replaced, on 20 May 2010, by section 66(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307AA(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 307AA(2A): substituted, on 20 May 2010, by section 66(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307AA(2A): replaced, on 20 May 2010, by section 66(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307AA(2A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 307AA(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
