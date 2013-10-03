@@ -18,8 +18,9 @@
 
 - **(2)** The notice must be accompanied by the evidence relied upon by new co-op for asserting that subsection (1) applies.
 
-- **(3)** If new co-op contravenes this section, it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for every day that the offence continues.
+- **(3)** If new co-op contravenes this section, it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for every day that the offence continues.
 
 ## History
 
 - Section 109F: inserted, on 27 July 2012, by section 7 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109F(3): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
