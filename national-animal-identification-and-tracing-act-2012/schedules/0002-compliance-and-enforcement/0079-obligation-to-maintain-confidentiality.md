@@ -14,8 +14,12 @@
 
   - **(e)** in connection with an investigation or inquiry concerning proceedings for an offence against this Act.
 
-- **(3)** A person who contravenes subclause (2) commits an offence and is liable on summary conviction,—
+- **(3)** A person who contravenes subclause (2) commits an offence and is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 6 months:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $100,000.
+
+## History
+
+- Schedule 2 clause 79(3): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

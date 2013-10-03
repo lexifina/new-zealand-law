@@ -18,7 +18,7 @@
 
     - **(ii)** fit a replacement device on the animal and reregister it in the manner, and within the time, specified in regulations made under this Act.
 
-- **(2)** Every person who commits an offence against subclause (1) is liable on summary conviction,—
+- **(2)** Every person who commits an offence against subclause (1) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine—
 
@@ -31,3 +31,7 @@
     - **(i)** not exceeding $20,000; or
 
     - **(ii)** not exceeding $2,000 for each device to which the offence relates, up to a maximum of $20,000.
+
+## History
+
+- Schedule 2 clause 83(2): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

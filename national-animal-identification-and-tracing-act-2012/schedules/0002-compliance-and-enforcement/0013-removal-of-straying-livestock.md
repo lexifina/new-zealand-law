@@ -26,4 +26,8 @@
 
   - **(f)** the relationship of Māori and their culture and traditions with their ancestral lands, waters, sites, wāhi tapu, and taonga.
 
-- **(4)** If person B refuses or fails to comply with a notice given under this clause, that person commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+- **(4)** If person B refuses or fails to comply with a notice given under this clause, that person commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+## History
+
+- Schedule 2 clause 13(4): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

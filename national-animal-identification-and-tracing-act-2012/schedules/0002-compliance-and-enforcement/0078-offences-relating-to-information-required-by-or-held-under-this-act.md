@@ -32,8 +32,12 @@
 
   - **(b)** the action is carried out in a manner that misleads a person or misleadingly suggests that it was carried out with the approval of the NAIT organisation.
 
-- **(6)** Every person who commits an offence against this clause is liable on summary conviction,—
+- **(6)** Every person who commits an offence against this clause is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $25,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $50,000.
+
+## History
+
+- Schedule 2 clause 78(6): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

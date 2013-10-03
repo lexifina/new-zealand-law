@@ -32,4 +32,8 @@
 
 - **(6)** The NAIT officer may, if requested to do so by person A, order livestock to be held in the manner that the NAIT officer thinks appropriate until the application is dealt with or the expiration of 7 days, whichever is the earlier.
 
-- **(7)** If person B refuses or fails to comply with a notice given under subclause (2) or an order given under subclause (6), person B commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+- **(7)** If person B refuses or fails to comply with a notice given under subclause (2) or an order given under subclause (6), person B commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+## History
+
+- Schedule 2 clause 12(7): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

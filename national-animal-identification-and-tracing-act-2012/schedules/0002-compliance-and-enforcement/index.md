@@ -168,7 +168,7 @@
 
 *General provisions applying to offences under Act*
 
-- [Clause 90: Period within which information must be laid](0090-period-within-which-information-must-be-laid.md)
+- [Clause 90: Time for filing charging document](0090-time-for-filing-charging-document.md)
 - [Clause 91: Liability of body corporate](0091-liability-of-body-corporate.md)
 - [Clause 92: Liability of principals and agents](0092-liability-of-principals-and-agents.md)
 - [Clause 93: Liability of director or manager of body corporate](0093-liability-of-director-or-manager-of-body-corporate.md)
