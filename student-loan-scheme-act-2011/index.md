@@ -340,7 +340,7 @@
 - [Section 162: Certain offence provisions in Tax Administration Act 1994 apply to borrowers](sections/0162-certain-offence-provisions-in-tax-administration-act-1994-apply-to-bor.md)
 - [Section 163: Offence to prejudice employees because of student loan repayment liability](sections/0163-offence-to-prejudice-employees-because-of-student-loan-repayment-liabi.md)
 - [Section 164: Proceedings to be commenced by Commissioner](sections/0164-proceedings-to-be-commenced-by-commissioner.md)
-- [Section 165: Charge may charge several offences](sections/0165-charge-may-charge-several-offences.md)
+- [Section 165: Charging document may charge several offences](sections/0165-charging-document-may-charge-several-offences.md)
 - [Section 166: Time for filing charging document](sections/0166-time-for-filing-charging-document.md)
 
 #### Subpart 4: Borrower's right to object to loan manager about details of loan advances
