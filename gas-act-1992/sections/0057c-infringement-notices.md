@@ -18,9 +18,10 @@
 
     - **(ii)** the issuing of an infringement notice under this Act; and
 
-  - **(b)** in relation to a person other than the Secretary, the laying of an information under this Act.
+  - **(b)** in relation to a person other than the Secretary, the filing of a charging document under this Act.
 
 ## History
 
 - Section 57C: inserted, on 4 May 2010, by section 17(1) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 57C(4)(a)(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57C(4)(b): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
