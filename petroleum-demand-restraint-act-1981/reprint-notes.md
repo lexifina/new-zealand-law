@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Search and Surveillance Act 2012 (2012 No 24): section 291
