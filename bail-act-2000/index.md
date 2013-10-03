@@ -12,6 +12,8 @@
 
 ### Part 1: General provisions regarding bail
 
+> Heading: amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
 - [Section 6: Application of this Part](sections/0006-application-of-this-part.md)
 - [Section 7: Rules as to granting bail](sections/0007-rules-as-to-granting-bail.md)
 - [Section 8: Consideration of just cause for continued detention](sections/0008-consideration-of-just-cause-for-continued-detention.md)
@@ -23,7 +25,7 @@
 - [Section 13: Exercise of discretion when considering bail pending sentencing](sections/0013-exercise-of-discretion-when-considering-bail-pending-sentencing.md)
 - [Section 14: Exercise of discretion when considering bail pending appeal](sections/0014-exercise-of-discretion-when-considering-bail-pending-appeal.md)
 
-*Special provision as to bail of young persons remanded or committed for trial or sentence*
+*Special provision as to bail of young persons remanded*
 
 - [Section 15: Granting of bail to defendant who is 17 years of age](sections/0015-granting-of-bail-to-defendant-who-is-17-years-of-age.md)
 
