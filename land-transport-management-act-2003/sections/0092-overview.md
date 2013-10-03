@@ -27,5 +27,5 @@
 ## History
 
 - Section 92: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 92(2)(b): replaced, on 13 June 2013, by section 59(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 92(2)(e): replaced, on 13 June 2013, by section 59(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 92(2)﻿(b): replaced, on 13 June 2013, by section 59(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 92(2)﻿(e): replaced, on 13 June 2013, by section 59(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).

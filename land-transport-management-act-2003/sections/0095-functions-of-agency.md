@@ -53,7 +53,7 @@
 ## History
 
 - Section 95: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 95(1)(a): replaced, on 13 June 2013, by section 61(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 95(1)(d): replaced, on 13 June 2013, by section 61(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 95(1)(e)(i): amended, on 13 June 2013, by section 61(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 95(1)(ia): inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 95(1)﻿(a): replaced, on 13 June 2013, by section 61(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)﻿(d): replaced, on 13 June 2013, by section 61(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)﻿(e)﻿(i): amended, on 13 June 2013, by section 61(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 95(1)﻿(ia): inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

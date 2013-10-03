@@ -8,7 +8,7 @@
 
 - **(2)** After approving or declining funding for activities or combinations of activities, the Agency must place a copy of the decision, and the reasons for the decision, on its Internet site.
 
-- **(3)** In complying with subsection (2), the Agency may decide to withhold information if the disclosure of that information would be contrary to the interests specified in section 6 or 9(2)(a), (b), (ba), (h), (i), or (j) of the Official Information Act 1982.
+- **(3)** In complying with subsection (2), the Agency may decide to withhold information if the disclosure of that information would be contrary to the interests specified in section 6 or 9(2)﻿(a), (b), (ba), (h), (i), or (j) of the Official Information Act 1982.
 
 - **(4)** If the Agency decides to withhold information under subsection (3), it must provide its reasons for doing so on its Internet site.
 

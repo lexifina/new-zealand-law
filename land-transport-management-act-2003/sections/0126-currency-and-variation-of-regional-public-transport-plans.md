@@ -10,7 +10,7 @@
 
 - **(3)** A variation forms part of the regional public transport plan it varies.
 
-- **(4)** Section 125(1) does not apply in respect of a proposed variation to a regional public transport plan if the variation is not significant, in which case, for the purposes of section 125(2)(a), the persons who will or may be affected by, or have an interest in, the proposed variation include public transport operators and those persons who have notified the regional council of a proposal to operate a public transport service in the region.
+- **(4)** Section 125(1) does not apply in respect of a proposed variation to a regional public transport plan if the variation is not significant, in which case, for the purposes of section 125(2)﻿(a), the persons who will or may be affected by, or have an interest in, the proposed variation include public transport operators and those persons who have notified the regional council of a proposal to operate a public transport service in the region.
 
 - **(5)** Subsection (4) does not apply to a variation that would alter the policy that the regional council applies in determining whether a proposed variation to a regional public transport plan is significant.
 

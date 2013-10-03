@@ -38,8 +38,8 @@
 
 - Section 63(1): replaced, on 13 June 2013, by section 52(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 63(2): repealed, on 13 June 2013, by section 52(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 63(3)(b): replaced, on 13 June 2013, by section 52(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 63(4)(a): repealed, on 13 June 2013, by section 52(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 63(4)(b): amended, on 13 June 2013, by section 52(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(3)﻿(b): replaced, on 13 June 2013, by section 52(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(4)﻿(a): repealed, on 13 June 2013, by section 52(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 63(4)﻿(b): amended, on 13 June 2013, by section 52(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 63(5): amended, on 13 June 2013, by section 52(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 63(8): inserted, on 13 June 2013, by section 52(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).

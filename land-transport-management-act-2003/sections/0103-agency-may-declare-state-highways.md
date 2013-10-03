@@ -44,6 +44,6 @@
 - Section 103 heading: amended, on 13 June 2013, by section 66(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(1): replaced, on 13 June 2013, by section 66(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(3): amended, on 13 June 2013, by section 66(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 103(3)(b): amended, on 13 June 2013, by section 66(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 103(3)﻿(b): amended, on 13 June 2013, by section 66(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(4): amended, on 13 June 2013, by section 66(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(8): replaced, on 13 June 2013, by section 66(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).

@@ -1,8 +1,8 @@
 # Section 129: Disclosure of information received under sections 127 and 128
 
-- **(1)** If a regional council or the Auckland Council (an **organisation**) receives under section 127 or 128 fare revenue data that may, in the organisation’s opinion, be withheld under section 7(2)(b) of the Local Government Official Information and Meetings Act 1987 or that has been described by the operator of the unit that provided it as commercially sensitive, the organisation must not disclose the fare revenue data without the operator’s consent except—
+- **(1)** If a regional council or the Auckland Council (an **organisation**) receives under section 127 or 128 fare revenue data that may, in the organisation’s opinion, be withheld under section 7(2)﻿(b) of the Local Government Official Information and Meetings Act 1987 or that has been described by the operator of the unit that provided it as commercially sensitive, the organisation must not disclose the fare revenue data without the operator’s consent except—
 
-  - **(a)** to registered tenderers under section 127(1)(c); or
+  - **(a)** to registered tenderers under section 127(1)﻿(c); or
 
   - **(b)** to the organisation’s professional advisers; or
 
@@ -26,11 +26,11 @@
 
   - **(a)** the organisation must make all reasonable efforts to notify immediately the person who provided the information to the organisation that a request to release the information has been received; and
 
-  - **(b)** the person must, within 10 working days after receiving the notice, advise the organisation whether that person believes the information should be withheld under section 7(2)(b) of the Local Government Official Information and Meetings Act 1987 and give reasons for that belief; and
+  - **(b)** the person must, within 10 working days after receiving the notice, advise the organisation whether that person believes the information should be withheld under section 7(2)﻿(b) of the Local Government Official Information and Meetings Act 1987 and give reasons for that belief; and
 
   - **(c)** the organisation may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person’s response (if any), the organisation cannot identify any reason for withholding the information under the Local Government Official Information and Meetings Act 1987.
 
-- **(3)** If the Agency receives under section 128(1) fare revenue data that was provided to a regional council under section 127 and that may, in the Agency’s opinion, be withheld under section 9(2)(b) of the Official Information Act 1982 or has been described by the operator of the unit that provided it as commercially sensitive, the Agency must not disclose that information without the operator’s consent except—
+- **(3)** If the Agency receives under section 128(1) fare revenue data that was provided to a regional council under section 127 and that may, in the Agency’s opinion, be withheld under section 9(2)﻿(b) of the Official Information Act 1982 or has been described by the operator of the unit that provided it as commercially sensitive, the Agency must not disclose that information without the operator’s consent except—
 
   - **(a)** to the Agency’s professional advisers; or
 
@@ -48,7 +48,7 @@
 
   - **(a)** the Agency must make all reasonable efforts to notify immediately the person who provided the information to the regional council that a request to release the information has been received by the Agency; and
 
-  - **(b)** the person must, within 10 working days after receiving the notice, advise the Agency whether that person believes the information should be withheld under section 9(2)(b) of the Official Information Act 1982 and give reasons for that belief; and
+  - **(b)** the person must, within 10 working days after receiving the notice, advise the Agency whether that person believes the information should be withheld under section 9(2)﻿(b) of the Official Information Act 1982 and give reasons for that belief; and
 
   - **(c)** the Agency may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person’s response (if any), the Agency cannot identify any reason for withholding the information under the Official Information Act 1982.
 

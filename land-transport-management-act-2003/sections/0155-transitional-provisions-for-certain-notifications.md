@@ -8,7 +8,7 @@
 
   - **(b)** a service that operates in a region that is not required to adopt a regional public transport plan.
 
-- **(3)** Subject to subsection (2)(a), in a region that is required to adopt a regional public transport plan, an unprocessed notice given under—
+- **(3)** Subject to subsection (2)﻿(a), in a region that is required to adopt a regional public transport plan, an unprocessed notice given under—
 
   - **(a)** section 32 or 36 of the Public Transport Management Act 2008 is to be treated as having lapsed:
 

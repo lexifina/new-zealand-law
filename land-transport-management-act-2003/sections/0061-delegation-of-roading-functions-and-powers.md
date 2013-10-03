@@ -25,8 +25,8 @@
 - Section 61 heading: amended, on 13 June 2013, by section 50(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 61(1): replaced, on 13 June 2013, by section 50(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 61(2): amended, on 13 June 2013, by section 50(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 61(2)(a): amended, on 13 June 2013, by section 50(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 61(2)(b): amended, on 13 June 2013, by section 50(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 61(2)﻿(a): amended, on 13 June 2013, by section 50(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 61(2)﻿(b): amended, on 13 June 2013, by section 50(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 61(3): amended, on 13 June 2013, by section 50(6) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 61(4): repealed, on 1 August 2008, by section 41(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(5): inserted, on 13 June 2013, by section 50(7) of the Land Transport Management Amendment Act 2013 (2013 No 35).

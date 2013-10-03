@@ -2,9 +2,9 @@
 
 The Agency must ensure that its recommendations under section 18I include—
 
-- **(a)** the recommended funding contribution under section 10(3)(a) for the proposed Police activities or combinations of Police activities; and
+- **(a)** the recommended funding contribution under section 10(3)﻿(a) for the proposed Police activities or combinations of Police activities; and
 
-- **(b)** a list of the Police activities or combinations of Police activities that are proposed to be funded under section 10(3)(a); and
+- **(b)** a list of the Police activities or combinations of Police activities that are proposed to be funded under section 10(3)﻿(a); and
 
 - **(c)** the performance measures associated with the delivery of those proposed Police activities or combinations of Police activities; and
 

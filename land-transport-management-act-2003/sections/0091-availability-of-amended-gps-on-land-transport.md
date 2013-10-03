@@ -25,6 +25,6 @@ As soon as practicable after issuing an amended GPS on land transport, the Minis
 - Section 91: amended, on 13 June 2013, by section 58(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 91(a): amended, on 13 June 2013, by section 58(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 91(b): amended, on 13 June 2013, by section 58(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 91(b)(iv): replaced, on 13 June 2013, by section 58(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 91(b)(v): inserted, on 13 June 2013, by section 58(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91(b)﻿(iv): replaced, on 13 June 2013, by section 58(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 91(b)﻿(v): inserted, on 13 June 2013, by section 58(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 91(c): amended, on 13 June 2013, by section 58(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).

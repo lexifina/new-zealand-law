@@ -48,7 +48,7 @@
 
   - **(a)** a regional land transport plan must be in the form and contain the detail that the Agency may prescribe in writing to regional transport committees; and
 
-  - **(b)** the assessment under subsection (3)(e) must be in a form and contain the detail required by the regional transport committee, taking account of any prescription made by the Agency under paragraph (a).
+  - **(b)** the assessment under subsection (3)﻿(e) must be in a form and contain the detail required by the regional transport committee, taking account of any prescription made by the Agency under paragraph (a).
 
 - **(6)** A regional land transport plan must also include—
 

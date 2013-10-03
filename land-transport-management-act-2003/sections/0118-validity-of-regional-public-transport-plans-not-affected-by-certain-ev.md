@@ -2,7 +2,7 @@
 
 A regional public transport plan is not invalid merely because the regional council—
 
-- **(a)** has failed to complete the review of the regional public transport plan within the time required by section 126(1)(b); or
+- **(a)** has failed to complete the review of the regional public transport plan within the time required by section 126(1)﻿(b); or
 
 - **(b)** has included any matter that is not within the scope of the regional land transport plan so long as the regional public transport plan is otherwise consistent with the regional land transport plan.
 

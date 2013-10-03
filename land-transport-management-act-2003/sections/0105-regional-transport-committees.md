@@ -40,7 +40,7 @@
 
   - **(h)**
 
-- **(4)** A person specified in subsection (2)(a) to (c) and (3)(a) and (b) may only be appointed on the nomination of the relevant entity.
+- **(4)** A person specified in subsection (2)﻿(a) to (c) and (3)﻿(a) and (b) may only be appointed on the nomination of the relevant entity.
 
 - **(5)**
 
@@ -93,19 +93,19 @@
 ## History
 
 - Section 105: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 105(2)(d): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(2)(e): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(2)(f): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(2)(g): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(2)(h): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(2)(i): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(3)(a): replaced, on 12 July 2013, by section 67(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(3)(c): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(3)(d): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(3)(e): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(3)(f): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(3)(g): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 105(3)(h): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(2)﻿(d): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(2)﻿(e): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(2)﻿(f): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(2)﻿(g): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(2)﻿(h): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(2)﻿(i): repealed, on 12 July 2013, by section 67(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(3)﻿(a): replaced, on 12 July 2013, by section 67(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(3)﻿(c): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(3)﻿(d): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(3)﻿(e): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(3)﻿(f): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(3)﻿(g): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 105(3)﻿(h): repealed, on 12 July 2013, by section 67(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(5): repealed, on 12 July 2013, by section 67(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(8): repealed, on 12 July 2013, by section 67(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 105(9): replaced, on 12 July 2013, by section 67(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).

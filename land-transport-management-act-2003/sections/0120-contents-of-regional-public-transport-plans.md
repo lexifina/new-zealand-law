@@ -24,13 +24,13 @@
 
     - **(i)** any units; and
 
-    - **(ii)** any services referred to in paragraph (a)(vii); and
+    - **(ii)** any services referred to in paragraph (a)﻿(vii); and
 
   - **(c)** may describe exempt services but may not make them subject to the objectives and policies described in paragraph (b); and
 
   - **(d)** may state or describe any other matters that the regional council thinks fit.
 
-- **(2)** Without limiting subsection (1)(b), a regional council must, in relation to any units, include in a regional public transport plan policies on—
+- **(2)** Without limiting subsection (1)﻿(b), a regional council must, in relation to any units, include in a regional public transport plan policies on—
 
   - **(a)** accessibility, quality, and performance; and
 
@@ -44,7 +44,7 @@
 
   - **(f)** managing, monitoring, and evaluating the performance of units.
 
-- **(3)** The approach to procurement specified in subsection (2)(d) must, in relation to a public transport service for which the regional council does not intend to provide financial assistance, be approved by the Agency.
+- **(3)** The approach to procurement specified in subsection (2)﻿(d) must, in relation to a public transport service for which the regional council does not intend to provide financial assistance, be approved by the Agency.
 
 - **(4)** A regional public transport plan must set out the policy the regional council will apply in determining whether a proposed variation to the regional public transport plan is significant for the purpose of section 126(4).
 

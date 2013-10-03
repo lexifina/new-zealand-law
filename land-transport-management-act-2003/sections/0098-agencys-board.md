@@ -1,6 +1,6 @@
 # Section 98: Agency’s board
 
-- **(1)** The Agency’s board must have at least 6, but no more than 8, board members appointed in accordance with section 28(1)(a) of the Crown Entities Act 2004.
+- **(1)** The Agency’s board must have at least 6, but no more than 8, board members appointed in accordance with section 28(1)﻿(a) of the Crown Entities Act 2004.
 
 - **(2)** The responsible Minister must not appoint a board member unless he or she has consulted with the persons, representative groups within the land transport sector or elsewhere, government departments, and Crown entities that he or she considers appropriate.
 

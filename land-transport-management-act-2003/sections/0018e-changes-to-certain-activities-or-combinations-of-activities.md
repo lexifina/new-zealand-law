@@ -1,6 +1,6 @@
 # Section 18E: Changes to certain activities or combinations of activities
 
-- **(1)** This section applies to any activities or combinations of activities that have been identified by an approved organisation under section 16(3)(a) and included in a regional land transport plan.
+- **(1)** This section applies to any activities or combinations of activities that have been identified by an approved organisation under section 16(3)﻿(a) and included in a regional land transport plan.
 
 - **(2)** If an approved organisation has good reason to change any activities or combinations of activities to which this section applies, it may request the Agency to vary the national land transport programme to take account of that change, and must inform the regional transport committee that it has made that request.
 

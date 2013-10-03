@@ -2,7 +2,7 @@
 
 - **(1)** An operator of a public transport service may appeal to the Environment Court against the arrangement of public transport services into units and the allocation of those units in a regional public transport plan if affected by the arrangement or allocation.
 
-- **(2)** An operator of a public transport service who wishes to appeal must lodge a notice of appeal with the Environment Court within 15 working days after receiving notice of the adoption and a copy of the plan under section 121(1)(b) or a longer time that the court allows.
+- **(2)** An operator of a public transport service who wishes to appeal must lodge a notice of appeal with the Environment Court within 15 working days after receiving notice of the adoption and a copy of the plan under section 121(1)﻿(b) or a longer time that the court allows.
 
 - **(3)** An operator of a public transport service who lodges a notice of appeal with the Environment Court under subsection (2) must serve a copy of the notice on the regional council and every other operator of a public transport service in the region within 5 working days after the appeal is lodged.
 

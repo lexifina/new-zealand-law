@@ -4,11 +4,11 @@
 
 - **(2)** The specified provisions referred to in subsection (1) are—
 
-  - **(a)** sections 26(2)(b) and 27(1)(c) of the Canterbury Earthquake Recovery Act 2011; and
+  - **(a)** sections 26(2)﻿(b) and 27(1)﻿(c) of the Canterbury Earthquake Recovery Act 2011; and
 
-  - **(b)** sections 7A(2)(b), 13(5), 18J(2)(c)(ii), 19B(b)(ii), 20(3)(c), 48(1)(c)(i) (in so far as it relates to taking regional land transport strategies into account), 82, and 105(13) of this Act (immediately before being amended or repealed by the Land Transport Management Amendment Act 2013); and
+  - **(b)** sections 7A(2)﻿(b), 13(5), 18J(2)﻿(c)﻿(ii), 19B(b)﻿(ii), 20(3)﻿(c), 48(1)﻿(c)﻿(i) (in so far as it relates to taking regional land transport strategies into account), 82, and 105(13) of this Act (immediately before being amended or repealed by the Land Transport Management Amendment Act 2013); and
 
-  - **(c)** sections 64(1)(d), 65(1)(d)(ii), and 82(3) of the Local Government (Auckland Transitional Provisions) Act 2010.
+  - **(c)** sections 64(1)﻿(d), 65(1)﻿(d)﻿(ii), and 82(3) of the Local Government (Auckland Transitional Provisions) Act 2010.
 
 - **(3)** A person who, immediately before the commencement of section 71(2) of the Land Transport Management Amendment Act 2013, was liable under the Tauranga District Council (Route K Toll) Empowering Act 2000 to pay a toll under that Act remains liable to pay the toll as if that Act were still in force.
 

@@ -18,7 +18,7 @@
 
     - **(vii)** the stops, stations, or terminals for the service:
 
-  - **(b)** vary any of the details of an exempt service described in paragraph (a)(i) to (iv), (vi), and (vii) must notify that regional council of—
+  - **(b)** vary any of the details of an exempt service described in paragraph (a)﻿(i) to (iv), (vi), and (vii) must notify that regional council of—
 
     - **(i)** the variation; and
 
@@ -36,7 +36,7 @@
 
 - **(4)** For the purposes of subsection (1), **applicable period** means not less than 15 working days before the exempt service or variation is intended to commence.
 
-- **(5)** For the purposes of subsection (1)(b), **exempt service** includes a service that—
+- **(5)** For the purposes of subsection (1)﻿(b), **exempt service** includes a service that—
 
   - **(a)** was registered under the Public Transport Management Act 2008; and
 

@@ -11,5 +11,5 @@
 ## History
 
 - Section 19D: inserted, on 1 August 2008, by section 17 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 19D(1)(b): amended, on 13 June 2013, by section 31 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19D(1)﻿(b): amended, on 13 June 2013, by section 31 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19D(2): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

@@ -10,7 +10,7 @@
 
   - **(b)** approve an activity or a combination of activities under section 20.
 
-- **(4)** Despite section 43(2)(b) of the Local Government (Auckland Council) Act 2009, in the case of the regional transport committee for Auckland, the representative of the Agency has the same voting rights as that representative would have as a member of any other regional transport committee, including (but not limited to) voting rights for the purpose of preparing a regional land transport plan.
+- **(4)** Despite section 43(2)﻿(b) of the Local Government (Auckland Council) Act 2009, in the case of the regional transport committee for Auckland, the representative of the Agency has the same voting rights as that representative would have as a member of any other regional transport committee, including (but not limited to) voting rights for the purpose of preparing a regional land transport plan.
 
 ## History
 

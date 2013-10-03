@@ -38,9 +38,9 @@
 
   - **(g)** specify, in relation to a new road, the purposes under subsection (1) for which toll revenue inflow may be used (including reimbursement of the costs related to the new road):
 
-  - **(h)** specify civil penalties for breach of conditions referred to in subsection (2)(b)(ii), and establish a procedure for resolving disputes about the application of those penalties:
+  - **(h)** specify civil penalties for breach of conditions referred to in subsection (2)﻿(b)﻿(ii), and establish a procedure for resolving disputes about the application of those penalties:
 
-  - **(i)** require notice of the Minister's confirmation of the matters referred to in subsection (2)(c) to be published in the manner set out in the order.
+  - **(i)** require notice of the Minister's confirmation of the matters referred to in subsection (2)﻿(c) to be published in the manner set out in the order.
 
 - **(4)** An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 46(3)(g): replaced, on 13 June 2013, by section 40 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 46(3)﻿(g): replaced, on 13 June 2013, by section 40 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 46(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

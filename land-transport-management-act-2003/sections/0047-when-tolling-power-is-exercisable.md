@@ -2,7 +2,7 @@
 
 - **(1)** The power of a public road controlling authority or toll operator to begin tolling a road or part of it in accordance with an Order in Council made under section 46(1) is exercisable—
 
-  - **(a)** from the time, or on and from the date, specified for the purpose in a notice published by the Minister stating that he or she is satisfied as to the matters referred to in section 46(2)(c); or
+  - **(a)** from the time, or on and from the date, specified for the purpose in a notice published by the Minister stating that he or she is satisfied as to the matters referred to in section 46(2)﻿(c); or
 
   - **(b)** if no time is so specified, from the time that notice is published.
 

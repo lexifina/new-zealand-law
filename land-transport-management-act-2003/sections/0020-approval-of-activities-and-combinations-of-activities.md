@@ -36,7 +36,7 @@
 
   - **(b)** are necessary to effect immediate or temporary repair of damage caused by a sudden and unexpected event.
 
-- **(5)** When approving an activity or combination of activities as qualifying for payments from the national land transport fund, the Agency must be satisfied that the expenditure on the national land transport programme and any expenses associated with any borrowing undertaken in accordance with section 10(1)(b) in the relevant financial year will not exceed the lesser of—
+- **(5)** When approving an activity or combination of activities as qualifying for payments from the national land transport fund, the Agency must be satisfied that the expenditure on the national land transport programme and any expenses associated with any borrowing undertaken in accordance with section 10(1)﻿(b) in the relevant financial year will not exceed the lesser of—
 
   - **(a)** the maximum level of expenditure for the national land transport programme outlined in the GPS on land transport for that financial year and the actual or anticipated amount of the closing balance of the national land transport fund at the end of the previous financial year; or
 
@@ -51,8 +51,8 @@
 ## History
 
 - Section 20: substituted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 20(2)(c): replaced, on 13 June 2013, by section 33(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 20(2)(d): replaced, on 13 June 2013, by section 33(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(2)﻿(c): replaced, on 13 June 2013, by section 33(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(2)﻿(d): replaced, on 13 June 2013, by section 33(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(3): replaced, on 13 June 2013, by section 33(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 20(5)(a): amended, on 13 June 2013, by section 33(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 20(5)(b)(iii): amended, on 13 June 2013, by section 33(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(5)﻿(a): amended, on 13 June 2013, by section 33(4) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 20(5)﻿(b)﻿(iii): amended, on 13 June 2013, by section 33(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).

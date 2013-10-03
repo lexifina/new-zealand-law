@@ -18,7 +18,7 @@
 
     - **(ii)** it gives, when making decisions in respect of land transport planning and funding under subpart 1 of Part 2, the same level of scrutiny to its own proposed activities and combinations of activities as it would give to those proposed by approved organisations.
 
-- **(2)** The Agency must have systems and procedures to enable it to give effect to the principle set out in subsection (1)(d)(ii), and must—
+- **(2)** The Agency must have systems and procedures to enable it to give effect to the principle set out in subsection (1)﻿(d)﻿(ii), and must—
 
   - **(a)** make information about those systems and procedures available on its Internet site; and
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 96: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 96(1)(a): replaced, on 13 June 2013, by section 62 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 96(1)﻿(a): replaced, on 13 June 2013, by section 62 of the Land Transport Management Amendment Act 2013 (2013 No 35).

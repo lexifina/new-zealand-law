@@ -28,4 +28,4 @@ A national land transport programme must include the following matters:
 
 - Section 19C: inserted, on 1 August 2008, by section 17 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 19C(c): amended, on 13 June 2013, by section 30(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 19C(f)(i): amended, on 13 June 2013, by section 30(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 19C(f)﻿(i): amended, on 13 June 2013, by section 30(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).

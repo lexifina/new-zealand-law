@@ -27,8 +27,8 @@
 - Section 18F: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 18F heading: amended, on 13 June 2013, by section 24(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18F(1): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 18F(1)(a): amended, on 13 June 2013, by section 24(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 18F(1)(a)(v): inserted, on 13 June 2013, by section 24(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 18F(1)(b): amended, on 13 June 2013, by section 24(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18F(1)﻿(a): amended, on 13 June 2013, by section 24(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18F(1)﻿(a)﻿(v): inserted, on 13 June 2013, by section 24(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 18F(1)﻿(b): amended, on 13 June 2013, by section 24(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18F(2): amended, on 13 June 2013, by section 24(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18F(2): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

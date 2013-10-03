@@ -20,7 +20,7 @@
 
   - **(c)** a public transport service that is specified as an exempt service by an Order in Council made under section 150.
 
-- **(3)** For the purposes of subsection (2)(b)(i)(C), **subsidy** does not include anything done under an agreement between a regional council and an operator to reduce passenger fares.
+- **(3)** For the purposes of subsection (2)﻿(b)﻿(i)﻿(C), **subsidy** does not include anything done under an agreement between a regional council and an operator to reduce passenger fares.
 
 ## History
 

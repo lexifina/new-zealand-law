@@ -132,7 +132,7 @@
 
     - **(i)** coastal shipping (including transport by means of harbour ferries, or ferries or barges on rivers or lakes) and associated infrastructure:
 
-    - **(ii)** the infrastructure, goods, and services (including education and enforcement), the primary purpose of which is to improve public safety in relation to the kinds of transport described in paragraph (a)(i)
+    - **(ii)** the infrastructure, goods, and services (including education and enforcement), the primary purpose of which is to improve public safety in relation to the kinds of transport described in paragraph (a)﻿(i)
 
   **land transport disbursement account** means an account kept under section 24
 
@@ -443,8 +443,8 @@
 - Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(12) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *State highway* paragraph (c): amended, on 13 June 2013, by section 6(13) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *State highway* paragraph (d): inserted, on 13 June 2013, by section 6(14) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(a) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(b) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)﻿(a) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)﻿(b) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *statutorily independent function* paragraph (b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *taxi service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
