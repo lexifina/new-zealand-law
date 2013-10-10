@@ -24,6 +24,8 @@ Search and Surveillance Act 2012 (2012 No 24): sections 279, 280
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
+Trans-Tasman Proceedings Act 2010 (2010 No 108): section 10(1)
+
 Policing Act 2008 (2008 No 72): section 116(a)(ii), (vii), (d)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 9
