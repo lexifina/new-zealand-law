@@ -4,8 +4,6 @@
 
   **appeal** includes any proceeding by way of discharging or setting aside a judgment or an application for a new trial or a stay of execution
 
-  **Australian tax** means tax or a charge of a similar nature payable under the laws of the Commonwealth of Australia or any State or Territory of Australia; and includes additional or other tax payable by way of penalty, interest, or otherwise by reason of a contravention of any of those laws or of a requirement made under any of those laws
-
   **country of the original court** means the country in which the original court is situated
 
   **High Court** means the High Court of New Zealand
@@ -28,13 +26,13 @@
 
   **registration** means registration under Part 1, and the expressions **register** and **registered** shall be construed accordingly.
 
-- **(2)** For the purposes of this Act the expression action *in personam* shall not be deemed to include any matrimonial cause or any proceedings in connection with any of the following matters—that is to say, matrimonial matters, administration of the estates of deceased persons, bankruptcy, winding up of companies, lunacy, or guardianship of infants.
+- **(2)** For the purposes of this Act the expression **action *in personam*** shall not be deemed to include any matrimonial cause or any proceedings in connection with any of the following matters—that is to say, matrimonial matters, administration of the estates of deceased persons, bankruptcy, winding-up of companies, lunacy, or guardianship of infants.
 
-- **(3)** In this Act, references to **Her Majesty's dominions outside the United Kingdom** shall be construed as including references to any territories which are under Her Majesty's protection and to any territories in respect of which a mandate under the League of Nations has been accepted by His Majesty.
+- **(3)** In this Act, references to the Sovereign's dominions outside the United Kingdom shall be construed as including references to any territories which are under the Sovereign's protection and to any territories in respect of which a mandate under the League of Nations has been accepted by the Sovereign.
 
 ## History
 
-- Section 2(1) *Australian tax*: inserted, on 13 March 1992, by section 2(1) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 2(1) *Australian tax*: repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 2(1) *High Court*: inserted, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) *judgment*: amended, on 1 July 1997, by section 17 of the Arbitration Act 1996 (1996 No 99).
 - Section 2(1) *judgment*: amended, on 13 March 1992, by section 2(2) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).

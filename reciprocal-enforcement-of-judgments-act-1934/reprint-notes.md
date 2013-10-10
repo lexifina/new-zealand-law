@@ -20,11 +20,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
+Trans-Tasman Proceedings Act 2010 (2010 No 108): section 10(1)
+
 Arbitration Act 1996 (1996 No 99): section 17
 
 Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10)
-
-Reciprocal Enforcement of Judgments Amendment Act 1990 (1990 No 45)
 
 Judicature Amendment Act (No 2) 1985 (1985 No 112): section 12(1)
 

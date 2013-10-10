@@ -10,7 +10,7 @@
 
   - **(d)** that the judgment was obtained by fraud; or
 
-  - **(e)** that the enforcement of the judgment, not being a judgment of a superior court or an inferior court of Australia under which Australian tax is payable, would be contrary to public policy in New Zealand; or
+  - **(e)** that the enforcement of the judgment would be contrary to public policy in New Zealand; or
 
   - **(f)** that the rights under the judgment are not vested in the person by whom the application for registration was made.
 
@@ -30,7 +30,7 @@
 
     - **(v)** if the judgment debtor, being a defendant in the original court, had an office or place of business in the country of that court and the proceedings in that court were in respect of a transaction effected through or at that office or place:
 
-    - **(vi)** if Australian tax is payable under the judgment:
+    - **(vi)**
 
   - **(b)** in the case of a judgment given in an action of which the subject matter was immovable property or in an action *in rem* of which the subject matter was movable property, if the property in question was at the time of the proceedings in the original court situate in the country of that court:
 
@@ -47,6 +47,6 @@
 ## History
 
 - Section 6(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 6(1)(e): amended, on 13 March 1992, by section 7(1) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 6(1)(e): amended, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 6(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 6(3)(a)(vi): inserted, on 13 March 1992, by section 7(2) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 6(3)(a)(vi): repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).

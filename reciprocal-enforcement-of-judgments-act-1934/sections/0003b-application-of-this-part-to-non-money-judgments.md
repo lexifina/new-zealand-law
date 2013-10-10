@@ -10,12 +10,14 @@
 
   - **(b)** the kinds of non-money judgments.
 
-- **(4)** A specified non-money judgment, not being a judgment of a superior court or an inferior court of Australia, shall be a judgment to which this Part applies if it was given after the coming into operation of an Order in Council made under subsection (1) or subsection (2), as the case may be, in relation to that judgment.
+- **(4)** A specified non-money judgment shall be a judgment to which this Part applies if it was given after the coming into operation of an Order in Council made under subsection (1) or subsection (2), as the case may be, in relation to that judgment.
 
-- **(5)** A specified non-money judgment that is a judgment of a superior court or an inferior court of Australia shall be a judgment to which this Part applies whether it was given before or after the coming into operation of an Order in Council made under subsection (1) or subsection (2), as the case may be, in relation to that judgment.
+- **(5)**
 
 - **(6)** The Governor-General may by a subsequent Order in Council vary or revoke any Order in Council previously made under this section.
 
 ## History
 
 - Section 3B: inserted, on 13 March 1992, by section 4 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 3B(4): amended, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 3B(5): repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).

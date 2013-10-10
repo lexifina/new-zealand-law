@@ -10,9 +10,9 @@
 
   - **(c)** it is given after the coming into operation of the Order in Council directing that the inferior court is a specified inferior court for the purposes of this Part.
 
-- **(3)** Nothing in paragraph (b) of subsection (2) prevents a judgment given in an inferior court of Australia under which Australian tax is payable being a judgment to which this Part applies.
+- **(3)**
 
-- **(4)** Nothing in paragraph (c) of subsection (2) applies to a judgment of an inferior court of Australia.
+- **(4)**
 
 - **(5)** For the purposes of this section, a judgment shall be deemed to be final and conclusive notwithstanding that an appeal may be pending against it, or that it may still be subject to appeal, in the courts of the country of the original court.
 
@@ -21,3 +21,5 @@
 ## History
 
 - Section 3A: inserted, on 13 March 1992, by section 4 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 3A(3): repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 3A(4): repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).

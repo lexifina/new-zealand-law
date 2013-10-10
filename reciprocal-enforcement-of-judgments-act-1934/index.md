@@ -20,17 +20,17 @@
 
 ### Part 1A: Enforcement of judgments and orders of Federal Court of Australia
 
-> Part 1A: inserted, on 1 July 1990, by section 2 of the Reciprocal Enforcement of Judgments Amendment Act 1990 (1990 No 45).
+> Part 1A: repealed, on 11 October 2013, by section 10(1) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 
-- [Section 8A: Interpretation](sections/0008a-interpretation.md)
-- [Section 8B: Application](sections/0008b-application.md)
-- [Section 8C: Service in New Zealand](sections/0008c-service-in-new-zealand.md)
-- [Section 8D: Registration](sections/0008d-registration.md)
-- [Section 8E: Cases in which registration must be set aside](sections/0008e-cases-in-which-registration-must-be-set-aside.md)
-- [Section 8F: Variation](sections/0008f-variation.md)
-- [Section 8G: Stay of execution](sections/0008g-stay-of-execution.md)
-- [Section 8H: Application of rules of private international law](sections/0008h-application-of-rules-of-private-international-law.md)
-- [Section 8I: Rules of court](sections/0008i-rules-of-court.md)
+- [Section 8A: Interpretation](sections/0008a-interpretation.md) *(repealed)*
+- [Section 8B: Application](sections/0008b-application.md) *(repealed)*
+- [Section 8C: Service in New Zealand](sections/0008c-service-in-new-zealand.md) *(repealed)*
+- [Section 8D: Registration](sections/0008d-registration.md) *(repealed)*
+- [Section 8E: Cases in which registration must be set aside](sections/0008e-cases-in-which-registration-must-be-set-aside.md) *(repealed)*
+- [Section 8F: Variation](sections/0008f-variation.md) *(repealed)*
+- [Section 8G: Stay of execution](sections/0008g-stay-of-execution.md) *(repealed)*
+- [Section 8H: Application of rules of private international law](sections/0008h-application-of-rules-of-private-international-law.md) *(repealed)*
+- [Section 8I: Rules of court](sections/0008i-rules-of-court.md) *(repealed)*
 
 ### Part 2: Miscellaneous and general
 
