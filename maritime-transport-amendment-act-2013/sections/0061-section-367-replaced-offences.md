@@ -1,0 +1,11 @@
+# Section 61: Section 367 replaced (Offences)
+
+Replace section 367 with:
+
+## 367: Offences
+
+- **(1)** The owner and the master of a ship each commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves, or attempts to enter or leave, a port in New Zealand or New Zealand marine waters in breach of section 363.
+
+- **(2)** The master of a ship in New Zealand marine waters commits an offence and is liable to a fine not exceeding $10,000 if, without reasonable excuse, the ship fails to carry, or the master fails to produce, the certificate of insurance required to be carried under section 363.
+
+- **(3)** The owner and the master of a New Zealand ship is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves a port outside New Zealand in breach of section 363.
