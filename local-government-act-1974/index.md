@@ -2258,24 +2258,24 @@
 
 ### Part 39A: Navigation
 
-> Part 39A: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+> Part 39A: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-> Heading: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+> Heading: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-- [Section 650A: Councils may carry out harbour works](sections/0650a-councils-may-carry-out-harbour-works.md)
-- [Section 650B: Appointment of harbourmasters, enforcement officers, and honorary officers](sections/0650b-appointment-of-harbourmasters-enforcement-officers-and-honorary-office.md)
-- [Section 650C: General powers of harbourmasters and enforcement officers](sections/0650c-general-powers-of-harbourmasters-and-enforcement-officers.md)
-- [Section 650D: Harbourmaster may remove ships](sections/0650d-harbourmaster-may-remove-ships.md)
-- [Section 650E: Harbourmasters and others may regulate some navigation activities](sections/0650e-harbourmasters-and-others-may-regulate-some-navigation-activities.md)
-- [Section 650F: Application of section 710 and other requirements](sections/0650f-application-of-section-710-and-other-requirements.md)
-- [Section 650G: Offence](sections/0650g-offence.md)
-- [Section 650H: Freedom of passage for officers of Customs, etc](sections/0650h-freedom-of-passage-for-officers-of-customs-etc.md)
-- [Section 650I: Crown harbours and facilities](sections/0650i-crown-harbours-and-facilities.md)
-- [Section 650J: Delegation or transfer of council's functions, duties, or powers under this Part](sections/0650j-delegation-or-transfer-of-council-s-functions-duties-or-powers-under-t.md)
+- [Section 650A: Councils may carry out harbour works](sections/0650a-councils-may-carry-out-harbour-works.md) *(repealed)*
+- [Section 650B: Appointment of harbourmasters, enforcement officers, and honorary officers](sections/0650b-appointment-of-harbourmasters-enforcement-officers-and-honorary-office.md) *(repealed)*
+- [Section 650C: General powers of harbourmasters and enforcement officers](sections/0650c-general-powers-of-harbourmasters-and-enforcement-officers.md) *(repealed)*
+- [Section 650D: Harbourmaster may remove ships](sections/0650d-harbourmaster-may-remove-ships.md) *(repealed)*
+- [Section 650E: Harbourmasters and others may regulate some navigation activities](sections/0650e-harbourmasters-and-others-may-regulate-some-navigation-activities.md) *(repealed)*
+- [Section 650F: Application of section 710 and other requirements](sections/0650f-application-of-section-710-and-other-requirements.md) *(repealed)*
+- [Section 650G: Offence](sections/0650g-offence.md) *(repealed)*
+- [Section 650H: Freedom of passage for officers of Customs, etc](sections/0650h-freedom-of-passage-for-officers-of-customs-etc.md) *(repealed)*
+- [Section 650I: Crown harbours and facilities](sections/0650i-crown-harbours-and-facilities.md) *(repealed)*
+- [Section 650J: Delegation or transfer of council's functions, duties, or powers under this Part](sections/0650j-delegation-or-transfer-of-council-s-functions-duties-or-powers-under-t.md) *(repealed)*
 
 *Wreck*
 
-- [Section 650K: Removal of wreck](sections/0650k-removal-of-wreck.md)
+- [Section 650K: Removal of wreck](sections/0650k-removal-of-wreck.md) *(repealed)*
 
 ### Part 40: Miscellaneous powers
 
@@ -2344,26 +2344,26 @@
 
 ### Part 43: Bylaws
 
-> Part 43: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
+> Part 43: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-> Heading: inserted, on 29 April 1999, by section 7 of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+> Heading: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 - [Section 679: This Part to be subject to Bylaws Act 1910](sections/0679-this-part-to-be-subject-to-bylaws-act-1910.md) *(repealed)*
 - [Section 680: Application of Part 43](sections/0680-application-of-part-43.md) *(repealed)*
 - [Section 681: Procedure for making bylaws](sections/0681-procedure-for-making-bylaws.md) *(repealed)*
 - [Section 682: General provisions as to bylaws](sections/0682-general-provisions-as-to-bylaws.md) *(repealed)*
 - [Section 683: Penalty for breach of bylaws](sections/0683-penalty-for-breach-of-bylaws.md) *(repealed)*
-- [Section 684AA: Certain provisions of Local Government Act 2002 to apply to bylaws made under this Act](sections/0684aa-certain-provisions-of-local-government-act-2002-to-apply-to-bylaws-mad.md)
+- [Section 684AA: Certain provisions of Local Government Act 2002 to apply to bylaws made under this Act](sections/0684aa-certain-provisions-of-local-government-act-2002-to-apply-to-bylaws-mad.md) *(repealed)*
 - [Section 684: Subject matter of bylaws](sections/0684-subject-matter-of-bylaws.md) *(repealed)*
 - [Section 684A: Effect of Building Act 1991 on bylaws](sections/0684a-effect-of-building-act-1991-on-bylaws.md) *(repealed)*
 
 *Navigation bylaws*
 
-- [Section 684B: Bylaws relating to navigation and related activities](sections/0684b-bylaws-relating-to-navigation-and-related-activities.md)
-- [Section 684C: Navigation bylaws not to affect port operations](sections/0684c-navigation-bylaws-not-to-affect-port-operations.md)
-- [Section 684D: No marine pollution charges](sections/0684d-no-marine-pollution-charges.md)
-- [Section 684E: General provisions relating to navigation bylaws](sections/0684e-general-provisions-relating-to-navigation-bylaws.md)
-- [Section 684F: Council must consult Director](sections/0684f-council-must-consult-director.md)
+- [Section 684B: Bylaws relating to navigation and related activities](sections/0684b-bylaws-relating-to-navigation-and-related-activities.md) *(repealed)*
+- [Section 684C: Navigation bylaws not to affect port operations](sections/0684c-navigation-bylaws-not-to-affect-port-operations.md) *(repealed)*
+- [Section 684D: No marine pollution charges](sections/0684d-no-marine-pollution-charges.md) *(repealed)*
+- [Section 684E: General provisions relating to navigation bylaws](sections/0684e-general-provisions-relating-to-navigation-bylaws.md) *(repealed)*
+- [Section 684F: Council must consult Director](sections/0684f-council-must-consult-director.md) *(repealed)*
 - [Section 685: Licences to hawkers and pedlars](sections/0685-licences-to-hawkers-and-pedlars.md) *(repealed)*
 - [Section 686: Bylaws as to billiard rooms, amusement galleries, and shooting galleries](sections/0686-bylaws-as-to-billiard-rooms-amusement-galleries-and-shooting-galleries.md) *(repealed)*
 - [Section 687: Enforcement and administration of regional bylaws](sections/0687-enforcement-and-administration-of-regional-bylaws.md) *(repealed)*
@@ -2472,10 +2472,10 @@
 - [Section 697: Default in compliance with Act, or direction given pursuant to Act](sections/0697-default-in-compliance-with-act-or-direction-given-pursuant-to-act.md) *(repealed)*
 - [Section 698: General penalty](sections/0698-general-penalty.md)
 - [Section 699: Time for filing charging document](sections/0699-time-for-filing-charging-document.md)
-- [Section 699A: Infringement offences relating to navigation bylaws](sections/0699a-infringement-offences-relating-to-navigation-bylaws.md)
-- [Section 699B: Commission of infringement offence](sections/0699b-commission-of-infringement-offence.md)
+- [Section 699A: Infringement offences relating to navigation bylaws](sections/0699a-infringement-offences-relating-to-navigation-bylaws.md) *(repealed)*
+- [Section 699B: Commission of infringement offence](sections/0699b-commission-of-infringement-offence.md) *(repealed)*
 - [Section 699C: Infringement notices](sections/0699c-infringement-notices.md)
-- [Section 699D: Entitlement to infringement fees](sections/0699d-entitlement-to-infringement-fees.md)
+- [Section 699D: Entitlement to infringement fees](sections/0699d-entitlement-to-infringement-fees.md) *(repealed)*
 
 *Legal proceedings*
 

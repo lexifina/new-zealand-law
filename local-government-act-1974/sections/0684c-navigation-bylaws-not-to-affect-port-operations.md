@@ -1,7 +1,7 @@
 # Section 684C: Navigation bylaws not to affect port operations
 
-Bylaws made under section 684B may not limit or affect the ability of a port company or an operator of a port facility to manage its operations within areas owned or controlled by it, except to the extent the council considers necessary in the interests of navigation safety.
+*[repealed]*
 
 ## History
 
-- Section 684C: inserted, on 29 April 1999, by section 7 of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 684C: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).

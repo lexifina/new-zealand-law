@@ -1,41 +1,7 @@
 # Section 650I: Crown harbours and facilities
 
-- **(1)** This section applies to waters, maritime facilities, and maritime works that—
-
-  - **(a)** are owned or operated by the Crown; and
-
-  - **(b)** are not subject to the jurisdiction of a local authority.
-
-- **(2)** Where this section applies, the Crown may—
-
-  - **(a)** regulate and lease, and charge for, the use of maritime facilities and maritime works:
-
-  - **(b)** exercise navigation safety control over any area:
-
-  - **(c)** do any other thing that a regional council or other local authority may do in relation to waters, maritime facilities, or maritime works under this Part or under any of the provisions of sections 684B to 684F and sections 699A to 699D.
-
-- **(3)** The responsible Minister may appoint such harbourmasters and enforcement officers for the purposes of this section as he or she thinks fit; and such harbourmasters and enforcement officers have the powers of a harbourmaster or enforcement officer (as the case may be) under this Part.
-
-- **(4)** For the purposes of this section, the responsible Minister is,—
-
-  - **(a)** in the case of facilities or works under the control or management of the Department of Conservation, the Minister of Conservation:
-
-  - **(b)** in the case of waters, facilities, or works under the control or management of the New Zealand Defence Force, the Minister of Defence:
-
-  - **(c)** in the case of the harbour to which the Milford Sound Harbour Regulations 1983 (SR 1983/103) apply, and any Crown-owned or operated facilities or works associated with that harbour, the Minister of Transport:
-
-  - **(d)** in any other case, the Minister of Local Government.
-
-- **(5)** The Governor-General may, by Order in Council, make regulations relating the use of maritime facilities and maritime works to which this section applies.
-
-- **(6)** Regulations made under subsection (5) may provide for the leasing, or the making of charges for the use of, maritime facilities and maritime works to which this section applies:
-
-- **(7)** For the purposes of subsection (5), section 723 is to continue to have effect as if it had not been repealed by the Local Government Act 2002.
+*[repealed]*
 
 ## History
 
-- Section 650I: inserted, on 29 April 1999, by section 6(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 650I(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 650I(5): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 650I(6): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 650I(7): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 650I: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
