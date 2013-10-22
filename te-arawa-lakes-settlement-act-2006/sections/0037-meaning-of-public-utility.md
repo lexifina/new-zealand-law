@@ -6,7 +6,7 @@
 
   - **(b)** any project or works relating to electricity generation; and
 
-  - **(c)** harbourmaster functions carried out, and harbour works made, under the Local Government Act 1974; and
+  - **(c)** harbourmaster functions carried out, and harbour works made, under Part 3A of the Maritime Transport Act 1994; and
 
   - **(d)** navigation aids and any activity of or on behalf of the Crown, a local authority, or a statutory body that is necessary for the purpose of assisting or improving the navigation of vessels over the Te Arawa lakebeds; and
 
@@ -17,3 +17,7 @@
   - **(g)** structures and activities of the Department of Conservation, the Institute of Geological and Nuclear Sciences Limited, and the National Institute of Water and Atmospheric Research Limited.
 
 - **(2)** In sections 38, 39, and 46, **public utility authority** means a person that places, installs, or performs a public utility in or on a Te Arawa lakebed.
+
+## History
+
+- Section 37(1)(c): amended, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
