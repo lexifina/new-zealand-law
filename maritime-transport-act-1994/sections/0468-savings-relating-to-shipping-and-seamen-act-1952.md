@@ -50,8 +50,22 @@
 
     - **(iii)** if the Director does not lift the suspension under subparagraph (ii), section 52 continues to apply to that person and nothing in this paragraph affects the right of appeal conferred by that section.
 
+- **(9A)** A person who is deemed to be suspended under subsection (9) may apply to the Director for a direction lifting the suspension on the ground that—
+
+  - **(a)** the suspension under section 40A of the Shipping and Seamen Act 1952 is no longer relevant; or
+
+  - **(b)** it would be unduly harsh that the person remain suspended under section 43 or 52 of this Act.
+
+- **(9B)** If an application is made under subsection (9A), the Director may—
+
+  - **(a)** direct that the suspension be lifted, in which case section 43 or 52 no longer applies to that person; or
+
+  - **(b)** decline to lift the suspension, in which case section 43 or 52 (including any relevant right of appeal) continues to apply to that person.
+
 - **(10)** Notwithstanding the repeal of the Shipping and Seamen Act 1952 by section 202(1), the Minister may exercise all the powers of the Minister under that Act in relation to money received under Part 2 of that Act prior to the commencement of this Act.
 
 ## History
 
 - Section 468(9)(b): substituted, on 9 June 1999, by section 37 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 468(9A): inserted, on 23 October 2013, by section 83 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 468(9B): inserted, on 23 October 2013, by section 83 of the Maritime Transport Amendment Act 2013 (2013 No 84).

@@ -8,12 +8,17 @@
 
   - **(b)** either—
 
-    - **(i)** confirm, reverse, or modify the decision appealed against, and make such orders and give such directions to the Authority or the Director, as the case may require, as may be necessary to give effect to the court’s decision; or
+    - **(i)** confirm, reverse, or modify the decision appealed against, and make such orders and give such directions to the Authority, the Director, or the harbourmaster, as the case may require, as may be necessary to give effect to the court’s decision; or
 
-    - **(ii)** refer the matter back to the Authority or the Director, as the case may require, with directions to reconsider the whole or any specified part of the matter.
+    - **(ii)** refer the matter back to the Authority, the Director, or the harbourmaster, as the case may require, with directions to reconsider the whole or any specified part of the matter.
 
 - **(3)** Any appeal under this section shall be by way of rehearing.
 
 - **(4)** Subject to this section, every such appeal shall be made and determined in accordance with the District Courts Act 1947 and the rules of court made under that Act.
 
 - **(5)** Subject to section 427, the decision of the District Court shall be final.
+
+## History
+
+- Section 425(2)(b)(i): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 425(2)(b)(ii): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).

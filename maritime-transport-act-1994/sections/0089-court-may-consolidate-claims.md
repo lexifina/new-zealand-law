@@ -1,11 +1,7 @@
 # Section 89: Court may consolidate claims
 
-- **(1)** Where 2 or more claims are made or expected against any person who is alleged to have incurred liability in respect of any claim of a kind referred to in section 86(2), that person may apply to the High Court to have the claims consolidated.
+*[repealed]*
 
-- **(2)** On any such application, the court may—
+## History
 
-  - **(a)** determine the amount of the applicant’s liability, and distribute that amount rateably among the several claimants; and
-
-  - **(b)** stay any other proceedings pending in the same or any other court in relation to the same matter; and
-
-  - **(c)** proceed in such manner and give such directions relating to the joining or excluding of interested persons as parties, the giving of security, the payments of costs, or otherwise, as the court thinks just.
+- Section 89: repealed, on 23 October 2013, by section 30 of the Maritime Transport Amendment Act 2013 (2013 No 84).

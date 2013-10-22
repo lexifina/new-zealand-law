@@ -2,7 +2,7 @@
 
 Before making any rule under this Act, the Minister shall—
 
-- **(a)** publish a notice of his or her intention to make the rule in each of the daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively, and publish the notice in the *Gazette*; and
+- **(a)** publish a notice of his or her intention to make the rule in the *Gazette*, and any other media the Minister considers appropriate; and
 
 - **(b)** give interested persons a reasonable time, which shall be specified in the notice published under paragraph (a), to make submissions on the proposal; and
 
@@ -10,4 +10,5 @@ Before making any rule under this Act, the Minister shall—
 
 ## History
 
+- Section 446(a): replaced, on 23 October 2013, by section 78 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 446(c): amended, on 9 June 1999, by section 35 of the Maritime Transport Amendment Act 1999 (1999 No 68).

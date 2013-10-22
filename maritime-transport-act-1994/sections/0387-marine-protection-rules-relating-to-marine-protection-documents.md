@@ -34,8 +34,12 @@
 
 - **(3)** The requirements, standards, and application procedure for each marine protection document and the maximum period for which each document may be issued or recognised, as the case may be, shall be prescribed by the marine protection rules.
 
-- **(4)** The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance policy, bond, or other form of financial security for the Director to issue a certificate of insurance under section 363 or section 364.
+- **(4)** The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance policy, bond, or other form of financial security for the Director to issue a certificate of insurance under section 363 or 385H.
 
 - **(5)** Subject to any marine protection rules, a marine protection document may be issued or a document may be recognised as a marine protection document, as the case may be, by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
 - **(6)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+
+## History
+
+- Section 387(4): amended, on 23 October 2013, by section 63 of the Maritime Transport Amendment Act 2013 (2013 No 84).

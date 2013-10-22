@@ -1,8 +1,12 @@
 # Section 423: Infringement notices
 
-- **(1)** Where the Director, or any person duly authorised by the Director, observes a person committing an infringement offence or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be issued to that person by the Director or the authorised person.
+- **(1)** The Director, any person duly authorised by the Director, any harbourmaster, or any enforcement officer appointed under section 33G, may issue an infringement notice to any person if he or she—
 
-- **(1A)** An infringement notice for an infringement offence against section 200B may be issued by the Director, a person duly authorised by the Director, a constable, or a person duly authorised by the regional council or other local authority in whose region or district the offence was committed.
+  - **(a)** observes the person committing an infringement offence; or
+
+  - **(b)** has reasonable cause to believe the person is committing or has committed an infringement offence.
+
+- **(1A)** An infringement notice for an infringement offence against section 200B may be issued by the Director, a person duly authorised by the Director, a constable, a harbourmaster, or a person duly authorised by the regional council or other local authority in whose region or district the offence was committed.
 
 - **(2)** An infringement notice may be served—
 
@@ -38,6 +42,8 @@
 
 ## History
 
+- Section 423(1): replaced, on 23 October 2013, by section 72(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 423(1A): inserted, on 19 December 1998, by section 6 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 423(1A): amended, on 23 October 2013, by section 72(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 423(1A): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 423(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

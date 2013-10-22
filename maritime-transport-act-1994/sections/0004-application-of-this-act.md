@@ -23,3 +23,9 @@
   - **(a)** any person may apply to the High Court for a declaration that the Crown has contravened that provision; and
 
   - **(b)** if satisfied beyond reasonable doubt that the Crown has contravened that provision, the court may make a declaration to that effect.
+
+- **(4)** Except where the context otherwise requires, where this Act applies to ships, it applies to New Zealand ships wherever they may be.
+
+## History
+
+- Section 4(4): inserted, on 23 October 2013, by section 6 of the Maritime Transport Amendment Act 2013 (2013 No 84).

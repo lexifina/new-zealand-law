@@ -8,6 +8,8 @@ The Minister may from time to time make marine protection rules for all or any o
 
 - **(c)** specifying the substances that are not to be noxious liquid substances for the purposes of section 225:
 
+- **(ca)** specifying the substances that are hazardous substances other than oil for the purposes of section 247:
+
 - **(d)** specifying things and substances that are to be included as marine protection products for the purposes of section 225:
 
 - **(e)** prescribing requirements for the design and construction of ships and other real or personal property for which a marine protection document is required:
@@ -45,3 +47,7 @@ The Minister may from time to time make marine protection rules for all or any o
 - **(l)** prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in New Zealand continental waters:
 
 - **(m)** prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships.
+
+## History
+
+- Section 388(ca): inserted, on 23 October 2013, by section 64 of the Maritime Transport Amendment Act 2013 (2013 No 84).

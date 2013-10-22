@@ -1,6 +1,6 @@
 # Section 254: Instructions under this Part that conflict with other instructions
 
-- **(1)** If a harbourmaster or any other person gives, under the Local Government Act 1974 or any navigation bylaws, instructions (**harbourmaster’s instructions**) that conflict with instructions given by the Director under section 248 or section 249 (**Director’s instructions**), the Director’s instructions prevail.
+- **(1)** If a harbourmaster or any other person gives, under Part 3A or any navigation bylaws, instructions (**harbourmaster’s instructions**) that conflict with instructions given by the Director under section 248 or section 249 (**Director’s instructions**), the Director’s instructions prevail.
 
 - **(2)** If the Director becomes aware of any conflict between any Director’s instructions and any harbourmaster’s instructions, the Director shall, as soon as practicable, advise the person who has made the harbourmaster’s instructions of the conflict, and that person shall immediately upon being so advised withdraw those instructions or alter them so as to remove the conflict.
 
@@ -15,6 +15,7 @@
 ## History
 
 - Section 254(1): substituted, on 9 June 1999, by section 26(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 254(1): amended, on 23 October 2013, by section 50 of the Maritime Transport Amendment Act 2013 (2013 No  84).
 - Section 254(2): amended, on 9 June 1999, by section 26(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 254(3): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 254(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -14,7 +14,7 @@
 
   - **(e)** board a ship, craft, or seaplane, give directions for the purposes of this section to the person appearing to be in charge, and require that person to give his or her name and address:
 
-  - **(f)** exercise any power that a harbourmaster may exercise for the purposes of navigation safety under the Local Government Act 1974.
+  - **(f)** exercise any power that a harbourmaster may exercise for the purposes of ensuring maritime safety under Part 3A.
 
 - **(3)** The exercise of any power conferred by subsection (2) does not prevent an enforcement officer or any other person from taking any further action against a person under some other provision of this Act or under any other enactment.
 
@@ -41,5 +41,6 @@
 ## History
 
 - Section 200B: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 200B(2)(f): amended, on 23 October 2013, by section 39 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 200B(6)(a): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
 - Section 200B(6)(a): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).

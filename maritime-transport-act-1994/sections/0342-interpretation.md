@@ -2,7 +2,7 @@
 
 In this Part, unless the context otherwise requires,—
 
-**Civil Liability Convention** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
+**Civil Liability Convention** or **CLC** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
 **CLC owner** means,—
 
@@ -38,7 +38,7 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 **oil tanker** means a ship carrying oil in bulk as cargo
 
-**pollution damage** means damage or loss of any kind and—
+**pollution damage** means damage or loss of any kind caused by or resulting from the escape or discharge of a harmful substance from a ship and —
 
 - **(a)** includes the cost of any reasonable preventive measures taken to prevent or reduce pollution damage and any damage or loss occurring as a result of those measures; and
 
@@ -54,11 +54,9 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 **regulated New Zealand ship** means a regulated oil tanker or a regulated ship that is a New Zealand ship
 
-**regulated offshore installation** means any offshore installation of a kind specified by regulations made under section 394
-
 **regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council
 
-**regulated ship** means any ship, other than a regulated oil tanker, of a kind specified by regulations made under section 394
+**regulated ship** means a New Zealand or foreign ship of 400 gross tonnage or more other than a regulated oil tanker
 
 **tonnage**, in relation to any ship,—
 
@@ -68,8 +66,12 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 ## History
 
+- Section 342 *Civil Liability Convention*: amended, on 23 October 2013, by section 54(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 *CLC ship*: substituted, on 25 June 1999, by section 3(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 *harmful substance*: inserted, on 25 June 1999, by section 3(2) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 *oil*: substituted, on 25 June 1999, by section 3(3) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 *pollution damage*: substituted, on 25 June 1999, by section 3(4) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342 *pollution damage*: amended, on 23 October 2013, by section 54(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 *regulated offshore installation*: repealed, on 23 October 2013, by section 54(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 *regulated ship*: replaced, on 23 October 2013, by section 54(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 *tonnage* paragraph (b): substituted, on 25 June 1999, by section 3(5) of the Maritime Transport Amendment Act 1998 (1998 No 53).

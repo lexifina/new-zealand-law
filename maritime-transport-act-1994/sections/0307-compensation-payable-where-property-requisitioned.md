@@ -8,4 +8,8 @@
 
 - **(2)** Where the New Zealand Oil Pollution Fund does not have sufficient resources to pay the whole or any part of any compensation payable under subsection (1), the Crown may, but is not obliged to, pay the compensation that the Fund is unable to pay.
 
-- **(3)** The Crown, and the Authority on behalf of the New Zealand Oil Pollution Fund, may recover as pollution damages under section 345 or section 356 any compensation paid under this section.
+- **(3)** The Crown, and the Authority on behalf of the New Zealand Oil Pollution Fund, may recover as pollution damages under section 345 or section 385C any compensation paid under this section.
+
+## History
+
+- Section 307(3): amended, on 23 October 2013, by section 52 of the Maritime Transport Amendment Act 2013 (2013 No 84).

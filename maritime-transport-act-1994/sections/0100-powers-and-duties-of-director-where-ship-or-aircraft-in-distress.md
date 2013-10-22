@@ -20,9 +20,9 @@
 
 - **(4)** Every person commits an offence who—
 
-  - **(a)** wilfully disobeys the lawful direction of a Director; or
+  - **(a)** wilfully disobeys the lawful direction of the Director; or
 
-  - **(b)** refuses without reasonable cause to comply with any lawful requisition or demand made by a Director under this section.
+  - **(b)** refuses without reasonable cause to comply with any lawful requisition or demand made by the Director under this section.
 
 - **(5)** No power conferred by this section shall be exercised so as to conflict with the exercise of a power, or any lawful directions given, by—
 
@@ -53,8 +53,8 @@
 - Section 100(2): repealed, on 9 June 1999, by section 14(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 100(3): amended, on 9 June 1999, by section 14(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 100(3)(a): amended, on 9 June 1999, by section 14(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 100(4)(a): amended, on 9 June 1999, by section 14(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 100(4)(b): amended, on 9 June 1999, by section 14(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 100(4)(a): amended, on 23 October 2013, by section 32 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 100(4)(b): amended, on 23 October 2013, by section 32 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 100(5)(c): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 100(5)(d): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 100(5)(e): repealed, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).

@@ -46,6 +46,10 @@
 
   - **(tb)** regulating the conduct of ships in New Zealand waters or the conduct of ships in any defined part of New Zealand waters, for the purpose of securing safe navigation in those waters:
 
+  - **(tc)** prescribing standards and requirements for port and harbour safety:
+
+  - **(td)** prescribing ship traffic separation and management schemes:
+
   - **(u)** prescribing or providing for such matters as may be necessary—
 
     - **(i)** to enable New Zealand to become a party to any international convention, protocol, or agreement relating to maritime transport:
@@ -76,7 +80,15 @@
 
   - **(zb)** any other matter contemplated by a provision of this Act.
 
-- **(2)** Without limiting anything in subsection (1), rules under this section may apply to river rafts and other manually-powered water craft and to their operators, crew, and passengers.
+- **(2)** Without limiting anything in subsection (1), rules made under this section may apply to—
+
+  - **(a)** river rafts:
+
+  - **(b)** other manually powered water craft:
+
+  - **(c)** water craft solely powered by sail:
+
+  - **(d)** the operators, crew, and passengers of river rafts, other manually powered water craft, and water craft solely powered by sail.
 
 ## History
 
@@ -85,6 +97,8 @@
 - Section 36(1)(t): substituted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 36(1)(ta): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 36(1)(tb): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)(tc): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)(td): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 36(1)(v): substituted, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(w): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(x): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -92,4 +106,4 @@
 - Section 36(1)(z): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(za): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(zb): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(2): added, on 9 June 1999, by section 4(4) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(2): replaced, on 23 October 2013, by section 9(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

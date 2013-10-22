@@ -18,21 +18,23 @@
 
 - **(2)** Without limiting the general provisions of subsection (1), the Director may suspend any maritime document, or the recognition of any document as a maritime document, relating to the use of any ship, or maritime product, or impose conditions in respect of any such document, if he or she considers that there is reasonable doubt as to the seaworthiness of the ship or as to the quality or safety of the maritime product to which the document relates.
 
-- **(3)** Unless the suspension or the imposition of conditions is extended under subsection (4) or remains in force by virtue of subsection (5A), the suspension of a maritime document, the suspension of recognition of a document as a maritime document, or the imposition of conditions under this section remains in force until—
+- **(3)** A suspension, or imposition of conditions, under subsection (1) or (2) remains in force until the earliest of the following:
 
-  - **(a)** the close of the 14th day after the date of the imposition of the suspension or conditions; or
+  - **(a)** the Director makes an adverse decision under section 51:
 
-  - **(b)** the Director decides what action (if any) under subsection (4) or section 51 is to be taken,—
+  - **(b)** in the case of the imposition of conditions, the conditions no longer apply:
 
-  whichever happens first.
+  - **(c)** in the case of the absence of conditions, the close of the 14th day after the date of the suspension.
 
-- **(4)** Before the expiry of the 14-day period referred to in subsection (3)(a), the Director may, on the grounds set out in subsection (1) for action the Director may take under that subsection, do 1 or more of the following:
+- **(4)** On the grounds set out in subsection (1), the Director may,—
 
-  - **(a)** extend the period of a suspension, or the period during which conditions apply, by a specified further period:
+  - **(a)** despite subsection (3)(b) and before the period for a condition expires,—
 
-  - **(b)** impose, vary, or lift conditions:
+    - **(i)** impose, vary, or lift the condition; or
 
-  - **(c)** suspend the maritime document, or recognition of the document as a maritime document, for a specified period.
+    - **(ii)** extend the period during which the condition applies for a further specified period:
+
+  - **(b)** despite subsection (3)(c) and before the 14-day period expires, extend the period of the suspension for a further specified period.
 
 - **(5)** When a maritime document or recognition of a document as a maritime document is suspended or a maritime document is made subject to conditions under this section, the holder of the document or recognition must immediately produce the maritime document or the document of recognition to the Director, and—
 
@@ -48,7 +50,7 @@
 
 ## History
 
-- Section 43(3): substituted, on 9 June 1999, by section 5 of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 43(4): substituted, on 9 June 1999, by section 5 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 43(3): replaced, on 23 October 2013, by section 13 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 43(4): replaced, on 23 October 2013, by section 13 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 43(5): substituted, on 9 June 1999, by section 5 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 43(5A): inserted, on 9 June 1999, by section 5 of the Maritime Transport Amendment Act 1999 (1999 No 68).

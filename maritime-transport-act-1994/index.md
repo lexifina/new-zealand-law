@@ -88,6 +88,75 @@
 - [Section 32: Duty to assist persons in danger and to respond to distress calls](sections/0032-duty-to-assist-persons-in-danger-and-to-respond-to-distress-calls.md)
 - [Section 33: Reporting of dangers to navigation](sections/0033-reporting-of-dangers-to-navigation.md)
 
+### Part 3A: Local regulation of maritime activity
+
+> Part 3A: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+- [Section 33A: Application of this Part](sections/0033a-application-of-this-part.md)
+- [Section 33B: Interpretation](sections/0033b-interpretation.md)
+- [Section 33C: Functions of regional councils](sections/0033c-functions-of-regional-councils.md)
+
+*Harbourmasters*
+
+- [Section 33D: Regional councils to appoint harbourmasters](sections/0033d-regional-councils-to-appoint-harbourmasters.md)
+- [Section 33E: Functions of harbourmasters](sections/0033e-functions-of-harbourmasters.md)
+- [Section 33F: Harbourmasters' general powers](sections/0033f-harbourmasters-general-powers.md)
+
+*Enforcement*
+
+- [Section 33G: Enforcement officers, Police, and authorised regional council officials](sections/0033g-enforcement-officers-police-and-authorised-regional-council-officials.md)
+- [Section 33H: Powers of entry](sections/0033h-powers-of-entry.md)
+
+*Councils may carry out harbour works*
+
+- [Section 33I: Councils may carry out harbour works](sections/0033i-councils-may-carry-out-harbour-works.md)
+
+*Wrecks*
+
+- [Section 33J: Removal of wrecks by regional council](sections/0033j-removal-of-wrecks-by-regional-council.md)
+- [Section 33K: Removal of wrecks by Director](sections/0033k-removal-of-wrecks-by-director.md)
+- [Section 33L: Removal of abandoned ships](sections/0033l-removal-of-abandoned-ships.md)
+
+*Navigation bylaws*
+
+- [Section 33M: Navigation bylaws](sections/0033m-navigation-bylaws.md)
+- [Section 33N: Offences relating to navigation bylaws](sections/0033n-offences-relating-to-navigation-bylaws.md)
+- [Section 33O: Infringement offences relating to navigation bylaws](sections/0033o-infringement-offences-relating-to-navigation-bylaws.md)
+- [Section 33P: Infringement notices](sections/0033p-infringement-notices.md)
+- [Section 33Q: Entitlement to infringement fees](sections/0033q-entitlement-to-infringement-fees.md)
+
+*Fees and charges*
+
+- [Section 33R: Fees and charges](sections/0033r-fees-and-charges.md)
+
+*Port operations*
+
+- [Section 33S: Responsibilities of port operators for maritime safety](sections/0033s-responsibilities-of-port-operators-for-maritime-safety.md)
+- [Section 33T: Inspections and audits of port operations](sections/0033t-inspections-and-audits-of-port-operations.md)
+- [Section 33U: Prohibition or conditions on use or operation of port facilities](sections/0033u-prohibition-or-conditions-on-use-or-operation-of-port-facilities.md)
+- [Section 33V: Dangerous activity at commercial port](sections/0033v-dangerous-activity-at-commercial-port.md)
+
+*Miscellaneous*
+
+- [Section 33W: Crown harbours and facilities](sections/0033w-crown-harbours-and-facilities.md)
+- [Section 33X: Delegation or transfer of council's responsibilities](sections/0033x-delegation-or-transfer-of-council-s-responsibilities.md)
+
 ### Part 4: Further regulation of maritime activity
 
 
@@ -96,6 +165,7 @@
 - [Section 34: Maritime rules relating to maritime documents](sections/0034-maritime-rules-relating-to-maritime-documents.md)
 - [Section 35: Application for maritime document](sections/0035-application-for-maritime-document.md)
 - [Section 36: Maritime rules relating to other matters](sections/0036-maritime-rules-relating-to-other-matters.md)
+- [Section 36A: Power of Governor-General to make maritime rules](sections/0036a-power-of-governor-general-to-make-maritime-rules.md)
 - [Section 37: Power of Director to make emergency maritime rules](sections/0037-power-of-director-to-make-emergency-maritime-rules.md)
 - [Section 38: Contravention of emergency maritime rule](sections/0038-contravention-of-emergency-maritime-rule.md)
 
@@ -104,9 +174,41 @@
 - [Section 39: Matters to be taken into account in making maritime rules](sections/0039-matters-to-be-taken-into-account-in-making-maritime-rules.md)
 - [Section 40: Further provisions relating to rules](sections/0040-further-provisions-relating-to-rules.md)
 
+### Part 4A: Regulation of alcohol consumption by seafarers
+
+> Part 4A: inserted, on 23 October 2013, by section 12 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+- [Section 40A: Interpretation](sections/0040a-interpretation.md)
+- [Section 40B: Seafarers not to exceed specified alcohol limits](sections/0040b-seafarers-not-to-exceed-specified-alcohol-limits.md)
+- [Section 40C: Contravention of specified breath or blood-alcohol limit](sections/0040c-contravention-of-specified-breath-or-blood-alcohol-limit.md)
+- [Section 40D: Failure or refusal to remain at specified place or to accompany enforcement officer](sections/0040d-failure-or-refusal-to-remain-at-specified-place-or-to-accompany-enforc.md)
+- [Section 40E: Failure or refusal to permit blood specimen to be taken](sections/0040e-failure-or-refusal-to-permit-blood-specimen-to-be-taken.md)
+- [Section 40F: Defences](sections/0040f-defences.md)
+- [Section 40G: Blood test fee](sections/0040g-blood-test-fee.md)
+- [Section 40H: Who must undergo breath screening test](sections/0040h-who-must-undergo-breath-screening-test.md)
+- [Section 40I: Who must undergo evidential breath test](sections/0040i-who-must-undergo-evidential-breath-test.md)
+- [Section 40J: Seafarer may be required to undergo further evidential breath test if initial test fails to produce result](sections/0040j-seafarer-may-be-required-to-undergo-further-evidential-breath-test-if.md)
+- [Section 40K: Right to elect blood test](sections/0040k-right-to-elect-blood-test.md)
+- [Section 40L: Who must give blood specimen at places other than hospital or surgery](sections/0040l-who-must-give-blood-specimen-at-places-other-than-hospital-or-surgery.md)
+- [Section 40M: Who must give blood specimen in hospital or surgery](sections/0040m-who-must-give-blood-specimen-in-hospital-or-surgery.md)
+- [Section 40N: Procedure for dealing with blood specimens](sections/0040n-procedure-for-dealing-with-blood-specimens.md)
+- [Section 40O: Certificates in proceedings](sections/0040o-certificates-in-proceedings.md)
+- [Section 40P: Certificates of compliance for evidential breath-testing devices](sections/0040p-certificates-of-compliance-for-evidential-breath-testing-devices.md)
+- [Section 40Q: Presumptions relating to blood specimens](sections/0040q-presumptions-relating-to-blood-specimens.md)
+- [Section 40R: Presumptions relating to alcohol-testing](sections/0040r-presumptions-relating-to-alcohol-testing.md)
+- [Section 40S: Circumstances in which certificate not admissible in proceedings](sections/0040s-circumstances-in-which-certificate-not-admissible-in-proceedings.md)
+- [Section 40T: Power to stop and board ships](sections/0040t-power-to-stop-and-board-ships.md)
+- [Section 40U: Arrest of seafarers for alcohol-related offences](sections/0040u-arrest-of-seafarers-for-alcohol-related-offences.md)
+- [Section 40V: Enforcement officer may prevent seafarers from returning to duty](sections/0040v-enforcement-officer-may-prevent-seafarers-from-returning-to-duty.md)
+- [Section 40W: Evidential status of certain muster lists, or other official records, from ships](sections/0040w-evidential-status-of-certain-muster-lists-or-other-official-records-fr.md)
+
 ### Part 5: Powers and duties of Director of Maritime New Zealand in relation to maritime activity
 
 > Part 5 heading: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+
+> Heading: replaced, on 23 October 2013, by section 15 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: amended, on 23 October 2013, by section 18 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 > Heading: inserted, on 9 June 1999, by section 8 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
@@ -125,14 +227,15 @@
 - [Section 50: Criteria for fit and proper person](sections/0050-criteria-for-fit-and-proper-person.md)
 - [Section 51: Notice to persons affected by proposed adverse decisions](sections/0051-notice-to-persons-affected-by-proposed-adverse-decisions.md)
 
-*Suspension of seafarers from employment*
+*Suspension of persons from work*
 
-- [Section 52: Suspension from employment](sections/0052-suspension-from-employment.md)
-- [Section 53: Suspended persons not to be employed](sections/0053-suspended-persons-not-to-be-employed.md)
+- [Section 52: Suspension from work](sections/0052-suspension-from-work.md)
+- [Section 53: Suspended persons not to work or be employed](sections/0053-suspended-persons-not-to-work-or-be-employed.md)
 
-*Inspection, detention, and rectification*
+*Inspection, investigation, detention, and rectification*
 
 - [Section 54: Inspections and audits](sections/0054-inspections-and-audits.md)
+- [Section 54A: Power of Director to investigate holder of maritime document](sections/0054a-power-of-director-to-investigate-holder-of-maritime-document.md)
 - [Section 55: Detention, etc, of ships and maritime products](sections/0055-detention-etc-of-ships-and-maritime-products.md)
 - [Section 56: Costs of detention, etc](sections/0056-costs-of-detention-etc.md)
 
@@ -170,11 +273,15 @@
 - [Section 65A: Proceeding without pilot contrary to maritime rules or direction given under section 60A](sections/0065a-proceeding-without-pilot-contrary-to-maritime-rules-or-direction-given.md)
 - [Section 66: Effect of breach of maritime rule](sections/0066-effect-of-breach-of-maritime-rule.md)
 - [Section 67: Communicating false information affecting safety](sections/0067-communicating-false-information-affecting-safety.md)
+- [Section 67A: Offence for submerged load lines](sections/0067a-offence-for-submerged-load-lines.md)
+- [Section 67B: Other offences](sections/0067b-other-offences.md)
 
 *Offences in relation to maritime document*
 
 - [Section 68: Acting without necessary maritime document](sections/0068-acting-without-necessary-maritime-document.md)
 - [Section 69: Applying for maritime document while disqualified](sections/0069-applying-for-maritime-document-while-disqualified.md)
+- [Section 69A: Acting in breach of maritime documents](sections/0069a-acting-in-breach-of-maritime-documents.md)
+- [Section 69B: Knowingly employing seafarers without maritime documents](sections/0069b-knowingly-employing-seafarers-without-maritime-documents.md)
 
 *Other offences*
 
@@ -204,17 +311,21 @@
 
 - [Section 82: Continuation of Maritime Appeal Authority](sections/0082-continuation-of-maritime-appeal-authority.md)
 
-### Part 7: Liability of ship owners and others
+### Part 7: Limitation of liability for maritime claims
+
+> Part 7 heading: replaced, on 23 October 2013, by section 22 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 - [Section 83: Application of this Part](sections/0083-application-of-this-part.md)
 - [Section 84: Interpretation](sections/0084-interpretation.md)
-- [Section 85: Persons entitled to limitation of liability under this Part](sections/0085-persons-entitled-to-limitation-of-liability-under-this-part.md)
+- [Section 84A: LLMC Convention as amended by LLMC Protocol to have force of law](sections/0084a-llmc-convention-as-amended-by-llmc-protocol-to-have-force-of-law.md)
+- [Section 85: Persons entitled to limitation of liability under this Part](sections/0085-persons-entitled-to-limitation-of-liability-under-this-part.md) *(repealed)*
 - [Section 86: Claims subject to limitation of liability](sections/0086-claims-subject-to-limitation-of-liability.md)
 - [Section 87: Calculation of limits of liability](sections/0087-calculation-of-limits-of-liability.md)
+- [Section 87A: Governor-General may notify amended limits](sections/0087a-governor-general-may-notify-amended-limits.md)
 - [Section 88: Units of account](sections/0088-units-of-account.md)
-- [Section 89: Court may consolidate claims](sections/0089-court-may-consolidate-claims.md)
-- [Section 90: Part owners to account in respect of damages](sections/0090-part-owners-to-account-in-respect-of-damages.md)
-- [Section 91: Release of ship where security given](sections/0091-release-of-ship-where-security-given.md)
+- [Section 89: Court may consolidate claims](sections/0089-court-may-consolidate-claims.md) *(repealed)*
+- [Section 90: Part owners to account in respect of damages](sections/0090-part-owners-to-account-in-respect-of-damages.md) *(repealed)*
+- [Section 91: Release of ship where security given](sections/0091-release-of-ship-where-security-given.md) *(repealed)*
 
 ### Part 8: Liability where 2 or more ships involved
 
@@ -403,6 +514,8 @@
 
 ### Part 14: General provisions relating to shipping
 
+> Heading: replaced, on 23 October 2013, by section 34 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
 > Heading: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 
 > Heading: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
@@ -420,15 +533,15 @@
 
 - [Section 190: Information services](sections/0190-information-services.md)
 
-*Fees and charges*
+*Maritime levies*
 
-- [Section 191: Marine safety charges](sections/0191-marine-safety-charges.md)
-- [Section 192: Exemptions from marine safety charges](sections/0192-exemptions-from-marine-safety-charges.md)
-- [Section 193: Power to appoint agents to collect marine safety charges](sections/0193-power-to-appoint-agents-to-collect-marine-safety-charges.md)
-- [Section 194: Power of agent of ship, etc, to retain marine safety charges out of other money](sections/0194-power-of-agent-of-ship-etc-to-retain-marine-safety-charges-out-of-othe.md)
-- [Section 195: Recovery in certain cases where marine safety charges not paid](sections/0195-recovery-in-certain-cases-where-marine-safety-charges-not-paid.md)
-- [Section 196: Issue of receipt for marine safety charge](sections/0196-issue-of-receipt-for-marine-safety-charge.md)
-- [Section 197: Detention of ship where marine safety charges not paid or receipt not produced](sections/0197-detention-of-ship-where-marine-safety-charges-not-paid-or-receipt-not.md)
+- [Section 191: Maritime levies](sections/0191-maritime-levies.md)
+- [Section 192: Exemptions from maritime levies](sections/0192-exemptions-from-maritime-levies.md)
+- [Section 193: Power to appoint agents to collect maritime levies](sections/0193-power-to-appoint-agents-to-collect-maritime-levies.md)
+- [Section 194: Power of agent of ship, etc, to retain maritime levies out of other money](sections/0194-power-of-agent-of-ship-etc-to-retain-maritime-levies-out-of-other-mone.md)
+- [Section 195: Recovery in certain cases where maritime levies not paid](sections/0195-recovery-in-certain-cases-where-maritime-levies-not-paid.md)
+- [Section 196: Issue of receipt for maritime levy](sections/0196-issue-of-receipt-for-maritime-levy.md)
+- [Section 197: Detention of ship where maritime levies not paid or receipt not produced](sections/0197-detention-of-ship-where-maritime-levies-not-paid-or-receipt-not-produc.md)
 
 *Coastal shipping*
 
@@ -505,6 +618,7 @@
 
 - [Section 232: Director may require provision of financial security](sections/0232-director-may-require-provision-of-financial-security.md)
 - [Section 233: Rectification of hazardous conditions](sections/0233-rectification-of-hazardous-conditions.md)
+- [Section 233A: Power to prohibit transfer of oil or noxious liquid substance](sections/0233a-power-to-prohibit-transfer-of-oil-or-noxious-liquid-substance.md)
 - [Section 234: Precautionary measures in the event of transfer of oil or noxious liquid substance](sections/0234-precautionary-measures-in-the-event-of-transfer-of-oil-or-noxious-liqu.md)
 - [Section 235: Powers of investigation of Director](sections/0235-powers-of-investigation-of-director.md)
 - [Section 235A: Additional powers of Director](sections/0235a-additional-powers-of-director.md)
@@ -518,6 +632,7 @@
 - [Section 240: Failure to notify arrival of ship carrying oil or noxious liquid substance](sections/0240-failure-to-notify-arrival-of-ship-carrying-oil-or-noxious-liquid-subst.md)
 - [Section 241: Failure to notify transfer of oil or noxious liquid substance from or to ships](sections/0241-failure-to-notify-transfer-of-oil-or-noxious-liquid-substance-from-or.md)
 - [Section 242: Failure to comply with requirement of Director](sections/0242-failure-to-comply-with-requirement-of-director.md)
+- [Section 242A: Failure to comply with prohibitions](sections/0242a-failure-to-comply-with-prohibitions.md)
 
 *Defences*
 
@@ -526,7 +641,7 @@
 *Penalties*
 
 - [Section 244: Penalties in respect of sections 237, 238, 239, and 242](sections/0244-penalties-in-respect-of-sections-237-238-239-and-242.md)
-- [Section 245: Penalties in respect of sections 240 and 241](sections/0245-penalties-in-respect-of-sections-240-and-241.md)
+- [Section 245: Penalties in respect of sections 240, 241, and 242A](sections/0245-penalties-in-respect-of-sections-240-241-and-242a.md)
 - [Section 246: Amount of fine or other monetary penalty recoverable from agent](sections/0246-amount-of-fine-or-other-monetary-penalty-recoverable-from-agent.md)
 
 ### Part 20: Protection of marine environment from hazardous ships, structures, and offshore operations
@@ -695,6 +810,8 @@
 
 ### Part 25: Civil liability for pollution of marine environment
 
+> Heading: repealed, on 23 October 2013, by section 56 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
 - [Section 342: Interpretation](sections/0342-interpretation.md)
 - [Section 343: Ownership of CLC Ship](sections/0343-ownership-of-clc-ship.md)
 
@@ -703,7 +820,7 @@
 - [Section 344: Liability to the Crown and marine agencies for costs of cleaning up pollution](sections/0344-liability-to-the-crown-and-marine-agencies-for-costs-of-cleaning-up-po.md)
 - [Section 345: Liability of shipowners for pollution damage](sections/0345-liability-of-shipowners-for-pollution-damage.md)
 - [Section 346: Liability for unattributable pollution damage from ships](sections/0346-liability-for-unattributable-pollution-damage-from-ships.md)
-- [Section 347: Maximum amount of liability of shipowners for pollution damage](sections/0347-maximum-amount-of-liability-of-shipowners-for-pollution-damage.md)
+- [Section 347: Limits of liability of CLC shipowners for oil pollution damage](sections/0347-limits-of-liability-of-clc-shipowners-for-oil-pollution-damage.md)
 - [Section 348: Defences to shipowner’s liability for pollution damage](sections/0348-defences-to-shipowners-liability-for-pollution-damage.md)
 - [Section 349: Reduction of shipowner’s liability for pollution damage where contributory negligence](sections/0349-reduction-of-shipowners-liability-for-pollution-damage-where-contribut.md)
 - [Section 350: Proceedings against third parties in respect of pollution from ships](sections/0350-proceedings-against-third-parties-in-respect-of-pollution-from-ships.md)
@@ -714,24 +831,24 @@
 
 *Liability for pollution from marine structures and operations*
 
-- [Section 355: Liability to the Crown and marine agencies for costs of cleaning up pollution](sections/0355-liability-to-the-crown-and-marine-agencies-for-costs-of-cleaning-up-po.md)
-- [Section 356: Liability for pollution damage from marine operations and structures](sections/0356-liability-for-pollution-damage-from-marine-operations-and-structures.md)
-- [Section 357: Liability for unattributable pollution damage from marine structures and operations](sections/0357-liability-for-unattributable-pollution-damage-from-marine-structures-a.md)
-- [Section 358: Defences in respect of liability for pollution damage from marine structures and operations](sections/0358-defences-in-respect-of-liability-for-pollution-damage-from-marine-stru.md)
-- [Section 359: Reduction of liability of owner of marine structure or person in charge of marine operations where contributory negligence](sections/0359-reduction-of-liability-of-owner-of-marine-structure-or-person-in-charg.md)
-- [Section 360: Proceedings against third parties in respect of pollution from marine structures or operations](sections/0360-proceedings-against-third-parties-in-respect-of-pollution-from-marine.md)
+- [Section 355: Liability to the Crown and marine agencies for costs of cleaning up pollution](sections/0355-liability-to-the-crown-and-marine-agencies-for-costs-of-cleaning-up-po.md) *(repealed)*
+- [Section 356: Liability for pollution damage from marine operations and structures](sections/0356-liability-for-pollution-damage-from-marine-operations-and-structures.md) *(repealed)*
+- [Section 357: Liability for unattributable pollution damage from marine structures and operations](sections/0357-liability-for-unattributable-pollution-damage-from-marine-structures-a.md) *(repealed)*
+- [Section 358: Defences in respect of liability for pollution damage from marine structures and operations](sections/0358-defences-in-respect-of-liability-for-pollution-damage-from-marine-stru.md) *(repealed)*
+- [Section 359: Reduction of liability of owner of marine structure or person in charge of marine operations where contributory negligence](sections/0359-reduction-of-liability-of-owner-of-marine-structure-or-person-in-charg.md) *(repealed)*
+- [Section 360: Proceedings against third parties in respect of pollution from marine structures or operations](sections/0360-proceedings-against-third-parties-in-respect-of-pollution-from-marine.md) *(repealed)*
 
 *General provisions in respect of liability for pollution damage*
 
 - [Section 361: Time for bringing proceedings](sections/0361-time-for-bringing-proceedings.md)
-- [Section 362: Part 7 not to affect liability under this Part](sections/0362-part-7-not-to-affect-liability-under-this-part.md)
+- [Section 362: Part 7 not to affect liability under this Part](sections/0362-part-7-not-to-affect-liability-under-this-part.md) *(repealed)*
 
 *Mandatory insurance for certain ships and offshore installations*
 
 - [Section 363: Certain ships to have certificates of insurance](sections/0363-certain-ships-to-have-certificates-of-insurance.md)
-- [Section 364: Regulated offshore installations to have certificates of insurance](sections/0364-regulated-offshore-installations-to-have-certificates-of-insurance.md)
+- [Section 364: Regulated offshore installations to have certificates of insurance](sections/0364-regulated-offshore-installations-to-have-certificates-of-insurance.md) *(repealed)*
 - [Section 365: Production of certificate of insurance](sections/0365-production-of-certificate-of-insurance.md)
-- [Section 366: Rights of third parties against insurers of regulated oil tankers, regulated ships, and regulated offshore installations](sections/0366-rights-of-third-parties-against-insurers-of-regulated-oil-tankers-regu.md)
+- [Section 366: Rights of third parties against insurers of regulated oil tankers and regulated ships](sections/0366-rights-of-third-parties-against-insurers-of-regulated-oil-tankers-and.md)
 - [Section 367: Offences](sections/0367-offences.md)
 
 *Miscellaneous*
@@ -772,6 +889,27 @@
 
 - [Section 385: Levies on oil imports](sections/0385-levies-on-oil-imports.md)
 
+### Part 26A: Civil liability for pollution of marine environment from marine structures
+
+> Part 26A: inserted, on 23 October 2013, by section 62 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+> Heading: inserted, on 23 October 2013, by section 62 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+- [Section 385A: Interpretation](sections/0385a-interpretation.md)
+- [Section 385B: Liability to the Crown and marine agencies for costs of cleaning up pollution](sections/0385b-liability-to-the-crown-and-marine-agencies-for-costs-of-cleaning-up-po.md)
+
+*Liability for pollution from marine structures and operations*
+
+- [Section 385C: Liability for pollution damage from marine structures and operations](sections/0385c-liability-for-pollution-damage-from-marine-structures-and-operations.md)
+- [Section 385D: Liability for unattributable pollution damage from marine structures and operations](sections/0385d-liability-for-unattributable-pollution-damage-from-marine-structures-a.md)
+- [Section 385E: Defences in respect of liability for pollution damage from marine structures and operations](sections/0385e-defences-in-respect-of-liability-for-pollution-damage-from-marine-stru.md)
+- [Section 385F: Reduction of liability of owner of marine structure or person in charge of marine operations where contributory negligence](sections/0385f-reduction-of-liability-of-owner-of-marine-structure-or-person-in-charg.md)
+- [Section 385G: Proceedings against third parties in respect of pollution damage from marine structures or operations](sections/0385g-proceedings-against-third-parties-in-respect-of-pollution-damage-from.md)
+- [Section 385H: Regulated offshore installations to have certificates of insurance](sections/0385h-regulated-offshore-installations-to-have-certificates-of-insurance.md)
+- [Section 385I: Production of certificate of insurance](sections/0385i-production-of-certificate-of-insurance.md)
+- [Section 385J: Rights of third parties against insurers of regulated offshore installations](sections/0385j-rights-of-third-parties-against-insurers-of-regulated-offshore-install.md)
+- [Section 385K: Offence](sections/0385k-offence.md)
+
 ### Part 27: Making of marine protection rules and regulations and taking of other measures to protect marine environment
 
 
@@ -782,6 +920,7 @@
 - [Section 388: Marine protection rules in relation to harmful and other substances](sections/0388-marine-protection-rules-in-relation-to-harmful-and-other-substances.md)
 - [Section 389: Marine protection rules in relation to waste or other matter](sections/0389-marine-protection-rules-in-relation-to-waste-or-other-matter.md)
 - [Section 390: Marine protection rules in relation to marine oil spills and other matters](sections/0390-marine-protection-rules-in-relation-to-marine-oil-spills-and-other-mat.md)
+- [Section 390A: Power of Governor-General to make marine protection rules](sections/0390a-power-of-governor-general-to-make-marine-protection-rules.md)
 - [Section 391: Power of Director to make emergency marine protection rules](sections/0391-power-of-director-to-make-emergency-marine-protection-rules.md)
 - [Section 392: Matters to be taken into account in making marine protection rules](sections/0392-matters-to-be-taken-into-account-in-making-marine-protection-rules.md)
 - [Section 393: Further provisions relating to marine protection rules](sections/0393-further-provisions-relating-to-marine-protection-rules.md)
@@ -815,7 +954,7 @@
 
 - [Section 404: Obstruction of persons duly authorised by Director](sections/0404-obstruction-of-persons-duly-authorised-by-director.md)
 - [Section 405: Failure to maintain accurate records](sections/0405-failure-to-maintain-accurate-records.md)
-- [Section 406: Communicating false or insufficient information](sections/0406-communicating-false-or-insufficient-information.md)
+- [Section 406: Communicating fraudulent, misleading, or false information](sections/0406-communicating-fraudulent-misleading-or-false-information.md)
 - [Section 407: Penalties](sections/0407-penalties.md)
 
 *General provisions in respect of offences*
@@ -844,7 +983,7 @@
 
 - [Section 424: Rights of appeal](sections/0424-rights-of-appeal.md)
 - [Section 425: Procedure](sections/0425-procedure.md)
-- [Section 426: Decision of Director to continue in force pending appeal](sections/0426-decision-of-director-to-continue-in-force-pending-appeal.md)
+- [Section 426: Decision of Director or harbourmaster to continue in force pending appeal](sections/0426-decision-of-director-or-harbourmaster-to-continue-in-force-pending-app.md)
 - [Section 427: Appeal to High Court on question of law](sections/0427-appeal-to-high-court-on-question-of-law.md)
 - [Section 428: Further appeal to Court of Appeal](sections/0428-further-appeal-to-court-of-appeal.md)
 
@@ -882,16 +1021,18 @@
 *Regulations*
 
 - [Section 445: Regulations for fees and charges](sections/0445-regulations-for-fees-and-charges.md)
+- [Section 445A: Text of certain marine protection conventions](sections/0445a-text-of-certain-marine-protection-conventions.md)
 
 *Provisions in respect of rules under this Act*
 
 - [Section 446: Procedure for making of rules by Minister](sections/0446-procedure-for-making-of-rules-by-minister.md)
+- [Section 446A: Procedure for making of rules by Governor-General](sections/0446a-procedure-for-making-of-rules-by-governor-general.md)
 - [Section 447: Procedure for making of emergency rules by Director](sections/0447-procedure-for-making-of-emergency-rules-by-director.md)
 - [Section 448: Provisions in respect of rules generally](sections/0448-provisions-in-respect-of-rules-generally.md)
 - [Section 449: Notification of emergency rules in certain circumstances](sections/0449-notification-of-emergency-rules-in-certain-circumstances.md)
 - [Section 450: Other provisions in respect of emergency rules](sections/0450-other-provisions-in-respect-of-emergency-rules.md)
 - [Section 451: Further general provisions in respect of rules](sections/0451-further-general-provisions-in-respect-of-rules.md)
-- [Section 452: Incorporation in rules of material by reference](sections/0452-incorporation-in-rules-of-material-by-reference.md)
+- [Section 452: Incorporation by reference](sections/0452-incorporation-by-reference.md)
 
 *Powers of entry*
 
@@ -961,3 +1102,5 @@
 - [Schedule 5: The Amended Hague Rules](schedules/0005-the-amended-hague-rules.md)
 - [Schedule 6: International Convention on Salvage, 1989](schedules/0006-international-convention-on-salvage-1989.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)
+- [Schedule 8: Convention on the Limitation of Liability for Maritime Claims (1976)](schedules/0008-convention-on-the-limitation-of-liability-for-maritime-claims-1976.md)
+- [Schedule 9: Protocol of 1996 to Amend the Convention on the Limitation of Liability for Maritime Claims (1976)](schedules/0009-protocol-of-1996-to-amend-the-convention-on-the-limitation-of-liabilit.md)

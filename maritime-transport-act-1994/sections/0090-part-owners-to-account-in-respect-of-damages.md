@@ -1,3 +1,7 @@
 # Section 90: Part owners to account in respect of damages
 
-All sums paid for or on account of any loss or damage in respect of which the liability of owners is limited under this Part, and all costs incurred in relation to that loss or damage, may be brought into account among those part owners of the same ship who are jointly and severally liable in the same manner as money disbursed for the use of that ship.
+*[repealed]*
+
+## History
+
+- Section 90: repealed, on 23 October 2013, by section 30 of the Maritime Transport Amendment Act 2013 (2013 No 84).

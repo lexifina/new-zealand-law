@@ -1,8 +1,8 @@
 # Section 39: Matters to be taken into account in making maritime rules
 
-- **(1)** The maritime rules made by the Minister and the emergency maritime rules made by the Director shall not be inconsistent with international standards relating to maritime safety, and the health and welfare of seafarers, to the extent adopted by New Zealand.
+- **(1)** Maritime rules and emergency maritime rules shall not be inconsistent with international standards relating to maritime safety, and the health and welfare of seafarers, to the extent adopted by New Zealand.
 
-- **(2)** In making any maritime rule, the Minister or the Director, as the case may be, shall have regard to, and shall give such weight as he or she considers appropriate in each case to, the following:
+- **(2)** In making any maritime rule, the Minister, the Governor-General, or the Director, as the case may be, shall have regard to, and shall give such weight as he or she considers appropriate in each case to, the following:
 
   - **(a)** the recommended international practices relating to maritime safety and to the health and welfare of seafarers:
 
@@ -28,10 +28,13 @@
 
   - **(g)** the international circumstances in respect of maritime safety:
 
-  - **(h)** such other matters as the Minister or the Director, as the case may be, considers appropriate in the circumstances.
+  - **(h)** such other matters as the Minister, the Governor-General, or the Director, as the case may be, considers appropriate in the circumstances.
 
 ## History
 
+- Section 39(1): amended, on 23 October 2013, by section 11(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 39(2): amended, on 23 October 2013, by section 11(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 39(2)(e): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 39(2)(f): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 39(2)(fa): inserted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 39(2)(h): amended, on 23 October 2013, by section 11(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

@@ -78,6 +78,14 @@
 
   **gross tonnage** or **gross tons**, in relation to a ship, means the gross tonnage of that ship determined or recognised in accordance with the provisions of this Act or any maritime rules
 
+  **harbour**—
+
+  - **(a)** means any natural or artificial harbour; and
+
+  - **(b)** includes any place in or at which ships can or do obtain shelter
+
+  **harbourmaster**, in relation to a port, a harbour, or other waters in a region, means any person appointed as a harbourmaster of that port or harbour, or those waters, under Part 3A
+
   **harm** means illness, injury, or both; and **to harm** and **harmed** have corresponding meanings
 
   **hazard** means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether or not arising or caused on board a ship) that is an actual or potential cause or source of harm; and **hazardous** has a corresponding meaning
@@ -124,6 +132,8 @@
 
   **nautical instruments and publications** means those instruments and publications (including computerised or electronic instruments and publications) used or intended to be used in the navigation of a ship
 
+  **navigation bylaws** means bylaws made (or deemed to have been made) under Part 3A
+
   **navigational aid** includes—
 
   - **(a)** any lightship and any floating or other light exhibited for the guidance of ships:
@@ -164,7 +174,7 @@
 
   - **(b)** in relation to a ship registered in any place outside New Zealand, means the registered owner of the ship:
 
-  - **(c)** in relation to a fishing ship, other than one to which paragraph (a) or paragraph (b) applies, means the person registered as the owner under section 57 of the Fisheries Act 1983:
+  - **(c)** in relation to a fishing ship, other than one to which paragraph (a) or paragraph (b) applies, means the person registered as the owner in the Fishing Vessel Register kept under section 98 of the Fisheries Act 1996:
 
   - **(d)** in relation to a ship to which paragraph (a) or paragraph (b) or paragraph (c) applies, where, by virtue of any charter or demise or for any other reason, the registered owner is not responsible for the management of the ship, includes the charterer or other person who is for the time being so responsible:
 
@@ -186,15 +196,43 @@
 
   - **(b)** part of any plant, the controls of any plant, and anything connected to any plant
 
-  **pleasure craft** means a ship that is used exclusively for the owner’s pleasure or as the owner’s residence, and is not offered or used for hire or reward; but does not include—
+  **pleasure craft**—
 
-  - **(a)** a ship that is provided for transport or sport or recreation by or on behalf of any institution, hotel, motel, place of entertainment, or other establishment or business:
+  - **(a)** means a ship that is not offered or used for hire or reward, and is used exclusively for—
 
-  - **(b)** a ship that is used on any voyage for pleasure if it is normally used or intended to be normally used as a fishing ship or for the carriage of passengers or cargo for hire or reward:
+    - **(i)** the owner's pleasure or as the owner's residence; or
 
-  - **(c)** a ship that is operated or provided by any club, incorporated society, trust, or business
+    - **(ii)** recreational purposes by—
 
-  **port** includes place and harbour
+      - **(A)** the members of a club that owns the ship:
+
+      - **(B)** the beneficiaries of a trust that owns the ship:
+
+      - **(C)** the members of an incorporated society that owns the ship; but
+
+  - **(b)** excludes a ship that is—
+
+    - **(i)** provided for transport, sport, or recreation by, or on behalf of, an institution, hotel, motel, place of entertainment, or other establishment or business:
+
+    - **(ii)** used on a voyage for pleasure if the ship is normally used, or intended to be normally used, as a fishing ship or for the carriage of passengers or cargo for hire or reward:
+
+    - **(iii)** operated or provided by—
+
+      - **(A)** a club, incorporated society, or trust for non-recreational purposes; or
+
+      - **(B)** a business
+
+  **port**—
+
+  - **(a)** means an area of land and water intended or designed to be used either wholly or partly for the berthing, departure, movement, and servicing of ships; and
+
+  - **(b)** includes any place in or at which ships can or do—
+
+    - **(i)** load or unload goods:
+
+    - **(ii)** embark or disembark passengers; and
+
+  - **(c)** also includes a harbour
 
   **prescribed** means prescribed by this Act or by regulations or rules made under this Act
 
@@ -210,11 +248,19 @@
 
   - **(a)** in the definition of the term employer and in the definition of the term seafarer, and in section 125(1), means any remuneration, recompense, or other payment for service (whether of money or money’s worth):
 
-  - **(b)** in the definition of the term pleasure craft,—
+  - **(b)** in the definition of pleasure craft,—
 
-    - **(i)** includes the payment (whether of money or money’s worth and whether directly or indirectly), to or for the benefit of the owner or master of a ship, of a contribution towards the expenses of a voyage by or on behalf of persons, or the owners of cargo, carried on board the ship during the voyage; but
+    - **(i)** includes the payment (whether of money or money's worth and whether directly or indirectly) of a contribution towards the expenses of a voyage—
 
-    - **(ii)** does not include the payment of any such contributions exclusively by part owners of the ship or by persons engaged as bona fide crew members
+      - **(A)** to, or for the benefit of, the owner or master of a ship:
+
+      - **(B)** by or on behalf of persons carried, or the owners of cargo carried, on board the ship during the voyage; but
+
+    - **(ii)** does not include the payment of contributions for the use of a ship exclusively for recreational purposes by—
+
+      - **(A)** an owner of the ship; or
+
+      - **(B)** a member of a club, an incorporated society, or a trust that owns the ship
 
   **rules** includes maritime rules and marine protection rules
 
@@ -290,12 +336,18 @@
 - Section 2(1) *Authority*: substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *demise charter*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) *Director*: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) *harbour*: repealed, on 9 June 1999, by section 2 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 2(1) *harbour*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) *harbourmaster*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *Ministry*: substituted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *navigation bylaws*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *New Zealand-based operator*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) *New Zealand national*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 2(1) *owner* paragraph (c): amended, on 23 October 2013, by section 5(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) *pleasure craft*: replaced, on 23 October 2013, by section 5(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) *port*: replaced, on 23 October 2013, by section 5(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) *reward* paragraph (b): replaced, on 23 October 2013, by section 5(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *Secretary*: inserted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *significant hazard*: repealed, on 5 May 2003, by section 35(1)(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *territorial sea of New Zealand* or *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).

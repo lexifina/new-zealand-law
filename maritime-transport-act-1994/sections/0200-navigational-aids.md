@@ -12,6 +12,8 @@
 
   - **(c)** inspect any navigational aid or property related to any navigational aid.
 
+- **(3A)** A regional council may erect, place, and maintain navigational aids in its region in accordance with section 33I.
+
 - **(4)** Any person who is authorised by the Director for that purpose either generally or specially may inspect and examine any navigational aid that is under the management of an operator, and may for that purpose enter, with such assistants as he or she may deem necessary, any such navigational aid and any premises and property that is appurtenant to the navigational aid.
 
 - **(5)** An operator who operates a port must, as and when required by the Director, do such of the following in or for that port as the Director may require:
@@ -33,3 +35,4 @@
 ## History
 
 - Section 200: substituted, on 9 June 1999, by section 21 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 200(3A): inserted, on 23 October 2013, by section 38 of the Maritime Transport Amendment Act 2013 (2013 No 84).

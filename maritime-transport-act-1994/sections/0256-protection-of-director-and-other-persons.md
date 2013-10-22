@@ -10,6 +10,9 @@
 
 - **(2)** Section 121 of the Crown Entities Act 2004 does not limit this section.
 
+- **(3)** Nothing in subsection (1) affects the liability of any person under section 344, 345, or 346.
+
 ## History
 
 - Section 256(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 256(3): inserted, on 23 October 2013, by section 51 of the Maritime Transport Amendment Act 2013 (2013 No 84).

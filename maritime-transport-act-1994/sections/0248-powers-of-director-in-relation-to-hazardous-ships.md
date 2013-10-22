@@ -31,3 +31,9 @@
     - **(iii)** render assistance to a ship assisting a ship that, in the opinion of the Director, is a hazardous ship:
 
     - **(iv)** assist in operations for the cleaning up and control of a harmful substance.
+
+- **(5)** For the purposes of this section, **ship** excludes any installation, device, or offshore drilling unit engaged in the exploration and exploitation of the resources of the seabed and ocean floor and subsoil of the ocean floor.
+
+## History
+
+- Section 248(5): inserted, on 23 October 2013, by section 48 of the Maritime Transport Amendment Act 2013 (2013 No 84).

@@ -26,7 +26,7 @@
 
   - **(i)** navigational aid installations:
 
-  - **(j)** such other persons, ships, maritime products, maritime related services, facilities, and equipment as may be operated or engaged or used in New Zealand waters or in support of the maritime system.
+  - **(j)** such other persons, ships, maritime products, maritime-related services, facilities, and equipment as may be operated or engaged or used in New Zealand waters or in support of the maritime system.
 
 - **(2)** The requirements, standards, and application procedure for each maritime document, and the maximum period for which each document may be issued or recognised, as the case may be, shall be prescribed by maritime rules.
 
@@ -37,4 +37,5 @@
 ## History
 
 - Section 34(1)(b): amended, on 9 June 1999, by section 3(a) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 34(1)(j): amended, on 23 October 2013, by section 8 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 34(1)(j): amended, on 9 June 1999, by section 3(b) of the Maritime Transport Amendment Act 1999 (1999 No 68).

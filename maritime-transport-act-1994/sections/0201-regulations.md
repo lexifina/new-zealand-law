@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** prescribing those breaches of maritime rules that constitute offences against this Act:
+  - **(a)** prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute offences against this Act:
 
-  - **(b)** prescribing those breaches of maritime rules that constitute infringement offences against this Act:
+  - **(b)** prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute infringement offences against this Act:
 
   - **(c)** prescribing the penalty for each offence prescribed under paragraph (a) which,—
 
@@ -24,4 +24,6 @@
 
 ## History
 
+- Section 201(1)(a): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 201(1)(b): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 201(1)(d): amended, on 19 December 1998, by section 3 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).

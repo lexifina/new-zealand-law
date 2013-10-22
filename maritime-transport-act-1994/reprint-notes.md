@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Maritime Transport Amendment Act 2013
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Search and Surveillance Act 2012 (2012 No 24): sections 279, 280
@@ -61,8 +63,6 @@ Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): sect
 Maritime Transport Amendment Act 2000
 
 Maritime Transport Amendment Act 1999
-
-Local Government Amendment Act (No 2) 1999 (1999 No 24): section 10
 
 Maritime Transport Amendment Act (No 2) 1998
 

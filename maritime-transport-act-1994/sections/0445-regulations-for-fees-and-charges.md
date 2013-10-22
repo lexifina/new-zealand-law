@@ -18,10 +18,18 @@
 
   - **(c)** prescribe, or provide for the fixing of, charges for reimbursement of travelling time, accommodation and other expenses:
 
-  - **(d)** providing for the refund, waiver, or rebate or enabling the refund, waiver, or rebate, of any fee or charge, or both:
+  - **(d)** provide for the refund, waiver, or rebate or enable the refund, waiver, or rebate, of any fee or charge, or both:
 
-  - **(e)** fixing, or enabling the fixing, of a date by which any fee or charge is to be paid:
+  - **(e)** fix, or allow the fixing, of a date by which any fee or charge is to be paid:
 
-  - **(f)** providing, or enabling the fixing of, a discount for early payment of any fee or charge as a penalty for late payment, or both:
+  - **(f)** provide for, or allow the fixing of, a discount for early payment of any fee or charge as a penalty for late payment, or both:
 
-  - **(g)** prescribing any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
+  - **(g)** prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
+
+## History
+
+- Section 445(3)(d): amended, on 23 October 2013, by section 76(1)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(d): amended, on 23 October 2013, by section 76(1)(b) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(e): amended, on 23 October 2013, by section 76(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(f): amended, on 23 October 2013, by section 76(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(g): amended, on 23 October 2013, by section 76(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).

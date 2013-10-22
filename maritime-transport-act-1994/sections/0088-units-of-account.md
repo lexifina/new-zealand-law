@@ -1,19 +1,16 @@
 # Section 88: Units of account
 
-- **(1)** For the purposes of determining the monetary value of the number of units of account calculated in any case to be the relevant limit of liability under this Act,—
+- **(1)**
 
-  - **(a)** the units of account shall be converted to their monetary value according to the value of the New Zealand currency at the date on which the limitation fund is constituted, or payment is made on the claims, or satisfactory security for any such payment is given; and
-
-  - **(b)** the value of the New Zealand currency in terms of the special drawing right shall be treated as equal to such a sum in New Zealand currency as is fixed by the International Monetary Fund as being the equivalent of 1 special drawing right for—
-
-    - **(i)** the relevant date; or
-
-    - **(ii)** if no sum has been fixed for that date, the last preceding date for which a sum has been so fixed.
-
-- **(2)** For the purposes of subsection (1)(b), a certificate given by or on behalf of the Secretary to the Treasury stating—
+- **(2)** For the purposes of paragraph 1 of Article 8 of the LLMC Convention, a certificate given by or on behalf of the Secretary to the Treasury stating—
 
   - **(a)** that a particular sum in New Zealand currency has been fixed as the equivalent of 1 special drawing right for a particular date; or
 
   - **(b)** that no sum has been fixed for that date, and that a particular sum has been so fixed for the date most recently preceding a particular date,—
 
-  shall, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency for the purposes of subsection (1)(b).
+  shall, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency for the purposes of paragraph 1 of Article 8 of the LLMC Convention.
+
+## History
+
+- Section 88(1): repealed, on 23 October 2013, by section 29(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 88(2): amended, on 23 October 2013, by section 29(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

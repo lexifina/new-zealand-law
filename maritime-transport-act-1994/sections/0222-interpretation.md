@@ -26,8 +26,6 @@
 
   **Fund Convention** has the meaning given to it by section 370
 
-  **harbourmaster**, in relation to a port, includes any person appointed as a harbourmaster of that port and, where no such person has been appointed, means the regional council within whose region the port is located
-
   **harmful substance** has the meaning given to it by section 225
 
   **London Convention** has the meaning given to it by section 257
@@ -44,7 +42,7 @@
 
   - **(a)** any permit issued by the Director under section 262:
 
-  - **(b)** any certificate of insurance issued, recognised, or accepted by the Director under section 363 or section 364:
+  - **(b)** any certificate of insurance issued, recognised, or accepted by the Director under section 363 or 385H:
 
   - **(c)** any permit, certificate, licence, or other document issued or recognised by the Director under section 270 or any permit, certificate, licence, or other document issued by another person and accepted by the Director under section 271
 
@@ -80,7 +78,7 @@
 
   **offshore terminal** means any place in the sea where cargo is loaded or unloaded
 
-  **oil**, except in Parts 25 and 26, means petroleum in any form including crude oil, fuel oil, sludge, oil refuse, and refined products (other than petrochemicals that are subject to the provisions of Annex II of MARPOL); and includes any substance declared to be oil for the purposes of this definition by the marine protection rules
+  **oil**, except in Parts 25, 26, and 26A, means petroleum in any form including crude oil, fuel oil, sludge, oil refuse, and refined products (other than petrochemicals that are subject to the provisions of Annex II of MARPOL); and includes any substance declared to be oil for the purposes of this definition by the marine protection rules
 
   **oil transfer site** has the meaning given to it by section 281
 
@@ -155,6 +153,8 @@
 ## History
 
 - Section 222(1) *exclusive economic zone of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 222(1) *harbourmaster*: amended, on 9 June 1999, by section 24 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 222(1) *harbourmaster*: repealed, on 23 October 2013, by section 41(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *marine protection document* paragraph (b): amended, on 23 October 2013, by section 41(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *oil*: amended, on 23 October 2013, by section 41(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) *regional council* or *council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

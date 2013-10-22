@@ -1,13 +1,7 @@
 # Section 91: Release of ship where security given
 
-- **(1)** Where any ship or other property is arrested or seized in respect of a claim that appears to be one for which liability is limited by this Part, or security has been given to prevent or obtain release from any such arrest or seizure, the High Court may, on the application of the owner of the ship or other property or any other person having an interest in the ownership of the ship or other property, order the release of the ship, property, or security if the conditions specified in subsection (2) are met.
+*[repealed]*
 
-- **(2)** The conditions for the making of an order under subsection (1) are as follows:
+## History
 
-  - **(a)** that security of a kind that, in the opinion of the court, is satisfactory (in this section referred to as the guarantee) has previously been given, whether in New Zealand or elsewhere, in respect of the claim; and
-
-  - **(b)** that the court is satisfied—
-
-    - **(i)** that if the claim is established the amount of the guarantee will in fact be available to the claimant; and
-
-    - **(ii)** that the amount, either by itself or together with any further security that the court may require to be given, is at least equal to the maximum amount that may be allowed to the claimant in accordance with the provisions of sections 86 and 87.
+- Section 91: repealed, on 23 October 2013, by section 30 of the Maritime Transport Amendment Act 2013 (2013 No 84).

@@ -1,27 +1,19 @@
 # Section 84: Interpretation
 
-In this Part, unless the context otherwise requires,—
+- **(1)** In this Part,—
 
-**limitation of liability** means limitation of the aggregate amount of liability of any 1 or more persons in accordance with this Part
+  **LLMC Convention** means the Convention on the Limitation of Liability for Maritime Claims done at London on 19 November 1976, a copy of the English text of which is set out in Schedule 8
 
-**owner**, in relation to a ship,—
+  **LLMC Protocol** means the Protocol of 1996 to amend the LLMC Convention done at London on 2 May 1996, a copy of the English text of which is set out in Schedule 9.
 
-- **(a)** means every person who owns the ship or has any interest in the ownership of the ship:
+- **(2)** In the LLMC Convention and LLMC Protocol, **ship** or **seagoing ship**—
 
-- **(b)** in any case where the ship has been chartered, means the charterer:
+  - **(a)** means every description of vessel (including barges, lighters, and like vessels) used or intended to be used in navigation, however propelled; and
 
-- **(c)** in any case where the owner or charterer is not responsible for the navigation and management of the ship, includes every person who is responsible for the navigation and management of the ship
+  - **(b)** includes any structure (whether completed or not) launched and intended for use as a ship or part of a ship; and
 
-**salvage** includes all expenses properly incurred by the salvor in the performance of the salvage services
+  - **(c)** includes any ship used by or set aside for the New Zealand Defence Force.
 
-**salvage operations** or **salvage services** includes—
+## History
 
-- **(a)** operations in respect of the raising, removal, destruction, or rendering harmless of a ship which is sunk, wrecked, stranded, or abandoned, or of anything that is or has been on board such a ship:
-
-- **(b)** operations in respect of the removal, destruction, or rendering harmless of the cargo of a ship:
-
-- **(c)** measures taken in order to avert or minimise any loss or injury or damage in respect of which liability may be limited in accordance with this Part
-
-**salvor**, in relation to a ship, means every person rendering services directly connected with salvage operations carried out in relation to that ship
-
-**ship** means every description of vessel (including barges, lighters, and like vessels) used or intended to be used in navigation, however propelled; and includes any structure (whether completed or not) launched and intended for use as a ship or part of a ship; and also includes any ship used by or set aside for the New Zealand Defence Force.
+- Section 84: replaced, on 23 October 2013, by section 23 of the Maritime Transport Amendment Act 2013 (2013 No 84).
