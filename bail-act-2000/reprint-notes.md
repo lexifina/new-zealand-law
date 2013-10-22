@@ -18,6 +18,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Administration of Community Sentences and Orders Act 2013 (2013 No 88):
+Parts 1, 2
+
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): section 3(1)
 
 Bail Amendment Act 2013

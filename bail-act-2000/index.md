@@ -164,13 +164,14 @@
 
 > Subpart 4 heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
-- [Section 53: Granting of bail to appellant in custody pending appeal to District Court presided over by District Court Judge](sections/0053-granting-of-bail-to-appellant-in-custody-pending-appeal-to-district-co.md)
-- [Section 54: Granting of bail to appellant in custody pending appeal to High Court](sections/0054-granting-of-bail-to-appellant-in-custody-pending-appeal-to-high-court.md)
-- [Section 55: Granting of bail to appellant in custody pending appeal to Court of Appeal or Supreme Court](sections/0055-granting-of-bail-to-appellant-in-custody-pending-appeal-to-court-of-ap.md)
+- [Section 53: Granting of bail to appellant in custody or on home detention pending appeal to District Court presided over by District Court Judge](sections/0053-granting-of-bail-to-appellant-in-custody-or-on-home-detention-pending.md)
+- [Section 54: Granting of bail to appellant in custody or on home detention pending appeal to High Court](sections/0054-granting-of-bail-to-appellant-in-custody-or-on-home-detention-pending.md)
+- [Section 55: Granting of bail to appellant in custody or on home detention pending appeal to Court of Appeal or Supreme Court](sections/0055-granting-of-bail-to-appellant-in-custody-or-on-home-detention-pending.md)
 - [Section 56: Appeals on questions of law](sections/0056-appeals-on-questions-of-law.md)
 - [Section 57: Intermediate effects of appeal](sections/0057-intermediate-effects-of-appeal.md)
 - [Section 58: Time on bail pending appeal not to be taken as time served](sections/0058-time-on-bail-pending-appeal-not-to-be-taken-as-time-served.md)
-- [Section 59: Surrender of appellant released on bail](sections/0059-surrender-of-appellant-released-on-bail.md)
+- [Section 59: Surrender of appellant released on bail from sentence of imprisonment](sections/0059-surrender-of-appellant-released-on-bail-from-sentence-of-imprisonment.md)
+- [Section 60: Surrender of appellant released on bail from sentence of home detention](sections/0060-surrender-of-appellant-released-on-bail-from-sentence-of-home-detentio.md)
 
 ### Part 4: Bail when proceedings taken by way of indictment
 

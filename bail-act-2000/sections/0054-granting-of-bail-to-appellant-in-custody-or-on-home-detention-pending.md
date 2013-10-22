@@ -1,8 +1,12 @@
-# Section 54: Granting of bail to appellant in custody pending appeal to High Court
+# Section 54: Granting of bail to appellant in custody or on home detention pending appeal to High Court
 
-- **(1)** This section applies if a person is in custody under a conviction and is appealing the conviction or sentence, or both, to the High Court.
+- **(1)** This section applies if a person—
 
-- **(2)** If the appellant is in custody only under the conviction to which the appeal relates, the appellant is bailable at any time before the hearing of the appeal—
+  - **(a)** is in custody under a conviction or is subject to a sentence of home detention; and
+
+  - **(b)** is appealing the conviction or sentence, or both, to the High Court.
+
+- **(2)** If the appellant is in custody, or is subject to a sentence of home detention, only under the conviction to which the appeal relates, the appellant is bailable at any time before the hearing of the appeal—
 
   - **(a)** at the discretion of the District Court Judge who presided over the District Court whose determination is appealed against; or
 
@@ -14,11 +18,15 @@
 
 - **(5)** If an appellant is granted or refused bail under this section, or any decision is made under section 33(1) (as applied by subsection (4)) in respect of any appellant, the provisions of sections 44 and 45, as far as they are applicable and with all necessary modifications, apply as if the appellant were a defendant who had been granted or, as the case may be, refused bail.
 
-- **(6)** For the purposes of this section, an appellant is not deemed to be in custody only under the conviction to which the appeal relates if a direction has been given under section 83 of the Sentencing Act 2002 that another sentence or term of imprisonment is to follow the sentence imposed on that conviction, and the appellant has not appealed against the conviction in respect of which that other sentence or term was imposed.
+- **(6)** Section 53(6) applies for the purposes of this section.
 
 - **(7)** If an appeal is filed on a question of law under subpart 8 of Part 6 of the Criminal Procedure Act 2011 and the appeal relates to a person's conviction, this section applies to the convicted person as it does to the appellant.
 
 ## History
 
 - Section 54: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 54 heading: amended, on 23 October 2013, by section 7(1) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 54(1): replaced, on 23 October 2013, by section 7(2) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 54(2): amended, on 23 October 2013, by section 7(3) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 54(4): amended, on 4 September 2013, by section 38 of the Bail Amendment Act 2013 (2013 No 66).
+- Section 54(6): replaced, on 23 October 2013, by section 7(4) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
