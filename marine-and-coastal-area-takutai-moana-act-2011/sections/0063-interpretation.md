@@ -24,7 +24,7 @@ In this section and in sections 64 and 65,—
 
   - **(v)** a port company (as defined in section 2(1) of the Port Companies Act 1988):
 
-  - **(vi)** a port operator (as defined in section 650J(6) of the Local Government Act 1974); and
+  - **(vi)** a port operator (as defined in Part 3A of the Maritime Transport Act 1994):
 
 - **(c)** reasonably necessary to—
 
@@ -79,3 +79,7 @@ In this section and in sections 64 and 65,—
   - **(vi)** emergency works described in section 330 of the Resource Management Act 1991
 
 **existing**, in relation to an activity, means an activity for which, before the effective date, any necessary resource consents have been granted, whether or not any or all of them have been given effect to before the effective date.
+
+## History
+
+- Section 63 *accommodated infrastructure* paragraph (b)(vi): replaced, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
