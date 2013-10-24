@@ -1,15 +1,11 @@
 # Section 67B: Penalty for offence of liberating wildlife
 
-A person convicted of an offence under section 56(4) (which relates to liberating wildlife) is liable,—
+Every person who commits an offence against section 56(1)(ab) is liable on conviction to,—
 
-- **(a)** in the case of an individual,—
+- **(a)** in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
 
-  - **(i)** to imprisonment for a term not exceeding 6 months; or
-
-  - **(ii)** to a fine not exceeding $100,000 plus a further fine not exceeding $5,000 for each head of wildlife in respect of which the offence is committed:
-
-- **(b)** in the case of a body corporate, to a fine not exceeding $200,000 plus a further fine not exceeding $10,000 for each head of wildlife in respect of which the offence is committed.
+- **(b)** in the case of a body corporate, a fine not exceeding $200,000.
 
 ## History
 
-- Section 67B: inserted, on 15 October 2000, by section 6 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67B: replaced, on 25 October 2013, by section 30 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

@@ -20,7 +20,7 @@
 
 - **(3)** Any prohibition or restriction imposed by a Proclamation under this section may be absolute or conditional, and the Proclamation may authorise the Minister or the Director-General to grant exemptions from any such prohibition or restriction.
 
-- **(4)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(3) who does any act that is prohibited by a Proclamation issued under this section, or fails to comply in any respect with any condition imposed in any such Proclamation.
+- **(4)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(5) who does any act that is prohibited by a Proclamation issued under this section, or fails to comply in any respect with any condition imposed in any such Proclamation.
 
 ## History
 
@@ -33,4 +33,5 @@
 - Section 14A(1) proviso paragraph (d): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 14A(1) proviso paragraph (e): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14A(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(4): amended, on 25 October 2013, by section 21 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 14A(4): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

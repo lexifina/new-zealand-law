@@ -60,7 +60,7 @@
 
   - **(we)** prescribing a fee or a scale of fees payable in respect of game bird habitat stamps and the basis on which such fees are payable; and prescribing the persons or bodies to whom such fees are payable:
 
-  - **(x)** prescribing fines not exceeding $2,000 for a breach of any such regulation.
+  - **(x)** prescribing fines not exceeding $5,000 for a breach of any such regulation.
 
 - **(2A)** Without limiting the power to make regulations under subsections (1) and (2), the Governor-General may from time to time, by Order in Council, make regulations for the following purposes:
 
@@ -68,9 +68,9 @@
 
   - **(b)** prescribing offences for breaches of any such regulations, and prescribing—
 
-    - **(i)** a fine not exceeding $5,000 in respect of any such offence; and
+    - **(i)** a fine not exceeding $10,000 in respect of any such offence; and
 
-    - **(ii)** in the case of a continuing offence, a further fine not exceeding $100 for every day on which the offence has continued.
+    - **(ii)** in the case of a continuing offence, a further fine not exceeding $1,000 for every day on which the offence has continued.
 
 - **(2B)** Without limiting the power to make regulations under subsections (1), (2), and (2A), the Governor-General may from time to time, by Order in Council, make regulations prescribing the scope and effect of licences to farm, breed, or sell, or capture or dispose of or convey or keep in captivity for the purposes of farming, breeding, or selling, any wildlife specified in Schedule 8, and any fees to be paid therefor, and providing for the issue of those licences and for the disposal of any fees for those licences.
 
@@ -114,10 +114,10 @@
 - Section 72(2)(wc): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wd): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(we): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 72(2)(x): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 72(2)(x): amended, on 25 October 2013, by section 34(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116).
-- Section 72(2A)(b)(i): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 72(2A)(b)(ii): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 72(2A)(b)(i): amended, on 25 October 2013, by section 34(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 72(2A)(b)(ii): amended, on 25 October 2013, by section 34(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(3A): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
 - Section 72(3B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

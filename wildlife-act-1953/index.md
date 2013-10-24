@@ -175,6 +175,7 @@
 - [Section 67F: Penalties for other offences](sections/0067f-penalties-for-other-offences.md)
 - [Section 67G: Sentence of community work](sections/0067g-sentence-of-community-work.md)
 - [Section 67H: Offenders also liable for loss or damage](sections/0067h-offenders-also-liable-for-loss-or-damage.md)
+- [Section 67I: Penalties for offences committed for commercial gain or reward](sections/0067i-penalties-for-offences-committed-for-commercial-gain-or-reward.md)
 - [Section 68: Conduct of proceedings and recovery of fines](sections/0068-conduct-of-proceedings-and-recovery-of-fines.md)
 - [Section 68A: Proceedings in respect of offences](sections/0068a-proceedings-in-respect-of-offences.md)
 - [Section 68AB: Mens rea and strict liability offences](sections/0068ab-mens-rea-and-strict-liability-offences.md)

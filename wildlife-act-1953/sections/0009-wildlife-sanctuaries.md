@@ -50,7 +50,7 @@
 
 - **(3)** Any prohibition or restriction imposed by an Order in Council under this section may be absolute or conditional, and the Order may authorise the Minister or the Director-General to grant exemptions from any such prohibition or restriction.
 
-- **(4)** Every person who does any act that is for the time being prohibited by an Order in Council issued under this section or fails to comply in any respect with any condition imposed in any such Order commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(3).
+- **(4)** Every person who does any act that is for the time being prohibited by an Order in Council issued under this section or fails to comply in any respect with any condition imposed in any such Order commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(7).
 
 - **(5)** Every person having any estate or interest in any land included without his consent in any wildlife sanctuary which is injuriously affected or damaged or reduced in value by its inclusion in the sanctuary shall be entitled to full compensation for the same from the Minister.
   All such claims for compensation shall, unless settled by agreement, be determined within the time and in the manner provided by the Public Works Act 1928, as in the case of land injuriously affected by a public work, and, subject to this section, the provisions of that Act relating to compensation shall, as far as they are applicable and with the necessary modifications, apply accordingly.
@@ -82,5 +82,6 @@
 - Section 9(3): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 9(4): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 9(4): amended, on 25 October 2013, by section 19 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 9(4): amended, on 24 May 2013, by section 4(3) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(4): amended, on 24 May 2013, by section 4(6) of the Wildlife Amendment Act 2013 (2013 No 18).

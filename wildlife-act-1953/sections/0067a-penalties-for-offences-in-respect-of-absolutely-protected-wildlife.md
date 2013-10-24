@@ -1,14 +1,10 @@
 # Section 67A: Penalties for offences in respect of absolutely protected wildlife
 
-- **(1)** A person convicted of an offence under any of the provisions listed in subsection (2) is liable,—
+- **(1)** Every person who commits an offence against any of the provisions listed in subsection (2) is liable on conviction to,—
 
-  - **(a)** in the case of an individual,—
+  - **(a)** in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
 
-    - **(i)** to imprisonment for a term not exceeding 6 months; or
-
-    - **(ii)** to a fine not exceeding $100,000 plus a further fine not exceeding $5,000 for each head of wildlife and egg of wildlife in respect of which the offence is committed:
-
-  - **(b)** in the case of a body corporate, to a fine not exceeding $200,000 plus a further fine not exceeding $10,000 for each head of wildlife and egg of wildlife in respect of which the offence is committed.
+  - **(b)** in the case of a body corporate, a fine not exceeding $200,000.
 
 - **(2)** The provisions are—
 
@@ -23,3 +19,4 @@
 ## History
 
 - Section 67A: inserted, on 15 October 2000, by section 6 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67A(1): replaced, on 25 October 2013, by section 29 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

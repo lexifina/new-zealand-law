@@ -24,7 +24,7 @@
 
 - **(1B)** Any prohibition or restriction under subsection (1A) may be absolute or conditional, and the Proclamation or notice may authorise the Minister or the Director-General to grant exemptions from the prohibition or restriction.
 
-- **(1C)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(3) who does any act that is for the time being prohibited by a Proclamation or notice under subsection (1A) or fails to comply in any respect with any condition imposed in any such Proclamation or notice.
+- **(1C)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(5) who does any act that is for the time being prohibited by a Proclamation or notice under subsection (1A) or fails to comply in any respect with any condition imposed in any such Proclamation or notice.
 
 - **(2)** Where a wildlife refuge has been declared under subsection (1), the Minister may authorise in writing the occupier of any land included in the wildlife refuge or any other person having the authority of the occupier—
 
@@ -42,7 +42,7 @@
 
 - **(3)** While any Proclamation or notice under subsection (1) remains in force, it shall not be lawful for any person, except as provided in subsection (2) or subsection (2A) or in subsection (2) of section 5 or pursuant to an authority granted under section 53 or section 54, to hunt or kill for any purpose, or molest, capture, disturb, harry, or worry any wildlife in the wildlife refuge, or to take, destroy, or disturb the nests, eggs, or spawn of any such wildlife, or for any person to bring onto the wildlife refuge or have in his possession or discharge in the wildlife refuge any firearm or explosive, or have in his possession or control in the wildlife refuge any dog or cat, or to do anything likely to cause any wildlife to leave the wildlife refuge.
 
-- **(3A)** Every person who contravenes subsection (3) commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(1).
+- **(3A)** Every person who contravenes subsection (3) commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(5).
 
 - **(4)** Notwithstanding anything in this Act or in any regulations under this Act, the performance in any wildlife refuge by any person of any act authorised by the Minister under subsection (2) shall not be deemed a breach of this Act.
 
@@ -67,6 +67,7 @@
 - Section 14(1B): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1B): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(1C): inserted, on 10 May 1956, by section 3 of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 14(1C): amended, on 25 October 2013, by section 20(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 14(1C): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 14(1C): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(2)(d): replaced, on 17 November 1964, by section 3(1) of the Wildlife Amendment Act 1964 (1964 No 63).
@@ -76,3 +77,4 @@
 - Section 14(3): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(3): amended, on 21 October 1959, by section 4(4) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 14(3A): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 14(3A): amended, on 25 October 2013, by section 20(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

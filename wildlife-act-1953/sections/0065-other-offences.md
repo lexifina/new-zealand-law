@@ -1,6 +1,6 @@
 # Section 65: Other offences
 
-- **(1)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(1) who—
+- **(1)** Every person commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(5) who—
 
   - **(a)** gives or agrees to give or offers to any ranger or to any officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council or to any person under the control of any ranger or of any officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council any gift or consideration as an inducement or reward for any act done or to be done, or any forbearance observed or to be observed, or any favour shown or to be shown, by that ranger, officer, servant, or person in or in relation to the exercise of any powers or the discharge of any duties vested in or imposed on that ranger, officer, servant, or person under this Act, or, who being a ranger or an officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council or a person under the control of any ranger or of any officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council, accepts or agrees to accept or solicits any such gift or consideration as aforesaid:
 
@@ -42,6 +42,7 @@
 
 ## History
 
+- Section 65(1): amended, on 25 October 2013, by section 26 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 65(1): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 65(1)(a): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 65(1)(b): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
