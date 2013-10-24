@@ -144,7 +144,10 @@
 - [Section 67: Proceedings in respect of offences](sections/0067-proceedings-in-respect-of-offences.md)
 - [Section 68: Time for filing charging document](sections/0068-time-for-filing-charging-document.md)
 - [Section 69: Presumptions relating to offences](sections/0069-presumptions-relating-to-offences.md)
-- [Section 70: Penalty for offences](sections/0070-penalty-for-offences.md)
+- [Section 69A: Penalties for certain offences](sections/0069a-penalties-for-certain-offences.md)
+- [Section 69B: Penalties for offences committed for commercial gain or reward](sections/0069b-penalties-for-offences-committed-for-commercial-gain-or-reward.md)
+- [Section 70: Penalties](sections/0070-penalties.md)
+- [Section 70A: Sentence of community work](sections/0070a-sentence-of-community-work.md)
 - [Section 71: Removal and disposal of abandoned boats and vehicles, and vehicles parked in prohibited places](sections/0071-removal-and-disposal-of-abandoned-boats-and-vehicles-and-vehicles-park.md)
 
 ### Part 8: Miscellaneous provisions

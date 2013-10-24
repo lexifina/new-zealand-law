@@ -26,9 +26,9 @@
 
   - **(l)** prescribing conditions upon which operators and pilots in command of aircraft may land and take off or set down, pick up, or recover within any park any person, livestock, carcass, or article of any description:
 
-  - **(m)** prescribing fines, not exceeding $500 in any one case, for the breach of any bylaw made under paragraphs (a) to (j):
+  - **(m)** prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraphs (a) to (j):
 
-  - **(n)** prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraph (k) or paragraph (l).
+  - **(n)** prescribing fines, not exceeding $10,000 in any one case, for the breach of any bylaw made under paragraphs (k) to (l).
 
 - **(2)** Bylaws may be made under subsection (1) in respect of parks generally, or in respect of any 1 or more of those parks.
 
@@ -37,3 +37,5 @@
 ## History
 
 - Section 56(1)(d): replaced, on 10 April 1990, by section 124 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 56(1)(m): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 56(1)(n): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
