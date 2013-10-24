@@ -173,8 +173,11 @@
 - [Section 100A: Removal of boats in certain circumstances](sections/0100a-removal-of-boats-in-certain-circumstances.md)
 - [Section 101: Proceedings in respect of offences](sections/0101-proceedings-in-respect-of-offences.md)
 - [Section 102: Evidence of offences](sections/0102-evidence-of-offences.md)
-- [Section 103: General penalty for offences](sections/0103-general-penalty-for-offences.md)
+- [Section 102A: Penalties for certain offences](sections/0102a-penalties-for-certain-offences.md)
+- [Section 102B: Penalties for offences committed for commercial gain or reward](sections/0102b-penalties-for-offences-committed-for-commercial-gain-or-reward.md)
+- [Section 103: Penalties](sections/0103-penalties.md)
 - [Section 104: Penalty for breach of bylaws](sections/0104-penalty-for-breach-of-bylaws.md)
+- [Section 104A: Sentence of community work](sections/0104a-sentence-of-community-work.md)
 - [Section 105: Application of fines](sections/0105-application-of-fines.md)
 
 *Bylaws*
