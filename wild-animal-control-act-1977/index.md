@@ -66,6 +66,8 @@
 - [Section 37: Proceedings for offences](sections/0037-proceedings-for-offences.md)
 - [Section 38: Presumptions and obligations in connection with hunting and killing](sections/0038-presumptions-and-obligations-in-connection-with-hunting-and-killing.md)
 - [Section 39: Penalties](sections/0039-penalties.md)
+- [Section 39A: Sentence of community work](sections/0039a-sentence-of-community-work.md)
+- [Section 39B: Penalties for offences committed for commercial gain or reward](sections/0039b-penalties-for-offences-committed-for-commercial-gain-or-reward.md)
 - [Section 40: Regulations](sections/0040-regulations.md)
 - [Section 41: Remuneration and travelling allowances for members of committees](sections/0041-remuneration-and-travelling-allowances-for-members-of-committees.md)
 - [Section 42: Financial provisions](sections/0042-financial-provisions.md)
