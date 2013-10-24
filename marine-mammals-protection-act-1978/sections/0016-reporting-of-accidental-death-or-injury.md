@@ -20,6 +20,10 @@
 
 - **(4)** Every person commits an offence against this Act who contravenes subsection (1) or subsection (2).
 
+- **(5)** Every person commits an offence against this Act who refuses or fails to furnish any information or particulars required by the Director-General under subsection (3A).
+
+- **(6)** Every person who commits an offence against this section is liable on conviction before a District Court Judge to a fine not exceeding $10,000.
+
 ## History
 
 - Section 16(1): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
@@ -30,3 +34,5 @@
 - Section 16(3)(a): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(3)(c): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(3A): inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 16(5): inserted, on 25 October 2013, by section 40 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 16(6): inserted, on 25 October 2013, by section 40 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
