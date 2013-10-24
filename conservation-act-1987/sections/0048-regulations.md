@@ -28,7 +28,7 @@
 
   - **(m)** authorising any conservation organisation to pay travelling and other expenses incurred by any of its members in the course of their duties as members of the organisation, if no such provision is made elsewhere in this Act:
 
-  - **(n)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act or any lawful direction or requirement made under this Act or any such regulations, and the amount of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $5,000 and, where the offence is a continuing one, a further amount not exceeding $50 for every day on which the offence has continued:
+  - **(n)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act or any lawful direction or requirement made under this Act or any such regulations, and the amount of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $5,000 and, where the offence is a continuing one, a further amount not exceeding $500 for every day on which the offence has continued:
 
   - **(o)** providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its due administration.
 
@@ -50,4 +50,5 @@
 
 - Section 48: substituted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 48(1)(m): amended, on 15 November 2000, by section 5 of the Conservation Amendment Act 2000 (2000 No 56).
+- Section 48(1)(n): amended, on 25 October 2013, by section 8 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 48(2): amended, on 25 November 1994, by section 22 of the Conservation Amendment Act 1994 (1994 No 108).

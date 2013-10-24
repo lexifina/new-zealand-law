@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
 
-  - **(a)** prescribing a time limit for the Minister or the applicant to do anything under Part 3B in relation to an application for a concession under Part 3B or another enactment that applies Part 3B, if Part 3B does not already prescribe a time limit for doing that thing:
+  - **(a)** prescribing a time limit for the Minister or the applicant to do anything under Part 3B in relation to an application for a concession under Part 3B or another enactment that applies Part 3B, if Part 3B does not already prescribe a time limit for doing that thing:
 
-  - **(b)** prescribing a time limit for the Director-General to satisfy the requirement of section 49(2)(c) or (d) in relation to an application for a concession under Part 3B or another enactment that applies Part 3B:
+  - **(b)** prescribing a time limit for the Director-General to satisfy the requirement of section 49(2)(c) or (d) in relation to an application for a concession under Part 3B or another enactment that applies Part 3B:
 
   - **(c)** providing for how a prescribed time limit may be extended (for example, at the Minister's discretion or by agreement between the Minister and the applicant):
 

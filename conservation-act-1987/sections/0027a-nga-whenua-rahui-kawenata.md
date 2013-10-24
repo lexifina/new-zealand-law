@@ -13,7 +13,7 @@
   - **(b)** a Nga Whenua Rahui kawenata under this section may be in perpetuity or for any specific term or may be in perpetuity subject to a condition that at agreed intervals of not less than 25 years the parties to the Nga Whenua Rahui kawenata shall review the objectives, conditions, and continuance of the Nga Whenua Rahui kawenata; and on such review the parties may mutually agree that the Nga Whenua Rahui kawenata shall be terminated, or the owner or lessee may terminate the Nga Whenua Rahui kawenata on giving such notice (being not less than 6 months) as may be agreed.
     The Crown shall have regard to the manawhenua of the owner or lessee in any such review:
 
-  - **(c)** while any Nga Whenua Rahui kawenata under this section remains in force, sections 36 to 43 and 44 to 47, as far as they are applicable and with the necessary modifications, but subject to the terms of the Nga Whenua Rahui kawenata, shall apply to the land affected thereby in all respects as if it were a conservation area, notwithstanding that the land or the interest of the lessee may be sold or otherwise disposed of:
+  - **(c)** while any Nga Whenua Rahui kawenata under this section remains in force, sections 36 to 43 and 43C to 47, as far as they are applicable and with the necessary modifications, but subject to the terms of the Nga Whenua Rahui kawenata, shall apply to the land affected thereby in all respects as if it were a conservation area, notwithstanding that the land or the interest of the lessee may be sold or otherwise disposed of:
 
   - **(d)** every such Nga Whenua Rahui kawenata shall run with and bind the land that is subject to the burden of the Nga Whenua Rahui kawenata, and shall be deemed to be an interest in land for the purposes of the Land Transfer Act 1952:
 
@@ -40,4 +40,5 @@
 ## History
 
 - Section 27A: inserted, on 24 March 1993, by section 3 of the Conservation Amendment Act 1993 (1993 No 9).
+- Section 27A(1)(c): amended, on 25 October 2013, by section 4 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 27A(4): substituted, on 25 November 1994, by section 21 of the Conservation Amendment Act 1994 (1994 No 108).
