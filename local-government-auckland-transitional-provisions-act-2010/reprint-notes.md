@@ -30,12 +30,12 @@ Local Government Act 2002 Amendment Act 2012 (2012 No 93): section 43
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): sections 27(4), 96(6)
-
-Taxation GST and Remedial Matters Act 2010 (2010 No 130): section 186
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): section 186
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): section 50
 
 Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): sections 5(2), 27(4), 96(6)
 
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): section 43(2)

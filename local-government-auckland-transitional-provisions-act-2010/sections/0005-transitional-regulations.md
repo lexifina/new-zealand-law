@@ -1,14 +1,6 @@
 # Section 5: Transitional regulations
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations to—
-
-  - **(a)** prescribe matters in respect of the initial structure and operation of the Auckland Council and its subsidiaries that may be in addition to or in place of the provisions of Part 1 or 2 of this Act:
-
-  - **(b)** provide that, subject to any conditions specified in the regulations, during a specified period or in specified circumstances, specified provisions of this Act or any other enactment referred to in Part 1 or 2 do not apply, or apply with modifications, to the Council and its subsidiaries:
-
-  - **(c)** extend the time for completing an action, a step, or a procedure that is required by or under Part 1 or 2 of this Act and that is not done or cannot be done by the time required:
-
-  - **(d)** make provision for a situation for which no or insufficient provision is made by or under Part 1 or 2 of this Act.
+- **(1)**
 
 - **(2)** Subsection (1) expires at the close of 31 October 2013.
 
@@ -40,7 +32,7 @@
 
 ## History
 
-- Section 5(1)(d): amended, on 4 September 2013, by section 5(1) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 5(1): expired, on 1 November 2013, by section 5(2).
 - Section 5(2): amended, on 4 September 2013, by section 5(2) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(3): amended, on 4 September 2013, by section 5(3) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(4): inserted, on 4 September 2013, by section 5(4) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
