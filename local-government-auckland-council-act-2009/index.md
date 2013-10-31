@@ -71,7 +71,8 @@
 
 - [Section 29: Application of Schedule 7 of Local Government Act 2002 to local boards and their members](sections/0029-application-of-schedule-7-of-local-government-act-2002-to-local-boards.md)
 - [Section 30: Code of conduct](sections/0030-code-of-conduct.md)
-- [Section 31: Delegations](sections/0031-delegations.md)
+- [Section 31: Delegations to local boards from governing body](sections/0031-delegations-to-local-boards-from-governing-body.md)
+- [Section 31A: Delegations by local boards](sections/0031a-delegations-by-local-boards.md)
 - [Section 32: Chief executive responsible for certain matters in relation to local boards](sections/0032-chief-executive-responsible-for-certain-matters-in-relation-to-local-b.md)
 - [Section 32A: Powers of Minister in relation to local board](sections/0032a-powers-of-minister-in-relation-to-local-board.md)
 - [Section 32B: Application of certain Acts to local boards](sections/0032b-application-of-certain-acts-to-local-boards.md)
