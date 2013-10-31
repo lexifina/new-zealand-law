@@ -4,7 +4,7 @@
 
 - **(2)** The maximum penalty, on conviction for an offence against subsection (1), is a fine not exceeding $500.
 
-- **(3)** For the purposes of this section, *public transport service* has the same meaning as in section 5 of the Land Transport Management Act 2003.
+- **(3)** For the purposes of this section, **public transport service** has the same meaning as in section 5 of the Land Transport Management Act 2003.
 
 ## History
 

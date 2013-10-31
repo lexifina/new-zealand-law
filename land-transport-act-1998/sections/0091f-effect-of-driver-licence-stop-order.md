@@ -1,0 +1,23 @@
+# Section 91F: Effect of driver licence stop order
+
+- **(1)** A driver licence stop order that is imposed on a defendant takes effect—
+
+  - **(a)** if the order is served personally on the defendant, immediately after the order is so served:
+
+  - **(b)** if the order is served, but is not served personally, on the defendant and the defendant posts or delivers the driver licence to an employee or agent of the Ministry of Justice, immediately after that employee or agent receives the defendant's driver licence.
+
+- **(2)** A driver licence stop order that is in effect continues in effect until it is cancelled under section 91G or terminated under section 91H.
+
+- **(3)** Throughout the time that a driver licence stop order is in effect,—
+
+  - **(a)** any driver licence held by the defendant on whom the order is imposed, including any limited licence held under section 105, is suspended; and
+
+  - **(b)** if the defendant on whom the order is imposed does not hold a current driver licence when the order takes effect, the defendant is disqualified from holding or obtaining a driver licence, including any limited licence under section 105; and
+
+  - **(c)** if the defendant's driver licence is suspended under paragraph (a), the defendant may not hold or obtain another driver licence, including any limited licence under section 105.
+
+- **(4)** The chief executive of the Ministry of Justice must notify the Agency and may notify the Commissioner of the driver licence stop order and of the date and time when it took effect.
+
+## History
+
+- Section 91F: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).

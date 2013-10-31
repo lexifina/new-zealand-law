@@ -4,4 +4,4 @@ Nothing in this Part prevents the Minister from appointing the Agency to be the 
 
 ## History
 
-- Section 271: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 271: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).

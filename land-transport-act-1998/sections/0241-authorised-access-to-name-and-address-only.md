@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 241: added, on 29 June 2009, by section 32(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 241: added, on 29 June 2009, by section 32(4) of the Land Transport Amendment Act 2009 (2009 No 17).

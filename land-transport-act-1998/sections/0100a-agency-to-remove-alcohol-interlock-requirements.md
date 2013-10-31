@@ -1,6 +1,6 @@
 # Section 100A: Agency to remove alcohol interlock requirements
 
-- **(1)** If orders have been made under section 65A(2) in respect of a person (the *applicant*), the Agency must make an order removing the requirements imposed by those orders, if satisfied that the applicant is a fit person to hold a driver licence, having regard to—
+- **(1)** If orders have been made under section 65A(2) in respect of a person (the **applicant**), the Agency must make an order removing the requirements imposed by those orders, if satisfied that the applicant is a fit person to hold a driver licence, having regard to—
 
   - **(a)** both of the following:
 

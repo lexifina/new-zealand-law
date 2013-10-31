@@ -12,7 +12,7 @@
 
 - **(2)** The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
 
-- **(3)** For the purposes of this section, *public place* has the meaning set out in section 22B(3).
+- **(3)** For the purposes of this section, **public place** has the meaning set out in section 22B(3).
 
 ## History
 

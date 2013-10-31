@@ -90,7 +90,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 ## History
 
-- Section 158(a)(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 158(a)(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 158(b)(vi)(A): amended, on 22 June 2005, by section 76(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(vii): substituted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)(viia): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

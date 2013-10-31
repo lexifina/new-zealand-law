@@ -1,6 +1,6 @@
 # Section 30: Driver licences are property of Agency and are to be surrendered in certain circumstances
 
-- **(1)** Driver licences are the property of the Agency and, except where section 19 applies, must be surrendered or forwarded to the Agency in accordance with subsections (2) to (4A).
+- **(1)** Driver licences are the property of the Agency and, except where section 19 or subsection (4B) applies, must be surrendered or forwarded to the Agency in accordance with subsections (2) to (4A).
 
 - **(2)** The holder of a driver licence must, immediately after receiving notice of the suspension or revocation, surrender his or her licence to the Agency if—
 
@@ -12,7 +12,7 @@
 
 - **(3A)** If an enforcement officer has suspended a person's driver licence in accordance with section 90(2), the person must immediately surrender his or her licence to the officer.
 
-- **(4)** A person who receives a driver licence under subsection (3), (3A), or (4A)(b) or (c) must immediately forward it to the Agency.
+- **(4)** A person who receives a driver licence under subsection (3), (3A), (4A)(b) or (c), or (4B) must immediately forward it to the Agency.
 
 - **(4A)** The holder of a driver licence must, if that licence is superseded by another driver licence, surrender that driver licence to—
 
@@ -21,6 +21,12 @@
   - **(b)** a person appointed by the Agency; or
 
   - **(c)** a constable.
+
+- **(4B)** A person on whom a driver licence stop order is imposed must,—
+
+  - **(a)** if the order is served in a way other than that described in section 91B(1)(a), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at a District Court:
+
+  - **(b)** if the order is served in the way described in section 91B(1)(a), surrender his or her driver licence to the employee or agent of the Ministry of Justice, or to the enforcement officer, who serves the order.
 
 - **(5)** The Agency must, subject to sections 82A, 83, and 105(6A) and as soon as practicable after being satisfied that a person is entitled to apply for and be granted a driver licence,—
 
@@ -36,16 +42,19 @@
 
 - Section 30 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30 heading: amended, on 22 June 2005, by section 17(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30(1): amended, on 1 November 2013, by section 5(1) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(1): amended, on 22 June 2005, by section 17(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 30(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3A): inserted, on 20 September 2007, by section 5(1) of the Land Transport Amendment Act 2007 (2007 No 66).
+- Section 30(4): amended, on 1 November 2013, by section 5(2) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4): amended, on 20 September 2007, by section 5(2) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 30(4A): inserted, on 22 June 2005, by section 17(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30(4A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 30(4B): inserted, on 1 November 2013, by section 5(3) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(5): substituted, on 10 May 2011, by section 14 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

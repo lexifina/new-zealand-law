@@ -152,5 +152,5 @@
 
 ## History
 
-- Section 269: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 269: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 269(1)(sa): inserted, on 1 December 2009, by section 36 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

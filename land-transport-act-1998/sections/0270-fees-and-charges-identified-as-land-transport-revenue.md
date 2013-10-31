@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 270: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 270: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).

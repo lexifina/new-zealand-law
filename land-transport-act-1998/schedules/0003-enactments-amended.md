@@ -2,19 +2,19 @@
 
 *Made under s 215(1)*
 
-### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
+### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Airport Authorities Act 1966 (1966 No 51) (RS Vol 17, p 1)
+### Airport Authorities Act 1966 (1966 No 51) (RS Vol 17, p 1)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Animals Protection Act 1960 (1960 No 30) (RS Vol 6, p 1)
+### Animals Protection Act 1960 (1960 No 30) (RS Vol 6, p 1)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Building Act 1991 (1991 No 150)
+### Building Act 1991 (1991 No 150)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -26,31 +26,31 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Conservation Act 1987 (1987 No 65) (RS Vol 36, p 1)
+### Conservation Act 1987 (1987 No 65) (RS Vol 36, p 1)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Criminal Justice Act 1985 (1985 No 120)
+### Criminal Justice Act 1985 (1985 No 120)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Education Act 1964 (1964 No 135) (RS Vol 34, p 355)
+### Education Act 1964 (1964 No 135) (RS Vol 34, p 355)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Electricity Act 1992 (1992 No 122)
+### Electricity Act 1992 (1992 No 122)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Estate and Gift Duties Act 1968 (1968 No 35) (RS Vol 28, p 341)
+### Estate and Gift Duties Act 1968 (1968 No 35) (RS Vol 28, p 341)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Gaming and Lotteries Act 1977 (1977 No 84) (RS Vol 33, p 17)
+### Gaming and Lotteries Act 1977 (1977 No 84) (RS Vol 33, p 17)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Gas Act 1992 (1992 No 124)
+### Gas Act 1992 (1992 No 124)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -58,11 +58,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
+### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Income Tax Act 1994 (1994 No 164)
+### Income Tax Act 1994 (1994 No 164)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -74,35 +74,35 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
+### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Machinery Act 1950 (1950 No 52) (RS Vol 18, p 409)
+### Machinery Act 1950 (1950 No 52) (RS Vol 18, p 409)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Motor Vehicle Dealers Act 1975 (1975 No 127) (RS Vol 5, p 749)
+### Motor Vehicle Dealers Act 1975 (1975 No 127) (RS Vol 5, p 749)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Motor Vehicle Securities Act 1989 (1989 No 14)
+### Motor Vehicle Securities Act 1989 (1989 No 14)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### National Parks Act 1980 (1980 No 66) (RS Vol 36, p 517)
+### National Parks Act 1980 (1980 No 66) (RS Vol 36, p 517)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### New Zealand Railways Corporation Act 1981 (1981 No 119)
+### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### New Zealand Walkways Act 1990 (1990 No 32) (RS Vol 36, p 583)
+### New Zealand Walkways Act 1990 (1990 No 32) (RS Vol 36, p 583)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Petroleum Demand Restraint Act 1981 (1981 No 12)
+### Petroleum Demand Restraint Act 1981 (1981 No 12)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -110,23 +110,23 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Public Works Act 1981 (1981 No 35)
+### Public Works Act 1981 (1981 No 35)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Reserves Act 1977 (1977 No 66) (RS Vol 36, p 603)
+### Reserves Act 1977 (1977 No 66) (RS Vol 36, p 603)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Resource Management Act 1991 (1991 No 69) (RS Vol 32, p 131)
+### Resource Management Act 1991 (1991 No 69) (RS Vol 32, p 131)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Road User Charges Act 1977 (1977 No 124) (RS Vol 21, p 759)
+### Road User Charges Act 1977 (1977 No 124) (RS Vol 21, p 759)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
+### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -134,15 +134,15 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transport Accident Investigation Commission Act 1990 (1990 No 99)
+### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659)
+### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Transport Amendment Act 1997 (1997 No 3)
+### Transport Amendment Act 1997 (1997 No 3)
 
 *Amendment(s) incorporated in the Act(s).*
 

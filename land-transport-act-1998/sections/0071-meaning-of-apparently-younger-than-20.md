@@ -1,6 +1,6 @@
 # Section 71: Meaning of apparently younger than 20
 
-- **(1)** For the purposes of section 69(1)(b), an enforcement officer is entitled to regard a person as being *younger than 20* if—
+- **(1)** For the purposes of section 69(1)(b), an enforcement officer is entitled to regard a person as being **younger than 20** if—
 
   - **(a)** the person produces a driver licence showing that the person is younger than 20; or
 

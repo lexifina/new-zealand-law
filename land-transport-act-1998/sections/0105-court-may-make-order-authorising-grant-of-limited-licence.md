@@ -1,6 +1,6 @@
 # Section 105: Court may make order authorising grant of limited licence
 
-- **(1)** A court may at any time make an order under this section authorising the applicant to obtain, immediately or after the expiration of such period as the court may specify, a driver licence (*a limited licence*) authorising the applicant to drive to such extent (being the least extent that it is necessary to alleviate extreme or undue hardship) as the court specifies in the order.
+- **(1)** A court may at any time make an order under this section authorising the applicant to obtain, immediately or after the expiration of such period as the court may specify, a driver licence (**a limited licence**) authorising the applicant to drive to such extent (being the least extent that it is necessary to alleviate extreme or undue hardship) as the court specifies in the order.
 
 - **(2)** The court may make an order under this section if satisfied that—
 
@@ -54,7 +54,15 @@
 
   - **(b)** unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
 
-- **(8)** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
+- **(7A)** If a driver licence stop order takes effect in respect of a person who holds a limited licence or is authorised to obtain a limited licence, then the limited licence—
+
+  - **(a)** is revoked or may not be issued (as the case may be); and
+
+  - **(b)** may, when a driver licence stop order is cancelled under section 91G or terminated under section 91H, be reissued or issued (as the case may be) unless the person is otherwise disqualified from holding a limited licence.
+
+- **(8)** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
+
+- **(8A)** The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
 
 - **(9)** Despite section 104(3)(b), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
@@ -64,5 +72,8 @@
 - Section 105(6): substituted, on 23 July 2011, by section 11(1) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(6A): inserted, on 10 May 2011, by section 66(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(7)(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(7A): inserted, on 1 November 2013, by section 11(3) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(8): amended, on 1 November 2013, by section 11(4) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(8A): inserted, on 1 November 2013, by section 11(5) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(9): added, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).

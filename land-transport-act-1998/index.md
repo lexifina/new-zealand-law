@@ -345,6 +345,8 @@
 
 > Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
 
+> Heading: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).
+
 > Heading: inserted, on 1 December 2009, by section 26 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 
@@ -384,6 +386,17 @@
 - [Section 89: Notice of demerit points](sections/0089-notice-of-demerit-points.md)
 - [Section 90: Suspension of licence or disqualification from driving under demerit points system](sections/0090-suspension-of-licence-or-disqualification-from-driving-under-demerit-p.md)
 - [Section 91: Cancellation and reinstatement of demerit points](sections/0091-cancellation-and-reinstatement-of-demerit-points.md)
+
+*Driver licence stop orders*
+
+- [Section 91A: Interpretation](sections/0091a-interpretation.md)
+- [Section 91B: Ways in which warning notice or driver licence stop order must be served](sections/0091b-ways-in-which-warning-notice-or-driver-licence-stop-order-must-be-serv.md)
+- [Section 91C: Liability to driver licence stop order](sections/0091c-liability-to-driver-licence-stop-order.md)
+- [Section 91D: Warning notice to be served on defendant](sections/0091d-warning-notice-to-be-served-on-defendant.md)
+- [Section 91E: Imposition of driver licence stop order](sections/0091e-imposition-of-driver-licence-stop-order.md)
+- [Section 91F: Effect of driver licence stop order](sections/0091f-effect-of-driver-licence-stop-order.md)
+- [Section 91G: Cancellation of driver licence stop order](sections/0091g-cancellation-of-driver-licence-stop-order.md)
+- [Section 91H: Termination of driver licence stop order if traffic fine paid or resolved](sections/0091h-termination-of-driver-licence-stop-order-if-traffic-fine-paid-or-resol.md)
 
 *Other penalties*
 
@@ -594,11 +607,11 @@
 
 > Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)(f) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)(f) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)(h) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)(h) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)(i) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)(i) of the Land Transport Amendment Act 2004 (2004 No 96).
 
 - [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
 - [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md) *(repealed)*
@@ -677,9 +690,9 @@
 
 ### Part 17: Motor vehicle registration and licensing
 
-> Part 17: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Part 17: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Heading: inserted, on 1 May 2011, by section 32(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 
@@ -695,11 +708,11 @@
 
 > Heading: inserted, on 1 May 2011, by section 32(15) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 
-> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
+> Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Heading: inserted, on 1 May 2011, by section 32(18) of the Land Transport Amendment Act 2009 (2009 No 17).
 

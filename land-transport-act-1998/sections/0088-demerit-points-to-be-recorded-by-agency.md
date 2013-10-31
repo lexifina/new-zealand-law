@@ -1,6 +1,6 @@
 # Section 88: Demerit points to be recorded by Agency
 
-- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Agency must record in respect of that person such number of points (*demerit points*) as may be prescribed for that offence.
+- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Agency must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
 
 - **(2)** The Registrar of the court must send to the Agency particulars of convictions to which subsection (1) applies.
 

@@ -30,7 +30,9 @@
 
     - **(i)** is subject to the requirements of an alcohol interlock licence; or
 
-    - **(ii)** is subject to an order under section 65A but is yet to obtain an alcohol interlock licence.
+    - **(ii)** is subject to an order under section 65A but is yet to obtain an alcohol interlock licence:
+
+  - **(f)** a person in respect of whom a driver licence stop order is in effect.
 
 ## History
 
@@ -38,3 +40,4 @@
 - Section 103(2)(d)(iii): amended, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(d)(iv): added, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(e): inserted, on 10 September 2012, by section 64 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 103(2)(f): inserted, on 1 November 2013, by section 10 of the Land Transport Amendment Act 2011 (2011 No 31).

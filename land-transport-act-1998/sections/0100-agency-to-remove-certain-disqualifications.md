@@ -1,6 +1,6 @@
 # Section 100: Agency to remove certain disqualifications
 
-- **(1)** If an order has been made under section 65 in respect of a person (*the applicant*), the Agency must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
+- **(1)** If an order has been made under section 65 in respect of a person (**the applicant**), the Agency must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
 
   - **(a)** the applicant is a fit person to hold a driver licence, having regard to—
 
