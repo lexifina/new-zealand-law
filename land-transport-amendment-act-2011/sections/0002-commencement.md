@@ -6,4 +6,5 @@
 
 ## History
 
-- Section 2(2): sections 12 to 16 brought into force, on 1 August 2012, by the Land Transport Amendment Act 2011 Commencement Order 2012 (SR 2012/109).
+- Section 2(2): sections 12 to 16 brought into force, on 1 August 2012, by the Land Transport Amendment Act 2011 Commencement Order 2012 (SR 2012/109).
+- Section 2(2): sections 4, 5, 7, 10, 11(3) to (5), and 17 brought into force, on 1 November 2013, by the Land Transport Amendment Act 2011 Commencement Order 2013 (SR 2013/403).
