@@ -18,7 +18,7 @@
 
 - **(4)** Nothing in this section shall limit or affect—
 
-  - **(a)** the Commercial Use of Royal Photographs Rules 1962 (SR 1962/81):
+  - **(a)** the Commercial Use of Royal Photographs Rules 1962 (SR 1962/81):
 
   - **(b)** section 24 of the Trade Marks Act 2002 (which relates to the representation in trade marks of Her Majesty or any members of the Royal Family).
 

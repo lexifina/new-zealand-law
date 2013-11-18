@@ -18,9 +18,10 @@
 | New Zealand Antarctic Institute Act 1996: section 11 | New Zealand Antarctic Institute, Ross Dependency Research Committee, New Zealand Antarctic Programme |
 | New Zealand Export-Import Corporation Act 1974: section 30 | New Zealand Export-Import Corporation |
 | New Zealand Film Commission Act 1978: section 34 | New Zealand Film Commission |
-| Prohibited Marks Order 1957 (SR 1957/179) | Green Cross for Safety symbol |
-| Prohibited Marks Order 1961 (SR 1961/120) | Symbol of the International Olympic Committee |
-| Prohibited Marks Order 1982 (SR 1982/127) | TELARC |
+| New Zealand International Convention Centre Act 2013: section 15 | New Zealand International Convention Centre, NZICC |
+| Prohibited Marks Order 1957 (SR 1957/179) | Green Cross for Safety symbol |
+| Prohibited Marks Order 1961 (SR 1961/120) | Symbol of the International Olympic Committee |
+| Prohibited Marks Order 1982 (SR 1982/127) | TELARC |
 | Racing Act 2003: section 24 | New Zealand Racing Board, Totalisator Agency Board, TAB, Racing Conference, New Zealand Thoroughbred Racing, Trotting Conference, Harness Racing New Zealand, and New Zealand Greyhound Racing Association |
 | Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) | Badge of the Returned Services Associations |
 | Scout Association of New Zealand Amendment Act 1967: section 5 | Scout Association |
@@ -38,7 +39,7 @@
 
 > Schedule 3 Cultural Property (Protection in Armed Conflict) Act 2012: inserted, on 1 July 2013, by section 46 of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
 
-> Schedule 3 Development Finance Corporation of New Zealand Act 1986: section 13: repealed, on 23 September 1988, by section 14(1) of the Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141).
+> Schedule 3 Development Finance Corporation of New Zealand Act 1986: section 13: repealed, on 23 September 1988, by section 14(1) of the Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141).
 
 > Schedule 3 Gambling Act 2003: section 267: inserted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 
@@ -58,13 +59,15 @@
 
 > Schedule 3 New Zealand Antarctic Institute Act 1996: section 11: inserted, on 1 July 1996, by section 18 of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
 
-> Schedule 3 Police Regulations 1949 (Reprinted with amendments Nos 1–24: SR 1985/259): regulation 93B: repealed, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+> Schedule 3 New Zealand International Convention Centre Act 2013: section 15: inserted, on 19 November 2013, by section 19 of the New Zealand International Convention Centre Act 2013 (2013 No 92).
+
+> Schedule 3 Police Regulations 1949 (Reprinted with amendments Nos 1–24: SR 1985/259): regulation 93B: repealed, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 
 > Schedule 3 Post Office Act 1959: section 65: repealed, on 1 January 1988, by section 2(2) of the Post Office Act Repeal Act 1987 (1987 No 115).
 
 > Schedule 3 Post Office Act 1959: section 235: repealed, on 1 January 1988, by section 2(2) of the Post Office Act Repeal Act 1987 (1987 No 115).
 
-> Schedule 3 Prohibited Marks Order 1982 (SR 1982/127): inserted, on 17 December 1985, by section 2 of the Flags, Emblems, and Names Protection Amendment Act 1985 (1985 No 176).
+> Schedule 3 Prohibited Marks Order 1982 (SR 1982/127): inserted, on 17 December 1985, by section 2 of the Flags, Emblems, and Names Protection Amendment Act 1985 (1985 No 176).
 
 > Schedule 3 Racing Act 1971: section 29: repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 

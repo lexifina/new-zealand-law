@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 **the New Zealand Red Ensign** means the red ensign usually worn by merchant ships registered in the United Kingdom, with the addition on the fly thereof of the Southern Cross as represented by four 5-pointed white stars
 
-**the New Zealand White Ensign** means the flag described in the Schedule of the New Zealand White Ensign Regulations 1968 (SR 1968/93)
+**the New Zealand White Ensign** means the flag described in the Schedule of the New Zealand White Ensign Regulations 1968 (SR 1968/93)
 
 **proper name**, in relation to any town or road or other place, means the name assigned or approved in respect of that place by the New Zealand Geographic Board or the Surveyor-General or a territorial authority under any Act
 
@@ -55,6 +55,6 @@ and also includes any other officer acting on behalf of any officer referred to 
 - Section 2 *Minister*: replaced, on 22 October 2003, by section 3(1) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 *Ministry*: inserted, on 22 October 2003, by section 3(2) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 *registering authority* paragraph (d): replaced, on 22 October 2003, by section 3(3) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
-- Section 2 *registering authority* paragraph (g): amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
+- Section 2 *registering authority* paragraph (g): amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 *registering authority* paragraph (h): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *registering authority* paragraph (k): replaced, on 22 October 2003, by section 3(3) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).

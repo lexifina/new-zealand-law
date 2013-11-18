@@ -12,17 +12,17 @@ Days on Which New Zealand Ensign is to be Flown on Government Buildings (*Gazett
 
 ICAO Official Emblem and Seal Notice 1958 (*Gazette* 1958, p 174)
 
-International Atomic Energy Agency Name and Emblem Notice 1961 (SR 1961/93)
+International Atomic Energy Agency Name and Emblem Notice 1961 (SR 1961/93)
 
-International Criminal Police Organisation Name Notice 1962 (SR 1962/69)
+International Criminal Police Organisation Name Notice 1962 (SR 1962/69)
 
 Prohibition of Use of Emblem, Official Seal, or Name of the World Health Organisation (*Gazette* 1950, p 8)
 
-United Nations Educational, Scientific and Cultural Organisation Name and Emblem Notice 1966 (SR 1966/12)
+United Nations Educational, Scientific and Cultural Organisation Name and Emblem Notice 1966 (SR 1966/12)
 
-World Bank Group Names and Emblems Notice 1966 (SR 1966/13)
+World Bank Group Names and Emblems Notice 1966 (SR 1966/13)
 
-World Meteorological Organisation Name and Emblem Notice 1968 (SR 1968/126)
+World Meteorological Organisation Name and Emblem Notice 1968 (SR 1968/126)
 
 ### Part C
 
