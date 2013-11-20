@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 3
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 3
@@ -55,8 +57,6 @@ State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehic
 State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102): clause 2
 
 State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101): clause 2
-
-State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455): clause 2
 
 State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998
 
