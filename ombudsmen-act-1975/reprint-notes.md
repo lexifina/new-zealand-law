@@ -18,9 +18,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4
+
 Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
 
-Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
+Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 
@@ -231,8 +233,6 @@ State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102): c
 State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101): clause 3
 
 Accident Insurance Act 1998 (1998 No 114): section 415(1)
-
-State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE Limited) Order 1998 (SR 1998/455): clause 3
 
 State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99): section 3(7)
 

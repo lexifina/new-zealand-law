@@ -334,7 +334,7 @@ Financial Markets Authority
 
 Gambling Commission
 
-Genesis Power Limited
+Genesis Energy Limited
 
 Government Superannuation Appeals Board
 
@@ -702,7 +702,9 @@ Vice-Chancellors Committee
 
 > Schedule 1 Part 2 GCS Limited: repealed, on 29 December 1994, by section 6(1) of the Finance Act 1994 (1994 No 73).
 
-> Schedule 1 Part 2 Genesis Power Limited: inserted, on 22 December 1998, by clause 3 of the State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE Limited) Order 1998 (SR 1998/455).
+> Schedule 1 Part 2 Genesis Energy Limited: inserted, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+
+> Schedule 1 Part 2 Genesis Power Limited: repealed, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 
 > Schedule 1 Part 2 Government Life Insurance Corporation: repealed, on 20 August 1990, by section 31(3) of the Tower Corporation Act 1990 (1990 No 2 (P)).
 
