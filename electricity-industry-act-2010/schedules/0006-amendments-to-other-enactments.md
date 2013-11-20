@@ -4,23 +4,23 @@
 
 ### Part 1: Repeals of, and amendments to, Acts
 
-### Crown Entities Act 2004 (2004 No 115)
+### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to Electricity Commission in Part 1 of Schedule 1: repeal.
 
 First column of Part 3 of Schedule 1: insert Electricity Authority in its appropriate alphabetical order.
 
-### Electricity Amendment Act 2004 (2004 No 80)
+### Electricity Amendment Act 2004 (2004 No 80)
 
 Repeal.
 
-### Energy Companies Act 1992 (1992 No 56)
+### Energy Companies Act 1992 (1992 No 56)
 
 Section 46A: add:
 
 - **(4)** This section is subject to section 104 of the Electricity Industry Act 2010.
 
-### Gas Act 1992 (1992 No 124)
+### Gas Act 1992 (1992 No 124)
 
 Heading above section 43E: repeal and substitute:
 
@@ -130,7 +130,7 @@ Section 43ZZQ(1): omit “Electricity Commission” and substitute “Electricit
 
 Section 43ZZQ(2): omit “Electricity Commission” and substitute “Electricity Authority”.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 Section 6(4)(a) of the Local Government Act 2002 (which defines what are not council-controlled organisations) is repealed and the following paragraph substituted:
 
@@ -138,7 +138,7 @@ Section 6(4)(a) of the Local Government Act 2002 (which defines what are not cou
 
 .
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 Schedule 1, Part 2: omit item relating to the Electricity Commission and substitute:
 

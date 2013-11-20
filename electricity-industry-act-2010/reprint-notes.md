@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Electricity Industry Amendment Act 2012

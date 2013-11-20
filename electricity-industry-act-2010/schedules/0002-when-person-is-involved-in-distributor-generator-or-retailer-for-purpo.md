@@ -42,11 +42,11 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
 - **(b)** an interest in a business that generates electricity from a geothermal energy source if—
 
-  - **(i)** the geothermal plant was commissioned between 1 January 1998 and 1 January 2009, and is currently owned by the person that commissioned it; and
+  - **(i)** the geothermal plant was commissioned between 1 January 1998 and 1 January 2009, and is currently owned by the person that commissioned it; and
 
-  - **(ii)** the output from the geothermal plant is less than 12 MW (determined according to nameplate); or
+  - **(ii)** the output from the geothermal plant is less than 12 MW (determined according to nameplate); or
 
-- **(c)** the generation of electricity that does not have a total annual nominal capacity greater than 5 GWh per year (determined according to nameplate).
+- **(c)** the generation of electricity that does not have a total annual nominal capacity greater than 5 GWh per year (determined according to nameplate).
 
 ## 4: Other interests that are not counted for purposes of Part 3
 

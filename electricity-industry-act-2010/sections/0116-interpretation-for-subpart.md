@@ -6,7 +6,7 @@ In this subpart, unless the context otherwise requires,—
 
 **consent authority** means a consent authority under the Resource Management Act 1991
 
-**Genesis** means Genesis Power Limited, and includes any subsidiary of that company
+**Genesis** means Genesis Energy Limited, and includes any subsidiary of that company
 
 **Meridian** means Meridian Energy Limited, and includes any subsidiary of that company
 
@@ -19,3 +19,7 @@ In this subpart, unless the context otherwise requires,—
 **State generator** means each of Genesis, Meridian, and Mighty River
 
 **Waitaki Power Scheme** means the activities allowed by the resource consents numbered from CRC905301.1 to CRC905366.1 relating to the generation of electricity within the Waitaki River system.
+
+## History
+
+- Section 116 *Genesis*: amended, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
