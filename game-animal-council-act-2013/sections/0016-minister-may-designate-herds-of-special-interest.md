@@ -1,0 +1,49 @@
+# Section 16: Minister may designate herds of special interest
+
+- **(1)** The Minister may, by notice in the *Gazette*, designate any species of game animal in a specified area on public conservation land to be a herd of special interest if—
+
+  - **(a)** the Minister considers that—
+
+    - **(i)** the animals are of special interest to hunters; and
+
+    - **(ii)** the animals can be managed for hunting purposes; and
+
+    - **(iii)** management of the animals for hunting purposes is consistent with the overriding considerations; and
+
+  - **(b)** the Minister has regard to—
+
+    - **(i)** the purposes of the Wild Animal Control Act 1977; and
+
+    - **(ii)** the status of the land, particularly the designation of the land as a conservation area, national park, or reserve; and
+
+    - **(iii)** the overriding considerations; and
+
+  - **(c)** a herd management plan has been made for the herd under section 19.
+
+- **(2)** In determining whether a species of game animal is of special interest to hunters and can be managed for hunting purposes, the Minister must have regard to the advice, if any, of—
+
+  - **(a)** the Minister for Primary Industries; and
+
+  - **(b)** the Council; and
+
+  - **(c)** the Department of Conservation; and
+
+  - **(d)** any relevant regional council; and
+
+  - **(e)** the New Zealand Conservation Authority; and
+
+  - **(f)** any relevant conservation board; and
+
+  - **(g)** any representative organisations that the Minister considers appropriate.
+
+- **(3)** The notice under subsection (1) must specify—
+
+  - **(a)** the species of game animal that constitutes the herd; and
+
+  - **(b)** the specified area of public conservation land where the animals are located; and
+
+  - **(c)** the date from which the designation takes effect; and
+
+  - **(d)** the reasons why the Minister considers the animals to be of special interest to hunters; and
+
+  - **(e)** the expected benefits to be gained by managing the animals for hunting purposes.
