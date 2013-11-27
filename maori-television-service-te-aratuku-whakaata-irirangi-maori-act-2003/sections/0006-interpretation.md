@@ -6,13 +6,21 @@ In this Act, unless the context otherwise requires,—
 
 **board** means the board of directors of the Service
 
+**broadcasting** has the same meaning as in section 2(1) of the Broadcasting Act 1989 and **broadcast** has a corresponding meaning
+
 **commencement day** means the date on which this Act comes into force
+
+**delivery platform** means any technical method for screening media content
+
+**digital terrestrial television network** means a facility by which television programmes are broadcast using digital technology from land-based stations
 
 **director** means a director of the board of the Service
 
 **financial year** means the 12 months ending on the close of 30 June or another date that the board determines
 
 **ngā tikanga Māori**, for the purposes of this Act, means Māori customary values and practices
+
+**ōna tikanga**, in relation to te reo Māori, means accepted or customary usage
 
 **output agreement** means the accountability document, the purpose of which is stated in section 37
 
@@ -37,3 +45,10 @@ In this Act, unless the context otherwise requires,—
 - **(a)** for a 32 MHz range of frequencies within the limits of 494 and 806 MHz; and
 
 - **(b)** for an overall period of 10 years from the date when that right is transferred to the Service under section 21.
+
+## History
+
+- Section 6 *broadcasting*: inserted, on 28 November 2013, by section 6 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 *delivery platform*: inserted, on 28 November 2013, by section 6 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 *digital terrestrial television network*: inserted, on 28 November 2013, by section 6 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 *ōna tikanga*: inserted, on 28 November 2013, by section 6 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

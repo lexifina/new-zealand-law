@@ -1,11 +1,17 @@
 # Section 56: Review of Act
 
-- **(1)** The responsible Ministers must, as soon as practicable after the expiry of 5 years from the commencement day,—
+- **(1)** The responsible Ministers may, from time to time, review the operation and effectiveness of this Act in accordance with the terms of reference set by the responsible Ministers.
 
-  - **(a)** commence a review of the operation and effectiveness of this Act in accordance with the terms of reference set by the responsible Ministers; and
+- **(2)** Prior to commencing a review under subsection (1), the responsible Ministers must consult with Te Pūtahi Paoho on the terms of reference for the review.
 
-  - **(b)** prepare a report on the review undertaken under paragraph (a).
+- **(3)** A review under subsection (1) must be completed within 12 months of its commencement.
 
-- **(2)** Prior to commencing the review referred to in subsection (1), the responsible Ministers must consult with Te Pūtahi Paoho on the terms of reference for the review.
+- **(4)** The responsible Ministers must—
 
-- **(3)** The responsible Ministers must present a report to the House of Representatives within 6 years of the commencement day, with recommendations for any amendments to this Act.
+  - **(a)** prepare a report on any review commenced under subsection (1); and
+
+  - **(b)** present the report to the House of Representatives within 18 months after the commencement of the review.
+
+## History
+
+- Section 56: replaced, on 28 November 2013, by section 13 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

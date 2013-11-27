@@ -10,4 +10,11 @@ The functions of Te Pūtahi Paoho are—
 
 - **(d)** to receive the accountability documents prepared by the board under subpart 3 of Part 2; and
 
-- **(e)** to safeguard the UHF right in accordance with section 23.
+- **(e)** to safeguard the UHF right in accordance with section 23; and
+
+- **(f)** to manage spectrum management rights in accordance with subpart 2A.
+
+## History
+
+- Section 15(e): replaced, on 28 November 2013, by section 8 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 15(f): inserted, on 28 November 2013, by section 8 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

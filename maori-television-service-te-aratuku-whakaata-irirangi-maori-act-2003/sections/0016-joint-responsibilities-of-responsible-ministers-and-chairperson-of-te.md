@@ -2,7 +2,7 @@
 
 - **(1)** The responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
 
-  - **(a)** must appoint 1 director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with clause 5 of Schedule 2; and
+  - **(a)** must appoint one director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with clause 5 of Schedule 2; and
 
   - **(b)** must determine the remuneration and other benefits for—
 

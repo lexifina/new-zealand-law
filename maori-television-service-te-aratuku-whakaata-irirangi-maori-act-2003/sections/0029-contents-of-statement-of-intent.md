@@ -26,7 +26,7 @@
 
   - **(f)** the principal areas of its activity:
 
-  - **(g)** the prime times identified by the Service for particular target audiences:
+  - **(g)** the prime times identified by the Service for various target audiences:
 
   - **(h)** the strategies proposed for the Service to achieve its goals, manage risks, and carry out operations, including long-term and short-term investment strategies:
 
@@ -34,7 +34,13 @@
 
   - **(j)** the other qualitative and quantitative performance targets or measures by which the performance of the Service and its subsidiaries may be judged:
 
-  - **(k)** any other proposed operating policies.
+  - **(k)** the strategies proposed by the Service for language quality assurance:
+
+  - **(l)** the anticipated annual content to be broadcast in te reo Māori during prime time and other times:
+
+  - **(m)** details of the Service's plan for the development of te reo Māori:
+
+  - **(n)** any other proposed operating policies.
 
 - **(2)** The statement of intent must include prospective financial information for the period to which the statement of intent applies, which must—
 
@@ -48,6 +54,17 @@
 
     - **(iii)** a statement of cash flows; and
 
+    - **(iiia)** a statement of borrowings or financial leases, or similar liabilities; and
+
     - **(iv)** an outline of the strategy proposed for managing any recently reported or anticipated material net deficit (as determined in accordance with generally accepted accounting practice).
 
 - **(3)** The statement of intent must include any other information material to understanding and assessing the information provided under subsections (1) and (2), or include information without which the information provided under subsections (1) and (2) would be false or misleading in a material way.
+
+## History
+
+- Section 29(1)(g): amended, on 28 November 2013, by section 11(1) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(k): replaced, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(l): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(m): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(n): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(2)(b)(iiia): inserted, on 28 November 2013, by section 11(3) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

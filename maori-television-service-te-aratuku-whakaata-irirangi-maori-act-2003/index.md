@@ -63,6 +63,7 @@
 
 #### Subpart 2: Provisions relating to UHF right
 
+- [Section 20A: Expiry of subpart 2](sections/0020a-expiry-of-subpart-2.md)
 
 *Transfer of UHF right to Service*
 
@@ -70,6 +71,24 @@
 - [Section 22: Use of UHF right by Service](sections/0022-use-of-uhf-right-by-service.md)
 - [Section 23: Transfer of UHF right and spectrum licences by Service](sections/0023-transfer-of-uhf-right-and-spectrum-licences-by-service.md)
 - [Section 24: Role of Te Pūtahi Paoho in relation to UHF right](sections/0024-role-of-te-putahi-paoho-in-relation-to-uhf-right.md)
+
+#### Subpart 2A: Provisions relating to spectrum management rights
+
+> Subpart 2A: inserted, on 28 November 2013, by section 10 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+> Heading: inserted, on 28 November 2013, by section 10 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+
+*Transfer of spectrum management rights to Te Pūtahi Paoho*
+
+- [Section 24A: Interpretation](sections/0024a-interpretation.md)
+- [Section 24B: Transfer of spectrum management rights](sections/0024b-transfer-of-spectrum-management-rights.md)
+- [Section 24C: Aggregation of management rights](sections/0024c-aggregation-of-management-rights.md)
+- [Section 24D: Management of spectrum management rights](sections/0024d-management-of-spectrum-management-rights.md)
+- [Section 24E: Resolution of disagreement between responsible Ministers and Te Pūtahi Paoho](sections/0024e-resolution-of-disagreement-between-responsible-ministers-and-te-putahi.md)
+- [Section 24F: Issue of spectrum licences to Service](sections/0024f-issue-of-spectrum-licences-to-service.md)
+- [Section 24G: Issue of spectrum licences generally](sections/0024g-issue-of-spectrum-licences-generally.md)
+- [Section 24H: Use of spectrum licences and income from spectrum licences](sections/0024h-use-of-spectrum-licences-and-income-from-spectrum-licences.md)
 
 #### Subpart 3: Accountability required of Service
 
@@ -157,5 +176,5 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to Te Pūtahi Paoho](schedules/0001-provisions-relating-to-te-putahi-paoho.md)
-- [Schedule 2: Provisions relating to appointment of directors and terms of holding office on board](schedules/0002-provisions-relating-to-appointment-of-directors-and-terms-of-holding-o.md)
+- [Schedule 1: Provisions relating to Te Pūtahi Paoho](schedules/0001-provisions-relating-to-te-putahi-paoho/index.md)
+- [Schedule 2: Provisions relating to appointment of directors and terms of holding office on board](schedules/0002-provisions-relating-to-appointment-of-directors-and-terms-of-holding-o/index.md)

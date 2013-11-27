@@ -4,12 +4,20 @@ In recognition that the Crown and Māori together have an obligation under the T
 
 - **(a)** the establishment and the functions, duties, and powers of the Service and Te Pūtahi Paoho:
 
-- **(b)** the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me ngā tikanga Māori:
+- **(b)** the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me ōna tikanga:
 
-- **(c)** a process to safeguard the UHF right, for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori, if, in performing its functions set out in section 8, the Service does not require the right, or ceases to use the spectrum licences created for its use under that right, or wishes to transfer the right or spectrum licences created under it to a third party other than Te Pūtahi Paoho:
+- **(c)** the transfer of spectrum management rights to Te Pūtahi Paoho:
+
+- **(ca)** the management of the transferred spectrum management rights and related spectrum licences in a manner that ensures that the Service has the opportunity to establish a free-to-air digital terrestrial television network for the purpose of performing its functions:
 
 - **(d)** the framework of accountability for the Service:
 
 - **(e)** the termination of Te Reo Māori Television Trust (Te Awhiorangi):
 
 - **(f)** the transfer to the Service of the establishment arrangements undertaken during the transition period.
+
+## History
+
+- Section 3(b): amended, on 28 November 2013, by section 4(1) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 3(c): replaced, on 28 November 2013, by section 4(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 3(ca): inserted, on 28 November 2013, by section 4(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
