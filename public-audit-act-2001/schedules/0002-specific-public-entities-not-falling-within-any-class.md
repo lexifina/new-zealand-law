@@ -28,6 +28,8 @@ Export Guarantee Office
 
 Fishing Industry Board
 
+Game Animal Council
+
 Maori Purposes Fund Board
 
 Maori Soldiers Trust
@@ -115,6 +117,8 @@ Winston Churchill Memorial Trust
 > Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by section 22(2)(a) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by section 75(4) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+
+> Schedule 2 Game Animal Council: inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
 > Schedule 2 Māori Television Service: inserted, on 8 May 2003, by section 60 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 
