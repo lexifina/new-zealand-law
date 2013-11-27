@@ -18,4 +18,10 @@ Subject to sections 176 to 178 and Part 6, nothing in this Act makes it unlawful
 
 - **(c)** any wild animal or pest; or
 
+- **(ca)** any game animal in accordance with the provisions of the Game Animal Council Act 2013; or
+
 - **(d)** any fish caught from a constructed pond.
+
+## History
+
+- Section 175(ca): inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).

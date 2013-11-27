@@ -252,8 +252,8 @@
 
 ## History
 
-- Section 2(1) *device*: amended, on 19 December 2002, by section 3(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 2(1) *veterinarian*: substituted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 2(1) *device*: amended, on 19 December 2002, by section 3(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 2(1) *veterinarian*: substituted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).

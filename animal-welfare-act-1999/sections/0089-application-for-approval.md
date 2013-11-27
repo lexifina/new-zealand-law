@@ -50,4 +50,4 @@
 
 ## History
 
-- Section 89(1)(c)(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 89(1)(c)(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).

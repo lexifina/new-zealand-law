@@ -18,7 +18,7 @@
 
 - **(4)** The modifications referred to in subsection (3) are as follows:
 
-  - **(a)** references in the Slaughter of Stock, Game, and Poultry Regulations 1969 (the *Slaughter Regulations*) to slaughtering places and to establishments include references to—
+  - **(a)** references in the Slaughter of Stock, Game, and Poultry Regulations 1969 (the **Slaughter Regulations**) to slaughtering places and to establishments include references to—
 
     - **(i)** premises and places used for primary processing within the meaning of the Animal Products Act 1999; and
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 199(2): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 199(3): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 199(4): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 199(5): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(2): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(3): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(4): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(5): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).

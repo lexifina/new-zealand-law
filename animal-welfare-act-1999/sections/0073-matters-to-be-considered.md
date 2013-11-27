@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 73(3)(b): amended, on 27 September 2001, by section 3 of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 73(3)(b): amended, on 27 September 2001, by section 3 of the Animal Welfare Amendment Act 2001 (2001 No 52).

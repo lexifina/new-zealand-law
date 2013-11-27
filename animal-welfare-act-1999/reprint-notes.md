@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Game Animal Council Act 2013 (2013 No 98): section 41(2)
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Search and Surveillance Act 2012 (2012 No 24): sections 195–198
@@ -26,20 +28,20 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Animal Welfare Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
-Veterinarians Act 2005 (2005 No 126): section 105
+Veterinarians Act 2005 (2005 No 126): section 105
 
 Animal Welfare Amendment Act 2005 (2005 No 90)
 
-Supreme Court Act 2003 (2003 No 53): section 48(2)
+Supreme Court Act 2003 (2003 No 53): section 48(2)
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
-District Courts Amendment Act 2002 (2002 No 63): section 4
+District Courts Amendment Act 2002 (2002 No 63): section 4
 
-Animal Welfare Amendment Act 2002 (2002 No 53)
+Animal Welfare Amendment Act 2002 (2002 No 53)
 
-Animal Welfare Amendment Act 2001 (2001 No 52)
+Animal Welfare Amendment Act 2001 (2001 No 52)
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)

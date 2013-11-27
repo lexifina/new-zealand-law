@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 200(1): amended, on 19 December 2002, by section 16(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 200(4): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 200(5): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(1): amended, on 19 December 2002, by section 16(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(4): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(5): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).

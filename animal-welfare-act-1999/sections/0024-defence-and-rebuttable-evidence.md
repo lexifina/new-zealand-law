@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 24 heading: amended, on 19 December 2002, by section 5(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 24(1): inserted, on 19 December 2002, by section 5(3) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 24 heading: amended, on 19 December 2002, by section 5(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 24(1): inserted, on 19 December 2002, by section 5(3) of the Animal Welfare Amendment Act 2002 (2002 No 53).

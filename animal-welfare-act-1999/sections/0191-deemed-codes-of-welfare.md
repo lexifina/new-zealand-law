@@ -24,14 +24,14 @@
 
   - **(a)** if made on or before 30 June in any year, expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
 - **(7)** The expiry of an Order in Council under subsection (6) does not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
 
 ## History
 
-- Section 191(1): amended, on 19 December 2002, by section 14(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(4): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(5): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(6): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 191(7): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(1): amended, on 19 December 2002, by section 14(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(4): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(5): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(6): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(7): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).

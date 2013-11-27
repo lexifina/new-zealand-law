@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 78(4): added, on 19 December 2002, by section 9 of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 78(5): added, on 19 December 2002, by section 9 of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 78(4): added, on 19 December 2002, by section 9 of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 78(5): added, on 19 December 2002, by section 9 of the Animal Welfare Amendment Act 2002 (2002 No 53).

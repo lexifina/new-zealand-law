@@ -23,4 +23,4 @@
 - Section 137(1): replaced, on 1 October 2012, by section 197(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 137(2): repealed, on 1 October 2012, by section 197(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 137(3): amended, on 1 October 2012, by section 197(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 137(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 137(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

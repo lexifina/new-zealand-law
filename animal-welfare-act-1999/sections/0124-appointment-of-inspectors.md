@@ -42,5 +42,5 @@
 
 ## History
 
-- Section 124(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 124(7): amended, on 27 September 2001, by section 4 of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 124(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 124(7): amended, on 27 September 2001, by section 4 of the Animal Welfare Amendment Act 2001 (2001 No 52).

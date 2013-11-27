@@ -28,9 +28,9 @@
 
 ## History
 
-- Section 145(2)(a): substituted, on 27 September 2001, by section 5 of the Animal Welfare Amendment Act 2001 (2001 No 52).
-- Section 145(2)(a)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 145(2)(a)(ii): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 145(2)(c): amended, on 19 December 2002, by section 11(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 145(3): added, on 19 December 2002, by section 11(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 145(3)(c): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 145(2)(a): substituted, on 27 September 2001, by section 5 of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 145(2)(a)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 145(2)(a)(ii): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 145(2)(c): amended, on 19 December 2002, by section 11(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 145(3): added, on 19 December 2002, by section 11(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 145(3)(c): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

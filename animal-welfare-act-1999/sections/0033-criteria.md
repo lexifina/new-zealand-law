@@ -20,4 +20,4 @@ The Minister must, in deciding whether or not to recommend the making of an Orde
 
 ## History
 
-- Section 33(e): substituted, on 19 December 2002, by section 8 of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 33(e): substituted, on 19 December 2002, by section 8 of the Animal Welfare Amendment Act 2002 (2002 No 53).

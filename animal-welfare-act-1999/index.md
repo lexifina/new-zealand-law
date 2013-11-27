@@ -15,7 +15,7 @@
 
 ### Part 1: Care of animals
 
-> Heading: amended, on 19 December 2002, by section 5(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+> Heading: amended, on 19 December 2002, by section 5(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 
 - [Section 9: Purpose](sections/0009-purpose.md)
 

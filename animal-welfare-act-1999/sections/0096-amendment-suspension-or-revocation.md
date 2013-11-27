@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 96(2)(b)(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 96(2)(b)(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 184(1): amended, on 19 December 2002, by section 13(a) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 184(1): amended, on 19 December 2002, by section 13(b) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 184(1): amended, on 19 December 2002, by section 13(a) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 184(1): amended, on 19 December 2002, by section 13(b) of the Animal Welfare Amendment Act 2002 (2002 No 53).

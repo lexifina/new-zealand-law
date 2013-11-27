@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 190 heading: amended, on 27 September 2001, by section 6(2) of the Animal Welfare Amendment Act 2001 (2001 No 52).
-- Section 190(1): amended, on 27 September 2001, by section 6(1) of the Animal Welfare Amendment Act 2001 (2001 No 52).
-- Section 190(2)(a): amended, on 27 September 2001, by section 6(1) of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 190 heading: amended, on 27 September 2001, by section 6(2) of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 190(1): amended, on 27 September 2001, by section 6(1) of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 190(2)(a): amended, on 27 September 2001, by section 6(1) of the Animal Welfare Amendment Act 2001 (2001 No 52).
