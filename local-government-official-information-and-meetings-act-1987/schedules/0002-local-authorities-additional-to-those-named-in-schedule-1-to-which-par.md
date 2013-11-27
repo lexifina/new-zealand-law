@@ -24,6 +24,8 @@ Regional Co-ordinating Committees established under section 22 of the Noxious Pl
 
 ### Part 2: Particular local authorities
 
+Game Animal Council
+
 National Animal Ethics Advisory Committee
 
 National Animal Welfare Advisory Committee
@@ -31,6 +33,8 @@ National Animal Welfare Advisory Committee
 The New Zealand Conservation Authority
 
 The New Zealand Fish and Game Council
+
+> Schedule 2 Part 2: amended, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
 > Schedule 2 Part 2: amended, on 1 January 2000, by section 196(2) of the Animal Welfare Act 1999 (1999 No 142).
 

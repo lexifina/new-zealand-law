@@ -18,6 +18,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Building Amendment Act 2013 (2013 No 100): section 77
+
+Game Animal Council Act 2013 (2013 No 98): section 41(2)
+
 Local Government Official Information and Meetings Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
