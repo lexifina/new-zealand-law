@@ -22,8 +22,8 @@ The assessable income of an applicable person is the company's estimate of the p
 
 ## History
 
-- Section 47: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 47(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 47(b): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 47(c): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 47(c): amended, on 1 April 2002, pursuant to section 339(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 47: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 47(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 47(b): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 47(c): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 47(c): amended, on 1 April 2002, pursuant to section 339(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

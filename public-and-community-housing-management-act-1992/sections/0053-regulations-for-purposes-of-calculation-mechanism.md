@@ -30,12 +30,14 @@
 
 - **(4)** Subsection (2) does not limit the generality of subsection (1).
 
-- **(5)** Subsection (2) overrides the Human Rights Act 1993.
+- **(5)** Nothing in this section affects the application of the New Zealand Bill of Rights Act 1990.
 
-- **(6)** Subsection (5) is for the avoidance of doubt.
+- **(6)**
 
 ## History
 
-- Section 53: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 53(2)(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 53(2)(b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 53: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 53(2)(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 53(2)(b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 53(5): replaced, on 28 November 2013, by section 10 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 53(6): repealed, on 28 November 2013, by section 10 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

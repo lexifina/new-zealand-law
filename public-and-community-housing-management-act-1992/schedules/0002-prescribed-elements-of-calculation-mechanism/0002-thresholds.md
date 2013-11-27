@@ -1,0 +1,15 @@
+# Clause 2: Thresholds
+
+The following thresholds are prescribed for the purposes of paragraphs (a) and (b) of section 46(2):
+
+- **(a)** in the case of a sole tenant who has no spouse or partner and no dependent children (within the meaning of section 3(1) of the Social Security Act 1964), is the rate stated in clause 1(a) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax; and
+
+- **(b)** in every other case, is the rate stated in clause 1(c) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax, multiplied by 2.
+
+## History
+
+- Schedule 2 clause 2(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 2 clause 2(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Schedule 2 clause 2(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Schedule 2 clause 2(b): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Schedule 2 clause 2(b): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).

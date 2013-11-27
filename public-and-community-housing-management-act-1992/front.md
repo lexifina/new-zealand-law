@@ -8,4 +8,4 @@ An Act to—
 
 - **(c)** provide for related matters, income-related rents, information matching, and other tenancy matters
 
-> Title paragraph (c): amended, on 1 July 2006, by section 4 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+> Title paragraph (c): amended, on 1 July 2006, by section 4 of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).

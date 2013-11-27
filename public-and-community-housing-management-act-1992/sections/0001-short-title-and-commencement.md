@@ -11,4 +11,4 @@
 ## History
 
 - Section 1(4): section 41 brought into force, on 4 June 1999, by the Housing Restructuring Act Commencement Order 1999 (SR 1999/161).
-- Section 1(1): amended, on 1 July 2006, by section 5(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 1(1): amended, on 1 July 2006, by section 5(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).

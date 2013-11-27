@@ -1,0 +1,25 @@
+# Clause 1: Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**55+ rent protection programme** means the programme for the protection of rents applied by the company on and after 1 July 1995 to any tenant of HNZ housing who on that day—
+
+- **(a)** did not qualify for the tenure protection allowance; and
+
+- **(b)** had been a tenant of that housing continuously since at least 30 July 1991; and
+
+- **(c)** either was, or had a spouse or partner who was, aged 55 or more
+
+**accommodation assistance**, in relation to any HNZ housing, means accommodation benefit, accommodation supplement, tenure protection allowance, or special transfer allowance, payable in respect of that housing
+
+**accommodation benefit** means an accommodation benefit under regulation 9 of the Student Allowances Regulations 1998
+
+**accommodation supplement** means an accommodation supplement under section 61EA of the Social Security Act 1964
+
+**affected tenant** means a tenant of HNZ housing to whom this schedule (by virtue of section 54(1)) applies
+
+**special transfer allowance** means an amount payable by way of special assistance under the special transfer allowance programme approved under section 124(1)(d) of the Social Security Act 1964
+
+**tenure protection allowance** means the tenure protection allowance formerly payable under the sections 61FC and 61FD of the Social Security Act 1964.
+
+> Schedule 3 clause 1 *55+ rent protection programme* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -20,7 +20,7 @@ For the purposes of section 54 and Schedule 3,—
 
 ## History
 
-- Section 55: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 55 heading: amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 55(a): amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 55(b): amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 55: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 55 heading: amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 55(a): amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 55(b): amended (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).

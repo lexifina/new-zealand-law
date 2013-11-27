@@ -18,7 +18,7 @@
 
   - **(b)** includes every person who is the spouse or partner of such a person
 
-  **appointed day** means the day appointed under section 2(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 for the commencement of subsections (1), (2), and (4) to (7) of section 7 of that Act
+  **appointed day** means 17 November 2000
 
   **assessable assets** has the meaning given to that term by the calculation mechanism
 
@@ -32,6 +32,8 @@
 
   - **(b)** after that commencement, means sections 46 to 52 and the regulations for the time being in force under section 53
 
+  **code of conduct**, in relation to information that may be required under section 59A, means the code of conduct established under section 65A
+
   **contributions**, in relation to an additional resident of any HNZ housing, means all payments made by the resident, and the value of all goods or services provided or paid for by the resident,—
 
   - **(a)** as a contribution towards the costs and expenses incurred by the applicable persons in residing there; or
@@ -42,7 +44,11 @@
 
   - **(d)** for 2 or all of those reasons
 
-  **HNZ housing** means premises (whether owned by the Crown, the company, or any other person) let or to be let by or on behalf of the company for occupation by any person as a place of residence
+  **financial product** means a financial product administered by HNZ or the Corporation and—
+
+  - **(a)** includes a loan or grant; but
+
+  - **(b)** does not include income-related rent
 
   **income-related purpose** has the same meaning as in section 3(1) of the Social Security Act 1964
 
@@ -50,11 +56,7 @@
 
   **market rent**, in relation to any HNZ housing, means the rent for the time being determined by the company (or the Tenancy Tribunal under the Residential Tenancies Act 1986) as the market rent for that housing
 
-  **partner**, in the phrase spouse or partner and in related contexts, means, in relation to any person (**A**), a person—
-
-  - **(a)** who is A's civil union partner or de facto partner; and
-
-  - **(b)** who is not, in the company's opinion, living apart from A
+  **partner**, in the phrase spouse or partner and in related contexts, means, in relation to any person (*A*), a person who is A's civil union partner or de facto partner
 
   **prescribed**, in any provision of this Part, means for the time being—
 
@@ -68,13 +70,17 @@
 
     - **(i)** is not a person to whom any HNZ housing is let or to be let; and
 
-    - **(ii)** has applied to the company (alone or together with some other person or people) to become a tenant of HNZ housing and has not yet had the application accepted or declined, or withdrawn it; or
+    - **(ii)** has applied to HNZ (alone or together with some other person or people) to become a tenant of HNZ housing and—
+
+      - **(A)** has not yet had the application accepted or declined, or withdrawn it; or
+
+      - **(B)** has had the application accepted but has not yet been allocated particular HNZ housing; or
 
   - **(b)** who—
 
     - **(i)** is already a person to whom HNZ housing is let or to be let; but
 
-    - **(ii)** has applied to the company (alone or together with some other person or people) to become a tenant of some other HNZ housing and has not yet had the application accepted or declined, or withdrawn it
+    - **(ii)** has applied to HNZ (alone or together with some other person or people) to become a tenant of some other HNZ housing and has not yet had the application accepted or declined, or withdrawn it
 
   **rent period**, in relation to any HNZ housing, means a period in respect of which the tenant is required by the tenancy agreement to pay rent for it
 
@@ -96,8 +102,13 @@
 
 ## History
 
-- Section 42: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 42(1) *applicable person* paragraph (b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 42(1) *partner*: substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 42(1) *standard tax*: substituted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 42(1) *standard tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 42: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 42(1) *applicable person* paragraph (b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 42(1) *appointed day*: replaced, on 28 November 2013, by section 6(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) *code of conduct*: inserted, on 28 November 2013, by section 6(2) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) *financial product*: inserted, on 28 November 2013, by section 6(2) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) *HNZ housing*: repealed, on 28 November 2013, by section 6(3) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) *partner*: replaced, on 28 November 2013, by section 6(4) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) *prospective tenant*: replaced, on 28 November 2013, by section 6(5) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) *standard tax*: substituted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 42(1) *standard tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

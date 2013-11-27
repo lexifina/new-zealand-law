@@ -1,0 +1,29 @@
+# Section 136: Regulations relating to appeals and other matters
+
+- **(1)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+  - **(a)** for the purposes of section 133,—
+
+    - **(i)** establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
+
+    - **(ii)** providing that such appeals are to be made to the Social Security Appeal Authority established by the Social Security Act 1964 as if they were appeals against decisions or determinations under that Act, and providing that sections 12J to 12N, section 120A, and sections 12P to 12S of that Act apply, with or without modification, to the hearing and disposal of appeals; or
+
+    - **(iii)** providing, if the agency is not the Ministry, that such appeals are to be made to a District Court, and providing that the District Courts Act 1947 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
+
+  - **(b)** providing for any other matters contemplated by the provisions of this Part (other than sections 107 to 113), necessary for their administration, or necessary for giving them full effect.
+
+- **(2)** Any body established under subsection (1)(a)(i) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
+
+  - **(a)** remuneration by way of fees, salary, or allowances for the member's services as a member of it:
+
+  - **(b)** payment of travelling allowances and expenses in respect of time spent travelling in its service.
+
+- **(3)** If regulations made under subsection (1) provide for the matters described in subsection (1)(a)(ii) (relating to the Social Security Appeal Authority), regulations may—
+
+  - **(a)** provide for the function of the Benefits Review Committees in relation to appeals under this Act; and
+
+  - **(b)** require that an appeal to the Social Security Appeal Authority may not be heard until the matter has been confirmed or varied by the Benefits Review Committee.
+
+## History
+
+- Section 136: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

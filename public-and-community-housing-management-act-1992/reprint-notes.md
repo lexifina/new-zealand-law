@@ -18,40 +18,40 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Legislation Act 2012 (2012 No 119): section 77(3)
+Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
+Legislation Act 2012 (2012 No 119): section 77(3)
 
-District Courts Rules 2009 (SR 2009/257): rule 17.1
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 295
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 295
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006
 
-New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
+New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
 
-Relationships (Statutory References) Act 2005 (2005 No 3): sections 3(1), 7
+Relationships (Statutory References) Act 2005 (2005 No 3): sections 3(1), 7
 
-Taxation (Working for Families) Act 2004 (2004 No 52): section 23(1)
+Taxation (Working for Families) Act 2004 (2004 No 52): section 23(1)
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
-State Sector Amendment Act 2003 (2003 No 41): section 12(1)
+State Sector Amendment Act 2003 (2003 No 41): section 12(1)
 
-War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
+War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
 
-District Courts Amendment Act 2002 (2002 No 63): section 4
+District Courts Amendment Act 2002 (2002 No 63): section 4
 
-New Zealand Superannuation Act 2001 (2001 No 84): section 77
+New Zealand Superannuation Act 2001 (2001 No 84): section 77
 
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): sections 337(1), 339(1)
+Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): sections 337(1), 339(1)
 
-Housing Corporation Amendment Act 2001 (2001 No 37): sections 24(1), 25(1)(c)
+Housing Corporation Amendment Act 2001 (2001 No 37): sections 24(1), 25(1)(c)
 
 Housing Restructuring (Income-Related Rents) Amendment Act 2000
 
 Housing Restructuring Act Commencement Order 1999
 
-Survey Amendment Act 1996 (1996 No 55): section 5
+Survey Amendment Act 1996 (1996 No 55): section 5

@@ -1,27 +1,37 @@
 # Section 61: Allocation of HNZ housing
 
-- **(1)** The things to which the company may have regard in doing either or both of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that people (including prospective tenants, people who might be applicable persons in relation to those prospective tenants, and other people who might reside in the housing concerned) are treated differently on the basis of—
+- **(1)** The matters to which HNZ may have regard in doing any of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that tenants, people who are or might be applicable persons in relation to those tenants, and other people who are or might be residing in the housing concerned, are treated differently on the basis of—
 
-  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in paragraphs (b), (h), (i), and (l) of section 21(1) of the Human Rights Act 1993); or
+  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in section 21(1)(b), (h), (i), and (l) of the Human Rights Act 1993); or
 
   - **(b)** whether or not they are resident, or ordinarily resident, or permanently resident, or lawfully resident, in New Zealand; or
 
-  - **(c)** their incomes; or
+  - **(c)** their income; or
 
   - **(d)** their property; or
 
   - **(e)** 2 or more of those factors.
 
-- **(2)** The things are—
+- **(2)** The things are any thing that HNZ does in the course of allocating, assigning, and letting HNZ housing to tenants, and in administering and terminating tenancies, and include the following:
 
-  - **(a)** assess the eligibility of prospective tenants to be allocated HNZ housing; and
+  - **(a)** assessing the eligibility of a prospective tenant to be allocated HNZ housing; and
 
-  - **(b)** allocate, assign, and let HNZ housing to prospective tenants.
+  - **(b)** assessing the housing needs of a tenant; and
 
-- **(3)** Subsection (1) overrides the Human Rights Act 1993.
+  - **(c)** allocating, assigning, and letting, or continuing to let, HNZ housing to a tenant; and
 
-- **(4)** This section is for the avoidance of doubt.
+  - **(d)** reviewing the eligibility of a tenant to be, or continue to be allocated, HNZ housing; and
+
+  - **(e)** reviewing the eligibility of a tenant to be, or continue to be allocated, assigned, or let particular HNZ housing; and
+
+  - **(f)** terminating a tenancy; and
+
+  - **(g)** reallocating or reassigning HNZ housing to a tenant; and
+
+  - **(h)** retaining the current allocation, assignment, or letting of particular HNZ housing to a tenant.
+
+- **(3)** Nothing in this section affects the application of the New Zealand Bill of Rights Act 1990.
 
 ## History
 
-- Section 61: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61: replaced, on 28 November 2013, by section 15 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

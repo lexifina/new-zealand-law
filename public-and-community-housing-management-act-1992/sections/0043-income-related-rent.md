@@ -16,10 +16,11 @@
 
 - **(4)** If satisfied that special circumstances justify its doing so, the company may, in its absolute discretion, set for and accept from a tenant of any HNZ housing a rent lower than the rent otherwise required by subsection (2) or subsection (3) to be paid for the housing by the tenant.
 
-- **(5)** Subsections (2) and (4) are subject to sections 57(2) and 58(4).
+- **(5)** Subsections (2) and (4) are subject to sections 57(2) and 58A(2).
 
 - **(6)** Subsections (2) to (4) are subject to section 45.
 
 ## History
 
-- Section 43: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 43: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 43(5): amended, on 28 November 2013, by section 7 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

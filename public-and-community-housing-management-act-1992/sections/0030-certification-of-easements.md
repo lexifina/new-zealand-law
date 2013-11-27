@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 30(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 30(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

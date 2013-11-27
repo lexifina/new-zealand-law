@@ -36,11 +36,11 @@
 
 ## History
 
-- Section 46: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 46(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 46(2)(c): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 46(2)(c)(i): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 46(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 46(3)(b): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 46(3)(b)(i): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 46(6): repealed, on 1 April 2007, by section 3(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 46: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 46(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46(2)(c): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 46(2)(c)(i): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 46(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46(3)(b): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 46(3)(b)(i): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 46(6): repealed, on 1 April 2007, by section 3(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -6,8 +6,8 @@
 
   - **(b)** the person's weekly income must be estimated accordingly.
 
-- **(2)** In subsection (1), *assessable assets* has the meaning prescribed.
+- **(2)** In subsection (1), **assessable assets** has the meaning prescribed.
 
 ## History
 
-- Section 50: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 50: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
