@@ -14,13 +14,13 @@
 
 - **(4)** The provisions of this Act in so far as they relate to risk goods must not be construed to take precedence over the powers provided under the Misuse of Drugs Act 1975 in relation to any controlled drug (as defined in section 2(1) of that Act).
 
-- **(5)** The provisions of the Wild Animal Control Act 1977 do not apply to prevent or inhibit the exercise of any powers under the Biosecurity Act 1993 on any land (other than land administered under the Acts listed in Schedule 1 of the Conservation Act 1987) when those powers are used in respect of—
+- **(5)** The provisions of the Wild Animal Control Act 1977 and the Game Animal Council Act 2013 do not apply to prevent or inhibit the exercise of any powers under the Biosecurity Act 1993 on any land (other than land administered under the Acts listed in Schedule 1 of the Conservation Act 1987) when those powers are used in respect of—
 
   - **(a)** a pest; or
 
   - **(b)** an unwanted organism—
 
-  that may be transmitted by any animal to which the Wild Animal Control Act 1977 applies.
+  that may be transmitted by any animal to which the Wild Animal Control Act 1977 or Game Animal Council Act 2013 applies.
 
 - **(6)** The provisions of the Wildlife Act 1953 (including any regulations made under that Act)—
 
@@ -35,5 +35,6 @@
 - Section 7(2): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 7(2)(a): amended, on 28 June 2013, by section 169(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2)(a): amended, on 8 July 2003, by section 4(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(5): amended, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 7(5): amended, on 8 July 2003, by section 4(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(6): added, on 8 July 2003, by section 4(3) of the Biosecurity Amendment Act 2003 (2003 No 38).
