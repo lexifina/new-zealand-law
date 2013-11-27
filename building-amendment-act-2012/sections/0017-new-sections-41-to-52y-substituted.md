@@ -20,7 +20,7 @@ There are 4 types of building consent—
 
   - **(a)** a Crown building or Crown building work to which, under section 6, this Act does not apply; or
 
-  - **(b)** any building work described in Schedule 1; or
+  - **(b)** any building work described in Schedule 1 for which a building consent is not required (*see* section 42A):
 
   - **(c)** any urgent building work for which a building consent cannot practicably be obtained in advance (*see* section 43 for the meaning of urgent building work); or
 
@@ -35,6 +35,32 @@ There are 4 types of building consent—
   - **(b)** extending or clarifying the scope of any building work or class of building work listed in Schedule 1 as building work for which a building consent is not required:
 
   - **(c)** restating, for the purpose of clarity, any building work or class of building work listed in Schedule 1.
+
+## 42A: Building work for which building consent is not required under Schedule 1
+
+- **(1)** Despite section 40 and subject to the conditions set out in subsection (2), a building consent is not required for building work in the following categories, whether or not a building consent would otherwise have been required:
+
+  - **(a)** building work described in Part 1 of Schedule 1; or
+
+  - **(b)** building work described in Part 2 of Schedule 1 that is carried out by an authorised person (*see* subsection (3)); or
+
+  - **(c)** building work described in Part 3 of Schedule 1 if the design of the building work has been carried out or reviewed by a chartered professional engineer and the building work has been carried out in accordance with that design.
+
+- **(2)** Subsection (1) is subject to the following conditions:
+
+  - **(a)** the building work complies with the building code to the extent required by this Act:
+
+  - **(b)** after the building work is completed, the building,—
+
+    - **(i)** if it complied with the building code immediately before the building work began, continues to comply with the building code; or
+
+    - **(ii)** if it did not comply with the building code immediately before the building work began, continues to comply at least to the same extent as it did then comply:
+
+  - **(c)** the building work does not breach any other enactment:
+
+  - **(d)** the building to which the building work relates is not a building that is required to be licensed under the Hazardous Substances and New Organisms Act 1996.
+
+- **(3)** In subsection (1)(b), **authorised person** means a person who is authorised under the Plumbers, Gasfitters, and Drainlayers Act 2006 to do the work, except for a person who is authorised under section 15, 16, 19, or 25 of that Act.
 
 ## 43: Meaning of urgent building work
 
@@ -90,15 +116,21 @@ In section 42(1)(c), **urgent building work** means building work that has to be
 
 ## 48: How to apply for building consent
 
-The procedure for applying for—
+- **(1)** The procedure for applying for—
 
-- **(a)** a low-risk building consent is set out in section 52G and Schedule 1A:
+  - **(a)** a low-risk building consent is set out in section 52G and Schedule 1A:
 
-- **(b)** a simple residential building consent is set out in section 52J and Schedule 1B:
+  - **(b)** a simple residential building consent is set out in section 52J and Schedule 1B:
 
-- **(c)** a standard building consent is set out in section 52M and Schedule 1C:
+  - **(c)** a standard building consent is set out in section 52M and Schedule 1C:
 
-- **(d)** a commercial building consent is set out in sections 52O and 52R and Schedule 1D.
+  - **(d)** a commercial building consent is set out in sections 52O and 52R and Schedule 1D.
+
+- **(2)** Where an application for a building consent must be accompanied by a certificate of work, the certificate of work does not of itself—
+
+  - **(a)** create any liability in relation to any matter to which the certificate of work relates; or
+
+  - **(b)** give rise to any civil liability to the owner of the building in question that would not otherwise exist if the licensed building practitioner were not required to provide the certificate of work.
 
 ## 49: Referral of certain applications for building consent to New Zealand Fire Service Commission
 
@@ -458,7 +490,7 @@ A building consent authority that has issued a commercial building consent may, 
 
   - **(a)** may be conducted at 1 time or at multiple times:
 
-  - **(b)** must be conducted before a consent completion certificate is applied for or before the consent compliance certificate is granted.
+  - **(b)** must be conducted before a consent compliance certificate is applied for or before the consent compliance certificate is granted.
 
 ## 52Y: Offence to make false or misleading statement in relation to commercial building work
 
@@ -469,3 +501,10 @@ A building consent authority that has issued a commercial building consent may, 
   - **(b)** knowingly makes a material omission.
 
 - **(2)** A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+
+## History
+
+- Section 17: amended, on 28 November 2013, by section 74(2) of the Building Amendment Act 2013 (2013 No 100).
+- Section 17: amended, on 28 November 2013, by section 74(3) of the Building Amendment Act 2013 (2013 No 100).
+- Section 17: amended, on 28 November 2013, by section 74(4) of the Building Amendment Act 2013 (2013 No 100).
+- Section 17: amended, on 28 November 2013, by section 74(5) of the Building Amendment Act 2013 (2013 No 100).
