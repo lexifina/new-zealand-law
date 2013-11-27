@@ -22,7 +22,7 @@
 
   - **(a)** issue any permit or licence to hold wild animals for farming purposes or in a safari park; or
 
-  - **(b)** concur under subsection (3)(b) to the farming of any specified wild animal—
+  - **(b)** concur under subsection (3)﻿(b) to the farming of any specified wild animal—
 
   unless satisfied, after consulting the relevant regional council, as to the matters specified in subsection (4A).
 
@@ -46,7 +46,7 @@
 
   - **(b)** the animal will be secured with some suitable restraining device to prevent its escape.
 
-- **(6)** The Director-General shall not issue, or concur in issuing, any permit or licence in respect of the keeping of any species of wild animal in captivity in any part of any national park or, forest sanctuary, nature reserve, scientific reserve, or scenic reserve.
+- **(6)** The Director-General shall not issue, or concur in issuing, any permit or licence in respect of the keeping of any species of wild animal in captivity in any part of any national park, forest sanctuary, nature reserve, scientific reserve, or scenic reserve.
 
 - **(7)** The Director-General may refuse to issue, or to concur in issuing, any permit or licence to which any of the foregoing provisions of this section apply, or may issue or concur in issuing any such permit or licence for such period and subject to such conditions as he thinks fit.
 
@@ -71,31 +71,31 @@
 ## History
 
 - Section 12(1): amended, on 14 December 1979, by section 4(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 12(1)(b): substituted, on 1 October 1997, by section 6(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 12(1)(c): added, on 1 October 1997, by section 6(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 12(1)﻿(b): substituted, on 1 October 1997, by section 6(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 12(1)﻿(c): added, on 1 October 1997, by section 6(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(2): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
-- Section 12(3)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 12(3)(b): amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Section 12(3)(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 12(3)(c): amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Section 12(3)(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 12(3)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 12(3)﻿(b): amended, on 1 July 1995, pursuant to section 6(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 12(3)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 12(3)﻿(c): amended, on 1 July 1995, pursuant to section 6(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 12(3)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 12(4): substituted, on 1 October 1997, by section 6(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(4A): inserted, on 1 October 1997, by section 6(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(5): substituted, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
-- Section 12(5)(a): amended, on 18 September 2012, by section 90(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 12(5)(a): amended, on 25 February 2012, by section 5 of the Wild Animal Control Amendment Act 2012 (2012 No 21).
+- Section 12(5)﻿(a): amended, on 18 September 2012, by section 90(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 12(5)﻿(a): amended, on 25 February 2012, by section 5 of the Wild Animal Control Amendment Act 2012 (2012 No 21).
 - Section 12(5A): inserted, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 12(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 12(6): amended, on 14 December 1979, by section 4(5) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 12(9): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 12(10): amended, on 1 October 2012, by section 308(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(10): amended, on 1 October 2012, by section 308(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(10): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 12(10) proviso: amended, on 1 October 2012, by section 308(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(10) proviso: amended, on 1 October 2012, by section 308(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(10) proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 12(11): amended, on 1 October 2012, by section 308(3)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 12(11): amended, on 1 October 2012, by section 308(3)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 12(11): amended, on 25 November 1994, by section 4(2)(a) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
-- Section 12(11): amended, on 25 November 1994, by section 4(2)(b) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 12(11): amended, on 1 October 2012, by section 308(3)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(11): amended, on 1 October 2012, by section 308(3)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 12(11): amended, on 25 November 1994, by section 4(2)﻿(a) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 12(11): amended, on 25 November 1994, by section 4(2)﻿(b) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12(11A): repealed, on 25 November 1994, by section 4(3) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12(13): inserted, on 1 October 2012, by section 308(4) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -20,7 +20,7 @@
 
   - **(e)** section 17(2), which relates to obstructing, hindering, or resisting officers:
 
-  - **(f)** section 36(1)(d), which relates to impeding, obstructing, or threatening officers:
+  - **(f)** section 36(1)﻿(d), which relates to impeding, obstructing, or threatening officers:
 
   - **(g)** section 36(3), which relates to engaging in wild animal recovery operations without a concession.
 

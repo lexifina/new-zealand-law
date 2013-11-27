@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 4(2)(c): amended, on 1 October 1999, by section 3 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 4(2)﻿(c): amended, on 1 October 1999, by section 3 of the Wild Animal Control Amendment Act 1997 (1997 No 80).

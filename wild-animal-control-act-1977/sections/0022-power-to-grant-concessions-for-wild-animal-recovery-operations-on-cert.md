@@ -22,13 +22,13 @@
 
 - **(3)** For the purposes of subsection (1), Part 3B of the Conservation Act 1987 (except for sections 17O(4) and 17U(3)) applies as if references in that Part to a conservation area were references to—
 
-  - **(a)** a national park in the case of land described in subsection (2)(a)(ii):
+  - **(a)** a national park in the case of land described in subsection (2)﻿(a)﻿(ii):
 
-  - **(b)** a reserve in the case of land described in subsection (2)(a)(iii):
+  - **(b)** a reserve in the case of land described in subsection (2)﻿(a)﻿(iii):
 
-  - **(c)** a wildlife sanctuary or wildlife refuge or wildlife management reserve, as appropriate, in the case of land described in subsection (2)(a)(iv):
+  - **(c)** a wildlife sanctuary or wildlife refuge or wildlife management reserve, as appropriate, in the case of land described in subsection (2)﻿(a)﻿(iv):
 
-  - **(d)** land administered as if it were a national park in the case of land described in subsection (2)(b),—
+  - **(d)** land administered as if it were a national park in the case of land described in subsection (2)﻿(b),—
 
   and in each case with any other necessary modifications.
 

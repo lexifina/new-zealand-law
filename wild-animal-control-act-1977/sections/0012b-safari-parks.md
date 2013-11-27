@@ -6,7 +6,7 @@
 
 - **(1B)** A permit must not be issued under subsection (1) unless the Director-General is satisfied that the requirements of sections 12 and 12A have been complied with.
 
-- **(2)** For the purposes of section 9(2) and of subsections (9) to (11) of section 12, a permit issued under subsection (1) shall be deemed to be a permit issued under section 12(3)(a).
+- **(2)** For the purposes of section 9(2) and of subsections (9) to (11) of section 12, a permit issued under subsection (1) shall be deemed to be a permit issued under section 12(3)﻿(a).
 
 - **(3)** The Minister may from time to time, by notice in the *Gazette*, specify those areas or places in which safari parks are prohibited.
 

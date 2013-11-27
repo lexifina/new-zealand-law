@@ -8,9 +8,9 @@
 
   - **(b)** the reasonable costs incurred by the Department in controlling any deer or other wild animal that escapes from any regulated deer farm or any safari park.
 
-- **(3)** Where the Director-General is notified of an escape within 48 hours of its occurrence, he or she may waive, in whole or in part, any costs recoverable in that case under subsection (2)(b).
+- **(3)** Where the Director-General is notified of an escape within 48 hours of its occurrence, he or she may waive, in whole or in part, any costs recoverable in that case under subsection (2)﻿(b).
 
 ## History
 
 - Section 12C: inserted, on 25 November 1994, by section 5(1) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
-- Section 12C(1): amended, on 1 July 1995, pursuant to section 6(1)(b) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 12C(1): amended, on 1 July 1995, pursuant to section 6(1)﻿(b) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).

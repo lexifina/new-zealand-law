@@ -2,9 +2,9 @@
 
 The Minister shall administer and manage wild animals in accordance with—
 
-- **(a)** statements of general policy under section 5(1)(ca); and
+- **(a)** statements of general policy under section 5(1)﻿(ca); and
 
-- **(b)** wild animal control plans under section 5(1)(d); and
+- **(b)** wild animal control plans under section 5(1)﻿(d); and
 
 - **(c)** conservation management strategies.
 

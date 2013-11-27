@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 40(1)(a): repealed, on 1 October 1999, by section 14 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 40(1)(b): repealed, on 1 October 1999, by section 14 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 40(1)(e): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
-- Section 40(1)(e): amended, on 25 November 1994, by section 8 of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 40(1)﻿(a): repealed, on 1 October 1999, by section 14 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 40(1)﻿(b): repealed, on 1 October 1999, by section 14 of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 40(1)﻿(e): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 40(1)﻿(e): amended, on 25 November 1994, by section 8 of the Wild Animal Control Amendment Act 1994 (1994 No 114).

@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Game Animal Council Act 2013 (2013 No 98): section 41(2)
+
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89):
 Part 5
 
@@ -43,7 +45,7 @@ District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Wild Animal Control Amendment Act 1997
 
-Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)(a), (b)
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)﻿(a), (b)
 
 Wild Animal Control Amendment Act 1994
 

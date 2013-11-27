@@ -124,7 +124,9 @@
 
   - **(b)** includes the whole or any part of the carcass of any such animal:
 
-  - **(c)** except for deer lawfully kept in captivity for the purposes of farming, does not include any animal kept in captivity pursuant to a permit or licence that is effective for the purposes of section 12 during the currency of the permit or licence and the observance of all conditions under which the permit or licence has been issued
+  - **(c)** except for deer lawfully kept in captivity for the purposes of farming, does not include any animal kept in captivity pursuant to a permit or licence that is effective for the purposes of section 12 during the currency of the permit or licence and the observance of all conditions under which the permit or licence has been issued:
+
+  - **(d)** does not include an animal that is part of a herd designated to be a herd of special interest under section 16 of the Game Animal Council Act 2013
 
   **wild animal recovery operation** means the use of an aircraft (whether or not for hire or reward) to carry out 1 or more of the following activities:
 
@@ -159,13 +161,14 @@
 - Section 2(1) *regulated deer farm*: inserted, on 25 November 1994, by section 2(1) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) *safari park*: inserted, on 25 November 1994, by section 2(1) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) *warranted officer*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2(1) *wild animal* paragraph (a)(i): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 2(1) *wild animal* paragraph (a)(ii): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 2(1) *wild animal* paragraph (a)(ii): amended, on 18 September 2012, by section 90(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) *wild animal* paragraph (a)(iii): substituted, on 25 November 1994, by section 2(2) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
-- Section 2(1) *wild animal* paragraph (a)(iii)(B): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
-- Section 2(1) *wild animal* paragraph (a)(iii)(B): amended, on 7 May 1999, by section 2 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
+- Section 2(1) *wild animal* paragraph (a)﻿(i): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 2(1) *wild animal* paragraph (a)﻿(ii): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 2(1) *wild animal* paragraph (a)﻿(ii): amended, on 18 September 2012, by section 90(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2(1) *wild animal* paragraph (a)﻿(iii): substituted, on 25 November 1994, by section 2(2) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 2(1) *wild animal* paragraph (a)﻿(iii)﻿(B): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
+- Section 2(1) *wild animal* paragraph (a)﻿(iii)﻿(B): amended, on 7 May 1999, by section 2 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 2(1) *wild animal* paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 2(1) *wild animal* paragraph (d): inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 2(1) *wild animal recovery operation*: added, on 1 October 1999, by section 2(7) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *wild animal recovery service*: repealed, on 1 October 1999, by section 2(7) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *wild animal recovery service licence*: repealed, on 1 October 1999, by section 2(7) of the Wild Animal Control Amendment Act 1997 (1997 No 80).

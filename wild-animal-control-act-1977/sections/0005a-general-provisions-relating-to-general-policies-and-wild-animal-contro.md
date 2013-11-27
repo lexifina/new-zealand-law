@@ -6,7 +6,7 @@
 
   - **(b)** any provision in any conservation management strategy.
 
-- **(2)** For the purposes of section 5(1)(ca), sections 17B (except subsections (1) and (2)) and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to such general policies.
+- **(2)** For the purposes of section 5(1)﻿(ca), sections 17B (except subsections (1) and (2)) and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to such general policies.
 
 ## History
 

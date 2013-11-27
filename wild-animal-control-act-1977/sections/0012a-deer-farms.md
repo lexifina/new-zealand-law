@@ -18,7 +18,7 @@
 
   - **(e)** specify the fencing requirements for deer farming generally or for deer farming in any specified areas or places:
 
-  - **(f)** regulate deer farming permitted under paragraph (c) or paragraph (d), subject to any provisions prescribed by regulations made under section 40(1)(e).
+  - **(f)** regulate deer farming permitted under paragraph (c) or paragraph (d), subject to any provisions prescribed by regulations made under section 40(1)﻿(e).
 
 - **(2A)** The requirements of this section that apply in respect of deer kept in a safari park on land on which the farming of deer is regulated also apply in respect of deer kept in a safari park on land on which the farming of deer is not regulated.
 
@@ -50,7 +50,7 @@
 
   - **(c)** such other particulars as the Director-General may specify in writing.
 
-- **(7)** For the purposes of section 9(2) and of subsections (9) to (11) of section 12, an acknowledgment in writing given by the Director-General under subsection (5) shall be deemed to be a permit issued under section 12(3)(a).
+- **(7)** For the purposes of section 9(2) and of subsections (9) to (11) of section 12, an acknowledgment in writing given by the Director-General under subsection (5) shall be deemed to be a permit issued under section 12(3)﻿(a).
 
 - **(8)** Any deer that—
 
