@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Game Animal Council Act 2013 (2013 No 98): section 41(2)
+
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89):
 Part 1
 
@@ -39,7 +41,7 @@ Conservation Amendment Act 2010
 
 Walking Access Act 2008 (2008 No 101): section 82
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
 
 New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 

@@ -4,6 +4,8 @@
 
 Canterbury Provincial Buildings Vesting Act 1928
 
+Game Animal Council Act 2013
+
 Harbour Boards Dry Land Endowment Revesting Act 1991
 
 Kapiti Island Public Reserve Act 1897
@@ -45,6 +47,8 @@ Waitutu Block Settlement Act 1997
 Wild Animal Control Act 1977
 
 Wildlife Act 1953
+
+> Schedule 1: amended, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
 > Schedule 1: amended, on 7 July 2010, by section 7 of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 
