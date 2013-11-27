@@ -72,7 +72,7 @@
 
     - **(i)** any document previously approved by another Minister of the Crown; or
 
-    - **(ii)** any compliance document (within the meaning of the Building Act 2004); or
+    - **(ii)** any acceptable solution or verification method (within the meaning of the Building Act 2004); or
 
   - **(b)** approve any amendment of any part of a code of practice that comprises a document referred to in paragraph (a),—
 
@@ -91,4 +91,5 @@
 - Section 20(12): amended for those items relating to new organisms, on 29 July 1998, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(13): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 20(13)(a): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 20(13)(a)(ii): amended, on 28 November 2013, by section 78 of the Building Amendment Act 2013 (2013 No 100).
 - Section 20(13)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
