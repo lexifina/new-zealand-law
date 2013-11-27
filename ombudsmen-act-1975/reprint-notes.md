@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Game Animal Council Act 2013 (2013 No 98): section 41(2)
+
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4
 
 Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013

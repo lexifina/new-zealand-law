@@ -334,6 +334,8 @@ Financial Markets Authority
 
 Gambling Commission
 
+Game Animal Council
+
 Genesis Energy Limited
 
 Government Superannuation Appeals Board
@@ -699,6 +701,8 @@ Vice-Chancellors Committee
 > Schedule 1 Part 2 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 > Schedule 1 Part 2 Gambling Commission: inserted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+
+> Schedule 1 Part 2 Game Animal Council: inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
 > Schedule 1 Part 2 GCS Limited: repealed, on 29 December 1994, by section 6(1) of the Finance Act 1994 (1994 No 73).
 
