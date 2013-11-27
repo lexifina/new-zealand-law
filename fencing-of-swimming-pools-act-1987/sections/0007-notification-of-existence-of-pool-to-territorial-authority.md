@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 7(3): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 7(3): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 7(3): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 7(3): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

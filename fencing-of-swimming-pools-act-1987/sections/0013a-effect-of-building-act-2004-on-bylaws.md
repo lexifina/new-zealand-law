@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 13A: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 13A heading: amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 13A(1): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 13A: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 13A heading: amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 13A(1): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

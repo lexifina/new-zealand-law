@@ -24,4 +24,4 @@
 
 ### Schedules
 
-- [Schedule: Means of compliance for fences under this Act](schedules/schedule-means-of-compliance-for-fences-under-this-act.md)
+- [Schedule : Means of compliance for fences under this Act](schedules/9999-means-of-compliance-for-fences-under-this-act/index.md)
