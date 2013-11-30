@@ -23,3 +23,5 @@ Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 20
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Securities Amendment Act 2006 (2006 No 46): section 25
+
+Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21): section 20A

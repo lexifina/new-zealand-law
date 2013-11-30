@@ -63,14 +63,18 @@
 
 #### Subpart 2: Provisions relating to UHF right
 
-- [Section 20A: Expiry of subpart 2](sections/0020a-expiry-of-subpart-2.md)
+> Subpart 2: repealed, on 1 December 2013, by section 20A.
+
+> Heading: repealed, on 1 December 2013, by section 20A.
+
+- [Section 20A: Expiry of subpart 2](sections/0020a-expiry-of-subpart-2.md) *(repealed)*
 
 *Transfer of UHF right to Service*
 
-- [Section 21: Transfer of UHF right from Crown to Service](sections/0021-transfer-of-uhf-right-from-crown-to-service.md)
-- [Section 22: Use of UHF right by Service](sections/0022-use-of-uhf-right-by-service.md)
-- [Section 23: Transfer of UHF right and spectrum licences by Service](sections/0023-transfer-of-uhf-right-and-spectrum-licences-by-service.md)
-- [Section 24: Role of Te Pūtahi Paoho in relation to UHF right](sections/0024-role-of-te-putahi-paoho-in-relation-to-uhf-right.md)
+- [Section 21: Transfer of UHF right from Crown to Service](sections/0021-transfer-of-uhf-right-from-crown-to-service.md) *(repealed)*
+- [Section 22: Use of UHF right by Service](sections/0022-use-of-uhf-right-by-service.md) *(repealed)*
+- [Section 23: Transfer of UHF right and spectrum licences by Service](sections/0023-transfer-of-uhf-right-and-spectrum-licences-by-service.md) *(repealed)*
+- [Section 24: Role of Te Pūtahi Paoho in relation to UHF right](sections/0024-role-of-te-putahi-paoho-in-relation-to-uhf-right.md) *(repealed)*
 
 #### Subpart 2A: Provisions relating to spectrum management rights
 
