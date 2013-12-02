@@ -1,0 +1,121 @@
+# Financial Reporting Act 2013
+
+- Act 2013 No 101
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+
+### Part 1: Preliminary provisions
+
+- [Section 3: Purpose](sections/0003-purpose.md)
+- [Section 4: Overview of financial reporting duties](sections/0004-overview-of-financial-reporting-duties.md)
+- [Section 5: Interpretation](sections/0005-interpretation.md)
+- [Section 6: Meaning of financial statements](sections/0006-meaning-of-financial-statements.md)
+- [Section 7: Meaning of group financial statements](sections/0007-meaning-of-group-financial-statements.md)
+- [Section 8: Meaning of generally accepted accounting practice](sections/0008-meaning-of-generally-accepted-accounting-practice.md)
+- [Section 9: Obligation to comply with generally accepted accounting practice prevails](sections/0009-obligation-to-comply-with-generally-accepted-accounting-practice-preva.md)
+- [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
+
+### Part 2: External Reporting Board, standards, and provisions that apply to other enactments
+
+
+#### Subpart 1: External Reporting Board
+
+- [Section 11: Continuation of External Reporting Board](sections/0011-continuation-of-external-reporting-board.md)
+- [Section 12: Functions of Board](sections/0012-functions-of-board.md)
+- [Section 13: Board must act independently](sections/0013-board-must-act-independently.md)
+- [Section 14: Membership of Board](sections/0014-membership-of-board.md)
+
+#### Subpart 2: Financial reporting standards and auditing and assurance standards
+
+
+*Financial reporting standards*
+
+- [Section 15: Financial reporting standards](sections/0015-financial-reporting-standards.md)
+- [Section 16: Prospective, summary, or interim financial information](sections/0016-prospective-summary-or-interim-financial-information.md)
+- [Section 17: Financial reporting standards may cover non-financial reporting](sections/0017-financial-reporting-standards-may-cover-non-financial-reporting.md)
+- [Section 18: Non-GAAP standards](sections/0018-non-gaap-standards.md)
+- [Section 19: Financial reporting standards may classify entity as subsidiary](sections/0019-financial-reporting-standards-may-classify-entity-as-subsidiary.md)
+
+*Auditing and assurance standards*
+
+- [Section 20: Auditing and assurance standards](sections/0020-auditing-and-assurance-standards.md)
+
+*Provisions relating to making of and status of standards and authoritative notices*
+
+- [Section 21: Interpretation in sections 22 to 26](sections/0021-interpretation-in-sections-22-to-26.md)
+- [Section 22: Consultation](sections/0022-consultation.md)
+- [Section 23: Disclosure required to comply with standards does not breach privacy principles](sections/0023-disclosure-required-to-comply-with-standards-does-not-breach-privacy-p.md)
+- [Section 24: Public notice](sections/0024-public-notice.md)
+- [Section 25: Disallowance of instruments by House of Representatives](sections/0025-disallowance-of-instruments-by-house-of-representatives.md)
+- [Section 26: Certificates of Board](sections/0026-certificates-of-board.md)
+
+*Miscellaneous matters relating to application*
+
+- [Section 27: When standards and authoritative notices take effect](sections/0027-when-standards-and-authoritative-notices-take-effect.md)
+- [Section 28: Accounting period to which standards and authoritative notices apply](sections/0028-accounting-period-to-which-standards-and-authoritative-notices-apply.md)
+
+*Tiers of financial reporting*
+
+- [Section 29: Tiers of financial reporting for different classes of reporting entities](sections/0029-tiers-of-financial-reporting-for-different-classes-of-reporting-entiti.md)
+- [Section 30: Board must implement strategy for tiers of financial reporting](sections/0030-board-must-implement-strategy-for-tiers-of-financial-reporting.md)
+- [Section 31: Minister may approve variation or replacement of strategy](sections/0031-minister-may-approve-variation-or-replacement-of-strategy.md)
+- [Section 32: Process for preparing proposals to vary or replace strategy](sections/0032-process-for-preparing-proposals-to-vary-or-replace-strategy.md)
+- [Section 33: Consultation on proposals](sections/0033-consultation-on-proposals.md)
+
+#### Subpart 3: Standard provisions relating to auditor qualifications and access to information
+
+- [Section 34: Purpose and application](sections/0034-purpose-and-application.md)
+
+*Auditor qualifications*
+
+- [Section 35: Meaning of qualified auditor](sections/0035-meaning-of-qualified-auditor.md)
+- [Section 36: Qualifications of auditor](sections/0036-qualifications-of-auditor.md)
+- [Section 37: Appointment of partnership](sections/0037-appointment-of-partnership.md)
+
+*Auditor access to information*
+
+- [Section 38: Specified entity must give auditor access to information](sections/0038-specified-entity-must-give-auditor-access-to-information.md)
+- [Section 39: Auditor may require information and explanations from director or employee](sections/0039-auditor-may-require-information-and-explanations-from-director-or-empl.md)
+
+#### Subpart 4: Standard provisions relating to balance dates
+
+- [Section 40: Purpose and application](sections/0040-purpose-and-application.md)
+- [Section 41: Meaning of balance date](sections/0041-meaning-of-balance-date.md)
+- [Section 42: Entity must have balance date in each calendar year](sections/0042-entity-must-have-balance-date-in-each-calendar-year.md)
+- [Section 43: Approval of Commissioner of Inland Revenue and other provisions relating to change of balance date](sections/0043-approval-of-commissioner-of-inland-revenue-and-other-provisions-relati.md)
+
+#### Subpart 5: Meaning of large and specified not-for-profit entity
+
+- [Section 44: Purpose](sections/0044-purpose.md)
+- [Section 45: Meaning of large](sections/0045-meaning-of-large.md)
+- [Section 46: Meaning of specified not-for-profit entity](sections/0046-meaning-of-specified-not-for-profit-entity.md)
+- [Section 47: Financial reporting standards must be complied with](sections/0047-financial-reporting-standards-must-be-complied-with.md)
+- [Section 48: Minister must regularly review amounts to take into account inflation](sections/0048-minister-must-regularly-review-amounts-to-take-into-account-inflation.md)
+- [Section 49: Order may amend amounts](sections/0049-order-may-amend-amounts.md)
+
+### Part 3: Miscellaneous provisions
+
+
+#### Subpart 1: Regulations and levies
+
+- [Section 50: Regulations](sections/0050-regulations.md)
+- [Section 51: Levies](sections/0051-levies.md)
+- [Section 52: Levy regulations](sections/0052-levy-regulations.md)
+- [Section 53: Payment of levies](sections/0053-payment-of-levies.md)
+
+#### Subpart 2: Repeal and revocations
+
+- [Section 54: Repeal and revocations](sections/0054-repeal-and-revocations.md)
+
+#### Subpart 3: Transitional provisions
+
+- [Section 55: Financial Reporting Act 1993 continues to apply to issuers](sections/0055-financial-reporting-act-1993-continues-to-apply-to-issuers.md)
+- [Section 56: Former law for FMC reporting entities generally continues to apply to accounting periods that commence before commencement of section](sections/0056-former-law-for-fmc-reporting-entities-generally-continues-to-apply-to.md)
+- [Section 57: FMC reporting entity that is issuer or trustee of scheme that is not yet registered](sections/0057-fmc-reporting-entity-that-is-issuer-or-trustee-of-scheme-that-is-not-y.md)
+- [Section 58: Financial reporting standards and auditing and assurance standards continue in effect](sections/0058-financial-reporting-standards-and-auditing-and-assurance-standards-con.md)
+- [Section 59: External Reporting Board may exercise power before commencement](sections/0059-external-reporting-board-may-exercise-power-before-commencement.md)
+- [Section 60: Definitions of large and specified not-for-profit entity may take into account accounting periods that commence before commencement of section](sections/0060-definitions-of-large-and-specified-not-for-profit-entity-may-take-into.md)
+- [Section 61: Approvals for auditors continue in effect](sections/0061-approvals-for-auditors-continue-in-effect.md)
