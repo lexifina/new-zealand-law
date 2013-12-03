@@ -1,0 +1,3 @@
+# Section 18: Exemption for clinical trial
+
+Section 30(1) is amended by omitting 24 and substituting 23D.
