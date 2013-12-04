@@ -14,7 +14,7 @@ With respect to the property and funds of registered societies the following pro
 
 - **(b)** the rules may provide for the advancing of money by the society to members on the security of real or personal property:
 
-- **(c)** the society may, if its rules so allow, invest any part of its capital in the shares or on the security of any other society registered under this Act or under the Building Societies Act 1965, or of any company registered under the Companies Act 1955 or the Companies Act 1993 or incorporated by Act or by charter, provided that no such investments shall be made in the shares of any society or company other than one with limited liability; and a society so investing may make such investment in its registered name, and shall be deemed to be a person within the meaning of those Acts:
+- **(c)** the society may, if its rules so allow, invest any part of its capital in the shares or on the security of any other society registered under this Act or under the Building Societies Act 1965, or of any company registered under the Companies Act 1993 or incorporated by Act or by charter, provided that no such investments shall be made in the shares of any society or company other than one with limited liability; and a society so investing may make such investment in its registered name, and shall be deemed to be a person within the meaning of those Acts:
 
 - **(d)** any other body corporate may, if its regulations permit, hold shares by its corporate name in a society:
 
@@ -34,5 +34,6 @@ With respect to the property and funds of registered societies the following pro
 
 - Paragraph (a)(ii) was substituted, as from 21 November 1973, by section 2 Industrial and Provident Societies Amendment Act 1973 (1973 No 68).
 - Paragraph (c) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 10(c): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Paragraph (h) was amended, as from 1 January 1953, by substituting the Land Transfer Act 1952 (1952 No 52) for the repealed Land Transfer Act 1908.
 - Section 10(i): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

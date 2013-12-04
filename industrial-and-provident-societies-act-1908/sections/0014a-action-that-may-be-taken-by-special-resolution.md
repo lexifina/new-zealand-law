@@ -10,7 +10,7 @@
 
 - **(5)** A society may, by special resolution, determine to apply to be registered as a company under the Companies Act 1993.
 
-- **(6)** A society may, by special resolution, determine to amalgamate with or transfer its engagements to a company registered under the Companies Act 1955 or the Companies Act 1993, as the case may be.
+- **(6)** A society may, by special resolution, determine to amalgamate with or transfer its engagements to a company registered under the Companies Act 1993.
 
 - **(7)** A copy of every special resolution passed for any of the purposes referred to in subsections (1), (3), (4), or (6), signed by the chairperson of the meeting and countersigned by the secretary of the society, shall be sent to the Registrar, and be registered, and until it is registered, the special resolution shall not take effect.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 14 was substituted and sections 14A and 14B were inserted, as from 1 September 1996, by section 51 Co-operative Companies Act 1996 (1996 No 24). *See* clause 2 Co-operative Companies Act Commencement Order 1996 (SR 1996/211).
+- Section 14A(6): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
