@@ -38,6 +38,8 @@
 
   - **(g)** document all processes involved in the making of wine.
 
+- **(2A)** However, in relation to wine made for export, a wine standards management plan need not comply with a New Zealand food standard to the extent that the standard's labelling requirements conflict with the labelling requirements of the country that imports the wine.
+
 - **(3)** In relation to hazards, a plan must demonstrate that the following matters have also been taken into account in its development:
 
   - **(a)** systematic identification of any hazards, and determination of the significance of those hazards, involved in the production of commodities and the making of wine:
@@ -55,3 +57,7 @@
   - **(g)** appropriate and auditable documentation and record keeping.
 
 - **(4)** A proposed plan must also make appropriate provision for verification activities and the rights of recognised management plan verifiers, as specified by the Director-General.
+
+## History
+
+- Section 14(2A): inserted, on 5 December 2013, by section 4 of the Wine Amendment Act 2013 (2013 No 139).
