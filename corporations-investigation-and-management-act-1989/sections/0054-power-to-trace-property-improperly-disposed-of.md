@@ -16,8 +16,9 @@
 
 - **(3)** No order made pursuant to this section shall deprive any other person of any estate or interest in the property if the estate or interest was acquired in good faith and for valuable consideration.
 
-- **(4)** Nothing in this section shall restrict the operation of the Companies Act 1955 or the Companies Act 1993.
+- **(4)** Nothing in this section shall restrict the operation of the Companies Act 1993.
 
 ## History
 
 - Section 54(4): substituted, on 1 July 1994, by section 4 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
+- Section 54(4): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

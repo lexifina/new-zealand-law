@@ -2,7 +2,7 @@
 
 - **(1)** Subject to this Part, a statutory manager of a corporation may,—
 
-  - **(a)** in the case of a corporation that may be put into liquidation under the Companies Act 1955 or the Companies Act 1993, apply under either of those Acts to put the corporation into liquidation:
+  - **(a)** in the case of a corporation that may be put into liquidation under the Companies Act 1993, apply under that Act to put the corporation into liquidation:
 
   - **(b)** in the case of a corporation that may be wound up or put into liquidation or dissolved under any other Act, take such steps as are provided for in that Act for the winding up or liquidation or dissolution of that corporation.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 52: substituted, on 1 July 1994, by section 3 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
+- Section 52(1)(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

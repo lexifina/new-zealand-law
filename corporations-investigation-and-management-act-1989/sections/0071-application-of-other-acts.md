@@ -1,10 +1,10 @@
 # Section 71: Application of other Acts
 
-- **(1)** Except as provided in this Act and in subsections (2) and (3), all the provisions of the Companies Act 1955 and all rules and regulations under that Act shall, so far as they are applicable, and with the necessary modifications, apply to a corporation that is a company within the meaning of section 2 of that Act and that is subject to statutory management.
+- **(1)**
 
-- **(2)** Nothing in sections 41, 130 to 135, and 152 to 167 of the Companies Act 1955 shall apply to a company that is subject to statutory management.
+- **(2)**
 
-- **(3)** In the application of section 354(2) of the Companies Act 1955 to a company that is subject to statutory management, references to 2 members shall be construed as references to 1 member.
+- **(3)**
 
 - **(4)**
 
@@ -17,6 +17,9 @@
 ## History
 
 - Section 71: substituted, on 1 July 1994, by section 9 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
+- Section 71(1): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 71(2): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 71(3): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 71(4): repealed, on 1 July 1994, by section 4 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
 - Section 71(5): amended, on 18 June 2007, by section 17 of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 71(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

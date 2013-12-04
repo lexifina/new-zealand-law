@@ -28,25 +28,17 @@
 
   **Registrar** means the Registrar of Companies and includes a Deputy Registrar
 
-  **subsidiary** means, in relation to a corporation that is a company registered under the Companies Act 1955, a subsidiary within the meaning of sections 158 and 158A of that Act, and in all other cases, a subsidiary within the meaning of sections 5 and 6 of the Companies Act 1993.
+  **subsidiary** means a subsidiary within the meaning of section 5 of the Companies Act 1993.
 
 - **(2)** For the purposes of this Act, a person is an **associated person** of a corporation if—
 
   - **(a)** that person directly or indirectly controls the management of the corporation; or
 
-  - **(b)** that person owns directly or indirectly,—
-
-    - **(i)** in the case of a corporation that is a company registered under the Companies Act 1955, 20% or more in nominal value of the equity share capital (as defined in section 158 of that Act) of the corporation; or
-
-    - **(ii)** in all other cases, 20% of the issued shares of the corporation, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+  - **(b)** that person owns directly or indirectly 20% of the issued shares of the corporation, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
 
   - **(c)** the corporation directly or indirectly controls that person; or
 
-  - **(d)** the corporation owns directly or indirectly,—
-
-    - **(i)** in the case of a person that is a company registered under the Companies Act 1955, 20% or more of the equity share capital (as defined in section 158 of the Companies Act 1955) of that person; or
-
-    - **(ii)** in all other cases, 20% or more of the issued shares of that person, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital.
+  - **(d)** the corporation owns directly or indirectly 20% or more of the issued shares of that person, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital.
 
 - **(3)** For the purposes of Part 1 an **associated person** of a corporation also includes a person who is substantially indebted to the corporation.
 
@@ -56,6 +48,6 @@
 
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 2(1) *subsidiary*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2(2)(b): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2(2)(d): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(2)(b): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(2)(d): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
