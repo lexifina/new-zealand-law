@@ -8,7 +8,7 @@
 
   - **(b)** Prescribing the forms of accounts to be kept by associations for the purposes of the principal Act:
 
-  - **(c)** Excluding any provisions of the Companies Act 1955 or the Companies Act 1993, as the case may be, from operation in relation to any association:
+  - **(c)** excluding any provisions of the Companies Act 1993 from operation in relation to any association:
 
   - **(d)** Prescribing the conditions on which loans may be granted by the Corporation for the purposes of the principal Act to any person or association:
 
@@ -22,6 +22,5 @@
 
 ## History
 
-- In subsection (2)(c) the Companies Act 1955, being the corresponding enactment in force, has been substituted for the repealed Companies Act 1933.
-- Subsection (2)(c) was further amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) 1994 (1994 No 16), by inserting the words or the Companies Act 1993, as the case may be,.
+- Section 10(2)(c): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Subsection (3) was repealed, as from 10 August 1978, by section 4 Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
