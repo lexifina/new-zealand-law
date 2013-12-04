@@ -64,7 +64,7 @@
 
   **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-  **subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be
+  **subsidiary** has the same meaning as in section 5 of the Companies Act 1993
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002.
 
@@ -76,6 +76,6 @@
 - Section 2(1) *local authority trading enterprise*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *port company*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *subsidiary*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(2): added, on 31 August 1990, by section 2(4) of the Port Companies Amendment Act 1990 (1990 No 120).

@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Securities Markets Amendment Act 2009 (2009 No 54): section 23(1)

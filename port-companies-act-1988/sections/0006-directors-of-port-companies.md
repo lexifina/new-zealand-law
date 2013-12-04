@@ -1,6 +1,6 @@
 # Section 6: Directors of port companies
 
-- **(1)** The articles of association or constitution of every port company shall provide—
+- **(1)** The constitution of every port company shall provide—
 
   - **(a)** that there shall be no fewer than 6 directors of the port company; and
 
@@ -14,5 +14,6 @@
 
 ## History
 
+- Section 6(1): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 6(1): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 6(1)(b): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
