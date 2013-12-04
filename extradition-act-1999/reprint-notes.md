@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Extradition Amendment Act 2013
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 45
