@@ -8,8 +8,8 @@
 
 - **(4)** This Act is divided into Parts, as follows:
 
-  PART 1—The General Law relating to Partners.
+  Part 1—The General Law relating to Partners.
   (Sections 4 to 47.)
 
-  PART 2—Special Partnerships.
+  Part 2—Special Partnerships.
   (Sections 48 to 67.)

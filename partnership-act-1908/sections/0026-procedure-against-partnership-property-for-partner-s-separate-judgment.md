@@ -10,6 +10,7 @@
 
 ## History
 
-- Subsection (2A) was inserted, as from 27 November 1947, by section 46 Statutes Amendment Act 1947 (1947 No 60).
-- The words District Court were substituted for the words Magistrates' Court, as from 1 April 1980, pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125).
-- The words High Court were substituted for the words Supreme Court, as from 1 April 1980, pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 26(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 26(2A): inserted, on 27 November 1947, by section 46 of the Statutes Amendment Act 1947 (1947 No 60).
+- Section 26(2A): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 26(2A): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

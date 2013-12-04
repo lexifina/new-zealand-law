@@ -56,7 +56,7 @@
 - [Section 35: Dissolution by expiration or notice](sections/0035-dissolution-by-expiration-or-notice.md)
 - [Section 36: Dissolution by death, bankruptcy, or charge](sections/0036-dissolution-by-death-bankruptcy-or-charge.md)
 - [Section 37: Dissolution by illegality of partnership](sections/0037-dissolution-by-illegality-of-partnership.md)
-- [Section 38: Dissolution by the Court](sections/0038-dissolution-by-the-court.md)
+- [Section 38: Dissolution by the court](sections/0038-dissolution-by-the-court.md)
 - [Section 39: Rights of persons dealing with firm against apparent members](sections/0039-rights-of-persons-dealing-with-firm-against-apparent-members.md)
 - [Section 40: Right of partners to notify dissolution](sections/0040-right-of-partners-to-notify-dissolution.md)
 - [Section 41: Continuing authority of partners for purposes of winding up](sections/0041-continuing-authority-of-partners-for-purposes-of-winding-up.md)
@@ -69,7 +69,7 @@
 
 ### Part 2: Special partnerships
 
-> Part 2: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).
+> Part 2: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).
 
 - [Section 48: Part 1 not to affect special partnerships](sections/0048-part-1-not-to-affect-special-partnerships.md) *(repealed)*
 - [Section 49: Special partnerships may be formed, except for banking and insurance](sections/0049-special-partnerships-may-be-formed-except-for-banking-and-insurance.md) *(repealed)*
