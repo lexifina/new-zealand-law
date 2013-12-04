@@ -1,6 +1,6 @@
 # Section 4A: Detained under sentence of imprisonment
 
-- **(1)** For the purposes of section 4 and Part 3, a person is **detained under a sentence of imprisonment** if he or she has been convicted of a relevant offence and in relation to that offence he or she is detained under a sentence of imprisonment—
+- **(1)** For the purposes of section 4 and Part 3, a person is **detained under a sentence of imprisonment** if he or she has been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule and in relation to that offence he or she is detained under a sentence of imprisonment—
 
   - **(a)** in a prison; or
 
@@ -22,15 +22,15 @@
 
 - **(2)** To avoid doubt, a person is detained under a sentence of imprisonment under subsection (1) if he or she is detained in any manner described in that subsection,—
 
-  - **(a)** under cumulative sentences of imprisonment (treated as 1 term under section 92(2) of the Criminal Justice Act 1985) or a notional single sentence (as that term is defined under section 4(1) of the Parole Act 2002), a sentence of imprisonment within which, or a component of which, is for a relevant offence, whether or not he or she has—
+  - **(a)** under cumulative sentences of imprisonment (treated as 1 term under section 92(2) of the Criminal Justice Act 1985) or a notional single sentence (as that term is defined under section 4(1) of the Parole Act 2002), a sentence of imprisonment within which, or a component of which, is for an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule, whether or not he or she has—
 
-    - **(i)** reached the start date of the sentence or component that relates to the relevant offence; or
+    - **(i)** reached the start date of the sentence or component that relates to the offence; or
 
-    - **(ii)** passed the release date of the sentence or component that relates to the relevant offence; or
+    - **(ii)** passed the release date of the sentence or component that relates to the offence; or
 
-  - **(b)** under a concurrent sentence of imprisonment imposed on him or her before he or she was released from an earlier sentence of imprisonment imposed for a relevant offence.
+  - **(b)** under a concurrent sentence of imprisonment imposed on him or her before he or she was released from an earlier sentence of imprisonment imposed for an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule.
 
-- **(3)** To avoid doubt, a person is not detained under a sentence of imprisonment under subsection (1) if he or she has been convicted of a relevant offence and in relation to that offence he or she is—
+- **(3)** To avoid doubt, a person is not detained under a sentence of imprisonment under subsection (1) if he or she has been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule and in relation to that offence he or she is—
 
   - **(a)** serving a sentence of imprisonment by way of home detention; or
 
@@ -41,8 +41,14 @@
 ## History
 
 - Section 4A: inserted, on 15 April 2004, by section 8 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 4A(1): amended, on 5 December 2013, by section 4(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 4A(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4A(1)﻿(c): substituted, on 1 September 2004, by section 50(3) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4A(1)﻿(d): added, on 1 September 2004, by section 50(3) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 4A(2)﻿(a): amended, on 5 December 2013, by section 4(2)﻿(a) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(2)﻿(a)﻿(i): amended, on 5 December 2013, by section 4(2)﻿(b) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(2)﻿(a)﻿(ii): amended, on 5 December 2013, by section 4(2)﻿(b) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(2)﻿(b): amended, on 5 December 2013, by section 4(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(3): amended, on 5 December 2013, by section 4(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 4A(3)﻿(ab): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4A(3)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

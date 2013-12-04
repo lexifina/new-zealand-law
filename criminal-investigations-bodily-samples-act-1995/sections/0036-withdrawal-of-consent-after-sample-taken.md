@@ -14,7 +14,7 @@
 
   are destroyed as soon as practicable.
 
-- **(2)** Nothing in subsection (1) applies in respect of any bodily sample, or any information derived from any analysis of any bodily sample, in any case where, after the sample has been taken, the person from whom the sample was taken has been convicted of a relevant offence (unless that conviction has been quashed).
+- **(2)** Nothing in subsection (1) applies in respect of any bodily sample, or any information derived from any analysis of any bodily sample, in any case where, after the sample has been taken, the person from whom the sample was taken has been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule (unless that conviction has been quashed).
 
 - **(3)** Where,—
 
@@ -30,6 +30,7 @@
 
 - Section 36(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 36(1)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 36(2): amended, on 5 December 2013, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 36(2): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 36(3): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 36(3)﻿(b): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

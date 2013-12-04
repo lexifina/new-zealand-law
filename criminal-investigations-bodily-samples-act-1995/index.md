@@ -153,7 +153,7 @@
 - [Section 39B: Form and content of databank compulsion notice issued in relation to person under age of 17 years](sections/0039b-form-and-content-of-databank-compulsion-notice-issued-in-relation-to-p.md)
 - [Section 39C: Date and place for taking of sample to be specified in databank compulsion notice](sections/0039c-date-and-place-for-taking-of-sample-to-be-specified-in-databank-compul.md)
 - [Section 39D: Parent or other person having care to be notified if Police suggest variation of databank compulsion notice issued in relation to person under age of 17 years](sections/0039d-parent-or-other-person-having-care-to-be-notified-if-police-suggest-va.md)
-- [Section 40: Databank compulsion notice of no effect if conviction for relevant offence quashed](sections/0040-databank-compulsion-notice-of-no-effect-if-conviction-for-relevant-off.md)
+- [Section 40: Databank compulsion notice of no effect if conviction quashed](sections/0040-databank-compulsion-notice-of-no-effect-if-conviction-quashed.md)
 
 *Databank compulsion notice hearing*
 

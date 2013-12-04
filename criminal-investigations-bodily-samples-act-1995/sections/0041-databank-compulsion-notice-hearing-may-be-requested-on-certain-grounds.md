@@ -6,11 +6,11 @@
 
   - **(a)** that—
 
-    - **(i)** the offence in relation to which the databank compulsion notice has been issued is not a relevant offence; or
+    - **(i)** the offence in relation to which the databank compulsion notice has been issued is not an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule; or
 
-    - **(ii)** the conviction for the relevant offence in relation to which the databank compulsion notice has been issued is not a conviction to which this Part applies:
+    - **(ii)** the conviction for the offence in relation to which the databank compulsion notice has been issued is not a conviction to which this Part applies:
 
-  - **(b)** that the conviction for the relevant offence in relation to which the databank compulsion notice has been issued—
+  - **(b)** that the conviction for the offence in relation to which the databank compulsion notice has been issued—
 
     - **(i)** was quashed before the notice was issued; or
 
@@ -22,13 +22,13 @@
 
   - **(e)** that the date specified in the databank compulsion notice as the date on which the person to whom the notice relates is to attend to give a bodily sample is,—
 
-    - **(i)** if the person is not detained under a sentence of imprisonment for the relevant offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the date 6 months after the date the person’s conviction for the relevant offence was entered; or
+    - **(i)** if the person is not detained under a sentence of imprisonment for the offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the date 6 months after the date the person’s conviction for the offence was entered; or
 
-    - **(ii)** if the person is detained under a sentence of imprisonment for the relevant offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the later of the 2 following dates:
+    - **(ii)** if the person is detained under a sentence of imprisonment for the offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the later of the 2 following dates:
 
-      - **(A)** the date the person is to be released from being detained under a sentence of imprisonment for the relevant offence; or
+      - **(A)** the date the person is to be released from being detained under a sentence of imprisonment for the offence; or
 
-      - **(B)** the date 6 months after the date the person’s conviction for the relevant offence was entered:
+      - **(B)** the date 6 months after the date the person’s conviction for the offence was entered:
 
   - **(f)** that the person to whom the databank compulsion notice relates was not served with the notice:
 
@@ -40,9 +40,17 @@
 
 - **(3)** If a databank compulsion notice is issued in relation to a person who is under the age of 17 years, that person’s parent or other person having the care of that person may request a hearing under any of the grounds set out in subsection (2).
 
-- **(4)** In this section and section 41B, the **appropriate court** is the court before which the person to whom the databank compulsion notice relates was sentenced for the relevant offence, or is due to appear for sentence for the relevant offence, in relation to which the notice has been issued.
+- **(4)** In this section and section 41B, the **appropriate court** is the court before which the person to whom the databank compulsion notice relates was sentenced for the offence, or is due to appear for sentence for the offence, in relation to which the notice has been issued.
 
 ## History
 
 - Section 41: substituted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 41(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 41(2)﻿(a)﻿(i): amended, on 5 December 2013, by section 9(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)﻿(a)﻿(ii): amended, on 5 December 2013, by section 9(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)﻿(b): amended, on 5 December 2013, by section 9(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)﻿(e)﻿(i): amended, on 5 December 2013, by section 9(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)﻿(e)﻿(ii): amended, on 5 December 2013, by section 9(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)﻿(e)﻿(ii)﻿(A): amended, on 5 December 2013, by section 9(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)﻿(e)﻿(ii)﻿(B): amended, on 5 December 2013, by section 9(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(4): amended, on 5 December 2013, by section 9(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).

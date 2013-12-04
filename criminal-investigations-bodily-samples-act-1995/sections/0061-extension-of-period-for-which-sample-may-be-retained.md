@@ -18,7 +18,7 @@
 
 - **(3)** An extension or, as the case requires, a further extension of the relevant period may be granted under this section only if the District Court Judge is satisfied—
 
-  - **(a)** that the person from whom the bodily sample was taken has not been charged with the triggering offence, or a related relevant offence; and
+  - **(a)** that the person from whom the bodily sample was taken has not been charged with the triggering offence, or a related offence; and
 
   - **(b)** either of the circumstances mentioned in subsection (3A) exists.
 
@@ -46,6 +46,12 @@
 
 - **(5)** Where an application for the extension or, as the case requires, the further extension of the relevant period is duly made before the expiry of that period (or, as the case requires, of any current extension of that period granted under this section), then, until the application is determined, the sample (in the case of a sample taken under Part 2) and any records to which the application relates may be retained notwithstanding the expiration of that period or, as the case requires, any extension of that period.
 
+- **(6)** In this section, **related offence** means—
+
+  - **(a)** a related imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule, if the bodily sample was taken under section 24J; or
+
+  - **(b)** a related relevant offence, if the bodily sample was taken under section 24K.
+
 ## History
 
 - Section 61(1): substituted, on 6 September 2010, by section 21(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
@@ -54,5 +60,7 @@
 - Section 61(2)﻿(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 61(3): substituted, on 6 September 2010, by section 21(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(3): amended, on 5 December 2011, by section 50(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(3)﻿(a): amended, on 5 December 2013, by section 15(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 61(3A): inserted, on 6 September 2010, by section 21(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(5): amended, on 6 September 2010, by section 21(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(6): inserted, on 5 December 2013, by section 15(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).

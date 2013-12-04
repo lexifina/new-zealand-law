@@ -12,7 +12,7 @@
 
   - **(a)** in relation to a compulsion order, the court in which the compulsion order was made; and
 
-  - **(b)** in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the relevant offence, or is due to appear for sentence for the relevant offence, in relation to which the notice has been issued.
+  - **(b)** in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the offence, or is due to appear for sentence for the offence, in relation to which the notice has been issued.
 
 - **(4)** A Judge must not direct the issue of a warrant before the date specified in a compulsion order or databank compulsion notice on which the person to whom the order or notice relates is to attend to give a bodily sample, unless the Judge is satisfied by evidence given on oath—
 
@@ -59,3 +59,4 @@
 - Section 45(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 45(2): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 45(2): amended, on 15 December 2005, by section 5 of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Section 45(3)﻿(b): amended, on 5 December 2013, by section 12 of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).

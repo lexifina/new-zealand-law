@@ -12,7 +12,7 @@
 
   - **(a)** in relation to a compulsion order, the court in which the compulsion order was made; and
 
-  - **(b)** in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the relevant offence, or is due to appear for sentence for the relevant offence, in relation to which the notice has been issued.
+  - **(b)** in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the offence, or is due to appear for sentence for the offence, in relation to which the notice has been issued.
 
 - **(3)** An application may be made under this section at any time, whether before or after the date specified in the compulsion order or databank compulsion notice as the date on which the person to whom the order or notice relates is to attend to give a bodily sample.
 
@@ -31,4 +31,5 @@
 - Section 47: substituted, on 15 April 2004, by section 24(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 47(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 47(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 47(2)﻿(b): amended, on 5 December 2013, by section 13 of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 47(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

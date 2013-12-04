@@ -8,7 +8,7 @@
 
 - **(4)** Where—
 
-  - **(a)** a bodily sample is taken pursuant to a databank compulsion notice issued in reliance on a person’s conviction of a relevant offence; and
+  - **(a)** a bodily sample is taken pursuant to a databank compulsion notice issued in reliance on a person’s conviction of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule; and
 
   - **(b)** that conviction is subsequently quashed,—
 
@@ -32,6 +32,7 @@
 - Section 62(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(2): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(3): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 62(4)﻿(a): amended, on 5 December 2013, by section 16 of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 62(4)﻿(a): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(4)﻿(a): amended, on 15 April 2004, by section 38 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(4)﻿(c): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
