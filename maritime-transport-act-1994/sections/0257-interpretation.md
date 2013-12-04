@@ -48,7 +48,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a person who is ordinarily resident in New Zealand; or
 
-- **(c)** a company registered under the Companies Act 1955 or the Companies Act 1993
+- **(c)** a company registered under the Companies Act 1993
 
 **radioactive waste or other radioactive matter** means any waste or other matter containing any radioactive material within the meaning of the Radiation Protection Act 1965
 
@@ -61,3 +61,4 @@ In this Part, unless the context otherwise requires,—
 - Section 257 *dumping*: substituted, on 9 June 1999, by section 27 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 *incinerated at sea*: inserted, on 9 June 1999, by section 27 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 *incineration*: repealed, on 9 June 1999, by section 27 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 257 *New Zealand marine incineration facility* paragraph (c): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
