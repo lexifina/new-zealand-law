@@ -1,3 +1,7 @@
 # Section 37: Simultaneous registration of existing co-operative companies
 
-An existing co-operative company may apply for registration as a co-operative dairy company under this Part at the same time as it applies, under the Companies Reregistration Act 1993, for reregistration under the Companies Act 1993 and, in any such case, the provisions of section 8 of this Act shall apply, with such modifications as may be necessary, in relation to the application.
+*[repealed]*
+
+## History
+
+- Section 37: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

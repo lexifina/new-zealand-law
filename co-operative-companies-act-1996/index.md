@@ -22,8 +22,8 @@
 
 - [Section 6: Registration of co-operative companies](sections/0006-registration-of-co-operative-companies.md)
 - [Section 7: Simultaneous registration under Companies Act 1993 and this Act](sections/0007-simultaneous-registration-under-companies-act-1993-and-this-act.md)
-- [Section 8: Simultaneous registration under this Act and reregistration under Companies Act 1993 of existing co-operative companies](sections/0008-simultaneous-registration-under-this-act-and-reregistration-under-comp.md)
-- [Section 9: Simultaneous registration under this Act and reregistration under Companies Act 1993 of existing companies](sections/0009-simultaneous-registration-under-this-act-and-reregistration-under-comp.md)
+- [Section 8: Simultaneous registration under this Act and reregistration under Companies Act 1993 of existing co-operative companies](sections/0008-simultaneous-registration-under-this-act-and-reregistration-under-comp.md) *(repealed)*
+- [Section 9: Simultaneous registration under this Act and reregistration under Companies Act 1993 of existing companies](sections/0009-simultaneous-registration-under-this-act-and-reregistration-under-comp.md) *(repealed)*
 - [Section 10: Annual resolution by directors of co-operative company](sections/0010-annual-resolution-by-directors-of-co-operative-company.md)
 - [Section 11: Registrar may cancel registration](sections/0011-registrar-may-cancel-registration.md)
 - [Section 12: Cancellation of registration at request of company](sections/0012-cancellation-of-registration-at-request-of-company.md)
@@ -64,8 +64,8 @@
 - [Section 34: Interpretation](sections/0034-interpretation.md)
 - [Section 35: Registration of co-operative dairy companies](sections/0035-registration-of-co-operative-dairy-companies.md)
 - [Section 36: Simultaneous registration under Companies Act 1993 and this Part](sections/0036-simultaneous-registration-under-companies-act-1993-and-this-part.md)
-- [Section 37: Simultaneous registration of existing co-operative companies](sections/0037-simultaneous-registration-of-existing-co-operative-companies.md)
-- [Section 38: Registration of existing companies](sections/0038-registration-of-existing-companies.md)
+- [Section 37: Simultaneous registration of existing co-operative companies](sections/0037-simultaneous-registration-of-existing-co-operative-companies.md) *(repealed)*
+- [Section 38: Registration of existing companies](sections/0038-registration-of-existing-companies.md) *(repealed)*
 - [Section 39: Suppliers to be shareholders](sections/0039-suppliers-to-be-shareholders.md)
 - [Section 40: Compulsory issue of shares](sections/0040-compulsory-issue-of-shares.md)
 - [Section 41: Limit on number of additional shares](sections/0041-limit-on-number-of-additional-shares.md)

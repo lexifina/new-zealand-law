@@ -12,11 +12,7 @@
 
     - **(i)** that is a subsidiary of a company referred to in paragraph (a); and
 
-    - **(ii)** the principal activity of which is, and is stated in its constitution as being, a co-operative activity
-
-  **existing company** means a body corporate registered under Part 2 or Part 8 or Part 10 of the Companies Act 1955, or under the Companies Act 1933, the Companies Act 1908, the Companies Act 1903, the Companies Act 1882, or the Joint Stock Companies Act 1860
-
-  **existing co-operative company** means an existing company registered under the Co-operative Dairy Companies Act 1949, the Co-operative Companies Act 1956, the Co-operative Freezing Companies Act 1960, or the Co-operative Forestry Companies Act 1978.
+    - **(ii)** the principal activity of which is, and is stated in its constitution as being, a co-operative activity.
 
 - **(2)** For the purposes of the definition of the term co-operative company in subsection (1),—
 
@@ -31,3 +27,8 @@
 - **(3)** For the purposes of subsection (2), the provisions of section 8 of the Companies Act 1993 shall apply in determining whether one company is the subsidiary of another company.
 
 - **(4)** Any term or expression that is not defined in this Act, but that is defined in the Companies Act 1993, has the meaning given to it by the Companies Act 1993.
+
+## History
+
+- Section 2(1) *existing company*: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *existing co-operative company*: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
