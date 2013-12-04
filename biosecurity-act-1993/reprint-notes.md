@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Game Animal Council Act 2013 (2013 No 98): section 41(2)
 
 Biosecurity Law Reform Act 2012 (2012 No 73):
