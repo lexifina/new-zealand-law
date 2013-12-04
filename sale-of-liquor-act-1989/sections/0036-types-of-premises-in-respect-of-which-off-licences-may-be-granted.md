@@ -36,5 +36,5 @@
 
 - Section 36(1)(d)(ii): amended, on 6 April 2004, by section 13(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 36(2): amended, on 1 April 2000, by section 29(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 36(5): substituted, on 6 April 2004, by section 13(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 36(5): replaced, on 6 April 2004, by section 13(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 36(6): repealed, on 1 April 2000, by section 29(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

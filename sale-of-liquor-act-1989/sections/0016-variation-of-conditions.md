@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 16(1): substituted, on 1 April 2000, by section 14(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 16(1): replaced, on 1 April 2000, by section 14(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 16(2A): inserted, on 1 April 2000, by section 14(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 16(2B): inserted, on 1 April 2000, by section 14(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 16(3): amended, on 1 April 2000, by section 14(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

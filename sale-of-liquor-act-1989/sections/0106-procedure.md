@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 106(2): substituted, on 1 April 2000, by section 65 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 106(2): replaced, on 1 April 2000, by section 65 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 106(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

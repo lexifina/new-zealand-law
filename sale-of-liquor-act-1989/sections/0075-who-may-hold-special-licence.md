@@ -26,7 +26,7 @@ A special licence may be held by—
 
 ## History
 
-- Section 75(b): substituted, on 1 April 2000, by section 54(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 75(b): replaced, on 1 April 2000, by section 54(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 75(ba): inserted, on 1 April 2000, by section 54(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 75(bb): inserted, on 1 April 2000, by section 54(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 75(f): amended, on 1 April 2000, by section 54(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

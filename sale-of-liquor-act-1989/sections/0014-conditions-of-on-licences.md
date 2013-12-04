@@ -38,9 +38,9 @@
 
 ## History
 
-- Section 14(2): substituted, on 1 December 1999, by section 13(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(4): substituted, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(5): substituted, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(6): substituted, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(7): substituted, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(8): added, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(2): replaced, on 1 December 1999, by section 13(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(4): replaced, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(5): replaced, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(6): replaced, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(7): replaced, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(8): inserted, on 1 April 2000, by section 13(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

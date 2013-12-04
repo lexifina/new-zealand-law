@@ -23,5 +23,5 @@
 ## History
 
 - Section 31(1)(e): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 31(4): added, on 1 April 2000, by section 24 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 31(5): added, on 1 April 2000, by section 24 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 31(4): inserted, on 1 April 2000, by section 24 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 31(5): inserted, on 1 April 2000, by section 24 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

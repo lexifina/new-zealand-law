@@ -23,7 +23,7 @@
 - Section 174(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 174(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 174(3): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 174(4): substituted, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 174(4): replaced, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 174(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 174(6): amended, on 1 December 1999, by section 104(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 174(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

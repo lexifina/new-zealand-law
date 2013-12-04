@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 147: substituted, on 2 September 1996, by section 9(1) of the Sale of Liquor Amendment Act 1996 (1996 No 143).
+- Section 147: replaced, on 2 September 1996, by section 9(1) of the Sale of Liquor Amendment Act 1996 (1996 No 143).

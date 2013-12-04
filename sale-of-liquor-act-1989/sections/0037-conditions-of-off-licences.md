@@ -52,15 +52,15 @@
 
 ## History
 
-- Section 37(1): substituted, on 1 December 1999, by section 30(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 37(1A): substituted, on 6 April 2004, by section 14(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 37(2): substituted, on 6 April 2004, by section 14(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 37(3): substituted, on 1 July 1996, by section 30(1) of the Food Amendment Act 1996 (1996 No 41).
+- Section 37(1): replaced, on 1 December 1999, by section 30(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 37(1A): replaced, on 6 April 2004, by section 14(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 37(2): replaced, on 6 April 2004, by section 14(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 37(3): replaced, on 1 July 1996, by section 30(1) of the Food Amendment Act 1996 (1996 No 41).
 - Section 37(3)(e): amended, on 1 December 1999, by section 30(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 37(3)(f): added, on 1 December 1999, by section 30(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 37(3)(f): inserted, on 1 December 1999, by section 30(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(3A): inserted, on 6 April 2004, by section 14(3) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 37(4): amended, on 1 April 2000, by section 30(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 37(4)(d): added, on 1 April 2000, by section 30(4) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 37(4)(d): inserted, on 1 April 2000, by section 30(4) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(5): amended, on 1 April 2000, by section 30(6) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(5A): inserted, on 1 April 2000, by section 30(5) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(6): amended, on 1 April 2000, by section 30(6) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

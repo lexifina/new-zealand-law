@@ -39,5 +39,5 @@
 - Section 80(2)(ba): inserted, on 1 April 2000, by section 59(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 80(2)(bb): inserted, on 1 April 2000, by section 59(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 80(2)(bc): inserted, on 1 April 2000, by section 59(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 80(2)(g): added, on 1 April 2000, by section 59(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 80(3)(b): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 80(2)(g): inserted, on 1 April 2000, by section 59(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 80(3)(b): replaced, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).

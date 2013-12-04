@@ -314,7 +314,7 @@
 - [Section 204: Meetings of trust](sections/0204-meetings-of-trust.md)
 - [Section 205: Trusts may determine own procedure](sections/0205-trusts-may-determine-own-procedure.md)
 - [Section 206: Books of account](sections/0206-books-of-account.md)
-- [Section 207: Yearly statement of financial position and statements](sections/0207-yearly-statement-of-financial-position-and-statements.md)
+- [Section 207: Yearly balance sheet and statements](sections/0207-yearly-balance-sheet-and-statements.md)
 - [Section 207A: Annual meeting of electors](sections/0207a-annual-meeting-of-electors.md)
 - [Section 208: Power to compromise with creditors](sections/0208-power-to-compromise-with-creditors.md)
 

@@ -43,7 +43,7 @@
 ## History
 
 - Section 60(1)(b): amended, on 1 April 2000, by section 45(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 60(2): substituted, on 1 April 2000, by section 45(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 60(2): replaced, on 1 April 2000, by section 45(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 60(2A): inserted, on 1 April 2000, by section 45(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 60(2B): inserted, on 1 April 2000, by section 45(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 60(3): amended, on 1 April 2000, by section 45(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

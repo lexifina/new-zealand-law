@@ -29,7 +29,7 @@
 ## History
 
 - Section 67(1): amended, on 6 April 2004, by section 19(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 67(1)(c): added, on 6 April 2004, by section 19(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 67(1)(d): added, on 6 April 2004, by section 19(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 67(1)(c): inserted, on 6 April 2004, by section 19(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 67(1)(d): inserted, on 6 April 2004, by section 19(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 67(1A): inserted, on 6 April 2004, by section 19(3) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 67(3)(d): amended, on 1 April 2000, by section 50 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

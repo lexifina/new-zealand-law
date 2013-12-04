@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 117: substituted, on 1 April 2006, by section 121 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 117: replaced, on 1 April 2006, by section 121 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 117(3): amended, on 1 April 2006, by section 20 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

@@ -26,11 +26,11 @@
 
 ## History
 
-- Section 163(1): substituted, on 1 December 1999, by section 92(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(1): replaced, on 1 December 1999, by section 92(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 163(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 163(2): substituted, on 1 December 1999, by section 92(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(2): replaced, on 1 December 1999, by section 92(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 163(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 163(3)(c): repealed, on 1 December 1999, by section 92(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 163(3)(d): added, on 1 December 1999, by section 92(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 163(4): added, on 6 April 2004, by section 26 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 163(3)(d): inserted, on 1 December 1999, by section 92(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(4): inserted, on 6 April 2004, by section 26 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 163(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

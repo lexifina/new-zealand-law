@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 130(1): substituted, on 1 April 2000, by section 74 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 130(1): replaced, on 1 April 2000, by section 74 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 130(1A): inserted, on 1 April 2000, by section 74 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 130(1A)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 130(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

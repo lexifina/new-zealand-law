@@ -8,4 +8,4 @@ An on-licence authorises the holder of the licence—
 
 ## History
 
-- Section 7: substituted, on 1 April 2000, by section 6 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 7: replaced, on 1 April 2000, by section 6 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

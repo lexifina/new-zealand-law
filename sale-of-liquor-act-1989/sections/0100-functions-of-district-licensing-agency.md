@@ -18,5 +18,5 @@ The principal functions of a District Licensing Agency shall be as follows:
 
 ## History
 
-- Section 100(a): substituted, on 1 April 2000, by section 64 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 100(b): substituted, on 1 April 2000, by section 64 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 100(a): replaced, on 1 April 2000, by section 64 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 100(b): replaced, on 1 April 2000, by section 64 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

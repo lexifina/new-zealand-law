@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 115: substituted, on 1 April 2006, by section 120 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 115: replaced, on 1 April 2006, by section 120 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

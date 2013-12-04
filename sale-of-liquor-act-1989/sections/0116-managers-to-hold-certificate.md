@@ -4,4 +4,4 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 
 ## History
 
-- Section 116: substituted, on 1 April 2006, by section 121 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 116: replaced, on 1 April 2006, by section 121 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

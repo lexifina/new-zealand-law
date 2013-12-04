@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 242(8): added, on 1 April 2000, by section 115 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 242(8): inserted, on 1 April 2000, by section 115 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

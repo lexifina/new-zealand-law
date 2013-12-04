@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 8(1)(b): substituted, on 1 April 2000, by section 7(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 8(1)(b): replaced, on 1 April 2000, by section 7(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 8(1)(ba): inserted, on 1 April 2000, by section 7(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 8(1)(bb): inserted, on 1 April 2000, by section 7(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 8(1)(f): amended, on 1 April 2000, by section 7(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

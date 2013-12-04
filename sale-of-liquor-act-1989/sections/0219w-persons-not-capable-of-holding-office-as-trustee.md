@@ -10,9 +10,9 @@ The following persons are not capable of being elected or of holding office as a
 
 - **(b)** a person who has been convicted within the last 3 years of a criminal offence punishable by imprisonment:
 
-- **(c)** a person who would be subject to an order under section 189 of the Companies Act 1955 (as in force immediately before the commencement of the Companies Amendment Act 1993) but for the repeal of that section:
+- **(c)**
 
-- **(d)** a person to whom an order made under section 199L of the Companies Act 1955 applies (or would apply but for the repeal of that Act) or to whom an order made under section 383 of the Companies Act 1993 applies:
+- **(d)** a person to whom an order made under section 383 of the Companies Act 1993 applies:
 
 - **(e)**
 
@@ -21,4 +21,6 @@ The following persons are not capable of being elected or of holding office as a
 ## History
 
 - Section 219W: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219W(c): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 219W(d): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 219W(e): repealed, on 10 September 2008, by section 17(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

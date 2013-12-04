@@ -29,5 +29,5 @@
 ## History
 
 - Section 64(2)(da): inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 64(4): added, on 1 April 2000, by section 47 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 64(5): added, on 1 April 2000, by section 47 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 64(4): inserted, on 1 April 2000, by section 47 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 64(5): inserted, on 1 April 2000, by section 47 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

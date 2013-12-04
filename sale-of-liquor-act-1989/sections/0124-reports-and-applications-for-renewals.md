@@ -23,7 +23,7 @@
 ## History
 
 - Section 124(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Sections 124(2): substituted, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Sections 124(3): substituted, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Sections 124(4): added, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Sections 124(5): added, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(2): replaced, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(3): replaced, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(4): inserted, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(5): inserted, on 1 April 2000, by section 71 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

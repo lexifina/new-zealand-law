@@ -156,13 +156,13 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *generally accepted accounting practice* paragraph (b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2 *guardian*: inserted, on 1 December 1999, by section 2(5) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 2 *guardian*: amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2 *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2 *naval ship*: amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
 - Section 2 *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2 *pharmacist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2 *prohibited persons* paragraph (a): amended, on 1 December 1999, by section 2(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 2 *public notice*: substituted, on 1 October 2004, by section 4 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 2 *public notice*: replaced, on 1 October 2004, by section 4 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 2 *restricted area*: amended, on 1 December 1999, by section 2(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 2 *supervised area*: substituted, on 1 December 1999, by section 2(4) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 2 *supervised area*: replaced, on 1 December 1999, by section 2(4) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

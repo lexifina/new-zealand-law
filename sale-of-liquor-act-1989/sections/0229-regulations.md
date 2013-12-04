@@ -46,10 +46,10 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Section 229(aa): substituted, on 6 April 2004, by section 27(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 229(aa): replaced, on 6 April 2004, by section 27(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 229(ab): inserted, on 6 April 2004, by section 27(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 229(ea): inserted, on 1 September 1999, by section 114 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 229(eb): substituted, on 6 April 2004, by section 27(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 229(eb): replaced, on 6 April 2004, by section 27(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 229(ec): inserted, on 1 September 1999, by section 114 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 229(ed): inserted, on 1 September 1999, by section 114 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 229(ee): inserted, on 1 September 1999, by section 114 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

@@ -29,7 +29,7 @@
 ## History
 
 - Section 21(1): amended, on 6 April 2004, by section 11(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 21(1)(c): added, on 6 April 2004, by section 11(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 21(1)(d): added, on 6 April 2004, by section 11(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 21(1)(c): inserted, on 6 April 2004, by section 11(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 21(1)(d): inserted, on 6 April 2004, by section 11(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 21(1A): inserted, on 6 April 2004, by section 11(3) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 21(3)(d): amended, on 1 April 2000, by section 18 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

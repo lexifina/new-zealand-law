@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 58: substituted, on 1 April 2000, by section 43 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 58: replaced, on 1 April 2000, by section 43 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 58(3)(e): amended, on 6 April 2004, by section 18 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

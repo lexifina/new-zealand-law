@@ -4,4 +4,4 @@ Where the High Court puts a licensing trust into liquidation, any net surplus, w
 
 ## History
 
-- Section 213: substituted, on 1 July 1994, by section 4 of the Sale of Liquor Amendment Act 1993 (1993 No 119).
+- Section 213: replaced, on 1 July 1994, by section 4 of the Sale of Liquor Amendment Act 1993 (1993 No 119).

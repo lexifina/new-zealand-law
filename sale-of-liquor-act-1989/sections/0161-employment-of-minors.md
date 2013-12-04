@@ -16,7 +16,7 @@
 
     - **(iv)** stocktaking; or
 
-    - **(v)** checking or removing cash; or
+    - **(v)** checking or removing cash.
 
   - **(b)**
 

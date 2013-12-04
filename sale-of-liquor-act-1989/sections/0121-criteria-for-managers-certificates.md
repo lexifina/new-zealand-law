@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 121: substituted, on 1 April 2000, by section 70 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 121(1): substituted, on 1 April 2006, by section 122 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 121: replaced, on 1 April 2000, by section 70 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 121(1): replaced, on 1 April 2006, by section 122 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 5(3)(b): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 5(3)(c): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 5(3)(b): replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 5(3)(c): replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 5(3)(f): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 5(3)(f): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 5(3)(g): amended, on 1 April 2000, by section 4 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

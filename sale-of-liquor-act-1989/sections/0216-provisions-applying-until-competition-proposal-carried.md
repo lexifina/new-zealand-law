@@ -18,7 +18,7 @@ Unless and until the competition proposal is carried in respect of any licensing
 
   - **(ii)** any person on behalf of the licensing trust or in respect of any premises or conveyance in which the licensing trust has any estate or interest; or
 
-  - **(iii)** any company registered under the Companies Act 1955 in which the licensing trust holds any of the equity share capital (within the meaning of section 158(5) of that Act); or
+  - **(iii)**
 
   - **(iiia)** any company registered under the Companies Act 1993 in which the licensing trust holds any of the issued shares (other than shares that carry no right to participate beyond a specified amount in the distribution of either profits or capital); or
 
@@ -32,6 +32,6 @@ Unless and until the competition proposal is carried in respect of any licensing
 
 ## History
 
-- Section 216(c)(iii): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 216(c)(iii): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 216(c)(iiia): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 216(c)(iiib): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

@@ -18,4 +18,4 @@
 
 - Section 167(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 167(1): amended, on 1 December 1999, by section 96(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 167(2): added, on 1 December 1999, by section 96(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 167(2): inserted, on 1 December 1999, by section 96(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

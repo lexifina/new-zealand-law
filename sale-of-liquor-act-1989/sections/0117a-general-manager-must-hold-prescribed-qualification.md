@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 117A: substituted, on 1 April 2006, by section 21 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 117A: replaced, on 1 April 2006, by section 21 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

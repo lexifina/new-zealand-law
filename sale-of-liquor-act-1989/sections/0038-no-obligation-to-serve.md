@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 38(2): substituted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).
+- Section 38(2): replaced, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).

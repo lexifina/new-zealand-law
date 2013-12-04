@@ -4,4 +4,4 @@ If the Secretary of the Licensing Authority or the District Licensing Agency is 
 
 ## History
 
-- Section 226: substituted, on 1 April 2000, by section 112 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 226: replaced, on 1 April 2000, by section 112 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

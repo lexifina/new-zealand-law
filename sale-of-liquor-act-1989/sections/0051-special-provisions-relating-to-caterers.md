@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 51(1): substituted, on 6 April 2004, by section 16(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 51(1): replaced, on 6 April 2004, by section 16(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 51(1A): inserted, on 6 April 2004, by section 16(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 51(3): amended, on 1 April 2000, by section 38(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

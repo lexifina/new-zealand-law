@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 52(1): substituted, on 1 April 2000, by section 39(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 52(1): replaced, on 1 April 2000, by section 39(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 52(1A): inserted, as section 52(2), on 1 April 2000, by section 39(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 52(1A) subsection number: substituted, on 6 April 2004, by section 17 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 52(1A) subsection number: replaced, on 6 April 2004, by section 17 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 52(4): amended, on 1 April 2000, by section 39(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

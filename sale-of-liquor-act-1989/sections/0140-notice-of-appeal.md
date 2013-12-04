@@ -20,7 +20,7 @@
 
   - **(d)** the grounds of the appeal, which grounds shall be specified with such reasonable particularity as to give full advice to both the court and the other parties of the issues involved.
 
-- **(5)** The Secretary of the Licensing Authority shall, as soon as is practicable after receiving a copy of the notice of appeal, send a copy of the whole of the determination appealed from to the Registrar of the High Court .
+- **(5)** The Secretary of the Licensing Authority shall, as soon as is practicable after receiving a copy of the notice of appeal, send a copy of the whole of the determination appealed from to the Registrar of the High Court.
 
 ## History
 

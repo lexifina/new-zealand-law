@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 12: substituted, on 1 April 2000, by section 11 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 12: replaced, on 1 April 2000, by section 11 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 12(3)(d): amended, on 6 April 2004, by section 10 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 12(3)(e): added, on 6 April 2004, by section 10 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 12(3)(e): inserted, on 6 April 2004, by section 10 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

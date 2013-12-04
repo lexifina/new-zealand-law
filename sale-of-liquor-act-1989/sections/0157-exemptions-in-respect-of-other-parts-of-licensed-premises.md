@@ -8,4 +8,4 @@ Subsections (1) and (2) of section 155 do not apply to the supply of liquor on l
 
 ## History
 
-- Section 157: substituted, on 1 December 1999, by section 85 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 157: replaced, on 1 December 1999, by section 85 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

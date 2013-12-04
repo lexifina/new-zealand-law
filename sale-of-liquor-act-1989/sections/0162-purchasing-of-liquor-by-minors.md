@@ -17,5 +17,5 @@
 - Section 162(2): repealed, on 1 December 1999, by section 90(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 162(3): repealed, on 1 December 1999, by section 90(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 162(4): repealed, on 1 December 1999, by section 90(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 162(5): added, on 6 April 2004, by section 25 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 162(5): inserted, on 6 April 2004, by section 25 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 162(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

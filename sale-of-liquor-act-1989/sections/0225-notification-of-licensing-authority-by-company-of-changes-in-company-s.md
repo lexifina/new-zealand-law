@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 225: substituted, on 2 September 1996, by section 11 of the Sale of Liquor Amendment Act 1996 (1996 No 143).
+- Section 225: replaced, on 2 September 1996, by section 11 of the Sale of Liquor Amendment Act 1996 (1996 No 143).
 - Section 225(5): amended, on 1 December 1999, by section 110 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

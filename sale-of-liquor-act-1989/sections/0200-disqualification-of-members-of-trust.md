@@ -40,11 +40,11 @@
 
 ## History
 
-- Section 200(1)(a): substituted, on 1 July 1991, by section 4 of the Sale of Liquor Amendment Act 1991 (1991 No 52).
+- Section 200(1)(a): replaced, on 1 July 1991, by section 4 of the Sale of Liquor Amendment Act 1991 (1991 No 52).
 - Section 200(1)(b): repealed, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
 - Section 200(1)(c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 200(1)(d): amended, on 1 January 2002, by section 68 of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 200(1)(e): substituted, on 10 September 2008, by section 17(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 200(1)(e): replaced, on 10 September 2008, by section 17(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 200(1A): inserted, on 1 July 1994, by section 3(1) of the Sale of Liquor Amendment Act 1994 (1994 No 61).
 - Section 200(1A): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 200(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

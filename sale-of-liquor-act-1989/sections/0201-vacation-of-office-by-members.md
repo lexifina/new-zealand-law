@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 201(2): added, on 10 September 2008, by section 17(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 201(2): inserted, on 10 September 2008, by section 17(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
