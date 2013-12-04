@@ -8,7 +8,7 @@
 
   - **(ba)** a network utility operator within the meaning of section 166 of the Resource Management Act 1991 which has approval as a requiring authority under section 167 of that Act; or
 
-  - **(c)** the Airways Corporation of New Zealand Limited, a company incorporated under the Companies Act 1955 pursuant to the State-Owned Enterprises Act 1986.
+  - **(c)** the Airways Corporation of New Zealand Limited, a company that is a State enterprise under the State-Owned Enterprises Act 1986.
 
 - **(2)** Where a developer wishes to undertake a survey or other investigation on any land for the purpose of gathering information necessary for any application for any right, designation, consent, or permit, or for the preparation of any report, required for any proposed development, the developer may, upon giving the owner and occupier of the land not less than 10 working days' notice of its intention to do so, apply to the District Court for an order under this section.
 
@@ -40,4 +40,5 @@
 - Section 111A(1)(a): repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 - Section 111A(1)(b): substituted, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
 - Section 111A(1)(ba): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 111A(1)(c): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 111A(2): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
