@@ -1,4 +1,4 @@
-# Section 30: Trust funds and public moneys may be invested in debentures issued bv Board
+# Section 30: Trust funds and public moneys may be invested in debentures issued by Board
 
 *[repealed]*
 

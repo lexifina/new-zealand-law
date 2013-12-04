@@ -1,4 +1,4 @@
-# Section 36: Application of moneys in Rural Intermediate Credit Account. Temporary investment of surplus funds
+# Section 36: Application of moneys in Rural Intermediate Credit Account
 
 *[repealed]*
 

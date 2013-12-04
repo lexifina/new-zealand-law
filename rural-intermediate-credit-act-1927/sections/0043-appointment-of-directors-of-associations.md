@@ -4,7 +4,7 @@
 
 - **(2)** The Corporation may from time to time appoint a member or shareholder of the association to be an additional director who shall hold office at the pleasure of the Corporation.
 
-- **(3)** Nothing in this section limits or affects section 41(2) of this Act.
+- **(3)** Nothing in this section limits or affects section 41(2).
 
 ## History
 

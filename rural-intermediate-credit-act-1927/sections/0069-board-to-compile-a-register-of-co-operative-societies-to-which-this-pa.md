@@ -1,4 +1,4 @@
-# Section 69: Board to compile a register of co-operative societies to which this Part of this Act is societies to which this Part of this Act is
+# Section 69: Board to compile a register of co-operative societies to which this Part is applicable
 
 *[repealed]*
 

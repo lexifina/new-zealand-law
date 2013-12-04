@@ -4,15 +4,15 @@
 
 - **(2)** At least 25 shares must be issued to each person named in the application for registration as a shareholder.
 
-- **(3)** Every person named in the application for registration as a shareholder shall, when required by the Corporation (being not later than 1 year after the incorporation of the association and before the grant to the shareholder of a loan under this Act), pay in cash not less than 5 percent of the amount required to be paid under the constitution or by the terms of issue of the shares for the shares issued to that person.
+- **(3)** Every person named in the application for registration as a shareholder shall, when required by the Corporation (being not later than 1 year after the incorporation of the association and before the grant to the shareholder of a loan under this Act), pay in cash not less than 5% of the amount required to be paid under the constitution or by the terms of issue of the shares for the shares issued to that person.
 
 - **(4)** It shall not be necessary to state in the constitution, the number of shares with which the association proposes to be registered.
 
 - **(5)** The directors of the association may issue additional shares at any time to any—
 
-  - **(a)** Shareholder of the association; or
+  - **(a)** shareholder of the association; or
 
-  - **(b)** Any person who is not a member or a shareholder, as the case may be, in accordance with section 51 of this Act.
+  - **(b)** any person who is not a member or a shareholder, as the case may be, in accordance with section 51.
 
 - **(6)** No association shall be registered under this section except with the consent of the Corporation.
 

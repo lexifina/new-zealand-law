@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 49: repealed, on 10 March 1933, by section 31(4) of the Finance (No 2) Act 1932 (1932-33 No 45).
+- Section 49: repealed, on 10 March 1933, by section 31(4) of the Finance Act (No 2) 1932–33 (1932–33 No 45).

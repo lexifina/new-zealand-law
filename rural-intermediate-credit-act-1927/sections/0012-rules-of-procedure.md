@@ -1,4 +1,4 @@
-# Section 12: Minutes of proceedings to be kept
+# Section 12: Rules of procedure
 
 *[repealed]*
 
