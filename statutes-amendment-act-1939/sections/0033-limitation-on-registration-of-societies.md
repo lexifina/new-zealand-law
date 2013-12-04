@@ -12,7 +12,7 @@
 
     - **(ii)** Otherwise for the benefit of the community,—
 
-    there are special reasons why the society should be registered under the principal Act rather than as a company under the Companies Act 1955 or the Companies Act 1993.
+    there are special reasons why the society should be registered under the principal Act rather than as a company under the Companies Act 1993.
 
 - **(3)** In this section the term *co-operative society* does not include a society which carries on, or intends to carry on, business with the object of making profits mainly for the payment of interest, dividends, or bonuses on money invested or deposited with, or lent to, the society or any other person.
 
@@ -23,6 +23,5 @@
 ## History
 
 - Subsection (2) was amended, as from 22 October 2003, by section 4(2) Industrial and Provident Societies Amendment Act 2003 (2003 No 78) by substituting the words section 4 of the principal Act for the words section 2 of the Industrial and Provident Societies Amendment Act 1923.
-- In subsection (2)(b) the reference to the Companies Act 1955 was substituted, as from 1 January 1957, for a reference to the Companies Act 1933 pursuant to section 474(1) Companies Act 1955 (1955 No 63).
-- Subsection (2)(b) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or the Companies Act 1993.
+- Section 33(2)﻿(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Subsections (4) and (5) were inserted, as from 27 October 1965, by section 2 Industrial and Provident Societies Amendment Act 1965 (1965 No 89).
