@@ -1,6 +1,6 @@
 # Section 47: Director of Proceedings’ right to participate in disciplinary and other proceedings
 
-- **(1)** The Director of Proceedings may—
+- **(1)** The Director of Proceedings may, after referral from the Commissioner under section 45(2)(f),—
 
   - **(a)** provide assistance (whether financial or otherwise) to any complainant in any proceedings before any authority or tribunal:
 
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section 47(1): amended, on 5 December 2013, by section 6 of the Health and Disability Commissioner Amendment Act 2013 (2013 No 120).
 - Section 47(1)(a): amended, on 18 September 2004, by section 11(a) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 47(1)(b)(i): amended, on 18 September 2004, by section 11(b) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 47(1)(b)(ii): amended, on 18 September 2004, by section 11(b) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

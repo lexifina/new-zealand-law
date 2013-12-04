@@ -1,4 +1,4 @@
-# Section 38: Commissioner may decide to take no action on complaint
+# Section 38: Commissioner may decide to take no action or no further action on complaint
 
 - **(1)** At any time after completing a preliminary assessment of a complaint (whether or not the Commissioner is investigating, or continuing to investigate, the complaint himself or herself), the Commissioner may, at his or her discretion, decide to take no action or, as the case may require, no further action on the complaint if the Commissioner considers that, having regard to all the circumstances of the case, any action or further action is unnecessary or inappropriate.
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 38: substituted, on 18 September 2004, by section 9 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 38 heading: amended, on 5 December 2013, by section 5 of the Health and Disability Commissioner Amendment Act 2013 (2013 No 120).

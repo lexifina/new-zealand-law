@@ -76,7 +76,7 @@
 
 *Decision to take no action*
 
-- [Section 38: Commissioner may decide to take no action on complaint](sections/0038-commissioner-may-decide-to-take-no-action-on-complaint.md)
+- [Section 38: Commissioner may decide to take no action or no further action on complaint](sections/0038-commissioner-may-decide-to-take-no-action-or-no-further-action-on-comp.md)
 
 *Commissioner required to share certain information*
 
