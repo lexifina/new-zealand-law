@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector Amendment Act (No 2) 2013
+
 State Sector Amendment Act 2013
 
 State Sector (Ministry of Business, Innovation, and Employment) Order 2012
