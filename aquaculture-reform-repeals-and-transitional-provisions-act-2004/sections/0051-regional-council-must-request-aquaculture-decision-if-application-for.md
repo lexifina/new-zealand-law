@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 51(1)(a)(iii): amended, on 28 September 2008, by section 5(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(2): amended, on 28 September 2008, by section 5(2)(a) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(2): amended, on 28 September 2008, by section 5(2)(b) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(3): substituted, on 28 September 2008, by section 5(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(1)(a)(iii): amended, on 28 September 2008, by section 5(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(2): amended, on 28 September 2008, by section 5(2)(a) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(2): amended, on 28 September 2008, by section 5(2)(b) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(3): substituted, on 28 September 2008, by section 5(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
