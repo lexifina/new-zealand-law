@@ -1,10 +1,10 @@
 # Section 2: Conversion of company into society
 
-- **(1)** A company registered under the Companies Act 1955 or the Companies Act 1993, as the case may be, may, by a special resolution, determine to convert itself into a registered society under the principal Act.
+- **(1)** A company registered under the Companies Act 1993 may, by a special resolution, determine to convert itself into a registered society under the principal Act.
 
 - **(1A)** For the purposes of subsection (1) of this section, where,—
 
-  - **(a)** In the case of a company registered under the Companies Act 1955, the nominal value of its shares held by any member other than a registered society exceeds the amount specified by or under section 4(2) of the principal Act; or
+  - **(a)**
 
   - **(b)** In the case of a company registered under the Companies Act 1993, the amount payable for the issue of shares by any shareholder other than a registered society under the constitution or by the terms of issue of the shares exceeds that amount,—
 
@@ -18,7 +18,7 @@
 
 - **(5)** Upon the conversion of a company into a registered society:
 
-  - **(a)** The registration of the company under the Companies Act 1955 or the Companies Act 1993, as the case may be, shall cease and shall be cancelled by the Registrar of Companies; and
+  - **(a)** the registration of the company under the Companies Act 1993 ceases and must be cancelled by the Registrar of Companies; and
 
   - **(b)** All property (both real and personal), rights, interests, liabilities, contracts, engagements, and authorities of the company shall be the property (both real and personal), rights, interests, liabilities, contracts, engagements, and authorities of the society and shall be held or enforceable by, or in favour of the society, or against the society in priority against the property of the society over all other rights, or claims against, or liabilities of, such society; and
 
@@ -26,10 +26,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 23 November 1967, by section 2(2) Industrial and Provident Societies Amendment Act 1967.
-- Subsection (1) was amended, as from 23 December 1977, by section 2(3)(a) and (b) Industrial and Provident Societies Amendment Act 1977.
-- Subsection (1) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Subsection (1A) was inserted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (1A)(a) was amended, as from 22 October 2003, by section 4(1)(b) Industrial and Provident Societies Amendment Act 2003 (2003 No 78) by substituting the words section 4(2) of the principal Act for the words section 2(1) of the Industrial and Provident Societies Amendment Act 1923.
+- Section 2(1A)(a): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Subsection (5) was substituted, as from 6 December 1983, by section 5 Industrial and Provident Societies Amendment Act 1983 (1983 No 55).
-- Subsection (5)(a) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or the Companies Act 1993, as the case may be,.
+- Section 2(5)(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
