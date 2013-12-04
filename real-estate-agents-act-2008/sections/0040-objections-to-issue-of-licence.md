@@ -10,4 +10,10 @@
 
 - **(3)** The notice of objection must include a statement of the grounds relied on and any prescribed matters.
 
+- **(3A)** The notice of objection may include a request for a hearing under section 42(4).
+
 - **(4)** The Registrar must send a copy of the notice to the applicant.
+
+## History
+
+- Section 40(3A): inserted, on 5 December 2013, by section 4 of the Real Estate Agents Amendment Act 2013 (2013 No 129).

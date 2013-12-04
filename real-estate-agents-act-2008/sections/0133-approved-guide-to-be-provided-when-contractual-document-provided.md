@@ -10,7 +10,7 @@
 
   - **(a)** provided the person with a copy of the approved guide; and
 
-  - **(b)** received a signed acknowledgment from the person that the client has been given the approved guide.
+  - **(b)** received a signed acknowledgment from the person that the person has been given the approved guide.
 
 - **(3)** In this section—
 
@@ -21,3 +21,7 @@
   - **(b)** has been approved by the Authority for the purposes of this section.
 
 - **(4)** A contravention of this section does not affect the validity of any contract.
+
+## History
+
+- Section 133(2)(b): amended, on 5 December 2013, by section 9 of the Real Estate Agents Amendment Act 2013 (2013 No 129).

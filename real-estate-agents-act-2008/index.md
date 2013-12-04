@@ -81,7 +81,7 @@
 - [Section 39: Applicant must advertise application](sections/0039-applicant-must-advertise-application.md)
 - [Section 40: Objections to issue of licence](sections/0040-objections-to-issue-of-licence.md)
 - [Section 41: Written submission in response by applicant](sections/0041-written-submission-in-response-by-applicant.md)
-- [Section 42: Registrar to hold hearing if notice of objection made](sections/0042-registrar-to-hold-hearing-if-notice-of-objection-made.md)
+- [Section 42: Procedure in Registrar determining licence application and objection](sections/0042-procedure-in-registrar-determining-licence-application-and-objection.md)
 - [Section 43: Registrar to license applicant or decline application](sections/0043-registrar-to-license-applicant-or-decline-application.md)
 
 *Provisions relating to licences*
