@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tariff Amendment Act 2013
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Limitation Act 2010 (2010 No 110): section 58
