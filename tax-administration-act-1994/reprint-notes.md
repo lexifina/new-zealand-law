@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 16
+
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 107, 108, 109, 110, 111, 113, 115–118
 
 State Sector Amendment Act 2013 (2013 No 49): section 61
