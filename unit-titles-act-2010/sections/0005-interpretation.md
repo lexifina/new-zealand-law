@@ -2,7 +2,11 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **access lot** means a separate allotment that was created or currently exists to provide access to or from a unit title development (whether alone or together with other allotments outside the unit title development) and an existing road
+  **access lot** means a separate allotment that was created or currently exists to provide access between an existing road and—
+
+  - **(a)** a unit title development; or
+
+  - **(b)** a unit in a unit title development
 
   **accessory unit** means a unit that is designed for use with any principal unit (including, without limitation, a garden, garage, car parking space, storage space, swimming pool, laundry, stairway, or passage) and that is shown on a unit plan as an accessory unit
 
@@ -175,3 +179,7 @@
   - **(a)** a reference to a subdivision of land means a subdivision of a parcel of land under subpart 1 of Part 2 to create a unit title development and (if it is done in stages) in accordance with subpart 3 of Part 2; and
 
   - **(b)** a reference to a subdivision of a principal unit means a subdivision of a principal unit and the whole accessory unit (if any) to create a subsidiary unit title development under subpart 2 of Part 2 and (if it is done in stages) in accordance with subpart 3 of Part 2.
+
+## History
+
+- Section 5(1) *access lot*: replaced, on 5 December 2013, by section 4 of the Unit Titles Amendment Act 2013 (2013 No 140).

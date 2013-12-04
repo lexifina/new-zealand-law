@@ -12,6 +12,10 @@
 
   - **(b)** refuses to sign the document.
 
-- **(5)** If the body corporate signs any document pursuant to subsection (3), the body corporate must certify in writing that it has complied with subsections (1) to (4) and give a copy of the certificate to the Registrar when lodging the document for registration.
+- **(5)** If the body corporate signs any document pursuant to subsection (4), the body corporate must certify in writing that it has complied with subsections (1) to (4) and give a copy of the certificate to the Registrar when lodging the document for registration.
 
 - **(6)** The Registrar may rely on the certificate.
+
+## History
+
+- Section 86(5): amended, on 5 December 2013, by section 10 of the Unit Titles Amendment Act 2013 (2013 No 140).
