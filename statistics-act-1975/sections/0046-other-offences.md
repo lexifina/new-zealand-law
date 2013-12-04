@@ -1,6 +1,6 @@
 # Section 46: Other offences
 
-Every person commits an offence who—
+Every person commits an offence who,—
 
 - **(a)** without lawful excuse, acts in contravention of or fails to comply in any respect with any provision of this Act or any requirement imposed under this Act; or
 

@@ -24,7 +24,7 @@
 
   - **(b)** that farmer or wool grower does not object in the manner prescribed by the schedule or in writing to the disclosure of his name and address.
 
-- **(4)** The Meat Board shall use the index or list supplied to it under subsection (2)(a) only—
+- **(4)** The Meat Board shall use the index or list supplied to it under subsection (2)﻿(a) only—
 
   - **(a)** for the purposes of regulations prescribing procedures for the election of directors; or
 
@@ -43,7 +43,7 @@
 - Section 37F(1) *Meat Board*: replaced, on 17 December 1997, by section 82(1) of the Meat Board Act 1997 (1997 No 105).
 - Section 3F(1) *Wool Board*: repealed, on 15 September 2003, by section 62(3) of the Wool Industry Restructuring Act 2003 (2003 No 40).
 - Section 37F(1) *wool grower*: replaced, on 17 December 1997, by section 61(1) of the Wool Board Act 1997 (1997 No 107).
-- Section 37F(2)(b): repealed, on 15 September 2003, by section 62(3) of the Wool Industry Restructuring Act 2003 (2003 No 40).
-- Section 37F(4)(a): replaced, on 17 December 1997, by section 82(1) of the Meat Board Act 1997 (1997 No 105).
+- Section 37F(2)﻿(b): repealed, on 15 September 2003, by section 62(3) of the Wool Industry Restructuring Act 2003 (2003 No 40).
+- Section 37F(4)﻿(a): replaced, on 17 December 1997, by section 82(1) of the Meat Board Act 1997 (1997 No 105).
 - Section 37F(5): repealed, on 15 September 2003, by section 62(3) of the Wool Industry Restructuring Act 2003 (2003 No 40).
 - Section 37F(6): amended, on 15 September 2003, by section 62(3) of the Wool Industry Restructuring Act 2003 (2003 No 40).

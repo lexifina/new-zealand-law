@@ -4,7 +4,7 @@ The duties of the Statistician shall be:
 
 - **(a)** to make such reports to the Minister as are required by this Act, which reports shall have regard to the needs of user departments; and, where consultations have been held, shall include the results of such consultations:
 
-- **(b)** to advise the Minister on statistical policy matters, and where appropriate to confer with appropriate officers of other government departments to that end:
+- **(b)** to advise the Minister on statistical policy matters and, where appropriate, to confer with appropriate officers of other government departments to that end:
 
 - **(c)** to keep the Minister informed of the statistical projects of all government departments, and to provide, where appropriate after consultation with an appropriate officer of any other government department concerned, any explanation required of the Statistician by the Minister of the purpose, scheme, methodology, and usefulness of any existing or proposed official statistical project:
 

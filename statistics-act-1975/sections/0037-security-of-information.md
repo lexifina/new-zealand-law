@@ -12,7 +12,7 @@
 
   - **(b)** their publication in that manner could not reasonably have been foreseen by the Statistician or any employee of the department.
 
-- **(5)** For the purposes of subsection (4) the Statistician shall make such office rules as he considers necessary.
+- **(5)** For the purposes of subsection (4), the Statistician shall make such office rules as he considers necessary.
 
 - **(6)** Subsections (2) and (3) apply notwithstanding any provision contained in the Customs and Excise Act 1996, the Tax Administration Act 1994 or any other Act.
 

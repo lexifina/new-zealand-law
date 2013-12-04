@@ -52,6 +52,7 @@
 - [Section 31: Onus to complete schedules](sections/0031-onus-to-complete-schedules.md)
 - [Section 32: Furnishing of information required in schedules](sections/0032-furnishing-of-information-required-in-schedules.md)
 - [Section 33: Questions asked by Statistician to be answered](sections/0033-questions-asked-by-statistician-to-be-answered.md)
+- [Section 33A: Waiver of obligation to answer questions](sections/0033a-waiver-of-obligation-to-answer-questions.md)
 - [Section 34: Completion of schedules by New Zealand agents of overseas traders carrying on business in New Zealand](sections/0034-completion-of-schedules-by-new-zealand-agents-of-overseas-traders-carr.md)
 - [Section 35: Right of entry](sections/0035-right-of-entry.md)
 - [Section 36: Test purchases](sections/0036-test-purchases.md)

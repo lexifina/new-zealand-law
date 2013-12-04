@@ -1,6 +1,6 @@
 # Section 37A: Statistician authorised to disclose certain information
 
-Notwithstanding section 37, the Statistician may disclose the following information—
+Notwithstanding section 37, the Statistician may disclose the following information:
 
 - **(a)** information supplied by a person or undertaking in respect of which disclosure is consented to in writing by the person, or a competent officer of the undertaking, who or which supplied it:
 

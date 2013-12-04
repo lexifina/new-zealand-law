@@ -13,9 +13,9 @@
 ## History
 
 - Section 43(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 43(1): amended, on 5 November 1982, by section 11(1)(a) of the Statistics Amendment Act 1982 (1982 No 38).
-- Section 43(1): amended, on 5 November 1982, by section 11(1)(b) of the Statistics Amendment Act 1982 (1982 No 38).
+- Section 43(1): amended, on 5 November 1982, by section 11(1)﻿(a) of the Statistics Amendment Act 1982 (1982 No 38).
+- Section 43(1): amended, on 5 November 1982, by section 11(1)﻿(b) of the Statistics Amendment Act 1982 (1982 No 38).
 - Section 43(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 43(2): amended, on 5 November 1982, by section 11(2)(a) of the Statistics Amendment Act 1982 (1982 No 38).
-- Section 43(2): amended, on 5 November 1982, by section 11(2)(b) of the Statistics Amendment Act 1982 (1982 No 38).
+- Section 43(2): amended, on 5 November 1982, by section 11(2)﻿(a) of the Statistics Amendment Act 1982 (1982 No 38).
+- Section 43(2): amended, on 5 November 1982, by section 11(2)﻿(b) of the Statistics Amendment Act 1982 (1982 No 38).
 - Section 43(2A): inserted, on 5 November 1982, by section 11(3) of the Statistics Amendment Act 1982 (1982 No 38).

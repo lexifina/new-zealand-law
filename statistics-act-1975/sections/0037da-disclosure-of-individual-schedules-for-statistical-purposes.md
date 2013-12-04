@@ -1,6 +1,6 @@
 # Section 37DA: Disclosure of individual schedules for statistical purposes
 
-- **(1)** Despite sections 37 and 37C, on and from the date of the transfer under section 22(3)(a) of the Public Records Act 2005 of individual schedules provided to the Statistician under Part 3, the Statistician must authorise, solely for statistical purposes, the disclosure of those individual schedules.
+- **(1)** Despite sections 37 and 37C, on and from the date of the transfer under section 22(3)﻿(a) of the Public Records Act 2005 of individual schedules provided to the Statistician under Part 3, the Statistician must authorise, solely for statistical purposes, the disclosure of those individual schedules.
 
 - **(2)** An individual schedule must not be disclosed under this section unless—
 

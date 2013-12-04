@@ -13,6 +13,6 @@
 ## History
 
 - Section 19: replaced, on 14 August 1985, by section 3 of the Statistics Amendment Act 1985 (1985 No 119).
-- Section 19(1)(b): amended, on 7 July 2010, by section 5 of the Statistics Amendment Act 2010 (2010 No 86).
+- Section 19(1)﻿(b): amended, on 7 July 2010, by section 5 of the Statistics Amendment Act 2010 (2010 No 86).
 - Section 19(3): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 19(3): amended, on 14 August 1985, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
