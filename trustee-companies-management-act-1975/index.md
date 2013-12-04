@@ -28,10 +28,10 @@
 - [Section 21: Duty to report offences, etc](sections/0021-duty-to-report-offences-etc.md)
 - [Section 22: Advances of fees of boards, etc](sections/0022-advances-of-fees-of-boards-etc.md)
 - [Section 23: Special advances to companies](sections/0023-special-advances-to-companies.md)
-- [Section 24: Application of Companies Act 1955](sections/0024-application-of-companies-act-1955.md)
+- [Section 24: Application of Companies Act 1993](sections/0024-application-of-companies-act-1993.md)
 - [Section 24A: Application of Financial Reporting Act 1993](sections/0024a-application-of-financial-reporting-act-1993.md)
 - [Section 25: Regulations](sections/0025-regulations.md)
 
 ### Schedules
 
-- [Schedule: Provisions of Companies Act 1955 which do not apply to companies to which this Act applies](schedules/schedule-provisions-of-companies-act-1955-which-do-not-apply-to-companies-to-wh.md)
+- [Schedule: Provisions of Companies Act 1955 which do not apply to companies to which this Act applies](schedules/schedule-provisions-of-companies-act-1955-which-do-not-apply-to-companies-to-wh.md) *(repealed)*

@@ -14,11 +14,13 @@
 
 - **(3)** If any person fails to comply with the requirements of subsection (1), the board concerned may at any time certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of court.
 
-- **(4)** It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for any trustee company or associated company incorporated in New Zealand to which this Act applies or entitled to a lien or other charge over the property, or was a receiver or manager of the property appointed under Part 7 of the Companies Act 1955.
+- **(4)** It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for any trustee company or associated company incorporated in New Zealand to which this Act applies or entitled to a lien or other charge over the property, or was a receiver appointed in accordance with the Receiverships Act 1993.
 
 - **(5)** The rights of any person who, in accordance with this section, delivers any property to the board in respect of any trustee company or associated company incorporated in New Zealand to which this Act applies or its authorised agent shall continue while this Act continues to apply to the trustee company or associated company as if the person had not so delivered the property; and when this Act ceases to apply to the trustee company or associated company, subject to the provisions of this Act and unless the court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person.
-  The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager appointed under Part 7 of the Companies Act 1955, or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
+  The provisions of this subsection shall apply whether the person who delivers the property is a receiver appointed in accordance with the Receiverships Act 1993, or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
 
 ## History
 
 - Section 13(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13(4): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 13(5): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
