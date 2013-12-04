@@ -1,6 +1,6 @@
-# Section 62: Holder may waive his rights
+# Section 62: Holder may waive his or her rights
 
-- **(1)** Where the holder of a bill at or after its maturity absolutely and unconditionally renounces his rights against the acceptor the bill is discharged.
+- **(1)** Where the holder of a bill at or after its maturity absolutely and unconditionally renounces his or her rights against the acceptor the bill is discharged.
   The renunciation must be in writing, unless the bill is delivered up to the acceptor.
 
 - **(2)** The liabilities of any party to a bill may in like manner be renounced by the holder before, at, or after its maturity.

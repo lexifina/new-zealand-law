@@ -4,4 +4,4 @@ Where by this Act the time limited for doing any act or thing is less than 3 day
 
 ## History
 
-- Words defining non-business days and business days were omitted from this section by section 12(2) Statutes Amendment Act 1946.
+- Section 93: amended, on 12 October 1946, by section 12(2) of the Statutes Amendment Act 1946 (1946 No 40).

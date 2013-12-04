@@ -8,4 +8,4 @@
 
 - **(4)** A bill is payable to order if it is expressed to be so payable, or if it is expressed to be payable to a particular person, and does not contain words prohibiting transfer or indicating an intention that it is not transferable.
 
-- **(5)** Where a bill, either originally or by indorsement, is expressed to be payable to the order of a specified person, and not to him or his order, it is nevertheless payable to him or his order at his option.
+- **(5)** Where a bill, either originally or by indorsement, is expressed to be payable to the order of a specified person, and not to him or her or his or her order, it is nevertheless payable to him or her or his or her order at his or her option.

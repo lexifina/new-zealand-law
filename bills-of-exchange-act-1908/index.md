@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Title, etc](sections/0001-short-title-etc.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
 ### Part 1: Bills of exchange
@@ -12,7 +12,7 @@
 
 *Forms and interpretation*
 
-- [Section 3: **Bill of exchange** defined](sections/0003-bill-of-exchange-defined.md)
+- [Section 3: Bill of exchange defined](sections/0003-bill-of-exchange-defined.md)
 - [Section 4: Inland and foreign bills](sections/0004-inland-and-foreign-bills.md)
 - [Section 5: How bills may be drawn](sections/0005-how-bills-may-be-drawn.md)
 - [Section 6: Address to drawee](sections/0006-address-to-drawee.md)
@@ -22,7 +22,7 @@
 - [Section 10: Bill payable on demand](sections/0010-bill-payable-on-demand.md)
 - [Section 11: Bill payable at a future time](sections/0011-bill-payable-at-a-future-time.md)
 - [Section 12: Omission of date in bill payable after date](sections/0012-omission-of-date-in-bill-payable-after-date.md)
-- [Section 13: Antedating and postdating](sections/0013-antedating-and-postdating.md)
+- [Section 13: Antedating and post-dating](sections/0013-antedating-and-post-dating.md)
 - [Section 14: Computation of time of payment](sections/0014-computation-of-time-of-payment.md)
 - [Section 15: Referee in case of need](sections/0015-referee-in-case-of-need.md)
 - [Section 16: Optional stipulations by drawer or indorser](sections/0016-optional-stipulations-by-drawer-or-indorser.md)
@@ -89,7 +89,7 @@
 - [Section 59: Payment in due course](sections/0059-payment-in-due-course.md)
 - [Section 60: Banker paying on demand draft bearing forged indorsement](sections/0060-banker-paying-on-demand-draft-bearing-forged-indorsement.md)
 - [Section 61: Where acceptor the holder at maturity](sections/0061-where-acceptor-the-holder-at-maturity.md)
-- [Section 62: Holder may waive his rights](sections/0062-holder-may-waive-his-rights.md)
+- [Section 62: Holder may waive his or her rights](sections/0062-holder-may-waive-his-or-her-rights.md)
 - [Section 63: Cancellation](sections/0063-cancellation.md)
 - [Section 64: Alteration of bill](sections/0064-alteration-of-bill.md)
 
@@ -115,7 +115,7 @@
 
 ### Part 2: Cheques on a bank
 
-- [Section 73: **Cheque** defined](sections/0073-cheque-defined.md)
+- [Section 73: Cheque defined](sections/0073-cheque-defined.md)
 - [Section 74: Presentment of cheques for payment](sections/0074-presentment-of-cheques-for-payment.md)
 - [Section 75: Revocation of banker's authority](sections/0075-revocation-of-banker-s-authority.md)
 
@@ -127,12 +127,12 @@
 - [Section 79: Duties of banker as to crossed cheques](sections/0079-duties-of-banker-as-to-crossed-cheques.md)
 - [Section 80: Protection to banker and drawer where cheque is crossed](sections/0080-protection-to-banker-and-drawer-where-cheque-is-crossed.md)
 - [Section 81: Effect of the words Not negotiable](sections/0081-effect-of-the-words-not-negotiable.md)
-- [Section 82](sections/0082.md) *(repealed)*
+- [Section 82: Protection to collecting banker](sections/0082-protection-to-collecting-banker.md) *(repealed)*
 - [Section 83: Branch banks deemed independent banks for certain purposes](sections/0083-branch-banks-deemed-independent-banks-for-certain-purposes.md)
 
 ### Part 3: Promissory notes
 
-- [Section 84: **Promissory note** defined](sections/0084-promissory-note-defined.md)
+- [Section 84: Promissory note defined](sections/0084-promissory-note-defined.md)
 - [Section 85: Delivery necessary](sections/0085-delivery-necessary.md)
 - [Section 86: Joint and several notes](sections/0086-joint-and-several-notes.md)
 - [Section 87: Note payable on demand](sections/0087-note-payable-on-demand.md)
@@ -148,7 +148,7 @@
 - [Section 94: When noting equivalent to protest](sections/0094-when-noting-equivalent-to-protest.md)
 - [Section 95: Protest when notary not accessible](sections/0095-protest-when-notary-not-accessible.md)
 - [Section 96: Bill drawn at sight to be deemed a bill payable on demand](sections/0096-bill-drawn-at-sight-to-be-deemed-a-bill-payable-on-demand.md)
-- [Section 97](sections/0097.md) *(repealed)*
+- [Section 97: Special provision in case of Maori](sections/0097-special-provision-in-case-of-maori.md) *(repealed)*
 - [Section 98: Saving](sections/0098-saving.md)
 
 ### Schedules

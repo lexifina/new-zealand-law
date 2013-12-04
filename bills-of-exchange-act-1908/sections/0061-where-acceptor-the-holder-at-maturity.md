@@ -1,3 +1,3 @@
 # Section 61: Where acceptor the holder at maturity
 
-Where the acceptor of a bill is or becomes the holder of it in his own right, at or after its maturity, the bill is discharged.
+Where the acceptor of a bill is or becomes the holder of it in his or her own right, at or after its maturity, the bill is discharged.

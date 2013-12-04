@@ -1,6 +1,6 @@
 # Section 92: Signature
 
-- **(1)** Where by this Act any instrument or writing is required to be signed by any person, it is not necessary that he should sign it with his own hand, but it is sufficient if his signature is written thereon by some other person by or under his authority.
+- **(1)** Where by this Act any instrument or writing is required to be signed by any person, it is not necessary that he or she should sign it with his or her own hand, but it is sufficient if his or her signature is written thereon by some other person by or under his or her authority.
 
 - **(2)** Where a corporation makes any instrument or writing required by this Act to be signed, it is sufficient if the instrument or writing is sealed with the corporate seal.
 

@@ -16,25 +16,25 @@
 
 - **(8)** A bill must be protested at the place where it is dishonoured:
 
-  Provided that—
+  provided that—
 
-  - **(a)** Where a bill is presented through the post office, and returned by post dishonoured, it may be protested at the place to which it is returned and on the day of its return if received during business hours, and if not received during business hours, then not later than the next business day; and
+  - **(a)** where a bill is presented through the post office, and returned by post dishonoured, it may be protested at the place to which it is returned and on the day of its return if received during business hours, and if not received during business hours, then not later than the next business day; and
 
-  - **(b)** When a bill drawn payable at the place of business or residence of some person other than the drawee has been dishonoured by non-acceptance, it must be protested for non-payment at the place where it is expressed to be payable, and no further presentment for payment to or demand on the drawee is necessary.
+  - **(b)** when a bill drawn payable at the place of business or residence of some person other than the drawee has been dishonoured by non-acceptance, it must be protested for non-payment at the place where it is expressed to be payable, and no further presentment for payment to or demand on the drawee is necessary.
 
 - **(9)** A protest must contain a copy of the bill, and must be signed by the notary making it, and must specify—
 
-  - **(a)** The person at whose request the bill is protested:
+  - **(a)** the person at whose request the bill is protested:
 
-  - **(b)** The place and date of protest, the cause or reason for protesting the bill, the demand made, and the answer given, if any, or the fact that the drawee or acceptor could not be found.
+  - **(b)** the place and date of protest, the cause or reason for protesting the bill, the demand made, and the answer given, if any, or the fact that the drawee or acceptor could not be found.
 
 - **(10)** Where a bill is lost or destroyed, or is wrongly detained from the person entitled to hold it, protest may be made on a copy or on written particulars thereof.
 
 - **(11)** Protest is dispensed with by any circumstance that would dispense with notice of dishonour.
 
-- **(12)** Delay in noting or protesting is excused when the delay is caused by circumstances beyond the control of the holder, and not imputable to his default, misconduct, or negligence.
+- **(12)** Delay in noting or protesting is excused when the delay is caused by circumstances beyond the control of the holder, and not imputable to his or her default, misconduct, or negligence.
   When the cause of delay ceases to operate the bill must be noted or protested with reasonable diligence.
 
 ## History
 
-- Subsection (2) was amended, as from 1 January 1980, by section 4(5) Bills of Exchange Amendment Act 1979 (1979 No 3) by inserting the words to the extent that they are prejudiced by the omission.
+- Section 51(2): amended, on 1 January 1980, by section 4(5) of the Bills of Exchange Amendment Act 1979 (1979 No 3).

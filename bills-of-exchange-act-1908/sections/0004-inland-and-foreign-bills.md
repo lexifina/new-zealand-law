@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 19 December 2002, by section 3 Bills of Exchange Amendment Act 2002 (2002 No 58).
-- Subsection (1A) was inserted, as from 19 December 2002, by section 3 Bills of Exchange Amendment Act 2002 (2002 No 58).
+- Section 4(1): replaced, on 19 December 2002, by section 3 of the Bills of Exchange Amendment Act 2002 (2002 No 58).
+- Section 4(1A): inserted, on 19 December 2002, by section 3 of the Bills of Exchange Amendment Act 2002 (2002 No 58).

@@ -1,0 +1,7 @@
+# Section 97: Special provision in case of Maori
+
+*[repealed]*
+
+## History
+
+- Section 97: repealed, on 23 October 1963, by section 2 of the Bills of Exchange Amendment Act 1963 (1963 No 75).

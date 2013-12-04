@@ -4,10 +4,10 @@
 
 - **(2)** A bill may be made payable—
 
-  - **(a)** To 2 or more payees jointly; or
+  - **(a)** to 2 or more payees jointly; or
 
-  - **(b)** In the alternative to 1 of 2, or 1 or some of several payees; or
+  - **(b)** in the alternative to one of 2, or 1 or some of several payees; or
 
-  - **(c)** To the holder of an office for the time being.
+  - **(c)** to the holder of an office for the time being.
 
 - **(3)** Where the payee is a fictitious or non-existing person the bill may be treated as payable to bearer.

@@ -1,9 +1,9 @@
 # Section 23: Signature essential to liability
 
-No person is liable as drawer, indorser, or acceptor of a bill unless he has signed it as such:
+No person is liable as drawer, indorser, or acceptor of a bill unless he or she has signed it as such:
 
-Provided that—
+provided that—
 
-- **(a)** Where a person signs a bill in a trade or assumed name, he is liable thereon as if he had signed it in his own name:
+- **(a)** where a person signs a bill in a trade or assumed name, he or she is liable thereon as if he or she had signed it in his or her own name:
 
-- **(b)** The signature of the name of a firm is equivalent to the signature by the person so signing of the names of all persons liable as partners in that firm.
+- **(b)** the signature of the name of a firm is equivalent to the signature by the person so signing of the names of all persons liable as partners in that firm.

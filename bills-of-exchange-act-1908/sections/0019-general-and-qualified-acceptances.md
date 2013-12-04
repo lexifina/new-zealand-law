@@ -6,13 +6,13 @@
 
 - **(3)** In particular, an acceptance is qualified which is—
 
-  - **(a)** Conditional—that is to say, which makes payment by the acceptor dependent on the fulfilment of a condition therein stated:
+  - **(a)** conditional—that is to say, which makes payment by the acceptor dependent on the fulfilment of a condition therein stated:
 
-  - **(b)** Partial—that is to say, an acceptance to pay part only of the amount for which the bill is drawn:
+  - **(b)** partial—that is to say, an acceptance to pay part only of the amount for which the bill is drawn:
 
-  - **(c)** Local—that is to say, an acceptance to pay only at a particular specified place.
+  - **(c)** local—that is to say, an acceptance to pay only at a particular specified place.
     An acceptance to pay at a particular place is a general acceptance, unless it expressly states that the bill is to be paid there only and not elsewhere:
 
-  - **(d)** Qualified as to time:
+  - **(d)** qualified as to time:
 
-  - **(e)** The acceptance of some one or more of the drawees, but not of all.
+  - **(e)** the acceptance of some 1 or more of the drawees, but not of all.

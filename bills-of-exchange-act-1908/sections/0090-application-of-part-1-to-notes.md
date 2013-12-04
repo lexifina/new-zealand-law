@@ -1,17 +1,17 @@
 # Section 90: Application of Part 1 to notes
 
-- **(1)** Subject to the provisions in this Part of this Act, and except as provided by this section, the provisions of this Act relating to bills of exchange apply, with the necessary modifications, to promissory notes.
+- **(1)** Subject to the provisions in this Part, and except as provided by this section, the provisions of this Act relating to bills of exchange apply, with the necessary modifications, to promissory notes.
 
 - **(2)** In applying those provisions the maker of a note shall be deemed to correspond with the acceptor of a bill, and the first indorser of a note shall be deemed to correspond with the drawer of an accepted bill payable to drawer's order.
 
 - **(3)** The following provisions as to bills do not apply to notes, namely, provisions relating to—
 
-  - **(a)** Presentment for acceptance:
+  - **(a)** presentment for acceptance:
 
-  - **(b)** Acceptance:
+  - **(b)** acceptance:
 
-  - **(c)** Acceptance *supra* protest:
+  - **(c)** acceptance *supra* protest:
 
-  - **(d)** Bills in a set.
+  - **(d)** bills in a set.
 
 - **(4)** Where a foreign note is dishonoured, protest thereof is unnecessary.
