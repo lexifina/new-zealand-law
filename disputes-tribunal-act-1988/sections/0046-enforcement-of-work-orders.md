@@ -8,7 +8,7 @@
 
   the party in whose favour the work order was made may, instead of applying to the District Court for the issue of a process for enforcement pursuant to section 45(1), lodge in the Tribunal a request in the prescribed form that the work order be enforced.
 
-- **(2)** Subsequent proceedings shall be taken on a request for enforcement under subsection (1) and on a notice under section 45(5) as if such request or notice were a claim lodged under section 24; and upon the hearing of the matter the Tribunal may—
+- **(2)** Subsequent proceedings shall be taken on a request for enforcement under subsection (1) and on a notice under section 45(5) as if such request or notice were a claim lodged under section 24; and upon the hearing of the matter the Tribunal may—
 
   - **(a)** vary the work order, or make a further work order, or any other order that is authorised by section 19:
 

@@ -8,4 +8,4 @@ A person may abandon so much of a claim as exceeds $15,000 in order to bring the
 
 ## History
 
-- Section 14: amended, on 1 August 2009, by section 6 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14: amended, on 1 August 2009, by section 6 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).

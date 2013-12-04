@@ -2,9 +2,9 @@
 
 - **(1)** A Tribunal shall make or cause to be made a written record of the terms of—
 
-  - **(a)** every agreed settlement approved by it under section 18(3):
+  - **(a)** every agreed settlement approved by it under section 18(3):
 
-  - **(b)** every order made by it under section 18(8) or section 34(1) or section 46(2) or section 47(3)(b):
+  - **(b)** every order made by it under section 18(8) or section 34(1) or section 46(2) or section 47(3)(b):
 
   - **(c)** every variation of a term of an agreed settlement under section 47(3)(a).
 

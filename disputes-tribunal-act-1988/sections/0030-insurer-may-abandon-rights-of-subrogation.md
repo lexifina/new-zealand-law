@@ -1,6 +1,6 @@
 # Section 30: Insurer may abandon rights of subrogation
 
-- **(1)** In any acknowledgement lodged with a Tribunal under section 29(1) an insurer may, in respect of such sum as is specified in the acknowledgement, abandon the exercise of its rights of subrogation in relation to the cause of action that is the subject of the claim.
+- **(1)** In any acknowledgement lodged with a Tribunal under section 29(1) an insurer may, in respect of such sum as is specified in the acknowledgement, abandon the exercise of its rights of subrogation in relation to the cause of action that is the subject of the claim.
 
 - **(2)** Where, pursuant to subsection (1), an insurer abandons its rights of subrogation in respect of a specified sum,—
 

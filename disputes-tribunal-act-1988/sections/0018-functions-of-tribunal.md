@@ -20,10 +20,10 @@
 
 - **(6)** The Tribunal shall determine the dispute according to the substantial merits and justice of the case, and in doing so shall have regard to the law but shall not be bound to give effect to strict legal rights or obligations or to legal forms or technicalities.
 
-- **(7)** Without limiting the generality of subsection (6), a Tribunal may, in respect of any agreement or document that directly or indirectly bears upon the dispute between the parties, disregard any provision in that agreement or document that excludes or limits—
+- **(7)** Without limiting the generality of subsection (6), a Tribunal may, in respect of any agreement or document that directly or indirectly bears upon the dispute between the parties, disregard any provision in that agreement or document that excludes or limits—
 
   - **(a)** conditions, warranties, or undertakings; or
 
   - **(b)** any right, duty, liability, or remedy that would arise or accrue in the circumstances of the dispute if there were no such exclusion or limitation.
 
-- **(8)** To give effect to its determination of the dispute under subsection (5), or in granting relief in respect of any claim that is not disputed (except where subsection (3) applies), the Tribunal shall make 1 or more of the orders that it is empowered to make under section 19 or under any other enactment.
+- **(8)** To give effect to its determination of the dispute under subsection (5), or in granting relief in respect of any claim that is not disputed (except where subsection (3) applies), the Tribunal shall make 1 or more of the orders that it is empowered to make under section 19 or under any other enactment.

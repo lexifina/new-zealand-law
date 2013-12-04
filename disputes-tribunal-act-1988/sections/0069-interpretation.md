@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 69: repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 69: repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).

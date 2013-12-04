@@ -14,13 +14,13 @@
 
     - **(iii)** the recovery of any property.
 
-- **(1A)** A Tribunal has jurisdiction to exercise any power conferred on a court by any enactment listed in Part 1 of Schedule 1 if—
+- **(1A)** A Tribunal has jurisdiction to exercise any power conferred on a court by any enactment listed in Part 1 of Schedule 1 if—
 
   - **(a)** the occasion for the exercise of the power arises in the course of proceedings properly before the Tribunal; and
 
   - **(b)** subject to section 13, the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000.
 
-- **(2)** A Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in Part 2 of Schedule 1.
+- **(2)** A Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in Part 2 of Schedule 1.
 
 - **(3)** Subject to section 13, for the purposes of subsection (1), a claim is within the jurisdiction of a Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000, including,—
 
@@ -28,14 +28,14 @@
 
   - **(b)** where a claim is made for a work order, the value of the work sought to be included in the order.
 
-- **(4)** If it is necessary for the purposes of this Act to ascertain the value of any property or work or to resolve any dispute as to such value (whether for the purposes of subsection (3) or otherwise), that value shall be determined by the Tribunal in such manner as it thinks fit, and the Tribunal may, for that purpose, appoint an Investigator to report to it under section 41.
+- **(4)** If it is necessary for the purposes of this Act to ascertain the value of any property or work or to resolve any dispute as to such value (whether for the purposes of subsection (3) or otherwise), that value shall be determined by the Tribunal in such manner as it thinks fit, and the Tribunal may, for that purpose, appoint an Investigator to report to it under section 41.
 
-- **(5)** The Limitation Act 2010 prescribes defences in respect of claims based on an act or omission after 31 December 2010.
+- **(5)** The Limitation Act 2010 prescribes defences in respect of claims based on an act or omission after 31 December 2010.
 
 ## History
 
-- Section 10(1A): inserted, on 19 December 2002, by section 3(1) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
-- Section 10(1A)(b): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 10(2): amended, on 19 December 2002, by section 3(2) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
-- Section 10(3): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 10(1A): inserted, on 19 December 2002, by section 3(1) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(1A)(b): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 10(2): amended, on 19 December 2002, by section 3(2) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(3): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 10(5): substituted, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

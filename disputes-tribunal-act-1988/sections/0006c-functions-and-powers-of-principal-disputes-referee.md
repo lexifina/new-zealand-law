@@ -18,7 +18,7 @@
 
   - **(h)** to liaise, where appropriate, with Referees:
 
-  - **(i)** to carry out such other functions as are conferred on the Principal Disputes Referee by rules made under section 60.
+  - **(i)** to carry out such other functions as are conferred on the Principal Disputes Referee by rules made under section 60.
 
 - **(2)** Without limiting the generality of subsection (1), the Principal Disputes Referee may sit as a Referee and exercise the jurisdiction conferred on a Referee by this Act.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 6C: inserted, on 3 July 1998, by section 3 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6C: inserted, on 3 July 1998, by section 3 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).

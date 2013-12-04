@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 13(1): amended, on 19 December 2002, by section 5 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
-- Section 13(2): amended, on 1 August 2009, by section 5 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 13(1): amended, on 19 December 2002, by section 5 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 13(2): amended, on 1 August 2009, by section 5 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).

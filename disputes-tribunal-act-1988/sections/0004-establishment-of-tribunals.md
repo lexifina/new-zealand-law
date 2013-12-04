@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 4(1): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 4(1): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 4(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 4(5): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 4(1): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 4(1): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 4(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 4(5): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

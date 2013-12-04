@@ -1,6 +1,6 @@
 # Section 12: Recovery of consequential loss
 
-- **(1)** Any claim under section 10(1)(c) that is lodged with a Tribunal, or transferred to a Tribunal under section 24(3) or (4) or section 37, before 1 June 1991 shall, subject to subsection (2), be limited to the recovery of the property in question or, as the case may require, the cost of repairing or replacing the property, and shall not include any loss or damage of a consequential nature.
+- **(1)** Any claim under section 10(1)(c) that is lodged with a Tribunal, or transferred to a Tribunal under section 24(3) or (4) or section 37, before 1 June 1991 shall, subject to subsection (2), be limited to the recovery of the property in question or, as the case may require, the cost of repairing or replacing the property, and shall not include any loss or damage of a consequential nature.
 
 - **(2)** Notwithstanding anything in subsection (1), a claim to which that subsection applies may include—
 

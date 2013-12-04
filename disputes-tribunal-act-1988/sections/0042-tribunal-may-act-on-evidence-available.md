@@ -1,5 +1,5 @@
 # Section 42: Tribunal may act on evidence available
 
-- **(1)** Where the case of any party is not presented to the Tribunal, after reasonable opportunity has been given to that party to do so, the issues in dispute in the proceedings may be resolved by the Tribunal, or relief in respect of an undisputed claim may be granted by it, on such evidence or information as is before it, including evidence or information obtained pursuant to section 40(2).
+- **(1)** Where the case of any party is not presented to the Tribunal, after reasonable opportunity has been given to that party to do so, the issues in dispute in the proceedings may be resolved by the Tribunal, or relief in respect of an undisputed claim may be granted by it, on such evidence or information as is before it, including evidence or information obtained pursuant to section 40(2).
 
 - **(2)** An order made by the Tribunal in the circumstances described in subsection (1) shall not be challenged on the ground that the case of the party was not presented to the Tribunal, but the party may apply for a rehearing under section 49 on the ground that there was sufficient reason for that party's failure to present that party's case.

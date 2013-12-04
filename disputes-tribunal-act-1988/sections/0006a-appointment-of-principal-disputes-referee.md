@@ -10,11 +10,11 @@
 
 - **(3)** The criteria and procedures for appointment may be further prescribed by rules made under section 60; but the failure to make any such rules does not preclude the appointment or reappointment of a person as Principal Disputes Referee.
 
-- **(4)** Subject to subsection (5), every person appointed as Principal Disputes Referee holds office for a term of 5 years.
+- **(4)** Subject to subsection (5), every person appointed as Principal Disputes Referee holds office for a term of 5 years.
 
 - **(5)** A Principal Disputes Referee may at any time be removed from office by the Governor-General for disability affecting the performance of duty, bankruptcy, neglect of duty, or inability, or misconduct, proved to the satisfaction of the Governor-General, or may at any time resign the office of Principal Disputes Referee by notice in writing addressed to the Minister.
 
-- **(6)** Unless the person sooner vacates the office under subsection (5), a Principal Disputes Referee continues in office until—
+- **(6)** Unless the person sooner vacates the office under subsection (5), a Principal Disputes Referee continues in office until—
 
   - **(a)** that Principal Disputes Referee's successor comes into office; or
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 6A: inserted, on 3 July 1998, by section 3 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6A: inserted, on 3 July 1998, by section 3 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).

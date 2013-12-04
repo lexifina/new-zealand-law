@@ -8,4 +8,4 @@
 
   - **(b)** the hearing of those proceedings shall not begin or, as the case may require, resume until at least 10 days have elapsed after the date on which the report is made available to the parties.
 
-- **(3)** A person appointed under subsection (1) shall be paid, out of money appropriated by Parliament for the purpose, such fees and expenses as are fixed by the Registrar.
+- **(3)** A person appointed under subsection (1) shall be paid, out of money appropriated by Parliament for the purpose, such fees and expenses as are fixed by the Registrar.

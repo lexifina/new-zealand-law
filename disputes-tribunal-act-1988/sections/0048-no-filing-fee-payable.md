@@ -4,4 +4,4 @@ Notwithstanding section 113 of the District Courts Act 1947, no filing fee shall
 
 ## History
 
-- Section 48: amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 48: amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

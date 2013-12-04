@@ -4,4 +4,4 @@ A Referee, while acting as such, is an employee employed by the Crown for the pu
 
 ## History
 
-- Section 59: amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 59: amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

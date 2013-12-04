@@ -32,8 +32,8 @@ Minors' Contracts Act 1969
 
 Motor Vehicle Securities Act 1989
 
-> Schedule 1 Part 2: amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+> Schedule 1 Part 2: amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 
 ## History
 
-- Schedule 1: substituted, on 19 December 2002, by section 8 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Schedule 1: substituted, on 19 December 2002, by section 8 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).

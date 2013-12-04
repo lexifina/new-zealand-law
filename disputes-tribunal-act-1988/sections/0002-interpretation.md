@@ -32,12 +32,12 @@ In this Act, unless the context otherwise requires,—
 
 **respondent** means any person against whom a claim is made, and any person who becomes a party to the proceedings on that claim in the capacity of a respondent
 
-**Tribunal** means a Disputes Tribunal established under section 4
+**Tribunal** means a Disputes Tribunal established under section 4
 
 **work order** means an order to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the order.
 
 ## History
 
-- Section 2 *intellectual property*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
-- Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
-- Section 2 *Principal Disputes Referee*: inserted, on 3 July 1998, by section 2 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 2 *intellectual property*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
+- Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
+- Section 2 *Principal Disputes Referee*: inserted, on 3 July 1998, by section 2 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).

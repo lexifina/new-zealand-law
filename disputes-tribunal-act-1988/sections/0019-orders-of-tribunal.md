@@ -1,6 +1,6 @@
 # Section 19: Orders of Tribunal
 
-- **(1)** A Tribunal may, as regards any claim within its jurisdiction, make 1 or more of the following orders:
+- **(1)** A Tribunal may, as regards any claim within its jurisdiction, make 1 or more of the following orders:
 
   - **(a)** the Tribunal may order a party to the proceedings to pay money to any other party:
 
@@ -34,7 +34,7 @@
 
   - **(e)** an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $15,000.
 
-- **(6)** Except as provided in subsection (3), and subject to subsection (7), a Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $15,000, and every order so made contrary to this subsection shall be entirely of no effect.
+- **(6)** Except as provided in subsection (3), and subject to subsection (7), a Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $15,000, and every order so made contrary to this subsection shall be entirely of no effect.
 
 - **(7)** Where, in respect of any claim, the jurisdiction of a Tribunal has been extended under an agreement made pursuant to section 13, subsections (5) and (6) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
@@ -42,11 +42,11 @@
 
 ## History
 
-- Section 19(5)(a): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(b): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(c): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(d): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(e): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(6): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(7): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(7): amended, on 1 August 2009, by section 7(2) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(a): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(b): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(c): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(d): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(e): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(6): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): amended, on 1 August 2009, by section 7(2) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).

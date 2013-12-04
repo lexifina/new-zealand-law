@@ -8,7 +8,7 @@
 
   shall be of no effect.
 
-- **(2)** Without limiting the generality of subsection (1), a Tribunal shall have jurisdiction in respect of a claim notwithstanding any agreement relating to that claim that provides for—
+- **(2)** Without limiting the generality of subsection (1), a Tribunal shall have jurisdiction in respect of a claim notwithstanding any agreement relating to that claim that provides for—
 
   - **(a)** the submission to arbitration of any dispute or difference; or
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 16(4): added, on 18 October 2007, by section 11 of the Arbitration Amendment Act 2007 (2007 No 94).
+- Section 16(4): added, on 18 October 2007, by section 11 of the Arbitration Amendment Act 2007 (2007 No 94).

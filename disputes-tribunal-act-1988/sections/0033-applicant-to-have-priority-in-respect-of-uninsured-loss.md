@@ -4,7 +4,7 @@
 
   - **(a)** a claim for relief to which section 28 applies is made; and
 
-  - **(b)** the applicant's insurer becomes a party to those proceedings pursuant to section 28(4) or (5) or section 29(3); and
+  - **(b)** the applicant's insurer becomes a party to those proceedings pursuant to section 28(4) or (5) or section 29(3); and
 
   - **(c)** the Tribunal makes an order under section 19(1)(a) that a party to the proceedings pay money to any other party,—
 

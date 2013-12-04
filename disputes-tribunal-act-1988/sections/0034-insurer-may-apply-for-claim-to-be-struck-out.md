@@ -14,7 +14,7 @@
 
   - **(e)** if the parties so agree, order that the proceedings be transferred to a District Court in its ordinary civil jurisdiction.
 
-- **(2)** In striking out a claim pursuant to subsection (1), or in ordering the transfer of a claim pursuant to that subsection, the Tribunal may require the applicant's insurer to give a written undertaking that—
+- **(2)** In striking out a claim pursuant to subsection (1), or in ordering the transfer of a claim pursuant to that subsection, the Tribunal may require the applicant's insurer to give a written undertaking that—
 
   - **(a)** the insurer will, with due diligence and expedition, commence, and (except where the proceedings are settled) prosecute to trial and judgment, proceedings in an appropriate court to recover all recoverable losses of the applicant (including all losses for which the insurer is not liable to indemnify the applicant)—
 
