@@ -15,7 +15,6 @@
 | Chartered Professional Engineers of New Zealand Act 2002 |  | Sections 16 to 19 |
 | Civil Union Act 2004 |  | Section 29 |
 | Climate Change Response Act 2002 |  | Sections 18, 20, 26, 27, and 28 |
-| Companies Act 1955 |  | Sections 7, 105, 111, 118, 119, 128, and 200 |
 | Companies Act 1993 |  | Sections 87, 88, 189, and 360 |
 | Deeds Registration Act 1908 |  | Sections 21, 22, and 30 |
 | Designs Act 1953 |  | Sections 25 and 27 |
@@ -58,6 +57,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 
 > Schedule 2 Part 1: amended, on 31 August 2012, by section 17 of the Wine Amendment Act 2012 (2012 No 70).
 
