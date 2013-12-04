@@ -42,13 +42,13 @@
 
   - **(c)** any company—
 
-    - **(i)** of which the practitioner is a director within the meaning of the Companies Act 1955 or the Companies Act 1993; or
+    - **(i)** of which the practitioner is a director within the meaning of the Companies Act 1993; or
 
     - **(ii)** of which the principal financial benefit or effective control is directly or indirectly vested in the practitioner or any spouse or civil union partner or de facto partner or child or children of the practitioner:
 
   - **(d)** any other incorporated or unincorporated body (other than a body that is a party to a listing agreement with a stock exchange)—
 
-    - **(i)** in relation to which the practitioner occupies a position comparable to that of a director within the meaning of the Companies Act 1955 or the Companies Act 1993; or
+    - **(i)** in relation to which the practitioner occupies a position comparable to that of a director within the meaning of the Companies Act 1993; or
 
     - **(ii)** of which the principal financial benefit or effective control is directly or indirectly vested in the practitioner or any spouse or civil union partner or de facto partner or child or children of the practitioner.
 
@@ -56,7 +56,7 @@
 
   **company**—
 
-  - **(a)** means a company registered under the Companies Act 1955 or the Companies Act 1993, as the case may be; and
+  - **(a)** means a company registered under the Companies Act 1993; and
 
   - **(b)** includes a company so registered in which the practitioner holds shares as a bare trustee, notwithstanding that he or she is entitled as a trustee to be remunerated out of the income or property of the trust; but
 
@@ -75,3 +75,9 @@
     - **(iv)** for the sale and purchase or lease of chattels, either separately or as part of an agreement to which subparagraph (i) or subparagraph (ii) or subparagraph (iii) applies:
 
   - **(b)** any other assignment or settlement by deed.
+
+## History
+
+- Section 322(5)(c)(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 322(5)(d)(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 322(6)(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
