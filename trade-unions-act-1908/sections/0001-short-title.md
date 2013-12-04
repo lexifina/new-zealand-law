@@ -1,4 +1,4 @@
-# Section 1: Short Title, etc
+# Section 1: Short Title
 
 - **(1)** The Short Title of this Act is the Trade Unions Act 1908.
 

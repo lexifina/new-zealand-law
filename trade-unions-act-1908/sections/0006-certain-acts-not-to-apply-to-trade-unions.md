@@ -2,13 +2,13 @@
 
 - **(1)** The following Acts, that is to say,—
 
-  - **(a)** the Companies Act 1955;
+  - **(a)**
 
   - **(ab)** the Companies Act 1993;
 
   - **(b)** the Life Insurance Act 1908;
 
-  - **(c)** the Friendly Societies and Credit Unions Act 1982; and
+  - **(c)** the Friendly Societies and Credit Unions Act 1982:
 
   - **(d)** the Industrial and Provident Societies Act 1908—
 
@@ -19,5 +19,6 @@
 ## History
 
 - Section 6: replaced, on 13 December 1979, by section 2(1) of the Trade Unions Amendment Act 1979 (1979 No 113).
-- Section 6(1)(ab): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 6(1)(c): replaced, on 1 April 1983, by section 161(1) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
+- Section 6(1)﻿(a): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 6(1)﻿(ab): inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 6(1)﻿(c): replaced, on 1 April 1983, by section 161(1) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).

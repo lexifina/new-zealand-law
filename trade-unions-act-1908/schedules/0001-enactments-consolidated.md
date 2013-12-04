@@ -1,7 +1,7 @@
 # Schedule 1: Enactments consolidated
 
-*Made under s 1(2)*
+*Made under *
 
-1878, No 8-The Trade Union Act 1878.
+Trade Union Act 1878 (1878 No 8).
 
-1896, No 24-The Trade Union Act 1878 Amendment Act 1896.
+Trade Union Act 1878 Amendment Act 1896 (1896 No 24).

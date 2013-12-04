@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Title, etc](sections/0001-short-title-etc.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
 *Criminal provisions*
@@ -13,7 +13,7 @@
 - [Section 4: Trade union not unlawful](sections/0004-trade-union-not-unlawful.md)
 - [Section 5: Trade union contracts when not enforceable](sections/0005-trade-union-contracts-when-not-enforceable.md)
 - [Section 6: Certain Acts not to apply to trade unions](sections/0006-certain-acts-not-to-apply-to-trade-unions.md)
-- [Section 7: Application of certain provisions of Friendly Societies Act](sections/0007-application-of-certain-provisions-of-friendly-societies-act.md)
+- [Section 7: Trade unions to be subject to section 78 of Friendly Societies Act](sections/0007-trade-unions-to-be-subject-to-section-78-of-friendly-societies-act.md)
 
 *Registered trade unions*
 
@@ -26,28 +26,28 @@
 - [Section 14: Treasurer of trade union to account](sections/0014-treasurer-of-trade-union-to-account.md)
 - [Section 15: Punishment for withholding money](sections/0015-punishment-for-withholding-money.md)
 
-*Registry of Trade Unions*
+*Registry of trade unions*
 
-- [Section 16: Registrar of trade unions. Annual report](sections/0016-registrar-of-trade-unions-annual-report.md)
+- [Section 16: Registrar of trade unions](sections/0016-registrar-of-trade-unions.md)
 - [Section 17: Regulations for registry](sections/0017-regulations-for-registry.md)
 - [Section 18: Rules of registered trade unions](sections/0018-rules-of-registered-trade-unions.md)
 - [Section 19: Registered office of trade union](sections/0019-registered-office-of-trade-union.md)
 - [Section 20: Withdrawal or cancelling of certificate](sections/0020-withdrawal-or-cancelling-of-certificate.md)
-- [Section 21: Right of minors to be members](sections/0021-right-of-minors-to-be-members.md)
-- [Section 22: Payments to nominees of deceased members](sections/0022-payments-to-nominees-of-deceased-members.md)
+- [Section 21: Membership of unions](sections/0021-membership-of-unions.md)
+- [Section 22: Nominees of deceased members may receive under £50](sections/0022-nominees-of-deceased-members-may-receive-under-50.md)
 - [Section 23: Change of name](sections/0023-change-of-name.md)
 - [Section 24: Amalgamation](sections/0024-amalgamation.md)
 - [Section 25: Registration of changes and amalgamations](sections/0025-registration-of-changes-and-amalgamations.md)
 - [Section 26: Dissolution](sections/0026-dissolution.md)
 - [Section 27: Failure to give notice](sections/0027-failure-to-give-notice.md)
-- [Section 28: Annual returns](sections/0028-annual-returns.md)
+- [Section 28: Annual returns to be prepared as Registrar may direct](sections/0028-annual-returns-to-be-prepared-as-registrar-may-direct.md)
 - [Section 29: Circulating false copies of rules, etc](sections/0029-circulating-false-copies-of-rules-etc.md)
 
 *Miscellaneous*
 
 - [Section 30: Proceedings for offences, fines, etc](sections/0030-proceedings-for-offences-fines-etc.md)
-- [Section 31: Governor-General may make regulations](sections/0031-governor-general-may-make-regulations.md)
-- [Section 32: Governor-General may fix fees](sections/0032-governor-general-may-fix-fees.md)
+- [Section 31: Governor may make regulations](sections/0031-governor-may-make-regulations.md)
+- [Section 32: Governor may fix fees](sections/0032-governor-may-fix-fees.md)
 - [Section 33: Expenses of Act](sections/0033-expenses-of-act.md) *(repealed)*
 - [Section 34: Proof of instruments](sections/0034-proof-of-instruments.md)
 

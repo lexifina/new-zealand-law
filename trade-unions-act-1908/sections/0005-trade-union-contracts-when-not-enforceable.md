@@ -10,7 +10,7 @@ Nothing in this Act shall enable any court to entertain any legal proceeding ins
 
   - **(i)** to provide benefits to members; or
 
-  - **(ii)** to furnish contributions to any employer or worker not a member of such trade union, in consideration of such employer or worker acting in conformity with the rules or resolutions of such trade unions; or
+  - **(ii)** to furnish contributions to any employer or worker not a member of such trade union, in consideration of such employer or worker acting in conformity with the rules or resolutions of such trade union; or
 
   - **(iii)** to discharge any fine imposed on any person by sentence of a court of justice:
 
@@ -18,4 +18,4 @@ Nothing in this Act shall enable any court to entertain any legal proceeding ins
 
 - **(e)** any bond to secure the performance of any of the above-mentioned agreements:
 
-But nothing in this section shall be deemed to constitute any of the above-mentioned agreements unlawful.
+but nothing in this section shall be deemed to constitute any of the above-mentioned agreements unlawful.
