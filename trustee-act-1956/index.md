@@ -66,7 +66,7 @@
 - [Section 23: Devolution of powers or trusts](sections/0023-devolution-of-powers-or-trusts.md)
 - [Section 24: Power to insure](sections/0024-power-to-insure.md)
 - [Section 25: Application of insurance money where policy kept up under any trust, power, or obligation](sections/0025-application-of-insurance-money-where-policy-kept-up-under-any-trust-po.md)
-- [Section 25A: Power to treat share premium account distributions as income](sections/0025a-power-to-treat-share-premium-account-distributions-as-income.md)
+- [Section 25A: Power to treat share premium account distributions as income](sections/0025a-power-to-treat-share-premium-account-distributions-as-income.md) *(repealed)*
 - [Section 26: Deposit of documents for safe custody](sections/0026-deposit-of-documents-for-safe-custody.md)
 - [Section 27: Reversionary interest](sections/0027-reversionary-interest.md)
 - [Section 28: Valuations](sections/0028-valuations.md)
