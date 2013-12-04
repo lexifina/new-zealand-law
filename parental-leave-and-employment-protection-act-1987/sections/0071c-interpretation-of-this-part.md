@@ -32,7 +32,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(ii)** the 6 months immediately preceding the expected date of delivery (or, in the case of adoption, the date on which the self-employed person assumes the care of the child with a view to adoption), it means one twenty-sixth of the self-employed person's net income during that period; but
 
-- **(b)** the divisor of 52 or 26 must be reduced by the number of complete weeks during which the self-employed person was not working in a circumstance described in section 71CB(1A).
+- **(b)** the divisor of 52 or 26 must be reduced by the number of complete weeks during which the self-employed person was not working in a circumstance described in section 71CB(2).
 
 ## History
 
@@ -45,3 +45,4 @@ In this Part, unless the context otherwise requires,—
 - Section 71C *ordinary weekly pay*: inserted, on 1 July 2006, by section 22(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C *parental leave*: substituted, on 1 July 2006, by section 22(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C *self-employed person's average weekly earnings*: added, on 1 July 2006, by section 22(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71C *self-employed person's average weekly earnings* paragraph (b): amended, on 5 December 2013, by section 4 of the Parental Leave and Employment Protection Amendment Act 2013 (2013 No 126).

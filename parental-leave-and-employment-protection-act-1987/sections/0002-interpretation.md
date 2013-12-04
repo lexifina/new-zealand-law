@@ -4,7 +4,7 @@
 
   **chief executive** means the chief executive of the department
 
-  **company** has the same meaning as in the Companies Act 1955 or the Companies Act 1993, as the case may be; and includes an overseas company within the meaning of the Companies Act 1993
+  **company** has the same meaning as in section 2(1) of the Companies Act 1993; and includes an overseas company within the meaning of that Act
 
   **court** means the Employment Court constituted under the Employment Relations Act 2000
 
@@ -104,7 +104,7 @@
 
 - Section 2(1): substituted, on 15 May 1991, by section 2(1) of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 2(1) *chief executive*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *company*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *contract of employment*: repealed, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *court*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *department*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

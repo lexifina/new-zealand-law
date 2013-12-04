@@ -18,6 +18,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parental Leave and Employment Protection Amendment Act 2013
+
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012 (SR 2012/104): regulations 3, 4
@@ -28,7 +32,7 @@ Holidays Amendment Act 2010 (2010 No 126): section 18
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
 
-Income Tax Act 2007 (2007 No 97): sections ZA 1(1), 2(1)
+Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
 
 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006
 
@@ -47,8 +51,6 @@ Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002
 
 Employment Relations Act 2000 (2000 No 24): section 240
-
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28)
 

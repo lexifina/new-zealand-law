@@ -247,4 +247,4 @@
 
 ### Schedules
 
-- [Schedule: Change of employer](schedules/schedule-change-of-employer.md)
+- [Schedule : Change of employer](schedules/9999-change-of-employer/index.md)
