@@ -130,7 +130,7 @@
 
   - **(c)** the international standards and recommended practices from time to time accepted and amended by the International Civil Aviation Organisation under Article 37 of the Convention, to the extent adopted by New Zealand
 
-  **Corporation** means Airways Corporation of New Zealand Limited, a company incorporated under the Companies Act 1955 pursuant to the State-Owned Enterprises Act 1986
+  **Corporation** means Airways Corporation of New Zealand Limited, a company that is a State enterprise under the State-Owned Enterprises Act 1986
 
   **dangerous goods** means articles or substances that are capable of posing risk to health, safety, property, or the environment and—
 
@@ -252,6 +252,7 @@
 - Section 2(1) *convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Convention*: substituted, on 1 June 2002, by section 4(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 2(1) *Corporation*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *dangerous goods*: substituted, on 1 June 2004, by section 4(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *deputy convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *deputy convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
