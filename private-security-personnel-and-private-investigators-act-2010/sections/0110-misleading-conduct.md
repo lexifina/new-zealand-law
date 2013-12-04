@@ -12,4 +12,8 @@
 
   - **(b)** wear any insignia indicating that he or she is a person of that class.
 
-- **(3)** Every person who contravenes subsection (1) commits an offence against this Act.
+- **(3)** Every person who contravenes subsection (2) commits an offence against this Act.
+
+## History
+
+- Section 110(3): amended, on 5 December 2013, by section 6 of the Private Security Personnel and Private Investigators Amendment Act 2013 (2013 No 128).
