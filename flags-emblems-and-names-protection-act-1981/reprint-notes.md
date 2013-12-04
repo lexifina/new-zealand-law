@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Flags, Emblems, and Names Protection Amendment Act 2013
+
 New Zealand International Convention Centre Act 2013 (2013 No 92): section 19
 
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 46

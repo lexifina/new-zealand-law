@@ -31,6 +31,7 @@
 - [Section 16: Unauthorised use of name and emblem of United Nations and other international organisations](sections/0016-unauthorised-use-of-name-and-emblem-of-united-nations-and-other-intern.md)
 - [Section 17: Use of the word Anzac](sections/0017-use-of-the-word-anzac.md)
 - [Section 18: Unauthorised use of name Returned Services’ Association](sections/0018-unauthorised-use-of-name-returned-services-association.md)
+- [Section 18A: Unauthorised use of words and emblems relating to 28th Māori Battalion](sections/0018a-unauthorised-use-of-words-and-emblems-relating-to-28th-maori-battalion.md)
 - [Section 19: Protection of names, uniforms, etc, of Girl Guides Association and Toc H, Incorporated](sections/0019-protection-of-names-uniforms-etc-of-girl-guides-association-and-toc-h.md)
 - [Section 20: Unauthorised use of certain commercial names](sections/0020-unauthorised-use-of-certain-commercial-names.md)
 - [Section 20A: Unauthorised use of emblems, words, and names relating to Olympic Games and Commonwealth Games](sections/0020a-unauthorised-use-of-emblems-words-and-names-relating-to-olympic-games.md) *(repealed)*
@@ -52,7 +53,7 @@
 
 - [Schedule 1: The New Zealand Flag](schedules/0001-the-new-zealand-flag.md)
 - [Schedule 2: Orders and notices deemed to have been made or given under this Act](schedules/0002-orders-and-notices-deemed-to-have-been-made-or-given-under-this-act.md)
-- [Schedule 2A: Olympic Games and Commonwealth Games emblems, words, and names](schedules/0002a-olympic-games-and-commonwealth-games-emblems-words-and-names.md) *(repealed)*
+- [Schedule 2A: Emblems of 28th Maori Battalion (NZ) Association Incorporated](schedules/0002a-emblems-of-28th-maori-battalion-nz-association-incorporated.md)
 - [Schedule 3: Enactments and orders (relating to protection of certain emblems, names, and words) preserved](schedules/0003-enactments-and-orders-relating-to-protection-of-certain-emblems-names.md)
 - [Schedule 4: Enactments consequentially amended](schedules/0004-enactments-consequentially-amended.md)
 - [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)

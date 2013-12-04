@@ -2,32 +2,32 @@
 
 *Made under s 23*
 
-| *Enactment or order* | *Emblem, name, or words protected* |
-| --- | --- |
-| Broadcasting Act 1976: section 15 | Broadcasting Corporation of New Zealand |
-| Children’s Health Camps Board Dissolution Act 1999: section 14 | Emblem of the King George the Fifth Memorial Children’s Health Camps Federation |
-| Commonwealth Games Symbol Protection Act 1974 | The Xth British Commonwealth Games symbol |
-| Cultural Property (Protection in Armed Conflict) Act 2012: section 36 | Distinctive emblem of the Convention for the Protection of Cultural Property in the Event of Armed Conflict |
-| Gambling Act 2003: section 267 | New Zealand Lotteries Commission |
-| Gambling Act 2003: section 268 | Golden Kiwi |
-| Geneva Conventions Act 1958: section 8 | Red Cross or Geneva CrossRed CrescentRed Lion and Sun |
-| Housing Corporation Act 1974: section 43 | Housing New Zealand Corporation and Housing Corporation of New Zealand |
-| Local Government Act 1974: section 696 | Coats of arms of city, borough, county, district, town, regional, and united councils |
-| Museum of New Zealand Te Papa Tongarewa Act 1992: section 23 | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
-| National War Memorial Act 1992: section 15 | National War Memorial, War Memorial, Carillon, and Hall of Memories |
-| New Zealand Antarctic Institute Act 1996: section 11 | New Zealand Antarctic Institute, Ross Dependency Research Committee, New Zealand Antarctic Programme |
-| New Zealand Export-Import Corporation Act 1974: section 30 | New Zealand Export-Import Corporation |
-| New Zealand Film Commission Act 1978: section 34 | New Zealand Film Commission |
-| New Zealand International Convention Centre Act 2013: section 15 | New Zealand International Convention Centre, NZICC |
-| Prohibited Marks Order 1957 (SR 1957/179) | Green Cross for Safety symbol |
-| Prohibited Marks Order 1961 (SR 1961/120) | Symbol of the International Olympic Committee |
-| Prohibited Marks Order 1982 (SR 1982/127) | TELARC |
-| Racing Act 2003: section 24 | New Zealand Racing Board, Totalisator Agency Board, TAB, Racing Conference, New Zealand Thoroughbred Racing, Trotting Conference, Harness Racing New Zealand, and New Zealand Greyhound Racing Association |
-| Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) | Badge of the Returned Services Associations |
-| Scout Association of New Zealand Amendment Act 1967: section 5 | Scout Association |
-| Sport and Recreation New Zealand Act 2002: section 12 | Sport and Recreation New Zealand |
-| Testing Laboratory Registration Act 1972: section 29 | Testing Laboratory Registration |
-| Tourist Hotel Corporation Act 1974: section 3 | Tourist Hotel Corporation of New Zealand |
+| *Enactment or order* |  | *Emblem, name, or words protected* |
+| --- | --- | --- |
+| Broadcasting Act 1976: section 15 |  | Broadcasting Corporation of New Zealand |
+| Children’s Health Camps Board Dissolution Act 1999: section 14 |  | Emblem of the King George the Fifth Memorial Children’s Health Camps Federation |
+| Commonwealth Games Symbol Protection Act 1974 |  | The Xth British Commonwealth Games symbol |
+| Cultural Property (Protection in Armed Conflict) Act 2012: section 36 |  | Distinctive emblem of the Convention for the Protection of Cultural Property in the Event of Armed Conflict |
+| Gambling Act 2003: section 267 |  | New Zealand Lotteries Commission |
+| Gambling Act 2003: section 268 |  | Golden Kiwi |
+| Geneva Conventions Act 1958: section 8 |  | Red Cross or Geneva CrossRed CrescentRed Lion and Sun |
+| Housing Corporation Act 1974: section 43 |  | Housing New Zealand Corporation and Housing Corporation of New Zealand |
+| Local Government Act 1974: section 696 |  | Coats of arms of city, borough, county, district, town, regional, and united councils |
+| Museum of New Zealand Te Papa Tongarewa Act 1992: section 23 |  | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
+| National War Memorial Act 1992: section 15 |  | National War Memorial, War Memorial, Carillon, and Hall of Memories |
+| New Zealand Antarctic Institute Act 1996: section 11 |  | New Zealand Antarctic Institute, Ross Dependency Research Committee, New Zealand Antarctic Programme |
+| New Zealand Export-Import Corporation Act 1974: section 30 |  | New Zealand Export-Import Corporation |
+| New Zealand Film Commission Act 1978: section 34 |  | New Zealand Film Commission |
+| New Zealand International Convention Centre Act 2013: section 15 |  | New Zealand International Convention Centre, NZICC |
+| Prohibited Marks Order 1957 (SR 1957/179) |  | Green Cross for Safety symbol |
+| Prohibited Marks Order 1961 (SR 1961/120) |  | Symbol of the International Olympic Committee |
+| Prohibited Marks Order 1982 (SR 1982/127) |  | TELARC |
+| Racing Act 2003: section 24 |  | New Zealand Racing Board, Totalisator Agency Board, TAB, Racing Conference, New Zealand Thoroughbred Racing, Trotting Conference, Harness Racing New Zealand, and New Zealand Greyhound Racing Association |
+| Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) |  | Badge of the Returned Services Associations |
+| Scout Association of New Zealand Amendment Act 1967: section 5 |  | Scout Association |
+| Sport and Recreation New Zealand Act 2002: section 12 |  | Sport and Recreation New Zealand |
+| Testing Laboratory Registration Act 1972: section 29 |  | Testing Laboratory Registration |
+| Tourist Hotel Corporation Act 1974: section 3 |  | Tourist Hotel Corporation of New Zealand |
 
 > Schedule 3 Building Performance Guarantee Corporation Act 1977: section 37: repealed, on 1 January 1988, by section 2(1)(c) of the Finance Act 1987 (1987 No 200).
 
