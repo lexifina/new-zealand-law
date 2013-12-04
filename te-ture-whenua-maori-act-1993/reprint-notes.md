@@ -4,7 +4,7 @@
 
 ### 1: General
 
-This is a reprint of the Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -17,6 +17,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
