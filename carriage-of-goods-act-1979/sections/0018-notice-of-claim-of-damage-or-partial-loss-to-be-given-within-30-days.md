@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 18(1): amended, on 23 December 1980, by section 2 of the Carriage of Goods Amendment Act 1980 (1980 No 102).
+- Section 18(1): amended, on 23 December 1980, by section 2 of the Carriage of Goods Amendment Act 1980 (1980 No 102).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 4(2): substituted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
-- Section 4(2)(b): repealed, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 4(2): substituted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 4(2)(b): repealed, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).

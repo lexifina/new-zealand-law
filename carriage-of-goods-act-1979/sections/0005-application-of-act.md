@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 5(1): amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-- Section 5(4A): inserted, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-- Section 5(4B): inserted, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-- Section 5(5): repealed, on 1 February 1995, by section 212(2) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 5(1): amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 5(4A): inserted, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 5(4B): inserted, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 5(5): repealed, on 1 February 1995, by section 212(2) of the Maritime Transport Act 1994 (1994 No 104).

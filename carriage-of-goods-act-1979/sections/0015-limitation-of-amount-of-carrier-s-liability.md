@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 15(1): amended, on 1 December 1989, by section 2(1) of the Carriage of Goods Amendment Act 1989 (1989 No 100).
+- Section 15(1): amended, on 1 December 1989, by section 2(1) of the Carriage of Goods Amendment Act 1989 (1989 No 100).
