@@ -8,4 +8,4 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 ## History
 
-- Section 16: substituted, on 10 September 2008, by section 7 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 16: replaced, on 10 September 2008, by section 7 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

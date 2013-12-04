@@ -13,6 +13,6 @@
 ## History
 
 - Section 143 heading: amended, on 1 July 1994, pursuant to section 6 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Section 143(1): substituted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 143(1): replaced, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 143(2): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 143(3): substituted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 143(3): replaced, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).

@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 15(1): substituted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(1): replaced, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
 - Section 15(1A): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
 - Section 15(1B): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(3): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 15(3): replaced, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

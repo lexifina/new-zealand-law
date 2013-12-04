@@ -48,6 +48,6 @@
 
 ## History
 
-- Section 53(1)(a): substituted, on 10 September 2008, by section 14(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(1)(a): replaced, on 10 September 2008, by section 14(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 53(3)(f)(iii): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 53(3)(f)(iii): amended, on 10 September 2008, by section 14(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

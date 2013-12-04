@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 156N: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156N: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156N(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 156N(6)(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

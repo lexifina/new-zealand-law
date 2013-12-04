@@ -18,5 +18,5 @@
 
 - Section 123 heading: amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 123(1)(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 123(1)(b): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 123(1)(b): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 123(1)(c): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

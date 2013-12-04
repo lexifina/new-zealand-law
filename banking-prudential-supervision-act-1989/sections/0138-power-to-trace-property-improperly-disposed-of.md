@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 138(4): substituted, on 1 July 1994, by section 3 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 138(4): replaced, on 1 July 1994, by section 3 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 138(4): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

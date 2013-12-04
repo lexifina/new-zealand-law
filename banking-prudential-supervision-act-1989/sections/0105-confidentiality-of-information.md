@@ -64,6 +64,6 @@
 - Section 105(2): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(2)(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(4): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 105(7): substituted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(7): replaced, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7A): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7B): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

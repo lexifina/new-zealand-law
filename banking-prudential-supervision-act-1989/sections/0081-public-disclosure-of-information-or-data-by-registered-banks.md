@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 81: substituted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81: replaced, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 81(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

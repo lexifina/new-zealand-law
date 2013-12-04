@@ -60,7 +60,7 @@
 
   **Governor** means the Governor of the Bank appointed under this Act
 
-  **holding company** means a holding company within the meaning of sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be
+  **holding company** means a holding company within the meaning of section 5 of the Companies Act 1993
 
   **home country supervisor** means any central bank, authority, or body in any country other than New Zealand that exercises functions in relation to a parent bank or an overseas incorporated registered bank that correspond with, or are similar to, those conferred on the Bank under Part 5
 
@@ -166,7 +166,7 @@
 
   **specified security** has the meaning given to security in section 6(1) of the Overseas Investment Act 2005
 
-  **subsidiary** means a subsidiary within the meaning of section 158(1)(a)(ii) and (b) of the Companies Act 1955 or section 5(1)(a)(iii) and (b) of the Companies Act 1993, as the case may be
+  **subsidiary** means a subsidiary within the meaning of section 5(1)(a)(iii) and (b) of the Companies Act 1993
 
   **trade mark** has the meaning given to it by section 5(1) of the Trade Marks Act 2002
 
@@ -224,39 +224,39 @@
 - Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *director*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *disclosure statement*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *financial institution* paragraph (a): substituted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2(1) *financial institution* paragraph (a): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *financial institution* paragraph (d): amended, on 1 November 2006, by section 4 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) *financial year*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) *holding company*: inserted, on 24 March 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 2(1) *holding company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *home country supervisor*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *home jurisdiction*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *licensed insurer*: inserted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 2(1) *Minister*: substituted, on 25 June 1997, by section 2 of the Treasurer (Statutory References) Act 1997 (1997 No 20).
+- Section 2(1) *Minister*: replaced, on 25 June 1997, by section 2 of the Treasurer (Statutory References) Act 1997 (1997 No 20).
 - Section 2(1) *net income*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *New Zealand chief executive officer*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *non-voting security*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *operating expenses*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *operating expenses* paragraph (b)(ii): amended, on 10 September 2008, by section 6 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 2(1) *operating expenses* paragraph (b)(iii): added, on 10 September 2008, by section 6 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 2(1) *operator*: substituted, on 24 November 2009, by section 4(3) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *operating expenses* paragraph (b)(iii): inserted, on 10 September 2008, by section 6 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 2(1) *operator*: replaced, on 24 November 2009, by section 4(3) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *overseas bank*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *overseas person*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *parent bank*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) *participant*: substituted, on 24 November 2009, by section 4(4) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *participant*: replaced, on 24 November 2009, by section 4(4) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *payment system*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *qualifying interest*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *restricted word*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *settlement system*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *significant influence*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *specified operator*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) *specified security*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 2(1) *subsidiary*: substituted, 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) *specified security*: replaced, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *trade mark*: inserted, 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *voting right*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *voting right* paragraph (b)(iii): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) *voting right* paragraph (b)(v): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) *voting security*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(2): substituted, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(3): added, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(4): added, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(2): replaced, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(3): inserted, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(4): inserted, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

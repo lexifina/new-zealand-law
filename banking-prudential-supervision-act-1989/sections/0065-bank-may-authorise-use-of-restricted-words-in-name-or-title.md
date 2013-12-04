@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 65: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 65: replaced, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

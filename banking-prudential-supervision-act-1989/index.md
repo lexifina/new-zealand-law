@@ -106,7 +106,7 @@
 
 ### Part 4: Use of words ‘bank’, ‘banker’, and ‘banking’
 
-> Part 4: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Part 4: replaced, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 > Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
@@ -149,11 +149,11 @@
 
 > Heading: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
-> Heading: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+> Heading: replaced, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 > Heading: inserted, on 21 August 2003, by section 26 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> Heading: substituted, on 21 August 2003, by section 29 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+> Heading: replaced, on 21 August 2003, by section 29 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 > Heading: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
@@ -356,13 +356,9 @@
 
 ### Part 5C: Designated settlement systems
 
-> Part 5C: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Part 5C: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-
-> Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-
-> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 > Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
@@ -370,11 +366,15 @@
 
 > Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: repealed, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+
+> Heading: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 > Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
-> Heading: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+> Heading: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 > Heading: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
@@ -581,7 +581,7 @@
 
 ### Part 6: Financial and accountability matters
 
-> Part 6 heading: substituted, on 10 September 2008, by section 21 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Part 6 heading: replaced, on 10 September 2008, by section 21 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 > Heading: inserted, on 10 September 2008, by section 22 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 

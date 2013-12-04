@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 24(2): substituted, on 10 September 2008, by section 8 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 24(2): replaced, on 10 September 2008, by section 8 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

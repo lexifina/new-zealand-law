@@ -66,11 +66,11 @@
 
 ## History
 
-- Section 77(1): substituted, on 21 August 2003, by section 17(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 77(2)(b): substituted, on 21 August 2003, by section 17(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(1): replaced, on 21 August 2003, by section 17(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(2)(b): replaced, on 21 August 2003, by section 17(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(ba): inserted, on 21 August 2003, by section 17(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(bb): inserted, on 21 August 2003, by section 17(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(d): repealed, on 21 August 2003, by section 17(3)(a) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(g): amended, on 21 August 2003, by section 17(3)(b) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 77(3): substituted, on 24 March 1995, by section 4 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 77(5): substituted, on 21 August 2003, by section 17(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(3): replaced, on 24 March 1995, by section 4 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 77(5): replaced, on 21 August 2003, by section 17(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

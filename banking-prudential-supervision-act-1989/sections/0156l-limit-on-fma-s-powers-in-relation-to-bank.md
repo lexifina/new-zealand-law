@@ -8,4 +8,4 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 
 ## History
 
-- Section 156L: substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156L: replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

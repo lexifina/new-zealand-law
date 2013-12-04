@@ -20,10 +20,10 @@
 
 ## History
 
-- Section 153: substituted, on 1 July 1994, by section 9 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 153: replaced, on 1 July 1994, by section 9 of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 153(1): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(2): repealed, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(3): repealed, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(4): amended, on 18 June 2007, by section 17 of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 153(8): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 153(9): added, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(9): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

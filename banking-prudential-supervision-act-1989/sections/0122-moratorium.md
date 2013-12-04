@@ -54,16 +54,16 @@
 
 ## History
 
-- Section 122(1)(c): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 122(1)(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 122(1)(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 122(1)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 122(1)(g): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 122(5): substituted, on 21 August 2003, by section 35(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(5): replaced, on 21 August 2003, by section 35(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(6): repealed, on 21 August 2003, by section 35(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 122(7): added, on 26 April 1999, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 122(7): inserted, on 26 April 1999, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 122(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 122(7)(c): substituted, on 21 August 2003, by section 35(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 122(8): added, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(7)(c): replaced, on 21 August 2003, by section 35(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(8): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(8): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(8)(b)(i): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 122(9): added, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(9): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

@@ -24,7 +24,7 @@
 
   - **(h)** section 89C(1)(b) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under section 83):
 
-  - **(i)** 8section 9C(1)(c) (which relates to failing to take the corrective action specified by the Bank in a notice given under section 83 after being required to do so under that section):
+  - **(i)** section 9C(1)(c) (which relates to failing to take the corrective action specified by the Bank in a notice given under section 83 after being required to do so under that section):
 
   - **(j)** section 95 (which relates to failing to supply a report required by the Bank):
 

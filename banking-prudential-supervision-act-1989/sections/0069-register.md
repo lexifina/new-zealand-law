@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 69: substituted, on 1 November 2006, by section 7 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 69: replaced, on 1 November 2006, by section 7 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 69(2A): inserted, on 4 September 2013, by section 4 of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).

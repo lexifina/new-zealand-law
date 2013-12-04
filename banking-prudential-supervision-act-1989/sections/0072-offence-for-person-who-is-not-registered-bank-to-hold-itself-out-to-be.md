@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 72: substituted, on 21 August 2003, by section 13 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 72: replaced, on 21 August 2003, by section 13 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

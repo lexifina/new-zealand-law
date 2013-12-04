@@ -12,4 +12,4 @@ The Governor-General may, by Order in Council, on the advice of both the Ministe
 
 ## History
 
-- Section 156ZD: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZD: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

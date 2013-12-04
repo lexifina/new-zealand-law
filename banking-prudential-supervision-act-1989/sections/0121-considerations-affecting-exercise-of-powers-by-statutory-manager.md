@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 121(2)(b): substituted, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 121(2)(c): added, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 121(3): added, on 21 August 2003, by section 34(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(2)(b): replaced, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(2)(c): inserted, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(3): inserted, on 21 August 2003, by section 34(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

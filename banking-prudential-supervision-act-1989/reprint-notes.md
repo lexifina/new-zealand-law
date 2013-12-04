@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Reserve Bank of New Zealand Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
@@ -31,8 +33,6 @@ Financial Markets Authority Act 2011 (2011 No 5): sections 82, 84(3)
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(1)
 
 Reserve Bank of New Zealand Amendment Act 2009
-
-Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): section 161(2)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 15
 
@@ -99,3 +99,5 @@ Companies Amendment Act 1993 (1993 No 108): section 63
 Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32)
 
 Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96)
+
+Public Finance Act 1989 (1989 No 44): section 65R(3)

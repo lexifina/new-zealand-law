@@ -29,10 +29,10 @@
 ## History
 
 - Section 162B: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 162B(1)(c): substituted, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(d): substituted, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(c): replaced, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(d): replaced, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)(da): inserted, on 10 September 2008, by section 24(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(g): added, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(h): added, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(i): added, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(j): added, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(g): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(h): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(i): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(j): inserted, on 10 September 2008, by section 24(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

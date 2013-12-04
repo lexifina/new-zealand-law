@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 71(3): substituted, on 21 August 2003, by section 12 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(3): replaced, on 21 August 2003, by section 12 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 71(4)(a): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 71(4)(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 71(4)(d): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
