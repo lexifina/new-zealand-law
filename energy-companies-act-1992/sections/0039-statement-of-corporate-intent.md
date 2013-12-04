@@ -24,7 +24,7 @@
 
     - **(i)** any local authority that is a shareholder in any member of the group:
 
-    - **(ii)** every company that, in relation to any member of the group, is a related company (as defined in subsections (5) and (6) of section 2 of the Companies Act 1955 or subsections (3) and (4) of section 2 of the Companies Act 1993, as the case may be):
+    - **(ii)** every company that, in relation to any member of the group, is a related company (as defined in section 2(3) of the Companies Act 1993):
 
     - **(iii)** every company in relation to which any member of the group is a related company (as so defined):
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 39(2)(i)(ii): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 39(2)(i)(ii): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

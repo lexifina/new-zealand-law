@@ -52,7 +52,7 @@
 
 *Formation of energy companies*
 
-- [Section 32: Formation and registration under Companies Act 1955 of energy company](sections/0032-formation-and-registration-under-companies-act-1955-of-energy-company.md)
+- [Section 32: Formation and registration of energy company](sections/0032-formation-and-registration-of-energy-company.md)
 - [Section 33: Use of existing company](sections/0033-use-of-existing-company.md)
 - [Section 34: Board and local authority may jointly form energy company](sections/0034-board-and-local-authority-may-jointly-form-energy-company.md)
 - [Section 35: Minister may act in default of Board or local authority](sections/0035-minister-may-act-in-default-of-board-or-local-authority.md)

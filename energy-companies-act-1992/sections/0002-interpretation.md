@@ -104,7 +104,7 @@
 
   **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-  **rules**, in relation to an energy company, means the memorandum of association and articles of association of the energy company
+  **rules**, in relation to an energy company, means the constitution of the energy company
 
   **security** means a mortgage, submortgage, charge (whether legal or equitable), debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent; and includes an agreement or undertaking to give or execute whether upon demand or otherwise any of the foregoing
 
@@ -114,7 +114,7 @@
 
   **statement of corporate intent**, in relation to an energy company, means the current statement of corporate intent for the energy company prepared pursuant to section 39
 
-  **subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be
+  **subsidiary** has the same meaning as in section 5 of the Companies Act 1993
 
   **undertaking**, in relation to a Board, means the property, rights, and liabilities of the Board
 
@@ -143,7 +143,8 @@
 - Section 2(1) *gas*: amended, on 1 April 1993, by section 58(2) of the Gas Act 1992 (1992 No 124).
 - Section 2(1) *Inland Revenue Acts*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *rules*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *special consultative procedure*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *subsidiary*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *voting equity security* paragraph (d): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *voting equity security* paragraph (f): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
