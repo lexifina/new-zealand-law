@@ -10,4 +10,4 @@
 - [Section 4: Adjusting liability for social security charge and national security tax in certain cases](sections/0004-adjusting-liability-for-social-security-charge-and-national-security-t.md) *(repealed)*
 - [Section 5: Authorising companies to adjust dividends in respect of national security tax as well as social security charge](sections/0005-authorising-companies-to-adjust-dividends-in-respect-of-national-secur.md) *(repealed)*
 - [Section 6: Authority for payment of cost of living allowances out of public moneys](sections/0006-authority-for-payment-of-cost-of-living-allowances-out-of-public-money.md) *(repealed)*
-- [Section 7: Restriction on registration of transfers of shares in bondholders companies](sections/0007-restriction-on-registration-of-transfers-of-shares-in-bondholders-comp.md)
+- [Section 7: Restriction on registration of transfers of shares in bondholders companies](sections/0007-restriction-on-registration-of-transfers-of-shares-in-bondholders-comp.md) *(repealed)*
