@@ -1,7 +1,7 @@
 # Section 13: Power of court to rectify share register
 
-The provisions of section 124 of the Companies Act 1955, or section 91 of the Companies Act 1993, as the case may be, shall apply to any action of, or omission by, the company in complying with the requirements of section 12.
+Section 91 of the Companies Act 1993 applies to any action of, or omission by, the company in complying with the requirements of section 12.
 
 ## History
 
-- Section 13: replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 13: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

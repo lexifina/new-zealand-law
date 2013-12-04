@@ -6,7 +6,7 @@
 
   - **(b)** on receipt of any such written advice the company shall amend its share register to show that the husband and wife are the joint holders of the relative shares subject to the provisions of this Act; and an appropriate endorsement to evidence the settlement shall also be made by the company on any office copy of the relative share certificate, and of the lease or licence:
 
-  - **(c)** notwithstanding, in the case of a company within the meaning of section 2 of the Companies Act 1955, section 90 of that Act or the articles of association of the company, or in the case of a company within the meaning of section 2 of the Companies Act 1993, the constitution of the company, except as provided in this section, no fresh certificate shall be issued for any relative shares included in the settlement, and the share certificates for all such shares with the memorandum signed by the Registrar endorsed on them shall continue in effect until the settlement is cancelled or a fresh certificate is issued:
+  - **(c)** notwithstanding the constitution of the company, except as provided in this section, no fresh certificate shall be issued for any relative shares included in the settlement, and the share certificates for all such shares with the memorandum signed by the Registrar endorsed on them shall continue in effect until the settlement is cancelled or a fresh certificate is issued:
 
   - **(d)** where a share certificate with the memorandum signed by the Registrar endorsed thereon is lost, defaced, or destroyed, a fresh certificate may be issued in place thereof, and shall be issued in the name of the settlor; and, before any such fresh certificate is presented to the persons entitled, it shall be delivered duly signed, together with a notice of the circumstances, to the Registrar, who shall endorse and sign a memorandum to the same effect as the one signed by him on the lost, defaced, or destroyed share certificate; and an entry by the company shall be made on any office duplicate of the fresh share certificate similar to the one that was made on the lost, defaced, or destroyed certificate:
 
@@ -14,7 +14,7 @@
 
 - **(2)** Notwithstanding anything to the contrary in the constitution of the company or elsewhere, the persons named in the memorandum endorsed and signed by the Registrar on a share certificate pursuant to paragraph (c) of subsection (1) of section 7 or paragraph (d) of subsection (1) of this section shall be the holders of the shares enumerated therein, notwithstanding that they may not have been entered as such in the share register of the company concerned.
 
-- **(3)** For the purposes of section 91 of the Companies Act 1955, the persons named in a memorandum which, pursuant to paragraph (c) of subsection (1) of section 7 or paragraph (d) of subsection (1) of this section, is endorsed on a share certificate and signed by the Registrar shall be deemed to be the members in whose names the certificate was issued.
+- **(3)**
 
 - **(3A)** For the purposes of section 89 of the Companies Act 1993, the persons named in a memorandum which, pursuant to paragraph (c) of subsection (1) of section 7 or paragraph (d) of subsection (1) of this section, is endorsed on a share certificate and signed by the Registrar shall be deemed to be the registered holders of the shares.
 
@@ -36,8 +36,9 @@
 - Section 8(1)(a): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(1)(b): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(1)(c): replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(1)(c): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 8(2): replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(3): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(3): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 8(3A): inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4): replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

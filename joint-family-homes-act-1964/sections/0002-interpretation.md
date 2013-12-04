@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicant**, in relation to any application to settle any land as a joint family home, includes the executor or administrator of a deceased applicant
 
-**constitution**, in relation to a company within the meaning of section 2 of the Companies Act 1993, has the same meaning as in that section; and, in relation to a company within the meaning of section 2 of the Companies Act 1955, means the articles of association of the company
+**constitution**, in relation to a company within the meaning of section 2 of the Companies Act 1993, has the same meaning as in that section
 
 **flat** means a part of a building that is used as a separate dwelling; but does not include any right, easement, or appurtenance which is held and enjoyed with the flat
 
@@ -36,19 +36,16 @@ In this Act, unless the context otherwise requires,—
 
 **share certificate**, in relation to any relative shares, means a share certificate in respect of those shares
 
-**share register**, in relation to—
-
-- **(a)** a company within the meaning of section 2 of the Companies Act 1955, means the company's register of members:
-
-- **(b)** a company within the meaning of section 2 of the Companies Act 1993, means the company's share register.
+**share register**, in relation to a company within the meaning of section 2(1) of the Companies Act 1993, means the company's share register.
 
 ## History
 
 - Section 2 *constitution*: inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *constitution*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *flat-owning company*: replaced, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *husband and wife*: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 *land*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *registered proprietor*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *relative shares*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 *share certificate*: amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 2 *share register*: inserted, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 *share register*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
