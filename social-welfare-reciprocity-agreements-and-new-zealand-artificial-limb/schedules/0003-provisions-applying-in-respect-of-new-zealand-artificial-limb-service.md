@@ -1,4 +1,4 @@
-# Schedule 3: Provisions applying in respect of New Zealand Artificial Limb Board
+# Schedule 3: Provisions applying in respect of New Zealand Artificial Limb Service
 
 *Made under s 49*
 
@@ -28,17 +28,23 @@
 
 ## 7: Appointment of deputies
 
-- **(1)** The Minister may appoint any person to be the deputy of any appointed member of the Board.
+- **(1)** The Minister may appoint any person to be the deputy of any appointed member of the Service.
 
-- **(2)** No person shall be appointed under subclause (1) as the deputy of any appointed member of the Board unless that person is eligible to be appointed as an appointed member of the Board.
+- **(2)** No person shall be appointed under subclause (1) as the deputy of any appointed member of the Service unless that person is eligible to be appointed as an appointed member of the Service.
 
 - **(3)**
 
-- **(4)** Any person who is appointed under this clause as the deputy of any member of the Board may attend any meeting of the Board in the place of the person whose deputy that person is.
+- **(4)** Any person who is appointed under this clause as the deputy of any member of the Service may attend any meeting of the Service in the place of the person whose deputy that person is.
 
 - **(5)**
 
+> Clause 7(1): amended, on 5 December 2013, by section 25(2) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+
+> Clause 7(2): amended, on 5 December 2013, by section 25(2) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+
 > Clause 7(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Clause 7(4): amended, on 5 December 2013, by section 25(2) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 > Clause 7(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
@@ -76,7 +82,9 @@
 
 ## 16: Superannuation or retiring allowances
 
-For the purpose of providing a superannuation fund or retiring allowance for any of the officers or employees of the Board, sums by way of subsidy may from time to time be paid into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or into any other employer-subsidised scheme approved by the Minister of Finance for the purposes of this clause.
+For the purpose of providing a superannuation fund or retiring allowance for any of the officers or employees of the Service, sums by way of subsidy may from time to time be paid into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or into any other employer-subsidised scheme approved by the Minister of Finance for the purposes of this clause.
+
+> Clause 16: amended, on 5 December 2013, by section 25(3) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 ## 17: Application of certain Acts to members and employees
 
@@ -100,7 +108,9 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 ## 22: Exemption from income tax
 
-The income of the Board shall be exempt from income tax.
+The income of the Service is exempt from income tax.
+
+> Clause 22: amended, on 5 December 2013, by section 25(4) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 ## 23: Annual report
 
@@ -113,3 +123,7 @@ The income of the Board shall be exempt from income tax.
 ## 25: Members not personally liable
 
 > Clause 25: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+## History
+
+- Schedule 3 heading: amended, on 5 December 2013, by section 25(1) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

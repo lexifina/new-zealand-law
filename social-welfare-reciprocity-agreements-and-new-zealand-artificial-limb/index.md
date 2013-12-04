@@ -1,15 +1,17 @@
-# Social Welfare (Transitional Provisions) Act 1990
+# Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
 - Act 1990 No 26
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Administration of veterans' pensions](sections/0002a-administration-of-veterans-pensions.md) *(repealed)*
 - [Section 2B: Delegation of Secretary's powers](sections/0002b-delegation-of-secretary-s-powers.md) *(repealed)*
 
-### Part 1: Monetary benefits
+### Part 1: Reciprocity agreements with other countries
+
+> Part 1 heading: replaced, on 5 December 2013, by section 7 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 > Heading: repealed, on 12 October 2001, pursuant to section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 
@@ -22,6 +24,8 @@
 > Heading: repealed, on 15 April 2003, pursuant to section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 
 > Heading: repealed, on 15 April 2003, pursuant to section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+
+> Heading: repealed, on 5 December 2013, by section 8 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 
 *New Zealand superannuation*
@@ -114,16 +118,18 @@
 - [Section 40: Amending Ombudsmen Act 1975](sections/0040-amending-ombudsmen-act-1975.md)
 - [Section 41: Validation of exercise of Director-General's powers pursuant to a purported delegation](sections/0041-validation-of-exercise-of-director-general-s-powers-pursuant-to-a-purp.md)
 
-### Part 3: New Zealand Artificial Limb Board
+### Part 3: New Zealand Artificial Limb Service
+
+> Part 3 heading: amended, on 5 December 2013, by section 18 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 - [Section 42: Interpretation](sections/0042-interpretation.md)
-- [Section 43: New Zealand Artificial Limb Board](sections/0043-new-zealand-artificial-limb-board.md)
+- [Section 43: New Zealand Artificial Limb Service](sections/0043-new-zealand-artificial-limb-service.md)
 - [Section 44: Functions](sections/0044-functions.md)
 - [Section 45: Powers of Board](sections/0045-powers-of-board.md) *(repealed)*
-- [Section 46: Membership of Board](sections/0046-membership-of-board.md)
+- [Section 46: Membership of Service](sections/0046-membership-of-service.md)
 - [Section 47: Board to comply with Government policy](sections/0047-board-to-comply-with-government-policy.md) *(repealed)*
-- [Section 48: Review of operation of Board](sections/0048-review-of-operation-of-board.md)
-- [Section 49: Further provisions applying to Board](sections/0049-further-provisions-applying-to-board.md)
+- [Section 48: Review of operation of Service](sections/0048-review-of-operation-of-service.md)
+- [Section 49: Further provisions applying to Service](sections/0049-further-provisions-applying-to-service.md)
 - [Section 50: Contracts of Board](sections/0050-contracts-of-board.md) *(repealed)*
 - [Section 51: Transitional provisions applying to Board](sections/0051-transitional-provisions-applying-to-board.md)
 
@@ -131,6 +137,6 @@
 
 - [Schedule 1: Rates of New Zealand superannuation and veterans' pensions](schedules/0001-rates-of-new-zealand-superannuation-and-veterans-pensions.md) *(repealed)*
 - [Schedule 2: Payments on death of veteran or veteran's spouse](schedules/0002-payments-on-death-of-veteran-or-veteran-s-spouse.md) *(repealed)*
-- [Schedule 3: Provisions applying in respect of New Zealand Artificial Limb Board](schedules/0003-provisions-applying-in-respect-of-new-zealand-artificial-limb-board.md)
+- [Schedule 3: Provisions applying in respect of New Zealand Artificial Limb Service](schedules/0003-provisions-applying-in-respect-of-new-zealand-artificial-limb-service.md)
 - [Schedule 4: Rates of transitional retirement benefit](schedules/0004-rates-of-transitional-retirement-benefit.md) *(repealed)*
 - [Schedule 5: Specified Pacific countries](schedules/0005-specified-pacific-countries.md) *(repealed)*
