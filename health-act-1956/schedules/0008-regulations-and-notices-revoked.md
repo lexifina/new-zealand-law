@@ -2,41 +2,41 @@
 
 *Made under s 140(2)*
 
-### Amended Declaration as to Notifiable Infectious Disease(*Gazette* Vol I 1931, p 388)
+### Amended Declaration as to Notifiable Infectious Disease (*Gazette* Vol I 1931, p 388)
 
-### Amended Declaration as to Notifiable Infectious Diseases(*Gazette* Vol II 1922, p 1611)
+### Amended Declaration as to Notifiable Infectious Diseases (*Gazette* Vol II 1922, p 1611)
 
 ### Communicable Diseases Notice 1951 (SR 1951/282)
 
-### Declaration as to Infectious Disease(*Gazette* Vol III 1933, p 3338)
+### Declaration as to Infectious Disease (*Gazette* Vol III 1933, p 3338)
 
-### Declaration as to Infectious Disease(*Gazette* Vol III 1934, p 4178)
+### Declaration as to Infectious Disease (*Gazette* Vol III 1934, p 4178)
 
-### Declaration as to Notifiable Diseases(*Gazette* Vol III 1924, p 2868)
+### Declaration as to Notifiable Diseases (*Gazette* Vol III 1924, p 2868)
 
-### Declaration as to Notifiable Infectious Disease(*Gazette* Vol III 1924, p 2149)
+### Declaration as to Notifiable Infectious Disease (*Gazette* Vol III 1924, p 2149)
 
-### Declaration as to Notifiable Infectious Disease(*Gazette* Vol I 1926, p 868)
+### Declaration as to Notifiable Infectious Disease (*Gazette* Vol I 1926, p 868)
 
-### Declaration as to Notifiable Infectious Disease(*Gazette* Vol I 1930, p 357)
+### Declaration as to Notifiable Infectious Disease (*Gazette* Vol I 1930, p 357)
 
-### Declaration as to Notifiable Infectious Disease(*Gazette* Vol III 1933, p 3338)
+### Declaration as to Notifiable Infectious Disease (*Gazette* Vol III 1933, p 3338)
 
-### Declaration as to Notifiable Infectious Disease(*Gazette* Vol III 1934, p 4178)
+### Declaration as to Notifiable Infectious Disease (*Gazette* Vol III 1934, p 4178)
 
-### Declaration as to Notifiable Infectious Diseases(*Gazette* Vol I 1921, p 620)
+### Declaration as to Notifiable Infectious Diseases (*Gazette* Vol I 1921, p 620)
 
-### Declaring Carpet Beating to be an Offensive Trade Under the Heath Act 1920(*Gazette* Vol I 1922, p 1066)
+### Declaring Carpet Beating to be an Offensive Trade Under the Heath Act 1920 (*Gazette* Vol I 1922, p 1066)
 
-### Declaring Certain Trades to be Offensive Trades Under the Health Act 1920(*Gazette* Vol III 1921, p 2851)
+### Declaring Certain Trades to be Offensive Trades Under the Health Act 1920 (*Gazette* Vol III 1921, p 2851)
 
-### Declaring Certain Trades to be Offensive Trades Under the Health Act 1920(*Gazette* Vol III 1933, p 2720)
+### Declaring Certain Trades to be Offensive Trades Under the Health Act 1920 (*Gazette* Vol III 1933, p 2720)
 
-### Eclampsia Declared to be a Notifiable Disease(*Gazette* Vol I 1923, p 1061)
+### Eclampsia Declared to be a Notifiable Disease (*Gazette* Vol I 1923, p 1061)
 
 ### Extension of Health Act 1920, Schedule 3 (Offensive Trades) (SR 1936/92)
 
-### Impetigo Contagiosa Declared to be an Infectious Disease(*Gazette* Vol I 1921, p 620)
+### Impetigo Contagiosa Declared to be an Infectious Disease (*Gazette* Vol I 1921, p 620)
 
 ### Infectious Diseases Notice 1954 (SR 1954/58)
 
@@ -52,11 +52,11 @@
 
 ### Offensive Trades Notice 1945 (SR 1945/16)
 
-### Pediculosis Declared to be an Infectious Disease(*Gazette* Vol II 1922, p 1956)
+### Pediculosis Declared to be an Infectious Disease (*Gazette* Vol II 1922, p 1956)
 
-### Regulations as to Appeals from Closing Orders under the Health Act 1920(*Gazette* Vol I 1922, p 1206)
+### Regulations as to Appeals from Closing Orders under the Health Act 1920 (*Gazette* Vol I 1922, p 1206)
 
-### Regulations under section 48 of the Health Act 1920(*Gazette* Vol II 1921, p 2188)
+### Regulations under section 48 of the Health Act 1920 (*Gazette* Vol II 1921, p 2188)
 
 ### Revocation of Notifiable Infectious Diseases Notice (SR 1955/48)
 

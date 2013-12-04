@@ -1,6 +1,6 @@
 # Section 69ZD: Duty to keep records and make them available
 
-- **(1)** Every drinking-water supplier and every temporary drinking-water supplier who is required to prepare a public health risk management plan under section 69Z or 69ZA must—
+- **(1)** Every drinking-water supplier and every temporary drinking-water supplier who is required to prepare a water safety plan under section 69Z or 69ZA must—
 
   - **(a)** keep records that contain sufficient information to enable a drinking-water assessor to ascertain whether or not that drinking-water supplier or temporary drinking-water supplier is complying with the requirements of—
 
@@ -8,7 +8,7 @@
 
     - **(ii)** the drinking-water standards; and
 
-    - **(iii)** that drinking-water supplier's or temporary drinking-water supplier's public health risk management plan; and
+    - **(iii)** that drinking-water supplier's or temporary drinking-water supplier's water safety plan; and
 
   - **(b)** keep records of any other risk management plan relevant to that supplier's supply.
 
@@ -45,3 +45,5 @@
 ## History
 
 - Section 69ZD: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZD(1): amended, on 5 December 2013, by section 10 of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZD(1)﻿(a)﻿(iii): amended, on 5 December 2013, by section 10 of the Health Amendment Act 2013 (2013 No 119).

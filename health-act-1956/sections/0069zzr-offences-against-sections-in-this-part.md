@@ -8,9 +8,9 @@
 
   - **(c)** section 69Y (duty to monitor drinking water):
 
-  - **(d)** section 69Z (duty to prepare and implement public health risk management plan):
+  - **(d)** section 69Z (duty to prepare and implement water safety plan):
 
-  - **(e)** section 69ZA(5) (duty of certain drinking-water suppliers or temporary drinking-water suppliers to prepare and implement a public health risk management plan if required to do so):
+  - **(e)** section 69ZA(5) (duty of certain drinking-water suppliers or temporary drinking-water suppliers to prepare and implement a water safety plan if required to do so):
 
   - **(f)** section 69ZF (duty to take remedial action if drinking-water standards breached):
 
@@ -57,3 +57,5 @@
 ## History
 
 - Section 69ZZR: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZR(1)﻿(d): amended, on 5 December 2013, by section 14 of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZZR(1)﻿(e): amended, on 5 December 2013, by section 14 of the Health Amendment Act 2013 (2013 No 119).

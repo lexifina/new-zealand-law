@@ -2,7 +2,7 @@
 
 - **(1)** Every drinking-water supplier must take all practicable steps to ensure that the drinking water supplied by that supplier complies with the drinking-water standards.
 
-- **(2)** A drinking-water supplier complies with subsection (1) if the supplier implements those provisions of the supplier's approved public health risk management plan relating to the drinking-water standards.
+- **(2)** A drinking-water supplier complies with subsection (1) if the supplier implements those provisions of the supplier's approved water safety plan relating to the drinking-water standards.
 
 - **(3)** Subsection (2) does not limit the ways in which a drinking-water supplier is able to comply with subsection (1).
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 69V: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69V(2): amended, on 5 December 2013, by section 5 of the Health Amendment Act 2013 (2013 No 119).

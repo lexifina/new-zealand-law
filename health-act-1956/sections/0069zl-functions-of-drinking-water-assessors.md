@@ -8,7 +8,7 @@
 
     - **(ii)** complying with the requirements of the drinking-water standards; and
 
-    - **(iii)** implementing their public health risk management plans; and
+    - **(iii)** implementing their water safety plans; and
 
   - **(b)** to notify designated officers and drinking-water suppliers of any non-compliance with those requirements; and
 
@@ -16,11 +16,11 @@
 
   - **(d)** to provide information to the Director-General in relation to the compliance of drinking-water suppliers with those requirements; and
 
-  - **(e)** to assess the competence of persons to analyse samples of raw water or drinking water, to calibrate equipment used to treat or monitor raw water or drinking water, or to undertake any other task required to ensure compliance with this Part, the drinking-water standards, or a public health risk management plan; and
+  - **(e)** to assess the competence of persons to analyse samples of raw water or drinking water, to calibrate equipment used to treat or monitor raw water or drinking water, or to undertake any other task required to ensure compliance with this Part, the drinking-water standards, or a water safety plan; and
 
-  - **(f)** to authorise persons with sufficient competence to undertake 1 or more of those tasks for the purposes of ensuring compliance with this Part, the drinking-water standards, and any public health risk management plan; and
+  - **(f)** to authorise persons with sufficient competence to undertake 1 or more of those tasks for the purposes of ensuring compliance with this Part, the drinking-water standards, and any water safety plan; and
 
-  - **(g)** to verify the adequacy of, and, where appropriate, approve public health risk management plans prepared by drinking-water suppliers or other persons and to certify the implementation of those plans; and
+  - **(g)** to verify the adequacy of, and, where appropriate, approve water safety plans prepared by drinking-water suppliers or other persons and to certify the implementation of those plans; and
 
   - **(h)** to check that complaints received by drinking-water suppliers are recorded and responded to appropriately; and
 
@@ -39,4 +39,8 @@
 ## History
 
 - Section 69ZL: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZL(1)﻿(a)﻿(iii): amended, on 5 December 2013, by section 11 of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZL(1)﻿(e): amended, on 5 December 2013, by section 11 of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZL(1)﻿(f): amended, on 5 December 2013, by section 11 of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZL(1)﻿(g): amended, on 5 December 2013, by section 11 of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZL(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

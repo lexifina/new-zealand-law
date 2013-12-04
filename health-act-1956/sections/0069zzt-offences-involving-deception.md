@@ -12,11 +12,12 @@
 
     - **(i)** the drinking-water standards; or
 
-    - **(ii)** a drinking-water supplier's public health risk management programme.
+    - **(ii)** a drinking-water supplier's water safety plan.
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on conviction to the penalty set out in section 69ZZV(1).
 
 ## History
 
 - Section 69ZZT: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZT(1)﻿(d)﻿(ii): amended, on 5 December 2013, by section 15 of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZZT(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

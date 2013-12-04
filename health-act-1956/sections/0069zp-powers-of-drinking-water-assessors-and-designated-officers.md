@@ -12,7 +12,7 @@
 
     - **(ii)** compliance with the drinking-water standards; and
 
-    - **(iii)** implementation of that drinking-water supplier's public health risk management plan; and
+    - **(iii)** implementation of that drinking-water supplier's water safety plan; and
 
   - **(d)** require, by notice in writing, any person who has possession or control of information, records, or documents of the kind described in paragraphs (b) and (c) to supply to the drinking-water assessor or the designated officer, in a manner specified in the notice, all or any of that information, or all or any of those records or documents; and
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 69ZP: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZP(1)﻿(c)﻿(iii): amended, on 5 December 2013, by section 12 of the Health Amendment Act 2013 (2013 No 119).

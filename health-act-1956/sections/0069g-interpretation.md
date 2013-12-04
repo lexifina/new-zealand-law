@@ -188,8 +188,6 @@ In this Part, unless the context otherwise requires,—
 
 **potable**, in relation to drinking water, means water that does not contain or exhibit any determinands to any extent that exceeds the maximum acceptable values (other than aesthetic guideline values) specified in the drinking-water standards
 
-**public health risk management plan** means a plan prepared and operated by a drinking-water supplier or other person under section 69Z or 69ZA
-
 **raw water**—
 
 - **(a)** means water intended for domestic and food preparation use that has been taken from a source of water but—
@@ -272,6 +270,8 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** does not include any other person or class of person declared by regulations made under section 69ZZY not to be a water carrier
 
+**water safety plan** means a plan prepared and operated by a drinking-water supplier or other person under section 69Z or 69ZA
+
 **wholesome**, in relation to drinking water, means—
 
 - **(a)** being potable; and
@@ -283,3 +283,5 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 69G: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69G *public health risk management plan*: repealed, on 5 December 2013, by section 4(1) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69G *water safety plan*: inserted, on 5 December 2013, by section 4(2) of the Health Amendment Act 2013 (2013 No 119).
