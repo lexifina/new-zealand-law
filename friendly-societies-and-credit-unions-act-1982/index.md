@@ -136,7 +136,7 @@
 
 - [Section 89: Registrar may appoint inspectors or call special meeting](sections/0089-registrar-may-appoint-inspectors-or-call-special-meeting.md)
 - [Section 90: Registrar may apply to put society into liquidation](sections/0090-registrar-may-apply-to-put-society-into-liquidation.md)
-- [Section 90A: Transitional provisions applying to liquidation of societies](sections/0090a-transitional-provisions-applying-to-liquidation-of-societies.md)
+- [Section 90A: Transitional provisions applying to liquidation of societies](sections/0090a-transitional-provisions-applying-to-liquidation-of-societies.md) *(repealed)*
 - [Section 91: Registrar may forbid new business or the accepting of new members of society](sections/0091-registrar-may-forbid-new-business-or-the-accepting-of-new-members-of-s.md)
 
 *Cancellation and suspension of registration, and dissolution*
@@ -225,7 +225,7 @@
 
 - [Section 137: Registrar may appoint inspectors or call special meeting](sections/0137-registrar-may-appoint-inspectors-or-call-special-meeting.md)
 - [Section 138: Registrar may apply to put credit union into liquidation](sections/0138-registrar-may-apply-to-put-credit-union-into-liquidation.md)
-- [Section 138A: Transitional provisions applying to liquidation of credit unions](sections/0138a-transitional-provisions-applying-to-liquidation-of-credit-unions.md)
+- [Section 138A: Transitional provisions applying to liquidation of credit unions](sections/0138a-transitional-provisions-applying-to-liquidation-of-credit-unions.md) *(repealed)*
 - [Section 139: Registrar may suspend business of credit union](sections/0139-registrar-may-suspend-business-of-credit-union.md)
 - [Section 140: Cancellation or suspension of registration, and dissolution of credit union](sections/0140-cancellation-or-suspension-of-registration-and-dissolution-of-credit-u.md)
 - [Section 141: Liability of members on winding up](sections/0141-liability-of-members-on-winding-up.md)

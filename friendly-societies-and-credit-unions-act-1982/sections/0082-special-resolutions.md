@@ -14,10 +14,10 @@
 
   - **(a)** amalgamating with another registered society or societies; or
 
-  - **(b)** transferring its engagements to another registered society or company registered under the Companies Act 1955 or the Companies Act 1993, as the case may be—
+  - **(b)** transferring its engagements to another registered society or company registered under the Companies Act 1993—
 
   the Registrar shall not register the copy before the expiry of a period of 6 weeks commencing with the day on which he receives it, or, where objection has been made under section 85, he shall not register the copy until the period specified in subsection (3) of that section has expired.
 
 ## History
 
-- Section 82(4)(b): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 82(4)(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
