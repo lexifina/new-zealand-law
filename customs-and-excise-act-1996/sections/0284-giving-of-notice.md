@@ -2,7 +2,7 @@
 
 - **(1)** A notice by the chief executive or an officer of Customs to a company may be given,—
 
-  - **(a)** in the case of a company within the meaning of section 2 of the Companies Act 1955, by delivery to a person named as a director in the most recent particulars sent to the Registrar under section 200 of that Act; or
+  - **(a)**
 
   - **(b)** in the case of a company within the meaning of section 2 of the Companies Act 1993, by delivery to a person named as a director of the company on the New Zealand register; or
 
@@ -54,6 +54,7 @@
 
 ## History
 
+- Section 284(1)(a): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 284(1)(g): substituted, on 3 June 1998, by section 8(1) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 284(2)(f): substituted, on 3 June 1998, by section 8(2) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 284(3)(e): substituted, on 3 June 1998, by section 8(3) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).

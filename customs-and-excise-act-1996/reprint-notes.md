@@ -18,6 +18,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 11
+
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): sections 47–49

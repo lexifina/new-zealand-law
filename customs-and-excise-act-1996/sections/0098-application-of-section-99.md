@@ -14,8 +14,9 @@
 
   where the unpaid duty is a charge on the goods.
 
-- **(2)** In any case to which section 99 applies, the provisions of section 279 of the Companies Act 1955, section 305 of the Companies Act 1993, and sections 243, 244, and 246 to 250 of the Insolvency Act 2006 shall not apply.
+- **(2)** In any case to which section 99 applies, the provisions of section 305 of the Companies Act 1993 and sections 243, 244, and 246 to 250 of the Insolvency Act 2006 shall not apply.
 
 ## History
 
+- Section 98(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 98(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

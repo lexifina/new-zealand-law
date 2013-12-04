@@ -1,6 +1,6 @@
 # Section 280B: Disclosure of arrival and departure information for purposes of mutual assistance provision contained in social security agreement
 
-- **(1)** The purpose of this section is to facilitate the exchange of information between the Customs and the department for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement that contains a mutual assistance provision of the kind referred to in section 19A(2)(b) of the Social Welfare (Transitional Provisions) Act 1990, to enable compliance with that agreement.
+- **(1)** The purpose of this section is to facilitate the exchange of information between the Customs and the department for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement that contains a mutual assistance provision of the kind referred to in section 19A(2)(b) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, to enable compliance with that agreement.
 
 - **(2)** For the purpose of this section, the chief executive of the department may supply to the chief executive of Customs—
 
@@ -10,7 +10,7 @@
 
 - **(3)** If, in relation to any person, identifying information is supplied in accordance with subsection (2), the chief executive of the Customs may compare that information with any arrival and departure information held by the Customs that relates to that person.
 
-- **(4)** If the Customs has arrival or departure information relating to a person, the chief executive of the Customs may, for the purpose of this section, supply to an authorised officer any of the following information held by the Customs if that information is of a type specified in an agreement made under section 19C(1)(d) of the Social Welfare (Transitional Provisions) Act 1990:
+- **(4)** If the Customs has arrival or departure information relating to a person, the chief executive of the Customs may, for the purpose of this section, supply to an authorised officer any of the following information held by the Customs if that information is of a type specified in an agreement made under section 19C(1)(d) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
 
   - **(a)** the person's full name:
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 280B: inserted, on 27 April 2002, by section 8 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280B(1): amended, on 5 December 2013, by section 11(2)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 280B(4): amended, on 5 December 2013, by section 11(2)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

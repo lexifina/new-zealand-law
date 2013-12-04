@@ -1,6 +1,6 @@
 # Section 96: Meaning of related
 
-For the purposes of section 97, one person is **related** to another person,—
+For the purposes of section 97, one person is related to another person,—
 
 - **(a)** where the person is connected to the other person by blood relationship, marriage, civil union, de facto relationship, or adoption, or where the person is a trustee for the other person; and for the purposes of this paragraph—
 
@@ -20,13 +20,15 @@ For the purposes of section 97, one person is **related** to another person,—
 
 - **(d)** if the person and the other person are companies,—
 
-  - **(i)** where the person is a holding company or a subsidiary of the other person within the meaning of section 158 of the Companies Act 1955 or section 5 of the Companies Act 1993, as the case may be; or
+  - **(i)** where the person is a holding company or a subsidiary of the other person within the meaning of section 5 of the Companies Act 1993; or
 
   - **(ii)** where the person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the other person or the other person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the person; or
 
-  - **(iii)** where the person and the other person have the same holding company within the meaning of section 158 of the Companies Act 1955 or section 5 of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
+  - **(iii)** where the person and the other person have the same holding company within the meaning of section 5 of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
 
 ## History
 
 - Section 96(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 96(a)(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 96(d)(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 96(d)(iii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
