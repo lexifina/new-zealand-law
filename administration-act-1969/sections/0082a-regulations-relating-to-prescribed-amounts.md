@@ -23,6 +23,6 @@
 ## History
 
 - Section 82A: inserted, on 3 June 1998, by section 7 of the Administration Amendment Act 1998 (1998 No 24).
-- Section 82A(1): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on of after 1 February 2002), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 82A(3): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on of after 1 February 2002), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 82A(4): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on of after 1 February 2002), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 82A(1): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 82A(3): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 11 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 82A(4): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 11 of the Administration Amendment Act 2001 (2001 No 6).

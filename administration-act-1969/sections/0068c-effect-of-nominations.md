@@ -4,7 +4,7 @@
 
 - **(2)** Subject to subsection (3), every nomination shall have effect as if it were a specific legacy bequeathed by will.
 
-- **(3)** All money in any account that is subject to a nomination at the death of the nominator shall, notwithstanding the nomination, form part of his estate, and shall devolve and be subject to all claims against that estate, whether arising under any enactment or contract or otherwise, in the same manner and to the same extent as if it were a specific legacy bequeathed by will.
+- **(3)** All money in any account that is subject to a nomination at the death of the nominator shall, notwithstanding the nomination, form part of his or her estate, and shall devolve and be subject to all claims against that estate, whether arising under any enactment or contract or otherwise, in the same manner and to the same extent as if it were a specific legacy bequeathed by will.
 
 - **(4)** Notwithstanding section 24, it shall not be necessary to pay to the administrator of a deceased nominator any money in an account that is subject to a nomination by reason only that it forms part of the deceased nominator's estate pursuant to subsection (3).
 

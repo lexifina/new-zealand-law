@@ -28,11 +28,11 @@
 
   - **(b)** does not include, subject to paragraph (a), any agreement under which property in the goods passes absolutely to the person who agrees to purchase them at the time of the agreement or upon or at any time before delivery of the goods
 
-  **intestate** includes a person who leaves a will but dies intestate as to some beneficial interest in his real or personal estate
+  **intestate** includes a person who leaves a will but dies intestate as to some beneficial interest in his or her real or personal estate
 
   **Maori** means a Maori within the meaning of Te Ture Whenua Maori Act 1993
 
-  **personal chattels**, in relation to any person who has died, means all vehicles, boats, and aircraft and their accessories, garden effects, horses, stable furniture and effects, domestic animals, plate, plated articles, linen, china, glass, books, pictures, prints, furniture, jewellery, articles of household or personal use or ornament, musical and scientific instruments and apparatus, wines, liquors, and consumable stores, which immediately before his death were owned by him or in which immediately before his death he had an interest as debtor under a security interest as defined in the Personal Property Securities Act 1999, or as purchaser under a hire purchase agreement; but does not include any chattels used exclusively or principally at the death of the deceased for business purposes or money or securities for money
+  **personal chattels**, in relation to any person who has died, means all vehicles, boats, and aircraft and their accessories, garden effects, horses, stable furniture and effects, domestic animals, plate, plated articles, linen, china, glass, books, pictures, prints, furniture, jewellery, articles of household or personal use or ornament, musical and scientific instruments and apparatus, wines, liquors, and consumable stores, which immediately before his or her death were owned by him or her or in which immediately before his or her death he or she had an interest as debtor under a security interest as defined in the Personal Property Securities Act 1999, or as purchaser under a hire purchase agreement; but does not include any chattels used exclusively or principally at the death of the deceased for business purposes or money or securities for money
 
   **real estate** means lands, tenements, and hereditaments, corporeal or incorporeal, and whether in possession, reversion, remainder, or expectancy; and any estate or interest in them or any of them, whether freehold or chattel interests; and any possibility, right, or title of entry or action in or concerning them or any of them
 
@@ -52,12 +52,12 @@
 
   References to a child or issue living at the death of any person include a child or issue who is conceived but not born at the death but who is subsequently born alive.
 
-- **(2)** Nothing in this Act shall affect any special provision in any Act for the time being in force relating to the wills of Maoris or to the obtaining of administration of the estate of a deceased Maori or the distribution of the estate of a deceased Maori.
+- **(2)** Nothing in this Act shall affect any special provision in any Act for the time being in force relating to the wills of Maori or to the obtaining of administration of the estate of a deceased Maori or the distribution of the estate of a deceased Maori.
 
 ## History
 
 - Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 2(1) *de facto relationship*: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by section 4 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 2(1) *de facto relationship*: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 4 of the Administration Amendment Act 2001 (2001 No 6).
 - Section 2(1) *goods*: inserted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *hire purchase agreement*: inserted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *Maori*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
@@ -65,6 +65,5 @@
 - Section 2(1) *personal chattels*: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(1) *personal chattels*: amended, on 1 January 1971, by section 2 of the Administration Amendment Act 1970 (1970 No 45).
 - Section 2(1) *Registrar*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 2(1) *surviving de facto partner*: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by section 4 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 2(1) *trustee corporation*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(1) *surviving de facto partner*: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 4 of the Administration Amendment Act 2001 (2001 No 6).
 - Section 2(1) *trustee corporation*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

@@ -1,10 +1,10 @@
 # Section 64: Devolution of loan stock without administration
 
-- **(1)** Where any person has died, whether before or after the commencement of this section, and at the time of his death the person was the registered holder of government stock of a nominal value not exceeding the prescribed amount, or of local authorities stock of a nominal value not exceeding the prescribed amount, or of both, the registrar of such stock may, in its discretion and without requiring any person to obtain administration, register as holder of the stock any person who proves to its satisfaction:
+- **(1)** Where any person has died, whether before or after the commencement of this section, and at the time of his or her death the person was the registered holder of government stock of a nominal value not exceeding the prescribed amount, or of local authorities stock of a nominal value not exceeding the prescribed amount, or of both, the registrar of such stock may, in its discretion and without requiring any person to obtain administration, register as holder of the stock any person who proves to its satisfaction:
 
-  - **(a)** that the registered holder has died and administration of his estate has not been obtained in New Zealand; and
+  - **(a)** that the registered holder has died and administration of his or her estate has not been obtained in New Zealand; and
 
-  - **(b)** that he is either—
+  - **(b)** that he or she is either—
 
     - **(i)** beneficially entitled to the stock under the will or on the intestacy of the deceased stockholder; or
 

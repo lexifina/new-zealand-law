@@ -2,13 +2,13 @@
 
 - **(1)** Subject to the provisions of this section, where a successor has become entitled under this Act to an interest as a beneficiary in the whole or any part of the real and personal property which passes on the intestacy of any person,—
 
-  - **(a)** the successor may, by deed delivered to the intestate person's administrator, disclaim that interest if at the date of the disclaimer he has attained full age and is of sound mind:
+  - **(a)** the successor may, by deed delivered to the intestate person's administrator, disclaim that interest if at the date of the disclaimer he or she has attained full age and is of sound mind:
 
   - **(b)** the court may, by order, disclaim the interest on behalf of the successor or authorise the disclaimer of the interest by or on behalf of the successor if at the date of the disclaimer the successor has not attained full age or is not of sound mind.
 
 - **(2)** No disclaimer under this section shall be valid unless—
 
-  - **(a)** the disclaimer is made by the successor in his lifetime; and
+  - **(a)** the disclaimer is made by the successor in his or her lifetime; and
 
   - **(b)** the disclaimer relates to the whole of the successor's interest as a beneficiary under this Act in the real and personal property which passes on the intestacy of the person, including property which any other person has disclaimed under this section; and
 
@@ -16,7 +16,7 @@
 
 - **(3)** No disclaimer under this section shall be valid if—
 
-  - **(a)** the successor has entered into enjoyment of the whole or any part of the interest to which he has become entitled as aforesaid; or
+  - **(a)** the successor has entered into enjoyment of the whole or any part of the interest to which he or she has become entitled as aforesaid; or
 
   - **(b)** the successor has transferred, assigned, mortgaged, settled, or otherwise disposed of that interest or of any part thereof or of any property which would include that interest or any part thereof if it were not disclaimed, or has covenanted or agreed to do any such thing; or
 
@@ -34,7 +34,7 @@
 
 - **(5)** Where a disclaimer which complies with all the requirements of this section has been made by or on behalf of any successor and the disclaimer is not void and does not become void by reason of its being deemed under section 82 to be a transfer of the disclaimed interest—
 
-  - **(a)** the property which passes on the intestacy of the person shall be distributed as if the successor had died immediately before the intestate person leaving only such issue (if any) as the successor would have left if he had died immediately before the intestate person:
+  - **(a)** the property which passes on the intestacy of the person shall be distributed as if the successor had died immediately before the intestate person leaving only such issue (if any) as the successor would have left if he or she had died immediately before the intestate person:
 
   - **(b)** the successor shall be deemed for all purposes neither to have become entitled to nor to have disposed of the disclaimed interest or any part thereof.
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 81(5)(a): amended, on 24 May 1999 (applying on and after 24 May 1999), by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 81(5)(a): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).

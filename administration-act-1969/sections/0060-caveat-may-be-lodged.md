@@ -1,6 +1,6 @@
 # Section 60: Caveat may be lodged
 
-- **(1)** Any person may lodge with the Registrar a caveat against any application for administration at any time previous to the granting of administration, and every such caveat shall set forth the name of the person lodging it, and an address within New Zealand at which notices may be served on him.
+- **(1)** Any person may lodge with the Registrar a caveat against any application for administration at any time previous to the granting of administration, and every such caveat shall set forth the name of the person lodging it, and an address within New Zealand at which notices may be served on him or her.
 
 - **(2)** Every such caveat shall, unless application for administration is sooner made, lapse upon the expiration of 1 year from the date of the lodging of the caveat.
 

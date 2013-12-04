@@ -1,6 +1,6 @@
 # Section 79: Application to cases of partial intestacy
 
-- **(1)** Where any person dies leaving a will effectively disposing of part of his estate, the provisions of this Part shall have effect in respect of the part of his estate not so disposed of, subject to the provisions of the will and of subsection (2).
+- **(1)** Where any person dies leaving a will effectively disposing of part of his or her estate, the provisions of this Part shall have effect in respect of the part of his or her estate not so disposed of, subject to the provisions of the will and of subsection (2).
 
 - **(2)** Where the deceased leaves a husband, wife, civil union partner, or surviving de facto partner who acquires a beneficial interest under the will of the deceased,—
 
@@ -14,12 +14,12 @@
 
   - **(b)** as not including a reference to a beneficial interest in any personal chattels.
 
-- **(4)** For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest in accordance with section 28 of the Trustee Act 1956, and no action shall lie against the administrator if he distributes the estate in accordance with the value that he has honestly and reasonably so fixed.
+- **(4)** For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest in accordance with section 28 of the Trustee Act 1956, and no action shall lie against the administrator if he or she distributes the estate in accordance with the value that he or she has honestly and reasonably so fixed.
 
 ## History
 
 - Section 79(2): replaced, on 3 June 1998, by section 6 of the Administration Amendment Act 1998 (1998 No 24).
-- Section 79(2): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
-- Section 79(2): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by section 10 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 79(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
-- Section 79(2)(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by section 10 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 79(2): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
+- Section 79(2): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 79(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
+- Section 79(2)(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2001 (2001 No 6).

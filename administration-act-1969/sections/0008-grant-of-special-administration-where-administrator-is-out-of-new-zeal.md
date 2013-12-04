@@ -1,6 +1,6 @@
 # Section 8: Grant of special administration where administrator is out of New Zealand
 
-- **(1)** If at any time after the death of a person any administrator of his estate is residing out of New Zealand, the court may, on the application of any creditor or person interested in the estate, grant to him or some other person special administration of the estate of the deceased in such form and with such powers as the court may direct or approve.
+- **(1)** If at any time after the death of a person any administrator of his or her estate is residing out of New Zealand, the court may, on the application of any creditor or person interested in the estate, grant to him or her or some other person special administration of the estate of the deceased in such form and with such powers as the court may direct or approve.
   Unless the court otherwise directs, every grant of special administration shall continue until the administrator to whom the grant is made is discharged or removed under section 21.
 
 - **(2)** While a grant of special administration of the estate of a deceased person remains in force the previously subsisting administration of that estate shall be deemed to be suspended, and the administrator thereunder shall not be liable for acts and things done by the administrator under the grant of special administration.

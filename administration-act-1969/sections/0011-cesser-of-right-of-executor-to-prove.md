@@ -10,6 +10,6 @@
 
   his rights in respect of the executorship shall wholly cease, and the representation to the testator and the administration of the testator's estate shall devolve and be committed as if that person had not been appointed executor.
 
-- **(2)** Where a person is appointed by a will to be both executor and trustee and his rights in respect of the executorship wholly cease under subsection (1), his rights in respect of the trusteeship shall also wholly cease and the trusteeship shall devolve or be determined as if he had not been appointed as trustee:
+- **(2)** Where a person is appointed by a will to be both executor and trustee and his or her rights in respect of the executorship wholly cease under subsection (1), his or her rights in respect of the trusteeship shall also wholly cease and the trusteeship shall devolve or be determined as if he or she had not been appointed as trustee:
 
-  provided that nothing in this subsection shall prevent his subsequent appointment as trustee.
+  provided that nothing in this subsection shall prevent his or her subsequent appointment as trustee.

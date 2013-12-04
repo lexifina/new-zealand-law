@@ -8,7 +8,7 @@
 
   - **(a)** every general revocation by a nominator of all former testamentary dispositions shall be deemed to include the revocation of the nomination, unless the nomination is expressly preserved:
 
-  - **(b)** every general testamentary disposition of the nominator's whole estate, or of the whole of his residuary estate, made subsequent to the nomination shall be deemed to revoke the nomination, unless the nomination is expressly preserved.
+  - **(b)** every general testamentary disposition of the nominator's whole estate, or of the whole of his or her residuary estate, made subsequent to the nomination shall be deemed to revoke the nomination, unless the nomination is expressly preserved.
 
 ## History
 

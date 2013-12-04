@@ -41,5 +41,4 @@
 ## History
 
 - Section 9B: inserted, on 3 July 1998, by section 2 of the Administration Amendment Act (No 2) 1998 (1998 No 82).
-- Section 9B(4)(c): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 9B(4)(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

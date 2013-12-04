@@ -14,7 +14,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 
   - **(ii)** prohibiting the caveator from lodging a subsequent caveat:
 
-- **(b)** every such order nisi, and every order enlarging the same, shall be served on the caveator by delivering a copy of the same at the address mentioned in his caveat:
+- **(b)** every such order nisi, and every order enlarging the same, shall be served on the caveator by delivering a copy of the same at the address mentioned in his or her caveat:
 
 - **(c)** if before the day named in the order nisi or the day to which the order is enlarged the caveat is withdrawn, the order nisi may be made absolute at any time thereafter:
 
@@ -28,7 +28,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 
 - **(e)** at any hearing under paragraph (d), the parties may, subject to the rules, verify their cases in whole or in part by affidavit, but so that the deponent in every such affidavit shall, on the application of the opposite party, be subject to be cross-examined by or on behalf of the opposite party orally in open court, and after cross-examination may be re-examined orally in open court by or on behalf of the party by whom the affidavit was filed:
 
-- **(f)** in any case where a caveat is lodged by Public Trust, the court may, if it thinks fit, order costs to be paid to him out of the estate, whether the order nisi is discharged or not.
+- **(f)** in any case where a caveat is lodged by Public Trust, the court may, if it thinks fit, order costs to be paid to him or her out of the estate, whether the order nisi is discharged or not.
 
 ## History
 

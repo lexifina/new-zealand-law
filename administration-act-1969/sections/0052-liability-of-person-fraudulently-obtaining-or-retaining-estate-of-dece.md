@@ -1,7 +1,7 @@
 # Section 52: Liability of person fraudulently obtaining or retaining estate of deceased
 
-If any person other than the administrator, to the defrauding of creditors or without full valuable consideration, obtains or receives or holds any part of the estate of a deceased person or effects the release of any debt or liability due to the estate of the deceased, he shall be charged as executor in his own wrong to the extent of the estate received or coming into his hands, or the debt or liability released, after deducting—
+If any person other than the administrator, to the defrauding of creditors or without full valuable consideration, obtains or receives or holds any part of the estate of a deceased person or effects the release of any debt or liability due to the estate of the deceased, he or she shall be charged as executor in his or her own wrong to the extent of the estate received or coming into his or her hands, or the debt or liability released, after deducting—
 
-- **(a)** any debt for valuable consideration and without fraud due to him from the deceased person at the time of his death which might properly be retained by an administrator; and
+- **(a)** any debt for valuable consideration and without fraud due to him or her from the deceased person at the time of his or her death which might properly be retained by an administrator; and
 
-- **(b)** any payment made by him which might properly be made by an administrator.
+- **(b)** any payment made by him or her which might properly be made by an administrator.

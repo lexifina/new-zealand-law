@@ -17,5 +17,5 @@
 ## History
 
 - Section 62(2A): inserted, on 1 January 1981, by section 14(1) of the Domicile Act 1976 (1976 No 17).
-- Section 62(3): amended, on 24 May 1999 (applying on and after 24 May 1999), by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 62(4): repealed, on 24 May 1999 (applying on and after 24 May 1999), by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 62(3): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 62(4): repealed, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
