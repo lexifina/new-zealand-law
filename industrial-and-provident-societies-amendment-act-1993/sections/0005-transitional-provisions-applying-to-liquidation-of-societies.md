@@ -1,5 +1,7 @@
 # Section 5: Transitional provisions applying to liquidation of societies
 
-- **(1)** Nothing in section 2 or section 3 or section 4 of this Act applies to or affects the winding up of a registered society commenced before the commencement of this Act or anything done by or in relation to a registered society under Part 6 of the Companies Act 1955 before the commencement of this Act, and sections 10A and 15 of the principal Act and section 14 of the Industrial and Provident Societies Amendment Act 1952 and Part 6 of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply in relation thereto as if this Act had not been passed.
+*[repealed]*
 
-- **(2)** In the liquidation of a registered society under Part 16 of the Companies Act 1993, nothing in any of sections 292 to 299 of that Act shall apply in relation to any transaction entered into by a society, or any matter that arose, before the commencement of this Act, but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force before the commencement of this Act, shall continue to apply in respect of that transaction or matter as if this Act had not been passed.
+## History
+
+- Section 5: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
