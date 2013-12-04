@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 7(1)(c): amended, on 18 July 2013, by section 4(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 7(1)(c): amended, on 18 July 2013, by section 4(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 7(1A): inserted, on 18 July 2013, by section 4(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

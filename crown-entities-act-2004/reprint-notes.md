@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 26
+
 Crown Entities (Crown Irrigation Investments Limited) Order 2013
 
 Crown Entities Amendment Act 2013 (2013 No 51):
@@ -37,19 +39,19 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Education Amendment Act 2011 (2011 No 66): section 47
 
-Financial Reporting Amendment Act 2011 (2011 No 22): section 12
+Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
-Legal Services Act 2011 (2011 No 4): section 144
+Legal Services Act 2011 (2011 No 4): section 144
 
 New Zealand Productivity Commission Act 2010 (2010 No 136): section 16
 
-Research, Science, and Technology Act 2010 (2010 No 131): section 18
+Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
-New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): section 28
+New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): section 28
 
 Electricity Industry Act 2010 (2010 No 116): section 166
 
@@ -57,22 +59,22 @@ Crown Entities Amendment Act 2010
 
 Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009
 
-Walking Access Act 2008 (2008 No 101): section 82
+Walking Access Act 2008 (2008 No 101): section 82
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
 
-Crown Entities (New Zealand Fast Forward Fund Limited) Order 2008 (SR 2008/248): clause 3
+Crown Entities (New Zealand Fast Forward Fund Limited) Order 2008 (SR 2008/248): clause 3
 
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
+Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
-Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 
-Sports Anti-Doping Act 2006 (2006 No 58): section 61
+Sports Anti-Doping Act 2006 (2006 No 58): section 61
 
-Securities Amendment Act 2006 (2006 No 46): section 25
+Securities Amendment Act 2006 (2006 No 46): section 25
 
-New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63): section 5(2)
+New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63): section 5(2)
 
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-Maritime Transport Amendment Act 2004 (2004 No 98): section 11(1)(a)
+Maritime Transport Amendment Act 2004 (2004 No 98): section 11(1)(a)

@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 62(2)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 62(2)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 62(3)(a): amended, on 18 July 2013, by section 12(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 62(3)(ca): inserted, on 18 July 2013, by section 12(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
