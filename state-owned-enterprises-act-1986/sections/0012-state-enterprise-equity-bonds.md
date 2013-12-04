@@ -8,7 +8,7 @@
 
   - **(b)** the bonds shall be transferable in the manner provided by the rules:
 
-  - **(c)** for the purposes of the Companies Act 1955, the Companies Act 1993, and the Securities Act 1978 the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
+  - **(c)** for the purposes of the Companies Act 1993 and the Securities Act 1978 the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
 
   - **(d)** for the purposes of the Income Tax Act 2007—
 
@@ -24,7 +24,7 @@
 
 - Section 12(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 4(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 12(2)(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 12(2)(c): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 12(2)(c): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 12(2)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 12(2)(d)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 12(2)(e): amended (with effect on 1 April 1987), on 1 July 1987, by section 4(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 3
 
 Legislation Act 2012 (2012 No 119): section 77(3)

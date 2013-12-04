@@ -8,13 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to a State enterprise that is not a company, the persons occupying the positions in or in relation to the State enterprise that are comparable with those of the board of directors of a company
 
-**company** means—
-
-- **(a)** a company formed and registered under the Companies Act 1955 or an existing company within the meaning of that Act; or
-
-- **(b)** a company formed and registered under the Companies Act 1993,—
-
-as the case may be
+**company** has the same meaning as in section 2(1) of the Companies Act 1993
 
 **Crown** means Her Majesty the Queen in right of New Zealand
 
@@ -26,11 +20,11 @@ as the case may be
 
 **responsible Minister**, in relation to a State enterprise, means the Minister for the time being responsible for that State enterprise
 
-**rules** means—
+**rules** means,—
 
-- **(a)** in relation to a State enterprise that is a company, the memorandum of association and articles of association or the constitution, as the case may be, of the State enterprise:
+- **(a)** in relation to a State enterprise that is a company, the constitution of the State enterprise:
 
-- **(b)** in relation to a State enterprise that is not a company, the documents relating to the State enterprise that are comparable to the memorandum of association and articles of association or the constitution, as the case may be, of a company
+- **(b)** in relation to a State enterprise that is not a company, the documents relating to the State enterprise that are comparable to the constitution of a company
 
 **share** means—
 
@@ -52,14 +46,13 @@ and **shareholder** has a corresponding meaning
 
 **statement of corporate intent**, in relation to a State enterprise, means the current statement of corporate intent for the State enterprise prepared pursuant to section 14
 
-**subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be.
+**subsidiary** has the same meaning as in section 5 of the Companies Act 1993.
 
 ## History
 
-- Section 2 *company*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *equity bond*: inserted (with effect on 1 April 1987), on 1 July 1987, by section 2(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 2 *rules* paragraph (a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2 *rules* paragraph (b): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 *rules*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *share* paragraph (a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *share* paragraph (a): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 2 *subsidiary*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 *subsidiary*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
