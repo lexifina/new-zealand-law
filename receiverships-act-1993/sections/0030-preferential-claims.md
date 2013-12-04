@@ -52,7 +52,7 @@
 
   - **(e)** the reference to before, or because of, the commencement of the liquidation in clause 1(2)(b) and (c) is to be read as a reference to before the expiry of 14 days after the date of appointment of the receiver, or because notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under section 32(3) of the Receiverships Act 1993.
 
-- **(4)** Nothing in this section applies in relation to a grantor in respect of whose property a receiver was appointed before the commencement of this Act and the provisions of section 101 of the Companies Act 1955 shall continue to apply in relation to that grantor notwithstanding the repeal of that section by this Act.
+- **(4)**
 
 - **(5)** The provisions of this section, as in force immediately before the commencement of the Personal Property Securities Act 1999, continue to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
 
@@ -66,4 +66,5 @@
 - Section 30(2B): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 30(3)(d): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(3)(e): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(4): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 30(5): added, on 1 May 2002, by section 5(3) of the Receiverships Amendment Act 2001 (2001 No 24).

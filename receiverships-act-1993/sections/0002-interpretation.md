@@ -4,13 +4,7 @@
 
   **account receivable** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-  **company** has the same meaning as in—
-
-  - **(a)** section 2 of the Companies Act 1955; or
-
-  - **(b)** section 2 of the Companies Act 1993,—
-
-  as the case may be; and includes an overseas company
+  **company** has the same meaning as in section 2(1) of the Companies Act 1993; and includes an overseas company
 
   **court** means the High Court
 
@@ -18,7 +12,7 @@
 
   **director**, in relation to—
 
-  - **(a)** a company within the meaning of section 2 of the Companies Act 1955 or a company within the meaning of section 2 of the Companies Act 1993, as the case may be, includes—
+  - **(a)** a company within the meaning of section 2(1) of the Companies Act 1993, includes—
 
     - **(i)** any person occupying the position of director of the company by whatever name called; and
 
@@ -46,7 +40,7 @@
 
   **inventory** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-  **liquidator** means a liquidator appointed under Part 6 of the Companies Act 1955 or under Part 16 of the Companies Act 1993, as the case may be; and **liquidation** has a corresponding meaning
+  **liquidator** means a liquidator appointed under Part 16 of the Companies Act 1993; and **liquidation** has a corresponding meaning
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
@@ -98,7 +92,7 @@
 
   **Registrar**, in relation to—
 
-  - **(a)** a company, has the same meaning as in section 2 of the Companies Act 1955 or section 2 of the Companies Act 1993, as the case may be:
+  - **(a)** a company, has the same meaning as in section 2(1) of the Companies Act 1993:
 
   - **(b)** a society registered under the Industrial and Provident Societies Act 1908, means the Registrar of Industrial and Provident Societies:
 
@@ -117,7 +111,10 @@
 ## History
 
 - Section 2(1) *account receivable*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *director* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *inventory*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *liquidator*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *local authority*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *new value*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *Official Assignee*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
@@ -125,5 +122,6 @@
 - Section 2(1) *proceeds*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *purchase money security interest*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *receiver* paragraph (c): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 2(1) *Registrar* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *security agreement*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *security interest*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).

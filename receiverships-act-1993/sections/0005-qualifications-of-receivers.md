@@ -28,7 +28,7 @@
 
   - **(i)** a person in respect of whom an order has been made under section 37(6):
 
-  - **(ia)** a person who would, but for the repeal of section 188A or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or being concerned in the management of, a company within the meaning of that Act:
+  - **(ia)**
 
   - **(j)**
 
@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 5(1)(ia): inserted, on 1 July 1994, by section 3(1) of the Receiverships Amendment Act 1994 (1994 No 14).
+- Section 5(1)(ia): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 5(1)(j): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(k): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(l): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
