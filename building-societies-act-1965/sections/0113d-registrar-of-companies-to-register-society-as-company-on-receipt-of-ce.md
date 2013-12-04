@@ -54,7 +54,7 @@
 
 - **(8)** Notwithstanding anything contained in subsection (7)(a) of this section or section 87 of the Companies Act 1993, no company into which a society has become converted pursuant to this Part shall be required—
 
-  - **(a)** to show on the list required to be delivered to the Registrar of Companies by subsection (7)(a) of this section; or
+  - **(a)** to show on the list required to be delivered to the Registrar of Companies by subsection (7)(a); or
 
   - **(b)** to enter in its share register—
 

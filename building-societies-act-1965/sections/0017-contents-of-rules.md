@@ -16,7 +16,7 @@
 
   - **(g)**
 
-  - **(h)** the manner in which any ballots, tenders, or auctions for advances in terminating groups are to be conducted, and the terms and conditions upon and subject to which rights to take up such advances may be exercised or surrendered:
+  - **(h)** the manner in which any ballots, tenders, or auctions for loans or other investments in terminating groups are to be conducted, and the terms and conditions upon and subject to which rights to take up such loans or other investments may be exercised or surrendered:
 
   - **(i)** the manner in which losses are to be ascertained and provided for:
 
@@ -42,7 +42,7 @@
 
   - **(o)** provision for the custody of the mortgage instruments and other securities belonging to the society:
 
-  - **(p)** whether disputes between the society and any of its members, or any person claiming by or through a member, or under the rules, are (subject to the provisions of this Act) to be settled by reference to the court, or to arbitration:
+  - **(p)** whether disputes between the society and any of its members, or any person claiming by or through a member, or under the rules, are (subject to the provisions of this Act) to be settled by reference to the court or to arbitration:
 
   - **(q)** the fines and forfeitures to be imposed on members of the society, and the manner of their disposal in the society's accounts:
 
@@ -68,7 +68,7 @@
 
 - **(4)** The rules of any society may describe in a schedule thereto the forms of mortgage, transfer, agreement, bond, security for deposit or loan, or other instrument necessary for carrying its purposes into execution.
 
-- **(5)** No society may in its rules provide, in respect of any shares issued by it on or after 1 April 1981, a right to an advance by tender, auction, or ballot except by way of a bonus ballot.
+- **(5)** No society may in its rules provide, in respect of any shares issued by it on or after 1 April 1981, a right to a loan or other investment by tender, auction, or ballot except by way of a bonus ballot.
 
 - **(5A)** The rules of every society shall be deemed to authorise the society to issue any shares not inconsistent with the provisions of this Act:
 
@@ -96,6 +96,7 @@
 
 - Section 17(1)(f): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(g): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)(h): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(h): amended, on 22 December 1980, by section 4(1) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(1)(j): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(1)(k): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
@@ -107,6 +108,7 @@
 - Section 17(1)(p): amended, on 27 November 1970, by section 8(2)(a) of the Building Societies Amendment Act 1970 (1970 No 117).
 - Section 17(1)(t): inserted, on 22 December 1980, by section 4(2) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(5): replaced, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(5): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(5A): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(5B): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(5B)(c): repealed, on 1 September 1987, by section 6(3) of the Building Societies Amendment Act 1987 (1987 No 175).

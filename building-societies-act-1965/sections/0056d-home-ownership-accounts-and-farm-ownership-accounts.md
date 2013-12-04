@@ -1,6 +1,6 @@
 # Section 56D: Home ownership accounts and farm ownership accounts
 
-- **(1)** Without limiting section 56B, any society which is for the time being designated under section 56F, or deemed to be so designated, as a society with which trustees may invest trust funds by way of deposit, may, with the approval of the Governor-General by Order in Council, accept deposits from its members in home ownership accounts or farm ownership accounts (any such society being referred to in this section as an *approved society*).
+- **(1)** Without limiting section 56B, any society which is for the time being designated under section 56F, or deemed to be so designated, as a society with which trustees may invest trust funds by way of deposit, may, with the approval of the Governor-General by Order in Council, accept deposits from its members in home ownership accounts or farm ownership accounts (any such society being referred to in this section as an approved society).
 
 - **(2)** Home ownership accounts or farm ownership accounts may be operated by an approved society upon such terms and conditions as may be specified in regulations made under this Act.
 

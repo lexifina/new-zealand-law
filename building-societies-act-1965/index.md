@@ -155,6 +155,18 @@
 - [Section 55: Investment and banking of surplus funds](sections/0055-investment-and-banking-of-surplus-funds.md) *(repealed)*
 - [Section 55A: Societies to hold certain public securities](sections/0055a-societies-to-hold-certain-public-securities.md) *(repealed)*
 
+### Part 5A: Investment and borrowing
+
+> Part 5A: inserted, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+
+- [Section 56A: Investment powers](sections/0056a-investment-powers.md)
+- [Section 56B: Borrowing powers](sections/0056b-borrowing-powers.md)
+- [Section 56C: Power to give security](sections/0056c-power-to-give-security.md)
+- [Section 56D: Home ownership accounts and farm ownership accounts](sections/0056d-home-ownership-accounts-and-farm-ownership-accounts.md)
+- [Section 56E: Depositor under age of 20](sections/0056e-depositor-under-age-of-20.md)
+- [Section 56F: Designation of societies for investments by trustees](sections/0056f-designation-of-societies-for-investments-by-trustees.md) *(repealed)*
+- [Section 56G: Memorandum of discharge of mortgage](sections/0056g-memorandum-of-discharge-of-mortgage.md)
+
 ### Part 5: Borrowing powers. Investors and depositors
 
 > Part 5: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
@@ -168,18 +180,6 @@
 - [Section 61: New investors and depositors to receive copies of accounts](sections/0061-new-investors-and-depositors-to-receive-copies-of-accounts.md) *(repealed)*
 - [Section 62: Depositor under age of 20](sections/0062-depositor-under-age-of-20.md) *(repealed)*
 - [Section 63: Designation of societies for investments by trustees](sections/0063-designation-of-societies-for-investments-by-trustees.md) *(repealed)*
-
-### Part 5A: Investment and borrowing
-
-> Part 5A: inserted, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
-
-- [Section 56A: Investment powers](sections/0056a-investment-powers.md)
-- [Section 56B: Borrowing powers](sections/0056b-borrowing-powers.md)
-- [Section 56C: Power to give security](sections/0056c-power-to-give-security.md)
-- [Section 56D: Home ownership accounts and farm ownership accounts](sections/0056d-home-ownership-accounts-and-farm-ownership-accounts.md)
-- [Section 56E: Depositor under age of 20](sections/0056e-depositor-under-age-of-20.md)
-- [Section 56F: Designation of societies for investments by trustees](sections/0056f-designation-of-societies-for-investments-by-trustees.md) *(repealed)*
-- [Section 56G: Memorandum of discharge of mortgage](sections/0056g-memorandum-of-discharge-of-mortgage.md)
 
 ### Part 6: Powers of control of Registrar
 
@@ -252,7 +252,7 @@
 *Annual return*
 
 - [Section 103: Duty to make annual return](sections/0103-duty-to-make-annual-return.md)
-- [Section 104: Annual return to disclose advances to certain officers or companies](sections/0104-annual-return-to-disclose-advances-to-certain-officers-or-companies.md)
+- [Section 104: Annual return to disclose loans or other investments to certain officers or companies](sections/0104-annual-return-to-disclose-loans-or-other-investments-to-certain-office.md)
 - [Section 105: Additional annual return of certain transactions](sections/0105-additional-annual-return-of-certain-transactions.md) *(repealed)*
 - [Section 106: Auditors' report on annual return](sections/0106-auditors-report-on-annual-return.md)
 

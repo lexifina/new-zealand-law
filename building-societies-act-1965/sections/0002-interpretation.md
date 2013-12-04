@@ -88,7 +88,7 @@
 
   **terminating society** has the meaning assigned to it by section 10; and, where a permanent society in existence at the commencement of this Act had, on 1 August 1965, shareholders in terminating groups, includes that part of the society's activities which relates to terminating groups.
 
-- **(2)** For the purposes of Part 7A, **conversion date** means the date shown on the certificate of incorporation of a society as a company under the Companies Act 1955 or the Companies Act 1993, as the case may be, issued pursuant to section 113D.
+- **(2)** For the purposes of Part 7A, **conversion date** means the date shown on the certificate of incorporation of a society as a company under the Companies Act 1993 issued pursuant to section 113D.
 
 - **(3)** For the purposes of any enactment in this Act which provides that an officer of a society who is in default shall be liable on conviction to imprisonment or to a fine, the expression **officer who is in default** means any officer of the society who knowingly and wilfully authorises or permits the default, refusal, or contravention mentioned in the enactment.
 
@@ -106,6 +106,6 @@
 - Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *registered audit firm*: inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 2(1) *security*: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 2(2): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(4): repealed, on 20 November 1989, by section 2(1) of the Building Societies Amendment Act 1989 (1989 No 111).

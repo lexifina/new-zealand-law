@@ -26,4 +26,4 @@
 
 - Section 31A: inserted, on 1 April 1981, by section 9(1) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 31A(7): amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 31A(8): repealed (with effect on 1 April 1981), on 29 September 1981 (applying with respect to the tax on income derived in the income year that commenced on 1 April 1981 and in every subsequent year), by section 12(3) of the Income Tax Amendment Act 1981 (1981 No 33).
+- Section 31A(8): repealed (with effect on 1 April 1981 and applying with respect to the tax on income derived in the income year that commenced on that date and in every subsequent year), on 29 September 1981, by section 12(3) of the Income Tax Amendment Act 1981 (1981 No 33).

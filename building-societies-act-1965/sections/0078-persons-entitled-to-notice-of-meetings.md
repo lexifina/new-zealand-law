@@ -8,7 +8,7 @@
 
   - **(a)** if at the relevant time the member did not, or, as the case may be, does not, hold shares in the society to a value of $200 or more; or
 
-  - **(b)** in the case of a meeting called by a terminating society for the purpose of conducting appropriations or ballots for advances, if the meeting is called by advertisement; or
+  - **(b)** in the case of a meeting called by a terminating society for the purpose of conducting appropriations or ballots for loans or other investments, if the meeting is called by advertisement; or
 
   - **(c)** if, subject to such conditions or requirements as may be prescribed, the notice is published in major daily newspapers circulating generally in those parts of New Zealand where the members reside.
 
@@ -23,5 +23,6 @@
 ## History
 
 - Section 78(2) proviso paragraph (a): amended, on 1 September 1987, by section 15 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 78(2) proviso paragraph (b): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 78(2) proviso paragraph (b): amended, on 22 December 1980, by section 15(1) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 78(2) proviso paragraph (c): inserted, on 22 December 1980, by section 15(2) of the Building Societies Amendment Act 1980 (1980 No 92).

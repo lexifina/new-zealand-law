@@ -10,7 +10,7 @@
 
   - **(a)** in the case of a society, apply to have the society put into liquidation under the Companies Act 1993; or
 
-  - **(b)** in the case of a company, apply to have the company put into liquidation under the Companies Act 1955 or the Companies Act 1993, as the case may be.
+  - **(b)** in the case of a company, apply to have the company put into liquidation under the Companies Act 1993.
 
 ## History
 
@@ -21,3 +21,4 @@
 - Section 122D(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 122D(4): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 122D(4): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 122D(4)(b): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

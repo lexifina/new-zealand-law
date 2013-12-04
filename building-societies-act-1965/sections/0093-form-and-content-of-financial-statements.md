@@ -10,7 +10,7 @@
 
     - **(iii)** the cash flows of the society for—
 
-  the financial year to which they relate; and
+    the financial year to which they relate; and
 
   - **(b)** be in such form and contain such information as may be prescribed; and
 

@@ -20,7 +20,7 @@
 
   - **(a)** shall have a right of access at all times to the books, accounts, and vouchers of the society, and to all other documents relating to its affairs, including the instruments relating to property mortgaged to the society; and
 
-  - **(b)** shall be entitled to require from the society's officers such information and explanations as he thinks necessary for the performance of the auditors' duties.
+  - **(b)** shall be entitled to require from the society's officers such information and explanations as he or she thinks necessary for the performance of the auditors' duties.
 
 - **(6)** If the auditors fail to obtain all the information and explanations which, to the best of their knowledge and belief, are necessary for the purposes of their audit, they shall state that fact in their report.
 
