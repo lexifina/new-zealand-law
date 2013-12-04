@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): section 245
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): section 13
