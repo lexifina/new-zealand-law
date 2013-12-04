@@ -4,7 +4,7 @@
 
   - **(a)** who has been adjudged bankrupt; or
 
-  - **(b)** that is a company to which section 199N(1) of the Companies Act 1955 or section 385(1) of the Companies Act 1993 applies; or
+  - **(b)** that is a company to which section 385(1) of the Companies Act 1993 applies; or
 
   - **(c)** who is deceased and whose estate is being administered under Part 6 of the Insolvency Act 2006; or
 
@@ -12,7 +12,7 @@
 
   - **(e)** that is a registered bank or an associated person of a registered bank or a subsidiary of a registered bank to which an Order in Council made under section 117 of the Reserve Bank of New Zealand Act 1989 applies.
 
-- **(2)** This section applies notwithstanding anything to the contrary contained in the Insolvency Act 1967 or the Insolvency Act 2006 or the Companies Act 1955 or the Companies Act 1993.
+- **(2)** This section applies notwithstanding anything to the contrary contained in the Insolvency Act 1967 or the Insolvency Act 2006 or the Companies Act 1993.
 
 - **(3)** Money in an insurance broking client account of a broker, and property in which money has been invested, shall be treated as though it was subject to a trust in favour of the persons entitled to the money or property, as the case may be.
 
@@ -34,5 +34,7 @@
 
 ## History
 
+- Section 17(1)(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 17(1)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 17(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 17(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
