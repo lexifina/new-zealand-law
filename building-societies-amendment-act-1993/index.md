@@ -12,5 +12,5 @@
 - [Section 6](sections/0006.md)
 - [Section 7](sections/0007.md)
 - [Section 8: New sections substituted](sections/0008-new-sections-substituted.md)
-- [Section 9: Transitional provisions applying to winding up of societies](sections/0009-transitional-provisions-applying-to-winding-up-of-societies.md)
+- [Section 9: Transitional provisions applying to winding up of societies](sections/0009-transitional-provisions-applying-to-winding-up-of-societies.md) *(repealed)*
 - [Section 10](sections/0010.md)
