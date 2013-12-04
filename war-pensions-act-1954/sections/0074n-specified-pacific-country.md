@@ -4,7 +4,7 @@
 
   - **(a)** that is listed in Schedule 13; and
 
-  - **(b)** that is not a country with which New Zealand has a reciprocal agreement in force under section 19 of the Social Welfare (Transitional Provisions) Act 1990 relating to the portability of the veteran’s pension.
+  - **(b)** that is not a country with which New Zealand has a reciprocal agreement in force under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 relating to the portability of the veteran’s pension.
 
 - **(2)** The Governor-General may, by Order in Council, amend Schedule 13 by—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 74N: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 74N(1)(b): amended, on 5 December 2013, by section 17(2)(e) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

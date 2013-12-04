@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 17
+
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11):
 Part 2
 

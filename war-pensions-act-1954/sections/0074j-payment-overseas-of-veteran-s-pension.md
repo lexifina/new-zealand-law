@@ -2,7 +2,7 @@
 
 - **(1)** This subsection—
 
-  - **(a)** applies to a country if it is not a country with whose government New Zealand has a reciprocal agreement or convention, in force under section 19 of the Social Welfare (Transitional Provisions) Act 1990, that relates to the veteran's pension; and
+  - **(a)** applies to a country if it is not a country with whose government New Zealand has a reciprocal agreement or convention, in force under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, that relates to the veteran's pension; and
 
   - **(b)** applies to a person if he or she has left New Zealand at a time when he or she was—
 
@@ -59,3 +59,4 @@
 ## History
 
 - Section 74J: substituted, on 5 January 2010, by section 6 of the War Pensions Amendment Act 2009 (2009 No 41).
+- Section 74J(1)(a): amended, on 5 December 2013, by section 17(2)(d) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
