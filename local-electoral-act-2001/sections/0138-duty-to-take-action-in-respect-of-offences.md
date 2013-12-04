@@ -6,7 +6,9 @@
 
     - **(i)** Part 5; or
 
-    - **(ii)** this Part; or
+    - **(ii)** Part 5A; or
+
+    - **(iii)** this Part; or
 
   - **(b)** believes for any other reason that an offence has been committed under either of the Parts specified in paragraph (a).
 
@@ -23,3 +25,5 @@
 ## History
 
 - Section 138: replaced, on 29 June 2013, by section 41 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 138(1)(a)(ii): replaced, on 5 December 2013, by section 4 of the Local Electoral Amendment Act (No 2) 2013 (2013 No 123).
+- Section 138(1)(a)(iii): inserted, on 5 December 2013, by section 4 of the Local Electoral Amendment Act (No 2) 2013 (2013 No 123).

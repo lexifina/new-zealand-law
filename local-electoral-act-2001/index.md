@@ -382,7 +382,7 @@
 ### Schedules
 
 - [Schedule 1: New Zealand method of counting single transferable votes](schedules/0001-new-zealand-method-of-counting-single-transferable-votes.md) *(repealed)*
-- [Schedule 1A: Provisions relating to Māori wards and Māori constituencies](schedules/0001a-provisions-relating-to-maori-wards-and-maori-constituencies.md)
+- [Schedule 1A: Provisions relating to Māori wards and Māori constituencies](schedules/0001a-provisions-relating-to-maori-wards-and-maori-constituencies/index.md)
 - [Schedule 2: Return of electoral donations and expenses](schedules/0002-return-of-electoral-donations-and-expenses.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Repeals and revocations](schedules/0004-repeals-and-revocations.md)
