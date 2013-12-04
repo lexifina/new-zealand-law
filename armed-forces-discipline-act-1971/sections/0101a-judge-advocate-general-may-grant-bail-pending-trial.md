@@ -12,7 +12,7 @@
 
 - **(4)** In determining whether to grant bail under this section, the Judge Advocate General—
 
-  - **(a)** must take into account the considerations set out in section 8(1) and (3) of the Bail Act 2000 and all of the following considerations:
+  - **(a)** must take into account the considerations set out in section 8(1) and (4) of the Bail Act 2000 and all of the following considerations:
 
     - **(i)** the seriousness of the alleged offence:
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 101A: inserted, on 1 July 2009, by section 35 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 101A(4)(a): amended, on 5 December 2013, by section 4 of the Armed Forces Discipline Amendment Act 2013 (2013 No 108).

@@ -176,7 +176,7 @@
 
   **Navy** means the New Zealand Naval Forces constituted under section 11(3) of the Defence Act 1990
 
-  **New Zealand force** or **force** has the same meaning as New Zealand force in the section 2(1) of the Defence Act 1990
+  **New Zealand force** or **force** has the same meaning as New Zealand force in section 2(1) of the Defence Act 1990
 
   **non-commissioned officer** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
