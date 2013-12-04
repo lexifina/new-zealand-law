@@ -148,35 +148,67 @@ Section 37(2): repeal and substitute:
 
 ### Biosecurity Act 1993 (1993 No 95)
 
-Section 68(3): repeal and substitute:
+Replace section 57(9) with:
 
-- **(3)** The strategy rules in an Order in Council made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(9)** The national policy direction is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-Section 88(12): repeal and substitute:
+Replace section 58(4) with:
 
-- **(12)** An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An amendment under subsection (1) or (2) or a replacement direction under subsection (3) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-Section 88A(2): repeal and substitute:
+Replace section 66(2) with:
 
-- **(2)** An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(2)** The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-Section 90(2): repeal and substitute:
+Replace section 67(9) with:
 
-- **(2)** An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(9)** An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-Section 91: omit the Regulations (Disallowance) Act 1989 in each place where it appears and substitute in each case Part 3 of the Legislation Act 2012.
+Replace section 86(2) with:
 
-Section 121B(5): repeal and substitute:
+- **(2)** The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+Replace section 87(11) with:
+
+- **(11)** An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+Replace section 100G(3) with:
+
+- **(3)** The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+Replace section 100L(7) with:
+
+- **(7)** The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+In section 100S, replace section 5 of the Regulations (Disallowance) Act 1989 with Part 3 of the Legislation Act 2012 in each place.
+
+Replace section 100ZB(9) with:
+
+- **(9)** A levy order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+In section 100ZH, replace section 5 of the Regulations (Disallowance) Act 1989 with Part 3 of the Legislation Act 2012 in each place.
+
+Replace section 121B(5) with:
 
 - **(5)** An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-Section 137(2): repeal and substitute:
+Replace section 137(2) with:
 
 - **(2)** A levy order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-Section 138: omit the Regulations (Disallowance) Act 1989 in each place where it appears and substitute in each case Part 3 of the Legislation Act 2012.
+In section 138, replace the Regulations (Disallowance) Act 1989 with Part 3 of the Legislation Act 2012 in each place.
 
-Section 151: omit the Regulations (Disallowance) Act 1989 in each place where it appears and substitute in each case Part 3 of the Legislation Act 2012.
+Replace section 142S(1) and (2) with:
+
+- **(1)** Part 2 of the Legislation Act 2012 does not apply to material incorporated in a biosecurity document.
+
+- **(2)** Subpart 1 of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material, but the requirement in section 41 to present a disallowable instrument to the House of Representatives does not apply to material incorporated in regulations.
+
+Replace section 146(7) with:
+
+- **(7)** An extension under subsection (2)(b) or a revocation under subsection (5)(b) must be published as provided in section 47 of the Legislation Act 2012.
+
+In section 151, replace the Regulations (Disallowance) Act 1989 with Part 3 of the Legislation Act 2012 in each place.
 
 ### Broadcasting Act 1989 (1989 No 25)
 
@@ -1252,10 +1284,6 @@ Section 96J(3): repeal and substitute:
 
 Section 4(1): omit gazetted and substitute published in the *Gazette*.
 
-### Military Manoeuvres Act 1915 (1915 No 42)
-
-Section 8: omit gazetted and substitute published in the *Gazette*.
-
 ### Misuse of Drugs Act 1975 (1975 No 116)
 
 Section 4(3): repeal and substitute:
@@ -2029,5 +2057,9 @@ Section 96(2)(b): omit the Regulations (Disallowance) Act 1989 and substitute Pa
 Section 120(3): repeal and substitute:
 
 - **(3)** A notice under subsection (1)(o) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+> Schedule: amended, on 5 December 2013, by section 4(2) of the Legislation Amendment Act 2013 (2013 No 122).
+
+> Schedule: amended, on 5 December 2013, by section 4(3) of the Legislation Amendment Act 2013 (2013 No 122).
 
 > Schedule: amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

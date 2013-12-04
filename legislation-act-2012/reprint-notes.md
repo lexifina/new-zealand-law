@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation Amendment Act 2013
+
 Legislation Act Commencement Order 2013
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
