@@ -24,7 +24,7 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
   - **(b)** a person who, on or after 1 April 2015, defaults in a payment of financial support under this Act:
 
-  - **(c)** a person who is in receipt of a benefit under the Social Security Act 1964, the Social Welfare (Transitional Provisions) Act 1990, Part 6 of the War Pensions Act 1954, or the New Zealand Superannuation and Retirement Income Act 2001:
+  - **(c)** a person who is in receipt of a benefit under the Social Security Act 1964, the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, Part 6 of the War Pensions Act 1954, or the New Zealand Superannuation and Retirement Income Act 2001:
 
   - **(d)** a person who is in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998.
 
@@ -131,3 +131,7 @@ All financial support that a person is required by this Act to pay on or after 1
   - **(a)** the Commissioner must as soon as practicable give the liable parent written notice of the revocation; and
 
   - **(b)** the liable parent must pay within 30 days after the date on which notice of the revocation was given by the Commissioner, and using another permitted payment method, every amount of child support that was to be, but on the revocation had not been, paid by recognition of the qualifying payment.
+
+## History
+
+- Section 38: amended, on 5 December 2013, by section 10 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
