@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 102A: replaced, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 102A: replaced, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 102A(1)(g): amended, on 15 July 2013, by section 131(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 102A(1)(h): repealed, on 15 July 2013, by section 131(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 102A(1A): inserted, on 15 July 2013, by section 45 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

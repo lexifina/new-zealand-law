@@ -10,7 +10,7 @@
 
     - **(ii)**
 
-    - **(iii)** a supported living payment on the ground of sickness, injury, disability, or total blindness, under section 40B; or
+    - **(iii)** a supported living payment on the ground of sickness, injury, disability, or total blindness, under section 40B; or
 
     - **(iiia)**
 
@@ -26,7 +26,7 @@
 
     - **(i)** to identify who is in law the other parent of that child; or
 
-    - **(ii)** to make an application for formula assessment of child support, when required to do so by section 9 of the Child Support Act 1991; or
+    - **(ii)** to make an application for formula assessment of child support, when required to do so by section 9 of the Child Support Act 1991; or
 
     - **(iii)** to attend and give in evidence all information that is required of the beneficiary during a hearing of a proceeding under the Child Support Act 1991, as required under section 122 of that Act.
 
@@ -78,7 +78,7 @@
 - Section 70A(1)(b)(iii): replaced, on 15 July 2013, by section 90 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)(b)(iiia): repealed, on 15 April 2005, by section 7(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(1)(b)(iv): repealed, on 15 July 2013, by section 104 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)(b)(v): replaced, on 15 July 2013, by section 128(1)(k) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(v): amended, on 15 July 2013, by section 128(1)(k) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)(b)(va): replaced, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 70A(1)(c): replaced, on 15 April 2005, by section 7(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).

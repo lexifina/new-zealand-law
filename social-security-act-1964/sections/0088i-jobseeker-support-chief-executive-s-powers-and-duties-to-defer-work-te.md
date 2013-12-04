@@ -1,8 +1,8 @@
 # Section 88I: Jobseeker support: chief executive's powers and duties to defer work test obligations
 
-- **(1)** The chief executive may defer all of the beneficiary’s work test obligations if satisfied, on an application under section 88H(1) or in accordance with subsection (4) of this section, that the beneficiary complies with both of paragraphs (a) and (b) of section 88H(1).
+- **(1)** The chief executive may defer all of the beneficiary’s work test obligations if satisfied, on an application under section 88H(1) or in accordance with subsection (4) of this section, that the beneficiary complies with both of paragraphs (a) and (b) of section 88H(1).
 
-- **(2)** The chief executive may defer all of the beneficiary's work obligations if satisfied, on an application by the beneficiary under section 88H(2) or in accordance with subsection (4) of this section, that the beneficiary has, because of his or her sickness, injury, or disability, either—
+- **(2)** The chief executive may defer all of the beneficiary's work obligations if satisfied, on an application by the beneficiary under section 88H(2) or in accordance with subsection (4) of this section, that the beneficiary has, because of his or her sickness, injury, or disability, either—
 
   - **(a)** no capacity for work; or
 
@@ -20,11 +20,11 @@
 
 - **(5)** A determination under subsection (1) or (2) must be made after having had regard to—
 
-  - **(a)** the relevant certificate, and any relevant report obtained, under section 88E; and
+  - **(a)** the relevant certificate, and any relevant report obtained, under section 88E; and
 
   - **(b)** any relevant work ability assessment under sections 100B and 100C.
 
-- **(6)** The chief executive must grant a deferral under this section to a person who is the subject of a determination of the kind referred to in section 88F(7) (even if the person has not applied for, or otherwise sought, the deferral).
+- **(6)** The chief executive must grant a deferral under this section to a person who is the subject of a determination of the kind referred to in section 88F(7) (even if the person has not applied for, or otherwise sought, the deferral).
 
 - **(7)** The chief executive may from time to time review a deferral granted under this section, and may extend, vary, or revoke it.
 

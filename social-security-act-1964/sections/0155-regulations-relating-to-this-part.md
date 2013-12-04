@@ -26,7 +26,7 @@
 
   - **(l)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** The applicable asset thresholds set out in Part 1 of Schedule 27 must be increased on 1 July 2013, and on every following 1 July, and the income-from-assets exemption (as defined in Part 3 of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the all groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 31 March.
+- **(2)** The applicable asset thresholds set out in Part 1 of Schedule 27 must be increased on 1 July 2013, and on every following 1 July, and the income-from-assets exemption (as defined in Part 3 of Schedule 27) must be increased on 1 July 2007, and on every following 1 July, by an amount that reflects the movement in the all groups index number of the New Zealand Consumers Price Index (published by Statistics New Zealand) for the year ending on the previous 31 March.
 
 - **(2A)** The adjustments (by any percentage movement in the All Groups index number of the New Zealand Consumers Price Index) required under subsection (2) as at 1 July in any year from 2011 to 2017 (inclusive) insofar as they are required for the income-from-assets exemption (but not insofar as they are required for the applicable asset thresholds) must, despite that subsection, be calculated,—
 
@@ -54,7 +54,7 @@
 - Section 155(2): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(2) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 - Section 155(2): amended, on 7 July 2010, by section 17 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 155(2): amended, on 22 November 2006, by section 18(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Section 155(2A): inserted, on 27 September 2010, by section 32 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 155(2A): inserted, on 27 September 2010, by section 32 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 155(2A): amended, on 24 October 2012, by section 4 of the Social Security (Indexation—Budget Measures) Amendment Act 2012 (2012 No 24).
 - Section 155(2A): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(3) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 - Section 155(3): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(4) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).

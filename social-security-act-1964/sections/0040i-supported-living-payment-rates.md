@@ -12,9 +12,9 @@
 
   - **(c)** has not been means assessed under Part 4.
 
-- **(4)** A supported living payment payable to a person to whom subsection (3) applies is not apportioned under section 83 and must be paid, despite subsection (1), at half of the appropriate rate in Schedule 6.
+- **(4)** A supported living payment payable to a person to whom subsection (3) applies is not apportioned under section 83 and must be paid, despite subsection (1), at half of the appropriate rate in Schedule 6.
 
-- **(5)** A supported living payment payable to the spouse or partner of a person to whom subsection (3) applies (being a spouse or partner who is not receiving long-term residential care in a hospital or rest home) is not apportioned under section 83 and must be paid, despite subsection (1), at the rate in Schedule 6 that would be appropriate if he or she were entitled to a supported living payment in his or her own right and were single.
+- **(5)** A supported living payment payable to the spouse or partner of a person to whom subsection (3) applies (being a spouse or partner who is not receiving long-term residential care in a hospital or rest home) is not apportioned under section 83 and must be paid, despite subsection (1), at the rate in Schedule 6 that would be appropriate if he or she were entitled to a supported living payment in his or her own right and were single.
 
 ## History
 

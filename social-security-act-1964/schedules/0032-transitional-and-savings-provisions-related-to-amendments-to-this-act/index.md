@@ -5,25 +5,25 @@
 ## Contents
 
 
-*Social Security Amendment Act 2001*
+*Social Security Amendment Act 2001*
 
-- [Clause 1: Transfer from community wage to unemployment benefit on 1 July 2001](0001-transfer-from-community-wage-to-unemployment-benefit-on-1-july-2001.md)
+- [Clause 1: Transfer from community wage to unemployment benefit on 1 July 2001](0001-transfer-from-community-wage-to-unemployment-benefit-on-1-july-2001.md)
 
-*Social Security (Benefit Categories and Work Focus) Amendment Act 2013*
+*Social Security (Benefit Categories and Work Focus) Amendment Act 2013*
 
-- [Clause 2: Transfer from DPBs for solo parents and widows' benefits to sole parent support or jobseeker support on 15 July 2013](0002-transfer-from-dpbs-for-solo-parents-and-widows-benefits-to-sole-parent.md)
+- [Clause 2: Transfer from DPBs for solo parents and widows' benefits to sole parent support or jobseeker support on 15 July 2013](0002-transfer-from-dpbs-for-solo-parents-and-widows-benefits-to-sole-parent.md)
 - [Clause 3: Reciprocity agreement applicants for, or recipients of, certain DPBs for solo parents or widows' benefits](0003-reciprocity-agreement-applicants-for-or-recipients-of-certain-dpbs-for.md)
-- [Clause 4: Transfer from invalids' benefits and DPBs for care of sick or infirm to supported living payment on 15 July 2013](0004-transfer-from-invalids-benefits-and-dpbs-for-care-of-sick-or-infirm-to.md)
+- [Clause 4: Transfer from invalids' benefits and DPBs for care of sick or infirm to supported living payment on 15 July 2013](0004-transfer-from-invalids-benefits-and-dpbs-for-care-of-sick-or-infirm-to.md)
 - [Clause 5: Social Security (Supported Living Payments Benefit) Regulations 1998](0005-social-security-supported-living-payments-benefit-regulations-1998.md)
-- [Clause 6: Transfer to emergency benefit of certain people 65 years old or older](0006-transfer-to-emergency-benefit-of-certain-people-65-years-old-or-older.md)
-- [Clause 7: Transfer from unemployment benefit to jobseeker support on 15 July 2013](0007-transfer-from-unemployment-benefit-to-jobseeker-support-on-15-july-201.md)
-- [Clause 8: Transfer from sickness benefit to jobseeker support on 15 July 2013](0008-transfer-from-sickness-benefit-to-jobseeker-support-on-15-july-2013.md)
+- [Clause 6: Transfer to emergency benefit of certain people 65 years old or older](0006-transfer-to-emergency-benefit-of-certain-people-65-years-old-or-older.md)
+- [Clause 7: Transfer from unemployment benefit to jobseeker support on 15 July 2013](0007-transfer-from-unemployment-benefit-to-jobseeker-support-on-15-july-201.md)
+- [Clause 8: Transfer from sickness benefit to jobseeker support on 15 July 2013](0008-transfer-from-sickness-benefit-to-jobseeker-support-on-15-july-2013.md)
 - [Clause 9: Social Security (Jobseeker Support—Medical Examinations) Regulations 2010](0009-social-security-jobseeker-supportmedical-examinations-regulations-2010.md)
-- [Clause 10: Transfer from DPBs for women alone to jobseeker support on 15 July 2013](0010-transfer-from-dpbs-for-women-alone-to-jobseeker-support-on-15-july-201.md)
+- [Clause 10: Transfer from DPBs for women alone to jobseeker support on 15 July 2013](0010-transfer-from-dpbs-for-women-alone-to-jobseeker-support-on-15-july-201.md)
 - [Clause 11: Appeals, and appeal boards, under section 53A](0011-appeals-and-appeal-boards-under-section-53a.md)
 - [Clause 12: Temporary exemption from full-time student ineligibility for certain transferees to jobseeker support](0012-temporary-exemption-from-full-time-student-ineligibility-for-certain-t.md)
-- [Clause 13: Residential requirements: overseas residents' entitlements under reciprocity agreements unaffected by section 74AA(1)(c)](0013-residential-requirements-overseas-residents-entitlements-under-recipro.md)
-- [Clause 14: When beneficiaries can be paid benefit while overseas: travel booked before, but occurring after, 15 July 2013](0014-when-beneficiaries-can-be-paid-benefit-while-overseas-travel-booked-be.md)
+- [Clause 13: Residential requirements: overseas residents' entitlements under reciprocity agreements unaffected by section 74AA(1)(c)](0013-residential-requirements-overseas-residents-entitlements-under-recipro.md)
+- [Clause 14: When beneficiaries can be paid benefit while overseas: travel booked before, but occurring after, 15 July 2013](0014-when-beneficiaries-can-be-paid-benefit-while-overseas-travel-booked-be.md)
 - [Clause 15: Saving of failures and sanctions not saved by other clauses](0015-saving-of-failures-and-sanctions-not-saved-by-other-clauses.md)
 - [Clause 16: Unamended references to former benefits or amounts](0016-unamended-references-to-former-benefits-or-amounts.md)
 - [Clause 17: Regulations for transitional and savings purposes](0017-regulations-for-transitional-and-savings-purposes.md)

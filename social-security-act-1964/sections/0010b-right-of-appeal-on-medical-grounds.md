@@ -6,33 +6,33 @@
 
   - **(b)** a decision that a claim for a supported living payment on the ground of sickness, injury, disability, or total blindness is declined, or that any such benefit is cancelled, in either case on medical grounds; or
 
-  - **(c)** a decision under section 60Q(1)(bb) that a person in receipt of a supported living payment on the ground of sickness, injury, disability, or total blindness has the capacity to comply with obligations under section 60Q(3); or
+  - **(c)** a decision under section 60Q(1)(bb) that a person in receipt of a supported living payment on the ground of sickness, injury, disability, or total blindness has the capacity to comply with obligations under section 60Q(3); or
 
-  - **(d)** a decision under section 60Q(1)(bc) that a person in receipt of a supported living payment on the ground of caring for a patient requiring care has the capacity to comply with obligations under section 60Q(3); or
+  - **(d)** a decision under section 60Q(1)(bc) that a person in receipt of a supported living payment on the ground of caring for a patient requiring care has the capacity to comply with obligations under section 60Q(3); or
 
   - **(e)** a decision that a claim for jobseeker support on the ground of sickness, injury, or disability is declined on medical grounds or on grounds relating to a person's capacity for work, or that a person's jobseeker support on the ground of sickness, injury, or disability is cancelled on medical grounds or on grounds relating to the person's capacity for work; or
 
-  - **(f)** a determination under section 88F(2) that a jobseeker support beneficiary on the ground of sickness, injury, or disability has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work, and so is required to comply with the work test on and after a date specified in a notice under section 88F(4); or
+  - **(f)** a determination under section 88F(2) that a jobseeker support beneficiary on the ground of sickness, injury, or disability has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work, and so is required to comply with the work test on and after a date specified in a notice under section 88F(4); or
 
-  - **(g)** a confirmation, amendment, revocation, or replacement under section 88F(6) of a determination, and that results in a determination of the kind specified in paragraph (f) of this subsection; or
+  - **(g)** a confirmation, amendment, revocation, or replacement under section 88F(6) of a determination, and that results in a determination of the kind specified in paragraph (f) of this subsection; or
 
-  - **(h)** a decision on medical grounds under section 88I(2) to decline an application under section 88H(2) by a beneficiary granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) for deferral of all or any of the beneficiary's work test obligations; or
+  - **(h)** a decision on medical grounds under section 88I(2) to decline an application under section 88H(2) by a beneficiary granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) for deferral of all or any of the beneficiary's work test obligations; or
 
-  - **(i)** a decision on medical grounds under section 88I(7) to revoke a deferral granted under section 88I of all or any work test obligations of a beneficiary granted—
+  - **(i)** a decision on medical grounds under section 88I(7) to revoke a deferral granted under section 88I of all or any work test obligations of a beneficiary granted—
 
     - **(i)** jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability); or
 
     - **(ii)** jobseeker support granted on the ground of sickness, injury, or disability; or
 
-  - **(j)** any of the following made in reliance on any work ability assessment by a health practitioner under section 100B:
+  - **(j)** any of the following made in reliance on any work ability assessment by a health practitioner under section 100B:
 
     - **(i)** a determination whether the person assessed is entitled to a benefit and, if so, what kind of benefit:
 
-    - **(ii)** a determination whether the person assessed, being a person in receipt of jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability), is entitled on an application under section 88H, or under section 88I(4), to deferral of work test obligations under section 88I:
+    - **(ii)** a determination whether the person assessed, being a person in receipt of jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability), is entitled on an application under section 88H, or under section 88I(4), to deferral of work test obligations under section 88I:
 
     - **(iii)** a determination whether the person assessed, being a person in receipt of jobseeker support on the ground of sickness, injury, or disability, has for the purposes of section 88F(2) the capacity to seek, undertake, and be available for part-time work:
 
-    - **(iv)** a determination whether the person assessed, being a person who is subject to work test obligations or work preparation obligations under section 60Q, has the capacity to meet those obligations; or
+    - **(iv)** a determination whether the person assessed, being a person who is subject to work test obligations or work preparation obligations under section 60Q, has the capacity to meet those obligations; or
 
   - **(k)** a decision under section 116C(2)(a) to the effect that a beneficiary does not have a good and sufficient reason, on the ground that the beneficiary is addicted to, or dependent on, controlled drugs, for either or both:
 

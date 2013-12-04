@@ -1,4 +1,4 @@
-# Schedule 16: Rates of generally abolished former DPB for solo parents under section 27B as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients
+# Schedule 16: Rates of generally abolished former DPB for solo parents under section 27B as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients
 
 *Made under s 3C*
 
@@ -9,9 +9,9 @@
 
 > Schedule 16 clause 1: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 16 clause 1: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 16 clause 1: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 16 clause 2: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 16 clause 2: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 ## History
 

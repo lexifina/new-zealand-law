@@ -1,6 +1,6 @@
 # Section 80: Commencement of benefits
 
-- **(1)** Except as otherwise provided in this section or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, a benefit shall commence on the later of—
+- **(1)** Except as otherwise provided in this section or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, a benefit shall commence on the later of—
 
   - **(a)** the date the applicant became entitled to receive it; or
 
@@ -97,6 +97,7 @@
 ## History
 
 - Section 80: replaced, on 1 April 1997, by section 34 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80(1): amended, on 5 December 2013, by section 15(5)(h) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 80(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 80(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 80(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).

@@ -1,6 +1,6 @@
 # Section 88J: Jobseeker support: effect of deferral
 
-While a deferral under section 88I is in force,—
+While a deferral under section 88I is in force,—
 
 - **(a)** the work test obligations of the beneficiary concerned are deferred for the time specified in the deferral; and
 

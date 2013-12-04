@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations relating to the use of a disability allowance to fund specified expenses.
 
-- **(2)** Any such regulations may (without limiting subsection (1)) do all or any of the following:
+- **(2)** Any such regulations may (without limiting subsection (1)) do all or any of the following:
 
   - **(a)** specify classes, descriptions, or kinds of expenses that must not be funded by way of a disability allowance:
 
@@ -24,7 +24,7 @@
 
   - **(b)** separate transitional or savings provisions for all or any specified expenses to which the regulations apply (when they, or any regulations amending them or made under subsection (2)(c), come into force):
 
-  - **(c)** specified transitional or savings provisions to have effect at a time, or on the occurrence of an event (for example, at the end of any existing contractual arrangements), specified in any general or special directions given to the chief executive in writing by the Minister under section 5.
+  - **(c)** specified transitional or savings provisions to have effect at a time, or on the occurrence of an event (for example, at the end of any existing contractual arrangements), specified in any general or special directions given to the chief executive in writing by the Minister under section 5.
 
 ## History
 

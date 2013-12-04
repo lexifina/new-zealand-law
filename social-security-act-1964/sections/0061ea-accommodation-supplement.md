@@ -31,7 +31,7 @@
 ## History
 
 - Section 61EA: inserted, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61EA(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61EA(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61EA(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61EA(2): replaced, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61EA(2A): inserted, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
@@ -40,7 +40,7 @@
 - Section 61EA(3): amended, on 15 April 2005, by section 5 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61EA(3): amended, on 1 April 2005, by section 9(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 1 April 2005, by section 9(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 61EA(3): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 61EA(3): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 61EA(4)(a): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
 - Section 61EA(4)(b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
 - Section 61EA(4)(c): replaced, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

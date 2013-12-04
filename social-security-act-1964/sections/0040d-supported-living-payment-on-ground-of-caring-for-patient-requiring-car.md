@@ -12,7 +12,7 @@
 
   - **(b)** in any other case, he or she is aged at least 19 years.
 
-- **(3)** An applicant for a supported living payment under this section must meet the residential requirements in section 74AA.
+- **(3)** An applicant for a supported living payment under this section must meet the residential requirements in section 74AA.
 
 - **(4)** A benefit granted under this section may, in the chief executive's discretion, be continued for a period not exceeding 28 days even though the patient was not during that period in the full-time care of the beneficiary.
 

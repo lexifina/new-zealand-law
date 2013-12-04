@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 61HA: inserted, on 27 September 2010, by section 15 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61HA: inserted, on 27 September 2010, by section 15 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61HA(2): amended, on 15 July 2013, by section 81(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 15 July 2013, by section 95(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

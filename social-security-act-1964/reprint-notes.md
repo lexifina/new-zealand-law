@@ -18,6 +18,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sections 4(1), 15, 29
+
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 161
 
 Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013
@@ -29,8 +33,6 @@ Social Security (Benefit Categories and Work Focus) Amendment Act 2013
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16(1)
 
 Social Security (Rates of Benefits and Allowances) Order 2013
-
-Social Security (Rate of Young Parent Payment) Order 2012
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
@@ -74,8 +76,6 @@ Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): secti
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
-Sentencing Amendment Act 2007 (2007 No 27): section 58
-
 Social Security Amendment Act 2007
 
 Social Security (Entitlement Cards) Amendment Act 2007
@@ -94,15 +94,13 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): sections 5(1), 9(1)
 
-Social Security (Social Assistance) Amendment Act 2005 (2005 No 30)
+Social Security (Social Assistance) Amendment Act 2005
 
-Social Security Amendment Act 2005 (2005 No 21)
+Social Security Amendment Act 2005
 
-Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101)
+Social Security (Long-term Residential Care) Amendment Act 2004
 
-Care of Children Act 2004 (2004 No 90): section 151
-
-Social Security (Working for Families) Amendment Act 2004 (2004 No 51)
+Social Security (Working for Families) Amendment Act 2004
 
 Corrections Act 2004 (2004 No 50): section 206
 
@@ -120,7 +118,7 @@ Social Security (Personal Development and Employment) Amendment Act 2002
 
 Parole Act 2002 (2002 No 10): section 125
 
-Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8)
+Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8): section 10
 
 Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7): section 6
 
@@ -134,19 +132,19 @@ Accident Compensation Act 2001 (2001 No 49): section 337(1)
 
 Social Security Amendment Act (No 2) 2001
 
-Social Security Amendment Act 2001 (2001 No 1)
+Social Security Amendment Act 2001
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
-Social Welfare (Transitional Provisions) Amendment Act 2000
+Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88): section 8
 
-Social Security Amendment Act 2000 (2000 No 81)
+Social Security Amendment Act 2000
 
 Employment Relations Act 2000 (2000 No 24): section 240
 
 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22): section 7
 
-Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
+Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
 
 Human Rights Amendment Act 1999 (1999 No 100): section 7
 
@@ -164,17 +162,17 @@ Student Allowance Regulations 1998 (SR 1998/277): regulation 49
 
 Social Security Amendment Act (No 2) 1998
 
-Social Security Amendment Act 1998 (1998 No 19)
+Social Security Amendment Act 1998
 
 Social Security (Overseas Pensions) Amendment Act 1998
 
-Social Security Amendment Act (No 4) 1997 (1997 No 63)
+Social Security Amendment Act (No 4) 1997
 
 Social Security Amendment Act (No 3) 1997
 
 Social Security Amendment Act 1997
 
-Social Security Amendment Act (No 6) 1996 (1996 No 157)
+Social Security Amendment Act (No 6) 1996 (1996 No 157)
 
 Social Security (Alternative Arrangement for Overseas Pensions) Commencement Order 1996
 
@@ -184,8 +182,6 @@ Social Security Amendment Act (No 4) 1996 (1996 No 145)
 
 Social Security Amendment Act (No 3) 1996
 
-Social Security Amendment Act (No 2) 1996
-
 Social Security Amendment Act 1996 (1996 No 20)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(1)
@@ -194,7 +190,7 @@ Social Security Amendment Act (No 2) 1994 (1994 No 142)
 
 Social Security Amendment Act 1994 (1994 No 86)
 
-Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149)
+Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149): sections 2(1), 5
 
 Income Tax Amendment Act (No 3) 1993 (1993 No 130): section 92(5)
 
@@ -212,7 +208,7 @@ Student Loan Scheme Act 1992 (1992 No 141): section 89
 
 Social Security Amendment Act (No 4) 1992 (1992 No 99)
 
-Mental Health (Compulsory Assessment and Treatment) Act 1992
+Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): section 137(1)
 
 Social Security Amendment Act 1992
 
@@ -224,15 +220,15 @@ Social Security Amendment Act (No 4) 1991 (1991 No 124)
 
 Social Security Amendment Act (No 2) 1991
 
-Judicature Amendment Act 1991 (1991 No 60): section 3(4)
+Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 
-Social Welfare (Transitional Provisions) Amendment Act 1991
+Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4): section 3
 
 Social Security Amendment Act 1991 (1991 No 1)
 
 Social Security Amendment Act (No 2) 1990 (1990 No 74)
 
-Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
+Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26): section 14
 
 Social Security Amendment Act 1990 (1990 No 5)
 
@@ -286,7 +282,7 @@ Social Security Amendment Act 1973 (1973 No 34)
 
 Social Security Amendment Act 1972 (1972 No 133)
 
-Department of Social Welfare Act 1971 (1971 No 60): sections 15(4), 17(2), 18(3), (4)
+Department of Social Welfare Act 1971 (1971 No 60): sections 15(4), 17(2), 18(3), (4)
 
 Stamp and Cheque Duties Act 1971 (1971 No 51): section 101(1)
 

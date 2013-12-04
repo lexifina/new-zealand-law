@@ -46,9 +46,9 @@
 - Section 61EC(3)(a): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EC(3)(a)(i): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EC(3A): inserted, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 61EC(3A): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 61EC(3A): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 61EC(4): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61EC(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61EC(4A): inserted, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 61EC(4A): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EC(5): replaced, on 3 June 1998, by section 4 of the Social Security Amendment Act (No 2) 1998 (1998 No 60).

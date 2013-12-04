@@ -2,11 +2,11 @@
 
 - **(1)** In this section,—
 
-  **applicant** means a person to whom section 11E(1)(a) applies
+  **applicant** means a person to whom section 11E(1)(a) applies
 
   **specified benefit** means the benefit to which section 11E(1)(a) applies.
 
-- **(2)** The chief executive is not required to investigate under section 12 a claim for the specified benefit made by the applicant unless satisfied that the applicant has undertaken any required pre-benefit activities.
+- **(2)** The chief executive is not required to investigate under section 12 a claim for the specified benefit made by the applicant unless satisfied that the applicant has undertaken any required pre-benefit activities.
 
 - **(3)** Subsection (2) applies whether or not the applicant has completed the form of application for the specified benefit.
 

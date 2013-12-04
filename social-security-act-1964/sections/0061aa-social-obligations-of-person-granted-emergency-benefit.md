@@ -6,7 +6,7 @@ A person must comply with the person's social obligations under section 60RA(3) 
 
 - **(b)** is a person granted a benefit that is an emergency benefit; and
 
-- **(c)** is not a young person on whom obligations are placed under section 171(1) or (2).
+- **(c)** is not a young person on whom obligations are placed under section 171(1) or (2).
 
 ## History
 

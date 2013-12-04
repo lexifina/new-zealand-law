@@ -4,9 +4,9 @@
 
   **applicant** means a person who contacts the department in accordance with section 11E(1)(b)
 
-  **applicant's spouse or partner** means an applicant's spouse or partner to whom section 11E(1)(b) applies
+  **applicant's spouse or partner** means an applicant's spouse or partner to whom section 11E(1)(b) applies
 
-  **specified benefit** means the benefit to which section 11E(1)(b) applies.
+  **specified benefit** means the benefit to which section 11E(1)(b) applies.
 
 - **(2)** This subsection applies to an applicant's spouse or partner if the chief executive considers that the applicant's spouse or partner—
 

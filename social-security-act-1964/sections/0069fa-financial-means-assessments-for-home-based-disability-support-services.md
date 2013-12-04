@@ -20,7 +20,7 @@
 
   - **(a)** any benefit or allowance received under or pursuant to—
 
-    - **(i)** this Act or the Social Welfare (Transitional Provisions) Act 1990 or the New Zealand Superannuation and Retirement Income Act 2001; or
+    - **(i)** this Act or the New Zealand Superannuation and Retirement Income Act 2001; or
 
     - **(ii)** the War Pensions Act 1954 (other than a war disability pension); and
 
@@ -83,6 +83,7 @@
 - Section 69FA: inserted, on 17 September 1997, by section 19 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69FA(1) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69FA(1) *home-based disability support services*: amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 69FA(1) *income* paragraph (a)(i): amended, on 5 December 2013, by section 15(5)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69FA(1) *income* paragraph (a)(i): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69FA(1) *income* paragraph (a)(i): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 69FA(1) *medical services*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

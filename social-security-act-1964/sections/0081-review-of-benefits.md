@@ -21,7 +21,7 @@
 
 ## History
 
-- Section 81: replaced, on 1 April 1990, by section 37(8) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 81: replaced, on 1 April 1990, by section 37(8) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
 - Section 81(1): replaced, on 30 June 1993, by section 23 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 81(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 81(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

@@ -20,11 +20,11 @@
 
   - **(b)** the other of, or (as the case may be) the rest of, those 2 or more different benefits is any 1 or more or all of sole parent support, supported living payment, jobseeker support, and emergency benefit.
 
-- **(1C)** Subsection (1B) does not limit or affect subsection (1)(a) applying (under section 176(2)) with all necessary modifications to the imposition of sanctions under sections 173 and 174 in respect of failures—
+- **(1C)** Subsection (1B) does not limit or affect subsection (1)(a) applying (under section 176(2)) with all necessary modifications to the imposition of sanctions under sections 173 and 174 in respect of failures—
 
   - **(a)** by a young person receiving a youth payment or a young parent payment; and
 
-  - **(b)** that are failures, without good and sufficient reason, to comply with an obligation placed on him or her by section 170; and
+  - **(b)** that are failures, without good and sufficient reason, to comply with an obligation placed on him or her by section 170; and
 
   - **(c)** during a period of continuous payment in respect of the young person of the same benefit (being a youth payment or a young parent payment) or of 2 or more different benefits (being a youth payment and a young parent payment, in whatever sequence paid).
 
@@ -40,7 +40,7 @@
 
 - **(6)** This section is subject to sections 113(2A) and 117(1AA) (which relate to 2 or more failures of a person to comply with 1 or more specified obligations under this Act being—
 
-  - **(a)** included in a notice given to the person under section 113; and
+  - **(a)** included in a notice given to the person under section 113; and
 
   - **(b)** treated for the purposes of section 117 and this section as 1 failure).
 
@@ -50,8 +50,8 @@
 - Section 119(1): amended, on 1 July 2001, by section 37(1) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(1)(a): replaced, on 1 July 2001, by section 37(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(1)(a): amended, on 15 July 2013, by section 50(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 119(1)(a): amended, on 27 September 2010, by section 26(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 119(1)(ab): inserted, on 27 September 2010, by section 26(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 119(1)(a): amended, on 27 September 2010, by section 26(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 119(1)(ab): inserted, on 27 September 2010, by section 26(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(1)(ab): amended, on 15 July 2013, by section 50(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(1)(b): replaced, on 15 July 2013, by section 50(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(1A): inserted, on 15 July 2013, by section 61(15) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -60,10 +60,10 @@
 - Section 119(2): amended, on 15 July 2013, by section 133 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(2): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 119(2): amended, on 24 September 2007, by section 42(3)(b) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 119(3A): inserted, on 27 September 2010, by section 26(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 119(3A): inserted, on 27 September 2010, by section 26(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(3A): amended, on 15 July 2013, by section 119(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(3A): amended, on 15 July 2013, by section 119(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(3A): amended, on 15 July 2013, by section 119(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(4): amended, on 24 September 2007, by section 42(4) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 119(5): amended, on 27 September 2010, by section 26(4) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 119(5): amended, on 27 September 2010, by section 26(4) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(6): inserted, on 15 July 2013, by section 50(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

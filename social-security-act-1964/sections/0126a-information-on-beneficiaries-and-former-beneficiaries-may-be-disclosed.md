@@ -42,7 +42,7 @@
 
 - Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Section 126A heading: amended, on 23 July 2011, by section 4(1) of the Social Security Amendment Act 2011 (2011 No 48).
-- Section 126A(1) *benefit* paragraph (b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 126A(1) *benefit* paragraph (b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 126A(1) *chief executive*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(1) *fine*: replaced, on 13 February 2012, by section 4(2) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(1) *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

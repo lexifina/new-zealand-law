@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Purpose, principles, general definitions, examples, and transitional and savings provisions relating to amendments to this Act
+### Part 1: Purpose, principles, general definitions, examples, and transitional and savings provisions relating to amendments to this Act
 
 > Part 1 heading: replaced, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
@@ -384,7 +384,7 @@
 
 > Part 1N heading: inserted, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
-> Heading: inserted, on 16 December 1983, by section 10 of the Social Security Amendment Act 1983 (1983 No 138).
+> Heading: inserted, on 16 December 1983, by section 10 of the Social Security Amendment Act 1983 (1983 No 138).
 
 
 *Alteration of rates of benefits*
@@ -424,7 +424,7 @@
 
 > Part 1P heading: inserted, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
-> Heading: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+> Heading: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 
 > Heading: inserted, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
@@ -508,15 +508,15 @@
 
 > Heading: inserted, on 15 July 2013, by section 44 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
-> Heading: replaced, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+> Heading: replaced, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
-> Heading: repealed, on 27 September 2010, by section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+> Heading: repealed, on 27 September 2010, by section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 > Heading: repealed, on 1 July 2001, by section 34 of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Heading: repealed, on 27 September 2010, by section 24 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+> Heading: repealed, on 27 September 2010, by section 24 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
-> Heading: repealed, on 27 September 2010, pursuant to section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+> Heading: repealed, on 27 September 2010, pursuant to section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 > Heading: inserted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 
@@ -638,7 +638,7 @@
 - [Section 123C: Application of Health and Safety in Employment Act 1992 and Human Rights Act 1993](sections/0123c-application-of-health-and-safety-in-employment-act-1992-and-human-righ.md)
 - [Section 123D: Regulations](sections/0123d-regulations.md)
 
-### Part 3: Administration: young persons services, welfare programmes and other money payable, preferred suppliers, contracts with administration service providers, artificial limbs, information disclosure, application of Human Rights Act 1993, and offences and general penalty
+### Part 3: Administration: young persons services, welfare programmes and other money payable, preferred suppliers, contracts with administration service providers, artificial limbs, information disclosure, application of Human Rights Act 1993, and offences and general penalty
 
 > Part 3 heading: replaced, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
@@ -850,7 +850,7 @@
 
 - [Schedule 1: Rates of superannuation benefits](schedules/0001-rates-of-superannuation-benefits.md) *(repealed)*
 - [Schedule 2: Rates of age benefits](schedules/0002-rates-of-age-benefits.md) *(repealed)*
-- [Schedule 3: Rates of generally abolished former widows' benefits under section 21 as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients](schedules/0003-rates-of-generally-abolished-former-widows-benefits-under-section-21-a.md)
+- [Schedule 3: Rates of generally abolished former widows' benefits under section 21 as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients](schedules/0003-rates-of-generally-abolished-former-widows-benefits-under-section-21-a.md)
 - [Schedule 3A: Rate of sole parent support](schedules/0003a-rate-of-sole-parent-support/index.md)
 - [Schedule 4: Maximum rates of orphans' benefits and unsupported childs' benefits](schedules/0004-maximum-rates-of-orphans-benefits-and-unsupported-childs-benefits.md)
 - [Schedule 5: Rates of family benefits](schedules/0005-rates-of-family-benefits.md) *(repealed)*
@@ -864,9 +864,9 @@
 - [Schedule 13: Enactments repealed](schedules/0013-enactments-repealed.md)
 - [Schedule 14: Child supplements](schedules/0014-child-supplements.md) *(repealed)*
 - [Schedule 15: Maximum rate of rehabilitation allowance](schedules/0015-maximum-rate-of-rehabilitation-allowance.md) *(repealed)*
-- [Schedule 16: Rates of generally abolished former DPB for solo parents under section 27B as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients](schedules/0016-rates-of-generally-abolished-former-dpb-for-solo-parents-under-section.md)
+- [Schedule 16: Rates of generally abolished former DPB for solo parents under section 27B as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients](schedules/0016-rates-of-generally-abolished-former-dpb-for-solo-parents-under-section.md)
 - [Schedule 17: Rates of domestic purposes benefits](schedules/0017-rates-of-domestic-purposes-benefits.md) *(repealed)*
-- [Schedule 18: Accommodation supplement](schedules/0018-accommodation-supplement.md)
+- [Schedule 18: Accommodation supplement](schedules/0018-accommodation-supplement/index.md)
 - [Schedule 19: Rates of child disability allowance and disability allowance](schedules/0019-rates-of-child-disability-allowance-and-disability-allowance.md)
 - [Schedule 20: Rates of contributions by liable parents to cost of domestic purposes benefit](schedules/0020-rates-of-contributions-by-liable-parents-to-cost-of-domestic-purposes.md) *(repealed)*
 - [Schedule 21: Rates of family care grants](schedules/0021-rates-of-family-care-grants.md) *(repealed)*
@@ -878,6 +878,6 @@
 - [Schedule 27: Means assessment under Part 4](schedules/0027-means-assessment-under-part-4/index.md)
 - [Schedule 28: Period of benefit stand down](schedules/0028-period-of-benefit-stand-down.md)
 - [Schedule 29: Powers, functions, and discretions of the Director-General that may be delegated to the chief executive of the Department of Labour](schedules/0029-powers-functions-and-discretions-of-the-director-general-that-may-be-d.md) *(repealed)*
-- [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69FA](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b.md)
+- [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69FA](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b/index.md)
 - [Schedule 31: Asset and income limits that may be applied to certain assistance](schedules/0031-asset-and-income-limits-that-may-be-applied-to-certain-assistance.md)
 - [Schedule 32: Transitional and savings provisions related to amendments to this Act](schedules/0032-transitional-and-savings-provisions-related-to-amendments-to-this-act/index.md)

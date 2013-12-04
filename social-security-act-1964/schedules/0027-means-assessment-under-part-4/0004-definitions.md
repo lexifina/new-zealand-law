@@ -12,7 +12,7 @@ For the purpose of a means assessment as to assets conducted under section 146,�
 
 **exempt assets**, in relation to the person being means tested, means—
 
-- **(a)** any interest in a residential dwelling that is the principal residence of the person's spouse or partner or a dependent child of the person; but this exemption does not apply to a person who has made an election under clause 2:
+- **(a)** any interest in a residential dwelling that is the principal residence of the person's spouse or partner or a dependent child of the person; but this exemption does not apply to a person who has made an election under clause 2:
 
 - **(b)** any interest in 1 car or similar vehicle that is for the personal use of the person's spouse or partner; but this exemption does not apply to a person who has made an election under clause 2:
 
@@ -36,5 +36,5 @@ For the purpose of a means assessment as to assets conducted under section 146,�
 
 - Schedule 27 Part 2 clause 4 *assets*: amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 2 clause 4 *assets* paragraph (c): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (e): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (e): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 27 Part 2 clause 4 *exempt assets* paragraph (ea): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

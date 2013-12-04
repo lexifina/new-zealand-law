@@ -28,24 +28,24 @@
 
 ### Abatement rates and income limits
 
-| 10The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $208.00, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $258.00. |  |
+| 10The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $208.00, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $258.00. |  |
 | --- | --- |
 | 11The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and his or her spouse or partner that exceeds $208.00, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $308.00. |  |
 | 12For the purposes of clause 10 or 11 and a rate of young parent payment, the chief executive may, in his or her discretion, disregard up to $20 a week of the personal earnings of the young person used to meet the costs of child care for any of the person’s dependent children. |  |
 
-> Schedule 26 clause 1: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 26 clause 1: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 26 clause 2: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 26 clause 2: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 26 clause 3: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 26 clause 3: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 26 clause 4: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 26 clause 4: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 26 clause 5: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 26 clause 5: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 26 clause 10: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 26 clause 10: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
-> Schedule 26 clause 11: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 26 clause 11: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 ## History
 

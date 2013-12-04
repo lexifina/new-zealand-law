@@ -24,7 +24,7 @@
 
   - **(a)** a person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
 
-  - **(ab)** a person who is an applicant for jobseeker support on the ground of sickness, injury, or disability if, on the grant of that benefit, the chief executive would be able to determine, under section 88F(2), that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work (as defined in section 3(1)); or
+  - **(ab)** a person who is an applicant for jobseeker support on the ground of sickness, injury, or disability if, on the grant of that benefit, the chief executive would be able to determine, under section 88F(2), that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work (as defined in section 3(1)); or
 
   - **(b)** a person who is the spouse or partner of an applicant for a couple rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
 
@@ -75,7 +75,7 @@
 - Section 60H(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(4): replaced, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(5): replaced, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 60H(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60H(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60H(6)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b)(ii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

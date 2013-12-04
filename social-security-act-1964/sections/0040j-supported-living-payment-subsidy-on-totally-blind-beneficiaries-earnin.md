@@ -1,6 +1,6 @@
 # Section 40J: Supported living payment: subsidy on totally blind beneficiaries' earnings
 
-In addition to the benefit computed as provided in section 40I, there shall be payable to every person who for the time being is in receipt of a supported living payment in respect of his total blindness and who is employed in any occupation an additional allowance equal to 25% of his average earnings for the year:
+In addition to the benefit computed as provided in section 40I, there shall be payable to every person who for the time being is in receipt of a supported living payment in respect of his total blindness and who is employed in any occupation an additional allowance equal to 25% of his average earnings for the year:
 
 provided that an allowance shall not be granted under this section of such an amount that the total amount from all sources, including any benefit and the value of any benefits in kind, received by the beneficiary for his own use in any year shall exceed the appropriate amount specified in clause 2 of Schedule 6.
 

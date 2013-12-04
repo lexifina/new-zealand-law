@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a beneficiary who is not an excluded beneficiary (as defined in subsection (2)) if the chief executive is satisfied (based on information available to the chief executive) that—
 
-  - **(a)** criminal proceedings have been commenced against the beneficiary in a New Zealand court for an offence (other than an offence of a class, description, or kind excluded from the operation of this paragraph by regulations made under section 132L); and
+  - **(a)** criminal proceedings have been commenced against the beneficiary in a New Zealand court for an offence (other than an offence of a class, description, or kind excluded from the operation of this paragraph by regulations made under section 132L); and
 
   - **(b)** a New Zealand court has (or 1 or more of the court's Judges or Registrars has or have) in, or in connection with, those criminal proceedings, issued a warrant for the beneficiary's arrest; and
 
@@ -12,19 +12,19 @@
 
   - **(a)** for the purposes of subsections (3) to (6), a beneficiary who is—
 
-    - **(i)** a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989); or
+    - **(i)** a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989); or
 
     - **(ii)** a beneficiary who is not receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension; or
 
-    - **(iii)** a beneficiary (for example, one who is receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, but) who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under section 132L; and
+    - **(iii)** a beneficiary (for example, one who is receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, but) who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under section 132L; and
 
   - **(b)** for the purposes of subsections (7) and (8), a beneficiary who is—
 
-    - **(i)** a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989); or
+    - **(i)** a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989); or
 
-    - **(ii)** a beneficiary who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under section 132L.
+    - **(ii)** a beneficiary who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under section 132L.
 
-- **(3)** The chief executive must as soon as practicable give the beneficiary a notice (to be delivered in accordance with section 86J) that—
+- **(3)** The chief executive must as soon as practicable give the beneficiary a notice (to be delivered in accordance with section 86J) that—
 
   - **(a)** allows a period of 10 working days within which the beneficiary may dispute that he or she is the person to whom the warrant to arrest applies or take steps to resolve the warrant; and
 
@@ -32,7 +32,7 @@
 
   - **(c)** specifies the consequences of the beneficiary's not resolving the warrant within that 10-working-day period.
 
-- **(4)** A notice under subsection (3) involving information supplied by the Ministry of Justice under section 126AC may be combined with a notice of adverse action given under section 103(1) of the Privacy Act 1993.
+- **(4)** A notice under subsection (3) involving information supplied by the Ministry of Justice under section 126AC may be combined with a notice of adverse action given under section 103(1) of the Privacy Act 1993.
 
 - **(5)** This subsection applies to the beneficiary unless, at the end of the 10-working-day period specified in the notice, the chief executive is satisfied (based on evidence provided by the beneficiary, or other information available to the chief executive, or both) of 1 of the following:
 
@@ -54,13 +54,13 @@
 
   - **(b)** that request is signed by the Commissioner of Police or a constable who is of or above the level of position of inspector.
 
-- **(8)** As soon as is reasonably practicable after a suspension under subsection (7) of the benefit of a beneficiary, the chief executive must give the beneficiary a notice (to be delivered in accordance with section 86J) that—
+- **(8)** As soon as is reasonably practicable after a suspension under subsection (7) of the benefit of a beneficiary, the chief executive must give the beneficiary a notice (to be delivered in accordance with section 86J) that—
 
   - **(a)** communicates the fact of, and reason for, the suspension; and
 
   - **(b)** specifies the steps that the beneficiary may take to dispute that he or she is the person to whom the warrant applies or to resolve the warrant.
 
-- **(9)** The following apply to a benefit that is not payable under subsection (6), or that is suspended under subsection (7), as if the benefit had been suspended under section 117:
+- **(9)** The following apply to a benefit that is not payable under subsection (6), or that is suspended under subsection (7), as if the benefit had been suspended under section 117:
 
   - **(a)** section 80C (effect of work test on entitlement to supplementary benefits and on spouses or partners):
 
@@ -68,7 +68,7 @@
 
   - **(c)** section 121 (effect of sanctions on benefit of sole parent).
 
-- **(10)** However, section 120(1) (which protects a spouse or partner), but no other provision of section 120, ceases to apply under subsection (9)(b) to the benefit at the close of the 28th day after the date on which it becomes not payable under subsection (6) or, as the case requires, is suspended under subsection (7).
+- **(10)** However, section 120(1) (which protects a spouse or partner), but no other provision of section 120, ceases to apply under subsection (9)(b) to the benefit at the close of the 28th day after the date on which it becomes not payable under subsection (6) or, as the case requires, is suspended under subsection (7).
 
 ## History
 

@@ -7,25 +7,25 @@ The stand down period for a benefit to which section 80BA applies is—
 | 1 | For a person who is married or in a civil union or in a de facto relationship— |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | (a) | with average income less than the average wage plus $80 for each dependent child |  | 1 week |
-|  | (b) |  |  |  |
-|  | (c) |  |  |  |
-|  | (d) |  |  |  |
-|  | (e) |  |  |  |
-|  | (f) |  |  |  |
-|  | (g) |  |  |  |
-|  | (h) |  |  |  |
-|  | (i) |  |  |  |
+|  | (b) | *[Repealed]* |  |  |
+|  | (c) | *[Repealed]* |  |  |
+|  | (d) | *[Repealed]* |  |  |
+|  | (e) | *[Repealed]* |  |  |
+|  | (f) | *[Repealed]* |  |  |
+|  | (g) | *[Repealed]* |  |  |
+|  | (h) | *[Repealed]* |  |  |
+|  | (i) | *[Repealed]* |  |  |
 |  | (j) | in any other case— |  | 2 weeks |
 | 2 | For a single person— |  |  |  |
 |  | (a) | with average income of less than the average wage minus $80 plus $80 for each dependent child |  | 1 week |
-|  | (b) |  |  |  |
-|  | (c) |  |  |  |
-|  | (d) |  |  |  |
-|  | (e) |  |  |  |
-|  | (f) |  |  |  |
-|  | (g) |  |  |  |
-|  | (h) |  |  |  |
-|  | (i) |  |  |  |
+|  | (b) | *[Repealed]* |  |  |
+|  | (c) | *[Repealed]* |  |  |
+|  | (d) | *[Repealed]* |  |  |
+|  | (e) | *[Repealed]* |  |  |
+|  | (f) | *[Repealed]* |  |  |
+|  | (g) | *[Repealed]* |  |  |
+|  | (h) | *[Repealed]* |  |  |
+|  | (i) | *[Repealed]* |  |  |
 |  | (j) | in any other case— |  | 2 weeks |
 | 3 | In clauses 1 and 2, **dependent child** means a person who was a dependent child of the applicant for the benefit at any time during the average income calculation period. |  |  |  |
 

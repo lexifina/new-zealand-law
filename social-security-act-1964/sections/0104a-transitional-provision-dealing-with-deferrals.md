@@ -13,4 +13,4 @@
 ## History
 
 - Section 104A: inserted, on 1 July 2001, by section 31 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 104A(2)(c): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 104A(2)(c): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

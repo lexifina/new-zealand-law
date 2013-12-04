@@ -2,9 +2,9 @@
 
 - **(1)** A person granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) may apply to the chief executive for a deferral of all of the person's work test obligations on the grounds that he or she—
 
-  - **(a)** is a sole parent with a dependent child under the age of 1 year; and
+  - **(a)** is a sole parent with a dependent child under the age of 1 year; and
 
-  - **(b)** is a recipient of jobseeker support instead of sole parent support under section 20D solely because that child is an additional dependent child (within the meaning of section 60GAE(1)).
+  - **(b)** is a recipient of jobseeker support instead of sole parent support under section 20D solely because that child is an additional dependent child (within the meaning of section 60GAE(1)).
 
 - **(2)** A person granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) may apply to the chief executive for a deferral of all of the person's work test obligations on the grounds that he or she has, because of his or her sickness, injury, or disability (being a sickness, injury, or disability that arose or became apparent only after he or she was granted jobseeker support), either—
 

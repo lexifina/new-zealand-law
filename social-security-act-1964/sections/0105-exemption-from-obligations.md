@@ -29,12 +29,12 @@
 - Section 105(1): amended, on 15 July 2013, by section 98(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 105(1): amended, on 15 October 2012, by section 42(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 105(1): amended, on 20 August 2012, by section 17(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 105(1): amended, on 27 September 2010, by section 22(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 105(1): amended, on 27 September 2010, by section 22(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 105(1): amended, on 15 November 2000, by section 5(1) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 105(5): replaced, on 1 July 2001, by section 32 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 105(5): amended, on 15 October 2012, by section 42(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 105(5): amended, on 20 August 2012, by section 17(2)(a) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 105(5): amended, on 20 August 2012, by section 17(2)(b) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 105(5): amended, on 27 September 2010, by section 22(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 105(5): amended, on 27 September 2010, by section 22(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 105(5A): inserted, on 1 July 2001, by section 32 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 105(5A): amended, on 15 July 2013, by section 126 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

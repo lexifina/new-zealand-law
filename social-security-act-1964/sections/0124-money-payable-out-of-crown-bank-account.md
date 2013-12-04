@@ -38,9 +38,9 @@
 
   - **(a)** any special assistance under the programme relates to the supply of any goods or services to the applicant or a member of the applicant's family; and
 
-  - **(b)** the goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the applicant resides) under a contract entered into with the chief executive under section 125AA.
+  - **(b)** the goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the applicant resides) under a contract entered into with the chief executive under section 125AA.
 
-- **(1BB)** If subsection (1BA) applies to an applicant for special assistance under a welfare programme approved by the Minister under subsection (1)(d), the applicant must purchase the goods or services from a preferred supplier nominated by the chief executive at the price determined by the contract under section 125AA with that supplier, and—
+- **(1BB)** If subsection (1BA) applies to an applicant for special assistance under a welfare programme approved by the Minister under subsection (1)(d), the applicant must purchase the goods or services from a preferred supplier nominated by the chief executive at the price determined by the contract under section 125AA with that supplier, and—
 
   - **(a)** the amount of the special assistance granted under subsection (1)(d) for purchasing those goods or services is the lesser of—
 
@@ -50,7 +50,7 @@
 
   - **(b)** the chief executive must pay that special assistance to that supplier in consideration of the supply of the goods or services to the applicant or the applicant's family member.
 
-- **(1BBA)** A nomination under subsection (1BB) of a preferred supplier—
+- **(1BBA)** A nomination under subsection (1BB) of a preferred supplier—
 
   - **(a)** may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
 
@@ -58,7 +58,7 @@
 
 - **(1BC)** No appeal under this Act lies against any chief executive's decision under subsection (1BB)(b).
 
-- **(1BD)** Subsections (1BA) to (1BC) are subject to (preferred supplier transitional provisions) directions under section 125AA(5).
+- **(1BD)** Subsections (1BA) to (1BC) are subject to (preferred supplier transitional provisions) directions under section 125AA(5).
 
 - **(1C)** There must from time to time be paid out of a Crown Bank Account, without further appropriation than this subsection, all money necessary for granting special assistance under section 61CF.
 
@@ -90,8 +90,8 @@
 
 ## History
 
-- Section 124 heading: amended (with effect on 1 July 1989), on 26 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 124(1): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 124 heading: amended (with effect on 1 July 1989), on 26 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 124(1): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 124(1)(a): amended, on 1 April 2005, by section 16(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 124(1)(aa): repealed, on 1 October 1986, by section 17(1)(e) of the Social Security Amendment Act 1986 (1986 No 39).
 - Section 124(1)(b): replaced, on 1 April 1972, by section 18(3) of the Department of Social Welfare Act 1971 (1971 No 60).

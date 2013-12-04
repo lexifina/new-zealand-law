@@ -38,11 +38,11 @@
 
 ## History
 
-- Section 68A: inserted, on 2 October 1994, by section 6 of the Social Security Amendment Act 1994 (1994 No 86).
+- Section 68A: inserted, on 2 October 1994, by section 6 of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 68A(2): amended, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 68A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 68A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(3): amended, on 17 September 1997, by section 17(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 68A(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

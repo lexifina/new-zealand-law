@@ -4,7 +4,7 @@
 
 - **(2)** A person to whom this section applies must notify the chief executive as soon as practicable of any change in the person's circumstances that may affect his or her entitlement to the deferral.
 
-- **(3)** This section does not limit or affect the obligation under section 105(5A) of a person who is, or is deemed to have been, granted an exemption under section 105 (for example, an exemption under section 105 from work test obligations) to notify the chief executive as soon as practicable of any change in the person's circumstances that may affect his or her entitlement to the exemption.
+- **(3)** This section does not limit or affect the obligation under section 105(5A) of a person who is, or is deemed to have been, granted an exemption under section 105 (for example, an exemption under section 105 from work test obligations) to notify the chief executive as soon as practicable of any change in the person's circumstances that may affect his or her entitlement to the exemption.
 
 ## History
 

@@ -20,7 +20,7 @@
 - Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 76(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 76(2): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 76(2): amended, on 1 April 1990, by section 14(15) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 76(2): amended, on 1 April 1990, by section 14(15) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
 - Section 76(2): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 76(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 76(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -33,4 +33,4 @@
 - Section 76(5): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 76(6): inserted, on 30 June 1993, by section 19(3) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Second section 76(6): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Second section 76(6): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

@@ -18,13 +18,13 @@
 
   - **(d)** when required by the chief executive, to report to a contracted service provider specified by the chief executive on the person's compliance with the person's obligations under this Act as often as, and in the manner that, the provider reasonably requires.
 
-- **(2)** The chief executive must take reasonable and appropriate steps to make every person on whom obligations are imposed under subsection (1) aware of—
+- **(2)** The chief executive must take reasonable and appropriate steps to make every person on whom obligations are imposed under subsection (1) aware of—
 
   - **(a)** those obligations; and
 
   - **(b)** the consequences of failure to comply with those obligations.
 
-- **(3)** A person who fails without a good and sufficient reason to comply with an obligation imposed on the person under subsection (1) is subject to the sanctions under section 117.
+- **(3)** A person who fails without a good and sufficient reason to comply with an obligation imposed on the person under subsection (1) is subject to the sanctions under section 117.
 
 ## History
 

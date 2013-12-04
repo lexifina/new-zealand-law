@@ -4,11 +4,11 @@
 
 | 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a main benefit under this Act |  | $42.64 a week |
 | --- | --- | --- | --- |
-| 2 |  |  |  |
+| 2 | *[Repealed]* |  |  |
 
 > Schedule 22 clause 1: amended, on 15 July 2013, by section 61(26) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
-> Schedule 22 clause 1: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
+> Schedule 22 clause 1: amended, on 1 April 2013, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 > Schedule 22 clause 1: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 

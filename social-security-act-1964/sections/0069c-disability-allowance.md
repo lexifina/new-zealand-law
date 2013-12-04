@@ -10,7 +10,7 @@
 
   - **(d)** the dependent spouse or partner or dependent child of any person referred to in paragraphs (a) to (c).
 
-- **(1A)** Subsection (1) is subject to subsections (2) to (4) and (7A) to (7E) of this section, and to regulations under section 132AD.
+- **(1A)** Subsection (1) is subject to subsections (2) to (4) and (7A) to (7E) of this section, and to regulations under section 132AD.
 
 - **(2)** A disability allowance is not payable to or on account of any such person unless the chief executive is satisfied that the disability of the person—
 
@@ -78,21 +78,21 @@
 
   - **(b)** all or a specified part of a disability allowance is granted in respect of the supply of the goods or services; and
 
-  - **(c)** those goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the person resides) under a contract entered into with the chief executive under section 125AA.
+  - **(c)** those goods or services are of a class, description, or kind supplied by a preferred supplier (being a preferred supplier to, or in respect of, the area in which the person resides) under a contract entered into with the chief executive under section 125AA.
 
 - **(7B)** If subsection (7A) applies to a person,—
 
-  - **(a)** the person must, for every supply of the goods or services after a nomination given to the person by the chief executive has come into force and while it remains in force, purchase the goods or services from a preferred supplier specified in that nomination and at the price determined by the contract under section 125AA with that supplier; and
+  - **(a)** the person must, for every supply of the goods or services after a nomination given to the person by the chief executive has come into force and while it remains in force, purchase the goods or services from a preferred supplier specified in that nomination and at the price determined by the contract under section 125AA with that supplier; and
 
   - **(b)** the chief executive must, despite subsections (1) to (7), pay all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services to that supplier in consideration of the supply of the goods or services to the person or the person's family member.
 
-- **(7BA)** A nomination under subsection (7B)(a)—
+- **(7BA)** A nomination under subsection (7B)(a)—
 
   - **(a)** may be given orally or in writing (but, if given orally, must as soon as practicable be confirmed in writing); and
 
   - **(b)** may from time to time be amended, revoked, or revoked and replaced by the chief executive, to recognise changes in preferred suppliers or preferred supply contracts ending without also being replaced.
 
-- **(7BB)** However, if the person’s net total benefit payments due to be paid on a pay day (after deducting any redirection under section 82(3) or reduction or deduction required to be made from the person’s benefit payments for another purpose (for example, under an attachment order or a deduction notice)) are less than the amount required to pay the preferred supplier on that pay day, the chief executive—
+- **(7BB)** However, if the person’s net total benefit payments due to be paid on a pay day (after deducting any redirection under section 82(3) or reduction or deduction required to be made from the person’s benefit payments for another purpose (for example, under an attachment order or a deduction notice)) are less than the amount required to pay the preferred supplier on that pay day, the chief executive—
 
   - **(a)** is not required by subsection (7B)(b) to pay to the preferred supplier on that pay day all, or the specified part, of the person’s disability allowance due on that pay day; but
 
@@ -100,15 +100,15 @@
 
 - **(7BC)** Non-payment, or deferred payment, under subsection (7BB) does not reduce any amounts due to the preferred supplier from the person under, or make the chief executive or the Crown liable for breaching, the person's contract of purchase.
 
-- **(7C)** However, if the disability allowance granted to the person to whom subsection (7A) applies is granted at the maximum appropriate rate specified in Schedule 19, the chief executive may, in the chief executive's discretion, determine in writing that, despite subsection (7B),—
+- **(7C)** However, if the disability allowance granted to the person to whom subsection (7A) applies is granted at the maximum appropriate rate specified in Schedule 19, the chief executive may, in the chief executive's discretion, determine in writing that, despite subsection (7B),—
 
   - **(a)** all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services must be paid to the person for use only to purchase any 1 or more of the goods or services that the person chooses and that are goods or services in respect of the supply of which the disability allowance is granted; and
 
-  - **(b)** if the goods or services that the person chooses and purchases under paragraph (a) are goods or services supplied by the nominated preferred supplier under the contract entered into with the chief executive under section 125AA, then the person must purchase them from that supplier at the price determined by that contract.
+  - **(b)** if the goods or services that the person chooses and purchases under paragraph (a) are goods or services supplied by the nominated preferred supplier under the contract entered into with the chief executive under section 125AA, then the person must purchase them from that supplier at the price determined by that contract.
 
 - **(7D)** No appeal under this Act lies against any chief executive's decision under subsections (7B) to (7C).
 
-- **(7E)** Subsections (7A) to (7D) are subject to (preferred supplier transitional provisions) directions under section 125AA(5).
+- **(7E)** Subsections (7A) to (7D) are subject to (preferred supplier transitional provisions) directions under section 125AA(5).
 
 - **(8)** In this section,—
 
@@ -127,7 +127,7 @@
 ## History
 
 - Section 69C: inserted, on 10 October 1975, by section 12(1) of the Social Security Amendment Act 1975 (1975 No 123).
-- Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(1): replaced (with effect on 6 November 1985), on 12 December 1985, by section 15(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 69C(1): amended, on 17 April 2013, by section 30(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(1): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
@@ -139,7 +139,7 @@
 - Section 69C(1)(a): amended, on 15 April 2005, by section 6(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 69C(1)(a): amended, on 1 July 2001, by section 15(3)(c) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 69C(1)(a): amended, on 1 October 1998, by section 44(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 69C(1)(b): repealed, on 1 April 1990, by section 14(9) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 69C(1)(b): repealed, on 1 April 1990, by section 14(9) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
 - Section 69C(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(1)(c): amended, on 1 April 2005, by section 14 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 69C(1)(c): amended (with effect on 1 July 1995), on 17 September 1997, by section 18(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
@@ -154,13 +154,13 @@
 - Section 69C(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(4): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 69C(4): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 69C(4): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 69C(4): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 69C(5): inserted, on 28 September 1982, by section 11(2) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 69C(5): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 69C(5): amended, on 2 October 1994, by section 7(2) of the Social Security Amendment Act 1994 (1994 No 86).
-- Section 69C(5): amended (with effect on 6 November 1985), on 12 December 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 69C(5): amended, on 2 October 1994, by section 7(2) of the Social Security Amendment Act 1994 (1994 No 86).
+- Section 69C(5): amended (with effect on 6 November 1985), on 12 December 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 69C(5)(a): replaced, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 69C(5)(a): amended, on 15 July 2013, by section 96(2)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(5)(a): amended, on 15 July 2013, by section 113(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

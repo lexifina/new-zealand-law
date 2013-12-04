@@ -20,7 +20,7 @@
 
 - **(6)** A benefit or a rate of benefit payable to a sole parent ends 28 days after the beneficiary stops caring for the dependent child concerned if the beneficiary stops caring for the child because of a sudden change of circumstances beyond the beneficiary's control.
 
-- **(6A)** A supported living payment under section 40D or a rate of that benefit ends 28 days after the beneficiary stops caring for the patient requiring care concerned if the beneficiary stops caring for that patient because that patient dies, or is admitted to hospital, or enters residential care.
+- **(6A)** A supported living payment under section 40D or a rate of that benefit ends 28 days after the beneficiary stops caring for the patient requiring care concerned if the beneficiary stops caring for that patient because that patient dies, or is admitted to hospital, or enters residential care.
 
 - **(7)** An orphan's benefit or unsupported child's benefit ends—
 
@@ -38,7 +38,7 @@
 - Section 80BD(3): amended, on 15 July 2013, by section 38(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80BD(3): amended, on 15 April 2005, by section 11 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80BD(4)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 80BD(4)(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 80BD(4)(b): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 80BD(4)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80BD(4)(b): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 80BD(5): replaced, on 15 July 2013, by section 38(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

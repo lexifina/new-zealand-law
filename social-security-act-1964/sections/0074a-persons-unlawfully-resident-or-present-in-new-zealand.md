@@ -38,7 +38,7 @@
 
 - **(4)** Despite subsection (3)(b)(ii), subsection (2) does not apply to a person described in subsection (1A).
 
-- **(5)** Subsection (2) applies despite anything in this Act or the Social Welfare (Transitional Provisions) Act 1990 or the New Zealand Superannuation and Retirement Income Act 2001 or Part 6 of the War Pensions Act 1954.
+- **(5)** Subsection (2) applies despite anything in this Act or the New Zealand Superannuation and Retirement Income Act 2001 or Part 6 of the War Pensions Act 1954.
 
 ## History
 
@@ -59,5 +59,6 @@
 - Section 74A(4): inserted, on 8 August 2001, by section 3 of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
 - Section 74A(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 74A(5): inserted, on 8 August 2001, by section 3 of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
+- Section 74A(5): amended, on 5 December 2013, by section 15(5)(g) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 74A(5): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 74A(5): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

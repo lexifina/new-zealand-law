@@ -10,7 +10,7 @@
 
 - **(1A)** An applicant for the supported living payment under this section must be aged at least 16 years.
 
-- **(1B)** An applicant for the supported living payment under this section must meet the residential requirements in section 74AA.
+- **(1B)** An applicant for the supported living payment under this section must meet the residential requirements in section 74AA.
 
 - **(2)** A person is permanently restricted in his or her capacity for work if the chief executive is satisfied that—
 

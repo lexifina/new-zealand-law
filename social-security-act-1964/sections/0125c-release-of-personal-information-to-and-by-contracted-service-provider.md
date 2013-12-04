@@ -4,7 +4,7 @@
 
   - **(a)** to authorise the department and any contracted service provider to disclose to each other relevant personal information about persons to whom the provider's contract under section 125A applies; and
 
-  - **(b)** to assist the department to exercise and perform powers and functions under the provisions specified in section 125A(1)(a) or, as the case requires, 125A(1)(ab) and the provider to provide services under the contract; and
+  - **(b)** to assist the department to exercise and perform powers and functions under the provisions specified in section 125A(1)(a) or, as the case requires, 125A(1)(ab) and the provider to provide services under the contract; and
 
   - **(c)** to enable the prescription of—
 

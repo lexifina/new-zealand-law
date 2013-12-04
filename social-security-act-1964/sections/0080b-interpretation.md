@@ -80,11 +80,7 @@ but does not include—
 
 - **(f)** any payment (including holiday pay) if the chief executive considers that, but for the termination of the employment, it would have been paid as monetary remuneration of the person; or
 
-- **(g)** any payment made by a company to a director of the company under—
-
-  - **(i)** its articles of association, for a company registered under the Companies Act 1955; or
-
-  - **(ii)** section 161 of the Companies Act 1993, for a company registered under that Act; or
+- **(g)** any payment made by a company (within the meaning of the Companies Act 1993) to a director of the company under section 161 of the Companies Act 1993; or
 
 - **(h)** any retirement payment
 
@@ -102,11 +98,7 @@ but does not include—
 
 - **(d)** any payment (including holiday pay) if the chief executive considers that, but for the termination of the employment, it would have been paid as monetary remuneration of the person; or
 
-- **(e)** any payment made by a company to a director of the company under—
-
-  - **(i)** its articles of association, for a company registered under the Companies Act 1955; or
-
-  - **(ii)** section 161 of the Companies Act 1993, for a company registered under that Act; or
+- **(e)** any payment made by a company (within the meaning of the Companies Act 1993) to a director of the company under section 161 of the Companies Act 1993; or
 
 - **(f)** any payment from a superannuation fund or other similar payment
 
@@ -139,5 +131,7 @@ but does not include—
 - Section 80B *income* paragraph (ae): inserted, on 15 July 2013, by section 122 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 80B *redundancy payment* paragraph (f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80B *redundancy payment* paragraph (g): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 80B *retirement payment* paragraph (d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80B *retirement payment* paragraph (e): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 80B *specified income*: inserted, on 1 May 2005, by section 9(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).

@@ -17,4 +17,4 @@ A child disability allowance shall not be payable under this Act in addition to�
 - Section 39D(a): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39D(a): amended, on 1 April 1991, by section 9 of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 39D(c): replaced, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 39D(c): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 39D(c): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

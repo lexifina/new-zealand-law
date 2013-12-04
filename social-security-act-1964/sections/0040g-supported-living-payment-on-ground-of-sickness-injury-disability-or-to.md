@@ -6,7 +6,7 @@
 
   - **(a)** must comply with all obligations arising under section 60Q; and
 
-  - **(b)** if he or she is a person to whom section 60RA applies, must comply with the person's social obligations under section 60RA(3); and
+  - **(b)** if he or she is a person to whom section 60RA applies, must comply with the person's social obligations under section 60RA(3); and
 
   - **(c)** if he or she is a work-tested spouse or partner, must comply with the work test.
 

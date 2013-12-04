@@ -1,6 +1,6 @@
 # Section 88C: Jobseeker support: grounds of hardship
 
-- **(1)** The chief executive may grant jobseeker support under section 88B to a person who meets the criteria in section 88B(1) and (2) but who does not meet the other criteria in section 88B if—
+- **(1)** The chief executive may grant jobseeker support under section 88B to a person who meets the criteria in section 88B(1) and (2) but who does not meet the other criteria in section 88B if—
 
   - **(a)** the person is suffering hardship; and
 

@@ -4,13 +4,13 @@
 
 - **(2)** A determination under subsection (1) must be in respect of goods or services, or classes, descriptions, or kinds of goods or services, for all or any of the following (and for no other) purposes:
 
-  - **(a)** to meet additional expenses arising from a disability by way of a disability allowance, under section 69C(7B):
+  - **(a)** to meet additional expenses arising from a disability by way of a disability allowance, under section 69C(7B):
 
-  - **(b)** to satisfy the immediate needs of a beneficiary by way of an advance payment of a benefit under section 82(6) and (6A):
+  - **(b)** to satisfy the immediate needs of a beneficiary by way of an advance payment of a benefit under section 82(6) and (6A):
 
-  - **(c)** for supply of goods or services to a beneficiary by way of a redirection of some of the beneficiary's benefit payments, under section 82(6G):
+  - **(c)** for supply of goods or services to a beneficiary by way of a redirection of some of the beneficiary's benefit payments, under section 82(6G):
 
-  - **(d)** to meet particular needs of a person by way of special assistance under a welfare programme under section 124(1)(d), under section 124(1BB).
+  - **(d)** to meet particular needs of a person by way of special assistance under a welfare programme under section 124(1)(d), under section 124(1BB).
 
 - **(3)** The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **preferred supplier**) for the supply of specified goods or services (as defined in subsection (1))—
 
@@ -20,7 +20,7 @@
 
 - **(4)** **Goods or services**, in this section and in sections 69C(7B), 82(6AB) and (6G), and 124(1BB), includes goods and services.
 
-- **(5)** The Minister may, from time to time, give to the chief executive under section 5 general or special directions setting out transitional or savings provisions that apply—
+- **(5)** The Minister may, from time to time, give to the chief executive under section 5 general or special directions setting out transitional or savings provisions that apply—
 
   - **(a)** to persons receiving assistance under this Act in respect of goods or services that would be affected by a contract with a preferred supplier in respect of those goods or services; and
 

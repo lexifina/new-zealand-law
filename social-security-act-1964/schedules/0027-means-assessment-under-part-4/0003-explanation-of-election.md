@@ -4,4 +4,4 @@ The effect of making an election under clause 2 is that the person's applicable 
 
 ## History
 
-- Schedule 27 Part 1 clause 3: amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 27 Part 1 clause 3: amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).

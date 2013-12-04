@@ -36,7 +36,7 @@
 
 - Section 123B: replaced, on 1 July 2001, by section 41 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 123B(1)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 123B(1)(b)(i): replaced, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 123B(1)(b)(i): replaced, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 123B(2)(b): amended, on 15 July 2013, by section 61(20) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123B(3): amended, on 15 July 2013, by section 61(21) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123B(5)(a): amended, on 15 July 2013, by section 98(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
