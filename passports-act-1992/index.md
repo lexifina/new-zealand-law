@@ -13,6 +13,8 @@
 
 > Heading: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
 
+> Heading: inserted, on 5 December 2013, by section 4 of the Passports Amendment Act 2013 (2013 No 127).
+
 
 *Issue, renewal, and endorsement of passports*
 
@@ -71,6 +73,10 @@
 - [Section 27E: Cancellation of refugee travel document on grounds of national security](sections/0027e-cancellation-of-refugee-travel-document-on-grounds-of-national-securit.md)
 - [Section 27F: Retention of refugee travel document by Minister on other grounds](sections/0027f-retention-of-refugee-travel-document-by-minister-on-other-grounds.md)
 - [Section 27G: Delivery of recalled refugee travel document](sections/0027g-delivery-of-recalled-refugee-travel-document.md)
+
+*Cancellation of New Zealand travel document on death of holder*
+
+- [Section 27H: Death of holder of New Zealand travel document](sections/0027h-death-of-holder-of-new-zealand-travel-document.md)
 
 ### Part 2: Miscellaneous provisions
 
