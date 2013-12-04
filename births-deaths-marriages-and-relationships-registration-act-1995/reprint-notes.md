@@ -18,9 +18,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Passports Amendment Act 2013 (2013 No 127): section 5
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013
+
 Education Amendment Act 2013 (2013 No 34): section 43
 
-Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013
 
