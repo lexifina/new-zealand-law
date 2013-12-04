@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 9
+
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 65(2)–(4), 86, 97, 114, 129
