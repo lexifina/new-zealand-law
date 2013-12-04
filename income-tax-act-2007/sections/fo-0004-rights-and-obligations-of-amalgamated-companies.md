@@ -6,7 +6,7 @@
 
 ### Amalgamated company assuming rights, obligations, and liabilities
 
-- **(2)** For the tax year corresponding to the income year of amalgamation and all earlier tax years, the amalgamated company, under section 209G of the Companies Act 1955 or section 225 of the Companies Act 1993, or under this section in the case of an amalgamation of building societies,—
+- **(2)** For the tax year corresponding to the income year of amalgamation and all earlier tax years, the amalgamated company, under section 225 of the Companies Act 1993, or under this section in the case of an amalgamation of building societies,—
 
   - **(a)** must comply with the obligations of the amalgamating company under the Inland Revenue Acts; and
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section FO 4(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section FO 4(2): amended (with effect on 30 September 2010), on 29 August 2011, by section 47 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

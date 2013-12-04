@@ -4586,7 +4586,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** section 31 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
-- **(c)** section 19 of the Social Welfare (Transitional Provisions) Act 1990
+- **(c)** section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
 **portable veteran’s pension** means a veteran's pension paid or payable overseas under—
 
@@ -4594,7 +4594,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** section 74O of the War Pensions Act 1954; or
 
-- **(c)** section 19 of the Social Welfare (Transitional Provisions) Act 1990
+- **(c)** section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
 **portfolio allocation period**
 
@@ -7078,7 +7078,9 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *policyholder net loss*: repealed, on 1 July 2010, by section 557(153) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *policyholder unvested liabilities*: inserted, on 1 July 2010, by section 118(19) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *portable New Zealand superannuation*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *portable New Zealand superannuation* paragraph (c): amended, on 5 December 2013, by section 12(2)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 *portable veteran's pension*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *portable veteran's pension* paragraph (c): amended, on 5 December 2013, by section 12(2)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 *portfolio allocation period*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *portfolio calculation period*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *portfolio class fraction*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

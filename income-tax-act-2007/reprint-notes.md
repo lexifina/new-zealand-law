@@ -18,6 +18,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 12
+
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52):

@@ -120,7 +120,7 @@
 
     - **(i)** the issuer has been discharged from making all remaining payments under that financial arrangement without fully adequate consideration; or
 
-    - **(ii)** the issuer has been released from making all remaining payments under that financial arrangement by the operation of the Insolvency Act 2006 or the Companies Act 1955 or the Companies Act 1993 or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
+    - **(ii)** the issuer has been released from making all remaining payments under that financial arrangement by the operation of the Insolvency Act 2006 or the Companies Act 1993 or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
 
     - **(iii)** all of the remaining payments under the financial arrangement have become irrecoverable or unenforceable by action through the lapse of time; or
 
@@ -131,3 +131,4 @@
 ## History
 
 - Section EZ 38(6)(a)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 197(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 38(8)(d)(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

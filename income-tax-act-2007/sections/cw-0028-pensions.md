@@ -22,7 +22,7 @@
 
     - **(i)** a monetary benefit paid under that Act; or
 
-    - **(ii)** a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the Social Welfare (Transitional Provisions) Act 1990:
+    - **(ii)** a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
 
   - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964.
 
@@ -31,5 +31,6 @@
 ## History
 
 - Section CW 28(2)(a)(i): amended, on 17 July 2013, by section 15(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28(2)(a)(ii): amended, on 5 December 2013, by section 12(2)(a) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section CW 28(2)(b): amended, on 17 July 2013, by section 15(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 28 list of defined terms *income-tested benefit*: repealed, on 17 July 2013, by section 15(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
