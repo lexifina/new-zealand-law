@@ -64,9 +64,7 @@
 
   **State housing liabilities** means all liabilities of the Crown relating to State housing land within the meaning of section 2(1) of the Housing Act 1955
 
-  **statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to section 15
-
-  **subsidiary** has the same meaning as in section 158 of the Companies Act 1955.
+  **statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to section 15.
 
 - **(2)** In this Act, a reference to **transfer**, **authorise**, or **grant** includes entering into an agreement to transfer, authorise, or grant, as the case may be.
 
@@ -83,4 +81,5 @@
 - Section 2(1) *responsible Minister*: repealed, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) *rules*: repealed, on 28 November 2013, by section 4(2) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *shareholding Ministers*: repealed, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) *subsidiary*: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(4): inserted, on 28 November 2013, by section 4(3) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
