@@ -44,9 +44,9 @@
 
   - **(b)** does not include—
 
-    - **(i)** any company within the meaning of the Companies Act 1955 or the Companies Act 1993, as the case may be, that is, for the purposes of the Companies Act 1955 or the Companies Act 1993, a subsidiary of any company or body corporate incorporated outside New Zealand; or
+    - **(i)** any company within the meaning of the Companies Act 1993 that is, for the purposes of that Act, a subsidiary of any body corporate incorporated outside New Zealand; or
 
-    - **(ii)** any company within the meaning of the Companies Act 1955 or the Companies Act 1993, as the case may be, or building society, in which—
+    - **(ii)** any company within the meaning of the Companies Act 1993, or building society, in which—
 
       - **(A)** 25% or more of any class of shares is held by any overseas person or overseas persons; or
 
@@ -85,5 +85,7 @@
 - Section 2(1) *advisory panel*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 2(1) *Deputy Inspector-General*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 2(1) *Intelligence and Security Committee*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 2(1) *New Zealand person* paragraph (b)(i): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *New Zealand person* paragraph (b)(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *overseas person*: amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
