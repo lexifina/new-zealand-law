@@ -18,6 +18,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 27
+
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Game Animal Council Act 2013 (2013 No 98): section 41(2)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4

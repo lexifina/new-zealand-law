@@ -406,7 +406,7 @@ New Zealand 1990 Commission
 
 New Zealand Antarctic Institute
 
-New Zealand Artificial Limb Board
+New Zealand Artificial Limb Service
 
 New Zealand Blood Service
 
@@ -482,11 +482,11 @@ Quotable Value Limited
 
 Radio New Zealand Limited
 
-Related companies of Crown Research Institutes (within the meaning of section 2(3))
+Related companies of Crown Research Institutes (within the meaning of section 2(2)(a))
 
-Related companies of district health boards (within the meaning of section 2(4))
+Related companies of district health boards (within the meaning of section 2(2)(b))
 
-Related companies of State enterprises (within the meaning of section 2(2))
+Related companies of State enterprises (within the meaning of section 2(2)(c))
 
 Retirement Commissioner
 
@@ -856,6 +856,8 @@ Vice-Chancellors Committee
 
 > Schedule 1 Part 2 New Zealand Artificial Limb Board: inserted, on 1 April 1990, by section 40(b) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
+> Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by section 27 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+
 > Schedule 1 Part 2 New Zealand Blood Service: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 > Schedule 1 Part 2 New Zealand Conservation Authority: inserted, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -986,15 +988,21 @@ Vice-Chancellors Committee
 
 > Schedule 1 Part 2 Rehabilitation Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Related companies of Crown health enterprises (within the meaning of section 2(4)): repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+> Schedule 1 Part 2 Related companies of Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 
-> Schedule 1 Part 2 Related companies of Crown Research Institutes (within the meaning of section 2(3)): inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+> Schedule 1 Part 2 Related companies of Crown Research Institutes: inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
 
-> Schedule 1 Part 2 Related companies of district health boards (within the meaning of section 2(4)): inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+> Schedule 1 Part 2 Related companies of Crown Research Institutes: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 
-> Schedule 1 Part 2 Related companies of hospital and health services (within the meaning of section 2(4)): repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+> Schedule 1 Part 2 Related companies of district health boards: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
-> Schedule 1 Part 2 Related companies of State enterprises (within the meaning of section 2(2)): inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
+> Schedule 1 Part 2 Related companies of district health boards: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+
+> Schedule 1 Part 2 Related companies of hospital and health services: repealed, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+> Schedule 1 Part 2 Related companies of State enterprises: inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
+
+> Schedule 1 Part 2 Related companies of State enterprises: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 
 > Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
