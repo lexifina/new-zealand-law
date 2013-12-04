@@ -31,7 +31,7 @@
 - [Section 22: Appointment of deputies of certain officers](sections/0022-appointment-of-deputies-of-certain-officers.md)
 - [Section 23: Judicial notice of certain seals, appointments, and signatures](sections/0023-judicial-notice-of-certain-seals-appointments-and-signatures.md)
 - [Section 24: Trustee company may evidence and register dealings in land when acting in different capacities](sections/0024-trustee-company-may-evidence-and-register-dealings-in-land-when-acting.md)
-- [Section 25: Charges created by trustee companies in a fiduciary capacity](sections/0025-charges-created-by-trustee-companies-in-a-fiduciary-capacity.md)
+- [Section 25: Charges created by trustee companies in a fiduciary capacity](sections/0025-charges-created-by-trustee-companies-in-a-fiduciary-capacity.md) *(repealed)*
 - [Section 26: Registration of shares](sections/0026-registration-of-shares.md)
 - [Section 27: Sale of goods by auction](sections/0027-sale-of-goods-by-auction.md)
 - [Section 28: Conditions on which tenant for life may be allowed into possession](sections/0028-conditions-on-which-tenant-for-life-may-be-allowed-into-possession.md)

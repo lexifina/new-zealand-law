@@ -1,3 +1,7 @@
 # Section 25: Charges created by trustee companies in a fiduciary capacity
 
-Section 102 of the Companies Act 1955 shall not apply to any charge on any real or personal property created by a trustee company in a fiduciary capacity.
+*[repealed]*
+
+## History
+
+- Section 25: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
