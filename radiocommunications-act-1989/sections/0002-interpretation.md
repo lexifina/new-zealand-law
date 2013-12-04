@@ -108,7 +108,7 @@
 
   **radio licence** means a licence granted or deemed to have been granted under Part 13
 
-  **Radio New Zealand** means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 to be known as Radio New Zealand Limited in accordance with section 19 of that Act; and includes any subsidiary of that company within the meaning of sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be
+  **Radio New Zealand** means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 to be known as Radio New Zealand Limited in accordance with section 19 of that Act; and includes any subsidiary of that company within the meaning of section 5 of the Companies Act 1993
 
   **radio receiver** means apparatus designed to receive radio waves for the purpose of radiocommunications
 
@@ -170,6 +170,7 @@
 - Section 2(1) *inappropriate receiver*: inserted, on 31 October 2006, by section 5(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *infringement offence*: substituted, on 31 October 2006, by section 5(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *interference*: substituted, on 31 October 2006, by section 5(4) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) *Radio New Zealand*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *record of management rights*: substituted, on 31 October 2006, by section 5(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Radiocommunications Amendment Act 2007 (2007 No 75).
 - Section 2(1) *Secretary*: substituted, on 31 October 2006, by section 5(6) of the Radiocommunications Amendment Act 2006 (2006 No 54).
