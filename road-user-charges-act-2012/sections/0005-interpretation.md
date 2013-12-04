@@ -120,7 +120,7 @@
 
   **owner** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-  **permit** means a permit issued by a road controlling authority under section 5 of Part 1 of the VDAM Rule 2002
+  **permit** means a permit issued by a road controlling authority under section 5 of Part 1 of the VDAM Rule 2002 for a RUC vehicle that exceeds the mass limits prescribed in section 4 of that rule
 
   **petrol**—
 
@@ -240,3 +240,7 @@
   **working day** means a day of the week except a Saturday, Sunday, or a public holiday (as specified in the Holidays Act 2003).
 
 - **(2)** For the purposes of this Act, a trailer (whether attached to another motor vehicle or not) must be treated as a separate RUC vehicle, except for the purpose of issuing an additional licence.
+
+## History
+
+- Section 5(1) *permit*: amended, on 5 December 2013, by section 4 of the Road User Charges Amendment Act 2013 (2013 No 130).

@@ -18,7 +18,7 @@
 
   - **(a)** cover the difference between—
 
-    - **(i)** the RUC vehicle's maximum allowable mass under section 4.5(1) of Part 1 of the VDAM Rule 2002; and
+    - **(i)** the maximum allowable mass under section 4.5(1) of Part 1 of the VDAM Rule 2002 for the RUC vehicle and any trailers towed by the RUC vehicle; and
 
     - **(ii)** the maximum mass specified in the permit under which the RUC vehicle is operating; and
 
@@ -31,3 +31,7 @@
   - **(a)** in the case of an individual, to a fine not exceeding $3,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $15,000.
+
+## History
+
+- Section 12(4)(a)(i): replaced, on 5 December 2013, by section 5 of the Road User Charges Amendment Act 2013 (2013 No 130).
