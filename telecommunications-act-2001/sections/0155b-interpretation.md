@@ -30,7 +30,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(a)** a person who has a freehold or a leasehold interest in that part of the complex:
 
-- **(b)** any body corporate under the Unit Titles Act 1972 or the registered proprietor of the complex to which the unit plan relates:
+- **(b)** any body corporate under the Unit Titles Act 2010 or the registered proprietor of the complex to which the unit plan relates:
 
 - **(c)** any other person who has a legal right to grant access to the building or to approve the performance of work in the building
 
@@ -41,3 +41,4 @@ In this subpart, unless the context otherwise requires,—
 ## History
 
 - Section 155B: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 155B *owner* paragraph (b): amended, on 5 December 2013, by section 6 of the Telecommunications Amendment Act 2013 (2013 No 136).

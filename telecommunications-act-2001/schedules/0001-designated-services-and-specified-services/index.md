@@ -1,139 +1,5 @@
 # Schedule 1: Designated services and specified services
 
-*Made under ss 4, 5, 10, 19, 29, 45, 46, 49(a), 52(a), 66–68*
-
-### Part 1: Preliminary
-
-### Subpart 1: Interpretation and application provisions
-
-## 1: Interpretation
-
-In this schedule, unless the context otherwise requires,—
-
-**actual costs saved** means the net costs saved by supplying the service on a wholesale rather than a retail basis to the access seeker
-
-**avoided costs saved** means the difference in the access provider's costs between supplying the service on a wholesale basis only and supplying the service on both a wholesale and retail basis, including a share of retail-specific fixed costs
-
-**Chorus's local telephone exchange** means a local telephone exchange (or equivalent facility) where Chorus's local loop network terminates, whether that local telephone exchange is owned and operated by Chorus or by any other person
-
-**fixed telecommunications network** means—
-
-- **(a)** any lines between a user's premises and the local telephone exchange or equivalent facility:
-
-- **(b)** any fixed PSTN:
-
-- **(c)** any telecommunications links between fixed PSTNs:
-
-- **(d)** any fixed PDN:
-
-- **(e)** any telecommunications links between fixed PDNs:
-
-- **(f)** any value-added telecommunications services associated with telecommunications services provided by those assets
-
-**forward-looking common costs**—
-
-- **(a)** means those costs efficiently incurred by the service provider in providing the service that are not directly attributable to providing an additional unit to that service; but
-
-- **(b)** does not include any costs incurred by the service provider in relation to a TSO instrument
-
-**geographically averaged price** means a price that is calculated as an average of all geographically non-averaged prices for a designated service throughout the geographical extent of New Zealand
-
-**local loop network** means that part of Chorus's copper network that connects the end-user's building (or, where relevant, the building's distribution frame) to the handover point in Chorus's local telephone exchange (including where it passes through a distribution cabinet) or distribution cabinet (or equivalent facility)
-
-**third generation cellular telephone network** means a cellular telephone network based on the IMT 2000 set of radio technology standards as recognised by the International Telecommunication Union
-
-**TSLRIC**, in relation to a telecommunications service,—
-
-- **(a)** means the forward-looking costs over the long run of the total quantity of the facilities and functions that are directly attributable to, or reasonably identifiable as incremental to, the service, taking into account the service provider's provision of other telecommunications services; and
-
-- **(b)** includes a reasonable allocation of forward-looking common costs.
-
-> Schedule 1 clause 1 *Chorus's local telephone exchange*: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-
-> Schedule 1 clause 1 *geographically averaged price*: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-
-> Schedule 1 clause 1 *local loop network*: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-
-## 2: Application of Baumol-Willig rule
-
-- **(1)** To avoid doubt, the Baumol-Willig rule does not apply in respect of any applicable initial pricing principle or any applicable final pricing principle that provides for a forward-looking cost-based pricing method as a possible pricing principle.
-
-- **(2)** For the purposes of subclause (1), the **Baumol-Willig rule** means the pricing rule known as the Baumol-Willig rule as referred to in *Telecom Corporation of New Zealand Ltd v Clear Communications Ltd* (1994) 6 TCLR 138, PC.
-
-## 3: Application of retail price minus avoided costs saved pricing principle
-
-- **(1)** In relation to a telecommunications service, in applying an applicable initial pricing principle or an applicable final pricing principle that takes a retail price for the service and subtracts any avoided costs saved by the applicable access provider of the service, the applicable access provider is not entitled to recover any of the following things in respect of those costs that form part of the avoided costs saved associated with its retail operations:
-
-  - **(a)** inefficiencies in the provision of the service giving rise to higher costs:
-
-  - **(b)** profits in excess of what would represent a reasonable return (including reasonable profit) on capital invested.
-
-- **(2)** Subclause (1) is for the avoidance of doubt.
-
-## 4: Application of pricing principles for designated interconnection access services
-
-In applying an applicable initial pricing principle or an applicable final pricing principle, the Commission may choose different pricing principles for different call types of voice and data calls (including dial-up Internet data calls) or calls with significantly different characteristics for designated interconnection access services.
-
-## 4A: Application of pricing principles for Chorus’s unbundled copper local loop network and Chorus’s unbundled bitstream access
-
-In applying the initial pricing principle or the final pricing principle for the following designated services, the Commission must determine a geographically averaged price:
-
-- **(a)** Chorus's unbundled bitstream access service:
-
-- **(b)** Chorus's unbundled copper local loop network service.
-
-> Schedule 1 clause 4A: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-
-## 4B: Application of pricing principles for designated access services
-
-In applying an applicable initial pricing principle or an applicable final pricing principle, the Commission must ensure that an access provider of a designated service does not recover costs that the access provider is recovering in the price of a designated or specified service provided under a determination prepared under section 27 or 30M or a designated or specified service provided on commercial terms.
-
-> Schedule 1 clause 4B: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 68 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-
-### Subpart 2: Standard access principles for designated access services and specified services
-
-## 5: Standard access principles for designated access services and specified services
-
-The following standard access principles apply to designated access services and specified services:
-
-- **(a)** *principle 1*: the access provider must provide the service to the access seeker in a timely manner:
-
-- **(b)** *principle 2*: the service must be supplied to a standard that is consistent with international best practice:
-
-- **(c)** *principle 3:* the access provider must provide the service on terms and conditions (excluding price) that are consistent with those terms and conditions on which the access provider provides the service to itself:
-
-- **(d)** *principle 4*: the access provider must, if requested, provide an access seeker with information about a designated access service or specified service at the same level of detail, and within the same time frame, that the access provider would provide that information had it been requested by one of its own business units.
-
-> Schedule 1 clause 5(d): added, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-## 6: Limits on application of standard access principles set out in clause 5
-
-- **(1)** Principles 1 to 4 set out in clause 5 are limited by the following factors:
-
-  - **(a)** reasonable technical and operational practicability having regard to the access provider's network:
-
-  - **(b)** network security and safety:
-
-  - **(c)** existing legal duties on the access provider to provide a defined level of service to users of the service:
-
-  - **(d)** the inability, or likely inability, of the access seeker to comply with any reasonable conditions on which the service is supplied:
-
-  - **(e)** any request for a lesser standard of service from an access seeker.
-
-- **(2)** Principle 4 set out in clause 5—
-
-  - **(a)** does not extend to any information about identifiable individual customers of the access provider; and
-
-  - **(b)** is subject to the requirement that any confidential information provided to the access seeker, in accordance with that principle, must be kept confidential to that access seeker.
-
-> Schedule 1 clause 6(1): amended, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-> Schedule 1 clause 6(2): added, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-### Part 2: Designated services
-
-### Subpart 1: Designated access services
-
 | *Interconnection with a fixed PSTN* |  |  |
 | --- | --- | --- |
 | *Description of service:* |  | Origination and termination (and their associated functions) of voice and data calls (including dial-up Internet calls) on a fixed PSTN |
@@ -147,7 +13,7 @@ The following standard access principles apply to designated access services and
 | *Requirement referred to in section 45 for final pricing principle:* |  | If TSLRIC is the final pricing principle, the Commission must, by notice in writing, require the access provider to calculate the price payable for the service in accordance with TSLRIC and any regulations relating to that principle not later than the time specified in the notice |
 | *Additional matters that must be considered regarding application of section 18:* |  | In applying the initial pricing principle and final pricing principle, the Commission must consider—aincentives to terminate dial-up Internet traffic and other similar one-way traffic streams must be efficient; andbthe effect of any obligation under the TSO instrument to provide price-capped unlimited calls |
 | *Retail services offered by means of a fixed telecommunications network* |  |  |
-| *Description of service applicable before the expiry of 3 years from separation day*: |  | A retail service that satisfies both of the following:aany of the following:ia non-price-capped local access and calling service; oriia non-price-capped retail service (and its associated functions) supplying an access and calling service in a different form to the service described in subparagraph (i) (and including, for the avoidance of doubt, a service supplying ISDN digital access, or Centrex-based access or facsimile); or iiia value-added non-price-capped retail service that is supplied in conjunction with a service described in subparagraph (i) or (ii) above or a price-capped residential local access and calling service; andba retail service offered by Telecom to end-users by means of a fixed telecommunications network in the following markets:iall markets in which Telecom faces limited, or is likely to face lessened, competition for that service:iiall, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
+| *Description of service applicable before the expiry of 3 years from separation day*: |  | A retail service that satisfies both of the following:aany of the following:ia non-price-capped local access and calling service; oriia non-price-capped retail service (and its associated functions) supplying an access and calling service in a different form to the service described in subparagraph (i) (and including, for the avoidance of doubt, a service supplying ISDN digital access, or Centrex-based access or facsimile); oriiia value-added non-price-capped retail service that is supplied in conjunction with a service described in subparagraph (i) or (ii) above or a price-capped residential local access and calling service; andba retail service offered by Telecom to end-users by means of a fixed telecommunications network in the following markets:iall markets in which Telecom faces limited, or is likely to face lessened, competition for that service:iiall, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
 | *Description of service applicable after the expiry of 3 years from separation day*: |  | A retail service that satisfies both of the following:aeither of the following:ia non-price-capped retail service (and its associated functions) supplying an access and calling service in a different form to a local access and calling service (and including, for the avoidance of doubt, a service supplying ISDN digital access, or Centrex-based access or facsimile); oriia value-added non-price-capped retail service that is supplied in conjunction with a service described in subparagraph (i) above or a local access and calling service; andba retail service offered by Telecom to end-users by means of a fixed telecommunications network in the following markets:iall markets in which Telecom faces limited, or is likely to face lessened, competition for that service:iiall, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
 | *Access provider:* |  | Telecom |
 | *Access seeker:* |  | A service provider who seeks access to the service |
@@ -195,7 +61,7 @@ The following standard access principles apply to designated access services and
 | *Limits on access principles*: |  | The limits set out in clause 6 and the additional limit that Chorus is only required to provide access to the trunk side of the first data switch or equivalent facility (for which purpose a DSLAM is not an equivalent facility) |
 | *Initial pricing principle applicable before the expiry of 3 years from separation day*: |  | Retail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount benchmarked against discounts in comparable countries that apply retail price minus avoided costs saved pricing in respect of the servicePlus, if no person is also purchasing a local access and calling service from Telecom in relation to the relevant subscriber line, all or any of the costs of Chorus's local loop network that would usually be recovered by Telecom from an end-user of its local access and calling service, as determined by benchmarking against comparable countries (unless the Commission considers that the price already takes into account all of the relevant costs) |
 | *Initial pricing principle applicable after the expiry of 3 years from separation day*: |  | The price for the designated access service entitled Chorus's unbundled copper local loop network plus benchmarking additional costs incurred in providing the unbundled bitstream access service against prices in comparable countries that use a forward-looking cost-based pricing method |
-| *Final pricing principle applicable before the expiry of 3 years from separation day*: |  | Either—aretail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising avoided costs saved, in a case where Chorus faces limited, or is likely to face lessened, competition in a relevant market; or bretail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising actual costs saved, in a case where Chorus does not face limited, or lessened, competition in a relevant marketPlus, in either case, if no person is also purchasing a local access and calling service from Telecom in relation to the relevant subscriber line, all or any of the costs of Chorus's local loop network that would usually be recovered by Telecom from an end-user of its local access and calling service, as determined by identifying the relevant costs (unless the Commission considers that the price already takes into account all of the relevant costs) |
+| *Final pricing principle applicable before the expiry of 3 years from separation day*: |  | Either—aretail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising avoided costs saved, in a case where Chorus faces limited, or is likely to face lessened, competition in a relevant market; orbretail price (as imputed by the Commission, having regard to the price of any other digital subscriber line enabled service, including the imputed price of any such service offered as part of a bundle of retail services) minus a discount comprising actual costs saved, in a case where Chorus does not face limited, or lessened, competition in a relevant marketPlus, in either case, if no person is also purchasing a local access and calling service from Telecom in relation to the relevant subscriber line, all or any of the costs of Chorus's local loop network that would usually be recovered by Telecom from an end-user of its local access and calling service, as determined by identifying the relevant costs (unless the Commission considers that the price already takes into account all of the relevant costs) |
 | *Final pricing principle applicable after the expiry of 3 years from separation day*: |  | The price for Chorus’s unbundled copper local loop network plus TSLRIC of additional costs incurred in providing the unbundled bitstream access service |
 | *Requirement referred to in section 45 or final pricing principle*: |  | Nil |
 | *Additional matters that must be considered regarding application of section 18*: |  | The Commission must consider relativity between this service and Chorus’s unbundled copper local loop network service (to the extent that terms and conditions have been determined for that service) |
@@ -283,8 +149,6 @@ The following standard access principles apply to designated access services and
 
 > Schedule 1 Part 2 subpart 1: amended, on 23 September 2010, by clause 3 of the Telecommunications (Mobile Termination Access Services) Order 2010 (SR 2010/262).
 
-### Subpart 2: Designated multinetwork services
-
 | *Local telephone number portability service* |  |  |
 | --- | --- | --- |
 | *Description of service:* |  | A service that enables an end-user of a fixed telephone network service to change providers of that service but to retain the same telephone number within a local calling area |
@@ -300,7 +164,7 @@ The following standard access principles apply to designated access services and
 | *Description of service:* |  | A service that enables an end-user of a national toll-free telephone service to change providers of that service but to retain the same telephone number (including the same national toll-free access code) |
 | *Conditions:* |  | Nil |
 | *Access provider:* |  | Every person who operates—aa PSTN to which numbers have been allocated; andba telephone service that relates to that number portability service |
-| *Access seeker:* |  | Any person who—aoperates a PSTN to which numbers have been allocated; and boperates a telephone service that relates to that number portability service; and cseeks access to that number portability service |
+| *Access seeker:* |  | Any person who—aoperates a PSTN to which numbers have been allocated; andboperates a telephone service that relates to that number portability service; andcseeks access to that number portability service |
 | *Telecom's fixed PSTN to mobile carrier pre-selection service* |  |  |
 | *Description of service:* |  | A service that enables an end-user who makes a telephone call originating on Telecom's fixed PSTN to an end-user on a cellular telephone network to use a service provider other than Telecom for a part of the fixed network segment of the telephone call without having to enter an additional number or prefix |
 | *Conditions:* |  | Nil |
@@ -326,8 +190,6 @@ The following standard access principles apply to designated access services and
 > Schedule 1 *Telecom's unbundled copper local loop network backhaul (telephone exchange to interconnect point)*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 > Schedule 1 *Telecom's unbundled copper local loop network co-location*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-### Part 3: Specified services
 
 | *National Roaming* |  |  |
 | --- | --- | --- |
@@ -356,3 +218,36 @@ The following standard access principles apply to designated access services and
 | *Additional matters that must be considered regarding application of section 18:* |  | Nil |
 
 > Schedule 1 *National Roaming*: substituted, on 11 September 2008, by clause 3 of the Telecommunications (National Roaming) Order 2008 (SR 2008/251).
+
+*Made under ss 4, 5, 10, 19, 29, 45, 46, 49(a), 52(a), 66–68*
+
+## Contents
+
+
+### Part 1: Preliminary
+
+
+#### Subpart 1: Interpretation and application provisions
+
+- [Clause 1: Interpretation](0001-interpretation.md)
+- [Clause 2: Application of Baumol-Willig rule](0002-application-of-baumol-willig-rule.md)
+- [Clause 3: Application of retail price minus avoided costs saved pricing principle](0003-application-of-retail-price-minus-avoided-costs-saved-pricing-principl.md)
+- [Clause 4: Application of pricing principles for designated interconnection access services](0004-application-of-pricing-principles-for-designated-interconnection-acces.md)
+- [Clause 4A: Application of pricing principles for Chorus’s unbundled copper local loop network and Chorus’s unbundled bitstream access](0004a-application-of-pricing-principles-for-choruss-unbundled-copper-local-l.md)
+- [Clause 4B: Application of pricing principles for designated access services](0004b-application-of-pricing-principles-for-designated-access-services.md)
+
+#### Subpart 2: Standard access principles for designated access services and specified services
+
+- [Clause 5: Standard access principles for designated access services and specified services](0005-standard-access-principles-for-designated-access-services-and-specifie.md)
+- [Clause 6: Limits on application of standard access principles set out in clause 5](0006-limits-on-application-of-standard-access-principles-set-out-in-clause.md)
+
+### Part 2: Designated services
+
+
+#### Subpart 1: Designated access services
+
+
+#### Subpart 2: Designated multinetwork services
+
+
+### Part 3: Specified services

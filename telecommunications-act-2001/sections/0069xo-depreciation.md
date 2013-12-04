@@ -1,6 +1,6 @@
 # Section 69XO: Depreciation
 
-- **(1)** For the purposes of the Income Tax Act 2007, for a designated asset (the *asset*) that is depreciable property,—
+- **(1)** For the purposes of the Income Tax Act 2007, for a designated asset (the **asset**) that is depreciable property,—
 
   - **(a)** the relevant Telecom company has a deduction for an amount of depreciation loss for the period beginning on the first day of the vesting year and ending on the day before the appointed day:
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 69XO: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69XO: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of the Income Tax Act 2007,––
 
-  - **(a)** for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under section EA 3 of that Act (the *unexpired portion*) for expenditure connected with the designated assets and liabilities, calculated by applying section EA 3(4) to (7) of that Act as if the day before the appointed day were the end of an income year:
+  - **(a)** for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under section EA 3 of that Act (the **unexpired portion**) for expenditure connected with the designated assets and liabilities, calculated by applying section EA 3(4) to (7) of that Act as if the day before the appointed day were the end of an income year:
 
   - **(b)** the relevant Telecom company has, for the vesting year, income under section CH 2 of that Act for the unexpired portion described in paragraph (a):
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 69XR: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69XR: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
