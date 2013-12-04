@@ -38,7 +38,7 @@ In this Act, unless the context otherwise requires,—
 
 **airport authority** means a local authority for the time being authorised under section 3 to establish, maintain, operate, or manage an airport; and includes any person or association of persons authorised under subsection (3) of that section to exercise the powers of a local authority
 
-**airport company** means a company registered under the Companies Act 1955 or the Companies Act 1993, as the case may be, that is for the time being authorised under section 3(3) to exercise the functions of a local authority under that section
+**airport company** means a company registered under the Companies Act 1993 that is for the time being authorised under section 3(3) to exercise the functions of a local authority under that section
 
 **charge** includes a fee or due and also includes rent payable under any lease
 
@@ -91,6 +91,7 @@ but does not include the provision of any space for retail activities
 - Section 2 *aircraft and freight activities*: inserted, on 26 November 1997, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 *airfield activities*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 *airport company*: replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 *airport company*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *charge*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 *debt security*: inserted, on 18 December 1986, by section 2 of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 2 *equity security*: inserted, on 18 December 1986, by section 2 of the Airport Authorities Amendment Act 1986 (1986 No 128).

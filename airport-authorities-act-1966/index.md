@@ -12,8 +12,8 @@
 - [Section 3AA: Provisions relating to holding of securities by Minister](sections/0003aa-provisions-relating-to-holding-of-securities-by-minister.md)
 - [Section 3B: Accounts and annual report](sections/0003b-accounts-and-annual-report.md) *(repealed)*
 - [Section 3BA: Airport companies to disclose aircraft related charges](sections/0003ba-airport-companies-to-disclose-aircraft-related-charges.md)
-- [Section 3C: Powers of airport companies under Companies Acts not affected](sections/0003c-powers-of-airport-companies-under-companies-acts-not-affected.md)
-- [Section 3CA: Application of Companies Act 1955 to airport companies](sections/0003ca-application-of-companies-act-1955-to-airport-companies.md)
+- [Section 3C: Powers of airport companies under Companies Act 1993 not affected](sections/0003c-powers-of-airport-companies-under-companies-act-1993-not-affected.md)
+- [Section 3CA: Application of Companies Act 1955 to airport companies](sections/0003ca-application-of-companies-act-1955-to-airport-companies.md) *(repealed)*
 - [Section 3D: Airports operated by airport authorities which are not local authorities to be public works, etc](sections/0003d-airports-operated-by-airport-authorities-which-are-not-local-authoriti.md)
 - [Section 4: Additional powers of airport authorities](sections/0004-additional-powers-of-airport-authorities.md)
 - [Section 4A: Charges](sections/0004a-charges.md)

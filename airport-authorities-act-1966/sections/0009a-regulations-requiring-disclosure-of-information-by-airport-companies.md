@@ -6,7 +6,7 @@
 
   - **(b)** the company (as defined in section 2 of the Wellington Airport Act 1990) that operates Wellington International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport):
 
-  - **(c)** the airport company (as defined in section 2 of the Airport Authorities Act 1966) that operates Christchurch International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport).
+  - **(c)** the airport company (as defined in section 2 of this Act) that operates Christchurch International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport).
 
 - **(1AAB)** After the end of that day, this section does not apply to that company, and references in this section to every airport company are references to every company other than that company.
 
