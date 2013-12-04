@@ -16,7 +16,9 @@ Section 18 of the Legislation Act 2012 provides that this reprint, published in 
 Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 5: Amendments incorporated in this reprint
+### 4: Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): section 14
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 

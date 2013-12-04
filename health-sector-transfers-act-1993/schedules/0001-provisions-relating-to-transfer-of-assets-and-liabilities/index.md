@@ -17,6 +17,6 @@
 - [Clause 11: Land certification](0011-land-certification.md)
 - [Clause 12: Certification of easements](0012-certification-of-easements.md)
 - [Clause 13: Orders in Council relating to transfer of assets and liabilities](0013-orders-in-council-relating-to-transfer-of-assets-and-liabilities.md)
-- [Clause 14: Shares issued for non-cash consideration](0014-shares-issued-for-non-cash-consideration.md)
+- [Clause 14: Shares issued for non-cash consideration](0014-shares-issued-for-non-cash-consideration.md) *(repealed)*
 - [Clause 15: Transfer without consideration](0015-transfer-without-consideration.md)
 - [Clause 16: Delegations](0016-delegations.md)
