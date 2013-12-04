@@ -2,7 +2,7 @@
 
 - **(1)** The AML/CFT supervisors are as follows:
 
-  - **(a)** for banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
+  - **(a)** for registered banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
 
   - **(b)** for issuers of securities, trustee companies, futures dealers, collective investment schemes, brokers, and financial advisers, the Financial Markets Authority is the relevant AML/CFT supervisor:
 
@@ -26,4 +26,5 @@
 
 ## History
 
+- Section 130(1)(a): amended, on 5 December 2013, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 130(1)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

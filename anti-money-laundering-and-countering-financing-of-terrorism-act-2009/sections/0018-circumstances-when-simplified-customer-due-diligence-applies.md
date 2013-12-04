@@ -6,7 +6,7 @@
 
   - **(b)** one of the customers specified in subsection (2) conducts an occasional transaction through the reporting entity; or
 
-  - **(c)** a customer conducts a transaction or provides a product or service specified in regulations through the reporting entity.
+  - **(c)** a customer conducts a transaction or obtains a product or service specified in regulations through the reporting entity.
 
 - **(2)** The following are customers for the purposes of subsection (1):
 
@@ -29,3 +29,7 @@
   - **(b)** the reporting entity has conducted one of the specified types of customer due diligence on the customer in accordance with this Act and regulations (if any).
 
 - **(4)** For the avoidance of doubt, nothing in this subpart requires identification or verification of identity of a beneficial owner of a customer in respect of whom a reporting entity may conduct simplified customer due diligence.
+
+## History
+
+- Section 18(1)(c): amended, on 5 December 2013, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).

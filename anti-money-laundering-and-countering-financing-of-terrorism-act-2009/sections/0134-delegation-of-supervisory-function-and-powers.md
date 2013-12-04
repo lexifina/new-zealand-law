@@ -4,7 +4,7 @@
 
   - **(a)** its function under section 131(d) of investigating the reporting entities it supervises:
 
-  - **(b)** its powers under section 132(2)(a) and (b), for the purpose only of performing the function of investigation under section 131(b).
+  - **(b)** its powers under section 132(2)(a) and (b), for the purpose only of performing the function of investigation under section 131(d).
 
 - **(2)** A delegation under subsection (1)—
 
@@ -21,3 +21,7 @@
   - **(b)** must disclose to the AML/CFT supervisor and manage appropriately any conflict of interest that might arise in relation to the performance of the function or exercise of the power; and
 
   - **(c)** must not disclose any information obtained under subsection (1) other than to the AML/CFT supervisor.
+
+## History
+
+- Section 134(1)(b): amended, on 5 December 2013, by section 10 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).

@@ -202,7 +202,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** the Reserve Bank, the Parliamentary Counsel Office, the New Zealand Police, and the New Zealand Security Intelligence Service; or
 
-- **(d)** any international counterpart of the entities in paragraphs (a) to (c)
+- **(d)** any overseas country's counterpart of any of the entities in paragraphs (a) to (c)
 
 **identity information** means information obtained under sections 15, 19, 23, and 27(1) and (2) and any other information relating to identity prescribed by sections 29(2)(g) and 30(b)
 
@@ -222,7 +222,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** any offence under section 143B of the Tax Administration Act 1994; or
 
-  - **(iv)** any serious offence (within the meaning of section 243(1) of the Crimes Act 1961)
+  - **(iv)** any serious offence (within the meaning of section 243(1) of the Crimes Act 1961):
 
 - **(c)** the enforcement of the Proceeds of Crime Act 1991 or the Criminal Proceeds (Recovery) Act 2009:
 
@@ -388,4 +388,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 *designated business group* paragraph (d)(v): amended, on 12 December 2012, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
 - Section 5 *financial institution* paragraph (a)(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 5 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

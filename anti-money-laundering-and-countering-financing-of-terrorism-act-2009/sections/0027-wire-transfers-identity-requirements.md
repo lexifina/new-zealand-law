@@ -30,6 +30,10 @@
 
   - **(b)** consider whether the wire transfers constitute a suspicious transaction.
 
-- **(6)** Any information obtained by a reporting entity that is an intermediary institution must be maintained by that reporting entity with the wire transfer accompanying the information.
+- **(6)** Any information about the originator obtained by a reporting entity that is an intermediary institution must be provided by that reporting entity to the beneficiary institution as soon as practicable.
 
 - **(7)** For the purposes of this section, a **domestic wire transfer** is a wire transfer where the ordering institution, the intermediary institution, and the beneficiary institution are all in New Zealand.
+
+## History
+
+- Section 27(6): replaced, on 5 December 2013, by section 7 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
