@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 13
+
 Crown Entities Amendment Act 2013 (2013 No 51): section 42
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57

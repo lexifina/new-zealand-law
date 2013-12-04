@@ -4,7 +4,7 @@
 
   - **(a)** that is listed in Schedule 2; and
 
-  - **(b)** that is not a country with which New Zealand has a reciprocal agreement in force under section 19 of the Social Welfare (Transitional Provisions) Act 1990, which relates to the portability of New Zealand superannuation.
+  - **(b)** that is not a country with which New Zealand has a reciprocal agreement in force under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, which relates to the portability of New Zealand superannuation.
 
 - **(2)** The Governor-General may from time to time, by Order in Council, amend Schedule 2 by—
 
@@ -17,3 +17,7 @@
 - **(4)** The Order in Council applies to payments of New Zealand superannuation under section 31 payable on or after the date on which the order takes effect.
 
 - **(5)** Section 61H(3) to (6) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
+
+## History
+
+- Section 30(1)(b): amended, on 5 December 2013, by section 13(2)(e) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

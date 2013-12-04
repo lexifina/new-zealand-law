@@ -26,7 +26,7 @@
 
 - **(9)** This section does not entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of New Zealand superannuation, as a result of hospitalisation, than would otherwise have been payable.
 
-- **(10)** This section applies despite anything to the contrary in the Social Security Act 1964 or in the Social Welfare (Transitional Provisions) Act 1990.
+- **(10)** This section applies despite anything to the contrary in the Social Security Act 1964 or in the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 ## History
 
@@ -43,3 +43,4 @@
 - Section 19(7)(b): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 19(10): amended, on 5 December 2013, by section 13(2)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
