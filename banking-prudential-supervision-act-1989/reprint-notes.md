@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Reserve Bank of New Zealand Amendment Act 2013

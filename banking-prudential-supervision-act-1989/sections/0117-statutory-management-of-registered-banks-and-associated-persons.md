@@ -32,6 +32,8 @@
 
   - **(c)** section 104 (which sets out the requirements that must be complied with by a person carrying out an investigation).
 
+- **(7)** Subsections (1)(a) and (2) are subject to section 139J(4).
+
 ## History
 
 - Section 117(1)(b): amended, on 21 August 2003, by section 32(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -41,3 +43,4 @@
 - Section 117(4): inserted, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 117(5): inserted, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 117(6): inserted, on 21 August 2003, by section 32(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(7): inserted, on 10 December 2013, by section 4 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

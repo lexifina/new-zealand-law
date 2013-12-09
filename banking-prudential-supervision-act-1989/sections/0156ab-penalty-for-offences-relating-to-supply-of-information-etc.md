@@ -20,7 +20,19 @@
 
   - **(f)** section 99(3) (which relates to hindering, obstructing, or delaying the conduct of an inspection).
 
+  - **(g)** section 139E(5)(a) (which relates to issuing a covered bond other than under a registered covered bond programme):
+
+  - **(h)** section 139E(5)(b) (which relates to permitting the issue of a covered bond other than under a registered covered bond programme):
+
+  - **(i)** section 139E(5)(c) (which relates to providing false or misleading information to the Bank in relation to an application to register a covered bond programme):
+
+  - **(j)** section 139H(4) (which relates to failing to comply with a notice issued by the Bank in relation to the requirements relating to a registered covered bond programme).
+
 ## History
 
 - Section 156AB: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 156AB(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 156AB(2)(g): inserted, on 10 December 2013, by section 10 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 156AB(2)(h): inserted, on 10 December 2013, by section 10 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 156AB(2)(i): inserted, on 10 December 2013, by section 10 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 156AB(2)(j): inserted, on 10 December 2013, by section 10 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

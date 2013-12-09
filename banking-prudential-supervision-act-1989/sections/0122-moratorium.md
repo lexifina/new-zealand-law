@@ -52,6 +52,8 @@
 
 - **(9)** For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in section 156L.
 
+- **(10)** Subsection (1) is subject to section 139J(1) to (3).
+
 ## History
 
 - Section 122(1)(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
@@ -67,3 +69,4 @@
 - Section 122(8): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(8)(b)(i): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(9): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(10): inserted, on 10 December 2013, by section 5 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

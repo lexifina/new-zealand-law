@@ -155,6 +155,14 @@
 
 > Heading: replaced, on 21 August 2003, by section 29 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
+> Heading: inserted, on 10 December 2013, by section 9 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+> Heading: inserted, on 10 December 2013, by section 9 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+> Heading: inserted, on 10 December 2013, by section 9 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+> Heading: inserted, on 10 December 2013, by section 9 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
 > Heading: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 - [Section 67A: Interpretation in this Part](sections/0067a-interpretation-in-this-part.md)
@@ -286,6 +294,28 @@
 - [Section 137: Provisions applying where liabilities included in sale](sections/0137-provisions-applying-where-liabilities-included-in-sale.md)
 - [Section 138: Power to trace property improperly disposed of](sections/0138-power-to-trace-property-improperly-disposed-of.md)
 - [Section 139: Application of certain provisions of Companies Act 1993](sections/0139-application-of-certain-provisions-of-companies-act-1993.md)
+
+*Interpretation relating to covered bonds*
+
+- [Section 139A: Interpretation](sections/0139a-interpretation.md)
+- [Section 139B: Meaning of covered bond SPV](sections/0139b-meaning-of-covered-bond-spv.md)
+- [Section 139C: Meaning of issuer](sections/0139c-meaning-of-issuer.md)
+
+*Registration of covered bond programmes*
+
+- [Section 139D: Register of registered covered bond programmes](sections/0139d-register-of-registered-covered-bond-programmes.md)
+- [Section 139E: Requirement, and application, for registration of covered bond programme](sections/0139e-requirement-and-application-for-registration-of-covered-bond-programme.md)
+- [Section 139F: Determination of application for registration of covered bond programme](sections/0139f-determination-of-application-for-registration-of-covered-bond-programm.md)
+- [Section 139G: Bank must approve or decline application](sections/0139g-bank-must-approve-or-decline-application.md)
+- [Section 139H: Requirements relating to registered covered bond programmes](sections/0139h-requirements-relating-to-registered-covered-bond-programmes.md)
+
+*Cover pool monitor*
+
+- [Section 139I: Cover pool monitor](sections/0139i-cover-pool-monitor.md)
+
+*Statutory management, etc, of issuer*
+
+- [Section 139J: Limitation on application of statutory management, etc, provisions to covered bond SPV](sections/0139j-limitation-on-application-of-statutory-management-etc-provisions-to-co.md)
 
 *Miscellaneous provisions*
 
