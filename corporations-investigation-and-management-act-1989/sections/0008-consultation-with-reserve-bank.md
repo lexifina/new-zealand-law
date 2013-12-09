@@ -2,6 +2,8 @@
 
 - **(1)** For the purposes of this section—
 
+  **covered bond SPV** has the meaning given to it by section 139B of the Reserve Bank of New Zealand Act 1989
+
   **licensed insurer** means a licensed insurer within the meaning of the Insurance (Prudential Supervision) Act 2010
 
   **registered bank** means a registered bank within the meaning of section 2(1) of the Reserve Bank of New Zealand Act 1989.
@@ -14,9 +16,11 @@
 
   - **(c)** giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
 
-- **(3)** The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under section 38 in respect of any licensed insurer or registered bank.
+- **(3)** The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under section 38 in respect of any licensed insurer, registered bank, or covered bond SPV.
 
 ## History
 
 - Section 8: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 8(1) *covered bond SPV*: inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 8(3): amended, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 8(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -18,8 +18,11 @@
 
 - **(4)** The date and time as specified must not be earlier than the date on which, and the time at which, the Order in Council is made.
 
+- **(5)** Subsections (1)(a) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
+
 ## History
 
 - Section 38(1): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38(3): added, on 26 April 1999, by section 2 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(4): added, on 26 April 1999, by section 2 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 38(5): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

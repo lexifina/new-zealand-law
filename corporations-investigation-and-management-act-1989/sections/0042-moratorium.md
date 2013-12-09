@@ -50,7 +50,9 @@
 
     - **(ii)** has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under those rules.
 
-- **(9)** For the purpose of subsection (8), *netted balance*, *netting*, and *rules* have the meanings set out in section 156M of the Reserve Bank of New Zealand Act 1989.
+- **(8A)** Subsection (1) is subject to section 139J(1) to (3) of the Reserve Bank of New Zealand Act 1989.
+
+- **(9)** For the purpose of subsection (8), **netted balance**, **netting**, and **rules** have the meanings set out in section 156M of the Reserve Bank of New Zealand Act 1989.
 
 ## History
 
@@ -65,5 +67,6 @@
 - Section 42(8): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 42(8): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 42(8)(b)(i): amended, on 24 November 2009, by section 13(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(8A): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 42(9): added, on 21 August 2003, by section 48(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 42(9): amended, on 24 November 2009, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

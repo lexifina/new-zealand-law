@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): section 12
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
