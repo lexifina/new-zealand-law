@@ -15,3 +15,9 @@
   - **(b)** the appointment of a statutory manager for the specified period in respect of the licensed insurer also applies to those subsidiaries.
 
 - **(3)** If a licensed insurer acquires a subsidiary after it has been declared to be subject to statutory management under subsection (1), the subsidiary is not subject to statutory management unless a further Order in Council is made declaring the subsidiary to be subject to statutory management.
+
+- **(4)** Subsections (1)(b) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
+
+## History
+
+- Section 170(4): inserted, on 10 December 2013, by section 12 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

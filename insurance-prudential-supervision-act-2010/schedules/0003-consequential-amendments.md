@@ -188,7 +188,7 @@ Section 8: repeal and substitute:
 
 - **(3)** The Securities Commission must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under section 38 in respect of any licensed insurer or registered bank.
 
-### Financial Advisers Act 2008 (2008 No 91)
+### Financial Advisers Act 2008 (2008 No 91)
 
 Definition of **approved rating agency** in section 5: repeal and substitute:
 
@@ -196,7 +196,7 @@ Definition of **approved rating agency** in section 5: repeal and substitute:
 
 .
 
-### Financial Reporting Act 1993 (1993 No 106)
+### Financial Reporting Act 1993 (1993 No 106)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
@@ -232,7 +232,7 @@ Section 3(1)(b): repeal and substitute:
 
 .
 
-### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
+### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 Section 2: insert in its appropriate alphabetical order:
 
@@ -258,7 +258,7 @@ Section 77: add as subsection (2):
 
 - **(2)** This section does not apply to a licensed insurer.
 
-### Insolvency (Cross-border) Act 2006 (2006 No 57)
+### Insolvency (Cross-border) Act 2006 (2006 No 57)
 
 Paragraph (h)(i) of article 2 of Schedule 1: repeal and substitute:
 
@@ -266,7 +266,7 @@ Paragraph (h)(i) of article 2 of Schedule 1: repeal and substitute:
 
 .
 
-### Insurance Law Reform Act 1977 (1977 No 14)
+### Insurance Law Reform Act 1977 (1977 No 14)
 
 New section 12A: insert after section 12:
 
@@ -296,15 +296,15 @@ New section 12A: insert after section 12:
 
 .
 
-### Life Insurance Act 1908 (1908 No 105)
+### Life Insurance Act 1908 (1908 No 105)
 
 Section 64: omit in the answer of such company given to the tenth question of Schedule 7 hereto.
 
-### Life Insurance Amendment Act 1920 (1920 No 84)
+### Life Insurance Amendment Act 1920 (1920 No 84)
 
 Section 11: repeal.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 Part 1 of Schedule 2: insert in its appropriate alphabetical order:
 
@@ -329,7 +329,7 @@ Regulation 33(1)(k)(ii): revoke and substitute:
 
 .
 
-### Securities Regulations 2009 (SR 2009/230)
+### Securities Regulations 2009 (SR 2009/230)
 
 Clause 12(4) of Schedule 5: revoke and substitute:
 
