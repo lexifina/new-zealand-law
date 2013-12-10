@@ -1,42 +1,40 @@
 # Section 62: Right of appeal from official decisions
 
-- **(1)** Any person—
+- **(1)** This subsection applies to—
 
-  - **(a)** whose application for—
+  - **(a)** a person who is affected by a determination by the Commissioner that a firearm is a military style semi-automatic firearm; and
 
-    - **(i)** a dealer's licence; or
+  - **(b)** a person whose application for 1 of the following has been refused:
 
-    - **(ia)** consent under section 7A; or
+    - **(i)** a dealer's licence:
 
-    - **(ii)** a permit for the purposes of section 16(1); or
+    - **(ii)** consent under section 7A:
 
-    - **(iii)** a firearms licence; or
+    - **(iii)** a permit for the purposes of section 16(1):
 
-    - **(iv)** an endorsement under section 30 or section 30B or section 36; or
+    - **(iv)** a firearms licence:
 
-    - **(v)** a permit under section 35, to procure a pistol, military style semi-automatic firearm, or restricted weapon,—
+    - **(v)** an endorsement under section 30, 30B, or 36:
 
-    has been refused; or
+    - **(vi)** a permit under section 35 to procure a pistol, military style semi-automatic firearm, or restricted weapon; and
 
-  - **(b)** whose—
+  - **(c)** a person who has had 1 of the following issued subject to conditions imposed by a member of the Police or revoked:
 
-    - **(i)** dealer's licence; or
+    - **(i)** a dealer's licence:
 
-    - **(ii)** permit for the purposes of section 16(1); or
+    - **(ii)** a permit for the purposes of section 16(1):
 
-    - **(iii)** firearms licence; or
+    - **(iii)** a firearms licence:
 
-    - **(iv)** endorsement under section 30 or section 30B or section 36; or
+    - **(iv)** an endorsement under section 30, 30B, or 36:
 
-    - **(v)** permit, under section 35, to procure a pistol, military style semi-automatic firearm, or restricted weapon,—
+    - **(v)** a permit under section 35 to procure a pistol, military style semi-automatic firearm, or restricted weapon; and
 
-    has been revoked or has been issued subject to conditions imposed by a member of the Police; or
+  - **(d)** a person who has been served with a notice under section 41 or 59.
 
-  - **(c)** who has been served with a notice under section 41 or section 59,—
+- **(1A)** A person to whom subsection (1) applies may, by way of originating application, appeal to a District Court Judge from the determination, refusal, imposition of conditions, revocation, or service.
 
-  may, by way of originating application, appeal to a District Court Judge from the refusal to grant any such licence or permit or from the revocation of any such licence or permit or against the imposition of the conditions or against the giving of the notice, as the case may be.
-
-- **(2)** On the hearing of an appeal under subsection (1), the District Court Judge may, subject to subsection (3), confirm, vary, or reverse the decision appealed against.
+- **(2)** On the hearing of an appeal under subsection (1A), the District Court Judge may, subject to subsection (3), confirm, vary, or reverse the decision appealed against.
 
 - **(3)** Where—
 
@@ -54,8 +52,6 @@
 
 ## History
 
-- Section 62(1)(a)(ia): inserted, on 1 November 1992, by section 28(1) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(a)(iv): substituted, on 1 November 1992, by section 28(2) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(a)(v): substituted, on 1 November 1992, by section 28(2) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(b)(iv): substituted, on 1 November 1992, by section 28(3) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(b)(v): substituted, on 1 November 1992, by section 28(3) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 62(1): replaced, on 11 December 2013, by section 11(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 62(1A): inserted, on 11 December 2013, by section 11(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 62(2): amended, on 11 December 2013, by section 11(2) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).

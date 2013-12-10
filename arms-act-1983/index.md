@@ -26,12 +26,12 @@
 
 *Importation of firearms*
 
-- [Section 16: Offence to import firearms or parts of firearms without permit](sections/0016-offence-to-import-firearms-or-parts-of-firearms-without-permit.md)
+- [Section 16: Offence to import firearms, starting pistols, restricted airguns, or restricted weapons, or parts of firearms, starting pistols, or restricted weapons without permit](sections/0016-offence-to-import-firearms-starting-pistols-restricted-airguns-or-rest.md)
 - [Section 17: Burden of proof](sections/0017-burden-of-proof.md)
-- [Section 18: Issue of permits to import firearms or parts of firearms](sections/0018-issue-of-permits-to-import-firearms-or-parts-of-firearms.md)
-- [Section 18A: Expiration of permits to import firearms or parts of firearms](sections/0018a-expiration-of-permits-to-import-firearms-or-parts-of-firearms.md)
+- [Section 18: Issue of permits to import firearms, parts of firearms, or restricted airguns](sections/0018-issue-of-permits-to-import-firearms-parts-of-firearms-or-restricted-ai.md)
+- [Section 18A: Expiration of permits to import firearms, starting pistols, restricted airguns, or restricted weapons, or parts of firearms, starting pistols, or restricted weapons](sections/0018a-expiration-of-permits-to-import-firearms-starting-pistols-restricted-a.md)
 - [Section 18B: Samples](sections/0018b-samples.md)
-- [Section 19: Seizure of illegally imported firearms or parts of firearms](sections/0019-seizure-of-illegally-imported-firearms-or-parts-of-firearms.md)
+- [Section 19: Seizure of illegally imported items](sections/0019-seizure-of-illegally-imported-items.md)
 
 *General restrictions on possession of firearms and airguns*
 
@@ -140,6 +140,8 @@
 - [Section 72A: Service of documents](sections/0072a-service-of-documents.md)
 - [Section 73: Savings in respect of carriers and persons authorised to exercise powers of seizure](sections/0073-savings-in-respect-of-carriers-and-persons-authorised-to-exercise-powe.md)
 - [Section 74: Regulations](sections/0074-regulations.md)
+- [Section 74A: Orders relating to military style semi-automatic firearms](sections/0074a-orders-relating-to-military-style-semi-automatic-firearms.md)
+- [Section 74B: Certain orders relating to military style semi-automatic firearms to expire unless confirmed](sections/0074b-certain-orders-relating-to-military-style-semi-automatic-firearms-to-e.md)
 - [Section 75: Consequential amendment to Summary Proceedings Act 1957](sections/0075-consequential-amendment-to-summary-proceedings-act-1957.md)
 - [Section 76: Consequential amendments to Trespass Act 1980](sections/0076-consequential-amendments-to-trespass-act-1980.md)
 - [Section 77: Repeals](sections/0077-repeals.md)
