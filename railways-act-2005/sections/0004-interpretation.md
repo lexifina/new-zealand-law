@@ -240,7 +240,9 @@
 
     - **(ii)** significant damage to property; and
 
-  - **(b)** there is a need for an early determination of the nature and extent of the action that the Agency would require the rail participant to take to mitigate that risk.
+  - **(b)** there is a need for an early determination of the nature and extent of the action that the Agency would require the rail participant to take to mitigate that risk
+
+  **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
 - **(2)** In this Act, the **rail activities** of a rail participant, or for which a rail participant is responsible, are as follows:
 
@@ -275,3 +277,4 @@
 - Section 4(1) *road* paragraph (b)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *special safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *special safety assessment* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

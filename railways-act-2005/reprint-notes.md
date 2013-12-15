@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+WorkSafe New Zealand Act 2013 (2013 No 94): section 22
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
