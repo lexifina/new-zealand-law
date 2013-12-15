@@ -2,10 +2,6 @@
 
 *Made under ss 10, 77*
 
-### Civil List Act 1950 (1950 No 99) (1957 Reprint, Vol 2, p 119)
-
-Section 4A.
-
 ### Consular Privileges and Immunities Act 1971 (1971 No 11)
 
 Sections 4 and 7.
@@ -49,6 +45,8 @@ Subsection (4) of section 5.
 ### Tarawera Forest Act 1967 (1967 No 45)
 
 Section 13.
+
+> Schedule 1: amended, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 > Schedule 1: amended, on 9 December 1991, by section 11 of the Securities Transfer Act 1991 (1991 No 119).
 
