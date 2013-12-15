@@ -12,7 +12,7 @@
 
     - **(iii)** prohibiting the manufacture, importation, sale, and use of such gas appliances and fittings as do not satisfy any prescribed tests, standards, or safety criteria:
 
-    - **(iv)** requiring such types or categories of gas appliances and fittings as are specified in the regulations, or as are from time to time declared by the Secretary by public notice to be subject to the regulations, to be approved by the Secretary before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by the Secretary of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of gas appliances or fittings are deemed to be approved by the Secretary for the purposes of the regulations:
+    - **(iv)** requiring such types or categories of gas appliances and fittings as are specified in the regulations, or as are from time to time declared by WorkSafe by public notice to be subject to the regulations, to be approved by WorkSafe before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by WorkSafe of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of gas appliances or fittings are deemed to be approved by WorkSafe for the purposes of the regulations:
 
     - **(v)** authorising, controlling, restricting, prescribing conditions in respect of, and, where necessary, prohibiting, the construction, installation, use, management, operation, maintenance, transportation, and movement of any structure, device, thing, or substance, whether fixed or movable and whether permanent or temporary, in the vicinity of any fittings or where any fittings may affect or be affected by the structure, device, thing, or substance:
 
@@ -24,7 +24,7 @@
 
   - **(c)** prescribing standards in respect of fittings, gas appliances, gas installations, meters, and gas that are or is to be supplied to or used by gas retailers and consumers:
 
-  - **(d)** providing for the periodic examination of fittings and gas appliances installed in relocatable buildings or pleasure vessels, or both, and the issue of warrants of fitness by such persons or class or classes of persons as are prescribed or as are authorised by the Secretary; prescribing fees or maximum fees or authorising the charging of reasonable fees in respect of such examinations (and different fees may be prescribed or provided for in respect of different circumstances and different testing authorities); prescribing the persons to whom any fees are to be paid; and exempting specified relocatable buildings or pleasure vessels, or classes of relocatable buildings or pleasure vessels, from the provisions of the regulations:
+  - **(d)** providing for the periodic examination of fittings and gas appliances installed in relocatable buildings or pleasure vessels, or both, and the issue of warrants of fitness by such persons or class or classes of persons as are prescribed or as are authorised by WorkSafe; prescribing fees or maximum fees or authorising the charging of reasonable fees in respect of such examinations (and different fees may be prescribed or provided for in respect of different circumstances and different testing authorities); prescribing the persons to whom any fees are to be paid; and exempting specified relocatable buildings or pleasure vessels, or classes of relocatable buildings or pleasure vessels, from the provisions of the regulations:
 
   - **(e)** prescribing, in relation to workers,—
 
@@ -52,23 +52,23 @@
 
   - **(m)** providing for the testing and sealing of gas measurement systems and calibration equipment; prescribing the manner in which and the means by which such testing and sealing shall be done; and regulating the manner in which and the means by which gas measurement systems and calibration equipment are reassembled in connection with such testing:
 
-  - **(n)** authorising the Secretary—
+  - **(n)** authorising WorkSafe—
 
     - **(i)** in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by gas:
 
-      provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+      provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by WorkSafe or until its earlier revocation by WorkSafe:
 
     - **(ii)** to obtain such information concerning the production, transmission, distribution, sale, consumption, application, and supply of gas as may be required for statistical purposes:
 
     - **(iii)** to carry out tests on distribution systems, gas installations, fittings, and gas appliances:
 
-  - **(o)** authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific gas installations, gas appliances, fittings, persons, or things from requirements imposed by regulations made under this section, subject to any conditions that the Secretary or, as the case requires, the chief executive thinks fit:
+  - **(o)** authorising WorkSafe or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific gas installations, gas appliances, fittings, persons, or things from requirements imposed by regulations made under this section, subject to any conditions that WorkSafe or, as the case requires, the chief executive thinks fit:
 
   - **(p)** exempting or providing for the exemption of distribution systems, gas installations, fittings, and gas appliances from the provisions of section 46:
 
   - **(q)** prescribing the matters in respect of which fees are payable under this Act; prescribing the amount of the fees or the method by which they are to be assessed; and providing for the remission or refund of any such fees:
 
-  - **(r)** prescribing the forms of documents required under this Act, or authorising the Secretary to prescribe or approve such forms, and requiring the use of such forms:
+  - **(r)** prescribing the forms of documents required under this Act, or authorising WorkSafe or the Secretary to prescribe or approve such forms, and requiring the use of such forms:
 
   - **(s)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fine that may be imposed in respect of any such offence, which fine shall be an amount not exceeding $50,000 and, where the offence is a continuing one, a further amount not exceeding $2,000 for every day or part of a day during which the offence has continued:
 
@@ -96,7 +96,7 @@
 
     - **(ia)** any official standard, or any part of an official standard; or
 
-    - **(ii)** any approved code of practice for the time being in force pursuant to section 20 of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
+    - **(ii)** any approved code of practice for the time being in force pursuant to section 20A of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
 
     shall be proof of compliance with such provisions of the regulations as are specified in the regulations.
 
@@ -104,9 +104,9 @@
 
 - **(2B)** That official standard (or the specified part), as it existed on the date of the inclusion (but with any specified additions or variations) is then deemed to form part of the regulations.
 
-- **(3)** Without limiting paragraph (b) of subsection (1), regulations made under subparagraph (iv) of that paragraph may require types or categories of gas measurement systems to be approved by the Secretary before being offered for sale in New Zealand, notwithstanding that such approval is not required for the purposes of securing the protection of persons and property from injury or damage caused through gas, either directly or indirectly.
+- **(3)** Without limiting paragraph (b) of subsection (1), regulations made under subparagraph (iv) of that paragraph may require types or categories of gas measurement systems to be approved by WorkSafe before being offered for sale in New Zealand, notwithstanding that such approval is not required for the purposes of securing the protection of persons and property from injury or damage caused through gas, either directly or indirectly.
 
-- **(4)** Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person, or because it authorises the Secretary or any other person—
+- **(4)** Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of WorkSafe, the Secretary, or any other person, or because it authorises WorkSafe, the Secretary, or any other person—
 
   - **(a)** to give any consent or approval on or subject to conditions to be imposed or approved by the Secretary or any other person; or
 
@@ -118,10 +118,16 @@
 
 ## History
 
+- Section 54(1)(b)(iv): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 54(1)(bb): inserted, on 5 December 2006, by section 13(1) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 54(1)(bc): inserted, on 5 December 2006, by section 13(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(1)(d): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 54(1)(e) proviso: repealed, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Section 54(1)(n): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 54(1)(n)(i) proviso: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 54(1)(o): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 54(1)(o): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 54(1)(r): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 54(1)(s): amended, on 5 December 2006, by section 13(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 54(1)(sb): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 54(1)(sc): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
@@ -129,8 +135,11 @@
 - Section 54(1)(se): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 54(2)(a): amended, on 27 September 2001, by section 4(1) of the Gas Amendment Act 2001 (2001 No 67).
 - Section 54(2)(b)(ia): inserted, on 27 September 2001, by section 4(2) of the Gas Amendment Act 2001 (2001 No 67).
+- Section 54(2)(b)(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 54(2A): inserted, on 27 September 2001, by section 4(3) of the Gas Amendment Act 2001 (2001 No 67).
 - Section 54(2B): inserted, on 27 September 2001, by section 4(3) of the Gas Amendment Act 2001 (2001 No 67).
+- Section 54(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 54(4): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 54(4): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
 - Section 54(5): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
 - Section 54(6): added, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).

@@ -15,30 +15,34 @@
 
 ### Part 2: General
 
+> Heading: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
 
 *Gas operators*
 
 - [Section 5: Declaration of person as gas operator](sections/0005-declaration-of-person-as-gas-operator.md)
 
-*Functions and powers of Secretary*
+*Functions and powers of WorkSafe and Secretary*
 
-- [Section 6: Functions of Secretary](sections/0006-functions-of-secretary.md)
+- [Section 6: Functions of WorkSafe](sections/0006-functions-of-worksafe.md)
+- [Section 6A: Functions of Secretary](sections/0006a-functions-of-secretary.md)
+- [Section 6B: WorkSafe and Secretary must share information](sections/0006b-worksafe-and-secretary-must-share-information.md)
 - [Section 7: Inspection of distribution systems, etc](sections/0007-inspection-of-distribution-systems-etc.md)
 - [Section 8: Report to be compiled](sections/0008-report-to-be-compiled.md)
-- [Section 9: Special powers of Secretary](sections/0009-special-powers-of-secretary.md)
-- [Section 10: Objections to Secretary’s requirements](sections/0010-objections-to-secretarys-requirements.md)
+- [Section 9: Special powers of WorkSafe](sections/0009-special-powers-of-worksafe.md)
+- [Section 10: Objections to WorkSafe's requirements](sections/0010-objections-to-worksafe-s-requirements.md)
 - [Section 11: Effect of notice or requirement pending hearing](sections/0011-effect-of-notice-or-requirement-pending-hearing.md)
 - [Section 12: Procedure on hearing of objection](sections/0012-procedure-on-hearing-of-objection.md)
 - [Section 13: Appeal on question of law](sections/0013-appeal-on-question-of-law.md)
-- [Section 14: Secretary may require immediate compliance](sections/0014-secretary-may-require-immediate-compliance.md)
+- [Section 14: WorkSafe may require immediate compliance](sections/0014-worksafe-may-require-immediate-compliance.md)
 - [Section 15: Appeal against decision on application for injunction](sections/0015-appeal-against-decision-on-application-for-injunction.md)
 - [Section 16: Assessors](sections/0016-assessors.md)
 - [Section 17: Notification of accidents](sections/0017-notification-of-accidents.md)
 - [Section 17A: Transfer of accident information](sections/0017a-transfer-of-accident-information.md)
 - [Section 18: Interference with scene of accident](sections/0018-interference-with-scene-of-accident.md)
 - [Section 19: Inquiries into accidents](sections/0019-inquiries-into-accidents.md)
-- [Section 20: Assistance to Secretary](sections/0020-assistance-to-secretary.md)
-- [Section 21: Obstructing Secretary](sections/0021-obstructing-secretary.md)
+- [Section 20: Assistance to WorkSafe](sections/0020-assistance-to-worksafe.md)
+- [Section 21: Obstructing WorkSafe](sections/0021-obstructing-worksafe.md)
 - [Section 22: Privilege against self-incrimination](sections/0022-privilege-against-self-incrimination.md)
 
 ### Part 3: Powers and duties of gas operators and other owners of gas fittings

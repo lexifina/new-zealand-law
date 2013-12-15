@@ -1,6 +1,6 @@
 # Section 41: Emergency amendment of code
 
-- **(1)** If the Secretary considers it essential in the interests of safety or ensuring the continuity of the supply or distribution of gas to amend any gas code of practice forthwith, the Secretary may issue an emergency amendment to the code and promulgate it in such manner as the Secretary thinks fit.
+- **(1)** If WorkSafe considers it essential in the interests of safety or ensuring the continuity of the supply or distribution of gas to amend any gas code of practice forthwith, WorkSafe may issue an emergency amendment to the code and promulgate it in such manner as WorkSafe thinks fit.
 
 - **(2)** Every amendment issued under subsection (1) shall be identified as an emergency amendment issued under this section, and show the date on which it was issued.
 
@@ -10,6 +10,15 @@
 
 - **(5)** If any regulation made under section 54 requires compliance with any gas code of practice that has been amended under this section, that regulation shall, while the emergency amendment remains in force, be deemed to require compliance with the code as so amended notwithstanding the fact that the regulation was made before that amendment to the code came into force.
 
-- **(6)** Notwithstanding anything in section 41 of the State Sector Act 1988, the Secretary shall not delegate to any other person the power conferred on the Secretary by this section.
+- **(6)** Despite section 73 of the Crown Entities Act 2004, WorkSafe must not delegate to any person the power conferred by this section.
 
-- **(7)** In this section, the term **Secretary** means the chief executive of the Ministry, and includes any person who is authorised, pursuant to a direction given pursuant to section 40 of the State Sector Act 1988, to exercise the power conferred on the Secretary by this section.
+- **(7)** Subsection (8) applies if, pursuant to section 6A(3) and (4), the Secretary may exercise the power conferred by this section in relation to a matter specified in a *Gazette* notice under section 6A(2).
+
+- **(8)** Despite section 41 of the State Sector Act 1988, the Secretary must not delegate to any person the power conferred by this section.
+
+## History
+
+- Section 41(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 41(6): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 41(7): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 41(8): inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

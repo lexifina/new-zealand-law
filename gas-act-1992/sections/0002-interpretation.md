@@ -162,7 +162,7 @@
 
   **roading structure** means any bridge, underpass, overpass, culvert, or tunnel
 
-  **Secretary** means the chief executive of the Ministry; and includes any person for the time being authorised by delegation to exercise or perform any of the powers or functions of the Secretary under this Act
+  **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **serious harm** means—
 
@@ -182,7 +182,9 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
+  - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year
+
+  **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
 - **(2)**
 
@@ -214,7 +216,9 @@
 - Section 2(1) *road* paragraph (a): substituted, on 28 July 1997, by section 2(2) of the Gas Amendment Act 1997 (1997 No 46).
 - Section 2(1) *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *road* paragraph (c): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *Secretary*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Gas Amendment Act 1993 (1993 No 144).
 - Section 2(1) *telecommunications line*: amended, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
+- Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(2): repealed, on 28 September 1993, by section 2(2) of the Gas Amendment Act 1993 (1993 No 144).

@@ -12,7 +12,7 @@
 
 - **(2)**
 
-- **(3)** Where any accident to which this section applies occurs in any place, the appropriate person shall notify the Secretary of the particulars of the accident forthwith on becoming aware of the accident.
+- **(3)** Where any accident to which this section applies occurs in any place, the appropriate person shall notify WorkSafe of the particulars of the accident forthwith on becoming aware of the accident.
 
 - **(4)** For the purposes of subsection (3), the appropriate person is as follows:
 
@@ -35,5 +35,6 @@
 - Section 17 heading: amended, on 5 December 2006, by section 8(1) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 17(1): substituted, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 17(2): repealed, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 17(4)(b): substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 17(6): added, on 5 December 2006, by section 8(3) of the Gas Amendment Act 2006 (2006 No 71).
