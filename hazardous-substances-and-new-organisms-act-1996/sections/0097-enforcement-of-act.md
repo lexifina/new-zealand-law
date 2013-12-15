@@ -2,9 +2,9 @@
 
 - **(1)** The following persons shall ensure the provisions of this Act (including any controls imposed on approvals granted under this Act) are enforced in the following situations:
 
-  - **(a)** the chief executive of the department of State that is for the time being responsible for the administration of the Health and Safety in Employment Act 1992 shall ensure that the provisions of this Act are enforced in any place of work:
+  - **(a)** WorkSafe must ensure that the provisions of this Act are enforced in any place of work:
 
-  - **(b)** the chief executive of the department of State that is for the time being responsible for the administration of the Gas Act 1992 shall ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
+  - **(b)** WorkSafe must ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
 
   - **(c)** the New Zealand Transport Agency may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 
@@ -35,6 +35,8 @@
 ## History
 
 - Section 97(1): amended, on 30 October 2003, by section 44 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 97(1)(a): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97(1)(b): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97(1)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(c): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 97(1)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

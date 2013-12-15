@@ -386,7 +386,9 @@
 
   - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
+  - **(b)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year
+
+  **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
 - **(2)** For the purposes of paragraph (a) of the definition of the term substance in section 2(1), the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.
 
@@ -446,3 +448,4 @@
 - Section 2(1) *taxonomic classification*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *test certificate*: substituted, on 7 May 1999, by section 2(2) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

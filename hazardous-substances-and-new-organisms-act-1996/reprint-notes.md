@@ -4,7 +4,7 @@
 
 ### 1: General
 
-This is a reprint of the *[name]* that incorporates all the amendments to that *[type]* as at the date of the last amendment to *[it/them]*.
+This is a reprint of the Hazardous Substances and New Organisms Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -17,6 +17,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 
