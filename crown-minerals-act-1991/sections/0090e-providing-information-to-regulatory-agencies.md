@@ -1,10 +1,10 @@
 # Section 90E: Providing information to regulatory agencies
 
-- **(1)** The Minister, an appropriate Minister, or the chief executive may provide to the Health and Safety Regulator any information, or a copy of any document, that he or she—
+- **(1)** The Minister, an appropriate Minister, or the chief executive may provide to WorkSafe any information, or a copy of any document, that he or she—
 
   - **(a)** holds in relation to the performance or exercise of his or her functions, duties, or powers under this Act that relate to a permit or an application for a permit; and
 
-  - **(b)** considers may assist the Health and Safety Regulator's chief executive in the performance or exercise of his or her functions, duties, or powers under the Health and Safety in Employment Act 1992.
+  - **(b)** considers may assist WorkSafe's chief executive in the performance or exercise of his or her functions, duties, or powers under the Health and Safety in Employment Act 1992.
 
 - **(2)** The Minister, an appropriate Minister, or the chief executive may provide to Maritime New Zealand any information, or a copy of any document, that he or she—
 
@@ -41,3 +41,5 @@
 ## History
 
 - Section 90E: inserted, on 24 May 2013, by section 43 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 90E(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 90E(1)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

@@ -108,8 +108,6 @@
 
   **good industry practice**, in relation to an activity, means acting in a manner that is technically competent and at a level of diligence and prudence reasonably and ordinarily exercised by experienced operators engaged in a similar activity and under similar circumstances, but (for the purposes of this Act) does not include any aspect of the activity regulated under environmental legislation
 
-  **Health and Safety Regulator** means the department that, with the authority of the Prime Minister, is responsible for the administration of the Health and Safety in Employment Act 1992
-
   **in**, in relation to land, means on or under the surface of land
 
   **industrial rocks and building stones** includes aggregate, basalt, diatomite, dunite, granite, limestone, marble, perlite, pumice, sandstone, serpentine, slate, sand, and gravel
@@ -284,7 +282,7 @@
 
   - **(c)** Maritime New Zealand and the Director of Maritime New Zealand:
 
-  - **(d)** the Health and Safety Regulator:
+  - **(d)** WorkSafe New Zealand:
 
   - **(e)** the Department of Conservation
 
@@ -358,7 +356,9 @@
 
   - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
+  - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year
+
+  **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
 - **(2)**
 
@@ -393,7 +393,7 @@
 - Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *gold fossicking area*: amended, on 24 May 2013, by section 9(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *good industry practice* inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *Health and Safety Regulator*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *Health and Safety Regulator*: repealed, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *internal waters*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *local authority*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -419,6 +419,7 @@
 - Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *regulatory agency*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *regulatory agency* paragraph (d): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *relevant minerals programme*: replaced, on 24 May 2013, by section 9(14) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *royalties*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Secretary*: repealed, on 24 May 2013, by section 9(15) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -430,5 +431,6 @@
 - Section 2(1) *Tier 2 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *underground gas storage facility*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *work programme*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(2): repealed, on 24 May 2013, by section 9(16) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(3): repealed, on 24 May 2013, by section 9(16) of the Crown Minerals Amendment Act 2013 (2013 No 14).
