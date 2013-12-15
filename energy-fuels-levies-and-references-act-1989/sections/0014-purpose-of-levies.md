@@ -6,11 +6,11 @@
 
     - **(i)** services carried out by the Ministry under any Act or related arbitration services; or
 
-    - **(ii)** services carried out by the Department of Building and Housing under any Act or related arbitration services; or
+    - **(ii)**
 
-    - **(iii)** services carried out by the Department of Labour under any Act or related arbitration services; and
+    - **(iii)** services carried out by WorkSafe under any Act or related arbitration services; and
 
-  - **(b)** the dissemination of information concerning safety in relation to the industries to which the levies relate by the Ministry or by the Department of Labour; and
+  - **(b)** the dissemination of information concerning safety in relation to the industries to which the levies relate by the Ministry or by WorkSafe; and
 
   - **(c)** the dissemination by the Ministry of information to assist consumers to choose, and alternate, between competing electricity retailers (as defined in section 2(1) of the Electricity Act 1992) or gas retailers (as defined in section 2(1) of the Gas Act 1992); and
 
@@ -27,4 +27,7 @@
 ## History
 
 - Section 14: substituted, on 5 December 2006, by section 4 of the Ministry of Energy (Abolition) Amendment Act 2006 (2006 No 73).
+- Section 14(1)(a)(ii): repealed, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 14(1)(a)(iii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 14(1)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 14(1)(c): amended, on 1 November 2010, by section 159 of the Electricity Industry Act 2010 (2010 No 116).
