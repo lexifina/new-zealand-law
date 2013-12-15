@@ -37,6 +37,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Social Workers Registration Board |  |  |  |  |  |  |  |
 | Sport and Recreation New Zealand |  |  |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
+| WorkSafe New Zealand |  |  |  |  |  |  |  |
 
 > Schedule 1 Part 1 Callaghan Innovation: inserted, on 1 February 2013, by section 21 of the Callaghan Innovation Act 2012 (2012 No 94).
 
@@ -75,6 +76,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Residual Health Management Unit: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
 > Schedule 1 Part 1 Transit New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Schedule 1 Part 1 WorkSafe New Zealand: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 ### Part 2: Autonomous Crown entities
 
