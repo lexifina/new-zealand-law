@@ -20,6 +20,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
+
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
