@@ -12,7 +12,7 @@
 - [Section 3: Authorising Crown shareholding in Fletcher Challenge Limited](sections/0003-authorising-crown-shareholding-in-fletcher-challenge-limited.md)
 - [Section 4: Authorising Crown shareholding in company performing functions of Government Stores Board](sections/0004-authorising-crown-shareholding-in-company-performing-functions-of-gove.md) *(repealed)*
 - [Section 5: Amendment to Dairy Board Amendment Act 1988](sections/0005-amendment-to-dairy-board-amendment-act-1988.md) *(repealed)*
-- [Section 6: Pension to widow of late Norman Eric Kirk](sections/0006-pension-to-widow-of-late-norman-eric-kirk.md)
+- [Section 6: Pension to widow of late Norman Eric Kirk](sections/0006-pension-to-widow-of-late-norman-eric-kirk.md) *(repealed)*
 - [Section 7: Payment of fringe benefit tax on payments made by Crown into certain superannuation funds](sections/0007-payment-of-fringe-benefit-tax-on-payments-made-by-crown-into-certain-s.md)
 
 ### Part 2: Merger of banking businesses of Trust Bank Wanganui and Trust Bank Eastern and Central
