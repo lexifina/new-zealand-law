@@ -1,13 +1,11 @@
 # Section 16A: Transfer of accident information
 
-- **(1)** The Secretary must, as soon as practicable after he or she is notified of an accident under section 16, provide the notice or information that has been given to the Secretary to—
+- **(1)** In this section, **specified matter** means a matter that is specified in a *Gazette* notice under section 5A(2).
 
-  - **(a)** the person who must be notified of the particulars of an accident under section 17(3) of the Gas Act 1992 if the Secretary is of the opinion that section 17 of that Act applies to the accident; and
+- **(2)** If WorkSafe is notified of an accident under section 16 and the accident relates to a specified matter, WorkSafe must provide the notice and any particulars that WorkSafe has received to the Secretary.
 
-  - **(b)** the person who must be notified of the occurrence of an accident under section 25(3) of the Health and Safety in Employment Act 1992 if the Secretary is of the opinion that section 25 of that Act applies to the accident.
-
-- **(2)** Subsection (1)﻿(a) does not apply if the Secretary and the person who must be notified of the particulars of an accident under section 17(3) of the Gas Act 1992 are the same person.
+- **(3)** If an accident relates to a specified matter, a person required to provide notification of any accident under section 16 may notify the Secretary in accordance with that section instead of WorkSafe.
 
 ## History
 
-- Section 16A: inserted, on 5 December 2006, by section 10 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16A: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

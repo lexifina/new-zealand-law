@@ -28,7 +28,7 @@ The functions of the Board are—
 
 - **(m)** to institute prosecutions against persons for the breach of this Act or any regulation relating to prescribed electrical work:
 
-- **(n)** to consider any reports that are referred to the Board by the Secretary in respect of accidents to which section 16 applies, and to take any action in relation to those reports that the Board thinks fit:
+- **(n)** to consider any reports that are referred to the Board in respect of accidents to which section 16 applies, and to take any action in relation to those reports that the Board thinks fit:
 
 - **(o)** to exercise and perform any other functions, duties, and powers as are conferred or imposed on the Board by or under this Act or by or under any other enactment:
 
@@ -39,3 +39,4 @@ The functions of the Board are—
 ## History
 
 - Section 149: substituted, on 1 April 2010, by section 14 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 149(n): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

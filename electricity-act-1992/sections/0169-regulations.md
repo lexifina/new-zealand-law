@@ -14,7 +14,7 @@
 
     - **(c)** prohibiting, or providing for the prohibition of, the manufacture, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
 
-    - **(d)** requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by the Secretary by public notice to be subject to the regulations, to be approved by the Secretary before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by the Secretary of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by the Secretary for the purposes of the regulations:
+    - **(d)** requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by WorkSafe by public notice to be subject to the regulations, to be approved by WorkSafe before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by WorkSafe of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by WorkSafe for the purposes of the regulations:
 
     - **(e)** authorising, controlling, and prescribing conditions in respect of the design, manufacture, maintenance, use, inspection, and testing of electric fishing devices, including (without limitation)—
 
@@ -64,21 +64,21 @@
 
   - **(7A)** providing that fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement must comply with requirements relating to the preservation of the quality of electricity supplied in China:
 
-  - **(8)** authorising the Secretary—
+  - **(8)** authorising WorkSafe—
 
     - **(a)** in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity:
 
-      provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+      provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by WorkSafe or until its earlier revocation by WorkSafe:
 
     - **(aa)** in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity to the extent that such injuries are caused by fittings or electrical appliances that are, or may be, exported pursuant to the Conformity Cooperation Agreement:
 
-      provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+      provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by WorkSafe or until its earlier revocation by WorkSafe:
 
     - **(b)**
 
     - **(c)** to carry out tests on works, electrical installations, fittings, electrical appliances, and associated equipment (including fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement):
 
-  - **(9)** authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs (1) to (7), subject to any conditions that the Secretary or, as the case may be, the chief executive thinks fit:
+  - **(9)** authorising WorkSafe or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs (1) to (7), subject to any conditions that WorkSafe or, as the case may be, the chief executive thinks fit:
 
   - **(10)** providing for the constitution, functions, and powers of arbitrators for the purposes of this Act or any regulations made under this section:
 
@@ -150,7 +150,7 @@
 
     - **(vi)** search criteria for the register:
 
-  - **(26B)** prescribing the forms of applications, certificates, licences, notices, and other documents required under this Act, or authorising the Board or the Secretary to prescribe or approve forms, and requiring the use of those forms:
+  - **(26B)** prescribing the forms of applications, certificates, licences, notices, and other documents required under this Act, or authorising the Board, WorkSafe, or the Secretary to prescribe or approve forms, and requiring the use of those forms:
 
   - **(26C)** prescribing infringement offences:
 
@@ -168,7 +168,7 @@
 
   - **(29)** exempting or providing for the exemption of any person or class of persons from liability to pay any fees payable under this Act:
 
-  - **(30)** authorising the waiver, refund, or remission, in such circumstances as in accordance with the regulations the Board or the Secretary thinks fit, of the whole or part of any fees payable under this Act:
+  - **(30)** authorising the waiver, refund, or remission, in such circumstances as in accordance with the regulations the Board, WorkSafe, or the Secretary thinks fit, of the whole or part of any fees payable under this Act:
 
   - **(31)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fine that may be imposed in respect of any such offence, which fine shall be an amount not exceeding $50,000 and, where the offence is a continuing one, a further amount not exceeding $2,000 for every day or part of a day during which the offence has continued:
 
@@ -184,7 +184,7 @@
 
     - **(ia)** any official standard, or any part of an official standard; or
 
-    - **(ii)** any approved code of practice for the time being in force pursuant to section 20 of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
+    - **(ii)** any approved code of practice for the time being in force pursuant to section 20A of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
 
     shall be proof of compliance with such provisions of the regulations as are specified in the regulations.
 
@@ -194,9 +194,9 @@
 
 - **(2C)** In subsections (2), (2A), and (2B), **official standard** may be treated as including, for the purposes of subsections (1)﻿(2)﻿(b) and (c), (7A), and (8)﻿(aa) and (c), the Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement.
 
-- **(3)** Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person, or because it authorises the Secretary or any other person—
+- **(3)** Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of WorkSafe, the Secretary, or any other person, or because it authorises WorkSafe, the Secretary, or any other person—
 
-  - **(a)** to give any consent or approval on or subject to conditions to be imposed or approved by the Secretary or any other person; or
+  - **(a)** to give any consent or approval on or subject to conditions to be imposed or approved by WorkSafe, the Secretary, or any other person; or
 
   - **(b)** to set any standard.
 
@@ -210,14 +210,19 @@
 - Section 169(1)﻿(2)﻿(b): amended, on 29 July 2008, by section 7(1)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(a) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(2)﻿(d): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(3A): inserted, on 5 December 2006, by section 26(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(5): amended, on 1 April 2010, by section 26(2) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(6) proviso: repealed, on 1 April 2010, by section 26(3) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(7A): inserted, on 29 July 2008, by section 7(3) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(8): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(1)﻿(8)﻿(a) proviso: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(8)﻿(aa): inserted, on 29 July 2008, by section 7(4) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(8)﻿(aa) proviso: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(8)﻿(b): repealed, on 20 September 2007, by section 4(1) of the Electricity Amendment Act 2007 (2007 No 53).
 - Section 169(1)﻿(8)﻿(c): amended, on 29 July 2008, by section 7(5) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(9): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 169(1)﻿(9): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(12) heading: amended, on 1 April 2010, by section 26(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(12): substituted, on 1 April 2010, by section 26(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(13): substituted, on 1 April 2010, by section 26(5) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -237,14 +242,18 @@
 - Section 169(1)﻿(26): substituted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(26A): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(26B): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 169(1)﻿(26B): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(26C): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(26D): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(26E): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 169(1)﻿(30): amended, on 23 December 2008, by section 5(3) of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+- Section 169(1)﻿(30): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(31): amended, on 1 April 2010, by section 26(8) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(2)﻿(a): amended, on 27 September 2001, by section 4(1) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2)﻿(b)﻿(ia): inserted, on 27 September 2001, by section 4(2) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2)﻿(b)﻿(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(2A): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2B): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2C): inserted, on 29 July 2008, by section 7(6) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(3)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(5): added, on 29 July 2008, by section 7(7) of the Electricity Amendment Act 2008 (2008 No 53).

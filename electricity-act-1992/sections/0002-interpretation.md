@@ -122,9 +122,9 @@
 
   **maintain** includes to repair; and **maintenance** has a corresponding meaning
 
-  **Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of that provision
+  **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  **Ministry**, in any provision of this Act, means the department of State that, with the authority of the Prime Minister, is responsible for the administration of that provision
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **official standard** means—
 
@@ -198,7 +198,7 @@
 
   **roading structure** means any bridge, underpass, overpass, culvert, or tunnel
 
-  **Secretary**, in any provision of this Act, means the chief executive of the Ministry responsible for the administration of that provision; and includes any person for the time being authorised by delegation to exercise or perform any of the powers or functions of the Secretary under that provision
+  **Secretary** means the chief executive of the Ministry
 
   **serious harm** means—
 
@@ -236,7 +236,9 @@
 
   - **(a)** means any fittings that are used, or designed or intended for use, in or in connection with the generation, conversion, transformation, or conveyance of electricity; but
 
-  - **(b)** does not include any part of an electrical installation.
+  - **(b)** does not include any part of an electrical installation
+
+  **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
 - **(2)**
 
@@ -338,8 +340,8 @@
 - Section 2(1) *level crossing*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *lines*: inserted, on 18 October 2004, by section 4(2) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *Minister*: substituted, on 5 December 2006, by section 6(2) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) *Ministry*: substituted, on 5 December 2006, by section 6(2) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *Minister*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) *Ministry*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *national grid*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *performance standards*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *place*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -367,7 +369,7 @@
 - Section 2(1) *road* paragraph (c): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) *rules* and *electricity governance rules*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *Rulings Panel*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) *Secretary*: substituted, on 5 December 2006, by section 6(3) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *Secretary*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Electricity Amendment Act 1993 (1993 No 143).
 - Section 2(1) *supervision*: amended, on 1 April 2010, by section 6(8) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -378,6 +380,7 @@
 - Section 2(1) *Transpower*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *works* paragraph (b): substituted, on 1 November 2010, by section 162(2) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(2): repealed, on 1 April 2010, by section 6(9) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(3): substituted, on 8 August 2001, by section 7(3) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(3) *property* paragraph (c): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2011 No 22).

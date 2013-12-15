@@ -14,31 +14,35 @@
 
 ### Part 2: General
 
+> Heading: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
 
 *Electricity operators*
 
 - [Section 4: Declaration of electricity distributors as electricity operators](sections/0004-declaration-of-electricity-distributors-as-electricity-operators.md)
 - [Section 4A: Declaration of electricity generators as electricity operators](sections/0004a-declaration-of-electricity-generators-as-electricity-operators.md)
 
-*Functions and powers of Secretary*
+*Functions and powers of WorkSafe and Secretary*
 
-- [Section 5: Functions of Secretary](sections/0005-functions-of-secretary.md)
+- [Section 5: Functions of WorkSafe](sections/0005-functions-of-worksafe.md)
+- [Section 5A: Functions of Secretary](sections/0005a-functions-of-secretary.md)
+- [Section 5B: WorkSafe and Secretary must share information](sections/0005b-worksafe-and-secretary-must-share-information.md)
 - [Section 6: Inspection of works, etc](sections/0006-inspection-of-works-etc.md)
 - [Section 7: Report to be compiled on inspection](sections/0007-report-to-be-compiled-on-inspection.md)
-- [Section 8: Special powers of Secretary](sections/0008-special-powers-of-secretary.md)
-- [Section 9: Objections to Secretary's requirements](sections/0009-objections-to-secretary-s-requirements.md)
+- [Section 8: Special powers of WorkSafe](sections/0008-special-powers-of-worksafe.md)
+- [Section 9: Objections to WorkSafe's requirements](sections/0009-objections-to-worksafe-s-requirements.md)
 - [Section 10: Effect of notice or requirement pending hearing](sections/0010-effect-of-notice-or-requirement-pending-hearing.md)
 - [Section 11: Procedure on hearing of objection](sections/0011-procedure-on-hearing-of-objection.md)
 - [Section 12: Appeal on question of law](sections/0012-appeal-on-question-of-law.md)
-- [Section 13: Secretary may require immediate compliance](sections/0013-secretary-may-require-immediate-compliance.md)
+- [Section 13: WorkSafe may require immediate compliance](sections/0013-worksafe-may-require-immediate-compliance.md)
 - [Section 14: Appeal against decision on application for injunction](sections/0014-appeal-against-decision-on-application-for-injunction.md)
 - [Section 15: Assessors](sections/0015-assessors.md)
 - [Section 16: Notification of accidents](sections/0016-notification-of-accidents.md)
 - [Section 16A: Transfer of accident information](sections/0016a-transfer-of-accident-information.md)
 - [Section 17: Interference with scene of accident](sections/0017-interference-with-scene-of-accident.md)
 - [Section 18: Inquiries into accidents](sections/0018-inquiries-into-accidents.md)
-- [Section 19: Assistance to Secretary](sections/0019-assistance-to-secretary.md)
-- [Section 20: Obstructing Secretary](sections/0020-obstructing-secretary.md)
+- [Section 19: Assistance to WorkSafe](sections/0019-assistance-to-worksafe.md)
+- [Section 20: Obstructing WorkSafe](sections/0020-obstructing-worksafe.md)
 - [Section 21: Privilege against self-incrimination](sections/0021-privilege-against-self-incrimination.md)
 
 ### Part 3: Powers and duties of electricity operators and other owners of electrical works
@@ -76,7 +80,7 @@
 - [Section 41: Citation of code](sections/0041-citation-of-code.md)
 - [Section 42: Proof of code](sections/0042-proof-of-code.md)
 - [Section 43: Codes promulgated under Electricity Act 1968](sections/0043-codes-promulgated-under-electricity-act-1968.md)
-- [Section 43A: Different Ministries responsible for different codes](sections/0043a-different-ministries-responsible-for-different-codes.md)
+- [Section 43A: Different Ministries responsible for different codes](sections/0043a-different-ministries-responsible-for-different-codes.md) *(repealed)*
 
 ### Part 5: Rural electrical reticulation
 
@@ -699,7 +703,7 @@
 ### Schedules
 
 - [Schedule 1: Provisions applying in respect of Rural Electrical Reticulation Council](schedules/0001-provisions-applying-in-respect-of-rural-electrical-reticulation-counci.md) *(repealed)*
-- [Schedule 2: Provisions applying in respect of Electrical Workers Registration Board](schedules/0002-provisions-applying-in-respect-of-electrical-workers-registration-boar.md)
+- [Schedule 2: Provisions applying in respect of Electrical Workers Registration Board](schedules/0002-provisions-applying-in-respect-of-electrical-workers-registration-boar/index.md)
 - [Schedule 2A: Further provisions for the Commission and the Commission's Board](schedules/0002a-further-provisions-for-the-commission-and-the-commission-s-board.md) *(repealed)*
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
