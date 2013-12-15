@@ -80,5 +80,5 @@
 - [Section 38: Service of notices, etc](sections/0038-service-of-notices-etc.md)
 - [Section 39: Regulations](sections/0039-regulations.md) *(repealed)*
 - [Section 40: Savings](sections/0040-savings.md) *(repealed)*
-- [Section 41: Act to be administered by Department of Labour](sections/0041-act-to-be-administered-by-department-of-labour.md)
+- [Section 41: Act to be administered by Department of Labour](sections/0041-act-to-be-administered-by-department-of-labour.md) *(repealed)*
 - [Section 42: Act to bind the Crown](sections/0042-act-to-bind-the-crown.md)

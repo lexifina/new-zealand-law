@@ -4,7 +4,7 @@
 
 - **(2)** The Minister shall not approve any code of practice or any amendment or revocation of a code of practice unless—
 
-  - **(a)** not less than 1 month has elapsed since the publication in the *Gazette* of a notice of the intention of the Secretary to apply for approval; and
+  - **(a)** not less than 1 month has elapsed since the publication in the *Gazette* of a notice of the intention of WorkSafe to apply for approval; and
 
   - **(b)** the Minister has consulted such persons as he considers will be affected thereby, or representatives of those persons, and they have had the opportunity to consider its possible effects and comment on those effects to the Minister; and
 
@@ -23,4 +23,4 @@
 ## History
 
 - Section 26B: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 26B(2)(a): amended, on 16 October 1989, by section 2(3) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26B(2)(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
