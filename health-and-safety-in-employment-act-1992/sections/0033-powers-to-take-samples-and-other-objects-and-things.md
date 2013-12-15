@@ -30,7 +30,10 @@
 
 - **(3)** This section does not allow an inspector to take a sample from a person's body unless the inspector has that person's informed consent to the taking of the sample.
 
+- **(4)** In this section, a reference to an employer includes any mine operator.
+
 ## History
 
 - Section 33(1): substituted, on 5 May 2003, by section 20(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 33(3): added, on 5 May 2003, by section 20(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 33(4): inserted, on 16 December 2013, by section 17 of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).

@@ -6,8 +6,9 @@
 
 - **(3)** The system must be consistent with section 19B.
 
-- **(4)** The Chief of Defence Force must consult with the Secretary when developing the system.
+- **(4)** The Chief of Defence Force must consult with WorkSafe when developing the system.
 
 ## History
 
 - Section 19H: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 19H(4): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

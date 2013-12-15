@@ -18,7 +18,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 5: Amendments incorporated in this reprint(most recent first)
 
-Building Amendment Act 2013 (2013 No 100): section 78
+Health and Safety in Employment Amendment Act 2013
+
+WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

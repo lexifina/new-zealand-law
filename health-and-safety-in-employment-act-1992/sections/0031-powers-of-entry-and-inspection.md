@@ -50,7 +50,7 @@
 
   may issue to an inspector named in it a warrant to enter any part of the home that is, or is the only practicable means through which the inspector may enter, the place of work.
 
-- **(4)** Notwithstanding subsection (1), an inspector shall not enter a defence area (within the meaning of section 2(1) of the Defence Act 1990) except in accordance with a written agreement between the Secretary and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
+- **(4)** Notwithstanding subsection (1), an inspector shall not enter a defence area (within the meaning of section 2(1) of the Defence Act 1990) except in accordance with a written agreement between WorkSafe and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
 
 - **(5)** Notwithstanding subsection (1)(e), if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
 
@@ -64,7 +64,11 @@
 
 - **(6)** No person is required on examination or inquiry under this section to give any answer or information tending to incriminate the person.
 
+- **(7)** In this section, a reference to an employee includes any mine worker and a reference to an employer includes any mine operator.
+
 ## History
 
 - Section 31(1A): inserted, on 5 May 2003, by section 19(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 31(2): amended, on 5 May 2003, by section 19(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 31(4): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 31(7): inserted, on 16 December 2013, by section 16 of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).

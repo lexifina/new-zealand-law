@@ -25,3 +25,9 @@
   - **(a)** there are omitted from all results to which this section applies given to any individual employee all information that identifies, or discloses anything about, any other individual employee; and
 
   - **(b)** there are omitted from all results to which this section applies given to any group of employees all information that identifies, or discloses anything about, any employee.
+
+- **(4)** An employer is not required under this section to give an employee the results of monitoring to the extent that those results have already been provided to the employee under section 12A.
+
+## History
+
+- Section 11(4): inserted, on 16 December 2013, by section 6 of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).

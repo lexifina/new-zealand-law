@@ -1,11 +1,9 @@
 # Section 25A: Transfer of accident information
 
-The Secretary must, as soon as practicable after he or she is notified of an accident under section 25, provide the notice or information that has been given to the Secretary to—
+- **(1)** If WorkSafe is notified of an accident under section 25 and the accident relates to a specified matter, WorkSafe must provide the notice and any particulars that WorkSafe has received to the Secretary.
 
-- **(a)** the person who must be notified of the particulars of an accident under section 17(3) of the Gas Act 1992 if the Secretary is of the opinion that section 17 of that Act applies to the accident; and
-
-- **(b)** the person who must be notified of the particulars of an accident under section 16(3) of the Electricity Act 1992 if the Secretary is of the opinion that section 16 of that Act applies to the accident.
+- **(2)** In this section, **specified matter** means a matter that is specified in a *Gazette* notice under section 5A(2) of the Electricity Act 1992 or section 6A(2) of the Gas Act 1992.
 
 ## History
 
-- Section 25A: inserted, on 5 December 2006, by section 5 of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).
+- Section 25A: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

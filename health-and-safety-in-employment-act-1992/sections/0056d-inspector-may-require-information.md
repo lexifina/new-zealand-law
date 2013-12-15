@@ -12,6 +12,12 @@
 
     - **(iii)** a self-employed person:
 
+    - **(iiia)** a mine operator:
+
+    - **(iiib)** a mine worker:
+
+    - **(iiic)** a site senior executive:
+
     - **(iv)** a principal:
 
     - **(v)** a contractor:
@@ -32,6 +38,8 @@
 
     - **(i)** an employer:
 
+    - **(ia)** a mine operator:
+
     - **(ii)** a principal:
 
     - **(iii)** a contractor:
@@ -45,3 +53,7 @@
 ## History
 
 - Section 56D: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 56D(1)(b)(iiia): inserted, on 16 December 2013, by section 23(1) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
+- Section 56D(1)(b)(iiib): inserted, on 16 December 2013, by section 23(1) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
+- Section 56D(1)(b)(iiic): inserted, on 16 December 2013, by section 23(1) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
+- Section 56D(2)(b)(ia): inserted, on 16 December 2013, by section 23(2) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).

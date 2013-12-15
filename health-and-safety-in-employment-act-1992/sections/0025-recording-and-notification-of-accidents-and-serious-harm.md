@@ -44,13 +44,13 @@
 
   - **(a)** serious harm in respect of which an employer, self-employed person, or principal is required by this section to record particulars; and
 
-  - **(b)** accidents of a kind or description required by regulations made under section 21 to be notified to the Secretary.
+  - **(b)** accidents of a kind or description required by regulations made under section 21 to be notified to WorkSafe.
 
 - **(3)** If there occurs any serious harm or accident to which this subsection applies, the employer, self-employed person, or principal concerned must,—
 
-  - **(a)** as soon as possible after the occurrence becomes known to the employer, self-employed person, or principal, notify the Secretary of the occurrence; and
+  - **(a)** as soon as possible after the occurrence becomes known to the employer, self-employed person, or principal, notify WorkSafe of the occurrence; and
 
-  - **(b)** within 7 days after the occurrence, or, if the occurrence is not known to the employer, self-employed person, or principal within that period, as soon as possible after it becomes known, give the Secretary written notice, in the prescribed manner, of the circumstances of the occurrence.
+  - **(b)** within 7 days after the occurrence, or, if the occurrence is not known to the employer, self-employed person, or principal within that period, as soon as possible after it becomes known, give WorkSafe written notice, in the prescribed manner, of the circumstances of the occurrence.
 
 - **(4)** Notification of an accident in accordance with either or both of the following provisions is compliance with subsection (3)(a):
 
@@ -64,5 +64,8 @@
 - Section 25(1B): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 25(1C): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 25(2)(a): amended, on 5 May 2003, by section 16(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(2)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 25(3): substituted, on 5 May 2003, by section 16(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(3)(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 25(3)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 25(4): added, on 5 December 2006, by section 4 of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).

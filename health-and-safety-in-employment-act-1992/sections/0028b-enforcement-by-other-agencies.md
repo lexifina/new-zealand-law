@@ -6,7 +6,7 @@
 
 - **(3)** A copy of the policy direction must be presented to the House of Representatives within 10 working days after the date that it is given to the chief executive.
 
-- **(4)** This Act applies as if references to the Secretary were references to the chief executive of the agency.
+- **(4)** This Act applies as if references to WorkSafe were references to the chief executive of the agency.
 
 - **(5)** In this section,—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 28B: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 28B(4): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
