@@ -26,6 +26,7 @@
 | Fisheries Act 1996 |  | Sections 98 and 124 |
 | Friendly Societies and Credit Unions Act 1982 |  | Sections 5, 40, and 130 |
 | Gambling Act 2003 |  | Section 204 |
+| Health and Safety in Employment Act 1992 |  | section 19ZZB |
 | Health Practitioners Competence Assurance Act 2003 |  | Section 137 |
 | Immigration Advisers Licensing Act 2007 |  | Section 77 |
 | Incorporated Societies Act 1908 |  | Section 33 |
@@ -57,6 +58,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 16 December 2013, by section 26 of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
 
 > Schedule 2 Part 1: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 

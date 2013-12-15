@@ -20,6 +20,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Health and Safety in Employment Amendment Act 2013 (2013 No 95): section 26
+
+WorkSafe New Zealand Act 2013 (2013 No 94): section 22
+
 Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374): clause 14
 
 Inquiries Act 2013 (2013 No 60): section 39

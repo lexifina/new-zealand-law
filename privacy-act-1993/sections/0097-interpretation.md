@@ -60,7 +60,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(d)** the Department of Corrections:
 
-- **(e)** the Department of Labour:
+- **(e)** the Ministry of Business, Innovation, and Employment:
 
 - **(f)** the department for the time being responsible for the administration of the Social Security Act 1964:
 
@@ -81,6 +81,8 @@ In this Part, unless the context otherwise requires,—
 - **(ha)** the Registrar of Motor Vehicle Traders:
 
 - **(i)** the Regulator, as defined in the Accident Insurance Act 1998:
+
+- **(ia)** WorkSafe New Zealand:
 
 - **(j)** any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 1964:
 
@@ -103,6 +105,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (bc): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (bd): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (c): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 97 *specified agency* paragraph (e): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 *specified agency* paragraph (fa): inserted, on 1 July 2006, by section 8(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 *specified agency* paragraph (ga): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 97 *specified agency* paragraph (gb): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -110,5 +113,6 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (gd): inserted, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 97 *specified agency* paragraph (ia): inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 *specified agency* paragraph (k): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 97 *specified agency* paragraph (l): added, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
