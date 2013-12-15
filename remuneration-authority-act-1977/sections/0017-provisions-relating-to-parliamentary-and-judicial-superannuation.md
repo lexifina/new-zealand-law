@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 17: substituted, on 1 July 1992, by section 5 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 17: replaced, on 1 July 1992, by section 5 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 17(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 17(2): amended, on 2 October 2001, by section 40 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 17(3): repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

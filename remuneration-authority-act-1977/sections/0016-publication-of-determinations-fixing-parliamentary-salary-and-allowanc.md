@@ -8,7 +8,9 @@
 
     - **(ii)** the Speaker of the House of Representatives:
 
-    - **(iii)** the leader of the official Opposition; and
+    - **(iii)** the leader of the official Opposition:
+
+    - **(iv)** the General Manager of the Parliamentary Service; and
 
   - **(b)** by publishing it in the *Gazette* not later than 14 days after the date on which a copy of it is given to the Prime Minister.
 
@@ -18,4 +20,6 @@
 
 - Section 16 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 16(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 16(1)(a)(iii): amended, on 16 December 2013, by section 61(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 16(1)(a)(iv): inserted, on 16 December 2013, by section 61(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 16(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

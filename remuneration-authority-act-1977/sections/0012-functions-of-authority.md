@@ -4,7 +4,7 @@
 
   - **(a)** to consider and determine the following matters:
 
-    - **(i)** the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the Civil List Act 1979:
+    - **(i)** the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the Members of Parliament (Remuneration and Services) Act 2013:
 
     - **(ii)**
 
@@ -34,6 +34,8 @@
 
   - **(b)** the contribution that the member must make to that registered superannuation scheme in order to be entitled to any of the subsidy referred to in paragraph (a), expressed as a ratio of the subsidy to the member's contribution.
 
+- **(2AB)** For the avoidance of doubt, the superannuation subsidy may only be paid in accordance with subsection (2A)(a) if a member makes a contribution in the actual year to which the subsidy relates, and a member may not, in any year, make a lump sum payment of contributions in respect of past years and claim an entitlement to a subsidy in respect of the contributions paid in that year that relates to past years.
+
 - **(2B)** For the avoidance of doubt, it is hereby declared that the Crown's liability to any registered superannuation scheme to which a member referred to in subsection (1)(ba) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A).
 
 - **(2C)** In this section **registered superannuation scheme** means any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
@@ -42,21 +44,23 @@
 
 ## History
 
-- Section 12: substituted, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 12: replaced, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 12 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(1)(a)(i): amended, on 16 December 2013, by section 60(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 12(1)(a)(i): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1)(a)(ii): repealed, on 8 December 2009, by section 6 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 12(1)(a)(iii): repealed, on 19 December 1989, by section 32(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 12(1)(a)(iv): repealed, on 1 November 1989, by section 2(1) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
 - Section 12(1)(a)(va): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 12(1)(a)(vi): repealed, on 19 December 1989, by section 32(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 12(1)(b): substituted, on 1 July 1992, by section 2(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
-- Section 12(1)(ba): substituted, on 1 October 1995, by section 32(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 12(1)(b): replaced, on 1 July 1992, by section 2(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12(1)(ba): replaced, on 1 October 1995, by section 32(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12(1)(bb): inserted, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(2A): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12(2A): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(2A)(a): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(2AB): inserted, on 16 December 2013, by section 60(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 12(2B): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12(2C): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).

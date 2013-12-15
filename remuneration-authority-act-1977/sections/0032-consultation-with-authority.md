@@ -4,7 +4,7 @@ Where any university or the University Grants Committee considers that any remun
 
 ## History
 
-- Section 32: substituted, on 11 November 1982, by section 5 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
+- Section 32: replaced, on 11 November 1982, by section 5 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 32 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 32: amended, on 8 December 2009, by section 10 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 32: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
