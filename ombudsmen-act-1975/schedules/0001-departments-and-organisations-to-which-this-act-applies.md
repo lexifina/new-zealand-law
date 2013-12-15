@@ -532,6 +532,8 @@ Veterans' Affairs New Zealand
 
 Vice-Chancellors Committee
 
+WorkSafe New Zealand
+
 > Schedule 1 Part 2 Accident Compensation Commission: repealed, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
 
 > Schedule 1 Part 2 Accident Compensation Corporation: inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
@@ -1113,6 +1115,8 @@ Vice-Chancellors Committee
 > Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by section 51(d) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
 
 > Schedule 1 Part 2 Works and Development Services Corporation (NZ) Limited: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+
+> Schedule 1 Part 2 WorkSafe New Zealand: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 ### Part 3: Local organisations
 
