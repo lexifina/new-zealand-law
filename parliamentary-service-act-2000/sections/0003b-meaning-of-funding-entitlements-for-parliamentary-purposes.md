@@ -6,13 +6,15 @@
 
   - **(b)** the performance by a recognised party of its role and functions as a recognised party:
 
-  - **(c)** the provision of travel, accommodation, and attendance services in accordance with any determination made by the Speaker of the House of Representatives under section 20A of the Civil List Act 1979, or any direction given by the Speaker of the House of Representatives under this Act:
+  - **(c)** the provision of accommodation services for members of Parliament and qualifying electoral candidates and travel services for family members of those persons in accordance with a determination made by the Remuneration Authority under section 17(1) of the Members of Parliament (Remuneration and Services) Act 2013:
 
-  - **(d)** the provision of communications services (other than services including electioneering) in accordance with any determination made by the Speaker of the House of Representatives under section 20A of the Civil List Act 1979, or any direction given by the Speaker of the House of Representatives under this Act:
+  - **(d)** the provision of travel services for members of Parliament and qualifying electoral candidates in accordance with directions issued by the Speaker under section 23(1)(a) of the Members of Parliament (Remuneration and Services) Act 2013:
 
-  - **(e)** the provision of services and resources to support electoral candidates to whom section 9C applies in accordance with directions given by the Speaker under section 9B:
+  - **(e)** the provision of communications services (other than services including electioneering) in accordance with directions issued by the Speaker under section 23(1)(c) of the Members of Parliament (Remuneration and Services) Act 2013:
 
-  - **(f)** the provision of benefits or privileges of a specified kind for former members of Parliament and members of their families in accordance with an appropriation by Parliament of money for that purpose.
+  - **(f)** the provision of travel services in accordance with directions issued by the Speaker under section 23(1)(f) of the Members of Parliament (Remuneration and Services) Act 2013:
+
+  - **(g)** the provision of services and resources to qualifying electoral candidates in accordance with directions issued by the Speaker under section 23 of the Members of Parliament (Remuneration and Services) Act 2013.
 
 - **(2)** However, **funding entitlements for parliamentary purposes** does not include funding for—
 
@@ -34,10 +36,17 @@
 
   - **(c)** a referendum advertisement published during the regulated period in relation to a government initiated referendum, regardless of whether all or any part of an expense in relation to the advertisement is incurred or paid before, during, or after that regulated period; or
 
-  - **(d)** the provision of travel, accommodation, and communications services in accordance with any determination made by the Speaker of the House of Representatives under section 20A of the Civil List Act 1979 in respect of members of Parliament participating in the official inter-parliamentary travel programme.
+  - **(d)** the provision of travel, accommodation, and communications services in accordance with any determination made by the Speaker of the House of Representatives under section 34 of the Members of Parliament (Remuneration and Services) Act 2013 in respect of members of Parliament participating in the official inter-parliamentary relations programme.
 
 - **(3)** Subsection (2)(b) and (c) are subject to section 3C.
 
 ## History
 
 - Section 3B: inserted, on 1 January 2011, by section 6 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3B(1)(c): replaced, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 3B(1)(d): replaced, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 3B(1)(e): replaced, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 3B(1)(f): replaced, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 3B(1)(g): inserted, on 16 December 2013, by section 49(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 3B(2)(d): amended, on 16 December 2013, by section 49(2)(a) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 3B(2)(d): amended, on 16 December 2013, by section 49(2)(b) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).

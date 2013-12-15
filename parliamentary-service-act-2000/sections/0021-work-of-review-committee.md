@@ -1,17 +1,15 @@
 # Section 21: Work of review committee
 
-- **(1)** In carrying out its work, the review committee must consider each of the following matters:
+- **(1)** In carrying out its work, the review committee must consider—
 
-  - **(a)** the nature, quantity, and quality of administrative services and support services required for the effective operation of the House of Representatives:
+  - **(a)** whether the amounts of money appropriated are being used efficiently; and
 
-  - **(b)** the nature, quantity, and quality of administrative services and support services that members of Parliament require for the effective performance of their functions:
+  - **(b)** whether the amounts of money appropriated are adequate to enable members of Parliament, parties, and qualifying electoral candidates to effectively perform their respective functions; and
 
-  - **(c)** the funding that recognised parties and members of Parliament require for the effective performance of their respective functions:
-
-  - **(d)** the scope for efficiency gains in the delivery of administrative services and support services to the House of Representatives and to members of Parliament:
-
-  - **(e)** investments that may be necessary or desirable in order to further the aims of high quality representation by members of Parliament and high quality legislation:
-
-  - **(f)** the need for fiscal responsibility.
+  - **(c)** the need for fiscal responsibility.
 
 - **(2)** The review committee may, subject to any written direction by the Speaker, regulate its own procedure.
+
+## History
+
+- Section 21: replaced, on 16 December 2013, by section 58 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).

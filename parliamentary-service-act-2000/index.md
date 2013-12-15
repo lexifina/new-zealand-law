@@ -21,7 +21,7 @@
 - [Section 3B: Meaning of funding entitlements for parliamentary purposes](sections/0003b-meaning-of-funding-entitlements-for-parliamentary-purposes.md)
 - [Section 3C: Apportionment of funding for election advertisement or referendum advertisement published both before and during regulated period](sections/0003c-apportionment-of-funding-for-election-advertisement-or-referendum-adve.md)
 - [Section 3D: Opinion given by Electoral Commission may be taken into account in determining whether advertisement is election advertisement](sections/0003d-opinion-given-by-electoral-commission-may-be-taken-into-account-in-det.md)
-- [Section 3E: Interpretation of determinations under section 20A of Civil List Act 1979](sections/0003e-interpretation-of-determinations-under-section-20a-of-civil-list-act-1.md)
+- [Section 3E: Interpretation of determinations and directions under Members of Parliament (Remuneration and Services) Act 2013](sections/0003e-interpretation-of-determinations-and-directions-under-members-of-parli.md)
 
 *Purposes*
 
@@ -35,12 +35,12 @@
 
 - [Section 6: Parliamentary Service](sections/0006-parliamentary-service.md)
 - [Section 7: Principal duties of Parliamentary Service](sections/0007-principal-duties-of-parliamentary-service.md)
-- [Section 8: Services provided in accordance with Speaker's directions](sections/0008-services-provided-in-accordance-with-speaker-s-directions.md)
+- [Section 8: Services and administration of funding in accordance with Members of Parliament (Remuneration and Services) Act 2013, determinations and directions, etc](sections/0008-services-and-administration-of-funding-in-accordance-with-members-of-p.md)
 - [Section 9: Other functions of Parliamentary Service](sections/0009-other-functions-of-parliamentary-service.md)
-- [Section 9A: Application of section 9C to electoral candidates](sections/0009a-application-of-section-9c-to-electoral-candidates.md)
-- [Section 9B: Speaker may give directions for provision of services and funding for parliamentary purposes in relation to certain electoral candidates](sections/0009b-speaker-may-give-directions-for-provision-of-services-and-funding-for.md)
-- [Section 9C: Provision of services and funding for parliamentary purposes in relation to certain electoral candidates](sections/0009c-provision-of-services-and-funding-for-parliamentary-purposes-in-relati.md)
-- [Section 9D: Speaker to take into account advice and recommendations of Commission](sections/0009d-speaker-to-take-into-account-advice-and-recommendations-of-commission.md)
+- [Section 9A: Application of section 9C to electoral candidates](sections/0009a-application-of-section-9c-to-electoral-candidates.md) *(repealed)*
+- [Section 9B: Speaker may give directions for provision of services and funding for parliamentary purposes in relation to certain electoral candidates](sections/0009b-speaker-may-give-directions-for-provision-of-services-and-funding-for.md) *(repealed)*
+- [Section 9C: Provision of services and funding for parliamentary purposes in relation to certain electoral candidates](sections/0009c-provision-of-services-and-funding-for-parliamentary-purposes-in-relati.md) *(repealed)*
+- [Section 9D: Speaker to take into account advice and recommendations of Commission](sections/0009d-speaker-to-take-into-account-advice-and-recommendations-of-commission.md) *(repealed)*
 
 *General Manager of Parliamentary Service*
 
@@ -66,7 +66,7 @@
 
 *Review committee*
 
-- [Section 20: Establishment of committee to review appropriations](sections/0020-establishment-of-committee-to-review-appropriations.md)
+- [Section 20: Establishment of committee to review annual appropriations](sections/0020-establishment-of-committee-to-review-annual-appropriations.md)
 - [Section 21: Work of review committee](sections/0021-work-of-review-committee.md)
 - [Section 22: Report by committee](sections/0022-report-by-committee.md)
 

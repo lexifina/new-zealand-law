@@ -18,15 +18,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): sections 48–58
+
 State Sector Amendment Act 2013 (2013 No 49): section 64
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Parliamentary Service Amendment Act 2010
-
-Electoral (Administration) Amendment Act 2010 (2010 No 26): section 32(1)(b)
-
-Parliamentary Service Amendment Act 2008
 
 State Sector Amendment Act (No 2) 2004 (2004 No 114): section 18
 

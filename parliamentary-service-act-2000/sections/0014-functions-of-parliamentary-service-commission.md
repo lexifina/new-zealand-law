@@ -2,17 +2,11 @@
 
 - **(1)** The Parliamentary Service Commission has the following functions:
 
-  - **(a)** to advise the Speaker on the following matters:
+  - **(a)** to advise the Speaker on the nature of the services to be provided to the House of Representatives, members of Parliament, parties, and qualifying electoral candidates (other than services in respect of members participating in the official inter-parliamentary relations programme):
 
-    - **(i)** the nature of the services to be provided to the House of Representatives and to members of Parliament:
+  - **(b)** to advise the Speaker on proposed directions relating to the allocation and administration of funding appropriated in Appropriation Acts to support the parliamentary operations of members of Parliament, parties, and qualifying electoral candidates:
 
-    - **(ii)** the objectives to be achieved by providing those services:
-
-  - **(b)** to recommend to the Speaker the adoption of criteria governing funding entitlements for parliamentary purposes:
-
-  - **(c)** to recommend to the Speaker persons who are suitable to be members of a review committee:
-
-  - **(d)** to consider and comment on draft reports prepared by review committees.
+  - **(c)** to nominate members of Parliament for participation in the political exchange programme.
 
 - **(2)** The Commission may at any time require the Speaker or the General Manager to report on, or inquire into, matters relating to the administration of this Act or the exercise or performance of any function, duty, or power under this Act.
 
@@ -22,4 +16,12 @@
 
   - **(a)** business transacted at meetings of the House of Representatives or meetings of committees of the House of Representatives; or
 
-  - **(b)** any other proceedings in Parliament.
+  - **(b)** any other proceedings in Parliament; or
+
+  - **(c)** any matter for which the Clerk of the House of Representatives has responsibility.
+
+## History
+
+- Section 14(1): replaced, on 16 December 2013, by section 56(1) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 14(4)(b): amended, on 16 December 2013, by section 56(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 14(4)(c): inserted, on 16 December 2013, by section 56(2) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).

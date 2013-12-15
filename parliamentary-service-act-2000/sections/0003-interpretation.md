@@ -50,6 +50,8 @@ In this Act, unless the context otherwise requires,—
 
 **Public Service** has the same meaning as in section 2 of the State Sector Act 1988
 
+**qualifying electoral candidate** has the same meaning as in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
+
 **recognised party** means a political party for the time being recognised for parliamentary purposes under the Standing Orders of the House of Representatives
 
 **referendum advertisement** means an advertisement in any medium that may reasonably be regarded as encouraging or persuading voters to vote, or not to vote, in a particular way in a government initiated referendum
@@ -57,6 +59,8 @@ In this Act, unless the context otherwise requires,—
 **regulated period**, in relation to a general election, has the meaning given to it by section 3B(2) and (3) of the Electoral Act 1993 (as inserted by section 5 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010)
 
 **regulated period**, in relation to a government initiated referendum, means the period (if any) specified in an enactment as being the regulated period for the referendum
+
+**Remuneration Authority** has the same meaning as in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
 
 **review committee** means a committee that is for the time being established under section 20
 
@@ -74,6 +78,8 @@ In this Act, unless the context otherwise requires,—
 - Section 3 *electioneering*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *funding entitlements for parliamentary purposes*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *government initiated referendum*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *qualifying electoral candidate*: inserted, on 16 December 2013, by section 48 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3 *referendum advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *regulated period* (in relation to a general election): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 *regulated period* (in relation to a government initiated referendum): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *Remuneration Authority*: inserted, on 16 December 2013, by section 48 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
