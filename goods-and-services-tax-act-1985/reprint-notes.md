@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 120, 121(2), 123, 127(1), 128, 129, 130(1), (3), (4), (7), 131–135, 139, 143–146
 
 Legislation Act 2012 (2012 No 119): section 77(3)

@@ -20,7 +20,7 @@
 
   - **(c)** any engagement, occupation, or employment—
 
-    - **(i)** pursuant to the Civil List Act 1979 or the Governor-General Act 2010:
+    - **(i)** pursuant to the Members of Parliament (Remuneration and Services) Act 2013 or the Governor-General Act 2010:
 
     - **(ii)** as a Judge, Solicitor-General, Controller and Auditor-General, or Ombudsman:
 
@@ -36,5 +36,6 @@
 - Section 6(2): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 87(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 6(3)(a): amended (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)(aa): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 6(3)(c)(i): amended, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 6(3)(c)(i): amended, on 23 November 2010, by section 21(2) of the Governor-General Act 2010 (2010 No 122).
 - Section 6(3)(c)(iia): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(3) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
