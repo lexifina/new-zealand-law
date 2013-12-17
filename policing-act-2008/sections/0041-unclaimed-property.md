@@ -16,4 +16,8 @@
 
 - **(5)** Property (whether perishable or not) that has no monetary value, or only negligible monetary value, may be destroyed.
 
-- **(6)** The Commissioner may, if he or she thinks fit, appoint any person, whether or not the holder of any licence required to conduct an auction under the Auctioneers Act 1928, to conduct an auction under this section.
+- **(6)**
+
+## History
+
+- Section 41(6): repealed, on 18 December 2013, by section 27 of the Auctioneers Act 2013 (2013 No 148).
