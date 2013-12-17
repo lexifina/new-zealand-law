@@ -22,6 +22,8 @@ Local Electoral Amendment Act (No 2) 2013
 
 Local Electoral Amendment Act 2013
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): section 43
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

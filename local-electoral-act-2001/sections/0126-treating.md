@@ -8,7 +8,7 @@
 
   - **(c)** on account of that person or any other person having voted or refrained from voting, or being about to vote or refrain from voting.
 
-- **(2)** Every holder of a licence under the Sale of Liquor Act 1989 commits the offence of treating who knowingly supplies any food, drink, entertainment, or provision—
+- **(2)** Every holder of a licence under the Sale and Supply of Alcohol Act 2012 commits the offence of treating who knowingly supplies any food, drink, entertainment, or provision—
 
   - **(a)** to any person, if the supply is demanded for 1 or more of the purposes specified in subsection (1); or
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 126(2): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 126(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
