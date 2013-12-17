@@ -4,6 +4,8 @@
 
   **allocation**, in relation to an instant game (including a New Zealand lottery that is an instant game), means the determination of the winning tickets or the money or other reward that tickets bear, conducted before or simultaneously with the sale of tickets, randomly or wholly by chance
 
+  **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
+
   **approved surety**—
 
   - **(a)** means a person or entity declared by the Secretary, by notice in the *Gazette*, to be an approved surety for the purpose of section 195; and
@@ -276,11 +278,11 @@
 
     - **(iv)** a person who is a director, chief executive, or senior manager of a venue operator:
 
-    - **(iva)** any other person whom the Secretary reasonably believes to have a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the Sale of Liquor Act 1989:
+    - **(iva)** any other person whom the Secretary reasonably believes to have a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the Sale and Supply of Alcohol Act 2012:
 
-      - **(A)** a member of a licensing trust elected in accordance with sections 191 to 194 of that Act or appointed under section 195 of that Act; or
+      - **(A)** a member of a licensing trust elected in accordance with sections 308 to 314 of that Act or appointed under section 315 of that Act; or
 
-      - **(B)** a trustee of a community trust holding office under section 219Q of that Act or elected in accordance with section 219R of that Act or appointed under section 219U of that Act:
+      - **(B)** a trustee of a community trust holding office under section 369 of that Act or elected in accordance with sections 370 to 373 of that Act or appointed under section 374 of that Act:
 
     - **(v)** a person contracted to service gambling equipment at a class 4 venue; and
 
@@ -550,14 +552,16 @@
 
   **venue personnel** means a person who works at a class 4 venue or a casino and whose work involves dealing with gambling equipment, gamblers, or the proceeds of gambling.
 
-- **(2)** For the purposes of this Act, an **evidence of age document** means a document as defined in section 2A of the Sale of Liquor Act 1989.
+- **(2)**
 
 - **(3)** References to this Act include regulations made or continued under this Act.
 
 ## History
 
+- Section 4(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 4(1) *game rules*: amended, on 15 December 2005, by section 3(1) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 4(1) *harm* paragraph (b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4(1) *housie* paragraph (a): amended, on 15 December 2005, by section 3(2) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 4(1) *key person* paragraph (b)(iv): substituted, on 21 April 2005, by section 3 of the Gambling Amendment Act 2005 (2005 No 35).
-- Section 4(1) *key person* paragraph (b)(iva): inserted, on 21 April 2005, by section 3 of the Gambling Amendment Act 2005 (2005 No 35).
+- Section 4(1) *key person* paragraph (b)(iva): replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(2): repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).

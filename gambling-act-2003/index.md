@@ -297,7 +297,7 @@
 *Operation of casinos*
 
 - [Section 172: Restricted hours of operation](sections/0172-restricted-hours-of-operation.md)
-- [Section 173: Liquor licence](sections/0173-liquor-licence.md)
+- [Section 173: On-licences under Sale and Supply of Alcohol Act 2012](sections/0173-on-licences-under-sale-and-supply-of-alcohol-act-2012.md)
 - [Section 174: Charges to enter and play not permitted](sections/0174-charges-to-enter-and-play-not-permitted.md)
 - [Section 175: Information for customers](sections/0175-information-for-customers.md)
 - [Section 176: Training for employees](sections/0176-training-for-employees.md)
