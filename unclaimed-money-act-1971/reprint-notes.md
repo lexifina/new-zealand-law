@@ -18,38 +18,40 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Auctioneers Act 2013 (2013 No 148): section 28(3)
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
-Real Estate Agents Act 2008 (2008 No 66): section 173
+Real Estate Agents Act 2008 (2008 No 66): section 173
 
-Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
-Motor Vehicle Sales Act 2003 (2003 No 12): section 145
+Motor Vehicle Sales Act 2003 (2003 No 12): section 145
 
-New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): section 23
+New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): section 23
 
-Income Tax Act 1994 (1994 No 164): section YB 1
+Income Tax Act 1994 (1994 No 164): section YB 1
 
-Companies Amendment Act 1993 (1993 No 108): section 63
+Companies Amendment Act 1993 (1993 No 108): section 63
 
-Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21): section 22(1)
+Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21): section 22(1)
 
-Unclaimed Money Amendment Act 1990 (1990 No 65)
+Unclaimed Money Amendment Act 1990 (1990 No 65)
 
-Public Finance Act 1989 (1989 No 44): section 83(7)
+Public Finance Act 1989 (1989 No 44): section 83(7)
 
-Unclaimed Money Amendment Act 1988 (1988 No 9)
+Unclaimed Money Amendment Act 1988 (1988 No 9)
 
-Government Life Insurance Corporation Act 1987 (1987 No 70): section 34(3)
+Government Life Insurance Corporation Act 1987 (1987 No 70): section 34(3)
 
-State Services Conditions of Employment Amendment Act 1987 (1987 No 17): section 16(4)
+State Services Conditions of Employment Amendment Act 1987 (1987 No 17): section 16(4)
 
-Constitution Act 1986 (1986 No 114): section 29(2)
+Constitution Act 1986 (1986 No 114): section 29(2)
 
-Law Practitioners Act 1982 (1982 No 123): section 193(1)
+Law Practitioners Act 1982 (1982 No 123): section 193(1)
 
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
+District Courts Amendment Act 1979 (1979 No 125): section 18(2)

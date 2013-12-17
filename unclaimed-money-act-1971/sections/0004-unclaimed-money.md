@@ -54,6 +54,6 @@
 
 ## History
 
-- Section 4(1) proviso paragraph (i): amended, on 24 March 1988, by section 2 of the Unclaimed Money Amendment Act 1988 (1988 No 9).
+- Section 4(1) proviso paragraph (i): amended, on 24 March 1988, by section 2 of the Unclaimed Money Amendment Act 1988 (1988 No 9).
 - Section 4(3): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 4(3) proviso: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

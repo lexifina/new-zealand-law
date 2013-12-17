@@ -18,10 +18,10 @@
 
 ## History
 
-- Section 11(1)(b): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 11(2): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 11(2): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
-- Section 11(3): repealed, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
-- Section 11(4): amended, on 1 August 1990, by section 2 of the Unclaimed Money Amendment Act 1990 (1990 No 65).
-- Section 11(4): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
-- Section 11(5): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+- Section 11(1)(b): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 11(2): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 11(2): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+- Section 11(3): repealed, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+- Section 11(4): amended, on 1 August 1990, by section 2 of the Unclaimed Money Amendment Act 1990 (1990 No 65).
+- Section 11(4): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+- Section 11(5): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).

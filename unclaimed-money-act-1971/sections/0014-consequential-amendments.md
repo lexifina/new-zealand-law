@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 14(3): repealed, on 1 April 1983, by section 193(1) of the Law Practitioners Act 1982 (1982 No 123).
-- Section 14(4): repealed, on 1 April 1983, by section 193(1) of the Law Practitioners Act 1982 (1982 No 123).
-- Section 14(5): repealed, on 1 July 1994, by section 63 of the Companies Amendment Act 1993 (1993 No 108).
+- Section 14(3): repealed, on 1 April 1983, by section 193(1) of the Law Practitioners Act 1982 (1982 No 123).
+- Section 14(4): repealed, on 1 April 1983, by section 193(1) of the Law Practitioners Act 1982 (1982 No 123).
+- Section 14(5): repealed, on 1 July 1994, by section 63 of the Companies Amendment Act 1993 (1993 No 108).

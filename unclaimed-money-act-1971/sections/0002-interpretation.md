@@ -24,5 +24,5 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *Commissioner*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 2 *savings bank*: replaced, on 22 May 1998, by section 22(1) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
+- Section 2 *Commissioner*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2 *savings bank*: replaced, on 22 May 1998, by section 22(1) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).

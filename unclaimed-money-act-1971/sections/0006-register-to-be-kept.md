@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 6(1) proviso paragraph (a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 6(1) proviso paragraph (a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

@@ -14,7 +14,7 @@
 
   - **(f)** any insurance office or company carrying on business in New Zealand, including the Government Life Insurance Corporation:
 
-  - **(g)** any auctioneer within the meaning of the Auctioneers Act 1928, whether or not a company, in respect of any balance of proceeds of any auction sale:
+  - **(g)** any person registered as an auctioneer under the Auctioneers Act 2013:
 
   - **(h)** any agent within the meaning of the Real Estate Agents Act 2008, whether or not a company, in respect of money held in a trust account:
 
@@ -38,9 +38,10 @@
 
 ## History
 
-- Section 5(1)(f): amended, on 1 April 1987, pursuant to section 34(3) of the Government Life Insurance Corporation Act 1987 (1987 No 70).
+- Section 5(1)(f): amended, on 1 April 1987, pursuant to section 34(3) of the Government Life Insurance Corporation Act 1987 (1987 No 70).
+- Section 5(1)(g): replaced, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 5(1)(h): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
-- Section 5(1)(ha): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 5(1)(j): replaced, on 1 October 1996, by section 23 of the New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39).
-- Section 5(1)(j): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 5(1)(k): replaced, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 5(1)(ha): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5(1)(j): replaced, on 1 October 1996, by section 23 of the New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39).
+- Section 5(1)(j): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 5(1)(k): replaced, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
