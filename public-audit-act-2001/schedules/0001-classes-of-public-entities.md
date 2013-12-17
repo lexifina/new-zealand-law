@@ -8,7 +8,7 @@ Airport companies authorised by the Airport Authorities Act 1966 to exercise the
 
 Community trusts continued in existence by section 298 of the Local Government Act 2002.
 
-Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989.
+Community trusts established or amalgamated under Part 3 of the Sale and Supply of Alcohol Act 2012.
 
 Companies named in Schedule 4A of the Public Finance Act 1989
 
@@ -24,7 +24,7 @@ Energy companies which are public entities under section 45(1) of the Energy Com
 
 Intelligence and security departments as defined by section 2(1) of the Public Finance Act 1989.
 
-Licensing trusts constituted by section 185 of the Sale of Liquor Act 1989 or specified in Schedule 3 of that Act.
+Licensing trusts constituted by section 234 of the Sale and Supply of Alcohol Act 2012 or specified in Schedule 1 of that Act.
 
 Local authorities means local authorities as defined in section 5(1) of the Local Government Act 2002.
 
@@ -46,7 +46,9 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 
 > Schedule 1 Community trusts continued in existence by section 298 of the Local Government Act 2002: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
-> Schedule 1 Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989: inserted, on 1 October 2004, by section 8(2) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+> Schedule 1 Community trusts established or amalgamated under Part 3 of the Sale and Supply of Alcohol Act 2012: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+> Schedule 1 Community trusts established or amalgamated under Part 9A of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 > Schedule 1 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50)
 
@@ -59,6 +61,10 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 > Schedule 1 Electricity trusts: repealed, on 8 August 2001, by section 22(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Schedule 1 Intelligence and security departments: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+> Schedule 1 Licensing trusts constituted by section 185 of the Sale of Liquor Act 1989: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+> Schedule 1 Licensing trusts constituted by section 234 of the Sale and Supply of Alcohol Act 2012: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 > Schedule 1 Local authorities: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 

@@ -22,6 +22,8 @@ Game Animal Council Act 2013 (2013 No 98): section 41(2)
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
