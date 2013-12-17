@@ -1,4 +1,4 @@
-# Section 169: Committal, removal, release, etc, of servicemen serving imprisonment or detention
+# Section 169: Committal, removal, release, etc, of members of the Armed Forces serving imprisonment or detention
 
 - **(1)** An order of a competent service authority shall be sufficient authority for the committal—
 
@@ -34,15 +34,16 @@
 
 ## History
 
+- Section 169 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 169(1): substituted, on 1 December 1983, by section 14 of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
-- Section 169(1)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 169(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 169(2): amended, on 1 July 2009, by section 46(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 169(3)(a)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 169(3)(a)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 169(3)(a)(iii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 169(3)(a)(iv): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 169(3)(a)(v): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 169(4): amended, on 1 July 2009, by section 46(2)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 169(4): amended, on 1 July 2009, by section 46(2)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 169(4): amended, on 1 July 2009, by section 46(2)(c) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Seciton 169(4): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 169(3)﻿(a)﻿(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 169(3)﻿(a)﻿(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 169(3)﻿(a)﻿(iii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 169(3)﻿(a)﻿(iv): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 169(3)﻿(a)﻿(v): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 169(4): amended, on 1 July 2009, by section 46(2)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 169(4): amended, on 1 July 2009, by section 46(2)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 169(4): amended, on 1 July 2009, by section 46(2)﻿(c) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 169(4): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).

@@ -16,7 +16,7 @@
 
   - **(b)** the officer is personally interested in the charge; or
 
-  - **(c)** an order made under section 206(1)(ab) specifies that the offence alleged by the charge may not be tried summarily, or otherwise dealt with, under this Part by the officer.
+  - **(c)** an order made under section 206(1)﻿(ab) specifies that the offence alleged by the charge may not be tried summarily, or otherwise dealt with, under this Part by the officer.
 
 - **(3)** For the purposes of this section, **relevant time** means,—
 

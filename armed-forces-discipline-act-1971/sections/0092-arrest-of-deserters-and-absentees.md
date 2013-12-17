@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 92(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 92(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 92(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
-- Section 92(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 92(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 92(2): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).

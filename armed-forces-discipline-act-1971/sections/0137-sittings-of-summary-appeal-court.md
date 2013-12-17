@@ -8,7 +8,7 @@
 
   - **(c)** may conduct its proceedings by teleconference or by any means of communication that allows individuals a reasonable opportunity to participate in the proceedings.
 
-- **(2)** Subsection (1)(c) is subject to the rules of procedure.
+- **(2)** Subsection (1)﻿(c) is subject to the rules of procedure.
 
 - **(3)** A sitting of the Summary Appeal Court may be adjourned from time to time and from place to place.
 

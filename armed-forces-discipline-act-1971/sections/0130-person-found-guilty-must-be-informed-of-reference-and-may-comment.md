@@ -18,9 +18,9 @@
 
   - **(b)** otherwise indicates that he or she does not require an oral hearing of the matter; or
 
-  - **(c)** does not provide written advice under subsection (1)(b)(ii) within the prescribed period.
+  - **(c)** does not provide written advice under subsection (1)﻿(b)﻿(ii) within the prescribed period.
 
-- **(3)** In this section, **prescribed period** means a period of 21 days commencing on the day after the day that the notice under subsection (1)(b) is sent to the person found guilty of the offence.
+- **(3)** In this section, **prescribed period** means a period of 21 days commencing on the day after the day that the notice under subsection (1)﻿(b) is sent to the person found guilty of the offence.
 
 ## History
 

@@ -6,7 +6,7 @@
 
   - **(b)** the Summary Appeal Court, oral evidence must be given on oath.
 
-- **(2)** For the purposes of subsection (1)(a), if the accused requires the oral evidence to be given on oath, all witnesses who are to give evidence orally in the proceedings (including the accused if he or she gives evidence orally) must be sworn.
+- **(2)** For the purposes of subsection (1)﻿(a), if the accused requires the oral evidence to be given on oath, all witnesses who are to give evidence orally in the proceedings (including the accused if he or she gives evidence orally) must be sworn.
 
 - **(3)** However, if the disciplinary officer or Summary Appeal Court considers that a child who is called as a witness does not understand the nature of an oath, the child’s evidence may be received even though it is not given on oath so long as the officer or court is of the opinion that the child—
 

@@ -17,5 +17,5 @@
 ## History
 
 - Section 173: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
-- Section 173(1)(b)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 173(1)﻿(b)﻿(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 173(2): amended, on 1 July 2009, by section 49 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

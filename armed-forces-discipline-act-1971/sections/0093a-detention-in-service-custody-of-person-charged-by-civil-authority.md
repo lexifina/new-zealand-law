@@ -21,4 +21,4 @@
 ## History
 
 - Section 93A: inserted, on 1 December 1983, by section 7 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
-- Section 93A(2)(b): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 93A(2)﻿(b): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).

@@ -24,7 +24,7 @@
 
 - **(3)** The Judge Advocate General must—
 
-  - **(a)** make an appointment under subsection (2)(i) by written notice to the person concerned; and
+  - **(a)** make an appointment under subsection (2)﻿(i) by written notice to the person concerned; and
 
   - **(b)** provide a copy of the notice to the Chief of Defence Force.
 

@@ -22,7 +22,7 @@
 
   - **(d)** specify any other particulars that are prescribed by the rules of procedure for the purposes of this section.
 
-- **(4)** If a person has been found guilty of an offence by a disciplinary officer, any person (including the person found guilty) may, in the prescribed manner, petition the Judge Advocate General to refer to the Summary Appeal Court under this section 1 or more of the matters referred to in subsection (1)(a) to (d).
+- **(4)** If a person has been found guilty of an offence by a disciplinary officer, any person (including the person found guilty) may, in the prescribed manner, petition the Judge Advocate General to refer to the Summary Appeal Court under this section 1 or more of the matters referred to in subsection (1)﻿(a) to (d).
 
 ## History
 

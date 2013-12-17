@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 73(1)(b): amended, on 1 July 2009, by section 19(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 73(1)(c): added, on 1 July 2009, by section 19(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 73(1)(d): added, on 1 July 2009, by section 19(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 73(1)﻿(b): amended, on 1 July 2009, by section 19(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 73(1)﻿(c): added, on 1 July 2009, by section 19(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 73(1)﻿(d): added, on 1 July 2009, by section 19(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 73(3): substituted, on 1 July 2009, by section 19(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

@@ -17,4 +17,4 @@
 ## History
 
 - Section 172: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
-- Section 172(1)(a): amended, on 1 July 2009, by section 48 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 172(1)﻿(a): amended, on 1 July 2009, by section 48 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

@@ -14,7 +14,7 @@
 
 - **(2)** No order shall be made under this section in respect of a person who is, at the time of the conviction, subject to a sentence of imprisonment or detention.
 
-- **(2A)** An order made under subsection (1)(b) shall be deemed for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992 to be a compulsory treatment order, and the provisions of that Act shall apply accordingly.
+- **(2A)** An order made under subsection (1)﻿(b) shall be deemed for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992 to be a compulsory treatment order, and the provisions of that Act shall apply accordingly.
 
 - **(3)** Every such person shall be removed to a hospital as soon as practicable thereafter.
 

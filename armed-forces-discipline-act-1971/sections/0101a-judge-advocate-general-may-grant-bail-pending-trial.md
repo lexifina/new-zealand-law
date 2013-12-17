@@ -27,4 +27,4 @@
 ## History
 
 - Section 101A: inserted, on 1 July 2009, by section 35 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 101A(4)(a): amended, on 5 December 2013, by section 4 of the Armed Forces Discipline Amendment Act 2013 (2013 No 108).
+- Section 101A(4)﻿(a): amended, on 5 December 2013, by section 4 of the Armed Forces Discipline Amendment Act 2013 (2013 No 108).

@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 69(1)(b): substituted, on 1 July 2009, by section 16(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 69(1)﻿(b): substituted, on 1 July 2009, by section 16(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 69(2A): inserted, on 1 July 2009, by section 16(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

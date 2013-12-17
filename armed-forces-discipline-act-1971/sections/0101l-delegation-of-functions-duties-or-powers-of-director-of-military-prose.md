@@ -10,7 +10,7 @@
 
 - **(3)** The power of the Director of Military Prosecutions to delegate under this section does not limit any power of delegation conferred on the Director by any other Act or prevent the Director delegating to any other person, under that power, any of the functions, duties, and powers of the Director under this Act.
 
-- **(4)** Every person who appears to he acting under a delegation under this section is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+- **(4)** Every person who appears to be acting under a delegation under this section is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
 
 - **(5)** A delegation under this section does not—
 

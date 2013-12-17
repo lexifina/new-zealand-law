@@ -6,7 +6,7 @@
 
   - **(b)** ask the accused if he or she has had adequate time and facilities to prepare a defence.
 
-- **(2)** If the disciplinary officer considers, after acting under subsection (1)(b), that the accused has not had adequate time or facilities (or both) to prepare a defence, the disciplinary officer must adjourn the proceedings to allow the accused—
+- **(2)** If the disciplinary officer considers, after acting under subsection (1)﻿(b), that the accused has not had adequate time or facilities (or both) to prepare a defence, the disciplinary officer must adjourn the proceedings to allow the accused—
 
   - **(a)** adequate time to prepare a defence; and
 

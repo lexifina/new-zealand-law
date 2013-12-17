@@ -17,12 +17,12 @@
 ## History
 
 - Section 190: substituted, on 1 January 1986, by section 38 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 190(1): amended, on 1 July 2009, by section 62(1)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 190(1): amended, on 1 July 2009, by section 62(1)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(1): amended, on 1 July 2009, by section 62(1)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(1): amended, on 1 July 2009, by section 62(1)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 190(1A): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 190(1A): amended, on 1 July 2009, by section 62(2)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 190(1A)(c): amended, on 1 July 2009, by section 62(2)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 190(2): amended, on 1 July 2009, by section 62(3)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 190(2): amended, on 1 July 2009, by section 62(3)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 190(3): amended, on 1 July 2009, by section 62(4)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 190(3): amended, on 1 July 2009, by section 62(4)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(1A): amended, on 1 July 2009, by section 62(2)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(1A)﻿(c): amended, on 1 July 2009, by section 62(2)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(2): amended, on 1 July 2009, by section 62(3)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(2): amended, on 1 July 2009, by section 62(3)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(3): amended, on 1 July 2009, by section 62(4)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(3): amended, on 1 July 2009, by section 62(4)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

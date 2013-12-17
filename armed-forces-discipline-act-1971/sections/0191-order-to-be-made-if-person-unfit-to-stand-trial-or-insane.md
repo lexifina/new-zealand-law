@@ -20,7 +20,7 @@
 
 - **(4)** Where a person is found unfit to stand trial or is acquitted on account of his or her insanity, the Court may, instead of exercising immediately any of its powers under subsections (1) and (2), adjourn and refer the matter to the Director of Military Prosecutions for the purpose of having enquiries made to determine the most suitable method of dealing with the case pursuant to this section.
 
-- **(4A)** An order made by the Court under subsection (2)(a) shall be deemed for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992 to be a compulsory treatment order, and the provisions of that Act shall apply accordingly.
+- **(4A)** An order made by the Court under subsection (2)﻿(a) shall be deemed for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992 to be a compulsory treatment order, and the provisions of that Act shall apply accordingly.
 
 - **(5)** Where, in respect of any person found unfit to stand trial, the Court makes an order under paragraph (a) or paragraph (b) of subsection (2), or decides under paragraph (c) of that subsection not to make any order under this section, the proceedings against that person in the course of which the finding was made shall be stayed, and no further proceedings shall be taken against the person in respect of any offence charged in those proceedings.
 
@@ -34,14 +34,14 @@
 
 - Section 191: substituted, on 1 January 1986, by section 38 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 191 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 191(1): amended, on 1 July 2009, by section 63(1)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 191(1): amended, on 1 July 2009, by section 63(1)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 191(1): amended, on 1 July 2009, by section 63(1)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 191(1): amended, on 1 July 2009, by section 63(1)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(1): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Section 191(1)(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 191(1)﻿(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 191(2): amended, on 1 July 2009, by section 63(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(2): amended, on 1 July 2009, by section 63(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 191(2)(a): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 191(2)﻿(a): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 191(3): amended, on 1 July 2009, by section 63(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(4): amended, on 1 July 2009, by section 63(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(4): amended, on 1 July 2009, by section 63(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

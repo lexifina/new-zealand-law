@@ -19,5 +19,5 @@
 ## History
 
 - Section 18(1): amended, on 1 July 2009, by section 11 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 18(3)(b): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 18(3)﻿(b): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 18(4): amended, on 1 July 2009, by section 11 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

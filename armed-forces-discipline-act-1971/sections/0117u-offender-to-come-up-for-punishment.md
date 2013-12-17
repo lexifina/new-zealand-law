@@ -6,7 +6,7 @@
 
   - **(b)** fails to comply with any other order referred to in section 117T(4); or
 
-  - **(c)** fails to comply with any agreement, or fails to take any measure or action, of a kind referred to in section 10(1)(b), (d), or (e) of the Sentencing Act 2002 that was brought to the attention of the disciplinary officer at the time the disciplinary officer made the order under section 117T.
+  - **(c)** fails to comply with any agreement, or fails to take any measure or action, of a kind referred to in section 10(1)﻿(b), (d), or (e) of the Sentencing Act 2002 that was brought to the attention of the disciplinary officer at the time the disciplinary officer made the order under section 117T.
 
 - **(2)** An offender’s commanding officer may, at any time within the period specified in the order made under section 117T, order the offender to appear before the commanding officer or another disciplinary officer to be dealt with for the original offence.
 

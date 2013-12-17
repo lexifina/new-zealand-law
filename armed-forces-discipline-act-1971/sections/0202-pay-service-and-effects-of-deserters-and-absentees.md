@@ -35,9 +35,9 @@
 - Section 202(1): substituted, on 1 July 2009, by section 70(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 202(1A): inserted, on 1 July 2009, by section 70(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 202(2A): inserted, on 1 December 1983, by section 19(2) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
-- Section 202(2A)(a): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 202(2A)﻿(a): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 202(3): substituted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 202(3) proviso: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 202(4): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 202(5): added, on 1 December 1983, by section 19(3) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
-- Section 202(5)(a): substituted, on 1 July 2009, by section 70(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 202(5)﻿(a): substituted, on 1 July 2009, by section 70(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

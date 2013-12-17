@@ -32,6 +32,8 @@
 
 ### Part 2: Offences
 
+> Heading: amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
 
 *Offences involving treachery, cowardice, and looting*
 
@@ -77,10 +79,10 @@
 - [Section 49: Avoidance of duty](sections/0049-avoidance-of-duty.md)
 - [Section 50: Malingering](sections/0050-malingering.md)
 
-*Offences involving alcoholic liquor and drugs*
+*Offences involving alcohol and drugs*
 
 - [Section 51: Drunkenness and being under the influence of drugs](sections/0051-drunkenness-and-being-under-the-influence-of-drugs.md)
-- [Section 52: Being in possession of alcoholic liquor in a ship, establishment, camp, or base](sections/0052-being-in-possession-of-alcoholic-liquor-in-a-ship-establishment-camp-o.md)
+- [Section 52: Being in possession of alcohol in a ship, establishment, camp, or base](sections/0052-being-in-possession-of-alcohol-in-a-ship-establishment-camp-or-base.md)
 
 *False statements, documents, and corruption*
 
@@ -544,12 +546,12 @@
 *Imprisonment and detention*
 
 - [Section 168: Manner in which sentences of imprisonment and detention are to be served](sections/0168-manner-in-which-sentences-of-imprisonment-and-detention-are-to-be-serv.md)
-- [Section 169: Committal, removal, release, etc, of servicemen serving imprisonment or detention](sections/0169-committal-removal-release-etc-of-servicemen-serving-imprisonment-or-de.md)
+- [Section 169: Committal, removal, release, etc, of members of the Armed Forces serving imprisonment or detention](sections/0169-committal-removal-release-etc-of-members-of-the-armed-forces-serving-i.md)
 - [Section 170: Duty of prison managers, etc, to receive service prisoners](sections/0170-duty-of-prison-managers-etc-to-receive-service-prisoners.md)
 - [Section 171: Places in which sentences of imprisonment or detention may be served](sections/0171-places-in-which-sentences-of-imprisonment-or-detention-may-be-served.md)
 - [Section 172: Imprisonment and detention of members of other forces attached to Armed Forces](sections/0172-imprisonment-and-detention-of-members-of-other-forces-attached-to-arme.md)
 - [Section 173: Imprisonment and detention of members of Armed Forces attached to other forces](sections/0173-imprisonment-and-detention-of-members-of-armed-forces-attached-to-othe.md)
-- [Section 174: Interim custody of serviceman serving imprisonment or detention](sections/0174-interim-custody-of-serviceman-serving-imprisonment-or-detention.md)
+- [Section 174: Interim custody of member of Armed Forces serving imprisonment or detention](sections/0174-interim-custody-of-member-of-armed-forces-serving-imprisonment-or-dete.md)
 - [Section 175: Establishment and regulation of service prisons and detention quarters](sections/0175-establishment-and-regulation-of-service-prisons-and-detention-quarters.md)
 - [Section 176: Provisions as to service prisons and detention quarters outside New Zealand](sections/0176-provisions-as-to-service-prisons-and-detention-quarters-outside-new-ze.md)
 - [Section 177: Commencement of sentences](sections/0177-commencement-of-sentences.md)
@@ -642,7 +644,7 @@
 
 - [Section 204: Orders by convoy commanders and commanding officers of escorting ships](sections/0204-orders-by-convoy-commanders-and-commanding-officers-of-escorting-ships.md)
 
-*Regulations and Defence Council Orders*
+*Regulations and Defence Force Orders*
 
 - [Section 205: Regulations](sections/0205-regulations.md)
 - [Section 206: Defence Force Orders](sections/0206-defence-force-orders.md)

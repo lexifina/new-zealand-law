@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 85(2)(a): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 85(2)﻿(a): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 85(3): amended, on 1 July 2009, by section 29(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 85(3)(a): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
-- Section 85(3)(b): amended, on 1 January 1986, by section 20 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 85(3)﻿(a): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 85(3)﻿(b): amended, on 1 January 1986, by section 20 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 85(4): added, on 1 July 2009, by section 29(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

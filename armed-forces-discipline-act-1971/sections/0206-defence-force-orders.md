@@ -56,22 +56,22 @@
 - Section 206 heading: amended, on 1 April 1990, pursuant to section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 206(1): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 206(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
-- Section 206(1)(a): substituted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ab): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ac): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ad): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ae): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(af): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ag): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ah): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(b): amended, on 1 July 2009, by section 75(3)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(b): amended, on 1 July 2009, by section 75(3)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(b): amended, on 1 July 2009, by section 75(3)(c) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(c): amended, on 1 July 2009, by section 75(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(e): substituted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ea): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(eb): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(ec): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(g): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 206(1)(g): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 206(1)﻿(a): substituted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ab): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ac): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ad): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ae): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(af): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ag): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ah): inserted, on 1 July 2009, by section 75(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(b): amended, on 1 July 2009, by section 75(3)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(b): amended, on 1 July 2009, by section 75(3)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(b): amended, on 1 July 2009, by section 75(3)﻿(c) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(c): amended, on 1 July 2009, by section 75(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(e): substituted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ea): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(eb): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(ec): inserted, on 1 July 2009, by section 75(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)﻿(g): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 206(1)﻿(g): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 206(2): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).

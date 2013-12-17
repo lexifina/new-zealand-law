@@ -10,7 +10,7 @@
 
   - **(b)** if the military tribunal or court of inquiry is held in New Zealand, to arrest the person and take him or her before the nearest District Court.
 
-- **(4)** If a person alleged to have committed contempt of a military tribunal or court of inquiry is brought before a District Court under subsection (3)(b), the District Court Judge—
+- **(4)** If a person alleged to have committed contempt of a military tribunal or court of inquiry is brought before a District Court under subsection (3)﻿(b), the District Court Judge—
 
   - **(a)** must inquire into the alleged contempt; and
 

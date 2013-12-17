@@ -14,6 +14,6 @@
 
 - Section 17(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 17(1): amended, on 1 January 1986, by section 8 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 17(1)(a): substituted, on 1 July 2009, by section 10(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 17(1)﻿(a): substituted, on 1 July 2009, by section 10(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 17(2): amended, on 1 July 2009, by section 10(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 17(2): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).

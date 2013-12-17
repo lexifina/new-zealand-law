@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 5(1)(b): substituted, on 1 January 1986, by section 4 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 5(1)(c): added, on 1 January 1986, by section 4 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 5(1)﻿(b): substituted, on 1 January 1986, by section 4 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 5(1)﻿(c): added, on 1 January 1986, by section 4 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 5(2): substituted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 5(4): substituted, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).

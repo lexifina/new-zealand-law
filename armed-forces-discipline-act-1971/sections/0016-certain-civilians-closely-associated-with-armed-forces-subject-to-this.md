@@ -60,14 +60,14 @@
 
 ## History
 
-- Section 16(4)(c): amended, on 1 December 1983, by section 4 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
+- Section 16(4)﻿(c): amended, on 1 December 1983, by section 4 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
 - Section 16(6): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
-- Section 16(7)(a): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
-- Section 16(7)(b): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
-- Section 16(7)(c): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
-- Section 16(7)(d): amended, on 1 January 1986, by section 7(a) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 16(7)(d) proviso: amended, on 1 July 2009, by section 9(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 16(7)(d) proviso: amended, on 1 January 1986, by section 7(b) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 16(7)(d) proviso: amended, on 1 December 1983, by section 3 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
-- Section 16(7)(e): substituted, on 1 July 2009, by section 9(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 16(7)(f): substituted, on 1 July 2009, by section 9(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 16(7)﻿(a): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
+- Section 16(7)﻿(b): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
+- Section 16(7)﻿(c): repealed, on 27 May 1988, by section 3 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
+- Section 16(7)﻿(d): amended, on 1 January 1986, by section 7(a) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 16(7)﻿(d) proviso: amended, on 1 July 2009, by section 9(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 16(7)﻿(d) proviso: amended, on 1 January 1986, by section 7(b) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 16(7)﻿(d) proviso: amended, on 1 December 1983, by section 3 of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
+- Section 16(7)﻿(e): substituted, on 1 July 2009, by section 9(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 16(7)﻿(f): substituted, on 1 July 2009, by section 9(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

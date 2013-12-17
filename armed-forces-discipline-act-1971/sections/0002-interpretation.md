@@ -28,6 +28,8 @@
 
   **airman** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
 
+  **alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
+
   **Allied force** means a force or part of a force of another country acting in co-operation with a part of the Armed Forces
 
   **Armed Forces** means the Navy, the Army, and the Air Force collectively; and includes any branch, corps, command, formation, unit, or other part of the Armed Forces; but does not include any part of the cadet forces
@@ -152,13 +154,13 @@
 
   **leading aircraftman** includes an aircraftman, a general service hand, and an air force cadet
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **member of the Armed Forces** means a person subject to this Act by virtue of section 6, or section 9, or section 10, or section 11
 
   **member of the Court Martial** means a Judge or a military member
 
-  **military member**, in relation to the Court Martial, means an officer or a warrant officer who is assigned by the Registrar of the Court Martial to be a member of that Court
+  **military member**, in relation to the Court Martial, means an officer or a warrant officer who is assigned by the Registrar of the Court Martial to be a member of that court
 
   **military tribunal** means any of the following:
 
@@ -323,6 +325,7 @@
 - Section 2(1) *Air Force base*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *aircraft*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *airman*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) *alcohol*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *Army*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *Army camp*: amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) *Authority*: inserted, on 1 July 2009, by section 4(13) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

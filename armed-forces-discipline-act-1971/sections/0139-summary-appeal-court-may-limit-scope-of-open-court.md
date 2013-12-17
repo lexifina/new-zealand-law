@@ -34,7 +34,7 @@
 
     - **(v)** a person expressly permitted by the Summary Appeal Court to be present.
 
-- **(3)** However, the Summary Appeal Court may make an order specified in subsection (2)(c) that has the effect of excluding any accredited news media reporter from the proceedings only on the grounds specified in subsection (1)(a), but not on any of the grounds specified in subsection (1)(b).
+- **(3)** However, the Summary Appeal Court may make an order specified in subsection (2)﻿(c) that has the effect of excluding any accredited news media reporter from the proceedings only on the grounds specified in subsection (1)﻿(a), but not on any of the grounds specified in subsection (1)﻿(b).
 
 - **(4)** An order specified in subsection (2)—
 

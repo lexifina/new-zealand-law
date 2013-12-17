@@ -8,7 +8,7 @@
 
   - **(c)** provide the necessary forms and instructions relating to notices of appeal under this Part to any person who asks for them, to persons in charge of places where persons punished by a disciplinary officer may lawfully be detained, and to any other persons that the Registrar thinks fit.
 
-- **(2)** Every person in charge of a place referred to in subsection (1)(c) must cause the forms and instructions to be placed at the disposal of persons detained in that place who desire to lodge a notice of appeal under this Part.
+- **(2)** Every person in charge of a place referred to in subsection (1)﻿(c) must cause the forms and instructions to be placed at the disposal of persons detained in that place who desire to lodge a notice of appeal under this Part.
 
 ## History
 

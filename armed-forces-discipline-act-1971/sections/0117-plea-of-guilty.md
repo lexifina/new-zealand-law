@@ -14,7 +14,7 @@
 
   - **(b)** the accused pleads unintelligibly; or
 
-  - **(c)** the disciplinary officer is not satisfied of any of the matters referred to in subsection (1)(a) to (c).
+  - **(c)** the disciplinary officer is not satisfied of any of the matters referred to in subsection (1)﻿(a) to (c).
 
 ## History
 

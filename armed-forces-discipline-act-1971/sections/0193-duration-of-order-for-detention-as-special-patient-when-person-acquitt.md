@@ -14,7 +14,7 @@
 
 - Section 193: substituted, on 1 January 1986, by section 38 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 193(1): amended, on 1 July 2009, by section 65 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 193(1)(a): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 193(1)﻿(a): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 193(2): substituted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 193(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 193(3): added, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).

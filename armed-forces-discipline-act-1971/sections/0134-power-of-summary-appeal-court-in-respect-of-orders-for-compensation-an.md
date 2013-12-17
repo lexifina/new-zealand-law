@@ -20,7 +20,7 @@
 
   - **(c)** dismiss the appeal.
 
-- **(2)** If an order under section 117T is quashed under subsection (1)(a)(iv),—
+- **(2)** If an order under section 117T is quashed under subsection (1)﻿(a)﻿(iv),—
 
   - **(a)** the Summary Appeal Court may impose a punishment, or combination of punishments, that the disciplinary officer would have had the power to impose; and
 
@@ -30,7 +30,7 @@
 
     - **(ii)** has effect as if imposed on the day on which the order under section 117T was made.
 
-- **(3)** The Summary Appeal Court may vary the order under subsection (1)(b) by substituting an order—
+- **(3)** The Summary Appeal Court may vary the order under subsection (1)﻿(b) by substituting an order—
 
   - **(a)** that the disciplinary officer would have had the power to make; and
 

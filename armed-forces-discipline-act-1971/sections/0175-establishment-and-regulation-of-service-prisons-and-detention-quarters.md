@@ -46,7 +46,7 @@
 
 - Section 175(1): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
 - Section 175(2): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
-- Section 175(2)(a): amended, on 1 July 2009, by section 50 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 175(2)(g): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 175(2)﻿(a): amended, on 1 July 2009, by section 50 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 175(2)﻿(g): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 175(3): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 175(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

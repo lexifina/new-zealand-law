@@ -8,7 +8,7 @@
 
   - **(c)** counsel—
 
-    - **(i)** is guilty of professional misconduct if lie or she disobeys any of those rules; and
+    - **(i)** is guilty of professional misconduct if he or she disobeys any of those rules; and
 
     - **(ii)** commits a contempt of the military tribunal or court of inquiry if he or she perseveres in the disobedience:
 

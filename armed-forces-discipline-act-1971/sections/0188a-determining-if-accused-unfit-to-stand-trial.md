@@ -19,9 +19,9 @@
 ## History
 
 - Section 188A: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 188A(1): amended, on 1 July 2009, by section 60(1)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188A(1): amended, on 1 July 2009, by section 60(1)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(1): amended, on 1 July 2009, by section 60(1)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(1): amended, on 1 July 2009, by section 60(1)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188A(2): amended, on 1 July 2009, by section 60(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188A(3): repealed, on 1 July 2009, by section 60(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188A(5): amended, on 1 July 2009, by section 60(4)(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188A(5): amended, on 1 July 2009, by section 60(4)(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(5): amended, on 1 July 2009, by section 60(4)﻿(a) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(5): amended, on 1 July 2009, by section 60(4)﻿(b) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

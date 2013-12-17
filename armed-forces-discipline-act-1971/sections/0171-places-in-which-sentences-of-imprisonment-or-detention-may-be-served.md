@@ -32,4 +32,4 @@
 
 - Section 171(3) proviso: amended, on 1 July 2009, by section 47 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 171(3) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 171(4)(a) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 171(4)﻿(a) proviso: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

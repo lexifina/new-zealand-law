@@ -12,7 +12,7 @@
 
   - **(b)** has insufficient powers of punishment or is not empowered to act as a disciplinary officer in relation to the charge, he or she must refer the charge to the accused’s commanding officer or detachment commander without recording a finding.
 
-- **(3)** After a charge is referred to a commanding officer or detachment commander under subsection (2)(b), he or she—
+- **(3)** After a charge is referred to a commanding officer or detachment commander under subsection (2)﻿(b), he or she—
 
   - **(a)** becomes the disciplinary officer in relation to the charge; and
 

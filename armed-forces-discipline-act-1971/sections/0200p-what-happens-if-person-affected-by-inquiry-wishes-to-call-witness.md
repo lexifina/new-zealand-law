@@ -1,6 +1,6 @@
 # Section 200P: What happens if person affected by inquiry wishes to call witness
 
-- **(1)** If the person who is affected or is likely to be affected by an inquiry wishes to call a witness to give evidence under section 200N(2)(d), the president must take the necessary steps under the rules of procedure to secure the attendance of the witness, unless it is impracticable to do so.
+- **(1)** If the person who is affected or is likely to be affected by an inquiry wishes to call a witness to give evidence under section 200N(2)﻿(d), the president must take the necessary steps under the rules of procedure to secure the attendance of the witness, unless it is impracticable to do so.
 
 - **(2)** If it is impracticable to secure the attendance of a witness, the president must note that fact in the record of proceedings.
 

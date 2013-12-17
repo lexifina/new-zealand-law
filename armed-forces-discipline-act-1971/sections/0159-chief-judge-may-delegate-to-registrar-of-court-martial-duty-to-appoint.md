@@ -1,6 +1,6 @@
 # Section 159: Chief Judge may delegate to Registrar of Court Martial duty to appoint Judge to Authority
 
-- **(1)** The Chief Judge may, either generally or particularly, delegate to the Registrar of the Court Martial the Chief Judge’s duty under section 151(2)(a) to appoint a Judge to the Authority.
+- **(1)** The Chief Judge may, either generally or particularly, delegate to the Registrar of the Court Martial the Chief Judge’s duty under section 151(2)﻿(a) to appoint a Judge to the Authority.
 
 - **(2)** A delegation—
 

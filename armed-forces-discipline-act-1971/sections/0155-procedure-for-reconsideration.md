@@ -8,13 +8,13 @@
 
   - **(b)** be legally represented at the hearing.
 
-- **(3)** If the service prisoner or detainee requests a hearing under subsection (2)(a), the Director of Military Prosecutions—
+- **(3)** If the service prisoner or detainee requests a hearing under subsection (2)﻿(a), the Director of Military Prosecutions—
 
   - **(a)** must be given reasonable prior written notice of the date and time of the hearing; and
 
   - **(b)** may attend and be heard at the hearing (whether personally or through an agent).
 
-- **(4)** If the service prisoner or detainee does not request a hearing under subsection (2)(a), the Authority must conduct the reconsideration of the sentence by way of a hearing on the papers.
+- **(4)** If the service prisoner or detainee does not request a hearing under subsection (2)﻿(a), the Authority must conduct the reconsideration of the sentence by way of a hearing on the papers.
 
 ## History
 

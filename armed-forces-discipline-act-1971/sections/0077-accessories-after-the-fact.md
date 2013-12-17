@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 77(1)(a): amended, on 26 December 1989, by section 5(7) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
+- Section 77(1)﻿(a): amended, on 26 December 1989, by section 5(7) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
 - Section 77(3): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

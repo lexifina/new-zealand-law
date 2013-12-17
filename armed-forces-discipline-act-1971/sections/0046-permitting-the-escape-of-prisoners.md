@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 46(2)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 46(2)(c)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 46(2)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 46(2)﻿(c)﻿(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

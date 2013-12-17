@@ -27,4 +27,4 @@
 - Section 168(2A): amended, on 1 July 2009, by section 45(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 168(2A): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 168(3): amended, on 28 July 1997, by section 4 of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
-- Section 168(3)(c): amended, on 1 July 2009, by section 45(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 168(3)﻿(c): amended, on 1 July 2009, by section 45(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

@@ -12,7 +12,7 @@
 
   - **(c)** give the accused the opportunity to consult a lawyer in respect of the accused’s election if it is reasonably practicable to do so.
 
-- **(2)** The period of adjournment under subsection (1)(b) must be at least 24 hours if the accused wishes it.
+- **(2)** The period of adjournment under subsection (1)﻿(b) must be at least 24 hours if the accused wishes it.
 
 ## History
 

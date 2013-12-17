@@ -24,4 +24,4 @@
 - Section 177(1A): inserted, on 1 July 2009, by section 51(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 177(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 177(3): added, on 1 January 1986, by section 32 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 177(3)(a): amended, on 1 July 2009, by section 51(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 177(3)﻿(a): amended, on 1 July 2009, by section 51(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

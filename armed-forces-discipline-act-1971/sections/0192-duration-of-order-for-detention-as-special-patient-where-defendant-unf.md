@@ -12,7 +12,7 @@
 
   - **(b)** a direction is given under this section that he shall thereafter be held as a patient.
 
-- **(3)** Notwithstanding anything in subsection (1), where, in any case to which that subsection applies, every charge against the person concerned is withdrawn, the order made by the Court under section 191(1)(a) shall be deemed to be cancelled.
+- **(3)** Notwithstanding anything in subsection (1), where, in any case to which that subsection applies, every charge against the person concerned is withdrawn, the order made by the Court under section 191(1)﻿(a) shall be deemed to be cancelled.
 
 - **(4)** If at any time before the expiry of the maximum period of detention as a special patient a certificate of clinical review is given by the responsible clinician under section 77 of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or a certificate of Tribunal review is given by the Review Tribunal under section 80 of that Act, that the person is no longer unfit to stand trial, the Attorney-General shall either direct that the person be placed in service custody for trial by the Court Martial or direct that the person shall thereafter be held as a patient.
 
@@ -36,12 +36,12 @@
 - Section 192 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 192(1): amended, on 1 July 2009, by section 64(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 192(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 192(1)(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 192(1)﻿(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 192(2): amended, on 1 July 2009, by section 64(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 192(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 192(2): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Section 192(2)(a): amended, on 1 July 2009, by section 64(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 192(2)(b): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 192(2)﻿(a): amended, on 1 July 2009, by section 64(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 192(2)﻿(b): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 192(3): amended, on 1 July 2009, by section 64(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 192(4): substituted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 192(4): amended, on 1 July 2009, by section 64(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -49,8 +49,8 @@
 - Section 192(5): substituted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 192(5): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 192(6): substituted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Section 192(6)(a): amended, on 1 July 2009, by section 64(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 192(6)(a): amended, on 1 July 2009, by section 64(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 192(6)(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 192(6)﻿(a): amended, on 1 July 2009, by section 64(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 192(6)﻿(a): amended, on 1 July 2009, by section 64(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 192(6)﻿(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 192(6A): inserted, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 192(7): amended, on 1 November 1992, by section 140(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).

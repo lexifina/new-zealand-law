@@ -22,5 +22,5 @@
 - Section 186A heading: amended, on 1 July 2009, by section 57(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 186A(1): substituted, on 1 July 2009, by section 57(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 186A(2): substituted, on 1 July 2009, by section 57(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 186A(4)(a): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 186A(4)(b): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 186A(4)﻿(a): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 186A(4)﻿(b): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

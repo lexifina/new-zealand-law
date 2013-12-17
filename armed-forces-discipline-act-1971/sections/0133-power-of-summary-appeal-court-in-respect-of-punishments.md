@@ -18,7 +18,7 @@
 
   - **(c)** dismiss the appeal.
 
-- **(2)** The Summary Appeal Court may vary the punishment, or the combination of punishments, under subsection (1)(b) by substituting a punishment, or combination of punishments, that—
+- **(2)** The Summary Appeal Court may vary the punishment, or the combination of punishments, under subsection (1)﻿(b) by substituting a punishment, or combination of punishments, that—
 
   - **(a)** the disciplinary officer would have had the power to impose; and
 

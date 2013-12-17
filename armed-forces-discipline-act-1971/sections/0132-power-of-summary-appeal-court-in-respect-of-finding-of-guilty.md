@@ -28,13 +28,13 @@
 
     - **(iii)** make any other order that justice requires.
 
-- **(4)** In making an order under subsection (3)(b)(ii), the Summary Appeal Court must—
+- **(4)** In making an order under subsection (3)﻿(b)﻿(ii), the Summary Appeal Court must—
 
   - **(a)** advise the disciplinary officer or the Court Martial (as the case may be) of its reasons for so doing; and
 
   - **(b)** give to the disciplinary officer or the Court Martial (as the case may be) any directions that it thinks fit.
 
-- **(5)** In conducting a new trial of the charge, the disciplinary officer or the Court Martial (as the case may be) must have regard to the Summary Appeal Court’s reasons for making an order under subsection (3)(b)(ii), and to the court’s directions under subsection (4).
+- **(5)** In conducting a new trial of the charge, the disciplinary officer or the Court Martial (as the case may be) must have regard to the Summary Appeal Court’s reasons for making an order under subsection (3)﻿(b)﻿(ii), and to the court’s directions under subsection (4).
 
 ## History
 

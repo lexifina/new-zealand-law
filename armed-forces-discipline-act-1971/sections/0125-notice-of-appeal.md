@@ -6,7 +6,7 @@
 
   - **(b)** any further time that the Summary Appeal Court may allow on application made before or after the expiration of that period.
 
-- **(2)** An application under subsection (1)(b) must—
+- **(2)** An application under subsection (1)﻿(b) must—
 
   - **(a)** be in the prescribed form; and
 

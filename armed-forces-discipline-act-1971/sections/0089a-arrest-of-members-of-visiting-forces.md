@@ -15,4 +15,4 @@
 ## History
 
 - Section 89A: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
-- Section 89A(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 89A(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

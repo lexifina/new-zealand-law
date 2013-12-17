@@ -23,5 +23,5 @@
 - Section 86(2): amended, on 1 July 2009, by section 30(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 86(3A): inserted, on 1 July 2009, by section 30(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 86(4): amended, on 1 July 2009, by section 30(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 86(4)(a): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
-- Section 86(4)(b): amended, on 1 January 1986, by section 21 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
+- Section 86(4)﻿(a): amended, on 1 April 1990, by section 105(1) of the Defence Act 1990 (1990 No 28).
+- Section 86(4)﻿(b): amended, on 1 January 1986, by section 21 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).

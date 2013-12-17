@@ -6,7 +6,7 @@
 
   - **(b)** by a summons signed by the president, if the witness is not subject to this Act.
 
-- **(2)** Every summons to a witness issued under subsection (1)(b) must—
+- **(2)** Every summons to a witness issued under subsection (1)﻿(b) must—
 
   - **(a)** be in the form prescribed by the Chief of Defence Force; and
 

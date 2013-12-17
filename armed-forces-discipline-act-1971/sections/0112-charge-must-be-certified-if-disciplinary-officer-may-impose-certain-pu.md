@@ -22,9 +22,9 @@
 
   - **(a)** he or she considers that, if the accused were found guilty,—
 
-    - **(i)** a punishment consisting of or including 1 or more of the punishments referred to in subsection (1)(a) may be imposed; or
+    - **(i)** a punishment consisting of or including 1 or more of the punishments referred to in subsection (1)﻿(a) may be imposed; or
 
-    - **(ii)** an order for compensation referred to in subsection (1)(b) may be made; and
+    - **(ii)** an order for compensation referred to in subsection (1)﻿(b) may be made; and
 
   - **(b)** he or she has not yet received a specified certificate.
 
@@ -47,4 +47,4 @@
 - Section 112: substituted, on 1 July 2009, by section 37 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 112 heading: amended, on 7 July 2010, by section 6(1) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 - Section 112(1): substituted, on 7 July 2010, by section 6(2) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
-- Section 112(3)(a): substituted, on 7 July 2010, by section 6(3) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 112(3)﻿(a): substituted, on 7 July 2010, by section 6(3) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).

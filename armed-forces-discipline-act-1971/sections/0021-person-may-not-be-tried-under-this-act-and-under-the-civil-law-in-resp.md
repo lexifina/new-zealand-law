@@ -32,7 +32,7 @@
 
   - **(a)** a reference to an offence that is substantially the same as another offence is a reference to an offence of which the accused could have been convicted, under this Act or otherwise, on the same facts:
 
-  - **(b)** a reference to a person having been convicted by the Court Martial includes a reference to a person in respect of whom that Court found the charge proved but did not convict him or her:
+  - **(b)** a reference to a person having been convicted by the Court Martial includes a reference to a person in respect of whom that court found the charge proved but did not convict him or her:
 
   - **(c)** a reference to a person having been convicted by a competent court of ordinary criminal jurisdiction or by a court-martial or other military tribunal of the armed forces of another State includes a reference to a person in respect of whom that court, court-martial, or tribunal found the charge proved but did not convict him or her:
 
@@ -43,10 +43,10 @@
 ## History
 
 - Section 21(1): amended, on 1 January 1986, by section 9(1) of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
-- Section 21(1)(a): amended, on 1 July 2009, by section 13(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 21(1)(b): amended, on 1 July 2009, by section 13(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 21(1)(b): amended, on 1 December 1983, by section 5(1) of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
-- Section 21(1)(c): amended, on 1 July 2009, by section 13(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 21(1)﻿(a): amended, on 1 July 2009, by section 13(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 21(1)﻿(b): amended, on 1 July 2009, by section 13(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 21(1)﻿(b): amended, on 1 December 1983, by section 5(1) of the Armed Forces Discipline Amendment Act 1981 (1981 No 48).
+- Section 21(1)﻿(c): amended, on 1 July 2009, by section 13(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 21(3): substituted, on 1 July 2009, by section 13(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 21(4): substituted, on 1 July 2009, by section 13(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 21(5): added, on 1 July 2009, by section 13(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

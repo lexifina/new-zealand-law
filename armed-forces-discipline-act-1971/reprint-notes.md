@@ -20,11 +20,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Armed Forces Discipline Amendment Act
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Criminal Procedure Act 2011 (2011 No 81): sections 393, 413
 
 Armed Forces Discipline Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii), (iv)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii), (iv)
 
 Court Martial Act 2007 (2007 No 101): section 86
 

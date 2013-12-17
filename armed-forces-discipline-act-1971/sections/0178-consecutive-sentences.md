@@ -42,11 +42,11 @@
 - Section 178(1): amended, on 1 July 2009, by section 53(1) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 178(1): amended, on 1 July 2009, by section 53(2) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 178(2): amended, on 1 July 2009, by section 53(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 178(2)(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 178(2)﻿(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 178(3): amended, on 1 July 2009, by section 53(3) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 178(3)(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 178(3)﻿(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 178(4): amended, on 1 July 2009, by section 53(5) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 178(5): amended, on 1 July 2009, by section 53(6) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 178(5)(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 178(5)﻿(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 178(6): amended, on 1 July 2009, by section 53(6) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 178(6)(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 178(6)﻿(a): amended, on 1 July 2009, by section 53(4) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
