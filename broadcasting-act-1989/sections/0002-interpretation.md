@@ -30,6 +30,8 @@
 
     - **(iii)** that constitutes an election programme
 
+  **alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
+
   **approved code of broadcasting practice** means a code of broadcasting practice—
 
   - **(a)** developed and issued under section 21(1)(f); or
@@ -67,8 +69,6 @@
   - **(b)** in Part 6, has the meaning given to it by section 69
 
   **individual** has the same meaning as in section 2(1) of the Privacy Act 1993
-
-  **liquor** has the meaning given to that term by section 2 of the Sale of Liquor Act 1989
 
   **Minister** means, in relation to a Part of this Act, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Part
 
@@ -115,12 +115,13 @@
 ## History
 
 - Section 2(1) *advertising programme*: substituted, on 8 July 1993, by section 2 of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 2(1) *alcohol*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *approved financial reporting standard*: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) *broadcaster*: substituted, on 28 August 1990, by section 3(1) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 - Section 2(1) *content*: inserted, on 14 March 2008, by section 4 of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) *election programme*: inserted, on 20 December 2007, by section 4 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 2(1) *individual*: inserted, on 1 July 2000, by section 3(1) of the Broadcasting Amendment Act 2000 (2000 No 3).
-- Section 2 *liquor*: amended, on 1 April 1990, pursuant to section 230(2) of the Sale of Liquor Act 1989 (1989 No 63).
+- Section 2(1) *liquor*: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *Minister*: substituted, on 1 July 2000, by section 3(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 2(1) *series*: inserted, on 1 July 1996, by section 2 of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 2(1) *total operating revenue*: repealed, on 20 September 2007, by section 4(1) of the Broadcasting Amendment Act 2007 (2007 No 42).

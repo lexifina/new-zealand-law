@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -79,5 +81,3 @@ Broadcasting Amendment Act (No 2) 1990
 Commerce Amendment Act 1990 (1990 No 41): section 46
 
 Broadcasting Amendment Act 1990 (1990 No 2)
-
-Sale of Liquor Act 1989 (1989 No 63): section 230(2)
