@@ -18,7 +18,7 @@
 
 - **(3)** Section 37 of the principal Act is amended by inserting, after subsection (3), the following subsection:
 
-  - **(3A)** However, it is also a condition of every off-licence granted in respect of any premises described in section 36(1)(d) that any food condiment containing liquor may be sold or supplied if the food condiment has been—
+  - **(3A)** However, it is also a condition of every off-licence granted in respect of any premises described in section 36(1)﻿(d) that any food condiment containing liquor may be sold or supplied if the food condiment has been—
 
     - **(a)** prepared for culinary purposes; and
 

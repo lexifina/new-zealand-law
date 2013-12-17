@@ -10,4 +10,4 @@
 
 - **(3)** Section 44 of the principal act is amended by inserting, after subsection (1), the following subsection:
 
-  - **(1A)** The District Licensing Agency must not exercise its power under subsection (1)(d) except in response to a request by the applicant.
+  - **(1A)** The District Licensing Agency must not exercise its power under subsection (1)﻿(d) except in response to a request by the applicant.

@@ -33,5 +33,3 @@ Section 2 of the principal Act is amended by inserting, in their appropriate alp
   - **(i)** circulating in the district of the licensing trust concerned or the region of the community trust concerned (as the case may be); and
 
   - **(ii)** with an interval of not less than 5 nor more than 10 days between each notification
-
-.

@@ -90,7 +90,7 @@
 
   - **(e)** all proceedings by or against the licensing trust may be carried on or prosecuted by or against the community trust.
 
-- **(4)** To avoid doubt, in the case of a licensing trust to which sections 215 and 216 apply, subsection (3)(d) does not apply to the exclusive right referred to in section 215(2).
+- **(4)** To avoid doubt, in the case of a licensing trust to which sections 215 and 216 apply, subsection (3)﻿(d) does not apply to the exclusive right referred to in section 215(2).
 
 - **(5)** Nothing authorised or effected under this section—
 
@@ -172,7 +172,7 @@ The region of a community trust is the same as the district of the licensing tru
 
   - **(n)** specifying any other matters that the licensing trust or community trust concerned considers appropriate.
 
-- **(2)** Subsection (1)(m) applies subject to section 219O.
+- **(2)** Subsection (1)﻿(m) applies subject to section 219O.
 
 ## 219O: Variation of trust deed
 
