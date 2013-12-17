@@ -9,3 +9,4 @@
 ## History
 
 - Section 2(1): Parts 2 and 3 (except sections 67 to 72) and Schedules 1 and 2 brought into force, on 2 April 2013, by the Electronic Identity Verification Act Commencement Order 2013 (SR 2013/8).
+- Section 2(2): Sections 67 to 72 brought into force, on 18 December 2013, by section 2(2).
