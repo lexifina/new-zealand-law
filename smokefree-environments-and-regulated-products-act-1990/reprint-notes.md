@@ -22,6 +22,8 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Corrections Amendment Act 2013 (2013 No 5): section 48
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

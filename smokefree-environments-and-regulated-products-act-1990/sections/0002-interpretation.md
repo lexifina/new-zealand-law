@@ -18,6 +18,8 @@
 
   **aircraft** has the same meaning as in section 2 of the Civil Aviation Act 1990
 
+  **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
+
   **automatic vending machine** means any self-service machine that,—
 
   - **(a)** on the insertion of a coin or token or by any other means, dispenses by way of sale tobacco products, whether automatically or with the assistance of the purchaser; and
@@ -98,7 +100,7 @@
 
   - **(b)** contains a term providing for the product to be delivered by or on behalf of the seller to, or to a place or person chosen by, the purchaser
 
-  **licensed premises** means any premises, or any part of any premises, on which liquor may be sold pursuant to a licence under the Sale of Liquor Act 1989
+  **licensed premises** means any premises, or any part of any premises, on which alcohol is sold pursuant to a licence under the Sale and Supply of Alcohol Act 2012
 
   **managers**, in relation to a school, or premises to which section 7A(4) applies, means all the people who control and manage the school or premises, whether or not they have a proprietary interest in the school or premises
 
@@ -316,6 +318,7 @@
 
 - Section 2(1) *additive*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *area health board*: repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *automatic vending machine*: inserted, on 29 July 1997, by section 2(1) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) *casino*: substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
@@ -346,7 +349,7 @@
 - Section 2(1) *hospital care institution*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *internal area*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *Internet sale*: inserted, on 23 July 2012, by section 7(2) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
-- Section 2(1) *licensed premises*: substituted, on 10 December 2004, by section 3(2) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *licensed premises*: replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *managers*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *manufacturer*: amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *manufacturer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
