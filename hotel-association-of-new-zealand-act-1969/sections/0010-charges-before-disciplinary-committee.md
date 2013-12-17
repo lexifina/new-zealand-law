@@ -1,6 +1,6 @@
 # Section 10: Charges before disciplinary committee
 
-- **(1)** Where a charge has been made to the disciplinary committee by any person that any person has, while a member of the association, failed to fulfil that member's responsibilities under any of the provisions of the Sale of Liquor Act 1989, or has committed any breach of the code of ethics or of any other rules in force under this Act, the disciplinary committee may, whether or not that person is still a member of the association, inquire into the charge.
+- **(1)** Where a charge has been made to the disciplinary committee by any person that any person has, while a member of the association, failed to fulfil that member's responsibilities under any of the provisions of the Sale and Supply of Alcohol Act 2012, or has committed any breach of the code of ethics or of any other rules in force under this Act, the disciplinary committee may, whether or not that person is still a member of the association, inquire into the charge.
 
 - **(2)** If, after inquiring into the charge, the disciplinary committee is satisfied that it is established, it may if it thinks fit do any 1 or more of the following things:
 
@@ -21,4 +21,5 @@
 ## History
 
 - Section 10(1): substituted, on 1 July 1994, by section 10(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 10(1): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 10(2)(d): repealed, on 1 July 1994, by section 10(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).

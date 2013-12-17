@@ -8,11 +8,11 @@
 
   - **(b)** an off-licence; or
 
-  - **(c)** a general manager's certificate—
+  - **(c)** a manager's certificate—
 
-  granted under the Sale of Liquor Act 1989 in respect of a hotel, a tavern, or a tourist-house, is eligible to be a member of the association.
+  granted under the Sale and Supply of Alcohol Act 2012 in respect of a hotel, a tavern, or a tourist-house, is eligible to be a member of the association.
 
-- **(3)** Every member of the association who ceases to hold such a licence or general manager's certificate shall cease to be a member of the association, unless he retains his membership in accordance with its rules.
+- **(3)** Every member of the association who ceases to hold such a licence or manager's certificate shall cease to be a member of the association, unless he retains his membership in accordance with its rules.
 
 - **(4)** The association shall be a body corporate with perpetual succession and a common seal, and with power to sue and be sued and to hold real and personal property and to do and suffer all that bodies corporate may do and suffer.
 
@@ -35,4 +35,6 @@
 ## History
 
 - Section 3(2): substituted, on 1 July 1994, by section 3(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
-- Section 3(3): amended, on 1 July 1994, by section 3(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 3(2): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 3(2)(c): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 3(3): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
