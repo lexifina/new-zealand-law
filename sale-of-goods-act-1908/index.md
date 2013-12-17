@@ -120,7 +120,7 @@
 - [Section 56A: Exclusion where Consumer Guarantees Act 1993 applies](sections/0056a-exclusion-where-consumer-guarantees-act-1993-applies.md)
 - [Section 57: Reasonable time a question of fact](sections/0057-reasonable-time-a-question-of-fact.md)
 - [Section 58: Rights and duties under Act enforceable by action](sections/0058-rights-and-duties-under-act-enforceable-by-action.md)
-- [Section 59: Auction sales](sections/0059-auction-sales.md)
+- [Section 59: Auction sales](sections/0059-auction-sales.md) *(repealed)*
 - [Section 60: Savings](sections/0060-savings.md)
 
 ### Schedules
