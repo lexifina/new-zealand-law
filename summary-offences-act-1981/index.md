@@ -98,7 +98,8 @@
 - [Section 42: Charge alleging false claim of qualifications](sections/0042-charge-alleging-false-claim-of-qualifications.md)
 - [Section 43: No jury trial for offence of assault](sections/0043-no-jury-trial-for-offence-of-assault.md) *(repealed)*
 - [Section 44: Defendant may be convicted of lesser charge of disorderly behaviour](sections/0044-defendant-may-be-convicted-of-lesser-charge-of-disorderly-behaviour.md)
-- [Section 45: Seizure and forfeiture](sections/0045-seizure-and-forfeiture.md)
+- [Section 44A: Seizure and forfeiture of burglary instruments](sections/0044a-seizure-and-forfeiture-of-burglary-instruments.md)
+- [Section 45: Seizure and forfeiture of alcohol](sections/0045-seizure-and-forfeiture-of-alcohol.md)
 - [Section 45A: Attachment order default](sections/0045a-attachment-order-default.md)
 
 *Amendments and repeals*

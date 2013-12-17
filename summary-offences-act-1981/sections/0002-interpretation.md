@@ -12,7 +12,7 @@
 
   **crime involving dishonesty** has the meaning given to it in section 2(1) of the Crimes Act 1961
 
-  **intoxicating liquor** means any spirits, wine, ale, beer, porter, stout, cider, or perry, or any other fermented, distilled, or spirituous liquor, which on analysis is found to contain more than 2 parts percent of proof spirit
+  **intoxicating liquor** means alcohol within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012
 
   **is liable** means is liable on conviction
 
@@ -63,6 +63,7 @@
 - Section 2(1) *crime*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *crime involving dishonesty*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *crime involving violence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *intoxicating liquor*: replaced, on 18 December 2013, by section 4 of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
 - Section 2(1) *is liable*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *offence involving violence*: inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
