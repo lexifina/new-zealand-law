@@ -446,7 +446,7 @@
 
 ### Part 11: Miscellaneous provisions
 
-- [Section 96: Sale of liquor at international airports](sections/0096-sale-of-liquor-at-international-airports.md)
+- [Section 96: Sale of alcohol at international airports](sections/0096-sale-of-alcohol-at-international-airports.md)
 - [Section 96A: Minister may prohibit smoking on international air routes](sections/0096a-minister-may-prohibit-smoking-on-international-air-routes.md)
 - [Section 96B: Offences in respect of smoking on international flights](sections/0096b-offences-in-respect-of-smoking-on-international-flights.md)
 - [Section 96C: Procedure for offence of smoking on international flight](sections/0096c-procedure-for-offence-of-smoking-on-international-flight.md) *(repealed)*

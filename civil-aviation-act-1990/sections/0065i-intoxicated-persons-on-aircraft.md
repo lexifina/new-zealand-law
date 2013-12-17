@@ -18,7 +18,7 @@
 
   - **(b)** subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
 
-- **(3)** For the purposes of this section, a person is **intoxicated** if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
+- **(3)** For the purposes of this section, a person is **intoxicated** if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of alcohol (within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012) or an intoxicating substance to such an extent as to—
 
   - **(a)** be incapable of properly looking after himself or herself; or
 
@@ -38,3 +38,4 @@
 - Section 65I(1A): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65I(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65I(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65I(3): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).

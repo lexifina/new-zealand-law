@@ -20,6 +20,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Search and Surveillance Act 2012 (2012 No 24): section 210
