@@ -278,4 +278,6 @@ For the purposes of this Part, unless the context otherwise requires,—
 
 *land* does not include land used for the private pecuniary profit of any members of the society or association
 
-*land*, in clause 2, excludes land in respect of which a club licence under the Sale of Liquor Act 1989 is for the time being in force.
+*land*, in clause 2, excludes land in respect of which a club licence under the Sale and Supply of Alcohol Act 2012 is for the time being in force.
+
+> Schedule 1 Part 2 Notes *land*: amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
