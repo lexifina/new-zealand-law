@@ -6,7 +6,7 @@
 
 - **(3)** No action shall lie against the Crown under Part 11 of the Land Transfer Act 1952 by reason of the fact that any pipeline in existence on the land at the time of the grant or reservation, if registered under that Act, was not on the line or lines indicated in the instrument making the grant or reservation.
 
-- **(4)** In this section the term **pipeline** means any pipes or system of pipes for the supply of water or for the disposal of storm water or sewage; and includes any septic tank, any drain, any well, and any water bore.
+- **(4)** In this section, the term **pipeline** means any pipes or system of pipes for the supply of water or for the disposal of storm water or sewage; and includes any septic tank, any drain, any well, and any water bore.
 
 ## History
 

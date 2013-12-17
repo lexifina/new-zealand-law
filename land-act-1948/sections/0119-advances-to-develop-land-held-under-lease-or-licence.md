@@ -4,7 +4,7 @@
 
   - **(a)** the erection, protection, preservation, and improvement of buildings on the land:
 
-  - **(b)** the clearing, draining, fencing, cultivation, grassing or general improvement of the land:
+  - **(b)** the clearing, draining, fencing, cultivation, grassing, or general improvement of the land:
 
   - **(c)** the provision of electric power, telephone services, and water:
 
@@ -14,10 +14,10 @@
 
 - **(2)** The amount of any advance under this section may be paid from time to time by progress payments.
 
-- **(3)** The power to make readvances under subsection (1) is hereby declared to include power to readvance on current account for the purposes set out in that subsection, or for the purpose of enabling lessees or licensees to liquidate seasonal or other expenditure relative to their farming operations, any proceeds derived from the sale of livestock, chattels, or produce and credited to the current account.
+- **(3)** The power to make readvances under subsection (1) is hereby declared to include power to readvance on current account for the purposes set out in that subsection, or for the purpose of enabling lessees or licensees to liquidate seasonal or other expenditure relative to their farming operations, any proceeds derived from the sale of livestock, chattels, or produce, and credited to the current account.
 
 - **(4)**
 
 ## History
 
-- Section 119(4): repealed, on 13 December 1979, by section 3(2)(c) of the Hunter Gift for the Settlement of Discharged Soldiers Amendment Act 1979 (1979 No 92).
+- Section 119(4): repealed, on 13 December 1979, by section 3(2)﻿(c) of the Hunter Gift for the Settlement of Discharged Soldiers Amendment Act 1979 (1979 No 92).

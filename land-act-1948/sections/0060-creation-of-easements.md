@@ -19,8 +19,8 @@
 - Section 60(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 60(2): repealed, on 25 October 1956, by section 4(1) of the Land Amendment Act 1956 (1956 No 42).
 - Section 60(3): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 60(3): amended, on 25 October 1956, by section 4(2)(a) of the Land Amendment Act 1956 (1956 No 42).
-- Section 60(4): amended, on 25 October 1956, by section 4(2)(b) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(3): amended, on 25 October 1956, by section 4(2)﻿(a) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(4): amended, on 25 October 1956, by section 4(2)﻿(b) of the Land Amendment Act 1956 (1956 No 42).
 - Section 60(5): inserted, on 1 December 1950, by section 7 of the Land Amendment Act 1950 (1950 No 96).
 - Section 60(5): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 60(5): amended, on 25 October 1956, by section 4(2)(c) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(5): amended, on 25 October 1956, by section 4(2)﻿(c) of the Land Amendment Act 1956 (1956 No 42).

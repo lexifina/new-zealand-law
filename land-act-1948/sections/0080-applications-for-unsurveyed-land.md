@@ -1,6 +1,6 @@
 # Section 80: Applications for unsurveyed land
 
-- **(1)** Where application is made to acquire land under this Act and the land requires to be surveyed, the Commissioner may require the applicant to pay the estimated cost of survey to the department, and until that amount is paid the Board may decline to consider the application.
+- **(1)** Where application is made to acquire land under this Act and the land requires to be surveyed, the Commissioner may require the applicant to pay the estimated cost of survey to the department and, until that amount is paid, the Board may decline to consider the application.
 
 - **(2)** If the application is refused, or the land is withdrawn from disposal, the survey deposit shall be refunded; but if the application is approved and the applicant refuses or delays to complete, within such time as the Board requires, the purchase or lease or licence of the land after survey, the survey deposit shall be deemed to be forfeited unless the Board, having regard to the circumstances of the case, directs that it be refunded in whole or in part.
 

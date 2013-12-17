@@ -1,6 +1,6 @@
 # Section 101: Implied covenants as to improvements
 
-In every lease or licence under this Act or any former Land Act there shall be implied a covenant on the part of the lessee or licensee that he will to the satisfaction of the Commissioner throughout the term of the lease or licence,—
+In every lease or licence under this Act or any former Land Act, there shall be implied a covenant on the part of the lessee or licensee that he will to the satisfaction of the Commissioner throughout the term of the lease or licence,—
 
 - **(a)** cut and trim all live fences and hedges, clear the land of all noxious weeds, and comply with the provisions of the Biosecurity Act 1993:
 

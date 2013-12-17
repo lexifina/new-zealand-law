@@ -1,6 +1,6 @@
 # Section 65: Purchases on deferred payments
 
-- **(1)** Where land available for disposal under this Act is purchased on deferred payments the purchaser shall on the approval of his application pay the deposit required by this Act, and shall thereupon be entitled to receive a deferred-payment licence in respect of the land.
+- **(1)** Where land available for disposal under this Act is purchased on deferred payments, the purchaser shall on the approval of his application pay the deposit required by this Act, and shall thereupon be entitled to receive a deferred-payment licence in respect of the land.
 
 - **(2)** The licence shall be for such period, not exceeding 30 years, as may be fixed by the Board, to commence on the next 1 January or 1 July following the date thereof.
 

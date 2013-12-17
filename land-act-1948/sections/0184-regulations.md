@@ -48,7 +48,7 @@
 
 ## History
 
-- Section 184(2)(a): amended, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 184(2)(aa): repealed, on 1 April 1987, by section 81(3) of the Survey Act 1986 (1986 No 123).
+- Section 184(2)﻿(a): amended, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 184(2)﻿(aa): repealed, on 1 April 1987, by section 81(3) of the Survey Act 1986 (1986 No 123).
 - Section 184(2A): inserted, on 23 October 1963, by section 3 of the Land Amendment Act 1963 (1963 No 93).
 - Section 184(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

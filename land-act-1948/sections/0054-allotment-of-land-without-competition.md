@@ -14,7 +14,7 @@
 
   - **(f)** where because of the special circumstances of the applicant and the hardship which would be caused to him by the calling of public applications it would be equitable to allot him the land without competition.
 
-- **(2)** Before approving any application under this section the Board may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and it may also require him to serve notice of his application on the owner, lessee, licensee, or occupier of any land adjacent to the Crown land applied for.
+- **(2)** Before approving any application under this section, the Board may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and it may also require him to serve notice of his application on the owner, lessee, licensee, or occupier of any land adjacent to the Crown land applied for.
 
 - **(3)** Where any land is disposed of by way of lease or licence under this section to an applicant who already holds land under lease or licence from the Crown, the Board may, in lieu of issuing a lease or licence over the additional land, incorporate it in his existing lease or licence, subject to such increase in the price or rental value or rent as the Board may determine, but otherwise subject to the same terms and conditions as apply to the existing lease or licence.
   In this subsection the expression **lease or licence from the Crown** includes a lease, registered under the Land Transfer Act 1952 and current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the Land Transfer Act 1952.
@@ -23,7 +23,7 @@
 
 ## History
 
-- Section 54(1)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 54(1)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 54(3): amended, on 26 November 1953, by section 5(1) of the Land Amendment Act 1953 (1953 No 67).
 - Section 54(3): amended, on 22 October 1952, by section 2(a) of the Land Amendment Act 1952 (1952 No 46).
 - Section 54(3): amended, on 22 October 1952, by section 2(b) of the Land Amendment Act 1952 (1952 No 46).

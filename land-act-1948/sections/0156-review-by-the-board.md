@@ -1,6 +1,6 @@
 # Section 156: Review by the Board
 
-- **(1)** On receipt of an application made under section 155 the Board, after considering such evidence as it thinks fit, shall review its determination of the 1942 basic value made as at the date of the disposal of the land, and, should the Board consider that that basic value exceeds the true 1942 basic value of the land, the Board shall determine—
+- **(1)** On receipt of an application made under section 155, the Board, after considering such evidence as it thinks fit, shall review its determination of the 1942 basic value made as at the date of the disposal of the land, and, should the Board consider that that basic value exceeds the true 1942 basic value of the land, the Board shall determine—
 
   - **(a)** the true 1942 basic value of the land; and
 

@@ -26,9 +26,9 @@
 ## History
 
 - Section 89(1): replaced, on 1 December 1961, by section 3(1) of the Land Amendment Act 1961 (1961 No 86).
-- Section 89(3): amended, on 1 December 1961, by section 3(2)(d) of the Land Amendment Act 1961 (1961 No 86).
+- Section 89(3): amended, on 1 December 1961, by section 3(2)﻿(d) of the Land Amendment Act 1961 (1961 No 86).
 - Section 89(3A): inserted, on 14 October 1981, by section 3(1) of the Land Amendment Act 1981 (1981 No 44).
 - Section 89(3B): inserted, on 14 October 1981, by section 3(1) of the Land Amendment Act 1981 (1981 No 44).
 - Section 89(4): replaced, on 2 October 1958, by section 2 of the Land Amendment Act 1958 (1958 No 72).
 - Section 89(4A): inserted, on 2 October 1958, by section 2 of the Land Amendment Act 1958 (1958 No 72).
-- Section 89(5): amended, on 1 December 1961, by section 3(2)(d) of the Land Amendment Act 1961 (1961 No 86).
+- Section 89(5): amended, on 1 December 1961, by section 3(2)﻿(d) of the Land Amendment Act 1961 (1961 No 86).

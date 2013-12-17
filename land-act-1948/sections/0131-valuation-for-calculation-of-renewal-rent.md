@@ -1,6 +1,6 @@
 # Section 131: Valuation for calculation of renewal rent
 
-- **(1)** Not earlier than 2 years and not later than 1 year before the expiry of a renewable lease the Board shall cause the following values to be ascertained:
+- **(1)** Not earlier than 2 years and not later than 1 year before the expiry of a renewable lease, the Board shall cause the following values to be ascertained:
 
   - **(a)** the value of the improvements which are then in existence and unexhausted on the land included in the lease:
 
@@ -37,10 +37,10 @@
 - Section 131(1): replaced, on 1 January 1971, by section 9(1) of the Land Amendment Act 1970 (1970 No 122).
 - Section 131(2) proviso: repealed, on 1 November 1950, by section 45(1) of the Servicemen's Settlement Act 1950 (1950 No 41).
 - Section 131(3): amended, on 1 January 1971, by section 9(2) of the Land Amendment Act 1970 (1970 No 122).
-- Section 131(3)(b): replaced, on 1 January 1971, by section 9(3) of the Land Amendment Act 1970 (1970 No 122).
-- Section 131(4): amended, on 1 January 1971, by section 9(4)(a) of the Land Amendment Act 1970 (1970 No 122).
-- Section 131(4): amended, on 1 January 1971, by section 9(4)(b) of the Land Amendment Act 1970 (1970 No 122).
+- Section 131(3)﻿(b): replaced, on 1 January 1971, by section 9(3) of the Land Amendment Act 1970 (1970 No 122).
+- Section 131(4): amended, on 1 January 1971, by section 9(4)﻿(a) of the Land Amendment Act 1970 (1970 No 122).
+- Section 131(4): amended, on 1 January 1971, by section 9(4)﻿(b) of the Land Amendment Act 1970 (1970 No 122).
 - Section 131(5): replaced, on 1 January 1971, by section 9(5) of the Land Amendment Act 1970 (1970 No 122).
-- Section 131(6): amended, on 1 January 1971, by section 9(6)(a) of the Land Amendment Act 1970 (1970 No 122).
-- Section 131(6): amended, on 1 January 1971, by section 9(6)(b) of the Land Amendment Act 1970 (1970 No 122).
-- Section 131(6): amended, on 1 January 1971, by section 9(6)(c) of the Land Amendment Act 1970 (1970 No 122).
+- Section 131(6): amended, on 1 January 1971, by section 9(6)﻿(a) of the Land Amendment Act 1970 (1970 No 122).
+- Section 131(6): amended, on 1 January 1971, by section 9(6)﻿(b) of the Land Amendment Act 1970 (1970 No 122).
+- Section 131(6): amended, on 1 January 1971, by section 9(6)﻿(c) of the Land Amendment Act 1970 (1970 No 122).

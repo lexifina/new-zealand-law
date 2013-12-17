@@ -2,9 +2,9 @@
 
 - **(1)** This Part shall apply only to servicemen or discharged servicemen.
 
-- **(2)** For the purposes of this Part the terms **servicemen** and **discharged servicemen** shall be deemed to include the wife or widow or civil union partner or surviving civil union partner of a serviceman or of a discharged serviceman.
+- **(2)** For the purposes of this Part, the terms **servicemen** and **discharged servicemen** shall be deemed to include the wife or widow or civil union partner or surviving civil union partner of a serviceman or of a discharged serviceman.
 
-- **(3)** In this Part the expression **1942 basic value**, in relation to any land, means the basic value thereof as determined for the purposes of this Part in accordance with the provisions of section 53 of the Servicemen's Settlement and Land Sales Act 1943.
+- **(3)** In this Part, the expression **1942 basic value**, in relation to any land, means the basic value thereof as determined for the purposes of this Part in accordance with the provisions of section 53 of the Servicemen's Settlement and Land Sales Act 1943.
 
 ## History
 

@@ -36,7 +36,7 @@
 
     - **(i)** the amount of the yearly rent on the purchase price of the land established under subsection (7) (excluding any provision for goodwill) calculated at a percentage of that purchase price, which percentage shall be determined in accordance with subsection (7B):
 
-    - **(ii)** the unexpired term of the lease, which for the purposes of this subsection shall be the unexpired term of the current period of 11 years of the lease, or, where there is no provision in the lease for a review of rent at successive periods of 11 years, the unexpired term of the lease or 11 years, whichever is the lesser:
+    - **(ii)** the unexpired term of the lease that, for the purposes of this subsection, shall be the unexpired term of the current period of 11 years of the lease or, where there is no provision in the lease for a review of rent at successive periods of 11 years, the unexpired term of the lease or 11 years, whichever is the lesser:
 
   - **(b)** the value of the lessee's goodwill in the lease shall then be calculated on an actuarial basis as the lessee's interest in the present value of the excess (if any) of the annual rent, established under subparagraph (i) of paragraph (a), over the annual rent payable under the lease for the unexpired term ascertained under subparagraph (ii) of that paragraph.
     The rate of interest for the purpose of the calculation shall be equal to the percentage of the purchase price adopted in order to ascertain the amount of the yearly rent for the purposes of subparagraph (i) of paragraph (a), calculated with half-yearly rests:
@@ -64,14 +64,14 @@
 - **(10)** Within 1 month after the receipt of the notice referred to in subsection (8), the lessee shall elect by notice in writing to the Commissioner whether to purchase the land for cash or on deferred payments, and shall state in the notice whether he agrees to the purchase price set out in the notice given him by the Commissioner, or whether he requires the purchase price to be determined by the Land Valuation Tribunal as hereinafter provided.
   If the lessee omits to give to the Commissioner within the time limited therefor notice of his election as aforesaid, he shall be deemed to have agreed to the values set out in the notice given him by the Commissioner and to have elected to purchase the fee simple for cash at the purchase price set out therein.
 
-- **(11)** The right of purchase conferred by this section on the holder of a lease in perpetuity or of a licence for occupation with right of purchase or of any lease under which the lessee or licensee has the right to acquire the fee simple at a price specified in the lease or licence or of any lease over any land acquired by the Crown under section 85 of the Maori Reserved Land Act 1955 or any former Maori Townships Act shall be in addition to and not in substitution for any right which the lessee or licensee already has of acquiring the fee simple of the land conferred by his lease or licence or by any former Land Act.
-  In the case of any other lease the right conferred by this section is in substitution for any right (absolute or conditional) which the lessee already has of acquiring the fee simple, and no such right conferred by any such lease current at the commencement of this Act shall be exercisable after the commencement of this Act.
+- **(11)** The right of purchase conferred by this section on the holder of a lease in perpetuity, or of a licence for occupation with right of purchase, or of any lease under which the lessee or licensee has the right to acquire the fee simple at a price specified in the lease or licence, or of any lease over any land acquired by the Crown under section 85 of the Maori Reserved Land Act 1955 or any former Maori Townships Act, shall be in addition to, and not in substitution for, any right which the lessee or licensee already has of acquiring the fee simple of the land conferred by his lease or licence or by any former Land Act.
+  In the case of any other lease, the right conferred by this section is in substitution for any right (absolute or conditional) that the lessee already has of acquiring the fee simple, and no such right conferred by any such lease current at the commencement of this Act shall be exercisable after the commencement of this Act.
 
 ## History
 
 - Section 122: replaced (with effect on 1 April 1949), on 1 December 1950, by section 13 of the Land Amendment Act 1950 (1950 No 96).
-- Section 122(1): amended, on 25 October 1960, by section 3(1)(a) of the Land Amendment Act 1960 (1960 No 68).
-- Section 122(1): amended, on 25 October 1960, by section 3(1)(b) of the Land Amendment Act 1960 (1960 No 68).
+- Section 122(1): amended, on 25 October 1960, by section 3(1)﻿(a) of the Land Amendment Act 1960 (1960 No 68).
+- Section 122(1): amended, on 25 October 1960, by section 3(1)﻿(b) of the Land Amendment Act 1960 (1960 No 68).
 - Section 122(1): amended, on 1 January 1956, pursuant to section 93(1) of the Maori Reserved Land Act 1955 (1955 No 38).
 - Section 122(5): replaced, on 1 January 1971, by section 6(1) of the Land Amendment Act 1970 (1970 No 122).
 - Section 122(7): replaced, on 1 January 1971, by section 6(2) of the Land Amendment Act 1970 (1970 No 122).

@@ -32,7 +32,7 @@
 
 - Section 170B: inserted, on 1 January 1969, by section 6 of the Land Amendment Act 1968 (1968 No 50).
 - Section 170B(1): amended, on 9 November 1984, by section 2(1) of the Land Amendment Act 1984 (1984 No 11).
-- Section 170B(1)(a): amended, on 21 November 1977, by section 7(a) of the Land Amendment Act 1977 (1977 No 51).
-- Section 170B(1)(b): replaced, on 21 November 1977, by section 7(b) of the Land Amendment Act 1977 (1977 No 51).
+- Section 170B(1)﻿(a): amended, on 21 November 1977, by section 7(a) of the Land Amendment Act 1977 (1977 No 51).
+- Section 170B(1)﻿(b): replaced, on 21 November 1977, by section 7(b) of the Land Amendment Act 1977 (1977 No 51).
 - Section 170B(1A): inserted, on 9 November 1984, by section 2(2) of the Land Amendment Act 1984 (1984 No 11).
 - Section 170B(2): amended, on 9 November 1984, by section 2(3) of the Land Amendment Act 1984 (1984 No 11).

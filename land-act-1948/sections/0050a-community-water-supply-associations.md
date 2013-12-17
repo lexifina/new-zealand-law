@@ -20,13 +20,13 @@
 
   - **(f)** doing all such acts, matters, and things as may be necessary or expedient for carrying into effect all or any of the matters specified in the foregoing provisions of this subsection.
 
-- **(4A)** For the purposes of subsection (4), the association shall have full rights, powers and privileges.
+- **(4A)** For the purposes of subsection (4), the association shall have full rights, powers, and privileges.
 
 - **(5)** Every association shall, for the purposes of section 50, be deemed to be an association comprised of or acting on behalf of the owners, lessees, and licensees of land in the water area, and shall have, in respect of the waterworks comprised in the community water supply scheme (whether constructed by the association or purchased by it), the powers conferred on the Board by subsections (3), (4), and (5) of that section as if references in those subsections to the Board were references to the association.
 
 - **(6)** An association may from time to time invest any of its funds in any securities that are for the time being authorised by law for the investment of trust funds, or in such other securities as the Board from time to time approves.
 
-- **(7)** In this section and in the next 5 succeeding sections—
+- **(7)** In this section and in the next 5 succeeding sections,—
 
   **association** means a community water supply association constituted under this section
 

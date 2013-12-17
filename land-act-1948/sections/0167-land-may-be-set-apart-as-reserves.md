@@ -9,9 +9,9 @@
 
 - **(3)** Crown land may be set apart as a reserve under this section notwithstanding that it is subject to a pastoral lease or a pastoral occupation licence granted under this Act.
 
-- **(4)** Where any Crown land is set apart as a reserve under this section for any public purpose which is a Government work within the meaning of the Public Works Act 1981, the land so set apart shall be deemed to be subject to that Act, save that section 35 of that Act, other than the second and third provisoes to that section, shall have no application thereto.
+- **(4)** Where any Crown land is set apart as a reserve under this section for any public purpose that is a Government work within the meaning of the Public Works Act 1981, the land so set apart shall be deemed to be subject to that Act, save that section 35 of that Act, other than the second and third provisos to that section, shall have no application thereto.
 
-- **(5)** For the purposes of this section the balance of the lands described in Schedules 3 and 4 of the Westland and Nelson Coalfields Administration Act 1877, as amended by the Westland and Nelson Coalfields Administration Act 1901, and by section 7 of the Reserves and other Lands Disposal Act 1932, remaining vested in the Crown, and which has not been set apart for any public purpose, shall be deemed to be Crown land:
+- **(5)** For the purposes of this section, the balance of the lands described in Schedules 3 and 4 of the Westland and Nelson Coalfields Administration Act 1877, as amended by the Westland and Nelson Coalfields Administration Act 1901, and by section 7 of the Reserves and other Lands Disposal Act 1932, remaining vested in the Crown, and which has not been set apart for any public purpose, shall be deemed to be Crown land:
 
   provided that no part of the said lands shall be set apart as a reserve without the approval of the Minister of Transport.
 
@@ -25,6 +25,6 @@
 - Section 167(4): amended, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
 - Section 167(4): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 167(4): amended, on 1 October 1954, by section 4(3) of the Public Works Amendment Act 1954 (1954 No 85).
-- Section 167(5): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 167(5): amended, on 1 September 1972, pursuant to section 6(2)﻿(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 167(6): inserted, on 1 April 1954, by section 11(2) of the Land Amendment Act 1953 (1953 No 67).
 - Section 167(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

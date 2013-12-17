@@ -14,9 +14,9 @@
 
 - **(2)** Where before the commencement of this Act any private land or Maori land has been purchased or acquired by the Crown for the purposes of any former Land Act and is subject to the Land Transfer Act 1952 or to the Deeds Registration Act 1908,—
 
-  - **(a)** in the case of land that is, or was at the date of the purchase or acquisition, subject to the Land Transfer Act 1952 or any former Land Transfer Act the District Land Registrar shall, on the written request of the Commissioner and on the surrender to the Registrar of any outstanding instrument of title in the name of the Crown, cancel the instrument of title:
+  - **(a)** in the case of land that is, or was at the date of the purchase or acquisition, subject to the Land Transfer Act 1952 or any former Land Transfer Act, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to the Registrar of any outstanding instrument of title in the name of the Crown, cancel the instrument of title:
 
-  - **(b)** in the case of land that is, or was at the date of the purchase or acquisition, subject to the Deeds Registration Act 1908 the Registrar of Deeds shall, on the written request of the Commissioner and on the surrender to the Registrar of the instrument of title by which the land was vested in the Crown and any earlier instruments of title affecting that land, cancel the instruments of title and the relative entries in the index book.
+  - **(b)** in the case of land that is, or was at the date of the purchase or acquisition, subject to the Deeds Registration Act 1908, the Registrar of Deeds shall, on the written request of the Commissioner and on the surrender to the Registrar of the instrument of title by which the land was vested in the Crown and any earlier instruments of title affecting that land, cancel the instruments of title and the relative entries in the index book.
 
 - **(3)** Where any such land comprises part of the land for which any instrument of title has been issued, the instrument of title shall be cancelled so far as it relates to that part of the land.
   The District Land Registrar shall retain the partially cancelled instrument, and when required by the person entitled thereto shall issue to that person, without payment of any fee, a certificate of title for the balance of the land included in the partially cancelled instrument.
@@ -30,5 +30,5 @@
 ## History
 
 - Section 42: replaced, on 28 September 1954, by section 3(1) of the Land Amendment Act 1954 (1954 No 37).
-- Section 42(1)(b): amended, on 1 January 1956, pursuant to section 93(1) of the Maori Reserved Land Act 1955 (1955 No 38).
+- Section 42(1)﻿(b): amended, on 1 January 1956, pursuant to section 93(1) of the Maori Reserved Land Act 1955 (1955 No 38).
 - Section 42(6): inserted, on 21 November 1977, by section 4(3) of the Land Amendment Act 1977 (1977 No 51).

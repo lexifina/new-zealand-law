@@ -15,7 +15,7 @@
 
 - **(3)** Any land so incorporated in a lease or licence shall be subject to the same reservations, trusts, rights, titles, interests, and encumbrances as those to which the land with which it is incorporated is subject.
 
-- **(4)** In this section the expression **lease or licence** includes a lease current at the date when the land first became Crown land subject to this Act of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the Land Transfer Act 1952.
+- **(4)** In this section, the expression **lease or licence** includes a lease current at the date when the land first became Crown land subject to this Act of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the Land Transfer Act 1952.
   Where land is incorporated in any such last-mentioned lease the District Land Registrar, on production of the certificate by the Commissioner referred to in subsection (1), shall, without further authority than this subsection, issue a certificate of title in the name of Her Majesty the Queen for the land incorporated in the lease.
   Every such last-mentioned certificate of title shall continue in force until the expiration or sooner determination of the lease, and shall then be cancelled by the District Land Registrar.
 

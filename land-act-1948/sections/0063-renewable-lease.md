@@ -7,7 +7,7 @@
 - **(2)** The term of 33 years shall commence on the next 1 January or 1 July following the date of the lease, and there shall be added to the term the period between the date of the lease and the said day.
   In the case of a renewal lease, the term shall commence on 1 January or 1 July next following the determination of the former lease.
 
-- **(3)** The yearly rent payable during the first term of a renewable lease shall be—
+- **(3)** The yearly rent payable during the first term of a renewable lease shall be,—
 
   - **(a)** for the first 11 years of the term, 4.5% of the rental value of the land as determined by the Board, or, where the land is disposed of at auction or by tender, as fixed in the contract:
 

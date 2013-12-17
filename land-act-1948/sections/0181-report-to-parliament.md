@@ -19,5 +19,5 @@
 ## History
 
 - Section 181(1): amended, on 1 January 1951, pursuant to section 2(4) of the Legislative Council Abolition Act 1950 (1950 No 3).
-- Section 181(2)(b): amended, on 18 November 1964, by section 3 of the Land Amendment Act 1964 (1964 No 94).
+- Section 181(2)﻿(b): amended, on 18 November 1964, by section 3 of the Land Amendment Act 1964 (1964 No 94).
 - Section 181(3): repealed, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).

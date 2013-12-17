@@ -19,8 +19,8 @@
 
 - Section 48(1): amended, on 5 December 1951, by section 3(1) of the Land Amendment Act 1951 (1951 No 60).
 - Section 48(2): replaced, on 1 December 1950, by section 4(1) of the Land Amendment Act 1950 (1950 No 96).
-- Section 48(3): amended, on 1 December 1950, by section 4(2)(a) of the Land Amendment Act 1950 (1950 No 96).
-- Section 48(3): amended, on 1 December 1950, by section 4(2)(b) of the Land Amendment Act 1950 (1950 No 96).
+- Section 48(3): amended, on 1 December 1950, by section 4(2)﻿(a) of the Land Amendment Act 1950 (1950 No 96).
+- Section 48(3): amended, on 1 December 1950, by section 4(2)﻿(b) of the Land Amendment Act 1950 (1950 No 96).
 - Section 48(4): inserted, on 5 December 1951, by section 3(2) of the Land Amendment Act 1951 (1951 No 60).
 - Section 48(4): amended, on 1 January 1953, pursuant to section 245(1) of the Land Transfer Act 1952 (1952 No 52).
 - Section 48(5): inserted, on 5 December 1951, by section 3(2) of the Land Amendment Act 1951 (1951 No 60).

@@ -18,7 +18,7 @@
 
 - **(4)** The court, if it thinks fit, instead of deciding any question of fact in dispute upon affidavit or personal examination by it of witnesses, may order that question to be found and determined by a jury, and may settle an issue or issues for that purpose.
 
-- **(5)** After hearing the parties the court shall give its decision, and cause the same to be certified in writing by the Registrar of the court to the Board, and the Board shall be bound to follow that decision, and shall reverse, alter, modify, or confirm its own decision in accordance therewith.
+- **(5)** After hearing the parties, the court shall give its decision, and cause the same to be certified in writing by the Registrar of the court to the Board, and the Board shall be bound to follow that decision, and shall reverse, alter, modify, or confirm its own decision in accordance therewith.
 
 - **(6)** The court may make such order as to payment of costs to either party as it thinks fit.
 

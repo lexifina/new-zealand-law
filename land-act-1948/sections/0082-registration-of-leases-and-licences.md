@@ -24,4 +24,4 @@
 - Section 82(1A): inserted, on 28 September 1954, by section 5 of the Land Amendment Act 1954 (1954 No 37).
 - Section 82(1B): inserted, on 28 September 1954, by section 5 of the Land Amendment Act 1954 (1954 No 37).
 - Section 82(3A): inserted, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 82(3A)(b): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 82(3A)﻿(b): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

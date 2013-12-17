@@ -5,7 +5,7 @@
 
 - **(2)** If any such advance is secured by mortgage providing for payment of principal and interest by instalments, and the lessee or licensee (not being in arrear with any previous instalment or other payment due under his lease or licence) pays an instalment on or before its due date, or within 1 month after its due date, he shall be entitled to a rebate of such proportion as may be fixed by the Minister of Finance of so much of the instalment as consists of interest.
   Any rebate under this subsection may be deducted and retained by the lessee or licensee from the full amount of the instalment when making the payment.
-  For the purposes of this subsection a payment of an instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
+  For the purposes of this subsection, a payment of an instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
 
 - **(3)** In cases of hardship the Board may postpone or remit the payment of interest on any such advance or, in the case of an advance repayable by instalments, may postpone the payment of any instalment, and may also remit the interest portion of any instalment.
   Moneys postponed under this subsection shall not be deemed to be payments in arrear for the purposes of the last preceding subsection.

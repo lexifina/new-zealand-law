@@ -14,4 +14,4 @@
 
 - Section 153A: inserted (with effect on 1 April 1949), on 26 November 1953, by section 8 of the Land Amendment Act 1953 (1953 No 67).
 - Section 153A(1): amended, on 19 October 1965, by section 20(b) of the Land Amendment Act 1965 (1965 No 48).
-- Section 153A(1)(b): amended, on 19 October 1965, by section 20(a) of the Land Amendment Act 1965 (1965 No 48).
+- Section 153A(1)﻿(b): amended, on 19 October 1965, by section 20(a) of the Land Amendment Act 1965 (1965 No 48).

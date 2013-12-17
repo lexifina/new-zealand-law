@@ -10,7 +10,7 @@
 
 - **(4)** Notwithstanding anything in subsection (3), the Land Valuation Tribunal shall not determine the value of the improvements to be less than the value of improvements on the land at the commencement of the lease as recorded in the schedule to the lease:
 
-  provided that where, on a revaluation under section 139 or the corresponding provisions of any former Land Act, the value of those improvements has been reduced, then, for the purposes of this section the value of those improvements as determined on that revaluation shall be deemed to be their value at the commencement of the lease.
+  provided that where, on a revaluation under section 139 or the corresponding provisions of any former Land Act, the value of those improvements has been reduced, then, for the purposes of this section, the value of those improvements as determined on that revaluation shall be deemed to be their value at the commencement of the lease.
 
 - **(5)**
 

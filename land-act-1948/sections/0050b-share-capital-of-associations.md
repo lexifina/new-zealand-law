@@ -24,7 +24,7 @@
 
 - **(6)** Where any member fails to comply with the provisions of subsection (5) within a period of 3 months after the sale or disposal of his interest in the land or, in any case where only part of his interest in the land is sold or disposed of, within 3 months after the determination of the Board under that subsection is communicated to him, the shares which he is required by that subsection to transfer to the purchaser or transferee shall, at the expiration of that period be deemed to have been surrendered to the association and shall be reissued by the association to the purchaser or transferee as if they had not been previously issued.
 
-- **(7)** For the purposes of this section a member shall be deemed to have sold or disposed of his land or part thereof if he enters into a binding agreement to sell or dispose of the land or part thereof.
+- **(7)** For the purposes of this section, a member shall be deemed to have sold or disposed of his land or part thereof if he enters into a binding agreement to sell or dispose of the land or part thereof.
 
 - **(8)** A member shall not mortgage, charge, or otherwise encumber his shares.
 

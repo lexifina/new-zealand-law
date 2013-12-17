@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 138(7): amended, on 1 January 1970, pursuant to section 28(1)(a) of the Public Bodies Leases Act 1969 (1969 No 141).
+- Section 138(7): amended, on 1 January 1970, pursuant to section 28(1)﻿(a) of the Public Bodies Leases Act 1969 (1969 No 141).

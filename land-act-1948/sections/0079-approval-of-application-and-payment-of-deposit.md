@@ -1,12 +1,12 @@
 # Section 79: Approval of application and payment of deposit
 
-- **(1)** Where public applications have been called for any land the Commissioner, as soon as possible after the date fixed for making applications, shall notify each applicant of the result of his application and of the name of the successful applicant.
+- **(1)** Where public applications have been called for any land, the Commissioner, as soon as possible after the date fixed for making applications, shall notify each applicant of the result of his application and of the name of the successful applicant.
 
 - **(2)** The successful applicant shall forthwith after he is notified of the approval of his application pay the required deposit and the value or portion thereof of any improvements purchased by him, in accordance with the next 2 succeeding subsections:
 
   provided that the Commissioner may in his discretion allow such further time for payment as in the circumstances appears to him to be reasonable.
 
-- **(3)** The required deposit shall be—
+- **(3)** The required deposit shall be,—
 
   - **(a)** where land is acquired on lease or licence, other than a deferred-payment licence, an amount equal to half of the annual rent payable under the lease or licence:
 

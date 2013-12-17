@@ -1,6 +1,6 @@
 # Section 99: Land to be properly farmed
 
-In every lease or licence under this Act or any former Land Act of farm land or pastoral land there shall be implied on the part of the lessee or licensee a covenant that he will throughout the term of the lease or licence,—
+In every lease or licence under this Act or any former Land Act of farm land or pastoral land, there shall be implied on the part of the lessee or licensee a covenant that he will throughout the term of the lease or licence,—
 
 - **(a)** farm the land diligently and in a husbandlike manner according to the rules of good husbandry, and will not in any way commit waste:
 

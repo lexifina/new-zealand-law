@@ -4,7 +4,7 @@
 
   - **(a)** the Board sells farm land or farm land and improvements, whether for cash or on deferred payments, to a serviceman or discharged serviceman who has been granted a loan by the Rehabilitation Board constituted under the Rehabilitation Act 1941 to enable him to complete the purchase; or
 
-  - **(b)** the Board grants to such a serviceman or discharged serviceman a lease of farm land and at the same time sells to him the improvements thereon—
+  - **(b)** the Board grants to such a serviceman or discharged serviceman a lease of farm land and at the same time sells to him the improvements thereon,—
 
   the Board may, in order to prevent the land or any interest therein being used for speculative purposes, require the purchaser, as a condition of the sale, to give a mortgage over the land or interest to Her Majesty the Queen or to the State Advances Corporation of New Zealand to secure, on such terms and conditions as the Board prescribes, an amount not exceeding that part of the purchase price which is equal to the amount by which the value of the land or the land and improvements or the improvements only, as the case may be, determined as if the Servicemen's Settlement and Land Sales Act 1943 had not been repealed, is less than the current market value as at the date of the purchase.
 

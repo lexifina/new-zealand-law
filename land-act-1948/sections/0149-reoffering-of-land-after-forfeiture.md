@@ -1,6 +1,6 @@
 # Section 149: Reoffering of land after forfeiture
 
-- **(1)** Where a lease or licence is declared to be forfeited the Board shall, as soon as possible after the date of the forfeiture or after recovering possession of the land, cause a valuation to be made in such manner as the Board directs of the improvements effected or purchased by the former lessee or licensee.
+- **(1)** Where a lease or licence is declared to be forfeited, the Board shall, as soon as possible after the date of the forfeiture or after recovering possession of the land, cause a valuation to be made in such manner as the Board directs of the improvements effected or purchased by the former lessee or licensee.
 
 - **(2)** Subject to the provisions of section 151, as soon as possible after the valuation referred to in the last preceding subsection is made, the land shall be offered for acquisition in accordance with the provisions of this Act, weighted with the value of the improvements effected or purchased by the former lessee or licensee as determined by the said valuation.
 

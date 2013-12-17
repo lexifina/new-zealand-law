@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 104(1): amended, on 19 October 1965, by section 13(1)(a) of the Land Amendment Act 1965 (1965 No 48).
-- Section 104(2): amended, on 19 October 1965, by section 13(1)(b) of the Land Amendment Act 1965 (1965 No 48).
+- Section 104(1): amended, on 19 October 1965, by section 13(1)﻿(a) of the Land Amendment Act 1965 (1965 No 48).
+- Section 104(2): amended, on 19 October 1965, by section 13(1)﻿(b) of the Land Amendment Act 1965 (1965 No 48).

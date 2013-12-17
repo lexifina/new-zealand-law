@@ -15,5 +15,5 @@
 ## History
 
 - Section 132(1): replaced, on 1 January 1971, by section 10 of the Land Amendment Act 1970 (1970 No 122).
-- Section 132(1)(c): amended, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
-- Section 132(1)(d): amended, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 132(1)﻿(c): amended, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 132(1)﻿(d): amended, on 1 September 1977, by section 6(3) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).

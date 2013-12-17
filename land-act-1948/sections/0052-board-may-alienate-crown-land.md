@@ -8,7 +8,7 @@
 
   provided that in special circumstances the Board may reduce the time to not less than 10 days.
 
-- **(4)** Any officer of the department may conduct an auction under this section, and for the purposes of that auction he shall not require to be the holder of an auctioneer's licence.
+- **(4)**
 
 - **(5)** The Board may refuse to accept any bid or tender for any reason for which it may refuse or reject any application under section 75 or section 175.
 
@@ -23,7 +23,7 @@
 - Section 52(2): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 52(2): amended, on 19 October 1965, by section 6 of the Land Amendment Act 1965 (1965 No 48).
 - Section 52(3): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
-- Section 52(4): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
+- Section 52(4): repealed, on 18 December 2013, by section 27 of the Auctioneers Act 2013 (2013 No 148).
 - Section 52(5): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 52(6): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 52(7): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).

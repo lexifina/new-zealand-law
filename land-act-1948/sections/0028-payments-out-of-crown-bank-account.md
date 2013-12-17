@@ -26,7 +26,7 @@
 
 - Section 28 heading: amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 28(1): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 28(1)(aa): inserted, on 21 November 1977, by section 4(2) of the Land Amendment Act 1977 (1977 No 51).
-- Section 28(1)(e): repealed, on 1 April 1978, by section 139(1) of the Public Finance Act 1977 (1977 No 65).
-- Section 28(1)(f): repealed, on 1 April 1978, by section 139(1) of the Public Finance Act 1977 (1977 No 65).
+- Section 28(1)﻿(aa): inserted, on 21 November 1977, by section 4(2) of the Land Amendment Act 1977 (1977 No 51).
+- Section 28(1)﻿(e): repealed, on 1 April 1978, by section 139(1) of the Public Finance Act 1977 (1977 No 65).
+- Section 28(1)﻿(f): repealed, on 1 April 1978, by section 139(1) of the Public Finance Act 1977 (1977 No 65).
 - Section 28(2): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).

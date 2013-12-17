@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 51(1)(b): amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 51(1)(d): repealed, on 23 June 1998, by section 104 of the Crown Pastoral Land Act 1998 (1998 No 65).
+- Section 51(1)﻿(b): amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 51(1)﻿(d): repealed, on 23 June 1998, by section 104 of the Crown Pastoral Land Act 1998 (1998 No 65).
 - Section 51(3): replaced, on 23 June 1998, by section 102 of the Crown Pastoral Land Act 1998 (1998 No 65).

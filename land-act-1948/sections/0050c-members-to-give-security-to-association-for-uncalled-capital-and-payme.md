@@ -7,7 +7,7 @@
 
 - **(3)** Where the association exercises its power of sale under a mortgage given to it pursuant to subsection (1), the shares of the mortgagor in the association shall be deemed to have been surrendered to the association and shall be reissued by the association to the purchaser as if they had not been previously issued, or, where the association is the purchaser in exercise of its power of sale, shall be held by the association and shall be so reissued to the purchaser when the land is subsequently resold.
 
-- **(4)** Where any other mortgagee of land of a member within a water area exercises his power of sale under the mortgage—
+- **(4)** Where any other mortgagee of land of a member within a water area exercises his power of sale under the mortgage,—
 
   - **(a)** the shares of the member in the association, or, where the land forms a part of the land of the member within the water area, such proportion of his shares as the Board determines, shall be deemed to have been surrendered to the association, and shall be reissued to the purchaser as if they had not previously been issued:
 
@@ -18,4 +18,4 @@
 ## History
 
 - Section 50C: inserted, on 26 November 1953, by section 3 of the Land Amendment Act 1953 (1953 No 67).
-- Section 50C(1): amended, on 1 December 1961, by section 3(2)(a) of the Land Amendment Act 1961 (1961 No 86).
+- Section 50C(1): amended, on 1 December 1961, by section 3(2)﻿(a) of the Land Amendment Act 1961 (1961 No 86).

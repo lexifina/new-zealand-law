@@ -6,7 +6,7 @@
 
 - **(3)** The holder of a deferred-payment licence under this Act who is not in arrear with any instalment of purchase money and interest shall be entitled to a rebate of part of the interest portion of each half-yearly instalment calculated as if the interest portion of that instalment were at such rate as may be fixed by the Minister of Finance, if that instalment is paid within 1 month after the day appointed for the payment thereof.
 
-- **(4)** For the purpose of this section payment of a half-yearly instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
+- **(4)** For the purpose of this section, payment of a half-yearly instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
 
 - **(5)** Any rebate to which a lessee or licensee is entitled under this section may be deducted and retained by him from the full amount when payment is being made.
 
