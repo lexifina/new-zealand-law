@@ -30,6 +30,8 @@ Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
 Electronic Identity Verification Act 2012 (2012 No 123): section 76
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): section 177
 
 Search and Surveillance Act Commencement Order 2012
