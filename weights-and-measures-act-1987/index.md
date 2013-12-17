@@ -5,6 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
@@ -18,7 +19,7 @@
 *Standards of weights and measures*
 
 - [Section 5: Departmental standards](sections/0005-departmental-standards.md)
-- [Section 6: District standards](sections/0006-district-standards.md)
+- [Section 6: Reference standards](sections/0006-reference-standards.md)
 - [Section 7: Inspectors' working standards](sections/0007-inspectors-working-standards.md)
 - [Section 7A: Accredited persons' working standards](sections/0007a-accredited-persons-working-standards.md)
 
@@ -34,7 +35,8 @@
 - [Section 12: Obligation to sell goods by net weight or measure](sections/0012-obligation-to-sell-goods-by-net-weight-or-measure.md)
 - [Section 13: Obligation in respect of invoice or delivery note](sections/0013-obligation-in-respect-of-invoice-or-delivery-note.md)
 - [Section 14: Offences](sections/0014-offences.md)
-- [Section 15: Weighing, measuring, and counting of goods sold by retail](sections/0015-weighing-measuring-and-counting-of-goods-sold-by-retail.md)
+- [Section 15: Counting of goods sold by retail](sections/0015-counting-of-goods-sold-by-retail.md)
+- [Section 15A: Weighing and measuring of goods sold by retail](sections/0015a-weighing-and-measuring-of-goods-sold-by-retail.md)
 - [Section 16: Offence to supply short weight, measure, or number](sections/0016-offence-to-supply-short-weight-measure-or-number.md)
 - [Section 16A: Offence to supply weight, measure, or number not in accordance with stated quantity](sections/0016a-offence-to-supply-weight-measure-or-number-not-in-accordance-with-stat.md)
 - [Section 17: Offence for purchaser to state incorrect weight, measure, or number](sections/0017-offence-for-purchaser-to-state-incorrect-weight-measure-or-number.md)
@@ -47,6 +49,7 @@
 - [Section 21: Weights and measures to be stamped with mark of verification](sections/0021-weights-and-measures-to-be-stamped-with-mark-of-verification.md)
 - [Section 22: Sections 20 and 21 not to apply to automatic weighing or dispensing machines](sections/0022-sections-20-and-21-not-to-apply-to-automatic-weighing-or-dispensing-ma.md)
 - [Section 22A: Certificate of accuracy](sections/0022a-certificate-of-accuracy.md)
+- [Section 22B: Certificate of accuracy required for certain weighing or measuring instruments](sections/0022b-certificate-of-accuracy-required-for-certain-weighing-or-measuring-ins.md)
 - [Section 23: Notification of non-compliance](sections/0023-notification-of-non-compliance.md)
 - [Section 24: Offence to use or possess false or unjust weight or measure](sections/0024-offence-to-use-or-possess-false-or-unjust-weight-or-measure.md)
 
@@ -84,10 +87,11 @@
 - [Section 31: Liability of principal for acts of agents, etc](sections/0031-liability-of-principal-for-acts-of-agents-etc.md)
 - [Section 32: Offences](sections/0032-offences.md)
 - [Section 32A: Infringement offences](sections/0032a-infringement-offences.md)
-- [Section 32B: Form and content of infringement notice](sections/0032b-form-and-content-of-infringement-notice.md)
+- [Section 32B: Procedural requirements relating to infringement notices](sections/0032b-procedural-requirements-relating-to-infringement-notices.md)
+- [Section 32BA: Effect of infringement notice](sections/0032ba-effect-of-infringement-notice.md)
 - [Section 32C: Payment of infringement fees](sections/0032c-payment-of-infringement-fees.md)
 - [Section 33: Penalties](sections/0033-penalties.md)
-- [Section 33A: Infringement fee](sections/0033a-infringement-fee.md)
+- [Section 33A: Infringement fee](sections/0033a-infringement-fee.md) *(repealed)*
 - [Section 34: Forfeitures](sections/0034-forfeitures.md)
 - [Section 35: Court may order offender to make good any deficiency](sections/0035-court-may-order-offender-to-make-good-any-deficiency.md)
 - [Section 36: Proceedings in relation to offences](sections/0036-proceedings-in-relation-to-offences.md)
@@ -101,6 +105,7 @@
 - [Section 40A: Compensation for loss of perishable goods](sections/0040a-compensation-for-loss-of-perishable-goods.md)
 - [Section 41: Regulations](sections/0041-regulations.md)
 - [Section 41A: Regulations for purposes of section 16A(3)](sections/0041a-regulations-for-purposes-of-section-16a-3.md)
+- [Section 41B: Regulations relating to infringement fees](sections/0041b-regulations-relating-to-infringement-fees.md)
 - [Section 42: Fees](sections/0042-fees.md)
 - [Section 43: Repeals, revocations, and consequential amendments](sections/0043-repeals-revocations-and-consequential-amendments.md)
 

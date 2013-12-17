@@ -24,8 +24,6 @@ In this Act, unless the context otherwise requires,—
 
 **desiccating goods** means any goods made up in a package that lose weight or volume solely through evaporation when the package is made up
 
-**district standards** means the standards of weights and measures provided pursuant to section 6
-
 **document** has the meaning given to it by section 2(1) of the Official Information Act 1982
 
 **food** means anything that is used or represented for use as food or drink for human beings; and includes—
@@ -40,11 +38,13 @@ In this Act, unless the context otherwise requires,—
 
 **inadequate package** means a package enclosing goods that contains less than the quantity stated on the package or a label attached to it, where the deficiency is more than twice the amount of error specified for the purpose in regulations made under section 41A
 
-**infringement fee**, in relation to an infringement offence, means the amount fixed by section 33A as the infringement fee for the offence
+**infringement fee** means the amount prescribed by regulations made under section 41B as the amount payable in respect of an infringement offence for which an infringement notice has been issued
+
+**infringement notice** means a notice, in the form prescribed by regulations made under section 41B and issued under section 32A(1)(b), in respect of an infringement offence
 
 **infringement offence** means—
 
-- **(a)** an offence against any of sections 10, 14, 15, 16, 16A, 17, 21, and 24:
+- **(a)** an offence against any of sections 8, 10, 14, 15, 15A, 16, 16A, 17, 18, 21, 22B, and 24:
 
 - **(b)** a breach of any regulation made under this Act that is prescribed as an infringement offence
 
@@ -71,6 +71,8 @@ In this Act, unless the context otherwise requires,—
 **package** includes anything in or by which goods are cased, covered, contained, or packed
 
 **public weighing instrument** means any weighing instrument available for use by the public, or for the use of which a charge is made
+
+**reference standards** means the standards of weights and measures maintained under section 6
 
 **sale by retail** does not include a sale of goods to any person who is a dealer in goods of that kind and who buys those goods to sell again
 
@@ -109,14 +111,17 @@ and **have in possession for use for trade** has a corresponding meaning
 - Section 2 *Chief Inspector*: repealed, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 *Deputy Chief Inspector*: repealed, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 *desiccating goods*: inserted, on 14 November 2001, by section 6(1) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 2 *district standards*: repealed, on 18 December 2013, by section 6(1) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 *document*: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 *food*: inserted, on 27 September 2001, by section 3 of the Weights and Measures Amendment Act 2001 (2001 No 81).
 - Section 2 *inadequate package*: inserted, on 14 November 2001, by section 6(1) of the Weights and Measures Amendment Act 2000 (2000 No 86).
-- Section 2 *infringement fee*: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 2 *infringement fee*: replaced, on 18 December 2013, by section 6(2) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 2 *infringement notice*: inserted, on 18 December 2013, by section 6(4) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 *infringement offence*: substituted, on 4 June 1999, by section 2 of the Weights and Measures Amendment Act 1999 (1999 No 51).
-- Section 2 *infringement offence*: amended, on 14 November 2001, by section 6(2) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 2 *infringement offence* paragraph (a): amended, on 18 December 2013, by section 6(3) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 *Inspector*: amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 *lot of packages*: inserted, on 14 November 2001, by section 6(1) of the Weights and Measures Amendment Act 2000 (2000 No 86).
 - Section 2 *Minister*: substituted, on 14 November 2001, by section 6(1) of the Weights and Measures Amendment Act 2000 (2000 No 86).
 - Section 2 *non-standard package*: inserted, on 14 November 2001, by section 6(1) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 2 *reference standards*: inserted, on 18 December 2013, by section 6(4) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 *Secretary*: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).

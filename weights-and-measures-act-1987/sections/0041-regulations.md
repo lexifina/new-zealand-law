@@ -4,7 +4,13 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 - **(a)** defining the duties of the Secretary and of Inspectors under this Act:
 
+- **(ab)** prescribing symbols, letters, or figures that must be impressed on a reference standard or an Inspectors' working standard:
+
+- **(ac)** prescribing the form and manner in which marks must appear on a reference standard or an Inspectors' working standard:
+
 - **(b)** regulating the issuing of certificates of accuracy, and the cancellation of such certificates; prescribing the class or classes of weights, measures, and weighing or measuring instruments in respect of which certificates of accuracy may be issued; and prescribing the period for which certificates of accuracy are to be in force (which period may differ for different classes of weights, measures, and weighing or measuring instruments):
+
+- **(ba)** specifying the weighing or measuring instruments, or classes of weighing or measuring instruments, that are specified weighing or measuring instruments for the purposes of section 22B:
 
 - **(c)** regulating the verifying, inspection, and stamping of weights, measures, and weighing or measuring instruments, and prescribing the manner in which and the means by which such verification, inspection, and stamping shall be done:
 
@@ -58,9 +64,11 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 - **(x)** exempting any goods or class of goods from the provisions of section 12 or section 13:
 
+- **(xaa)** prescribing the form and manner in which information must appear on an invoice or delivery note for the purposes of section 13(2):
+
 - **(xa)** prescribing the requirements for accreditation as an accredited person:
 
-- **(y)** prescribing forms of certificates, notices (including infringement notices), and registers, and such other forms as may be required for the purposes of this Act:
+- **(y)** prescribing forms of certificates, notices, and registers, and such other forms as may be required for the purposes of this Act:
 
 - **(ya)** prescribing infringement offences in respect of the contravention of or non-compliance with any regulations made under this Act:
 
@@ -71,10 +79,15 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 ## History
 
 - Section 41(a): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 41(ab): inserted, on 18 December 2013, by section 18(1) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 41(ac): inserted, on 18 December 2013, by section 18(1) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(b): substituted, on 1 July 1991, by section 19(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 41(ba): inserted, on 18 December 2013, by section 18(2) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(h): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 41(k): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 41(ua): inserted, on 27 September 2001, by section 4 of the Weights and Measures Amendment Act 2001 (2001 No 81).
+- Section 41(xaa): inserted, on 18 December 2013, by section 18(3) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(xa): inserted, on 1 July 1991, by section 19(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 41(y): amended, on 18 December 2013, by section 18(4) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(y): amended, on 1 July 1991, by section 19(3) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 41(ya): inserted, on 4 June 1999, by section 3 of the Weights and Measures Amendment Act 1999 (1999 No 51).
