@@ -10,7 +10,7 @@
 
   - **(d)** the use of structures erected on land, or of any part of the rolling stock, for the display of advertisements thereon.
 
-- **(2)** For the purposes of subsection (1)(a) the expression **land** includes, whether together with or separately from the surface of the land,—
+- **(2)** For the purposes of subsection (1)﻿(a) the expression **land** includes, whether together with or separately from the surface of the land,—
 
   - **(a)** the whole or any portion of the airspace above the land:
 

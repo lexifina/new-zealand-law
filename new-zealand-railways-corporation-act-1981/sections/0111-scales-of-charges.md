@@ -36,11 +36,11 @@
 
   provided that, with respect to any of those matters for which special scales of charges are fixed, the Corporation or any employee duly authorised by it may impose special terms and conditions in addition to or in lieu of the ordinary ones; and it shall not be necessary to publish them in the *Gazette*.
 
-- **(6)** Without restricting the generality of subsection (5) it is hereby declared that any terms and conditions imposed under subsection (4) may include—
+- **(6)** Without restricting the generality of subsection (5), it is hereby declared that any terms and conditions imposed under subsection (4) may include—
 
   - **(a)** terms and conditions exempting the Corporation from liability for any loss, damage, or expense, whether due to delays in transit or any other cause, where the loss or damage or expense—
 
-    - **(i)** it is not occasioned by the negligence or wrongful act in the Corporation or its employees or agents; or
+    - **(i)** is not occasioned by the negligence or wrongful act in the Corporation or its employees or agents; or
 
     - **(ii)** in the case of goods, arises from the negligence of the consignor or his employees or agents:
 

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 119(1): amended, on 6 August 2010, by section 5(2)(b) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 119(1): amended, on 6 August 2010, by section 5(2)﻿(b) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

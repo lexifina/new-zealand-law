@@ -43,4 +43,4 @@
 ## History
 
 - Section 110(1A): inserted, on 1 July 1985, by section 4 of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
-- Section 110(2)(d): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 110(2)﻿(d): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -1,6 +1,6 @@
 # Section 16: Carriage of passengers and goods otherwise than by rail
 
-- **(1)** Section 12(1)(d) shall authorise the Corporation to arrange for the carriage of passengers and of goods by aircraft maintained and operated by any authority or person for the time being authorised to operate in New Zealand any service for the carriage by aircraft of passengers or of goods.
+- **(1)** Section 12(1)﻿(d) shall authorise the Corporation to arrange for the carriage of passengers and of goods by aircraft maintained and operated by any authority or person for the time being authorised to operate in New Zealand any service for the carriage by aircraft of passengers or of goods.
 
 - **(2)** With respect to the carriage of passengers or goods otherwise than by rail, the Corporation shall have the same powers and (except as may be otherwise provided by contract or by notice published in the *Gazette*) the same liabilities, obligations, rights, and protection as it has in the case of the carriage of passengers and goods by railway.
 

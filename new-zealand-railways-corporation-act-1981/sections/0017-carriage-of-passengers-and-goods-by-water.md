@@ -1,6 +1,6 @@
 # Section 17: Carriage of passengers and goods by water
 
-- **(1)** The powers conferred on the Corporation under section 12(1)(c) shall include the power—
+- **(1)** The powers conferred on the Corporation under section 12(1)﻿(c) shall include the power—
 
   - **(a)** to employ such masters of ships, officers, and seamen as the Corporation considers necessary or expedient for the purpose:
 
@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 17(1)(b): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
-- Section 17(1)(c): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(1)﻿(b): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(1)﻿(c): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
 - Section 17(2): substituted, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
 - Section 17(3): repealed, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).

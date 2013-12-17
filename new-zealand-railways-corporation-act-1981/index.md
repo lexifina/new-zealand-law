@@ -100,11 +100,11 @@
 
 ### Part 7: Staff administration
 
-> Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+> Heading: repealed, on 10 November 1987, by section 20(3)﻿(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 
-> Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+> Heading: repealed, on 10 November 1987, by section 20(3)﻿(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 
-> Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+> Heading: repealed, on 10 November 1987, by section 20(3)﻿(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 
 - [Section 66: Appointment and dismissal of officers and employees of the Corporation](sections/0066-appointment-and-dismissal-of-officers-and-employees-of-the-corporation.md)
 - [Section 67: Salaries and conditions of employment](sections/0067-salaries-and-conditions-of-employment.md) *(repealed)*

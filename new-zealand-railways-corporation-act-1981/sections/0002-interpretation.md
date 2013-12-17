@@ -91,7 +91,7 @@
 - Section 2(1) *master*: repealed, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) *member*: repealed, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) *Minister*: substituted, on 6 August 2010, by section 4 of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 2(1) *officer*: repealed, on 10 November 1987, by section 20(3)(a) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+- Section 2(1) *officer*: repealed, on 10 November 1987, by section 20(3)﻿(a) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 - Section 2(1) *promotion*: repealed, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) *railway* paragraph (a): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *railway operator*: inserted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
