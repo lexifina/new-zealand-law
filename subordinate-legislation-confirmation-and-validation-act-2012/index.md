@@ -1,4 +1,4 @@
-# Subordinate Legislation (Confirmation and Validation) Act 2012
+# Subordinate Legislation (Confirmation and Validation) Act 2012
 
 - Act 2012 No 97
 
