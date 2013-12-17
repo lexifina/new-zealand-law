@@ -46,7 +46,7 @@
 - [Section 24: Unlawful detention in institution](sections/0024-unlawful-detention-in-institution.md)
 - [Section 25: Escaping from institution](sections/0025-escaping-from-institution.md)
 - [Section 26: Improper conduct](sections/0026-improper-conduct.md)
-- [Section 27: Supplying liquor or drugs to patients](sections/0027-supplying-liquor-or-drugs-to-patients.md)
+- [Section 27: Supplying alcohol or drugs to patients](sections/0027-supplying-alcohol-or-drugs-to-patients.md)
 - [Section 28: Trespass](sections/0028-trespass.md)
 - [Section 29: Ill-treatment of patients](sections/0029-ill-treatment-of-patients.md)
 

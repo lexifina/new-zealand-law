@@ -2,7 +2,9 @@
 
 In this Act, unless the context otherwise requires,—
 
-**alcoholic** means a person whose persistent and excessive indulgence in alcoholic liquor is causing or is likely to cause serious injury to his health or is a source of harm, suffering, or serious annoyance to others or renders him incapable of properly managing himself or his affairs
+**alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
+
+**alcoholic** means a person whose persistent and excessive indulgence in alcohol is causing or is likely to cause serious injury to his health or is a source of harm, suffering, or serious annoyance to others or renders him incapable of properly managing himself or his affairs
 
 **committal order** means an order requiring a person to be detained in an institution for treatment for alcoholism (other than an order made under section 8)
 
@@ -22,4 +24,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 2 *alcohol*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 2 *alcoholic*: amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2 *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
