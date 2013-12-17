@@ -20,4 +20,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Private Security Personnel and Private Investigators Amendment Act 2013
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
