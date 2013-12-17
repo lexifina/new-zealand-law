@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Auctioneers Act 2013 (2013 No 148): section 28(3)
+
 Real Estate Agents Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
