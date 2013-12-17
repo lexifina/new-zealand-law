@@ -12,7 +12,7 @@
 
   - **(e)** the control of all persons, horses, dogs, and other animals, and vehicles or boats or aircraft or hovercraft of any description using or frequenting a reserve:
 
-  - **(f)** prohibiting the bringing into a reserve or the possession or consumption in a reserve of intoxicating liquor, either generally or on specified occasions or during specified periods:
+  - **(f)** prohibiting the bringing into a reserve or the possession or consumption in a reserve of alcohol (within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012), either generally or on specified occasions or during specified periods:
 
   - **(g)** prescribing the safety devices to be fitted to any machinery or devices operating in a reserve under the authority of any agreement, lease, or licence, and regulating the operation and maintenance of such machinery or devices:
 
@@ -30,5 +30,6 @@
 
 ## History
 
-- Section 106(1)(c): substituted, on 10 April 1990, by section 104 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 106(1)(c): replaced, on 10 April 1990, by section 104 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 106(1)(f): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 106(2A): inserted, on 27 December 1983, by section 13 of the Reserves Amendment Act 1983 (1983 No 43).
