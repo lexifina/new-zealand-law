@@ -164,7 +164,7 @@
 - [Section 86: False statements regarding pay or allowances, etc](sections/0086-false-statements-regarding-pay-or-allowances-etc.md)
 - [Section 87: Failure to account for issued property](sections/0087-failure-to-account-for-issued-property.md)
 - [Section 88: Giving false certificate, etc](sections/0088-giving-false-certificate-etc.md)
-- [Section 89: Bringing liquor into defence areas, etc](sections/0089-bringing-liquor-into-defence-areas-etc.md)
+- [Section 89: Bringing alcohol into defence areas, etc](sections/0089-bringing-alcohol-into-defence-areas-etc.md)
 - [Section 90: Evidence](sections/0090-evidence.md)
 
 ### Part 8: Miscellaneous provisions
