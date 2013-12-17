@@ -26,6 +26,8 @@ Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): sections 47–49
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012

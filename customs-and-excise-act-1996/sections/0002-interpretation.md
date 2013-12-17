@@ -266,7 +266,7 @@
 
     - **(i)** any operation, or process, involved in the production of the goods; and
 
-    - **(ii)** any ancillary process (as defined in subsection (3)) that takes place on premises that are not licensed, or required to be licensed, under the Sale of Liquor Act 1989
+    - **(ii)** any ancillary process (as defined in subsection (3)) that takes place on premises that are not licensed, or required to be licensed, under the Sale and Supply of Alcohol Act 2012
 
   **manufactured tobacco** means tobacco that has been manufactured or prepared for smoking or any other purpose
 
@@ -397,6 +397,7 @@
 - Section 2(1) *importation*: substituted, on 9 October 2002, by section 3(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(1) *manufacture*: substituted, on 9 October 2002, by section 3(3) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(1) *manufacture*: amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *manufacture* paragraph (c)(ii): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *Minister*: amended, on 1 October 1996, by section 2(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
 - Section 2(1) *New Zealand*: substituted (with effect on 1 October 1996), on 3 June 1998, by section 2(1) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 2(1) *New Zealand* paragraph (b)(ii): amended, on 6 March 2007, by section 4(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
