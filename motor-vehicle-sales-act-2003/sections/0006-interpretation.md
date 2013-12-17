@@ -8,6 +8,8 @@
 
   **adjudicator** means an adjudicator of a Disputes Tribunal appointed under section 83
 
+  **auction** has the meaning given to it in section 4 of the Auctioneers Act 2013
+
   **banned person** means a person banned from participating in the business of motor vehicle trading under section 68 or section 69
 
   **Board** means the Motor Vehicle Dealers Licensing Board constituted under section 6A of the former Act
@@ -162,8 +164,6 @@
 
   - **(c)** does not include a lease or offer for lease of a motor vehicle for a term not exceeding 4 months
 
-  **sales by auction** has the meaning given to it by section 2 of the Auctioneers Act 1928
-
   **specified offence** means any of the following offences:
 
   - **(a)** an offence against—
@@ -274,6 +274,7 @@
 
 ## History
 
+- Section 6(1) *auction*: inserted, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
@@ -284,6 +285,7 @@
 - Section 6(1) *motor vehicle* paragraph (b)(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *sales by auction*: repealed, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *used motor vehicle* paragraph (a)(i)(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).

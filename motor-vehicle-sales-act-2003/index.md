@@ -334,10 +334,12 @@
 
 ### Part 5: Miscellaneous provisions
 
+> Heading: replaced, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 
-*Exemption for car auctioneers from licensing requirement under Auctioneers Act 1928*
 
-- [Section 141: Exemption for car auctioneers from licensing requirement under Auctioneers Act 1928](sections/0141-exemption-for-car-auctioneers-from-licensing-requirement-under-auction.md)
+*Exemption for car auctioneers from registration requirement under Auctioneers Act 2013*
+
+- [Section 141: Exemption for car auctioneers from registration requirement under Auctioneers Act 2013](sections/0141-exemption-for-car-auctioneers-from-registration-requirement-under-auct.md)
 
 *Service of notices*
 
