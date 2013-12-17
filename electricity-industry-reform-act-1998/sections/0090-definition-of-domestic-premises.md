@@ -14,7 +14,7 @@ For the purposes of section 88, the term **domestic premises** means any premise
 
 - **(f)** premises that constitute part of a building occupied by a club and used by the club for the provision of temporary or transient accommodation to members of the club:
 
-- **(g)** premises that constitute part of any hotel in respect of which there is in force an on-licence under the Sale of Liquor Act 1989:
+- **(g)** premises that constitute part of any hotel in respect of which there is in force an on-licence under the Sale and Supply of Alcohol Act 2012:
 
 - **(h)** premises that constitute part of any hotel, motel, boardinghouse, or lodginghouse used for the provision of temporary or transient accommodation:
 
@@ -23,3 +23,4 @@ For the purposes of section 88, the term **domestic premises** means any premise
 ## History
 
 - Section 90(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 90(g): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
