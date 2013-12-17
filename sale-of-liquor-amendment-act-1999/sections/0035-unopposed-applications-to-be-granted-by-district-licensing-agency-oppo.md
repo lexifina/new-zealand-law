@@ -6,4 +6,4 @@
 
   .
 
-- **(2)** Section 44(3)(d) of the principal Act is amended by omitting the word The, and substituting the word Any.
+- **(2)** Section 44(3)﻿(d) of the principal Act is amended by omitting the word The, and substituting the word Any.

@@ -8,4 +8,4 @@
 
   - **(bb)** Any board, organisation, or other body that is authorised by another Act to sell liquor or hold an off-licence under this Act; or.
 
-- **(2)** Section 30(1)(f) of the principal Act is amended by inserting, after the words local authority, the words , whether or not.
+- **(2)** Section 30(1)﻿(f) of the principal Act is amended by inserting, after the words local authority, the words , whether or not.

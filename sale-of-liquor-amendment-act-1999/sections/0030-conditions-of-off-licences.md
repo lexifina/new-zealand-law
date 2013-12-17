@@ -16,6 +16,6 @@
 
 - **(5)** Section 37 of the principal Act is amended by inserting, after subsection (5), the following subsection:
 
-  - **(5A)** Subsection (4)(d) applies subject to the Human Rights Act 1993.
+  - **(5A)** Subsection (4)﻿(d) applies subject to the Human Rights Act 1993.
 
 - **(6)** Section 37(5) and (6) of the principal Act is amended by inserting, after the words Licensing Authority in each place where they occur, the words or District Licensing Agency, as the case may be,.

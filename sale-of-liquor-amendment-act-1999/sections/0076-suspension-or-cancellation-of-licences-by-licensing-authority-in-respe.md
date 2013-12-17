@@ -44,7 +44,7 @@ The principal Act is amended by inserting, after section 132, the following sect
 
   - **(b)** May call, examine, and cross-examine witnesses.
 
-- **(7)** A certificate of the conviction included in the report of the Police under subsection (3)(a) is conclusive evidence that the licensee or manager or person committed the offence referred to in the certificate.
+- **(7)** A certificate of the conviction included in the report of the Police under subsection (3)﻿(a) is conclusive evidence that the licensee or manager or person committed the offence referred to in the certificate.
 
 - **(8)** At the conclusion of the hearing, the Licensing Authority may make an order under subsection (9) if it is satisfied that—
 

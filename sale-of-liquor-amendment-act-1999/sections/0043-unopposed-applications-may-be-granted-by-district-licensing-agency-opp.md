@@ -22,4 +22,4 @@ The principal Act is amended by repealing section 58, and substituting the follo
 
   - **(d)** Any reports made under section 57; and
 
-  - **(e)** The certificate of approval referred to in section 55(1)(e).
+  - **(e)** The certificate of approval referred to in section 55(1)﻿(e).

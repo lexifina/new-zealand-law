@@ -1,6 +1,6 @@
 # Section 45: Conditions of club licences
 
-- **(1)** Section 60(1)(b) of the principal Act is amended by inserting, after the words Licensing Authority, the words or District Licensing Agency (whichever granted the licence).
+- **(1)** Section 60(1)﻿(b) of the principal Act is amended by inserting, after the words Licensing Authority, the words or District Licensing Agency (whichever granted the licence).
 
 - **(2)** Section 60 of the principal Act is amended by repealing subsection (2), and substituting the following subsections:
 
@@ -22,9 +22,9 @@
 
     - **(h)** The persons or types of persons to whom liquor may be sold or supplied.
 
-  - **(2A)** Different conditions may be imposed under subsection (2)(a) in respect of different parts of the premises.
+  - **(2A)** Different conditions may be imposed under subsection (2)﻿(a) in respect of different parts of the premises.
 
-  - **(2B)** Subsection (2)(h) applies subject to the Human Rights Act 1993.
+  - **(2B)** Subsection (2)﻿(h) applies subject to the Human Rights Act 1993.
 
 - **(3)** Section 60(3) of the principal Act is amended by inserting, after the words Licensing Authority, the words or District Licensing Agency, as the case may be,.
 

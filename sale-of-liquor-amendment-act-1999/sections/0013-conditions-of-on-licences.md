@@ -30,8 +30,8 @@
 
     - **(h)** The persons or types of persons to whom liquor may be sold or supplied.
 
-  - **(6)** Different conditions may be imposed under subsection (5)(a) in respect of different parts of the premises or conveyance.
+  - **(6)** Different conditions may be imposed under subsection (5)﻿(a) in respect of different parts of the premises or conveyance.
 
-  - **(7)** In determining whether to impose conditions under subsection (5)(a) and, if so, what conditions, the Licensing Authority or District Licensing Agency, as the case may be, may have regard to the site of the premises in relation to neighbouring land use.
+  - **(7)** In determining whether to impose conditions under subsection (5)﻿(a) and, if so, what conditions, the Licensing Authority or District Licensing Agency, as the case may be, may have regard to the site of the premises in relation to neighbouring land use.
 
-  - **(8)** Subsection (5)(h) applies subject to the Human Rights Act 1993.
+  - **(8)** Subsection (5)﻿(h) applies subject to the Human Rights Act 1993.
