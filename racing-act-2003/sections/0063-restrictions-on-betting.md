@@ -30,11 +30,13 @@
 
 - **(6)** In this section and section 63A,—
 
-  **bet** means a bet made with the Board (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting
+  **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-  **evidence of age document** has the same meaning as in section 2A of the Sale of Liquor Act 1989.
+  **bet** means a bet made with the Board (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting.
 
 ## History
 
-- Section 63: substituted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 63: replaced, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 63(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 63(6) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 63(6) *evidence of age document*: repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
