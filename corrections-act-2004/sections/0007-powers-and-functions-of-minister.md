@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 7(1)(e): substituted, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 7(1)(e): replaced, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

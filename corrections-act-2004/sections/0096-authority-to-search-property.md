@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 96(7): added, on 3 April 2009, by section 9 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 96(7): inserted, on 3 April 2009, by section 9 of the Corrections Amendment Act 2009 (2009 No 3).

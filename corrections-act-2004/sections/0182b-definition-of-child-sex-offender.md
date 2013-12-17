@@ -17,5 +17,5 @@
 ## History
 
 - Section 182B: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 182B(1)(c): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(1)(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182B(2)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

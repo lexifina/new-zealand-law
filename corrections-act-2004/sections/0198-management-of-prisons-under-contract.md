@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 198: substituted, on 8 December 2009, by section 5 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 198: replaced, on 8 December 2009, by section 5 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

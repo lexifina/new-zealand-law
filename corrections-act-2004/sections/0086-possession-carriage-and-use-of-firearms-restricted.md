@@ -23,7 +23,7 @@
 ## History
 
 - Section 86 heading: amended, on 3 April 2009, by section 7(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 86(1): substituted, on 3 April 2009, by section 7(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(1): replaced, on 3 April 2009, by section 7(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 86(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 86(3): added, on 3 April 2009, by section 7(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 86(4): added, on 3 April 2009, by section 7(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(3): inserted, on 3 April 2009, by section 7(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(4): inserted, on 3 April 2009, by section 7(3) of the Corrections Amendment Act 2009 (2009 No 3).

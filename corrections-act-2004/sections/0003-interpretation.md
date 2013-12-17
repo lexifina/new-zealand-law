@@ -168,7 +168,7 @@
 
   - **(a)** means a lawyer (within the meaning of the Lawyers and Conveyancers Act 2006) who represents a prisoner; and
 
-  - **(b)** includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member in the Court Martial or other proceedings
+  - **(b)** includes, in relation to any member of the Armed Forces detained in a prison, any other member of the Armed Forces responsible for representing that member in the Court Martial or other proceedings
 
   **mail** means any letter, package, parcel, or postcard sent or delivered to or by a prisoner
 
@@ -429,28 +429,28 @@
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 3(1) *family* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(1) *family* paragraph (b): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) *health centre manager*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 3(1) *legal adviser* paragraph (a): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1) *legal adviser* paragraph (a): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *monitor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *nurse*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *offender* paragraph (c)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *officer* paragraph (a)(vi): added, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *officer* paragraph (a)(vi): inserted, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *official agency* paragraph (k): added, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *person under control or supervision*: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *official agency* paragraph (k): inserted, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *person under control or supervision*: replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *prison management contract*: inserted, on 8 December 2009, by section 4 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (a)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (b)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (ba): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (bb): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 3(1) *unauthorised item* paragraph (c): substituted, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *unauthorised item* paragraph (c): replaced, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (f): amended, on 5 March 2013, by section 4(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (fa): inserted, on 3 April 2009, by section 4(7) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (fa): amended, on 4 June 2013, by section 4(4) of the Corrections Amendment Act 2013 (2013 No 5).

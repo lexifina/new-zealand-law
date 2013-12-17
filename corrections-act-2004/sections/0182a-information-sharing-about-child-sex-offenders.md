@@ -19,6 +19,5 @@
 ## History
 
 - Section 182A: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 182A heading: amended, on 7 July 2004, by section 32(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 182A(3)(a): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 182A(4): added, on 3 April 2009, by section 33 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182A(3)(a): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182A(4): inserted, on 3 April 2009, by section 33 of the Corrections Amendment Act 2009 (2009 No 3).

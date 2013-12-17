@@ -19,7 +19,7 @@
 
 #### Subpart 1: Statutory roles and responsibilities
 
-> Heading: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+> Heading: replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 
 
 *Minister, chief executive, and Commissioner of Police*
@@ -304,7 +304,7 @@
 
 > Heading: inserted, on 3 April 2009, by section 30 of the Corrections Amendment Act 2009 (2009 No 3).
 
-> Heading: substituted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+> Heading: replaced, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 > Heading: inserted, on 9 April 2008, by section 6 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 

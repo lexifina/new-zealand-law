@@ -94,8 +94,8 @@
 
 - Section 98(6)(b): amended, on 4 June 2013, by section 23(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(6)(g): amended, on 3 April 2009, by section 10(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(6)(g)(iv): added, on 3 April 2009, by section 10(2) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(6)(j): added, on 3 April 2009, by section 10(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(6)(g)(iv): inserted, on 3 April 2009, by section 10(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(6)(j): inserted, on 3 April 2009, by section 10(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(7)(b): replaced, on 4 June 2013, by section 23(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(7A): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(7B): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).

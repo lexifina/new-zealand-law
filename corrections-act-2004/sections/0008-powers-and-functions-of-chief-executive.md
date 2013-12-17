@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 8(1)(c): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 8(1)(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

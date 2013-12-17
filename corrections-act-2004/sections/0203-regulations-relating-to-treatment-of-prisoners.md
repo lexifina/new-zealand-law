@@ -19,4 +19,4 @@ Regulations made under section 200(1)(d) may include (without limitation) provis
 ## History
 
 - Section 203(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 203(c): substituted, on 19 September 2011, by section 6 of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Section 203(c): replaced, on 19 September 2011, by section 6 of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).

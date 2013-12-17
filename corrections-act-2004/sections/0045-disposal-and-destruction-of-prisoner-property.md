@@ -8,7 +8,7 @@
 
   - **(c)** inflammable; or
 
-  - **(d)** intoxicating liquor; or
+  - **(d)** alcohol; or
 
   - **(e)** a controlled drug (within the meaning of the Misuse of Drugs Act 1975); or
 
@@ -23,3 +23,7 @@
   - **(a)** destruction in his or her presence is dangerous or impracticable; or
 
   - **(b)** the prisoner cannot be identified or located.
+
+## History
+
+- Section 45(1)(d): replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
