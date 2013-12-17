@@ -14,17 +14,17 @@
 
 - **(2)** The Licensing Authority must cancel a licence held by a company if the company is convicted of an offence (other than an offence punishable by no more than a fine not exceeding $2,000) under this Act, unless the Licensing Authority is satisfied that there are special reasons why the company’s licence should not be cancelled.
 
-- **(3)** The Licensing Authority may not cancel a company’s licence under subsection (1)(b)(i) if—
+- **(3)** The Licensing Authority may not cancel a company’s licence under subsection (1)﻿(b)﻿(i) if—
 
   - **(a)** the person concerned in the management of a company has joined the company since it obtained its licence; and
 
-  - **(b)** within 2 weeks of the person joining, the company has applied to the Licensing Authority to check that the person is eligible to be issued with a certificate; and
+  - **(b)** within 2 weeks of the person joining, the company has applied to the Licensing Authority to check that the person is eligible to be issued with a certificate; and
 
   - **(c)** either—
 
     - **(i)** the Licensing Authority, has not yet determined whether or not the person is eligible to hold a certificate; or
 
-    - **(ii)** the Licensing Authority has advised the company, in writing, that the person is not eligible to hold a certificate, but less than 2 weeks has elapsed since the advice was sent.
+    - **(ii)** the Licensing Authority has advised the company, in writing, that the person is not eligible to hold a certificate, but less than 2 weeks has elapsed since the advice was sent.
 
 - **(4)** A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
 

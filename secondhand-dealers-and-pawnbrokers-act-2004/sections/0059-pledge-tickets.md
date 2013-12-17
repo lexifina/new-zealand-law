@@ -8,7 +8,7 @@
 
   - **(b)** the address at which the pawned goods may be redeemed; and
 
-  - **(c)** the matters set out in section 51(2)(b) to (h); and
+  - **(c)** the matters set out in section 51(2)﻿(b) to (h); and
 
   - **(d)** a summary of the rights of pledgers and the obligations of pawnbrokers under the pledge, as provided in this Act.
 

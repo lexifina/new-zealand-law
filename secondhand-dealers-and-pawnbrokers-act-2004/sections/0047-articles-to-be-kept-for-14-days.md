@@ -1,10 +1,10 @@
 # Section 47: Articles to be kept for 14 days
 
-- **(1)** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be retained by the secondhand dealer in an unaltered state for 14 days from the date of the transaction.
+- **(1)** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be retained by the secondhand dealer in an unaltered state for 14 days from the date of the transaction.
 
-- **(2)** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be stored, for the first 14 days after the transaction, in a place at which it can be reasonably conveniently inspected by a constable if the constable asks to inspect it.
+- **(2)** Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be stored, for the first 14 days after the transaction, in a place at which it can be reasonably conveniently inspected by a constable if the constable asks to inspect it.
 
-- **(3)** Despite subsection (1), articles need not be retained for 14 days if—
+- **(3)** Despite subsection (1), articles need not be retained for 14 days if—
 
   - **(a)** the article was acquired by the licensed secondhand dealer from a licensed secondhand dealer and pawnbroker; or
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 47(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 47(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

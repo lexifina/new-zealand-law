@@ -48,7 +48,9 @@ In this Act, unless the context otherwise requires,—
 
 **promoter** means a person who carries on a business of letting or otherwise providing space to stallholders for the purpose of running a market or fair at which any of the stalls are or may be used for the purpose of secondhand dealing
 
-**public auction** means an auction that complies with the Auctioneers Act 1928, the Auctioneers Regulations 1958, and any relevant regulations made under this Act
+**public auction** means an auction conducted by a registered auctioneer in the course of the registered auctioneer's business
+
+**registered auctioneer** means a person who is registered as an auctioneer under the Auctioneers Act 2013
 
 **responsible Minister** means the Minister of the Crown who is responsible for the department that is authorised by the Prime Minister to provide administrative support to the Licensing Authority
 
@@ -64,7 +66,7 @@ In this Act, unless the context otherwise requires,—
 
 **secondhand dealer** means a person—
 
-- **(a)** who buys (for the purpose of trade), sells, exchanges, or otherwise deals in secondhand articles or scrap metal; and
+- **(a)** who buys (other than for personal use or enjoyment or as a gift), sells, exchanges, or otherwise deals in secondhand articles or scrap metal; and
 
 - **(b)** who is not a pawnbroker or the employee of a secondhand dealer and pawnbroker
 
@@ -85,3 +87,9 @@ In this Act, unless the context otherwise requires,—
 **transaction** means the passing of possession of goods from a seller to a secondhand dealer, or from a seller or pledger to a pawnbroker
 
 **transaction date** means the date on which a particular transaction takes place.
+
+## History
+
+- Section 4 *public auction*: replaced, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
+- Section 4 *registered auctioneer*: inserted, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
+- Section 4 *secondhand dealer* paragraph (a): replaced, on 18 December 2013, by section 4 of the Secondhand Dealers and Pawnbrokers Amendment Act 2013 (2013 No 146).

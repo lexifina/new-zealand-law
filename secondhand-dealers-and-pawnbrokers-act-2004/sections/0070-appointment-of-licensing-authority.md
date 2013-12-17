@@ -4,7 +4,7 @@
 
 - **(2)** The Licensing Authority—
 
-  - **(a)** must be appointed for a fixed term of 3 years or less; and
+  - **(a)** must be appointed for a fixed term of 3 years or less; and
 
   - **(b)** may be reappointed any number of times; and
 

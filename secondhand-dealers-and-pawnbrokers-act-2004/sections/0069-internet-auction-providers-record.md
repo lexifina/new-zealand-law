@@ -8,7 +8,7 @@
 
   - **(b)** any other prescribed information.
 
-- **(3)** The information in an Internet auction providers record about a particular sale or attempted sale must be kept by the Internet auction provider for at least 12 months from the date bids closed for that sale or attempted sale.
+- **(3)** The information in an Internet auction providers record about a particular sale or attempted sale must be kept by the Internet auction provider for at least 12 months from the date bids closed for that sale or attempted sale.
 
 - **(4)** An Internet auction provider must, when required to do so by a constable,—
 
@@ -18,7 +18,7 @@
 
     - **(i)** give a receipt for the document; or
 
-    - **(ii)** return the document to the Internet auction provider within 2 hours.
+    - **(ii)** return the document to the Internet auction provider within 2 hours.
 
 - **(5)** An Internet auction provider commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
 
@@ -28,12 +28,12 @@
 
   - **(c)** fails to provide access by a constable to his or her Internet auction providers record in accordance with subsection (4) when required to do so.
 
-- **(6)** Section 83 applies to a charge under subsection (5)(c).
+- **(6)** Section 83 applies to a charge under subsection (5)﻿(c).
 
 ## History
 
-- Section 69(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 69(4)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 69(4)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 69(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 69(4)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 69(4)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 69(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 69(5)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 69(5)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

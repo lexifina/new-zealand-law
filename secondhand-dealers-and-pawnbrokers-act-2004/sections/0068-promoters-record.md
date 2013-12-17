@@ -28,7 +28,7 @@
 
   - **(c)** any other prescribed method.
 
-- **(4)** The information in a promoters record about a particular market or fair and the stallholders at it must be kept by the promoter for at least 12 months from the date of the market or fair.
+- **(4)** The information in a promoters record about a particular market or fair and the stallholders at it must be kept by the promoter for at least 12 months from the date of the market or fair.
 
 - **(5)** A promoter must, when required to do so by a constable,—
 
@@ -38,7 +38,7 @@
 
     - **(i)** give a receipt for the document; and
 
-    - **(ii)** return the document within 2 hours.
+    - **(ii)** return the document within 2 hours.
 
 - **(6)** A promoter commits an offence, and is liable on conviction to a fine not exceeding $10,000, if he or she, without reasonable excuse,—
 
@@ -48,12 +48,12 @@
 
   - **(c)** fails to give his or her promoters record, or a specified part of it, to a constable when required to do so.
 
-- **(7)** Section 83 applies to a charge under subsection (6)(c).
+- **(7)** Section 83 applies to a charge under subsection (6)﻿(c).
 
 ## History
 
-- Section 68(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 68(5)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 68(5)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 68(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 68(5)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 68(5)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 68(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 68(6)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 68(6)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

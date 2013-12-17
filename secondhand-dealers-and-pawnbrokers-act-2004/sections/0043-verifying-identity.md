@@ -12,7 +12,7 @@
 
 - **(3)** A secondhand dealer need not obtain evidence of the identity of a person from whom goods are acquired in the following situations:
 
-  - **(a)** where the goods are acquired at a public auction conducted by a licensed auctioneer:
+  - **(a)** where the goods are acquired at a public auction conducted by a registered auctioneer:
 
   - **(b)** where the goods are acquired through an Internet auction run by an Internet auction provider that complies with any prescribed requirements:
 
@@ -21,3 +21,7 @@
   - **(d)** where the goods are acquired from a seller who is overseas:
 
   - **(e)** in any other prescribed situation.
+
+## History
+
+- Section 43(3)﻿(a): amended, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).

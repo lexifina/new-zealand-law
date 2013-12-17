@@ -12,4 +12,4 @@
 
   - **(a)** the pawnbroking contract is treated, so far as it relates to those goods, as having been cancelled immediately before the sale; and
 
-  - **(b)** sections 60, 63, 64, and 67(1)(c), (f), and (g) do not apply in respect of the goods.
+  - **(b)** sections 60, 63, 64, and 67(1)﻿(c), (f), and (g) do not apply in respect of the goods.

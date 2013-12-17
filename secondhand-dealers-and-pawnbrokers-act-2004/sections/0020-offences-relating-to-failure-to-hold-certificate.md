@@ -8,7 +8,7 @@
 
   - **(c)** manages, supervises, or controls any person who enters into a transaction on behalf of a licensed secondhand dealer or issues a pledge ticket on behalf of a licensed pawnbroker.
 
-- **(2)** It is a defence to a charge under subsection (1)(a) or (b) if the person charged proves that he or she was not, at the relevant time, required to hold a certificate, by virtue of section 19(2).
+- **(2)** It is a defence to a charge under subsection (1)﻿(a) or (b) if the person charged proves that he or she was not, at the relevant time, required to hold a certificate, by virtue of section 19(2).
 
 - **(3)** A licence holder commits an offence, and is liable on conviction to a fine not exceeding $10,000, if, other than in the circumstances described in section 19(2),—
 

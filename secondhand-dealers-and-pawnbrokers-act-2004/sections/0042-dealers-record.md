@@ -34,7 +34,7 @@
 
 - **(3)** The dealers record must show the following information with respect to all scrap metal acquired by a licensed secondhand dealer in the course of business as a secondhand dealer:
 
-  - **(a)** the identity of the person from whom the scrap metal is acquired, which must include the matters set out in subsection (2)(a):
+  - **(a)** the identity of the person from whom the scrap metal is acquired, which must include the matters set out in subsection (2)﻿(a):
 
   - **(b)** a description of the nature and quantity of the scrap metal:
 

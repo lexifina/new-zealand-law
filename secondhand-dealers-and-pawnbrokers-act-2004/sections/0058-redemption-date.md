@@ -4,6 +4,6 @@
 
 - **(2)** The redemption date is the later of—
 
-  - **(a)** the date that is 3 months later than the date on which the pledge was entered into; or
+  - **(a)** the date that is 3 months later than the date on which the pledge was entered into; or
 
   - **(b)** a date agreed to between the pawnbroker and the pledger.

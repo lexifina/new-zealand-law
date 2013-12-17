@@ -6,7 +6,7 @@
 
   - **(a)** the date on which the licence holder is granted a licence under Part 2; or
 
-  - **(b)** the date that is 1 year later than the date on which this section comes into force.
+  - **(b)** the date that is 1 year later than the date on which this section comes into force.
 
 - **(3)** Despite anything in this Act, none of the following are obliged to hold a certificate:
 

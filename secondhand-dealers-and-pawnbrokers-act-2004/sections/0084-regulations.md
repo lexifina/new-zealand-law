@@ -30,7 +30,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
   - **(iii)** additional information that must be recorded in any record:
 
-- **(j)** prescribing matters that must be noted on a dealers record where articles are not retained for 14 days:
+- **(j)** prescribing matters that must be noted on a dealers record where articles are not retained for 14 days:
 
 - **(k)** prescribing the form of labels to be affixed to articles and pawned goods; and the regulations may provide—
 
@@ -38,7 +38,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
   - **(ii)** for the manner in which any prescribed label must or may be affixed:
 
-- **(l)** adjusting the amount referred to in section 49(2)(a):
+- **(l)** adjusting the amount referred to in section 49(2)﻿(a):
 
 - **(m)** prescribing the circumstances in which labels need not be affixed to articles, scrap metal, or pawned goods of a specified type or types, or prescribing articles, scrap metal, and pawned goods to which labels need never be affixed:
 
@@ -46,9 +46,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(o)** prescribing the requirements that must be satisfied by an Internet auction website if—
 
-  - **(a)** under section 43(3)(b), the requirement to verify the identity of sellers is not to apply when goods are purchased through that Internet auction website; and
+  - **(a)** under section 43(3)﻿(b), the requirement to verify the identity of sellers is not to apply when goods are purchased through that Internet auction website; and
 
-  - **(b)** pawnbrokers are to be permitted under section 63(2)(b) to dispose of goods through that Internet auction website:
+  - **(b)** pawnbrokers are to be permitted under section 63(2)﻿(b) to dispose of goods through that Internet auction website:
 
 - **(p)** prescribing the matters to be included in the annual report of the Licensing Authority:
 

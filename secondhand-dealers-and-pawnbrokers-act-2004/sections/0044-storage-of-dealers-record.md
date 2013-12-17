@@ -8,7 +8,7 @@
 
   - **(c)** if regulations provide that dealers records may also be kept elsewhere, in accordance with the regulations.
 
-- **(2)** The information in the dealers record relating to any article or scrap metal must be kept for not less than 3 years from the date of the transaction relating to that article or scrap metal.
+- **(2)** The information in the dealers record relating to any article or scrap metal must be kept for not less than 3 years from the date of the transaction relating to that article or scrap metal.
 
 - **(3)** Every dealers record must be kept available for inspection (at any reasonable hour) on request by a constable.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 44(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 44(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 44(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

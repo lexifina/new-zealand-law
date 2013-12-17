@@ -20,4 +20,4 @@
 
     - **(i)** advise the company that a Police complaint against the person has been upheld and that the person is no longer eligible to hold a certificate; and
 
-    - **(ii)** 2 weeks after that advice is sent, cancel the company’s licence unless, within that time, the company advises the Licensing Authority that the person is no longer a person concerned in the management of the company.
+    - **(ii)** 2 weeks after that advice is sent, cancel the company’s licence unless, within that time, the company advises the Licensing Authority that the person is no longer a person concerned in the management of the company.

@@ -1,6 +1,6 @@
 # Schedule 2: Forms of authorised identification
 
-*Made under s 4*
+*Made under s 4*
 
 The forms of identification that are authorised identification for the purposes of this Act are—
 
@@ -10,7 +10,7 @@ The forms of identification that are authorised identification for the purposes 
 
 - **(c)** any current document containing a photograph that is issued for purposes of identification by the New Zealand Government:
 
-- **(d)** any document referred to in paragraph (a), paragraph (b), or paragraph (c) that has expired, but only if it expired less than 2 years before the date on which it is being used as identification:
+- **(d)** any document referred to in paragraph (a), paragraph (b), or paragraph (c) that has expired, but only if it expired less than 2 years before the date on which it is being used as identification:
 
 - **(e)** an 18+ card issued by the Hospitality Association of New Zealand:
 

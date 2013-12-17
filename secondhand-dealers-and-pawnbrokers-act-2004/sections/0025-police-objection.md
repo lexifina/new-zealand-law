@@ -4,8 +4,8 @@
 
 - **(2)** Any objection under subsection (1) (a *Police objection*) must set out the reasons for it and be made—
 
-  - **(a)** within 3 weeks of receiving a copy of the application, if the report under section 24(1) is provided by the Commissioner of Police; or
+  - **(a)** within 3 weeks of receiving a copy of the application, if the report under section 24(1) is provided by the Commissioner of Police; or
 
-  - **(b)** within 3 weeks of receiving a copy of the report under section 24(1), if that report is not provided by the Commissioner of Police.
+  - **(b)** within 3 weeks of receiving a copy of the report under section 24(1), if that report is not provided by the Commissioner of Police.
 
 - **(3)** The Commissioner of Police must send a copy of the Police objection, if any, to the applicant at the same time that it is sent to the Licensing Authority.

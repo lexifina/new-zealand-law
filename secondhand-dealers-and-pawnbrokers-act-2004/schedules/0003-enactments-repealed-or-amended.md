@@ -1,22 +1,22 @@
 # Schedule 3: Enactments repealed or amended
 
-*Made under s 89*
+*Made under s 89*
 
 ### Part 1: Acts amended
 
-### Antiquities Act 1975 (1975 No 41)
+### Antiquities Act 1975 (1975 No 41)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Auctioneers Act 1928 (1928 No 29)
+### Auctioneers Act 1928 (1928 No 29)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Motor Vehicle Sales Act 2003 (2003 No 12)
+### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 *Amendment(s) incorporated in the Act(s).*
 

@@ -10,4 +10,4 @@ If a constable seeks any of the following information from the Licensing Authori
 
 ## History
 
-- Section 82: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 82: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

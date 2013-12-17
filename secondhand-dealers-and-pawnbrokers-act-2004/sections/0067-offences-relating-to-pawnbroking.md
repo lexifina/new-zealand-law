@@ -14,7 +14,7 @@
 
   - **(f)** sells pawned goods without first offering them for sale at public auction or Internet auction:
 
-  - **(g)** fails, when a pledger claims an excess (as defined in section 64(1)) within 6 months of the disposal of pledged goods, to return to the pledger at least 90% of the excess:
+  - **(g)** fails, when a pledger claims an excess (as defined in section 64(1)) within 6 months of the disposal of pledged goods, to return to the pledger at least 90% of the excess:
 
   - **(h)** accepts a pledge from a pledger aged under 18 years:
 
