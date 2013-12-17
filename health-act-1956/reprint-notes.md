@@ -25,6 +25,8 @@ Infectious and Notifiable Diseases Order 2013
 
 Education Amendment Act 2013 (2013 No 34): section 44
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Infectious and Notifiable Diseases Order 2012
