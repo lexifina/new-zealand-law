@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **auctioneer** means an auctioneer as defined in section 2 of the Auctioneers Act 1928
+  **auctioneer** means a person who is registered as an auctioneer under the Auctioneers Act 2013
 
   **authorised public museum** means any public museum specified in Schedule 1
 
@@ -164,6 +164,7 @@
 
 ## History
 
+- Section 2(1) *auctioneer*: replaced, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 2(1) *antiquity*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 2(1) *artifact*: repealed, on 1 November 2006, by section 7(1) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 2(1) *authorised public museum*: substituted, on 1 November 2006, by section 7(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
