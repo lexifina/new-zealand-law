@@ -12,6 +12,8 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** a day in the period starting on 25 December in a year and ending on 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the day observed as the anniversary of the province of Auckland or the province of Wellington
 
 **commercial property**—
@@ -139,3 +141,7 @@ In this Act, unless the context requires another meaning,—
 - **(b)** includes any amendments made to the protocol under section 22(1)(b)
 
 **trustee** means the trustee or trustees of the Ngāti Whātua Ōrākei Trust in its or their capacity as trustee or trustees of the Ngāti Whātua Ōrākei Trust.
+
+## History
+
+- Section 10 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
