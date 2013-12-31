@@ -25,6 +25,8 @@ Crown Entities Amendment Act 2013 (2013 No 51): section 42
 
 Education Amendment Act 2013
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 114, 129
 
 Legislation Act 2012 (2012 No 119): section 77(3)

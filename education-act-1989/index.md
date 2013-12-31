@@ -513,6 +513,15 @@
 ### Part 11: Miscellaneous
 
 - [Section 139A: No corporal punishment in early childhood services or registered schools](sections/0139a-no-corporal-punishment-in-early-childhood-services-or-registered-schoo.md)
+- [Section 139AAA: Surrender and retention of property](sections/0139aaa-surrender-and-retention-of-property.md)
+- [Section 139AAB: Searches of clothing and bags or other containers](sections/0139aab-searches-of-clothing-and-bags-or-other-containers.md)
+- [Section 139AAC: Restrictions on searches under section 139AAB](sections/0139aac-restrictions-on-searches-under-section-139aab.md)
+- [Section 139AAD: Limitations on sections 139AAA and 139AAB](sections/0139aad-limitations-on-sections-139aaa-and-139aab.md)
+- [Section 139AAE: Prohibitions on searches by contractors](sections/0139aae-prohibitions-on-searches-by-contractors.md)
+- [Section 139AAF: Refusal to reveal, produce, or surrender item](sections/0139aaf-refusal-to-reveal-produce-or-surrender-item.md)
+- [Section 139AAG: Power to search storage containers not affected](sections/0139aag-power-to-search-storage-containers-not-affected.md)
+- [Section 139AAH: Rules about surrender and retention of property and searches](sections/0139aah-rules-about-surrender-and-retention-of-property-and-searches.md)
+- [Section 139AAI: Guidelines about surrender and retention of property and searches](sections/0139aai-guidelines-about-surrender-and-retention-of-property-and-searches.md)
 - [Section 139B: Building Act 2004](sections/0139b-building-act-2004.md)
 - [Section 139C: Offence of insulting, abusing, or intimidating staff](sections/0139c-offence-of-insulting-abusing-or-intimidating-staff.md)
 - [Section 139D: School transport](sections/0139d-school-transport.md)
