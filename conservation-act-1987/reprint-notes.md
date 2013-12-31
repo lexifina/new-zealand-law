@@ -23,6 +23,8 @@ Game Animal Council Act 2013 (2013 No 98): section 41(2)
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89):
 Part 1
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Conservation Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
