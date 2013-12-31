@@ -370,6 +370,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 
   - **(c)** if 1 January in any year falls on a Friday, the following Monday; and
@@ -485,5 +487,6 @@
 - Section 2(1) *unit trust*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *unit trustee*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) *working day*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *writing*: inserted, on 1 October 1997, by section 3(21) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(2): repealed, on 1 October 1997, by section 3(22) of the Securities Amendment Act 1996 (1996 No 100).
