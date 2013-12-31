@@ -100,24 +100,27 @@ together with such other public notice (if any) as the Trust thinks desirable in
 
 - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+- **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(b)** a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
 
 ## History
 
-- Section 2 *chief executive*: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2 *chief executive*: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 2 *customary marine title area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2 *Director-General*: repealed, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2 *financial year*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 2 *historic place* paragraph (a): amended, on 1 August 2006, by section 4(2) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 2 *historic place* paragraph (a)(iii): amended, on 1 August 2006, by section 4(1) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 2 *historic place* paragraph (a)(iv): inserted, on 1 August 2006, by section 4(1) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 2 *Minister*: substituted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 2 *occupier*: substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *Director-General*: repealed, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2 *financial year*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *historic place* paragraph (a): amended, on 1 August 2006, by section 4(2) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 2 *historic place* paragraph (a)(iii): amended, on 1 August 2006, by section 4(1) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 2 *historic place* paragraph (a)(iv): inserted, on 1 August 2006, by section 4(1) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 2 *Minister*: substituted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2 *occupier*: substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 *planning document*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *regional council* paragraph (b): repealed, on 1 August 2006, by section 4(3) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 2 *statutory acknowledgement*: inserted, on 1 October 1998, by section 227 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *working day* paragraph (b): amended, on 1 August 2006, by section 4(4) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *regional council* paragraph (b): repealed, on 1 August 2006, by section 4(3) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 2 *statutory acknowledgement*: inserted, on 1 October 1998, by section 227 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2 *working day* paragraph (b): amended, on 1 August 2006, by section 4(4) of the Historic Places Amendment Act 2006 (2006 No 33).

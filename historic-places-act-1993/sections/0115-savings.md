@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 115(2): added, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 115(2): added, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).

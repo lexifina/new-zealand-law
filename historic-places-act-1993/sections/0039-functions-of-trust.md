@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 39(1)(a): amended, on 1 August 2006, by section 18(1) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 39(1)(b): amended, on 1 August 2006, by section 18(2) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 39(1)(d): amended, on 1 August 2006, by section 18(3) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 39(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 39(1)(a): amended, on 1 August 2006, by section 18(1) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 39(1)(b): amended, on 1 August 2006, by section 18(2) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 39(1)(d): amended, on 1 August 2006, by section 18(3) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 39(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

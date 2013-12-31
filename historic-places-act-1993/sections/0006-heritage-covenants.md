@@ -12,7 +12,7 @@
 
   - **(a)** any lessee or licensee of any land proposes to enter into a heritage covenant with the Trust; or
 
-  - **(b)** any lessee or licensee of any land and the Trust propose to vary or cancel a heritage covenant under subsection (4).
+  - **(b)** any lessee or licensee of any land and the Trust propose to vary or cancel a heritage covenant under subsection (4).
 
 - **(6)** In the case of the proposed execution of a heritage covenant or a variation of such a covenant, any consent given under subsection (5) may be given subject to the inclusion in the heritage covenant or variation of the heritage covenant of any additional provisions or modified provisions, or to the deletion of such provisions, as the owner giving the consent considers necessary.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 6(9): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 6(9): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

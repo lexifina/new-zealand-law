@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 60(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 60(1)(d): amended, on 1 August 2006, by section 23(1) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 60(1)(e): amended, on 1 August 2006, by section 23(2) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 60(1)(ea): inserted, on 1 August 2006, by section 23(3) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 60(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 60(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 60(1)(d): amended, on 1 August 2006, by section 23(1) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 60(1)(e): amended, on 1 August 2006, by section 23(2) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 60(1)(ea): inserted, on 1 August 2006, by section 23(3) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 60(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

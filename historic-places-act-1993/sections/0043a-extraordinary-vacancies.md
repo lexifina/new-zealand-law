@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 43A: inserted, on 27 March 2008, by section 4 of the Historic Places Amendment Act 2008 (2008 No 12).
+- Section 43A: inserted, on 27 March 2008, by section 4 of the Historic Places Amendment Act 2008 (2008 No 12).

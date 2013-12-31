@@ -8,4 +8,4 @@ The Trust may, in its discretion, notify any territorial authority of the partic
 
 ## History
 
-- Section 35(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 35(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

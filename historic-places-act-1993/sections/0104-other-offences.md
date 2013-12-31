@@ -25,4 +25,4 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 ## History
 
 - Section 104: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 104(d): amended, on 27 March 2008, by section 5 of the Historic Places Amendment Act 2008 (2008 No 12).
+- Section 104(d): amended, on 27 March 2008, by section 5 of the Historic Places Amendment Act 2008 (2008 No 12).

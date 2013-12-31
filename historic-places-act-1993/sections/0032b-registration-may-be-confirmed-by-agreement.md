@@ -8,4 +8,4 @@ The Trust or the Council (as the case may be) may confirm the registration of th
 
 ## History
 
-- Section 32B: inserted, on 1 August 2006, by section 14 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32B: inserted, on 1 August 2006, by section 14 of the Historic Places Amendment Act 2006 (2006 No 33).

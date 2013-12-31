@@ -13,5 +13,5 @@
 ## History
 
 - Section 34(2): amended, on 13 March 2012, by section 93(5) of the Building Amendment Act 2012 (2012 No 23).
-- Section 34(2): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 34(2)(b): amended, on 1 August 2006, by section 16 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 34(2): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 34(2)(b): amended, on 1 August 2006, by section 16 of the Historic Places Amendment Act 2006 (2006 No 33).

@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 25(3)(b)(ii): amended, on 1 August 2006, by section 8 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 25(3)(b)(ii): amended, on 1 August 2006, by section 8 of the Historic Places Amendment Act 2006 (2006 No 33).

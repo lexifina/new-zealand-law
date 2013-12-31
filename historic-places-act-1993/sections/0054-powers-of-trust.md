@@ -58,15 +58,15 @@
 
 ## History
 
-- Section 54(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(e): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(h): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(i): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(l): substituted, on 1 August 2006, by section 22 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 54(2)(m): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(n): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(o): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(p): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(q): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(2)(r): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(e): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(h): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(i): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(l): substituted, on 1 August 2006, by section 22 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 54(2)(m): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(n): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(o): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(p): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(q): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 54(2)(r): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

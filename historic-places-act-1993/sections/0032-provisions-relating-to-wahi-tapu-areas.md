@@ -48,9 +48,9 @@
 
 ## History
 
-- Section 32(3): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 32(4): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 32(5): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 32(6): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 32(7): added, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 32(8): added, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(3): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(4): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(5): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(6): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(7): added, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(8): added, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).

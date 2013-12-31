@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 20A: inserted, on 1 August 2006, by section 6 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 20A: inserted, on 1 August 2006, by section 6 of the Historic Places Amendment Act 2006 (2006 No 33).

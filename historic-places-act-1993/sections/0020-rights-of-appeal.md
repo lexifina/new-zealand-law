@@ -54,14 +54,14 @@
 
 ## History
 
-- Section 20(1): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 20(1)(c): amended, on 1 August 2003, by section 102(2) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 20(2)(c): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 20(3): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 20(4): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 20(5): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 20(6): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 20(6)(e): added, on 1 October 1998, by section 229(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 20(6)(f): added, on 1 August 2006, by section 5 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 20(6A): inserted, on 1 October 1998, by section 229(2) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 20(1): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 20(1)(c): amended, on 1 August 2003, by section 102(2) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 20(2)(c): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 20(3): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 20(4): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 20(5): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 20(6): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 20(6)(e): added, on 1 October 1998, by section 229(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 20(6)(f): added, on 1 August 2006, by section 5 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 20(6A): inserted, on 1 October 1998, by section 229(2) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 20(6B): inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

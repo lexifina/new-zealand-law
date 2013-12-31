@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 37: substituted, on 1 August 2006, by section 17 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 37: substituted, on 1 August 2006, by section 17 of the Historic Places Amendment Act 2006 (2006 No 33).

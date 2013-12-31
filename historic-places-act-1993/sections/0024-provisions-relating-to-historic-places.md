@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 24(3)(b)(iii): amended, on 1 August 2006, by section 7 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 24(3)(b)(iii): amended, on 1 August 2006, by section 7 of the Historic Places Amendment Act 2006 (2006 No 33).

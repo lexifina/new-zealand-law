@@ -46,9 +46,9 @@
 
 ## History
 
-- Section 31(3): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 31(4): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 31(5): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 31(6): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 31(7): added, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 31(8): added, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(3): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(4): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(5): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(6): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(7): added, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(8): added, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).

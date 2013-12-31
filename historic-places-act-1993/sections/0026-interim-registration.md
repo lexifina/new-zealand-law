@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 26(3)(a): amended, on 1 August 2006, by section 9(1) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 26(3)(a): amended, on 1 August 2006, by section 9(2) of the Historic Places Amendment Act 2006 (2006 No 33).
-- Section 26(3)(b): amended, on 1 August 2006, by section 9(2) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 26(3)(a): amended, on 1 August 2006, by section 9(1) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 26(3)(a): amended, on 1 August 2006, by section 9(2) of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 26(3)(b): amended, on 1 August 2006, by section 9(2) of the Historic Places Amendment Act 2006 (2006 No 33).

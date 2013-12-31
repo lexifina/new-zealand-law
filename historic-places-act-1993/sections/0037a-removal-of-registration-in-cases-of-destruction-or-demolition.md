@@ -8,4 +8,4 @@ If an historic place, a wahi tapu, an historic area, or a wahi tapu area is dest
 
 ## History
 
-- Section 37A: inserted, on 1 August 2006, by section 17 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 37A: inserted, on 1 August 2006, by section 17 of the Historic Places Amendment Act 2006 (2006 No 33).

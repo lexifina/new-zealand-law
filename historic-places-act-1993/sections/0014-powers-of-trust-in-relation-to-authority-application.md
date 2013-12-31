@@ -44,6 +44,6 @@
 
 ## History
 
-- Section 14(3A): inserted, on 1 October 1998, by section 228 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 14(3A): inserted, on 1 October 1998, by section 228 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 14(3B): inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 14(10): substituted, on 1 August 2003, by section 102(1) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 14(10): substituted, on 1 August 2003, by section 102(1) of the Resource Management Amendment Act 2003 (2003 No 23).
