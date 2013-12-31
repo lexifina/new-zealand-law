@@ -18,13 +18,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** in section 97(5), in respect of rights of access over licensed or unlicensed land
 
-**business day** means a day other than—
+**business day** means a day of the week other than—
 
-- **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; or
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
+- **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-- **(c)** the days observed as the anniversaries of the provinces of Auckland and Wellington
+- **(c)** a day in the period starting on 25 December in any year and ending with 15 January in the following year; and
+
+- **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **commercial redress property** means—
 
@@ -283,3 +285,7 @@ In this Act, unless the context otherwise requires,—
 **trustee** means the governance entity for Ngati Porou for the purposes of this settlement, being at the commencement of this Act Te Runanganui o Ngati Porou Trustee Limited, the trustee of Te Runanganui o Ngati Porou
 
 **unlicensed land** means the land described as Manutahi Forest in Part 1 of the property redress schedule under the heading Commercial redress properties for no consideration.
+
+## History
+
+- Section 10 *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

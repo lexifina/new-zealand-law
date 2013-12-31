@@ -10,6 +10,6 @@
 
 - **(2)** However, a notice is to be treated as having been received on the next business day if, under subclause (1), it would be treated as having been received—
 
-  - **(a)** after 5 pm on a business day; or
+  - **(a)** after 5 pm on a business day; or
 
   - **(b)** on a day that is not a business day.

@@ -32,7 +32,7 @@ All cultural redress properties are in the Gisborne Land District, Gisborne Dist
 
 | *Name of site* |  | *Description* |  | *Encumbrances* |
 | --- | --- | --- | --- | --- |
-| Te Puia |  | 0.3819 hectares, more or less, being Section 140R Te Puia Suburban. All *Gazette* 1930 page 3207. 5.1471 hectares, more or less, being Section 88 Te Puia Suburban. Part *Gazette* 1903 page 273.0.9282 hectares, more or less, being section 146 Te Puia Suburban. Part *Gazette* 1929 page 2500.7.3102 hectares, more or less, being Sections 1 and 2 SO 439210. All *Gazette* 1928 page 2759, Balance *Gazette* 1903 page 273 and Balance *Gazette* 1929 page 2500. |  | Subject to local purpose reserve referred to in section 70(3). |
+| Te Puia |  | 0.3819 hectares, more or less, being Section 140R Te Puia Suburban. All *Gazette* 1930 page 3207.5.1471 hectares, more or less, being Section 88 Te Puia Suburban. Part *Gazette* 1903 page 273.0.9282 hectares, more or less, being section 146 Te Puia Suburban. Part *Gazette* 1929 page 2500.7.3102 hectares, more or less, being Sections 1 and 2 SO 439210. All *Gazette* 1928 page 2759, Balance *Gazette* 1903 page 273 and Balance *Gazette* 1929 page 2500. |  | Subject to local purpose reserve referred to in section 70(3). |
 | Whangaokeno |  | 8.0937 hectares, more or less, being Whangaokeno Block. All *Gazette* Notice 143420.1. |  | Subject to local purpose reserve referred to in section 71(3). |
 
 ### Part 4: Cultural redress property to be vested in fee simple without encumbrance
