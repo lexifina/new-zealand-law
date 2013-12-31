@@ -22,6 +22,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Auckland
 
 **cadastral survey dataset** has the same meaning as in section 4 of the Cadastral Survey Act 2002
@@ -263,3 +265,7 @@ In this Act, unless the context otherwise requires,—
 **Trustees of the Te Arawa Lakes Trust** and **Trustees** mean the trustees appointed or replaced from time to time in accordance with the Second Schedule of the trust deed, and, until the appointment or replacement of trustees in accordance with the trust deed, include the initial trustees
 
 **water** has the same meaning as in section 2(1) of the Resource Management Act 1991.
+
+## History
+
+- Section 11 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

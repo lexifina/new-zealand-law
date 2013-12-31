@@ -20,6 +20,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Maritime Transport Amendment Act 2013 (2013 No 84): section 90
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): section 7
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
