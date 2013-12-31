@@ -10,6 +10,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
 **chief executive** means the chief executive of Land Information New Zealand
@@ -190,5 +192,6 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
