@@ -20,27 +20,27 @@
 
   **1995 Act** means the Waikato Raupatu Claims Settlement Act 1995
 
-  **2009 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 17 December 2009
+  **2009 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 17 December 2009
 
-  **2008 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 22 August 2008
+  **2008 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 22 August 2008
 
-  **1995 deed** means the deed of settlement between the Crown and Waikato dated 22 May 1995
+  **1995 deed** means the deed of settlement between the Crown and Waikato dated 22 May 1995
 
-  **1992 deed** means the deed of settlement between Maori and the Crown dated 23 September 1992 in relation to Maori fishing claims
+  **1992 deed** means the deed of settlement between Maori and the Crown dated 23 September 1992 in relation to Maori fishing claims
 
   **appointer** means a person who appoints a member under clause 2 of Schedule 6
 
   **authorised customary activities** means the activities specified in Schedule 3
 
-  **business day** means the period of 9 am to 5 pm on any day of the week other than—
+  **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-  - **(a)** Saturday and Sunday; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-  - **(b)** the days observed as the anniversaries of the provinces of Auckland and Wellington; and
+  - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(c)** Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
+  - **(c)** a day in the period commencing on 20 December in any year and ending with 10 January in the following year; and
 
-  - **(d)** a day in the period starting on 20 December and ending with the close of 10 January in the following year
+  - **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
   **catchment**,—
 
@@ -218,4 +218,5 @@
 
 ## History
 
+- Section 6(3) *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 6(3) *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
