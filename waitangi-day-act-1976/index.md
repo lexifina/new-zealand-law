@@ -10,6 +10,7 @@
 - [Section 4: Observance of Waitangi Day](sections/0004-observance-of-waitangi-day.md)
 - [Section 5: Application to terms of employment](sections/0005-application-to-terms-of-employment.md) *(repealed)*
 - [Section 6: Anniversary Day in Northland](sections/0006-anniversary-day-in-northland.md) *(repealed)*
+- [Section 6A: Relationship with Holidays Act 2003](sections/0006a-relationship-with-holidays-act-2003.md)
 - [Section 7: Repeals, savings, and consequential amendments](sections/0007-repeals-savings-and-consequential-amendments.md)
 
 ### Schedules
