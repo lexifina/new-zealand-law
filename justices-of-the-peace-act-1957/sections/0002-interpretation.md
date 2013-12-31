@@ -18,12 +18,15 @@ In this Act, unless the context otherwise requires,—
 
 **Secretary** means the Secretary for Justice
 
-**working day** means a day that—
+**working day** means a day of the week other than—
 
-- **(a)** is not Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Labour Day, or the Sovereign's birthday; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-- **(b)** does not fall in a period commencing on 20 December in one year and ending with 15 January in the next year.
+- **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
+- **(c)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 ## History
 
 - Section 2: replaced, on 15 April 2007, by section 4 of the Justices of the Peace Amendment Act 2007 (2007 No 14).
+- Section 2 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
