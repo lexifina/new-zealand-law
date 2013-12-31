@@ -18,6 +18,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the day observed as the anniversary of the province of Wellington; and
 
 - **(d)** the day observed as the anniversary of the province of Auckland, being the day that is locally observed in the Bay of Plenty as its anniversary
@@ -237,3 +239,7 @@ In this Act, unless the context otherwise requires,—
 **whenua rāhui** has the meaning given in section 37(1)
 
 **whenua rāhui site** has the meaning given in section 37(2).
+
+## History
+
+- Section 8 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
