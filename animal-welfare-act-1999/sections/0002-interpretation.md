@@ -236,6 +236,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 - **(2)** The Minister of Conservation must not declare an animal to be a pest for the purposes of this Act unless he or she is of the opinion that the fulfilling of responsibilities or functions of the Director-General of Conservation or the Minister of Conservation or the Department of Conservation under—
@@ -257,3 +259,4 @@
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 2(1) *veterinarian*: substituted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
