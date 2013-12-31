@@ -20,6 +20,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Limitation Act 2010 (2010 No 110): section 58
 
 Court Martial Act 2007 (2007 No 101): section 87
