@@ -6,7 +6,7 @@
 
 A demand for a referendum may be made—
 
-- **(a)** in the case of a demand for a referendum in respect of the levy imposed by section 4(1)(b), by any person or persons—
+- **(a)** in the case of a demand for a referendum in respect of the levy imposed by section 4(1)﻿(b), by any person or persons—
 
   - **(i)** who has or have paid that levy at any time during the period of 12 months immediately preceding the date on which the demand is made; and
 
@@ -30,9 +30,9 @@ A demand for a referendum shall—
 
   - **(i)** the person's name and address; and
 
-  - **(ii)** the total amount of the relevant levy or levies paid by that person during the period specified in paragraph (a)(i) or paragraph (b)(ii) of clause 1, as the case requires; and
+  - **(ii)** the total amount of the relevant levy or levies paid by that person during the period specified in paragraph (a)﻿(i) or paragraph (b)﻿(ii) of clause 1, as the case requires; and
 
-- **(c)** be accompanied by such evidence of the payment of the amount or amounts stated in accordance with paragraph (b)(ii) as will enable the Industry Association to which the demand is made to satisfy itself that the person or persons making the demand are entitled to do so; and
+- **(c)** be accompanied by such evidence of the payment of the amount or amounts stated in accordance with paragraph (b)﻿(ii) as will enable the Industry Association to which the demand is made to satisfy itself that the person or persons making the demand are entitled to do so; and
 
 - **(d)** be delivered or sent to the principal office of—
 
@@ -72,21 +72,21 @@ Where an Industry Association is required to hold a referendum, that Association
 
 ## 5: Persons qualified to vote in referendum
 
-- **(1)** Every person is qualified to vote in a referendum held in respect of the levy imposed by section 4(1)(b) who has paid that levy at any time during the period of 12 months immediately preceding the date on which the demand for the referendum was made.
+- **(1)** Every person is qualified to vote in a referendum held in respect of the levy imposed by section 4(1)﻿(b) who has paid that levy at any time during the period of 12 months immediately preceding the date on which the demand for the referendum was made.
 
 - **(2)** Every person is qualified to vote in a referendum held in respect of the levy imposed by paragraph (c) of subsection (1) of section 4 who has paid that levy, or the levy imposed by paragraph (d) of that subsection, or both, at any time during the period of 12 months immediately preceding the date on which the demand for the referendum was made.
 
 ## 6: Votes to be allocated to voter in accordance with amount of levy paid
 
-- **(1)** Every person who is qualified to vote in a referendum held in respect of the levy imposed by section 4(1)(b) shall be entitled to 1 vote for every $1 paid by that person in respect of that levy during the period referred to in clause 5(1).
+- **(1)** Every person who is qualified to vote in a referendum held in respect of the levy imposed by section 4(1)﻿(b) shall be entitled to 1 vote for every $1 paid by that person in respect of that levy during the period referred to in clause 5(1).
 
 - **(2)** Every person who is qualified to vote in a referendum held in respect of the levy imposed by paragraph (c) of subsection (1) of section 4 shall be entitled to 1 vote for every $1 paid by that person in respect of that levy, or the levy imposed by paragraph (d) of that subsection, or both, during the period referred to in clause 5(2).
 
 ## 7: Provisions applicable to partnerships, joint tenants, etc
 
-Where any amount paid in respect of the levy imposed by section 4(1)(b) or (c) or (d) is paid on behalf of 2 or more persons (whether as partners, joint tenants, tenants in common, or otherwise), that amount shall not be taken into account more than once, in respect of a particular referendum, in determining—
+Where any amount paid in respect of the levy imposed by section 4(1)﻿(b) or (c) or (d) is paid on behalf of 2 or more persons (whether as partners, joint tenants, tenants in common, or otherwise), that amount shall not be taken into account more than once, in respect of a particular referendum, in determining—
 
-- **(a)** for the purposes of paragraph (a)(ii) or paragraph (b)(iii) of clause 1, the total amount of the levies paid by the person or persons demanding the referendum:
+- **(a)** for the purposes of paragraph (a)﻿(ii) or paragraph (b)﻿(iii) of clause 1, the total amount of the levies paid by the person or persons demanding the referendum:
 
 - **(b)** for the purposes of clause 6, the allocation of votes to persons qualified to vote in that referendum.
 
@@ -164,7 +164,7 @@ Every request for a voting paper for a referendum shall—
 
   - **(c)** ascertain the number of votes received for each proposal.
 
-- **(3)** In respect of every valid voting paper, votes shall be alloted to the proposal for which the voter has voted, according to the number of votes appearing beside the voter's name on the list of voters kept pursuant to clause 10(5).
+- **(3)** In respect of every valid voting paper, votes shall be allotted to the proposal for which the voter has voted, according to the number of votes appearing beside the voter's name on the list of voters kept pursuant to clause 10(5).
 
 ## 13: Declaration of result of referendum
 
@@ -206,7 +206,7 @@ All expenses incurred by the Flourmillers Association or the Bakers Association 
 
 ### Appendix
 
-*Made under cl 10(2)(a)*
+*Made under cl 10(2)﻿(a)*
 
 ### Voting paper at a referendum under the Wheat Industry Research Levies Act 1989
 

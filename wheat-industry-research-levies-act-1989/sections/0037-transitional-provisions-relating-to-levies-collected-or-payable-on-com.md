@@ -8,8 +8,8 @@
 
 - **(2)** The following provisions shall apply in relation to all levies imposed under section 3 of the Wheat Research Levy Act 1974 that were payable immediately before the commencement of this Act:
 
-  - **(a)** all such levies imposed under section 3(1)(a) of that Act shall, on the commencement of this Act, become payable to and be recoverable by United Wheatgrowers, and shall be paid into the Wheatgrowing Industry Research Trust Account:
+  - **(a)** all such levies imposed under section 3(1)﻿(a) of that Act shall, on the commencement of this Act, become payable to and be recoverable by United Wheatgrowers, and shall be paid into the Wheatgrowing Industry Research Trust Account:
 
-  - **(b)** all such levies imposed under section 3(1)(b) of that Act shall, on the commencement of this Act, become payable to and be recoverable by the Flourmillers Association, and shall be paid into the Flourmilling Industry Research Trust Account:
+  - **(b)** all such levies imposed under section 3(1)﻿(b) of that Act shall, on the commencement of this Act, become payable to and be recoverable by the Flourmillers Association, and shall be paid into the Flourmilling Industry Research Trust Account:
 
-  - **(c)** all such levies imposed under section 3(1)(c) of that Act shall, on the commencement of this Act, become payable to and be recoverable by the Bakers Association, and shall be paid into the Baking Industry Research Trust Account.
+  - **(c)** all such levies imposed under section 3(1)﻿(c) of that Act shall, on the commencement of this Act, become payable to and be recoverable by the Bakers Association, and shall be paid into the Baking Industry Research Trust Account.
