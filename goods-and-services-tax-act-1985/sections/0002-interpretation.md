@@ -352,6 +352,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year
 
   **zero-rating of land rules** means sections 5(24), 11(1)(mb), 60B(6), 75(3B), and 78F.
@@ -463,4 +465,5 @@
 - Section 2(1) *unconditional gift*: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 2(1) *unincorporated body*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *warranty*: inserted, on 17 October 2002 (applying on and after 1 August 2002), by section 96(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *zero-rating of land rules*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 207(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

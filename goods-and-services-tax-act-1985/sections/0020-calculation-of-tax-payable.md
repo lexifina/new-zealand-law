@@ -131,8 +131,7 @@
 
 - **(3H)** The extent to which a deduction for input tax is allowed is calculated using the formula—
 
-| full input tax deduction × percentage intended use |
-| --- |
+> full input tax deduction × percentage intended use
 
 - **(3I)** In the formula in subsection (3H),—
 

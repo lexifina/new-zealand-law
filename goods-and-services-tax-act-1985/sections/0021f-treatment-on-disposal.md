@@ -8,7 +8,7 @@
 
 - **(2)** The person must make a final adjustment of an amount calculated using the formula—
 
-|  | tax fraction × consideration × | [ | 1− | actual deduction | ] |
+|  | tax fraction × consideration × | [ | 1 − | actual deduction | ] |
 | --- | --- | --- | --- | --- | --- |
 |  | full input tax deduction |  |  |  |  |
 
@@ -24,7 +24,7 @@
 
 - **(4)** Despite subsection (2), if the acquisition referred to in subsection (1)(a) relates to a supply that is charged at the rate of 0% under section 11(1)(mb), on a disposal referred to in subsection (1)(b), the person must make a final adjustment of an amount calculated using the formula—
 
-> tax fraction × consideration × (1 – previous use)
+> tax fraction × consideration × (1 − previous use)
 
 - **(5)** For the purposes of the formula in subsection (4),—
 

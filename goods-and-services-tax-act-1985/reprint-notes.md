@@ -22,6 +22,8 @@ Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): sectio
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 120, 121(2), 123, 127(1), 128, 129, 130(1), (3), (4), (7), 131–135, 139, 143–146
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): section 103

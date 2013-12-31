@@ -2,8 +2,7 @@
 
 - **(1)** If a percentage difference arises for an adjustment period, a registered person must make a positive or negative adjustment for the period of an amount calculated using the formula—
 
-| full input tax deduction × percentage difference |
-| --- |
+> full input tax deduction × percentage difference
 
 - **(2)** In the formula,—
 
