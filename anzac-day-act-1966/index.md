@@ -9,4 +9,5 @@
 - [Section 3: Observance of Anzac Day](sections/0003-observance-of-anzac-day.md)
 - [Section 4: Application to terms of employment](sections/0004-application-to-terms-of-employment.md) *(repealed)*
 - [Section 5: Anzac Day trusts](sections/0005-anzac-day-trusts.md)
+- [Section 5A: Relationship with Holidays Act 2003](sections/0005a-relationship-with-holidays-act-2003.md)
 - [Section 6: Repeal](sections/0006-repeal.md)
