@@ -30,6 +30,8 @@ Inquiries Act 2013 (2013 No 60): section 39
 
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 35, 136
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): section 50
