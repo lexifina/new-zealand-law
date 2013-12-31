@@ -50,6 +50,8 @@ In this Act, unless the context requires otherwise,—
 
 - **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
 
+- **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 
 - **(c)** a day in the period beginning with 25 December in any year and,—
@@ -59,3 +61,7 @@ In this Act, unless the context requires otherwise,—
   - **(ii)** in section 49, ending with 15 January in the following year
 
 **WTO Agreement** means the World Trade Organization Agreement adopted at Marrakesh on 15 April 1994, as revised or amended from time to time.
+
+## History
+
+- Section 4 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
