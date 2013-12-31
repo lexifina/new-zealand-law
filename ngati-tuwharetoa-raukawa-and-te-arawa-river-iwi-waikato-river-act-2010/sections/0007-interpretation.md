@@ -14,13 +14,13 @@
 
   **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-  - **(a)** Saturday and Sunday; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-  - **(b)** the days observed as the anniversaries of the provinces of Auckland and Wellington; and
+  - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(c)** Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
+  - **(c)** a day in the period commencing on 20 December in any year and ending with 10 January in the following year; and
 
-  - **(d)** a day in the period starting on 20 December and ending with the close of 10 January in the following year
+  - **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
   **catchment**,—
 
@@ -155,3 +155,7 @@
   **Waikato River Authority** means the body established by section 23
 
   **Waikato River Clean-up Trust** means the trust established by section 33(2).
+
+## History
+
+- Section 7(2) *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
