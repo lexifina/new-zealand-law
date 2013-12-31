@@ -40,7 +40,7 @@
 
   - **(a)** an application for a firearms licence has been refused on the ground set out in section 24(2); or
 
-  - **(b)** a firearms licence has been revoked on the ground set out in section 27(1)(b)—
+  - **(b)** a firearms licence has been revoked on the ground set out in section 27(1)﻿(b)—
 
   the District Court Judge may, notwithstanding that he finds any such ground established, vary or reverse the decision appealed against if he is satisfied that, since the decision was given, adequate measures have been taken to deny access to the firearm to the person whose likelihood of access to it was the basis of the refusal or revocation.
 

@@ -6,7 +6,7 @@ On receiving an application under section 29, a member of the Police may, subjec
 
 - **(b)** that the applicant should, on grounds or in a capacity specified in section 29, be permitted to have possession of the pistol or restricted weapon to which the application relates; and
 
-- **(c)** in the case of an application under section 29(2)(e), that possession of the pistol or restricted weapon by the employee or member is necessary for the purpose of—
+- **(c)** in the case of an application under section 29(2)﻿(e), that possession of the pistol or restricted weapon by the employee or member is necessary for the purpose of—
 
   - **(i)** making a broadcast; or
 
@@ -16,4 +16,4 @@ On receiving an application under section 29, a member of the Police may, subjec
 
 ## History
 
-- Section 30(c)(iii): amended, on 1 November 1992, by section 12 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 30(c)﻿(iii): amended, on 1 November 1992, by section 12 of the Arms Amendment Act 1992 (1992 No 95).

@@ -6,7 +6,7 @@
 
   - **(b)** all written authorities issued under section 65B(1), and all written permits issued under section 65C(1), are to be treated as having been revoked.
 
-- **(2)** If a written authority or written permit is treated under subsection (1)(b) as having been revoked, the foreign personal protection officer to whom it was issued must—
+- **(2)** If a written authority or written permit is treated under subsection (1)﻿(b) as having been revoked, the foreign personal protection officer to whom it was issued must—
 
   - **(a)** immediately deliver the firearms, airguns, pistols, restricted weapons, and ammunition to which the authority or permit relates into the possession of the Police: and
 

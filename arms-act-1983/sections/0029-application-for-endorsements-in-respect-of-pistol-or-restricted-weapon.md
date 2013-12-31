@@ -28,7 +28,7 @@
 
   - **(g)** a person of a class specified for the purposes of this section by regulations made under this Act.
 
-- **(3)** For the purposes of subsection (2)(e), **approved**, in relation to any employee or member, means approved in writing for the purposes of that subsection by the chief executive officer of the body by which he is employed or of which he is a member.
+- **(3)** For the purposes of subsection (2)﻿(e), **approved**, in relation to any employee or member, means approved in writing for the purposes of that subsection by the chief executive officer of the body by which he is employed or of which he is a member.
 
 - **(4)** Every application under subsection (1) or subsection (2) shall be made on a form provided by a member of the Police.
 
@@ -36,4 +36,4 @@
 
 - Section 29(2): amended, on 1 August 2010, by section 20(6) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 29(2): amended, on 9 December 1998, by section 30(3) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
-- Section 29(2)(e): substituted, on 1 November 1992, by section 11 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 29(2)﻿(e): substituted, on 1 November 1992, by section 11 of the Arms Amendment Act 1992 (1992 No 95).

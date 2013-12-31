@@ -6,7 +6,7 @@
 
   - **(b)** prescribing the manner and content of applications for permits, licences, and endorsements and of other applications under this Act, and requiring such applications to be supported by statutory declarations and by such other documents or information as may be prescribed:
 
-  - **(ba)** providing for photographs of licence holders to be affixed to or imaged into dealers licences or firearms licences or both and prescribing requirements in relation to those photographs:
+  - **(ba)** providing for photographs of licence holders to be affixed to or imaged into dealers’ licences or firearms licences or both and prescribing requirements in relation to those photographs:
 
   - **(c)** providing for applicants for firearms licences to pass theoretical and practical tests as to their ability to handle firearms safely or to undergo courses of training designed to teach them to handle firearms safely:
 
@@ -48,7 +48,7 @@
 
 ## History
 
-- Section 74(1)(ba): inserted, on 1 November 1992, by section 31(1) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 74(1)(j): substituted, on 15 November 2000, by section 5 of the Arms Amendment Act 2000 (2000 No 53).
-- Section 74(1)(la): inserted, on 1 November 1992, by section 31(2) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 74(1)(o): amended, on 1 November 1992, by section 31(3) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 74(1)﻿(ba): inserted, on 1 November 1992, by section 31(1) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 74(1)﻿(j): substituted, on 15 November 2000, by section 5 of the Arms Amendment Act 2000 (2000 No 53).
+- Section 74(1)﻿(la): inserted, on 1 November 1992, by section 31(2) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 74(1)﻿(o): amended, on 1 November 1992, by section 31(3) of the Arms Amendment Act 1992 (1992 No 95).

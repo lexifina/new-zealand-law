@@ -10,7 +10,7 @@
 
     - **(ii)** any parts of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon of any kind.
 
-- **(2)** Without limiting the discretion conferred by subsection (1)(b), no application for a permit for the purposes of section 16(1) in respect of—
+- **(2)** Without limiting the discretion conferred by subsection (1)﻿(b), no application for a permit for the purposes of section 16(1) in respect of—
 
   - **(a)** a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon; or
 
@@ -28,9 +28,9 @@
 
 - Section 18: substituted, on 1 November 1992, by section 6 of the Arms Amendment Act 1992 (1992 No 95).
 - Section 18 heading: amended, on 11 December 2013, by section 7(1) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 18(1)(a): amended, on 11 December 2013, by section 7(2) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 18(1)(b)(i): amended, on 11 December 2013, by section 7(3) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18(1)﻿(a): amended, on 11 December 2013, by section 7(2) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18(1)﻿(b)﻿(i): amended, on 11 December 2013, by section 7(3) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 18(2): amended, on 11 December 2013, by section 7(4) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Section 18(2)(a): amended, on 11 December 2013, by section 7(4) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18(2)﻿(a): amended, on 11 December 2013, by section 7(4) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 18(5): added, on 9 December 1998, by section 30(2) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 18(5): amended, on 1 August 2010, by section 20(5) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).

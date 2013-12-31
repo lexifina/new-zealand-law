@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 3(2)(a): substituted, on 15 November 2000, by section 3 of the Arms Amendment Act 2000 (2000 No 53).
-- Section 3(2)(a)(ia): inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
-- Section 3(2)(a)(iva): inserted, on 1 August 2010, by section 20(3) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 3(2)﻿(a): substituted, on 15 November 2000, by section 3 of the Arms Amendment Act 2000 (2000 No 53).
+- Section 3(2)﻿(a)﻿(ia): inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).
+- Section 3(2)﻿(a)﻿(iva): inserted, on 1 August 2010, by section 20(3) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).

@@ -18,7 +18,7 @@
 
 - **(4)** If the person is absent from New Zealand and his or her place of abode or business outside New Zealand is not known to the person by whom the notice or other document is to be served or given, the notice or other document shall (unless it can be served on or given to an agent in New Zealand of the person who is absent from New Zealand) be served or given in such manner as may be directed by an order of a District Court.
 
-- **(5)** Where any notice or other document is sent by post in accordance with subsection (1)(c),—
+- **(5)** Where any notice or other document is sent by post in accordance with subsection (1)﻿(c),—
 
   - **(a)** it shall, if sent to an address in New Zealand, be deemed, in the absence of evidence to the contrary, to have been served or given on the fourth working day after the date on which it was posted; and
 

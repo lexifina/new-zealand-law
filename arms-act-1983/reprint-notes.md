@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012
 
 Legislation Act 2012 (2012 No 119): section 77(3)
@@ -54,4 +56,4 @@ Crimes Amendment Act (No 2) 1986 (1986 No 71): section 7
 
 Arms Amendment Act 1985 (1985 No 5)
 
-Arms Act 1983 (1983 No 44): section 65H(1)(a)
+Arms Act 1983 (1983 No 44): section 65H(1)﻿(a)

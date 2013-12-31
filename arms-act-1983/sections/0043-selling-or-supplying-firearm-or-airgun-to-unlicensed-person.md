@@ -31,5 +31,5 @@
 ## History
 
 - Section 43(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 43(1)(a): amended, on 1 November 1992, by section 20(a) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 43(3)(a): amended, on 1 November 1992, by section 20(b) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 43(1)﻿(a): amended, on 1 November 1992, by section 20(a) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 43(3)﻿(a): amended, on 1 November 1992, by section 20(b) of the Arms Amendment Act 1992 (1992 No 95).

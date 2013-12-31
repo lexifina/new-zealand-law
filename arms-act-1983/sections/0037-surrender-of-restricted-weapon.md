@@ -12,7 +12,7 @@
 
   - **(d)** to be delivered to a member of the Police.
 
-- **(3)** The Minister of Finance shall, subject to subsection (4), pay compensation out of a Crown Bank Account for the value of all weapons in a serviceable condition, and for all parts, delivered to a member of the Police in accordance with subsection (2)(d).
+- **(3)** The Minister of Finance shall, subject to subsection (4), pay compensation out of a Crown Bank Account for the value of all weapons in a serviceable condition, and for all parts, delivered to a member of the Police in accordance with subsection (2)﻿(d).
 
 - **(4)** Compensation shall not be paid under subsection (3) unless the Minister is satisfied—
 

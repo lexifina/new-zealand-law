@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 65G: repealed, on 1 October 1999, by section 65H(1)(a).
+- Section 65G: repealed, on 1 October 1999, by section 65H(1)﻿(a).
