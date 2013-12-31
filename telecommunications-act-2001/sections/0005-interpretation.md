@@ -258,7 +258,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** if 1 January in any year falls on a Friday, the following Monday; and
 
-- **(e)** if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
+- **(e)** if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday; and
+
+- **(f)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday
 
 **works** includes—
 
@@ -304,3 +306,5 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *TSO provider's TSO-qualified revenue*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *TSP* or *telecommunications service provider*: repealed, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 *wireless works*: inserted, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *working day* paragraph (e): replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5 *working day* paragraph (f): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
