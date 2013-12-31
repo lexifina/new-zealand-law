@@ -20,6 +20,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Maritime Transport Amendment Act 2013 (2013 No 84): section 85
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Local Government Act 1974 Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
