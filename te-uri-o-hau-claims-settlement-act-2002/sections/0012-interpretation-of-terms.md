@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Northland
 
 **chief executive** means the chief executive of Land Information New Zealand
@@ -61,3 +63,7 @@ In this Act, unless the context otherwise requires,—
 **Te Uri o Hau area of interest** means the area identified in attachment 13.1 to the deed of settlement
 
 **Te Uri o Hau governance entity** means Te Uri o Hau Settlement Trust established by deed of trust dated 3 May 2001 in accordance with clause 2.1 of the deed of settlement.
+
+## History
+
+- Section 12 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
