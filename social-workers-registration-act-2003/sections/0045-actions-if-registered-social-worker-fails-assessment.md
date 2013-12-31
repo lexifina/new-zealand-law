@@ -10,7 +10,7 @@
 
     - **(ii)** suspend the social worker's registration (if it is not already suspended) or practising certificate.
 
-- **(2)** If the Board proposes to give a direction under subsection (1)(b), it must give to the registered social worker concerned—
+- **(2)** If the Board proposes to give a direction under subsection (1)﻿(b), it must give to the registered social worker concerned—
 
   - **(a)** a copy of the proposed direction; and
 
@@ -22,9 +22,9 @@
 
   - **(c)** a copy of any information on which the Board is relying in proposing to give the direction.
 
-- **(3)** The statement under subsection (2)(b)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
+- **(3)** The statement under subsection (2)﻿(b)﻿(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
 
-- **(4)** A direction under subsection (1)(b) remains in effect until the person concerned has—
+- **(4)** A direction under subsection (1)﻿(b) remains in effect until the person concerned has—
 
   - **(a)** satisfied all the requirements of the competence assessment (in the case of a failure of a competence assessment); or
 

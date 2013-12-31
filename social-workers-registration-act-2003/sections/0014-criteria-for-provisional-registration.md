@@ -22,4 +22,4 @@
 
   - **(b)** immediately before that commencement, he or she was practising social work, in any occupation or profession, in New Zealand.
 
-- **(3)** The Board may consult an applicant's employer before setting a time frame under subsection (1)(b)(ii).
+- **(3)** The Board may consult an applicant's employer before setting a time frame under subsection (1)﻿(b)﻿(ii).

@@ -1,6 +1,6 @@
 # Section 49: Action if Board considers registered social worker not fit and proper
 
-- **(1)** This section applies to a registered social worker if, after being notified of a determination under section 71(1)(a) that the Board should review his or her fitness, the Board—
+- **(1)** This section applies to a registered social worker if, after being notified of a determination under section 71(1)﻿(a) that the Board should review his or her fitness, the Board—
 
   - **(a)** has considered whether he or she is a fit and proper person to practise social work; and
 
@@ -12,7 +12,7 @@
 
   - **(b)** direct the Registrar to suspend the social worker's registration or practising certificate.
 
-- **(3)** If the Board proposes to give a direction under subsection (2)(b), it must give to the registered social worker concerned—
+- **(3)** If the Board proposes to give a direction under subsection (2)﻿(b), it must give to the registered social worker concerned—
 
   - **(a)** notice stating—
 
@@ -22,7 +22,7 @@
 
   - **(b)** a copy of any information on which the Board is relying in proposing to give the direction.
 
-- **(4)** The statement under subsection (3)(a)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
+- **(4)** The statement under subsection (3)﻿(a)﻿(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
 
 - **(5)** The Board must not direct the Registrar to suspend the social worker's registration or practising certificate unless—
 

@@ -2,7 +2,7 @@
 
 - **(1)** An interim practising certificate—
 
-  - **(a)** may only be issued pursuant to a direction under section 33(3)(a); and
+  - **(a)** may only be issued pursuant to a direction under section 33(3)﻿(a); and
 
   - **(b)** may be issued subject to any conditions the Board thinks fit.
 

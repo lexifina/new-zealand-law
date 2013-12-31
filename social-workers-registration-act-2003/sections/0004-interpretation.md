@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **limited registration** means provisional or temporary registration
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -28,9 +28,9 @@ In this Act, unless the context otherwise requires,—
 
 **practising certificate**—
 
-- **(a)** means a practising certificate issued under section 28(1) or section 33(3)(b); and
+- **(a)** means a practising certificate issued under section 28(1) or section 33(3)﻿(b); and
 
-- **(b)** includes an interim practising certificate issued under section 33(3)(a) or section 37
+- **(b)** includes an interim practising certificate issued under section 33(3)﻿(a) or section 37
 
 **recognised New Zealand qualification** means a New Zealand educational qualification for the time being recognised by the Board as appropriate for social workers working in New Zealand
 
@@ -46,10 +46,14 @@ In this Act, unless the context otherwise requires,—
 
 **Tribunal** means the Social Workers Complaints and Disciplinary Tribunal established by section 114
 
-**working day** means a day that—
+**working day** means a day of the week other than—
 
-- **(a)** is not Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Labour Day, or the Sovereign's birthday; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-- **(b)** does not fall in a period commencing on 20 December in one year and ending with 15 January in the next year.
+- **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
+- **(c)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 > Section 4 *medical practitioner*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+> Section 4 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

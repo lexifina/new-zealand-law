@@ -4,11 +4,11 @@
 
   - **(a)** as presiding officer, the chairperson of the Tribunal or (if the chairperson so decides) a deputy chairperson chosen by the chairperson; and
 
-  - **(b)** the member of the Tribunal appointed under section 116(1)(a)(ii) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson); and
+  - **(b)** the member of the Tribunal appointed under section 116(1)﻿(a)﻿(ii) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson); and
 
-  - **(c)** of the 5 members of the Tribunal appointed under section 116(1)(a)(iii), 2 members chosen by the chairperson; and
+  - **(c)** of the 5 members of the Tribunal appointed under section 116(1)﻿(a)﻿(iii), 2 members chosen by the chairperson; and
 
-  - **(d)** the member of the Tribunal appointed under section 116(1)(b) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson).
+  - **(d)** the member of the Tribunal appointed under section 116(1)﻿(b) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson).
 
 - **(2)** A hearing of the Tribunal—
 

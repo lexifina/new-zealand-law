@@ -1,6 +1,6 @@
 # Clause 2: Criteria for appointment
 
-- **(1)** Members must be appointed by the Minister under section 28(1)(a) of the Crown Entities Act 2004 after consultation with organisations and individuals that, in the Minister's opinion, represent various sectors of the social work profession.
+- **(1)** Members must be appointed by the Minister under section 28(1)﻿(a) of the Crown Entities Act 2004 after consultation with organisations and individuals that, in the Minister's opinion, represent various sectors of the social work profession.
 
 - **(2)** The Minister—
 
@@ -25,6 +25,6 @@
 ## History
 
 - Schedule 1 clause 2(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 1 clause 2(2)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2(2)﻿(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 clause 2(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

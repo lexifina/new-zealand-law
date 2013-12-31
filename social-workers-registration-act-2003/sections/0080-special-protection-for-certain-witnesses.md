@@ -44,7 +44,7 @@
 
 - **(5)** The witness may object to the presence of a person of the social worker's choice (or a particular person of the social worker's choice); and in that case a person of the social worker's choice (or the particular person) may not be present in the room while the witness is giving the evidence.
 
-- **(6)** If it thinks that the interests of the witness require it to do so, the Tribunal may make an order under section 79(2)(b) forbidding publication of any report or account of any part of the evidence relating to acts—
+- **(6)** If it thinks that the interests of the witness require it to do so, the Tribunal may make an order under section 79(2)﻿(b) forbidding publication of any report or account of any part of the evidence relating to acts—
 
   - **(a)** that are alleged to have been performed on or in respect of the witness; or
 

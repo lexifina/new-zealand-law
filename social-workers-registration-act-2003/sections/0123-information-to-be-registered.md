@@ -32,7 +32,7 @@
 
     - **(ii)** any current conditions relating to its suspension:
 
-  - **(d)** any current restrictions imposed under section 77(1)(b) or section 83(1)(a)(ii) on the person's ability to practise as a social worker:
+  - **(d)** any current restrictions imposed under section 77(1)﻿(b) or section 83(1)﻿(a)﻿(ii) on the person's ability to practise as a social worker:
 
   - **(e)** particulars of all practising certificates issued to the person:
 
@@ -46,6 +46,6 @@
 
 - **(4)** The Registrar must make all amendments to the Register necessary to reflect—
 
-  - **(a)** any changes in the information referred to in subsection (1)(d) or subsection (3):
+  - **(a)** any changes in the information referred to in subsection (1)﻿(d) or subsection (3):
 
   - **(b)** any changes notified to the Registrar in any other information referred to in subsection (1).

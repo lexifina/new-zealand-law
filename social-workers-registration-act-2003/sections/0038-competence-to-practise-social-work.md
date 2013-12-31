@@ -14,6 +14,6 @@
 
     - **(ii)** meets the professional standards reasonably to be expected of a registered social worker.
 
-- **(2)** The Board may direct the Registrar to arrange for the applicants for registration to complete competence assessments for the purposes of subsection (1)(a).
+- **(2)** The Board may direct the Registrar to arrange for the applicants for registration to complete competence assessments for the purposes of subsection (1)﻿(a).
 
 - **(3)** Subsection (1) does not prevent the Board, when reviewing under section 39 a person's competence to practise social work, from concluding, without the person's having completed a competence assessment, that it has no reason to believe that his or her competence may be unsatisfactory.

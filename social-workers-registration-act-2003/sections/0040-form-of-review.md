@@ -12,7 +12,7 @@
 
   - **(b)** give him or her a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative.
 
-- **(2)** A statement under subsection (1)(a)(i) must contain enough detail to inform the social worker clearly of the particular grounds for the review.
+- **(2)** A statement under subsection (1)﻿(a)﻿(i) must contain enough detail to inform the social worker clearly of the particular grounds for the review.
 
 - **(3)** A social worker exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 

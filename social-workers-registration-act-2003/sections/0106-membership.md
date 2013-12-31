@@ -6,7 +6,7 @@
 
   - **(b)** 4 other people.
 
-- **(2)** Before the transition day, the references in subsection (1)(a) and clause 37 of Schedule 1 to registered social workers must be read as references to people engaged or employed as a social worker.
+- **(2)** Before the transition day, the references in subsection (1)﻿(a) and clause 37 of Schedule 1 to registered social workers must be read as references to people engaged or employed as a social worker.
 
 - **(3)** Members of the Board are the board for the purposes of the Crown Entities Act 2004.
 

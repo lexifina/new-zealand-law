@@ -12,13 +12,13 @@
 
     - **(ii)** to refuse to issue a practising certificate to the applicant at all.
 
-- **(2)** If the Board gives a direction under subsection (1)(c),—
+- **(2)** If the Board gives a direction under subsection (1)﻿(c),—
 
   - **(a)** the direction must state the Board's reasons; and
 
   - **(b)** the Registrar must give the applicant notice of the direction and reasons.
 
-- **(3)** If the Board gives a direction under subsection (1)(c)(i),—
+- **(3)** If the Board gives a direction under subsection (1)﻿(c)﻿(i),—
 
   - **(a)** it may also direct the Registrar to issue an interim practising certificate to the applicant; and
 

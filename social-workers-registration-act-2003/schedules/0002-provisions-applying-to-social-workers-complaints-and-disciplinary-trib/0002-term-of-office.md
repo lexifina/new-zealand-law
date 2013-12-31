@@ -12,6 +12,6 @@
 
 - **(3)** A person whose term of office as chairperson or deputy chairperson of the Tribunal has expired or who has resigned from office as chairperson or as deputy chairperson of the Tribunal may continue in office for the purpose of completing any proceedings heard by the Tribunal before the expiry or resignation concerned, whether or not his or her successor has come into office.
 
-- **(4)** Subclause (1)(c) is subject to subclause (2).
+- **(4)** Subclause (1)﻿(c) is subject to subclause (2).
 
 - **(5)** Subclause (3) overrides subclauses (1) and (2).

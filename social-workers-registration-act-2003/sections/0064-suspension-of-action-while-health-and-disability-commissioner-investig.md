@@ -8,7 +8,7 @@
 
     - **(ii)** that the complaint has been resolved; or
 
-    - **(iii)** that the complaint has been investigated under the Health and Disability Commissioner Act 1994 and the complaint is not to be referred to the Director of Proceedings under section 45(2)(f) of that Act; or
+    - **(iii)** that the complaint has been investigated under the Health and Disability Commissioner Act 1994 and the complaint is not to be referred to the Director of Proceedings under section 45(2)﻿(f) of that Act; or
 
   - **(b)** the Director of Proceedings notifies the chairperson of the Tribunal in writing that the Director of Proceedings has decided under section 49 of the Health and Disability Commissioner Act 1994 not to lay a charge under this Act in relation to the complaint.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 64(1)(a)(iii): amended, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 64(1)﻿(a)﻿(iii): amended, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

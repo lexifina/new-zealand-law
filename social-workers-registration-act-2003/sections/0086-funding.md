@@ -12,4 +12,4 @@
 
   - **(b)** may use any money paid to it under an order under section 83(1) to reimburse itself for its payments.
 
-- **(2)** To fund the costs referred to in subsection (1)(a) (less any payments made to it), the Board may impose a levy, to be called the disciplinary levy, under section 109.
+- **(2)** To fund the costs referred to in subsection (1)﻿(a) (less any payments made to it), the Board may impose a levy, to be called the disciplinary levy, under section 109.

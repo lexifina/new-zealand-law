@@ -10,7 +10,7 @@
 
 - **(3)** Every person commits an offence who—
 
-  - **(a)** wilfully obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things pursuant to clause 7(1)(a); or
+  - **(a)** wilfully obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things pursuant to clause 7(1)﻿(a); or
 
   - **(b)** without reasonable excuse, fails to comply with any requirement of the Tribunal or any authorised person made under paragraph (b) or paragraph (c) of clause 7(1); or
 

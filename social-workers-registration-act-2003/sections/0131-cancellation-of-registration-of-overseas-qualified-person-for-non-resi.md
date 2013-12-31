@@ -28,7 +28,7 @@
 
     - **(i)** has given the social worker a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 
-    - **(ii)** has considered any written or oral submissions made to it within a reasonable time of the social worker's being given the notice referred to in paragraph (a)(iv).
+    - **(ii)** has considered any written or oral submissions made to it within a reasonable time of the social worker's being given the notice referred to in paragraph (a)﻿(iv).
 
 - **(4)** A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 

@@ -6,4 +6,4 @@ The Board may at any time, in its absolute discretion, cancel a registered socia
 
 - **(b)** of the reasons for the cancellation; and
 
-- **(c)** that the holder is required by section 21(2)(a) to surrender his or her certificate of registration.
+- **(c)** that the holder is required by section 21(2)﻿(a) to surrender his or her certificate of registration.

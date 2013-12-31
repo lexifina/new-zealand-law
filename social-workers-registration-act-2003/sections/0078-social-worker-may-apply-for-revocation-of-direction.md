@@ -12,7 +12,7 @@
 
     - **(i)** grant or refuse the application; or
 
-    - **(ii)** in the case of restrictions imposed under section 77(1)(b), amend or replace the restrictions.
+    - **(ii)** in the case of restrictions imposed under section 77(1)﻿(b), amend or replace the restrictions.
 
 - **(4)** The Registrar must promptly give the social worker notice of the Tribunal's decision.
 

@@ -46,6 +46,6 @@
 
   - **(r)** any other functions conferred or imposed on it by or under this Act or any other enactment.
 
-- **(2)** Subsection (1)(h) does not limit or affect the functions or powers of any department of State.
+- **(2)** Subsection (1)﻿(h) does not limit or affect the functions or powers of any department of State.
 
-- **(3)** Subsection (1)(p) does not apply to information required by this Act to be kept confidential.
+- **(3)** Subsection (1)﻿(p) does not apply to information required by this Act to be kept confidential.

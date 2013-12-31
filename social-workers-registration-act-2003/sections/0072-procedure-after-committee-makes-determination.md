@@ -22,4 +22,4 @@
 
   - **(c)** give written notice of it to the social worker and, in the case of a complaint, to the complainant.
 
-- **(4)** On receiving notice under subsection (2)(a) of a determination to which subsection (1)(a) applies, the Registrar must promptly put the notice before the Board.
+- **(4)** On receiving notice under subsection (2)﻿(a) of a determination to which subsection (1)﻿(a) applies, the Registrar must promptly put the notice before the Board.

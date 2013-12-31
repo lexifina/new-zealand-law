@@ -20,6 +20,6 @@
 
 - **(4)** The Registrar must take all reasonably practicable steps to ensure that a copy of the direction is given to the social worker as soon as is possible after it is given.
 
-- **(5)** The suspension does not take effect until the social worker is given a copy the direction.
+- **(5)** The suspension does not take effect until the social worker is given a copy of the direction.
 
 - **(6)** The deputy or other acting chairperson may act under this section, section 53, or section 57 if there is no chairperson of the Board or the chairperson is unavailable.

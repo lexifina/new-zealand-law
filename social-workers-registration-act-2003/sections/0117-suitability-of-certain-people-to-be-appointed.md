@@ -1,6 +1,6 @@
 # Section 117: Suitability of certain people to be appointed
 
-In considering the suitability of any person to be appointed to the Tribunal under section 116(1)(a)(iii), the Board must—
+In considering the suitability of any person to be appointed to the Tribunal under section 116(1)﻿(a)﻿(iii), the Board must—
 
 - **(a)** have regard not only to his or her qualifications but also to his or her knowledge and experience of matters likely to come before the Tribunal; and
 

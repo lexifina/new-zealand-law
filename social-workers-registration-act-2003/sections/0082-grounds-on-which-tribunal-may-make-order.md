@@ -16,7 +16,7 @@
 
     - **(ii)** was committed in circumstances that reflect adversely on the social worker's fitness to practise as a social worker; or
 
-  - **(d)** has failed to comply with restrictions on his or her registration, or restrictions stated under section 77(1)(b).
+  - **(d)** has failed to comply with restrictions on his or her registration, or restrictions stated under section 77(1)﻿(b).
 
 - **(2)** A registered social worker is guilty of professional misconduct if he or she—
 
