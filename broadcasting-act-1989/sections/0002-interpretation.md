@@ -100,6 +100,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 - **(2)** For the purposes of this Act, a person who supplies transmission services to a person who broadcasts programmes is not, by reason only of the provision of those services, a broadcaster within the meaning of this Act unless the person who provides the transmission services is, where the person who broadcasts programmes is a company, in a position to exercise control, either alone or in association with any other person, of—
@@ -128,4 +130,5 @@
 - Section 2(1) *total revenue*: inserted, on 20 September 2007, by section 4(2) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 2(1) *total revenue*: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) *transmit on demand*: inserted, on 14 March 2008, by section 4 of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): added, on 28 August 1990, by section 3(3) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
