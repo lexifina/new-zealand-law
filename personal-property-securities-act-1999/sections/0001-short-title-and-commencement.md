@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 1(2): Personal Property Securities Act 1999 brought into force, on 1 May 2002, by clause 2 of the Personal Property Securities Act Commencement Order 2002 (SR 2002/60).
+- Section 1(2): this Act brought into force, on 1 May 2002, by clause 2 of the Personal Property Securities Act Commencement Order 2002 (SR 2002/60).

@@ -362,6 +362,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing on 25 December in any year and,—
 
     - **(i)** except in sections 165, 167A, 168, and 178, ending with 2 January in the following year; and
@@ -390,5 +392,6 @@
 - Section 16(1) *investment security* paragraph (a): substituted, on 26 September 2008, by section 81(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 16(1) *registered trader*: inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) *related company*: inserted, on 15 April 2004, by section 5 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 16(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 16(1) *working day* paragraph (b)(i): amended, on 13 February 2012, by section 4 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 16(1) *working day* paragraph (b)(ii): amended, on 13 February 2012, by section 4 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
