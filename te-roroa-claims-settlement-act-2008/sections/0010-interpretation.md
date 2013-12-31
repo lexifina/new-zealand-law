@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Northland
 
 **Commissioner of Crown Lands** has the same meaning as Commissioner in section 2 of the Land Act 1948
@@ -205,3 +207,7 @@ In this Act, unless the context otherwise requires,—
 **trustees of the Whatu Ora Trust** means the trustees from time to time of the Te Roroa Whatu Ora Trust
 
 **Waipoua Commercial Forest**, **Waipoua Commercial Forest land**, **Waipoua Commercial Forest trees**, **Waipoua Forest**, and **Waipoua Forest cultural redress properties** have the meanings set out in section 87.
+
+## History
+
+- Section 10 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
