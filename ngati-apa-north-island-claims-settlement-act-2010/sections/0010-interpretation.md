@@ -20,6 +20,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; or
+
 - **(c)** the day observed as the anniversary of the province of Wellington
 
 **commercial redress property** means—
@@ -239,3 +241,7 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes, for the purposes of section 73, an undivided half share in the fee simple estate in the Whanganui (Kaitoke) Prison to be transferred to the trustees
 
 **Whitiau Scientific Reserve** means the land as shown on SO 402248 for which a deed of recognition applies.
+
+## History
+
+- Section 10 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
