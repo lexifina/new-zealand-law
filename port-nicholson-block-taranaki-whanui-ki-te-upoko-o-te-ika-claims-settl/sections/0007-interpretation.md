@@ -18,6 +18,8 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the day observed as the anniversary of the province of Wellington
 
 **Commissioner of Crown Lands** has the same meaning as Commissioner in section 2 of the Land Act 1948
@@ -215,3 +217,7 @@ In this Act, unless the context requires another meaning,—
 **Taranaki area** means the area within the claimants' boundaries shown in figure 4 of the Taranaki Report—Kaupapa Tuatahi of the Waitangi Tribunal (submitted to the Minister in Charge of Treaty of Waitangi Negotiations and the Minister of Māori Affairs on 14 June 1996)
 
 **trustees of the Port Nicholson Block Settlement Trust** and **trustees** mean the trustees from time to time of the Port Nicholson Block Settlement Trust.
+
+## History
+
+- Section 7 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
