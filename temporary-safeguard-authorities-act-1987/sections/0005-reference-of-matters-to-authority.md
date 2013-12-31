@@ -44,9 +44,9 @@
 
 ## History
 
-- Section 5(1): amended, on 1 January 1995, by section 3(1)(a) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
-- Section 5(1): amended, on 1 January 1995, by section 3(1)(b) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
-- Section 5(1)(a): amended, on 1 January 1995, by section 3(1)(a) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
-- Section 5(6): added, on 1 January 1995, by section 3(2) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
-- Section 5(7): added, on 1 January 1995, by section 3(2) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
-- Section 5(8): added, on 1 January 1995, by section 3(2) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 5(1): amended, on 1 January 1995, by section 3(1)(a) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 5(1): amended, on 1 January 1995, by section 3(1)(b) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 5(1)(a): amended, on 1 January 1995, by section 3(1)(a) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 5(6): added, on 1 January 1995, by section 3(2) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 5(7): added, on 1 January 1995, by section 3(2) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 5(8): added, on 1 January 1995, by section 3(2) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).

@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 7: substituted, on 1 January 1995, by section 5 of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
-- Section 7(3)(b): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 7(3)(b): amended, on 8 July 2003, by section 11 of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 7: substituted, on 1 January 1995, by section 5 of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 7(3)(b): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 7(3)(b): amended, on 8 July 2003, by section 11 of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).

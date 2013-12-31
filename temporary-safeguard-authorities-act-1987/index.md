@@ -19,4 +19,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)
+- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md)

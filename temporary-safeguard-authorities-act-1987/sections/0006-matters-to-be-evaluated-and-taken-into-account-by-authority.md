@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 6: substituted, on 1 January 1995, by section 4 of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 6: substituted, on 1 January 1995, by section 4 of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).

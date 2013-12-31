@@ -36,10 +36,14 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** if 1 January falls on a Friday, the following Monday; and
 
-- **(d)** if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday
+- **(d)** if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday; and
+
+- **(e)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday
 
 **WTO Agreement** means the Agreement establishing the World Trade Organization adopted at Marrakesh on 15 April 1994.
 
 ## History
 
-- Section 2: substituted, on 1 January 1995, by section 2 of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 2: substituted, on 1 January 1995, by section 2 of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
+- Section 2 *working day* paragraph (d): replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2 *working day* paragraph (e): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
