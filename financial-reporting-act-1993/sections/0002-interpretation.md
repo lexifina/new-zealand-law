@@ -140,6 +140,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 
   - **(c)** if 1 January in any year falls on a Friday, the following Monday; and
@@ -179,3 +181,4 @@
 - Section 2(1) *reporting entity*: substituted, on 7 August 1996, by section 2 of the Financial Reporting Amendment Act 1996 (1996 No 86).
 - Section 2(1) *specified standard*: inserted, on 1 July 2011, by section 5(2) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) *turnover*: substituted, on 21 January 2007, by section 4(3) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
