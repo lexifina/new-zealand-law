@@ -17,12 +17,12 @@
 
   - **(c)** whose administration has passed to the Agency under section 96(2).
 
-- **(6)** Where any land becomes State highway by virtue of section 238(1)(c) of the Resource Management Act 1991 and section 60, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
+- **(6)** Where any land becomes State highway by virtue of section 238(1)﻿(c) of the Resource Management Act 1991 and section 60, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
 
 ## History
 
 - Section 88(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(5)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 88(5)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -12,4 +12,4 @@ A person may operate any vehicle or combination of vehicles on a motorway if—
 
 ## History
 
-- Section 83(a)(i): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 83(a)﻿(i): replaced, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).

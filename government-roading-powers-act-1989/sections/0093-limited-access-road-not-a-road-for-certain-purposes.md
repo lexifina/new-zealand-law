@@ -16,5 +16,5 @@
 
 - Section 93(1): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 93(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 93(2): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 93(2)(a): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 93(2): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 93(2)﻿(a): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

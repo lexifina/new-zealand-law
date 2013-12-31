@@ -42,13 +42,16 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** any day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 - **(2)** Where land is taken or acquired under the Public Works Act 1981 for the functioning indirectly of any road, the land so taken or acquired shall not constitute a road for the purposes of frontage to any land; and no person shall have any right of access to, on, under, over, or through the land so taken or acquired without the consent of the authority taking or acquiring the land.
 
 ## History
 
-- Section 43(1) *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 43(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 43(1) *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 43(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) *road* paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
 - Section 43(1) *urban area*: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 43(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

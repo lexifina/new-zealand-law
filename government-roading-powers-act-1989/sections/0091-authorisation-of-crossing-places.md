@@ -2,7 +2,7 @@
 
 - **(1)** The Agency, in the case of any limited access road under its control, may from time to time—
 
-  - **(a)** by notice to the owner of the parcel of land affected—
+  - **(a)** by notice to the owner of the parcel of land affected,—
 
     - **(i)** authorise, subject to such conditions (if any) as it may impose, any crossing place, whether formed or not, at which vehicles may proceed to and from the limited access road from and to any specified parcel of land:
 
@@ -30,16 +30,16 @@
 
 - **(5)** The entry by the District Land Registrar on a certificate of title, provisional register, or other instrument of title registered or lodged in his or her office of the particulars of a notice is evidence of the existence of the notice but does not create any estate or interest under the Land Transfer Act 1952.
 
-- **(6)** Any notice entered by the District Land Registrar under subsection (4)(c) may be cancelled or varied upon production by the Agency of a notice of cancellation or notice of variation.
+- **(6)** Any notice entered by the District Land Registrar under subsection (4)﻿(c) may be cancelled or varied upon production by the Agency of a notice of cancellation or notice of variation.
 
 ## History
 
 - Section 91(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(2): added, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(2): inserted, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 91(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(3): added, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(4): added, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(4)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(5): added, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(6): added, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(3): inserted, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(4): inserted, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(4)﻿(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(5): inserted, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(6): inserted, on 29 July 1995, by section 11 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 91(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
