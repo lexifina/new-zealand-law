@@ -8,13 +8,15 @@ In this Act, unless the context otherwise requires,—
 
 **authorised person** has the meaning given in section 64(5), 69(5), or 77(4), as the case may be
 
-**business day** means a day other than—
+**business day** means a day of the week other than—
 
-- **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; or
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
+- **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-- **(c)** the days observed as the anniversaries of the provinces of Auckland and Wellington
+- **(c)** a day in the period starting on 25 December in any year and ending with 15 January in the following year; and
+
+- **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **Commissioner of Crown Lands** has the meaning given in section 2 of the Land Act 1948
 
@@ -161,3 +163,7 @@ In this Act, unless the context otherwise requires,—
 **trustees** means the trustees from time to time of the Settlement Trust
 
 **unlicensed land** means the land described as Waimiha Kei Runga in Schedule 3.
+
+## History
+
+- Section 10 *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
