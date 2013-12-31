@@ -6,13 +6,13 @@
 
 ### South Auckland Land District
 
-| *Area* | *Location* |
-| --- | --- |
-| Lake Rotoma Scenic Reserve | As shown on SO 61726 |
-| Lake Tamurenui Wildlife Management Reserve | As shown on SO 61727 |
-| Rangitaiki River | As shown on SO 61728 |
-| Rotoma Forest Conservation Area | As shown on SO 61717 |
-| Tarawera River | As shown on SO 61729. |
+| *Area* |  | *Location* |
+| --- | --- | --- |
+| Lake Rotoma Scenic Reserve |  | As shown on SO 61726 |
+| Lake Tamurenui Wildlife Management Reserve |  | As shown on SO 61727 |
+| Rangitaiki River |  | As shown on SO 61728 |
+| Rotoma Forest Conservation Area |  | As shown on SO 61717 |
+| Tarawera River |  | As shown on SO 61729. |
 
 ### Part 2: Statutory area for which geothermal statutory acknowledgement provided
 

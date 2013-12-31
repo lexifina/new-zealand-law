@@ -10,6 +10,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in a year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of Wellington and Auckland
 
 **commercial redress property** means a property described in Schedules 6.1 and 6.2 of the deed of settlement
@@ -106,8 +108,6 @@ In this Act, unless the context otherwise requires,—
 
 **protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
 
-> 
-
 **Registrar-General** means the Registrar-General of Land appointed in accordance with section 4 of the Land Transfer Act 1952
 
 **relevant consent authority** means a consent authority of the region or district that contains, or is adjacent to, a statutory area
@@ -172,5 +172,6 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
