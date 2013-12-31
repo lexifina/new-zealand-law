@@ -168,6 +168,8 @@ and **public supply** has a corresponding meaning
 
 - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+- **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 ## History
@@ -180,3 +182,4 @@ and **public supply** has a corresponding meaning
 - Section 2 *publication* paragraph (d): added, on 22 February 2005, by section 3(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *register*: amended, on 1 October 2012, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 2 *search warrant*: amended, on 22 February 2005, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
