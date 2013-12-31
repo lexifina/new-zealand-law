@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year, and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Auckland
 
 **chief executive** means the chief executive of Land Information New Zealand
@@ -91,3 +93,7 @@ In this Act, unless the context otherwise requires,—
 **settlement date** means the date that is 20 business days after the date on which this Act comes into force
 
 **settlement property** means a property or property interest to be transferred to, or vested in, a Pouakani recipient under section 5 or section 6 of the deed of settlement.
+
+## History
+
+- Section 9 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
