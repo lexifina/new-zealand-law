@@ -136,6 +136,8 @@
 
   - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
 - **(2)** Unless in any case the context otherwise requires, every reference in this Act or any other Act or in any regulation, rule, order, agreement, deed, instrument, application, notice, licence, or other document whatsoever in force at the date on which this subsection comes into force—
@@ -205,5 +207,6 @@
 - Section 2(1) *West Coast indigenous production forest*: repealed, on 20 May 2004, by section 3(5) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 2(1) *wildlife*: repealed (with effect on 1 April 1987), on 1 July 1987, by section 3(1) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 2(1) *working day*: inserted, on 1 July 1993, by section 2(1) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) *working plan*: repealed, on 19 November 1976, by section 2(2) of the Forests Amendment Act 1976 (1976 No 45).
 - Section 2(2): inserted, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
