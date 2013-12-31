@@ -14,4 +14,4 @@
 
 ## History
 
-- Schedule 2 clause 4(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Schedule 2 clause 4(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).

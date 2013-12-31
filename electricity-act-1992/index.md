@@ -112,19 +112,19 @@
 
 ### Part 6A: Restriction on new fossil-fuelled thermal electricity generating capacity
 
-> Part 6A: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Part 6A: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
-> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+> Heading: repealed, on 23 December 2008, by section 4 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 
 
 *Preliminary provisions*
@@ -446,7 +446,7 @@
 
 #### Subpart 1: General electricity matters
 
-> Subpart 1 heading: inserted, on 8 August 2001, by section 13(1) of the Electricity Amendment Act 2001 (2001 No 40).
+> Subpart 1 heading: inserted, on 8 August 2001, by section 13(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Heading: repealed, on 1 November 2010, by section 164(4) of the Electricity Industry Act 2010 (2010 No 116).
 
@@ -454,9 +454,9 @@
 
 > Heading: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: repealed, on 8 August 2001, by section 14(1) of the Electricity Amendment Act 2001 (2001 No 40).
+> Heading: repealed, on 8 August 2001, by section 14(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
-> Heading: repealed, on 8 August 2001, pursuant to section 15 of the Electricity Amendment Act 2001 (2001 No 40).
+> Heading: repealed, on 8 August 2001, pursuant to section 15 of the Electricity Amendment Act 2001 (2001 No 40).
 
 
 *Financial statements of customer and community trusts*
@@ -608,7 +608,7 @@
 
 > Heading: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
 
-> Heading: repealed, on 18 October 2004, by section 21 of the Electricity Amendment Act 2004 (2004 No 80).
+> Heading: repealed, on 18 October 2004, by section 21 of the Electricity Amendment Act 2004 (2004 No 80).
 
 > Heading: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
 
@@ -675,7 +675,7 @@
 
 ### Part 16: Repeals, etc, and transitional provisions
 
-> Part 16 heading: inserted, on 8 August 2001, by section 17 of the Electricity Amendment Act 2001 (2001 No 40).
+> Part 16 heading: inserted, on 8 August 2001, by section 17 of the Electricity Amendment Act 2001 (2001 No 40).
 
 
 *Repeals, revocations, amendments, and savings*

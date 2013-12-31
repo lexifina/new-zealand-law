@@ -60,6 +60,6 @@
 
 ## History
 
-- Section 33(2)﻿(a)﻿(iv): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 33(4): amended, on 6 August 2010, by section 16 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
-- Section 33(6)﻿(b): amended, on 1 July 1997, pursuant to section 20 of the Arbitration Act 1996 (1996 No 99).
+- Section 33(2)﻿(a)﻿(iv): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 33(4): amended, on 6 August 2010, by section 16 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 33(6)﻿(b): amended, on 1 July 1997, pursuant to section 20 of the Arbitration Act 1996 (1996 No 99).

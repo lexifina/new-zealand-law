@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 169A: inserted, on 5 December 2006, by section 27 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 169A: inserted, on 5 December 2006, by section 27 of the Electricity Amendment Act 2006 (2006 No 70).

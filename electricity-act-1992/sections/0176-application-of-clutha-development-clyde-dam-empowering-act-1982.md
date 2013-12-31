@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 176: repealed, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 176: repealed, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).

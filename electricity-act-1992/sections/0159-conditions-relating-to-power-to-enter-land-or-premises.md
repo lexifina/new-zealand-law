@@ -23,6 +23,6 @@
 ## History
 
 - Section 159(1): amended, on 1 April 2010, by section 21 of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 159(1): amended, on 8 August 2001, by section 11(2) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 159(1): amended, on 8 August 2001, by section 11(2) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 159(1)﻿(e): replaced, on 1 October 2012, by section 315(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 159(5): inserted, on 1 October 2012, by section 315(3) of the Search and Surveillance Act 2012 (2012 No 24).

@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 14(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 14(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 14(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 14(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).

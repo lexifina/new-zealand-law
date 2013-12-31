@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 4A: substituted, on 8 August 2001, by section 8 of the Electricity Amendment Act 2001 (2001 No 40).
-- Section 4A heading: substituted, on 14 October 2008, by section 30(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
-- Section 4A(1): substituted, on 14 October 2008, by section 30(3) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
-- Section 4A(2): substituted, on 14 October 2008, by section 30(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
-- Section 4A(3): repealed, on 14 October 2008, by section 30(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 4A: substituted, on 8 August 2001, by section 8 of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 4A heading: substituted, on 14 October 2008, by section 30(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 4A(1): substituted, on 14 October 2008, by section 30(3) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 4A(2): substituted, on 14 October 2008, by section 30(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 4A(3): repealed, on 14 October 2008, by section 30(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

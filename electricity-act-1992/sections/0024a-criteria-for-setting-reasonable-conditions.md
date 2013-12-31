@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 24A: inserted, on 6 August 2010, by section 15 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 24A: inserted, on 6 August 2010, by section 15 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

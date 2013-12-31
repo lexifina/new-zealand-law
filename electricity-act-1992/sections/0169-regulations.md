@@ -206,22 +206,22 @@
 
 ## History
 
-- Section 169(1)﻿(2)﻿(b): amended, on 29 July 2008, by section 7(1)﻿(a) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(1)﻿(2)﻿(b): amended, on 29 July 2008, by section 7(1)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(a) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(2)﻿(b): amended, on 29 July 2008, by section 7(1)﻿(a) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(2)﻿(b): amended, on 29 July 2008, by section 7(1)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(a) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(2)﻿(c): amended, on 29 July 2008, by section 7(2)﻿(b) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(2)﻿(d): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 169(1)﻿(3A): inserted, on 5 December 2006, by section 26(1) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 169(1)﻿(3A): inserted, on 5 December 2006, by section 26(1) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(5): amended, on 1 April 2010, by section 26(2) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(6) proviso: repealed, on 1 April 2010, by section 26(3) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 169(1)﻿(7A): inserted, on 29 July 2008, by section 7(3) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(7A): inserted, on 29 July 2008, by section 7(3) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(8): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(8)﻿(a) proviso: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 169(1)﻿(8)﻿(aa): inserted, on 29 July 2008, by section 7(4) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(8)﻿(aa): inserted, on 29 July 2008, by section 7(4) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)﻿(8)﻿(aa) proviso: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 169(1)﻿(8)﻿(b): repealed, on 20 September 2007, by section 4(1) of the Electricity Amendment Act 2007 (2007 No 53).
-- Section 169(1)﻿(8)﻿(c): amended, on 29 July 2008, by section 7(5) of the Electricity Amendment Act 2008 (2008 No 53).
-- Section 169(1)﻿(9): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 169(1)﻿(8)﻿(b): repealed, on 20 September 2007, by section 4(1) of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 169(1)﻿(8)﻿(c): amended, on 29 July 2008, by section 7(5) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)﻿(9): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 169(1)﻿(9): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(12) heading: amended, on 1 April 2010, by section 26(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(12): substituted, on 1 April 2010, by section 26(5) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -235,8 +235,8 @@
 - Section 169(1)﻿(20): substituted, on 1 April 2010, by section 26(6) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(21): repealed, on 1 April 2010, by section 26(6) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(22): repealed, on 1 April 2010, by section 26(6) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 169(1)﻿(23A) heading: inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
-- Section 169(1)﻿(23A): inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 169(1)﻿(23A) heading: inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 169(1)﻿(23A): inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
 - Section 169(1)﻿(24): substituted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(25): substituted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(26): substituted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -248,12 +248,12 @@
 - Section 169(1)﻿(26E): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(30): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)﻿(31): amended, on 1 April 2010, by section 26(8) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 169(2)﻿(a): amended, on 27 September 2001, by section 4(1) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2)﻿(b)﻿(ia): inserted, on 27 September 2001, by section 4(2) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2)﻿(a): amended, on 27 September 2001, by section 4(1) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2)﻿(b)﻿(ia): inserted, on 27 September 2001, by section 4(2) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2)﻿(b)﻿(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 169(2A): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2B): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2C): inserted, on 29 July 2008, by section 7(6) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(2A): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2B): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2C): inserted, on 29 July 2008, by section 7(6) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(3)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 169(5): added, on 29 July 2008, by section 7(7) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(5): added, on 29 July 2008, by section 7(7) of the Electricity Amendment Act 2008 (2008 No 53).

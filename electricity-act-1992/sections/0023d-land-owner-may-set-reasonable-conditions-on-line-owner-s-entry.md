@@ -10,4 +10,4 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 ## History
 
-- Section 23D: inserted, on 8 August 2001, by section 11(1) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23D: inserted, on 8 August 2001, by section 11(1) of the Electricity Amendment Act 2001 (2001 No 40).

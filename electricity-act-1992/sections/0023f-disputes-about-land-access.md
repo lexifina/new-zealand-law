@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 23F: inserted, on 8 August 2001, by section 12 of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23F: inserted, on 8 August 2001, by section 12 of the Electricity Amendment Act 2001 (2001 No 40).

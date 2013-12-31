@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 31(6): substituted, on 9 August 2005, by section 4 of the Electricity Amendment Act 2005 (2005 No 88).
-- Section 31(7): added, on 9 August 2005, by section 4 of the Electricity Amendment Act 2005 (2005 No 88).
+- Section 31(6): substituted, on 9 August 2005, by section 4 of the Electricity Amendment Act 2005 (2005 No 88).
+- Section 31(7): added, on 9 August 2005, by section 4 of the Electricity Amendment Act 2005 (2005 No 88).

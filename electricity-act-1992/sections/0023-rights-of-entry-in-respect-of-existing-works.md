@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 23(3): added, on 8 August 2001, by section 10(1) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23(3): added, on 8 August 2001, by section 10(1) of the Electricity Amendment Act 2001 (2001 No 40).
