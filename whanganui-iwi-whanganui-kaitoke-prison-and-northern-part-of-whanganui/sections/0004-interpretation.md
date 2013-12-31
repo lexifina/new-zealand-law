@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the day observed as the anniversary of the province of Wellington
 
 **Crown** has the meaning given to it in section 2(1) of the Public Finance Act 1989
@@ -51,3 +53,7 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes all descendants of the Tupuna Rohe o Whanganui
 
 **working party** means the working party of representatives of the Southern Whanganui Cluster and Te Runanga o Tupoho formed to engage with Ngāti Apa (North Island) on the redress set out in the Ngāti Apa (North Island) agreement in principle.
+
+## History
+
+- Section 4 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
