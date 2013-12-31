@@ -122,6 +122,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 - **(2)** A reference to a numbered form is a reference to the form so numbered in Schedule 1.
@@ -133,3 +135,4 @@
 - Section 3(1) *electoral roll* paragraph (b): amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) *Registrar of Births and Deaths*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) *roll identifier number*: amended, on 1 July 2012, by section 60(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 3(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
