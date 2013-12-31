@@ -80,7 +80,7 @@
 - [Section 68: Certain participation agreements executed before registration continue to have effect](sections/0068-certain-participation-agreements-executed-before-registration-continue.md)
 - [Section 69: Certain scheme provider agreements continue in force](sections/0069-certain-scheme-provider-agreements-continue-in-force.md)
 - [Section 70: References to department in instruments of appointment](sections/0070-references-to-department-in-instruments-of-appointment.md)
-- [Section 71: Transitional regulations](sections/0071-transitional-regulations.md)
+- [Section 71: Transitional regulations](sections/0071-transitional-regulations.md) *(repealed)*
 
 ### Schedules
 
