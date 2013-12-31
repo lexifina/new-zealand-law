@@ -18,6 +18,6 @@
 
     - **(i)** a New Zealand passport issued on or after 5 November 2005; or
 
-    - **(ii)** if the person does not hold a New Zealand passport issued on or after 5 November 2005, a photograph suitable for use as biometric information.
+    - **(ii)** if the person does not hold a New Zealand passport issued on or after 5 November 2005, a photograph suitable for use as biometric information.
 
 - **(5)** The chief executive may cancel an endorsement given under subsection (1) if the person is deprived of, or renounces, his or her citizenship under the Citizenship Act 1977.

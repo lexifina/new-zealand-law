@@ -22,7 +22,7 @@
 
 - **(4)** All levy money collected under this section must be paid into a Crown Bank Account.
 
-- **(5)** Not later than 1 October in each year, the chief executive must provide to the Minister a report setting out, in respect of the financial year ending on the preceding 30 June,—
+- **(5)** Not later than 1 October in each year, the chief executive must provide to the Minister a report setting out, in respect of the financial year ending on the preceding 30 June,—
 
   - **(a)** the amount collected through the migrant levy; and
 

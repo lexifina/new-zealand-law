@@ -2,9 +2,9 @@
 
 *Made under ss 127(3), 165*
 
-### Done at Geneva on 28 July 1951The Convention was adopted by the United Nations Conference of Plenipotentiaries on the Status of Refugees and Stateless Persons held at Geneva from 2 to 25 July 1951. The Conference was convened pursuant to resolution 429 (V) adopted by the General Assembly of the United Nations on 14 December 1950. For the text of this resolution, see Official Records of the General Assembly, Fifth Session, Supplement No 20 (A/1775) p 48.
+### Done at Geneva on 28 July 1951The Convention was adopted by the United Nations Conference of Plenipotentiaries on the Status of Refugees and Stateless Persons held at Geneva from 2 to 25 July 1951. The Conference was convened pursuant to resolution 429 (V) adopted by the General Assembly of the United Nations on 14 December 1950. For the text of this resolution, see Official Records of the General Assembly, Fifth Session, Supplement No 20 (A/1775) p 48.
 
-| Entry into force: 22 April 1954, in accordance with Article 43 |
+| Entry into force: 22 April 1954, in accordance with Article 43 |
 | --- |
 | Text: United Nations Treaty Series No. 2545, Vol. 189, p. 137 |
 
@@ -12,7 +12,7 @@
 
 ### The High Contracting Parties
 
-______*Considering* that the Charter of the United Nations and the Universal Declaration of Human Rights approved on 10 December 1948 by the General Assembly have affirmed the principle that human beings shall enjoy fundamental rights and freedoms without discrimination.
+______*Considering* that the Charter of the United Nations and the Universal Declaration of Human Rights approved on 10 December 1948 by the General Assembly have affirmed the principle that human beings shall enjoy fundamental rights and freedoms without discrimination.
 
 ______*Considering* that the United Nations has, on various occasions, manifested its profound concern for refugees and endeavoured to assure refugees the widest possible exercise of these fundamental rights and freedoms.
 
@@ -32,11 +32,11 @@ ______*Have agreed as follows:*
 
 - **(A.)** For the purposes of the present Convention, the term refugee shall apply to any person who:
 
-- **(1)** Has been considered a refugee under the Arrangements of 12 May 1926 and 30 June 1928 or under the Conventions of 28 October 1933 and 10 February 1938, the Protocol of 14 September 1939 or the Constitution of the International Refugee Organization:
+- **(1)** Has been considered a refugee under the Arrangements of 12 May 1926 and 30 June 1928 or under the Conventions of 28 October 1933 and 10 February 1938, the Protocol of 14 September 1939 or the Constitution of the International Refugee Organization:
 
   Decisions of non-eligibility taken by the International Refugee Organization during the period of its activities shall not prevent the status of refugee being accorded to persons who fulfil the conditions of paragraph 2 of this section:
 
-- **(2)** As a result of events occurring before 1 January 1951 and owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country: or who, not having a nationality and being outside the country of his former habitual residence as a result of such events, is unable or, owing to such fear, is unwilling to return to it.
+- **(2)** As a result of events occurring before 1 January 1951 and owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country: or who, not having a nationality and being outside the country of his former habitual residence as a result of such events, is unable or, owing to such fear, is unwilling to return to it.
 
   In the case of a person who has more than one nationality, the term the country of his nationality shall mean each of the countries of which he is a national, and a person shall not be deemed to be lacking the protection of the country of his nationality if, without any valid reason based on well-founded fear, he has not availed himself of the protection of one of the countries of which he is a national.
 
@@ -46,7 +46,7 @@ ______*Have agreed as follows:*
 
   - **((b))** events occurring in Europe or elsewhere before 1 January 1951,
 
-  and each Contracting State shall make a declaration at the time of signature, ratification or accession, specifying which of these meanings it applies for the purpose of its obligations under this Convention.On acceding to the Convention on 30 June 1960 the New Zealand Government declared, in accordance with Section B (1) of Article 1 of the Convention, that for the purposes of the New Zealand Government’s obligations under the Convention, the words events occurring before 1 January 1951 in Section A of Article 1 shall be understood to mean events occurring in Europe or elsewhere before 1 January 1951.
+  and each Contracting State shall make a declaration at the time of signature, ratification or accession, specifying which of these meanings it applies for the purpose of its obligations under this Convention.On acceding to the Convention on 30 June 1960 the New Zealand Government declared, in accordance with Section B (1) of Article 1 of the Convention, that for the purposes of the New Zealand Government’s obligations under the Convention, the words events occurring before 1 January 1951 in Section A of Article 1 shall be understood to mean events occurring in Europe or elsewhere before 1 January 1951.
   See also Article I of the 1967 Protocol Relating to the Status of Refugees, as included in this schedule.
 
 - **(2)** Any Contracting State which has adopted alternative *(a)* may at any time extend its obligations by adopting alternative *(b)* by means of a notification addressed to the Secretary-General of the United Nations.
@@ -222,7 +222,7 @@ The Contracting States shall accord to refugees lawfully staying in their territ
 
     - **(ii)** National laws or regulations of the country of residence may prescribe special arrangements concerning benefits or portions of benefits which are payable wholly out of public funds, and concerning allowances paid to persons who do not fulfil the contribution conditions prescribed for the award of a normal pension.
 
-- **(2.)** The right to compensation for the death of a refugee resulting from employment injury or from occupational disease shall not be affected by the fact that the residence of the beneficiary is outside the territory of the Contracting State.On acceding to the Convention on 20 June 1960 the New Zealand Government entered a reservation to Article 24 (2) in the following terms: the Government of New Zealand can only undertake to give effect to the provisions contained in paragraph (2) of Article 24 of the Convention so far as the law of New Zealand allows.
+- **(2.)** The right to compensation for the death of a refugee resulting from employment injury or from occupational disease shall not be affected by the fact that the residence of the beneficiary is outside the territory of the Contracting State.On acceding to the Convention on 20 June 1960 the New Zealand Government entered a reservation to Article 24 (2) in the following terms: the Government of New Zealand can only undertake to give effect to the provisions contained in paragraph (2) of Article 24 of the Convention so far as the law of New Zealand allows.
 
 - **(3.)** The Contracting States shall extend to refugees the benefits of agreements concluded between them, or which may be concluded between them in the future, concerning the maintenance of acquired rights and rights in the process of acquisition in regard to social security, subject only to the conditions which apply to nationals of the States signatory to the agreements in question.
 
@@ -317,7 +317,7 @@ The Contracting States shall communicate to the Secretary-General of the United 
 
 ### Article 37Relation to previous Conventions
 
-Without prejudice to Article 28, paragraph 2, of this Convention, this Convention replaces, as between parties to it, the Arrangements of 5 July 1922, 31 May 1924, 12 May 1926, 30 June 1928 and 30 July 1935, the Conventions of 28 October 1933 and 10 February 1938, the Protocol of 14 September 1939 and the Agreement of 15 October 1946.
+Without prejudice to Article 28, paragraph 2, of this Convention, this Convention replaces, as between parties to it, the Arrangements of 5 July 1922, 31 May 1924, 12 May 1926, 30 June 1928 and 30 July 1935, the Conventions of 28 October 1933 and 10 February 1938, the Protocol of 14 September 1939 and the Agreement of 15 October 1946.
 
 ### CHAPTER VIIFINAL CLAUSES
 
@@ -328,12 +328,12 @@ Any dispute between parties to this Convention relating to its interpretation or
 ### Article 39Signature, ratification and accession
 
 - **(1.)** This Convention shall be opened for signature at Geneva on 28 July 1951 and shall thereafter be deposited with the Secretary-General of the United Nations.
-  It shall be open for signature at the European Office of the United Nations from 28 July to 31 August 1951 and shall be re-opened for signature at the Headquarters of the United Nations from 17 September 1951 to 31 December 1952.
+  It shall be open for signature at the European Office of the United Nations from 28 July to 31 August 1951 and shall be re-opened for signature at the Headquarters of the United Nations from 17 September 1951 to 31 December 1952.
 
 - **(2.)** This Convention shall be open for signature on behalf of all States Members of the United Nations, and also on behalf of any other State invited to attend the Conference of Plenipotentiaries on the Status of Refugees and Stateless Persons or to which an invitation to sign will have been addressed by the General Assembly.
   It shall be ratified and the instruments of ratification shall be deposited with the Secretary-General of the United Nations.
 
-- **(3.)** This Convention shall be open from 28 July 1951 for accession by the States referred to in paragraph 2 of this Article.
+- **(3.)** This Convention shall be open from 28 July 1951 for accession by the States referred to in paragraph 2 of this Article.
   Accession shall be effected by the deposit of an instrument of accession with the Secretary-General of the United Nations.
 
 ### Article 40Territorial application clause
@@ -403,19 +403,19 @@ IN FAITH WHEREOF the undersigned, duly authorized, have signed this Convention o
 
 DONE AT GENEVA, this twenty-eighth day of July, one thousand nine hundred and fifty-one, in a single copy, of which the English and French texts are equally authentic and which shall remain deposited in the archives of the United Nations, and certified true copies of which shall be delivered to all Members of the United Nations and to the non-member States referred to in Article 39.
 
-### IIIPROTOCOL RELATING TO THE STATUS OF REFUGEES OF 31 JANUARY 1967The Protocol was signed by the President of the General Assembly and by the Secretary-General on 31 January 1967.
+### IIIPROTOCOL RELATING TO THE STATUS OF REFUGEES OF 31 JANUARY 1967The Protocol was signed by the President of the General Assembly and by the Secretary-General on 31 January 1967.
 
-| Entry into force: 4 October 1967, in accordance with Article VIII |
+| Entry into force: 4 October 1967, in accordance with Article VIII |
 | --- |
-| Text: United Nations Treaty Series No. 8791, Vol. 606, p. 267 |
+| Text: United Nations Treaty Series No. 8791, Vol. 606, p. 267 |
 
 ### The States Parties to the present Protocol,
 
-______*Considering* that the Convention relating to the Status of Refugees done at Geneva on 28 July 1951 (hereinafter referred to as the Convention) covers only those persons who have become refugees as a result of events occurring before 1 January, 1951,
+______*Considering* that the Convention relating to the Status of Refugees done at Geneva on 28 July 1951 (hereinafter referred to as the Convention) covers only those persons who have become refugees as a result of events occurring before 1 January, 1951,
 
 ______*Considering* that new refugee situations have arisen since the Convention was adopted and that the refugees concerned may therefore not fall within the scope of the Convention,
 
-______*Considering* that it is desirable that equal status should be enjoyed by all refugees covered by the definition in the Convention irrespective of the dateline 1 January 1951,
+______*Considering* that it is desirable that equal status should be enjoyed by all refugees covered by the definition in the Convention irrespective of the dateline 1 January 1951,
 
 ______*Have agreed* as follows:
 
@@ -423,7 +423,7 @@ ______*Have agreed* as follows:
 
 - **(1.)** The States Parties to the present Protocol undertake to apply Articles 2 to 34 inclusive of the Convention to refugees as hereinafter defined.
 
-- **(2.)** For the purpose of the present Protocol, the term refugee shall, except as regards the application of paragraph 3 of this Article, mean any person within the definition of Article 1 of the Convention as if the words As a result of events occurring before 1 January 1951 and … and the words … as a result of such events, in Article 1 A (2) were omitted.
+- **(2.)** For the purpose of the present Protocol, the term refugee shall, except as regards the application of paragraph 3 of this Article, mean any person within the definition of Article 1 of the Convention as if the words As a result of events occurring before 1 January 1951 and … and the words … as a result of such events, in Article 1 A (2) were omitted.
 
 - **(3.)** The present Protocol shall be applied by the States Parties hereto without any geographic limitation, save that existing declarations made by States already Parties to the Convention in accordance with Article 1 B (1) *(a)* of the Convention, shall, unless extended under Article 1 B (2) thereof, apply also under the present Protocol.For New Zealand’s declaration, see footnote to Article 1 B (1) of the Convention as it appears in this schedule.
 

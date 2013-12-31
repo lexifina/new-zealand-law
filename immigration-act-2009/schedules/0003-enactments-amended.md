@@ -689,7 +689,7 @@ Section 2: repeal the definition of **refugee** and substitute:
 
   - **(iv)** granted a permit by the Minister of Immigration or an immigration officer under the Immigration Act 1987 on the basis that he or she was mandated as a refugee by the United Nations High Commissioner for Refugees; or
 
-  - **(v)** recognised, before 1 January 1991, as a refugee by the Interdepartmental Committee on Refugees; and
+  - **(v)** recognised, before 1 January 1991, as a refugee by the Interdepartmental Committee on Refugees; and
 
 - **(b)** continues to be recognised as a refugee in New Zealand
 
@@ -808,7 +808,7 @@ Section 8(2)(ba) and (c): omit Immigration Act 1987 and substitute Immigration A
 
 Section 74AA(1): repeal and substitute:
 
-- **(1)** A person who applies for a benefit of a kind stated in subsection (2) after 27 May 2007 is not eligible for it unless he or she—
+- **(1)** A person who applies for a benefit of a kind stated in subsection (2) after 27 May 2007 is not eligible for it unless he or she—
 
   - **(a)** is a New Zealand citizen, or is a person who holds a residence class visa under the Immigration Act 2009; and
 

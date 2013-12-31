@@ -100,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 
 **conditions** include conditions precedent as well as conditions subsequent (whether imposed by an immigration officer, the Minister, or the Tribunal)
 
-**Convention Against Torture** means the Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment done at New York on 10 December 1984
+**Convention Against Torture** means the Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment done at New York on 10 December 1984
 
 **counsel assisting the court** means a person appointed as counsel assisting the court under section 269
 
@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include any course of tuition or instruction excluded, or excluded for a particular purpose, from this definition by immigration instructions
 
-**Covenant on Civil and Political Rights** means the International Covenant on Civil and Political Rights done at New York on 16 December 1966
+**Covenant on Civil and Political Rights** means the International Covenant on Civil and Political Rights done at New York on 16 December 1966
 
 **craft** means any form of aircraft, ship, or other vehicle or vessel capable of being or intended to be used to transport any person to or from New Zealand from or to any country outside New Zealand
 
@@ -292,9 +292,9 @@ In this Act, unless the context otherwise requires,—
 
 **Refugee Convention**—
 
-- **(a)** means the United Nations Convention Relating to the Status of Refugees, done at Geneva on 28 July 1951; and
+- **(a)** means the United Nations Convention Relating to the Status of Refugees, done at Geneva on 28 July 1951; and
 
-- **(b)** includes the Protocol Relating to the Status of Refugees done at New York on 31 January 1967
+- **(b)** includes the Protocol Relating to the Status of Refugees done at New York on 31 January 1967
 
 **registered post** includes any postal or courier service where delivery to the address is recorded
 

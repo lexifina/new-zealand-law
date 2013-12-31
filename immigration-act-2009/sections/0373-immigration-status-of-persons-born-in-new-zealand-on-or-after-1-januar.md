@@ -1,8 +1,8 @@
-# Section 373: Immigration status of persons born in New Zealand on or after 1 January 2006
+# Section 373: Immigration status of persons born in New Zealand on or after 1 January 2006
 
 - **(1)** This section applies to a person who—
 
-  - **(a)** is born in New Zealand on or after 1 January 2006; and
+  - **(a)** is born in New Zealand on or after 1 January 2006; and
 
   - **(b)** is not a New Zealand citizen.
 

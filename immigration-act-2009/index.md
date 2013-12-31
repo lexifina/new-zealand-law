@@ -625,7 +625,7 @@
 
 *Matters relating to immigration status of persons born in New Zealand*
 
-- [Section 373: Immigration status of persons born in New Zealand on or after 1 January 2006](sections/0373-immigration-status-of-persons-born-in-new-zealand-on-or-after-1-januar.md)
+- [Section 373: Immigration status of persons born in New Zealand on or after 1 January 2006](sections/0373-immigration-status-of-persons-born-in-new-zealand-on-or-after-1-januar.md)
 - [Section 374: Immigration status of persons whose status depends on immigration status of parent](sections/0374-immigration-status-of-persons-whose-status-depends-on-immigration-stat.md)
 
 *Minors*

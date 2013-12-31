@@ -53,8 +53,14 @@
 
   - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-  - **(b)** a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(c)** if 1 January falls on a Friday, the following Monday; and
+  - **(b)** a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
 
-  - **(d)** if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday.
+  - **(c)** if 1 January falls on a Friday, the following Monday; and
+
+  - **(d)** if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday.
+
+## History
+
+- Section 194(9)(ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

@@ -14,6 +14,6 @@
 
   - **(c)** in accordance with sections 373 and 374, if—
 
-    - **(i)** the person was born in New Zealand on or after 1 January 2006; and
+    - **(i)** the person was born in New Zealand on or after 1 January 2006; and
 
     - **(ii)** he or she is not a New Zealand citizen.
