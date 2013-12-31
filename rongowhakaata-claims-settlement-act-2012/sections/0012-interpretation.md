@@ -18,6 +18,8 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **coastal marine area** has the meaning given in section 2(1) of the Resource Management Act 1991
@@ -237,3 +239,7 @@ In this Act, unless the context requires another meaning,—
 **Te Ruruku** is the document of that name provided for in clause 6.44 of the deed of settlement and set out in part 7 of the documents schedule
 
 **trustees of Rongowhakaata Settlement Trust** and **trustees** means the trustees of the Rongowhakaata Settlement Trust acting in their capacity as trustees.
+
+## History
+
+- Section 12 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
