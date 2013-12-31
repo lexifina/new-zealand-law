@@ -102,6 +102,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period beginning on 25 December in any year and ending on 15 January (both dates inclusive) in the following year.
 
 - **(2)** An example used in this Act has the following status:
@@ -121,4 +123,5 @@
 - Section 3(1) *public official*: substituted, on 6 May 2009, by section 4(4) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
 - Section 3(1) *public sector organisation* paragraph (g): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 3(1) *serious wrongdoing* paragraph (a): amended, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 1).
+- Section 3(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 3(2): added, on 6 May 2009, by section 4(5) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
