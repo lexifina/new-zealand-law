@@ -108,6 +108,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
 - **(2)** For the purposes of this Part, terms of disposal or of a contract or offer to dispose of relevant land are more favourable compared to other terms of disposal or of a contract or offer to dispose of relevant land if, from a purchaser's point of view, the first-mentioned terms of disposal or of the contract or offer to dispose of the relevant land (taken as a whole and including price) are more favourable compared to the second-mentioned terms of disposal or the contract or offer to dispose of the relevant land (taken as a whole and including price).
@@ -119,3 +121,4 @@
 - Section 48(1) *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 48(1) *relevant land* paragraph (c)﻿(iv): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 48(1) *relevant land* paragraph (c)﻿(vi): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
