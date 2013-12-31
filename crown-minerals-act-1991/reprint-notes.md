@@ -22,6 +22,8 @@ WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Crown Minerals Amendment Act 2013
 
 Ngāti Whare Claims Settlement Act 2012 (2012 No 28): sections 90(5), 105(6)
