@@ -20,15 +20,15 @@
 
   **appointer** means a person who appoints a member under clause 2 of Schedule 6 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and clause 2 of Schedule 4 of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-  **business day** means the period of 9 am to 5 pm on any day of the week other than—
+  **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-  - **(a)** Saturday and Sunday; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-  - **(b)** the days observed as the anniversaries of the provinces of Auckland and Wellington; and
+  - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(c)** Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
+  - **(c)** a day in the period starting on 20 December in any year and ending with 10 January in the following year; and
 
-  - **(d)** a day in the period starting on 20 December and ending with the close of 10 January in the following year
+  - **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
   **catchment** means the area marked C on SO plan 409144
 
@@ -50,7 +50,7 @@
 
   **Crown** has the meaning given to it by the Public Finance Act 1989
 
-  **deed** means the deed in relation to co-governance and co-management of the Waipa River between the Crown and Maniapoto and the Maniapoto Maori Trust Board dated 27 September 2010
+  **deed** means the deed in relation to co-governance and co-management of the Waipa River between the Crown and Maniapoto and the Maniapoto Maori Trust Board dated 27 September 2010
 
   **department** has the meaning given to it by the State Sector Act 1988
 
@@ -58,7 +58,7 @@
 
   **environmental plan**—
 
-  - **(a)** means the Maniapoto Iwi Environmental Management Plan prepared by the Trust and issued by it on 19 March 2007; and
+  - **(a)** means the Maniapoto Iwi Environmental Management Plan prepared by the Trust and issued by it on 19 March 2007; and
 
   - **(b)** if the plan described in paragraph (a) is amended or replaced, means the plan as amended or the replacement plan
 
@@ -122,4 +122,8 @@
 
   **Waipa River** means the body of water known as the Waipa River flowing continuously or intermittently from its source at Pekepeke to its confluence with the Waikato River to the extent to which it is within the areas marked A and C on SO plan 409144
 
-  **Waiwaia Accord** means the deed entitled the Waiwaia Accord between the Crown and Maniapoto and the Maniapoto Maori Trust Board dated 27 September 2010.
+  **Waiwaia Accord** means the deed entitled the Waiwaia Accord between the Crown and Maniapoto and the Maniapoto Maori Trust Board dated 27 September 2010.
+
+## History
+
+- Section 5(2) *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
