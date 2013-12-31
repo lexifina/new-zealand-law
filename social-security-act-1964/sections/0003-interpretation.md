@@ -612,13 +612,15 @@
 
       - **(C)** in receipt of a supported living payment under section 40I(5) or an emergency benefit under regulations under section 155
 
-  **working day** means any day of the week other than—
+  **working day** means a day of the week other than—
 
-  - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-  - **(aa)** the day observed as the anniversary of the appropriate province; and
+  - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(b)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year
+  - **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year; and
+
+  - **(d)** the day observed as the anniversary day of the appropriate province
 
   **young parent payment** means a young parent payment payable under Part 5
 
@@ -924,8 +926,7 @@
 - Section 3(1) *work-tested spouse or partner* paragraph (b)(iii)(C): amended, on 15 July 2013, by section 87(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested spouse or partner* paragraph (b)(iii)(C): amended, on 15 July 2013, by section 96(1)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested widow's beneficiary*: repealed, on 15 July 2013, by section 70(9) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 3(1) *working day*: inserted, on 30 June 1993, by section 2(6) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 3(1) *working day* paragraph (aa): inserted, on 1 October 1998, by section 2(4) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 3(1) *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 3(1) *young parent payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *youth payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *youth support payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).

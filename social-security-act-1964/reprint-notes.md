@@ -28,6 +28,8 @@ Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013
 
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16(1)
