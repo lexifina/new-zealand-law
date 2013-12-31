@@ -42,6 +42,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+- **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 > Section 2 *applicant*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
@@ -75,3 +77,5 @@ In this Act, unless the context otherwise requires,—
 > Section 2 *respondent*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 > Section 2 *voting period*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+
+> Section 2 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
