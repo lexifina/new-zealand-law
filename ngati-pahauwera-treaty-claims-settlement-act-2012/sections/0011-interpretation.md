@@ -20,6 +20,8 @@
 
   - **(b)** a day in the period starting on 25 December in a year and ending with the close of 15 January in the following year; and
 
+  - **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(c)** the day observed as the anniversary of the province of Wellington or Hawke's Bay
 
   **commercial redress property** means—
@@ -199,3 +201,7 @@
   - **(a)** in relation to a company, control of the composition of its board of directors; and
 
   - **(b)** in relation to another body, control of the composition of the group that would be its board of directors if the body were a company.
+
+## History
+
+- Section 11(1) *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
