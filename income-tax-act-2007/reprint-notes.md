@@ -33,6 +33,8 @@ Public Finance Amendment Act 2013 (2013 No 50): section 57
 
 Education Amendment Act 2013 (2013 No 34): section 46
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 86, 97, 114, 129, 138
