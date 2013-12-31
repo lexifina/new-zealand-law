@@ -82,6 +82,8 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 - **(2)**
@@ -99,6 +101,7 @@
 - Section 2(1) *enactment* paragraph (a)(ii): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) *official information* paragraph (b): amended, on 1 July 1993, by section 2(1) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): added, on 1 July 1993, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2(4): substituted, on 1 July 1993, by section 2(3) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(5): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

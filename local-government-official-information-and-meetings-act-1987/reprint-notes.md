@@ -24,13 +24,15 @@ Game Animal Council Act 2013 (2013 No 98): section 41(2)
 
 Local Government Official Information and Meetings Amendment Act 2013
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
 Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): section 165
 
-Criminal Disclosure Act 2008 (2008 No 38): section 37
+Criminal Disclosure Act 2008 (2008 No 38): section 37
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): section 18
 
