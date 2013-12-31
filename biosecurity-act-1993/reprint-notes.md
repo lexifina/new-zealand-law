@@ -22,6 +22,8 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Game Animal Council Act 2013 (2013 No 98): section 41(2)
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Biosecurity Law Reform Act 2012 (2012 No 73):
 Part 1
 
