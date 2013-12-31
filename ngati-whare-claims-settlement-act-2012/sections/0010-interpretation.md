@@ -32,13 +32,13 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday and Sunday; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-- **(b)** the days observed as the anniversaries of the provinces of Auckland and Wellington; and
+- **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-- **(c)** Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
+- **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year; and
 
-- **(d)** a day in the period starting on 25 December and ending with the close of 15 January in the following year
+- **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **CNI forests sites** means the following sites:
 
@@ -333,3 +333,7 @@ In this Act, unless the context otherwise requires,—
 **Whirinaki Te Pua-a-Tāne Conservation Park** means the land held under the Conservation Act 1987 and known before 22 May 2009 as the Whirinaki Forest Park
 
 **Whirinaki Plan** means a conservation management plan to which sections 21 to 34 apply.
+
+## History
+
+- Section 10 *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
