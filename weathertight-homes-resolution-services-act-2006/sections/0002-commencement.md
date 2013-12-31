@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 2(2): Weathertight Homes Resolution Services Act 2006 (except sections 1 and 2 and subpart 7 of Part 2) brought into force, on 1 April 2007, by the Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
+- Section 2(2): this Act (except sections 1 and 2 and subpart 7 of Part 2) brought into force, on 1 April 2007, by the Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).

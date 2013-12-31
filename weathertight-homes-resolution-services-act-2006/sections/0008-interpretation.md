@@ -204,6 +204,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
+- **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
 - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
@@ -217,3 +219,4 @@ In this Act, unless the context otherwise requires,—
 - Section 8 *relevant mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *representative* paragraph (c): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
 - Section 8 *unit title complex*: amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
+- Section 8 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
