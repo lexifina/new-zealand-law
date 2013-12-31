@@ -34,7 +34,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Judicature Amendment Act 1985 (1985 No 136)
+### Judicature Amendment Act (No 3) 1985 (1985 No 136)
 
 *Amendment(s) incorporated in the Act(s)*.
 

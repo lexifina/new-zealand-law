@@ -48,14 +48,17 @@ In this Act, unless the context otherwise requires,—
 
 **Supreme Court** and the **Court** mean the Supreme Court of New Zealand established by section 6
 
-**working day** means a day that is not—
+**working day** means a day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-- **(b)** the day observed as anniversary day in Wellington; or
+- **(b)** the day observed as anniversary day in Wellington; and
 
-- **(c)** a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
+- **(c)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
+- **(d)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
 
 ## History
 
 - Section 4 *New Zealand court* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 4 *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

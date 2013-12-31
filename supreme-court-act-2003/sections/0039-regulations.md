@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 39(1)(h): amended, on 1 January 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 39(1)﻿(h): amended, on 1 January 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).

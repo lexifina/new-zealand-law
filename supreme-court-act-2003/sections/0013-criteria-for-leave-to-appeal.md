@@ -14,4 +14,4 @@
 
 - **(4)** The Supreme Court must not give leave to appeal to it against an order made by the Court of Appeal on an interlocutory application unless satisfied that it is necessary in the interests of justice for the Supreme Court to hear and determine the proposed appeal before the proceeding concerned is concluded.
 
-- **(5)** Subsection (2) does not limit the generality of subsection (1); and subsection (3) does not limit the generality of subsection (2)(a).
+- **(5)** Subsection (2) does not limit the generality of subsection (1); and subsection (3) does not limit the generality of subsection (2)﻿(a).

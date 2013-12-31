@@ -1,6 +1,6 @@
 # Section 20: Judges to be Judges of High Court
 
-- **(1)** No person can be appointed as a Judge of the Supreme Court under section 17(1)(b) unless he or she—
+- **(1)** No person can be appointed as a Judge of the Supreme Court under section 17(1)﻿(b) unless he or she—
 
   - **(a)** was a Judge of the High Court (whether sitting in the High Court or the Court of Appeal) immediately before being appointed as a Judge of the Supreme Court; or
 

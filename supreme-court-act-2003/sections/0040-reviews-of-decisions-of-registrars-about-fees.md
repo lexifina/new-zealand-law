@@ -1,6 +1,6 @@
 # Section 40: Reviews of decisions of Registrars about fees
 
-- **(1)** A person aggrieved by a decision of the Registrar or a Deputy Registrar under regulations under section 39(1)(d) may apply to a Judge of the Supreme Court for a review of the decision.
+- **(1)** A person aggrieved by a decision of the Registrar or a Deputy Registrar under regulations under section 39(1)﻿(d) may apply to a Judge of the Supreme Court for a review of the decision.
 
 - **(2)** An application must be made within—
 
