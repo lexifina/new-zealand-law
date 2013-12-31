@@ -6,7 +6,7 @@
 
   - **(b)** an Order in Council made under section 79(1); and
 
-  - **(ba)** an Order in Council made under section 79AA(2); and
+  - **(ba)**
 
   - **(c)** an Order in Council made under section 79A(1) that has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)).
 
@@ -25,7 +25,7 @@
 ## History
 
 - Section 80(1): substituted, on 1 August 2008, by section 49(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 80(1)(ba): inserted, on 29 April 2010, by section 9 of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
+- Section 80(1)(ba): repealed, on 1 January 2014, by section 10(2) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 - Section 80(1A): inserted, on 1 August 2008, by section 49(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(2): amended, on 1 August 2008, by section 49(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 80(3): amended, on 1 August 2008, by section 49(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).

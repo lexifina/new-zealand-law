@@ -46,7 +46,7 @@ Customs and Excise Amendment Act 2011
 
 Limitation Act 2010 (2010 No 110): section 58
 
-Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): sections 8, 9, 10(1)
+Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): sections 8, 9, 10
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
 
