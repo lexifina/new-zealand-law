@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): Postal Services Act 1998 brought into force, on 1 April 1998, by the Postal Services Act Commencement Order 1998 (SR 1998/49).
+- Section 1(2): this Act brought into force, on 1 April 1998, by the Postal Services Act Commencement Order 1998 (SR 1998/49).
