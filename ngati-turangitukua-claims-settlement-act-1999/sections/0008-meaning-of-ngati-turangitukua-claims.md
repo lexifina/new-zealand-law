@@ -22,4 +22,4 @@
 
   **interest** includes any legal or equitable right, title, power, privilege, or benefit
 
-  **loss**, in relation to any of the interests referred to in subsection (1)(a)(ii), includes extinguishment of, diminution of, or adverse effect on, any such interest.
+  **loss**, in relation to any of the interests referred to in subsection (1)﻿(a)﻿(ii), includes extinguishment of, diminution of, or adverse effect on, any such interest.

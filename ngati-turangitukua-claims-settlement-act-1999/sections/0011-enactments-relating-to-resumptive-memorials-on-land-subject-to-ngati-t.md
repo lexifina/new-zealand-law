@@ -12,4 +12,4 @@
 
   - **(e)** Part 3 of the New Zealand Railways Corporation Restructuring Act 1990.
 
-- **(2)** Subsection (1)(c) does not apply to the land comprised in certificate of title 34C/191 (Wellington Registry).
+- **(2)** Subsection (1)﻿(c) does not apply to the land comprised in certificate of title 34C/191 (Wellington Registry).

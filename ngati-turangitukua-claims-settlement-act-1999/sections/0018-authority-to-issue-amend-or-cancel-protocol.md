@@ -1,6 +1,6 @@
 # Section 18: Authority to issue, amend, or cancel protocol
 
-- **(1)** The Crown, acting by and through the Minister of Conservation may, issue a protocol in the form set out in attachment 6.2 of the deed of settlement.
+- **(1)** The Crown, acting by and through the Minister of Conservation, may issue a protocol in the form set out in attachment 6.2 of the deed of settlement.
 
 - **(2)** The Minister of Conservation may amend and cancel the protocol.
 

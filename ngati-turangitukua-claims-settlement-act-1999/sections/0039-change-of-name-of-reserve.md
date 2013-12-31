@@ -10,4 +10,4 @@
 
   - **(b)** changed, to Waikari Recreation Reserve.
 
-- **(4)** The requirements of section 24 and 16(10) of the Reserves Act 1977 are to be treated as having been complied with for the purposes of subsections (3)(a) and (3)(b).
+- **(4)** The requirements of section 24 and 16(10) of the Reserves Act 1977 are to be treated as having been complied with for the purposes of subsections (3)﻿(a) and (3)﻿(b).

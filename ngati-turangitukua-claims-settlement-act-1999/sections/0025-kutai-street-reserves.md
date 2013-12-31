@@ -16,7 +16,7 @@
 
   - **(b)** to avoid doubt, free from a requirement under Part 4A of the Conservation Act 1987 to reserve a marginal strip.
 
-- **(7)** If, at any time and for any reason, the course of the Tongariro River is altered, the right of way referred to in subsection (6)(a), immediately adjacent to the river, is determined by the course of the river.
+- **(7)** If, at any time and for any reason, the course of the Tongariro River is altered, the right of way referred to in subsection (6)﻿(a), immediately adjacent to the river, is determined by the course of the river.
 
 ## History
 

@@ -12,6 +12,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a day in the period commencing with 25 December in any year, and ending with the close of 5 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Auckland
 
 **chief executive** means the chief executive of Land Information New Zealand
@@ -69,3 +71,7 @@ In this Act, unless the context otherwise requires,—
 **Turangitukua Nominees Limited** means a company of that name incorporated under the Companies Act 1993
 
 **Wai 84** means the claim filed in the Waitangi Tribunal relating to the acquisition of the land by the Crown for the construction of the Turangi Township, being the claim to which the Waitangi Tribunal’s Turangi Township Report 1995 and Turangi Township Remedies Report 1998 relate.
+
+## History
+
+- Section 7 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
