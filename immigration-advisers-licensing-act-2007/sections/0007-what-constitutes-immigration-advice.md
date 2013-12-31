@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 7(1)(b)(ii): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)﻿(b)﻿(ii): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 7(2): added, on 7 July 2010, by section 4 of the Immigration Advisers Licensing Amendment Act 2010 (2010 No 67).

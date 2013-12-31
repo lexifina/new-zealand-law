@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 15(1)(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 15(1)(c): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 15(1)(d): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 15(2)(c): added, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 15(1)﻿(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 15(1)﻿(c): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 15(1)﻿(d): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 15(2)﻿(c): added, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

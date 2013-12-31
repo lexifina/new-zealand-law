@@ -8,7 +8,7 @@
 
   - **(c)** in the case of an exemption, is satisfied that the criteria for an exemption are met (including by considering the matters specified in subsection (2), where appropriate).
 
-- **(2)** In assessing whether the criterion for exemption specified in section 12(3)(a)(ii) is met, the Minister must, in respect of the person or class of persons being considered for exemption, have regard (where appropriate) to such matters as—
+- **(2)** In assessing whether the criterion for exemption specified in section 12(3)﻿(a)﻿(ii) is met, the Minister must, in respect of the person or class of persons being considered for exemption, have regard (where appropriate) to such matters as—
 
   - **(a)** obligations to clients:
 

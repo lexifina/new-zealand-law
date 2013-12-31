@@ -2,7 +2,7 @@
 
 The following persons must not be licensed unless the Registrar is satisfied that the nature of the relevant offence or matter is unlikely to adversely affect the person's fitness to provide immigration advice:
 
-- **(a)** a person who has been convicted, whether in New Zealand or in another country, of a crime involving dishonesty, an offence resulting in a term of imprisonment, or an offence against the Fair Trading Act 1986 (or any equivalent law of another country):
+- **(a)** a person who has been convicted, whether in New Zealand or in another country, of a crime involving dishonesty, an offence resulting in a term of imprisonment, or an offence against the Fair Trading Act 1986 (or any equivalent law of another country); or
 
 - **(b)** a person who, under the law of another country,—
 
@@ -14,4 +14,4 @@ The following persons must not be licensed unless the Registrar is satisfied tha
 
   - **(iv)** has been removed or deported from the country; or
 
-- **(c)** a person to whom section 15(1)(a) or (b) has applied in the past.
+- **(c)** a person to whom section 15(1)﻿(a) or (b) has applied in the past.

@@ -4,11 +4,11 @@
 
   - **(a)** in the case of an applicant for a licence or a licensed immigration adviser, the notice or document is—
 
-    - **(i)** delivered to the person at the person's address for service stated in accordance with section 18(c)(ii); or
+    - **(i)** delivered to the person at the person's address for service stated in accordance with section 18(c)﻿(ii); or
 
     - **(ii)** sent by fax or email to the person's fax number or email address, as the case may be, provided for the purpose by the applicant or licensed immigration adviser; or
 
-    - **(iii)** posted in a letter addressed to the person at the person's address for service stated in accordance with section 18(c)(ii); or
+    - **(iii)** posted in a letter addressed to the person at the person's address for service stated in accordance with section 18(c)﻿(ii); or
 
   - **(b)** in any other case, the notice or document is—
 

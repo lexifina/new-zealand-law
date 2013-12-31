@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 69(1)(a): amended, on 1 October 2012, by section 264(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 69(1)(b): amended, on 1 October 2012, by section 264(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 69(1)(c): amended, on 1 October 2012, by section 264(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1)﻿(a): amended, on 1 October 2012, by section 264(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1)﻿(b): amended, on 1 October 2012, by section 264(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1)﻿(c): amended, on 1 October 2012, by section 264(2) of the Search and Surveillance Act 2012 (2012 No 24).

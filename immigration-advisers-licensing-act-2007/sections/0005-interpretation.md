@@ -4,9 +4,9 @@ In this Act, unless the context otherwise requires,—
 
 **Authority** means the Immigration Advisers Authority established by section 34
 
-**category 1 exemptee** means a person exempt from the requirement to be licensed as an immigration adviser under section 12(3)(a)
+**category 1 exemptee** means a person exempt from the requirement to be licensed as an immigration adviser under section 12(3)﻿(a)
 
-**category 2 exemptee** means a person exempt from the requirement to be licensed as an immigration adviser under section 12(3)(b)
+**category 2 exemptee** means a person exempt from the requirement to be licensed as an immigration adviser under section 12(3)﻿(b)
 
 **chief executive** means the chief executive of the Department
 
@@ -18,15 +18,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** recording information on any form, application, request, or claim on behalf and under the direction of another person
 
-**code of conduct** means a code of conduct approved by the Minister under section 37 and published or notified in accordance with section 38(1)(a)
+**code of conduct** means a code of conduct approved by the Minister under section 37 and published or notified in accordance with section 38(1)﻿(a)
 
 **company** has the meaning given to it by section 2(1) of the Companies Act 1993; and includes companies or bodies corporate registered or formed outside New Zealand
 
-**competency standards** means the competency standards approved by the Minister under section 36 and published or notified in accordance with section 38(1)(a)
+**competency standards** means the competency standards approved by the Minister under section 36 and published or notified in accordance with section 38(1)﻿(a)
 
 **Department** means the Department of Labour, or such other department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of this Act
 
-**former licensed immigration adviser** has the meaning given to it by section 44(1)(b)
+**former licensed immigration adviser** has the meaning given to it by section 44(1)﻿(b)
 
 **immigration advice** has the meaning given to it by section 7
 
@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires,—
 
 **register** means the register of immigration advisers established and maintained under section 77
 
-**Registrar** means the officer appointed under section 34(2)(a)
+**Registrar** means the officer appointed under section 34(2)﻿(a)
 
 **settlement services** means all or any of a range of targeted support services provided for migrants, refugees, protected persons, and their families, including services for the purposes of enabling migrants, refugees, protected persons, and their families to settle into the community, learn the language, and find out how to access essential community services
 
@@ -73,6 +73,8 @@ In this Act, unless the context otherwise requires,—
 **working day** means any day other than—
 
 - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+
+- **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
@@ -85,3 +87,4 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *permit*: repealed, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 5 *settlement services*: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 5 *visa*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 5 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

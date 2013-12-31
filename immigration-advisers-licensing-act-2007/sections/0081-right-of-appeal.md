@@ -8,7 +8,7 @@
 
   - **(c)** a decision of the Tribunal to cancel or suspend the person's licence:
 
-  - **(d)** any other decision of the Tribunal imposing on the person a sanction of a kind referred to in section 51(1)(a) to (i):
+  - **(d)** any other decision of the Tribunal imposing on the person a sanction of a kind referred to in section 51(1)﻿(a) to (i):
 
   - **(e)** a decision of the Tribunal to reject an appeal under section 55.
 

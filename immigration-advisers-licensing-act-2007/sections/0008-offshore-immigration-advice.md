@@ -8,4 +8,4 @@
 
   - **(b)** such a person will not be treated as committing an offence under this Act by reason only of providing immigration advice outside New Zealand before that date without being licensed.
 
-- **(3)** A person to whom subsection (2) applies may however apply for and be granted a licence at any time after the date that is 1 year after the day on which this Act receives the Royal assent, if the person chooses to apply.
+- **(3)** A person to whom subsection (2) applies may however apply for, and be granted, a licence at any time after the date that is 1 year after the day on which this Act receives the Royal assent, if the person chooses to apply.

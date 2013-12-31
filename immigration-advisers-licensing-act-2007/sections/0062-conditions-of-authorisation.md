@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 62(3)(c): amended, on 1 October 2012, by section 264(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 62(3)﻿(c): amended, on 1 October 2012, by section 264(1) of the Search and Surveillance Act 2012 (2012 No 24).

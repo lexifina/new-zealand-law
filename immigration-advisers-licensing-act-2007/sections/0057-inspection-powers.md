@@ -18,7 +18,7 @@
 
   - **(e)** retain documents referred to in paragraph (c), if there are grounds for believing that they are evidence of the commission of an offence.
 
-- **(2)** If a requirement is made of a person under subsection (1)(c), the person must immediately comply with that requirement.
+- **(2)** If a requirement is made of a person under subsection (1)﻿(c), the person must immediately comply with that requirement.
 
 - **(3)** The provisions of subparts 1, 5, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
 

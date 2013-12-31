@@ -12,4 +12,4 @@
 
   - **(e)** the person has died.
 
-- **(2)** A licence is cancelled if the Tribunal has determined to impose on the licensee the sanction of cancellation of the licence in accordance with section 51(1)(d).
+- **(2)** A licence is cancelled if the Tribunal has determined to impose on the licensee the sanction of cancellation of the licence in accordance with section 51(1)﻿(d).

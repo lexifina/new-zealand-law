@@ -4,8 +4,8 @@
 
 - **(2)** Before referring a complaint to the Tribunal, the Registrar must—
 
-  - **(a)** notify the person complained of in writing of the complaint; and
+  - **(a)** notify the person complained of, in writing, of the complaint; and
 
   - **(b)** give both the complainant (if any) and the person complained about a reasonable opportunity to make a written statement or explanation in relation to the complaint.
 
-- **(3)** The notice required by subsection (2)(a) must identify the complainant (if any), unless the Registrar considers that exceptional circumstances justify the withholding of the complainant's identity.
+- **(3)** The notice required by subsection (2)﻿(a) must identify the complainant (if any), unless the Registrar considers that exceptional circumstances justify the withholding of the complainant's identity.

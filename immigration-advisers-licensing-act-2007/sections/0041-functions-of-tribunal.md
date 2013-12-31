@@ -10,4 +10,4 @@ The functions of the Tribunal are—
 
   - **(i)** a decision of the Registrar to cancel the licence of an immigration adviser under section 27; or
 
-  - **(ii)** a determination by the Registrar to reject a complaint under section 45(1)(b) or (c) as not disclosing a ground of complaint, or as being trivial or inconsequential.
+  - **(ii)** a determination by the Registrar to reject a complaint under section 45(1)﻿(b) or (c) as not disclosing a ground of complaint, or as being trivial or inconsequential.

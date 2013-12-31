@@ -8,13 +8,13 @@
 
   - **(b)** in accordance with subsection (8).
 
-- **(3)** The Registrar must not enter into an agreement under subsection (2)(a) unless satisfied that its purpose is to help the Authority carry out its functions under this Act, or to help the person, agency, or body carry out its functions relating to—
+- **(3)** The Registrar must not enter into an agreement under subsection (2)﻿(a) unless satisfied that its purpose is to help the Authority carry out its functions under this Act, or to help the person, agency, or body carry out its functions relating to—
 
   - **(a)** the registration or regulation of immigration advisers; or
 
   - **(b)** the taking of any investigative, disciplinary, or enforcement action against immigration advisers.
 
-- **(4)** An agreement under subsection (2)(a)—
+- **(4)** An agreement under subsection (2)﻿(a)—
 
   - **(a)** must be in writing; and
 
@@ -46,17 +46,17 @@
 
   - **(d)** as soon as practicable after conducting a review required to be undertaken under paragraph (c), must report the result to the Privacy Commissioner.
 
-- **(6)** The Privacy Commissioner must not require the Registrar to undertake a review of an agreement under subsection (5)(c) within 12 months of last doing so.
+- **(6)** The Privacy Commissioner must not require the Registrar to undertake a review of an agreement under subsection (5)﻿(c) within 12 months of last doing so.
 
 - **(7)** This section does not limit the general powers of the Registrar or the Authority to enter into agreements not related to the disclosure of personal information with any overseas agency, body, or person.
 
-- **(8)** The Registrar may disclose personal information to an overseas agency, body, or person without a written agreement under subsection (2)(a) if—
+- **(8)** The Registrar may disclose personal information to an overseas agency, body, or person without a written agreement under subsection (2)﻿(a) if—
 
   - **(a)** the functions of the agency, body, or person include the regulation of immigration advisers; and
 
   - **(b)** the personal information is disclosed subject to conditions stating the use the agency, body, or person may make of it and either—
 
-    - **(i)** that the agency, body, or person must not disclose it to any other agency, body or person; or
+    - **(i)** that the agency, body, or person must not disclose it to any other agency, body, or person; or
 
     - **(ii)** the other agencies, bodies, or persons to which the agency, body, or person may disclose any of it, and the extent to which and conditions subject to which the agency, body, or person may do so; and
 
@@ -80,7 +80,7 @@
 
   - **(b)** if a person is licensed, whether the person has been granted a full licence, a limited licence, or a provisional licence, and the details of the licence:
 
-  - **(c)** if a person is not licensed—
+  - **(c)** if a person is not licensed,—
 
     - **(i)** whether the person is prohibited from being licensed and the reason for any such prohibition:
 

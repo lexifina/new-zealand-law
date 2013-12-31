@@ -8,4 +8,4 @@
 
   - **(a)** specify when and how any levy is to be paid:
 
-  - **(b)** provide for the waiver of or exemption from levies, in whole or in part.
+  - **(b)** provide for the waiver of, or exemption from, levies, in whole or in part.

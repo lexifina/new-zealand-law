@@ -20,8 +20,8 @@
 
   - **(b)** file the complaint with the Tribunal under section 48.
 
-- **(5)** If the Registrar makes a determination of any of the kinds referred to in subsection (1)(a) to (c), the Registrar must—
+- **(5)** If the Registrar makes a determination of any of the kinds referred to in subsection (1)﻿(a) to (c), the Registrar must—
 
   - **(a)** notify the complainant of the relevant determination in writing; and
 
-  - **(b)** in the case of a determination under subsection (1)(b) or (c), notify the complainant of the right to appeal to the Tribunal under section 54.
+  - **(b)** in the case of a determination under subsection (1)﻿(b) or (c), notify the complainant of the right to appeal to the Tribunal under section 54.

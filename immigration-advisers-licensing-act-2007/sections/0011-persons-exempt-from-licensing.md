@@ -31,4 +31,4 @@ The following persons are exempt from the requirement to be licensed:
 ## History
 
 - Section 11(h): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 11(h)(ii): substituted, on 25 February 2011, by regulation 3 of the Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (SR 2011/19).
+- Section 11(h)﻿(ii): substituted, on 25 February 2011, by regulation 3 of the Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (SR 2011/19).

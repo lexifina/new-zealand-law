@@ -24,6 +24,6 @@
 
 - **(3)** A person subject to a sanction under this section has the right to appeal, under section 81, the Tribunal's decision to impose the sanction.
 
-- **(4)** If an immigration adviser fails to demonstrate, to the satisfaction of the Registrar, compliance with a requirement imposed under subsection (1)(b), the adviser's licence is deemed to be cancelled at the end of the specified period.
+- **(4)** If an immigration adviser fails to demonstrate, to the satisfaction of the Registrar, compliance with a requirement imposed under subsection (1)﻿(b), the adviser's licence is deemed to be cancelled at the end of the specified period.
 
-- **(5)** Any payment ordered by the Tribunal under subsection (1)(f) or (g) may be recovered as a debt due to the Crown.
+- **(5)** Any payment ordered by the Tribunal under subsection (1)﻿(f) or (g) may be recovered as a debt due to the Crown.
