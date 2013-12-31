@@ -18,6 +18,8 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** a day in the period commencing on 25 December in any year and ending on the close of 15 January in the following year; and
 
+- **(ba)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
 - **(c)** the days observed as the anniversaries of the provinces of Auckland and Wellington
 
 **coastal marine area** has the meaning given in section 2(1) of the Resource Management Act 1991
@@ -247,3 +249,7 @@ In this Act, unless the context requires another meaning,—
 **Waingake Road property** means the property situated at 1858 Waingake Road, Waingake and described in Part 3 of the property redress schedule
 
 **Wharerata Forest** means the licensed land described in Part 3 of the property redress schedule.
+
+## History
+
+- Section 10 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
