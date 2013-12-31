@@ -46,7 +46,7 @@
 
       - **(D)** Wai 501 (Tarawera Forest Claim No 2):
 
-      - **(E)** Wai 819 (Waiohau Block No 2 and Rangitaiki Block No 38):
+      - **(E)** Wai 819 (Waiohau Block No 2 and Rangitaiki Block No 38):
 
       - **(F)** Wai 1001 (Whakatāne Township Flooding claim); but
 
