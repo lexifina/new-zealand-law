@@ -594,6 +594,8 @@
 
   - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.
 
 - **(1A)** References to **this Act** include references to rules and regulations made under this Act.
@@ -701,5 +703,6 @@
 - Section 2(1) *territorial sea of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *total allowable commercial catch*: amended, on 23 June 1998, by section 2(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) *transaction* paragraph (b): substituted, on 26 May 2001, by section 3(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1A): inserted, on 19 March 2004, by section 5 of the Fisheries Amendment Act 2004 (2004 No 6).
 - Section 2(4): added, on 1 October 2004, by section 3(9) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
