@@ -246,6 +246,8 @@
 
   - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
+  - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
   - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
   - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
@@ -290,3 +292,4 @@
 - Section 6(1) *used motor vehicle* paragraph (a)(i)(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

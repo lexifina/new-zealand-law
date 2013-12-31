@@ -20,6 +20,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
+Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
+
 Search and Surveillance Act 2012 (2012 No 24): section 284
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
