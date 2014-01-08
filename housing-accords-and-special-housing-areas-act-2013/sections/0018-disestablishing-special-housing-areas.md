@@ -1,8 +1,8 @@
 # Section 18: Disestablishing special housing areas
 
-- **(1)** Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+- **(1)** Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
 
-- **(2)** An Order in Council revoking an order made under section 16 may only be made before the close of 16 September 2016 on the recommendation of the Minister.
+- **(2)** An Order in Council revoking an order made under section 16 may only be made before the close of 16 September 2016 on the recommendation of the Minister.
 
 - **(3)** The Minister must, and may only, recommend the making of a revocation order under subsection (2) if—
 

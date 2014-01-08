@@ -62,6 +62,6 @@
 
   **unitary authority** has the same meaning as in section 5(1) of the Local Government Act 2002.
 
-- **(2)** Every reference in this Act to the Resource Management Act 1991 or to regulations made under that Act must be read as a reference to that Act or the regulations made under that Act as in force on 4 September 2013, unless otherwise provided in regulations made under section 91.
+- **(2)** Every reference in this Act to the Resource Management Act 1991 or to regulations made under that Act must be read as a reference to that Act or the regulations made under that Act as in force on 4 September 2013, unless otherwise provided in regulations made under section 91.
 
 - **(3)** Unless the context requires another meaning, terms and expressions used and not defined in this Act, but defined in the Resource Management Act 1991, have the same meaning as in that Act (including, without limitation, consent authority, designation, infrastructure, local authority, plan, public notice, requiring authority, resource consent, subdivision consent, and survey plan).
