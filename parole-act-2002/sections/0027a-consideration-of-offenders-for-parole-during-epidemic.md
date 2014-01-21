@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 27A: inserted, on 19 December 2006, by section 6 of the Parole Amendment Act 2006 (2006 No 88).
+- Section 27A: inserted, on 19 December 2006, by section 6 of the Parole Amendment Act 2006 (2006 No 88).

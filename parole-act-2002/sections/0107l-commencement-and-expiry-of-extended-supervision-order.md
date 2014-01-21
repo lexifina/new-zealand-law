@@ -6,6 +6,12 @@
 
   - **(b)** if the order is made at any other time, on the date specified in the order.
 
+- **(1A)** If an offender is released early under section 52 and the offender is subject to an extended supervision order made in the circumstances described in subsection (1)(a), then—
+
+  - **(a)** the extended supervision conditions and any special conditions (including any special conditions imposed under section 107IA) come into force on the offender's actual release date; but
+
+  - **(b)** time does not begin to run on the order until the offender's statutory release date.
+
 - **(2)** Any standard release conditions to which the offender is subject when the extended supervision order comes into force are discharged.
 
 - **(2A)** Any special conditions (including any special conditions imposed under section 107IA) to which the offender is subject when an extended supervision order comes into force continue in force—
@@ -26,5 +32,6 @@
 
 - Section 107L: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107L(1)(a): amended, on 1 October 2007, by section 63(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(1A): inserted, on 22 January 2014, by section 56 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 107L(2): substituted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107L(2A): inserted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).

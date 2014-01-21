@@ -12,7 +12,7 @@
 
   - **(a)** in the case of an offender who is subject to 1 or more determinate sentences, for the period that the Board specifies; and
 
-  - **(b)** in the case of an offender who is subject to an indeterminate sentence, for the rest of the offender's life.
+  - **(b)** in the case of an offender who is subject to an indeterminate sentence, for the rest of the offender's life, unless the release conditions are varied or discharged by the Board under section 58.
 
 - **(4)** The period that the Board specifies under subsection (3)(a) may not be less than 6 months and may not extend for more than 6 months after the offender's statutory release date.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 29: substituted, on 1 October 2007, by section 18 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29(3)(b): amended, on 22 January 2014, by section 49 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).

@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 63(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 63(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 63(1): amended, on 7 July 2004, by section 24 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 63(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 63(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 63(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 63(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

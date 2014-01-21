@@ -30,6 +30,12 @@
 
 - **(6)** Sections 57 and 58 apply, with any necessary modifications, to any action taken under subsection (5)(a) or (b).
 
+- **(6A)** Sections 63 and 65 to 66A apply, with any necessary modifications, in respect of an order made under subsection (5)(c) as if—
+
+  - **(a)** the order were an interim recall order made under section 62; and
+
+  - **(b)** a recall application had been made.
+
 - **(7)** In this section, **specified period**, in relation to an offender released from detention, means a period of—
 
   - **(a)** 12 months from the date of release, if the offender is released on parole or compassionate release:
@@ -39,3 +45,4 @@
 ## History
 
 - Section 29B: inserted, on 1 October 2007, by section 19 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29B(6A): inserted, on 22 January 2014, by section 50 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).

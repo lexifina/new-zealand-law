@@ -10,7 +10,7 @@
 
 - **(2AA)** Despite subsection (2)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
-- **(2A)** Subsection (2) applies to an offender in respect of whom an extended supervision order is made, in order to ensure that, if the offender is released early under section 52, he or she will be subject to release conditions before the extended supervision order comes into force.
+- **(2A)** If an offender in respect of whom an extended supervision order is made is released at his or her statutory release date, or released early under section 52, the Board may impose special conditions, the duration of which are determined by section 107L(2A).
 
 - **(3)** If an offender who is subject to a long-term sentence is, while not on parole or compassionate release, sentenced within the year preceding his or her statutory release date to a short-term sentence whose release date is after that statutory release date, then, if the offender is released at the release date of the short-term sentence, that release date must be treated as if it were the release date of a long-term sentence.
 
@@ -23,5 +23,5 @@
 ## History
 
 - Section 18(2AA): inserted, on 1 October 2007, by section 14 of the Parole Amendment Act 2007 (2007 No 28).
-- Section 18(2A): inserted, on 7 July 2004, by section 7 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 18(2A): replaced, on 22 January 2014, by section 48 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 18(4): added, on 3 April 2009, by section 37 of the Corrections Amendment Act 2009 (2009 No 3).

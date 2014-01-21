@@ -75,7 +75,7 @@
 - [Section 33: Residential restrictions](sections/0033-residential-restrictions.md)
 - [Section 34: Prior report on suitability of residential restrictions](sections/0034-prior-report-on-suitability-of-residential-restrictions.md)
 - [Section 35: Residential restrictions only to be imposed if residence suitable and occupants consent](sections/0035-residential-restrictions-only-to-be-imposed-if-residence-suitable-and.md)
-- [Section 36: Detention conditions](sections/0036-detention-conditions.md) *(repealed)*
+- [Section 36: Chief executive may approve alternative residence pending determination of application for variation of residential restrictions](sections/0036-chief-executive-may-approve-alternative-residence-pending-determinatio.md)
 - [Section 37: Expiry and revocation of direction for home detention](sections/0037-expiry-and-revocation-of-direction-for-home-detention.md) *(repealed)*
 - [Section 38: Residential restrictions do not affect entitlements under Social Security Act 1964](sections/0038-residential-restrictions-do-not-affect-entitlements-under-social-secur.md)
 - [Section 39: When detention conditions suspended or cancelled](sections/0039-when-detention-conditions-suspended-or-cancelled.md) *(repealed)*

@@ -8,7 +8,10 @@
 
 - **(4)** When a probation officer applies for the variation or discharge of a condition, the probation officer may suspend the condition until the application is determined.
 
+- **(5)** Subsection (4) does not apply to an application for variation or discharge of standard release conditions imposed on an offender who is subject to an indeterminate sentence.
+
 ## History
 
 - Section 56(1): amended, on 1 October 2007, by section 34(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 56(2): amended, on 1 October 2007, by section 34(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 56(5): inserted, on 22 January 2014, by section 53 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).

@@ -26,6 +26,12 @@
 
   - **(f)** conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions, or conditions of an extended supervision order, that relate to the whereabouts of the offender.
 
+- **(3A)** If the Board imposes on an offender special conditions relating to residential restrictions (specified under subsection (3)(ab)),—
+
+  - **(a)** the offender's probation officer must define the area of the residence specified under section 33(2)(a) within which the offender must remain and show that area to the offender and advise every relevant occupant (as defined in section 34(4)) of the residence of that area; and
+
+  - **(b)** the offender must remain within that area.
+
 - **(4)** No offender may be made subject to a special condition that requires the offender to take prescription medication unless the offender—
 
   - **(a)** has been fully advised, by a person who is qualified to prescribe that medication, about the nature and likely or intended effect of the medication and any known risks; and
@@ -40,3 +46,4 @@
 - Section 15(3)(ab): inserted, on 1 October 2007, by section 11(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15(3)(e): added, on 7 July 2004, by section 5 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 15(3)(f): added, on 7 July 2004, by section 5 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15(3A): inserted, on 22 January 2014, by section 47 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
