@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1 heading: amended, on 1 July 2013, by section 7(1) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 1 heading: amended, on 1 July 2013, by section 7(1) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

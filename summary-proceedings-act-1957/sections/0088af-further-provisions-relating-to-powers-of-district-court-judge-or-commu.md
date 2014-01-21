@@ -11,4 +11,4 @@
 ## History
 
 - Section 88AF: inserted, on 13 February 2012, by section 25 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 88AF(1): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 88AF(1): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

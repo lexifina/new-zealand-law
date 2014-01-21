@@ -23,5 +23,5 @@
 ## History
 
 - Section 208: replaced, on 9 October 2006, by section 29 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 208(1)(a): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 208(1)(a): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 208(1)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

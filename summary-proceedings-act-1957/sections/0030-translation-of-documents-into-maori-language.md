@@ -4,5 +4,5 @@ Where a document is served on any person who is a Maori within the meaning of Te
 
 ## History
 
-- Section 30: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 30: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 30: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

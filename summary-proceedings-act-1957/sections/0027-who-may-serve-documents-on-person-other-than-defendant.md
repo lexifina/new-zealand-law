@@ -4,4 +4,4 @@ Every summons calling on any person to appear as a witness, and every other docu
 
 ## History
 
-- Section 27: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 27: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

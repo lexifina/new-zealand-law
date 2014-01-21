@@ -153,8 +153,8 @@
 ## History
 
 - Section 21: replaced, on 1 November 1987, by section 5 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 21 heading: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 21(1)(a): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21 heading: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(1)(a): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(1)(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2): amended, on 9 October 2006, by section 5(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2AA): inserted, on 9 October 2006, by section 5(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -174,10 +174,10 @@
 - Section 21(4B): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4C): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5): replaced, on 1 August 2012, by section 5(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 21(5): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(5): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(5A): replaced, on 1 August 2012, by section 5(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 21(5A): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(5A): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(5AB): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5B): inserted, on 1 November 1998, by section 3(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 21(8)(d): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(8)(d): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(13): inserted, on 1 November 1998, by section 3(3) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

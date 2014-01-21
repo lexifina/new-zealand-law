@@ -50,8 +50,9 @@
 
 - **(8)** Subsection (7) is subject to section 83.
 
-- **(9)** Section 19 of the Sentencing Act 2002 applies if a defendant is already undergoing a sentence or is about to be sentenced for another offence at the time that a District Court Judge is considering the sentence for the defendant for non-payment of 1 or more fines under this Part.
+- **(9)** Sections 19 and 20A of the Sentencing Act 2002 apply if a defendant is already undergoing a sentence or is about to be sentenced for another offence at the time that a District Court Judge is considering the sentence for the defendant for non-payment of 1 or more fines under this Part.
 
 ## History
 
 - Section 106E: replaced, on 13 February 2012, by section 40 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106E(9): amended, on 22 January 2014, by section 60 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).

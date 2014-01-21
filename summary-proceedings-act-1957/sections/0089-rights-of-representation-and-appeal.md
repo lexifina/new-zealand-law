@@ -10,5 +10,5 @@
 
 - Section 89: replaced, on 30 June 1998, by section 22(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 89(1): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 89(2): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 89(3): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 89(2): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 89(3): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

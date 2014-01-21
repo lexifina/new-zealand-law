@@ -4,4 +4,4 @@ Unless otherwise stated in section 78B or Part 3, the provisions of the Criminal
 
 ## History
 
-- Section 106H: inserted, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 106H: inserted, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

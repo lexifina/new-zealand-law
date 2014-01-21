@@ -28,10 +28,10 @@
 
 ## History
 
-- Section 24(1)(c): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 24(1)(c): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 24(1)(c): amended, on 1 April 1985, by section 3(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 24(1)(d): replaced, on 1 August 2012, by section 7 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 24(1)(d): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 24(1)(d): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 24(1)(e): inserted, on 1 August 2012, by section 7 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 24(1) proviso: amended, on 30 June 1998, by section 8 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 24(1) proviso: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

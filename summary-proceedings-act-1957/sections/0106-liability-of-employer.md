@@ -24,4 +24,4 @@
 - Section 106(1)(b): amended, on 9 October 2006, by section 23 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 106(4): replaced, on 13 February 2012, by section 37 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 106(4A): inserted, on 13 February 2012, by section 37 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 106(6): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 106(6): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

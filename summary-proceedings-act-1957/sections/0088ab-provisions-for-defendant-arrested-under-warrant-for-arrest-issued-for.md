@@ -13,5 +13,5 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 ## History
 
 - Section 88AB: inserted, on 13 February 2012, by section 25 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 88AB(c): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 88AB(c): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 88AB(d): replaced, on 4 September 2013, by section 45(2) of the Bail Amendment Act 2013 (2013 No 66).

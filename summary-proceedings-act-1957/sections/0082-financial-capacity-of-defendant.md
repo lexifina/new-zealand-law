@@ -7,4 +7,4 @@
 ## History
 
 - Section 82: replaced, on 13 February 2012, by section 14 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 82(1): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 82(1): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
