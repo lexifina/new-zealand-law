@@ -12,4 +12,5 @@
 
 ## History
 
-- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and the Schedule (except the items relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by the Legislation Act Commencement Order 2013 (SR 2013/242).
+- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and the Schedule (except the item relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by the Legislation Act Commencement Order 2013 (SR 2013/242).
+- Section 2(2)(a): the item relating to the Biosecurity Act 1993 in the Schedule brought into force, on 1 February 2014, by the Legislation Act Commencement Order (No 2) 2013 (SR 2013/479).

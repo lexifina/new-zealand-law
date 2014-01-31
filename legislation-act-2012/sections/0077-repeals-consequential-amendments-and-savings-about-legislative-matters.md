@@ -1,8 +1,8 @@
 # Section 77: Repeals, consequential amendments, and savings about legislative matters
 
-- **(1)** The Statutes Drafting and Compilation Act 1920 (1920 No 46) is repealed.
+- **(1)** The Statutes Drafting and Compilation Act 1920 (1920 No 46) is repealed.
 
-- **(2)** The Acts and Regulations Publication Act 1989 (1989 No 142) and the Regulations (Disallowance) Act 1989 (1989 No 143) are repealed.
+- **(2)** The Acts and Regulations Publication Act 1989 (1989 No 142) and the Regulations (Disallowance) Act 1989 (1989 No 143) are repealed.
 
 - **(3)** The Acts specified in the Schedule are amended in the manner indicated in that schedule.
 
