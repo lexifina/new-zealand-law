@@ -54,4 +54,4 @@
 - Section 157(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(7): amended, on 18 September 2012, by section 67(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(7): amended, on 22 April 2010, by section 5 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 157(7): amended, on 7 May 1999, by section 3 of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 157(7): amended, on 7 May 1999, by section 3 of the Biosecurity Amendment Act 1999 (1999 No 29).

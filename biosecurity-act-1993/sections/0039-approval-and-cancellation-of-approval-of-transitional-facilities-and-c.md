@@ -49,9 +49,9 @@
 - Section 39(1): replaced, on 18 September 2012, by section 33(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(1A): inserted, on 18 September 2012, by section 33(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(2): amended, on 18 September 2012, by section 33(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 39(2A): inserted, on 29 July 1998, by section 131(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 39(3): amended, on 29 July 1998, by section 131(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 39(3): amended, on 29 July 1998, by section 131(1)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(2A): inserted, on 29 July 1998, by section 131(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3): amended, on 29 July 1998, by section 131(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 39(3): amended, on 29 July 1998, by section 131(1)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3A): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(3B): inserted, on 18 September 2012, by section 33(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(7): amended, on 18 September 2012, by section 33(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).

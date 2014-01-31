@@ -9,6 +9,6 @@
 ## History
 
 - Section 104: substituted, on 26 November 1997, by section 69 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 104(1): amended, on 8 July 2003, by section 14(a) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 104(1): amended, on 8 July 2003, by section 14(b) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 104(3): amended, on 8 July 2003, by section 14(c) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 104(1): amended, on 8 July 2003, by section 14(a) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 104(1): amended, on 8 July 2003, by section 14(b) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 104(3): amended, on 8 July 2003, by section 14(c) of the Biosecurity Amendment Act 2003 (2003 No 38).

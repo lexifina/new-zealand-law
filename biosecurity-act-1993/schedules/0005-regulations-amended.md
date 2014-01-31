@@ -4,4 +4,4 @@
 
 ### Meat Regulations 1969 (SR 1969/192)
 
-*Amendment(s) incorporated in the regulation(s).*
+*Amendment(s) incorporated in the regulations.*

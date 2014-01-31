@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 44: substituted, on 8 July 2003, by section 6 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 44: substituted, on 8 July 2003, by section 6 of the Biosecurity Amendment Act 2003 (2003 No 38).

@@ -11,6 +11,6 @@
 ## History
 
 - Section 102(1): substituted, on 26 November 1997, by section 67 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 102(1A): inserted, on 8 July 2003, by section 12 of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 102(2): amended, on 27 March 2008, by section 4 of the Biosecurity Amendment Act 2008 (2008 No 6).
+- Section 102(1A): inserted, on 8 July 2003, by section 12 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 102(2): amended, on 27 March 2008, by section 4 of the Biosecurity Amendment Act 2008 (2008 No 6).
 - Section 102(3): added, on 15 December 2005, by section 4 of the Biosecurity Amendment Act 2005 (2005 No 91).

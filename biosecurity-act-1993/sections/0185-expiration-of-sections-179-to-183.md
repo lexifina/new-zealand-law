@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 185: substituted, on 27 June 1996, pursuant to regulation 5(3) of the Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123).
+- Section 185: substituted, on 27 June 1996, pursuant to regulation 5(3) of the Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123).

@@ -19,4 +19,4 @@
 ## History
 
 - Section 11: substituted, on 26 November 1997, by section 7 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 11(2): amended, on 7 May 1999, by section 2 of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 11(2): amended, on 7 May 1999, by section 2 of the Biosecurity Amendment Act 1999 (1999 No 29).

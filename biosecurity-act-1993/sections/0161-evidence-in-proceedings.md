@@ -82,5 +82,5 @@
 - Section 161(2)(d)(ii): amended, on 18 September 2012, by section 72(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(e)(ii): amended, on 18 September 2012, by section 72(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(f): amended, on 18 September 2012, by section 72(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 161(2)(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 161(2)(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 161(2)(j): inserted, on 18 September 2012, by section 72(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).

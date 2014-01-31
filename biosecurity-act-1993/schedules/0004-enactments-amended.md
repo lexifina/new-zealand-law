@@ -2,11 +2,11 @@
 
 *Made under s 168(1)*
 
-### Animal Remedies Act 1967 (1967 No 51) (RS Vol 21, p 11)
+### Animal Remedies Act 1967 (1967 No 51) (RS Vol 21, p 11)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Animals Act 1967 (1967 No 50) (RS Vol 21, p 73)
+### Animals Act 1967 (1967 No 50) (RS Vol 21, p 73)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -18,7 +18,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
+### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -26,7 +26,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -38,7 +38,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
+### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -50,6 +50,6 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Wildlife Act 1953 (1953 No 31) (RS Vol 7, p 819)
+### Wildlife Act 1953 (1953 No 31) (RS Vol 7, p 819)
 
 *Amendment(s) incorporated in the Act(s).*

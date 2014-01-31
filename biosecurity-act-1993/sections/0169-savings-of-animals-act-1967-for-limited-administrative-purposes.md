@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 169: repealed, on 29 July 1998, by section 133 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 169: repealed, on 29 July 1998, by section 133 of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -35,4 +35,4 @@
 - Section 130(1): substituted, on 26 November 1997, by section 89(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(2): amended, on 26 November 1997, by section 89(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 130(4A): inserted, on 26 November 1997, by section 89(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 130(5): substituted, on 8 July 2003, by section 22 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 130(5): substituted, on 8 July 2003, by section 22 of the Biosecurity Amendment Act 2003 (2003 No 38).

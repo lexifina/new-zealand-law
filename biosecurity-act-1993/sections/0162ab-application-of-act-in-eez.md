@@ -14,7 +14,7 @@
 
   - **(b)** instruments under this Act that apply generally for which the modified provision is the parent provision.
 
-- **(3)** A provision in this Act that applies in the EEZ must be interpreted in a way that preserves the rights of other states, including the freedoms of navigation and overflight, as set out in the United Nations Convention on the Law of the Sea of 10 December 1982.
+- **(3)** A provision in this Act that applies in the EEZ must be interpreted in a way that preserves the rights of other states, including the freedoms of navigation and overflight, as set out in the United Nations Convention on the Law of the Sea of 10 December 1982.
 
 ## History
 

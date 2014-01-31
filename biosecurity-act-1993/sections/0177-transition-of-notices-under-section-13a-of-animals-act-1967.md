@@ -4,4 +4,4 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 ## History
 
-- Section 177: amended, on 1 October 1993, by section 4 of the Biosecurity Amendment Act 1993 (1993 No 129).
+- Section 177: amended, on 1 October 1993, by section 4 of the Biosecurity Amendment Act 1993 (1993 No 129).

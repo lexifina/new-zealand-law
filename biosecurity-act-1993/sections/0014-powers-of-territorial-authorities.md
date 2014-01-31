@@ -38,10 +38,10 @@ Every territorial authority has power to—
 
 - Section 14(b): amended, on 18 September 2012, by section 15(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(c): amended, on 18 September 2012, by section 15(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 14(d): substituted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(d): substituted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 14(d)(i): amended, on 18 September 2012, by section 15(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(d)(ii): amended, on 18 September 2012, by section 15(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 14(da): inserted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
+- Section 14(da): inserted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 14(da): amended, on 18 September 2012, by section 15(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 14(da): amended, on 18 September 2012, by section 15(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 14(db): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(db): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

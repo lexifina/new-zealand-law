@@ -30,12 +30,9 @@
 
 - **(6)** A levy order may be made from time to time.
 
-- **(7)** The order—
-
-  - **(a)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989; and
-
-  - **(b)** is a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(7)** The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 100L: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100L(7): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -33,7 +33,7 @@
 - Section 126(1): amended, on 18 September 2012, by section 53(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 126(2)(a): amended, on 18 September 2012, by section 53(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 126(2)(b): amended, on 18 September 2012, by section 53(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 126(2)(c): amended, on 8 July 2003, by section 21(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 126(2)(c): amended, on 8 July 2003, by section 21(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 126(3)(a): amended, on 18 September 2012, by section 53(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 126(3)(b)(ii): amended, on 8 July 2003, by section 21(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 126(3)(b)(ii): amended, on 8 July 2003, by section 21(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 126(6): amended, on 18 September 2012, by section 53(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).

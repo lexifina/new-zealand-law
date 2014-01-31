@@ -77,13 +77,13 @@
 
 ## History
 
-- Section 159A: inserted, on 7 May 1999, by section 4 of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 159A: inserted, on 7 May 1999, by section 4 of the Biosecurity Amendment Act 1999 (1999 No 29).
 - Section 159A heading: substituted, on 22 April 2010, by section 7(1) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(1): replaced, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159A(1B): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(4)(b): substituted, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 159A(6): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 159A(7): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 159A(8): repealed, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(6): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(7): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(8): repealed, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

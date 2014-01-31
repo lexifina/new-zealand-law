@@ -45,6 +45,6 @@
 ## History
 
 - Section 114A: inserted, on 26 November 1997, by section 78 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 114A(5): amended, on 8 July 2003, by section 18(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 114A(6): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 114A(7): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(5): amended, on 8 July 2003, by section 18(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(6): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(7): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

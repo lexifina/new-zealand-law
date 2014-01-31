@@ -44,12 +44,9 @@
 
   - **(e)** extensions of the period of an exemption must be notified in the *Gazette*.
 
-- **(9)** Exemptions—
-
-  - **(a)** are regulations for the purposes of the Regulations (Disallowance) Act 1989; and
-
-  - **(b)** are not regulations for the purposes of the Acts and Regulations Publication Act 1989.
+- **(9)** An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 67: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 67(9): replaced, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).

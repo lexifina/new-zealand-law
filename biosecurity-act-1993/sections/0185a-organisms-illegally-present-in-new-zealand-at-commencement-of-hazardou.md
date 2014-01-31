@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 185A: added, on 29 July 1998, by section 129 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 185A(4): added, on 29 July 1998, by section 4 of the Biosecurity (Rabbit Calicivirus) Amendment Act 1998 (1998 No 12).
+- Section 185A: added, on 29 July 1998, by section 129 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 185A(4): added, on 29 July 1998, by section 4 of the Biosecurity (Rabbit Calicivirus) Amendment Act 1998 (1998 No 12).

@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 28A: inserted, on 29 July 1998, by section 130 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 28A: inserted, on 29 July 1998, by section 130 of the Biosecurity Amendment Act 1997 (1997 No 89).
