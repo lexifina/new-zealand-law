@@ -28,6 +28,8 @@
 
 - **(4A)** The power to prescribe, or provide for the fixing of, fees and charges in respect of any matter under this Act includes the power to prescribe, or provide for the fixing of, fees or charges, or both, in respect of any matter.
 
+- **(4B)** Nothing in this section or in section 100 authorises the making of regulations prescribing charges in relation to traveller processing to which the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies.
+
 - **(5)** For the purposes of this section, the expressions **airport** and **airport authority** shall have the same meaning as in the Airport Authorities Act 1966.
 
 ## History
@@ -35,3 +37,4 @@
 - Section 38(1)(b): amended, on 10 August 1992, by section 20(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 38(1)(ba): inserted, on 1 April 2002, by section 8 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 38(4A): inserted, on 10 August 1992, by section 20(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 38(4B): inserted, on 15 February 2014, by section 21(1) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
