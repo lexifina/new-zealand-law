@@ -19,3 +19,9 @@
   - **(a)** prescribe the circumstances in which any fee, charge, or expense may be refunded, remitted, or waived, in whole or in part:
 
   - **(b)** fix a date by which any fee or charge is to be paid.
+
+- **(5)** This section does not authorise the making of regulations prescribing fees and charges to recover the costs of processing travellers to which the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies.
+
+## History
+
+- Section 287(5): inserted, on 15 February 2014, by section 21(1) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
