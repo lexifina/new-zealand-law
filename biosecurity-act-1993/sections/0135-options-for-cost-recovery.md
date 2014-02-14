@@ -28,6 +28,9 @@
 
   - **(g)** in the case only of the Director-General or some other chief executive, liens on property in the possession of the Crown.
 
+- **(4)** This section does not apply to costs incurred by a recovering authority in processing travellers to which the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies.
+
 ## History
 
 - Section 135(1): amended, on 18 September 2012, by section 56 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 135(4): inserted, on 15 February 2014, by section 21(1) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).

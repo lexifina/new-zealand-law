@@ -152,6 +152,8 @@
 
   - **(e)** the circumstances in which their recovery may be wholly or partly waived or remitted.
 
+- **(12A)** This section does not authorise the making of regulations prescribing fees and charges to recover the costs of processing travellers to which the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies.
+
 ### Part 8 matters
 
 - **(13)** The Governor-General may from time to time, by Order in Council, make regulations prescribing methods of implementing and enforcing standards prescribed under this Act.
@@ -255,3 +257,4 @@
 ## History
 
 - Section 165: replaced, on 18 September 2012, by section 78 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 165(12A): inserted, on 15 February 2014, by section 21(1) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).

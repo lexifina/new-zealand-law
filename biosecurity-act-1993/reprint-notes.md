@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): section 21(1)
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Game Animal Council Act 2013 (2013 No 98): section 41(2)
