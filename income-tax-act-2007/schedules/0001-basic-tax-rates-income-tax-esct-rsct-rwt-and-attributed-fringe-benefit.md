@@ -4,7 +4,7 @@
 
 ## 1: Taxable income: general
 
-To the extent to which a person does not have a basic rate under clauses 2 to 8, the basic rate of income tax for the person on each dollar of the person’s taxable income is calculated using the formula—
+To the extent to which a person does not have a basic rate under clauses 2 to 10, the basic rate of income tax for the person on each dollar of the person's taxable income is calculated using the formula—
 
 | tax under table 1 |
 | --- |
@@ -27,11 +27,7 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 | *How to use this table:*Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |
 | --- |
 
-> Schedule 1 part A clause 1: amended (with effect on 1 April 2011), on 2 November 2012 (applying for the 2011–12 and later income years), by section 162(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-
-> Schedule 1 part A clause 1: amended (with effect on 1 April 2011), on 2 November 2012, by section 162(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-
-> Schedule 1 part A clause 1: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 162(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by section 128(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 > Schedule 1 part A table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 71(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 

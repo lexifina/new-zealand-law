@@ -50,13 +50,7 @@
 
   - **(b)** the asset is a residential property and its only income-earning use is as a long-term rental property:
 
-  - **(c)** the asset—
-
-    - **(i)** is being used in an income year by a person (**person A**); and
-
-    - **(ii)** during the income year, undergoes a change of use; and
-
-    - **(iii)** the only uses made of the asset for the income year are the use by person A and the use by another person from which person A derives income.
+  - **(c)**
 
 ### Meaning of market value
 
@@ -90,3 +84,4 @@
 ## History
 
 - Section DG 3: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 3(4)(c): repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 27 February 2014, by section 35(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

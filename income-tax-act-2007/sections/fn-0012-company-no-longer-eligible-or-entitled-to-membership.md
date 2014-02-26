@@ -24,6 +24,10 @@
 ### Anti-avoidance measure
 
 - **(5)** A notice under this section is not valid if it is made in connection with an arrangement entered into for a purpose of enabling the company to leave an imputation group so as to defeat the intent and application of the imputation rules.
-  When this subsection applies, the company is treated as leaving the imputation group on the date on which its eligibility or entitlement ended.
+  When this subsection applies, the company is treated as leaving the imputation group at the beginning of the tax year in which its eligibility or entitlement ended.
 
 *Defined in this Act: arrangement, Commissioner, company, imputation group, imputation rules, nominated company, notice, notify, tax year*
+
+## History
+
+- Section FN 12(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 75(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

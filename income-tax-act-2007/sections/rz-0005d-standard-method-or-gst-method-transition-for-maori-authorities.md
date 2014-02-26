@@ -32,8 +32,9 @@
 
     - **(iii)** in subsection (3)(c)(ii), a reference to a 5% uplift had been replaced by a reference to no uplift.
 
-*Defined in this Act: Maori authority, new company rate person, provisional tax liability*
+*Defined in this Act: Maori authority, new company rate person*
 
 ## History
 
 - Section RZ 5D: inserted (with effect on 1 October 2010), on 21 December 2010, by section 131 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RZ 5D list of defined terms *provisional tax liability*: repealed, on 27 February 2014, by section 131 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

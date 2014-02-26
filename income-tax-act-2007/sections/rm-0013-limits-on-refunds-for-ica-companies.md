@@ -20,7 +20,7 @@
 
 ### Time for filing returns
 
-- **(3)** Subsection (2) does not apply if the ICA company has an extension of time to file its annual ICA return for a tax year.
+- **(3)** Subsection (2) does not apply if the ICA company has an extension of time to file its annual ICA return for a tax year and files the return within the extended time allowed.
   In that case, the total amount refunded or transferred must be no more than the credit balance of the ICA company in its imputation credit account on the last day of the tax year to which the ICA return relates.
 
 *Defined in this Act: amount, annual ICA return, ICA company, imputation credit account, income tax, tax year*
@@ -28,3 +28,4 @@
 ## History
 
 - Section RM 13(1)(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 91 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 13(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 126(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

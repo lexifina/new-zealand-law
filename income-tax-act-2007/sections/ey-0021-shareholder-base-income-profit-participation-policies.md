@@ -24,17 +24,22 @@
 
   - **(c)** *future shareholder transfers average* is an actuarially determined amount that is the average of the following 2 proportions:
 
-    - **(i)** the proportion of the value of the policies' asset base that is attributable to the present value (net) of future transfers to the life insurer's shareholders for future bonus declarations that are able to be supported by the supporting asset base at the beginning of the income year:
+    - **(i)** the proportion of the value of the policies' asset base that is attributable to the value of future transfers to the life insurer's shareholders for their portions of the future profits that are able to be supported by the supporting asset base at the beginning of the income year:
 
-    - **(ii)** the proportion of the value of the policies' asset base that is attributable to the present value (net) of future transfers to the life insurer's shareholders for future bonus declarations that are able to be supported by the supporting asset base at the end of the income year:
+    - **(ii)** the proportion of the value of the policies' asset base that is attributable to the value of future transfers to the life insurer's shareholders for their portions of the future profits that are able to be supported by the supporting asset base at the end of the income year:
 
   - **(d)** *net transfers* is the amount transferred to the benefit of policyholders from shareholders in relation to profit participation policies.
 
-*Defined in this Act: actuarially determined, amount, annual gross income, asset base, income, income year, life insurer, present value (net), profit participation policy, shareholder base income, supporting asset base*
+*Defined in this Act: actuarially determined, amount, annual gross income, asset base, income, income year, life insurer, profit participation policy, shareholder base income, supporting asset base*
 
 ## History
 
 - Section EY 21: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 21(2)(b)(i): amended, on 1 July 2010, by section 36(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 21(2)(b)(ii): amended, on 1 July 2010, by section 36(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 21(2)(c)(i): amended (with effect on 1 July 2010), on 27 February 2014, by section 63(1)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 21(2)(c)(i): amended (with effect on 1 July 2010), on 27 February 2014, by section 63(1)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 21(2)(c)(ii): amended (with effect on 1 July 2010), on 27 February 2014, by section 63(1)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 21(2)(c)(ii): amended (with effect on 1 July 2010), on 27 February 2014, by section 63(1)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 21(2)(d): amended, on 1 July 2010, by section 36(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 21 list of defined terms *present value (net)*: repealed (with effect on 1 July 2013), on 27 February 2014, by section 63(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

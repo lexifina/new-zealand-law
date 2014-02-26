@@ -22,7 +22,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** *percentage* is the percentage of the investor’s entitlement to a distribution by the PIE to the investor class:
+  - **(a)** *percentage* is the percentage of the investor's entitlement for the day to a distribution by the PIE to the investor class for the period:
 
   - **(b)** *income* is the amount of taxable income determined under section HM 35(5) and (7) for the period:
 
@@ -52,5 +52,6 @@
 
 - Section HM 36: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 36(1): amended, on 29 August 2011, by section 70(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 36(3)(a): replaced (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 27 February 2014, by section 89(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HM 36(3)(e)(i): substituted, on 29 August 2011, by section 70(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 36 list of defined terms *pay*: inserted, on 29 August 2011, by section 70(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

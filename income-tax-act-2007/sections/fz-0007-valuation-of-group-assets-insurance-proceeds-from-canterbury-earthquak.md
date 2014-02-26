@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections FE 16 and FE 18 (which relate to the valuation of the assets of a person's New Zealand group and worldwide group) and a person if—
+- **(1)** This section applies for the purposes of sections FE 16 (Total group assets) and FE 18 (Measurement of debts and assets of worldwide group) and a person if—
 
   - **(a)** an asset of the person's New Zealand group is damaged as a result of a Canterbury earthquake, as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011; and
 
-  - **(b)** the asset is impaired, or derecognised, under generally accepted accounting practice as a result of the damage; and
+  - **(b)** the asset is impaired or derecognised, under generally accepted accounting practice as a result of the damage; and
 
   - **(c)** insurance for the damage is recognised at a later date under generally accepted accounting practice.
 
@@ -20,7 +20,7 @@
 
     - **(i)** the recognition of the amount of insurance:
 
-    - **(ii)** the beginning of the 2016–17 income year.
+    - **(ii)** the beginning of the 2019–20 income year.
 
 ### Corresponding treatment for worldwide group
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Section FZ 7: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FZ 7: replaced (with effect on 4 September 2010), on 27 February 2014, by section 76 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

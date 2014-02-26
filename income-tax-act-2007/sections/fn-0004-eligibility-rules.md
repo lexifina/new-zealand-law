@@ -10,7 +10,7 @@
 
   - **(c)** it is not treated under a double tax agreement as resident in a country other than New Zealand or Australia, as applicable, for the purposes of taxation in the relevant country; and
 
-  - **(d)** it is required to maintain an imputation credit account under section OB 1 (General rules for companies with imputation credit accounts), or chooses to maintain an account under section OB 2 (Australian companies with imputation credit accounts); and
+  - **(d)** it is required to maintain an imputation credit account under section OB 1 (General rules for companies with imputation credit accounts) or because of an election under section OB 2 (Australian companies choosing to have imputation credit accounts); and
 
   - **(e)** if it is a company that is part of a consolidated group, it meets the criteria set out in subsection (2); and
 
@@ -50,6 +50,7 @@
 
 ## History
 
+- Section FN 4(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 73(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FN 4(1)(g): amended, on 17 July 2013, by section 57 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FN 4(4) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FN 4(4): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

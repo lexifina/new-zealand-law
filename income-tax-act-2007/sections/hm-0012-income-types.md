@@ -36,7 +36,7 @@
 
 - **(3)** Section HM 19C(2) overrides subsection (1)(a) and (b)(v).
 
-*Defined in this Act: amount, associated person, attributed PIE income, dividend, FIF income, income, land, lessee, replacement payment, superannuation fund*
+*Defined in this Act: amount, associated person, attributed PIE income, dividend, FIF income, income, foreign investment variable-rate PIE, foreign investment zero-rate PIE, land, lessee, replacement payment, superannuation fund*
 
 ## History
 
@@ -52,3 +52,5 @@
 - Section HM 12(2): amended (with effect on 29 August 2011), on 2 November 2012, by section 91 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 12(3) heading: added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 59(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(3): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 59(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 12 list of defined terms *foreign investment variable-rate PIE*: inserted (with effect on 29 August 2011), on 27 February 2014, by section 87 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HM 12 list of defined terms *foreign investment zero-rate PIE*: inserted (with effect on 29 August 2011), on 27 February 2014, by section 87 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

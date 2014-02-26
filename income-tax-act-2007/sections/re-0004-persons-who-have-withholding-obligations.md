@@ -2,7 +2,7 @@
 
 ### Requirements
 
-- **(1)** A person referred to in section RE 3(1)(a) must meet at least 1 requirement of each of subsections (2) and (3) in relation to a payment of resident passive income.
+- **(1)** A person referred to in section RE 3(1)(a) meets the requirements of this section for an obligation to withhold an amount of tax if they meet at least 1 requirement of each of subsections (2) and (3) in relation to a payment of resident passive income.
 
 ### Requirement for person
 
@@ -34,13 +34,13 @@
 
 - **(4)** For the purposes of subsection (2), a person who is not resident in New Zealand and is carrying on a taxable activity in New Zealand through a fixed establishment in New Zealand, is treated as not meeting the requirements of the subsection if they establish that, at the time the payment is made,—
 
-  - **(a)** either,—
+  - **(a)** for an amount payable in relation to money lent or to shares issued by another person,—
 
-    - **(i)** for interest or a dividend, the payment is attributable to or effectively connected with a fixed establishment of the person outside New Zealand; or
+    - **(i)** the payment is attributable to or effectively connected with a fixed establishment of the person outside New Zealand; and
 
-    - **(ii)** for a dividend, the company is not resident in New Zealand; and
+    - **(ii)** all amounts payable in relation to the money lent or to the shares are payable in a currency other than New Zealand currency:
 
-  - **(b)** all amounts payable in relation to money lent or shares to which the payment relates are payable in a currency other than New Zealand currency.
+  - **(b)** for dividends payable in relation to shares issued by the person, the person is not required by generally accepted accounting practice to express its financial statements in New Zealand currency.
 
 ### Currency conversion
 
@@ -66,5 +66,8 @@
 
 ## History
 
+- Section RE 4(1): amended (with effect on 1 April 2008), on 27 February 2014, by section 125(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RE 4(4)(a): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RE 4(4)(b): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RE 4(6): amended (with effect on 30 June 2009), on 6 October 2009, by section 527(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 527(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -1,8 +1,8 @@
-# Section OB 2: Australian companies with imputation credit accounts
+# Section OB 2: Australian companies choosing to have imputation credit accounts
 
-### Company resident in Australia
+### Election to be Australian ICA company
 
-- **(1)** A company that is resident in Australia may choose to establish and maintain an imputation credit account.
+- **(1)** A company that is resident in Australia may choose, by notifying the Commissioner, to be obliged to establish and maintain an imputation credit account.
 
 ### Ineligibility
 
@@ -16,9 +16,9 @@
 
   - **(b)** an earlier election has been revoked by the Commissioner under subsection (7)(b), and the company has not shown the Commissioner that it has taken adequate steps to prevent the grounds of revocation occurring again.
 
-### Election, and when status starts
+### When electing company becomes Australian ICA company
 
-- **(3)** The election is made by notifying the Commissioner, and the company must maintain an imputation credit account from the following date, as applicable:
+- **(3)** A company making an election under subsection (1) must maintain an imputation credit account from the following date, as applicable:
 
   - **(a)** the first day of the tax year in which the Commissioner is notified:
 
@@ -44,7 +44,7 @@
 
 - **(7)** A company ends its status as an Australian ICA company if—
 
-  - **(a)** the company becomes ineligible to maintain an imputation credit account; or
+  - **(a)** the company ceases to be resident in Australia or meets a requirement of subsection (2)(a) or (b); or
 
   - **(b)** the company revokes the election by notifying the Commissioner; or
 
@@ -72,8 +72,12 @@
 
 ## History
 
-- Section OB 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 379(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 2(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 379(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 2 heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section OB 2(1) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section OB 2(1): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(2)(a)(i): amended, on 1 April 2008, by section 493(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 2(2)(a)(ii): substituted, on 1 April 2008, by section 493(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 2(3) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section OB 2(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section OB 2(7)(a): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2 list of defined terms *resident in New Zealand*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 379(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

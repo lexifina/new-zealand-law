@@ -72,7 +72,7 @@
 
 - **(10)** Section CX 51C (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
 
-*Defined in this Act: amount, convert, emissions unit, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, Kyoto emissions unit, New Zealand emissions unit, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender*
+*Defined in this Act: amount, convert, emissions unit, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, New Zealand emissions unit, pre-1990 forest land emissions unit, post-1989 forest land emissions unit, surrender*
 
 ## History
 
@@ -88,3 +88,4 @@
 - Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 6(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36 list of defined terms *Kyoto emissions unit*: repealed (with effect on 1 January 2009), on 27 February 2014, by section 5 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

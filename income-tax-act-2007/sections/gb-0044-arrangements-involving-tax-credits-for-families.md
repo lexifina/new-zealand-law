@@ -4,16 +4,19 @@
 
 - **(1)** This section applies if both of the following paragraphs are met:
 
-  - **(a)** a person (the **claimant**) enters into an arrangement with another person:
+  - **(a)** a person enters into an arrangement:
 
-  - **(b)** a purpose of the arrangement is that subparts MA to MF and MZ (which relate to tax credits for families) has a more favourable effect for the claimant than would otherwise have occurred.
+  - **(b)** a purpose of the arrangement is that subparts MA to MF and MZ (which relate to tax credits for families) has a more favourable effect than would otherwise have occurred.
 
 ### Credit reduced
 
-- **(2)** The claimant’s tax credit under subparts MA to MF and MZ is reduced to the amount that the Commissioner considers would have arisen had the arrangement not occurred.
+- **(2)** A tax credit under subparts MA to MF and MZ is reduced to the amount that the Commissioner considers would have arisen had the arrangement not occurred.
 
 *Defined in this Act: arrangement, Commissioner*
 
 ## History
 
 - Section GB 44 heading: amended, on 1 April 2008, by section 408(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 44(1)(a): replaced, on 27 February 2014, by section 80(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GB 44(1)(b): amended, on 27 February 2014, by section 80(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GB 44(2): amended, on 27 February 2014, by section 80(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

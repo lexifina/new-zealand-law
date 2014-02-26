@@ -42,7 +42,7 @@
 
 - **(7)** Section HM 55H(4) and (5) apply in the case of a breach of subsection (6).
 
-*Defined in this Act: company, foreign investment PIE, foreign PIE equivalent, investor class, land investment company, market value, PIE, resident in New Zealand, share, unit trust, voting interest*
+*Defined in this Act: company, foreign investment PIE, foreign investment variable-rate PIE, foreign PIE equivalent, investor class, land investment company, market value, PIE, resident in New Zealand, share, unit trust, voting interest*
 
 ## History
 
@@ -52,4 +52,5 @@
 - Section HM 13(7) heading: added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 60(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 13(7): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 60(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 13 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 60(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 13 list of defined terms *foreign investment variable-rate PIE*: inserted (with effect on 29 August 2011), on 27 February 2014, by section 88 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HM 13 list of defined terms *resident in New Zealand*: inserted, on 29 August 2011, by section 60(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

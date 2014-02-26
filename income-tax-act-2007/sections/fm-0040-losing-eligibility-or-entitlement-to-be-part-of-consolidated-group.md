@@ -28,6 +28,11 @@
 ### Anti-avoidance measure
 
 - **(5)** A notice under this section is not valid if it is made in connection with an arrangement entered into for a purpose of enabling the company to leave a consolidated group so as to defeat the intent and application of the consolidation rules.
-  When this subsection applies, the company is treated as leaving the consolidated group on the date on which its eligibility or entitlement ended.
+  When this subsection applies, the company is treated as leaving the consolidated group at the beginning of the tax year in which its eligibility or entitlement ended.
 
-*Defined in this Act: arrangement, Commissioner, company, consolidated group, consolidation rules, income year, nominated company, notice, notify, working day*
+*Defined in this Act: arrangement, Commissioner, company, consolidated group, consolidation rules, income year, nominated company, notice, notify, tax year, working day*
+
+## History
+
+- Section FM 40(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 74(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FM 40 list of defined terms *tax year*: inserted (with effect on 1 April 2008), on 27 February 2014, by section 74(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

@@ -2,7 +2,7 @@
 
 ### New Zealand resident
 
-- **(1)** A company that is resident in New Zealand (the **imputation credit account (ICA) company**) must establish and maintain an imputation credit account for a tax year.
+- **(1)** A company that is resident in New Zealand is a company (an **ICA company**) that must establish and maintain an imputation credit account for a tax year.
   Subsection (2) overrides this subsection.
 
 ### Exclusions
@@ -39,7 +39,7 @@
 
 ## History
 
-- Section OB 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 378(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 119(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 1(2)(a)(i): repealed (with effect on 1 April 2008), on 6 October 2009, by section 378(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(2)(a)(iv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 128(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section OB 1(2)(a)(iv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 91(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

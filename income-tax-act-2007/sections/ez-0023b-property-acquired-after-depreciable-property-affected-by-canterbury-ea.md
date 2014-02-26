@@ -2,35 +2,49 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a person and an income year (the *current year*) before the 2016–17 income year when the person,—
+- **(1)** This section applies for a person and an income year (the *current year*) before the 2019–20 income year when the person,—
 
-  - **(a)** in or before the current year, receives insurance or compensation for items of depreciable property (the *affected property*) each of which, as a result of a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, is affected by—
+  - **(a)** in or before the current year, receives insurance or compensation (the *earthquake compensation*) for items of depreciable property (the *affected property*), each of which is—
+
+    - **(i)** not depreciable intangible property; and
+
+    - **(ii)** included in 1 of the categories (an *affected class*) of the person's depreciable property referred to in subsection (10)(b); and
+
+    - **(iii)** included in an affected class that is not linked with a replacement interest under section EZ 23BB; and
+
+  - **(b)** is entitled to the earthquake compensation because each item of the affected property, as a result of a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, is affected by—
 
     - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
 
-    - **(ii)** a disposal and reacquisition under section EZ 23C.
+    - **(ii)** a disposal and reacquisition under section EZ 23C or EZ 70; and
 
-  - **(b)** in the absence of this section, would have in or before the current year, from insurance or compensation for the items of affected property (the *affected class*) in 1 of the categories referred to in subsection (10)(b), total depreciation recovery income under section EE 48 (Effect of disposal or event) exceeding the total amount for the affected class of depreciation loss, treated as a positive amount, under section EE 48; and
+  - **(c)** would have, in the absence of this section, from the earthquake compensation for the affected property in the affected class, depreciation recovery income under section EE 48 (Effect of disposal or event) in or before the current year; and
 
-  - **(c)** plans in the current year to acquire depreciable property (the *replacement property*) meeting the requirements of subsection (7); and
+  - **(d)** has a total amount of depreciation loss under section EE 48 for the affected property in the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the *excess recovery*); and
 
-  - **(d)** gives written notice to the Commissioner under subsection (9)—
+  - **(e)** plans in the current year to acquire depreciable property (the *replacement property*) meeting the requirements of subsection (7); and
 
-    - **(i)** specifying the affected property:
+  - **(f)** gives written notice to the Commissioner under subsection (9)—
+
+    - **(i)** specifying the affected property and affected class; and
 
     - **(ii)** linking, for the purposes of this section, each item of acquired replacement property with an affected class.
 
-### Depreciation recovery income and suspended recovery income
+### Suspended recovery income
 
-- **(2)** The amount for the affected class of the excess referred to in subsection (1)(b) (the *excess recovery*) is not depreciation recovery income except to the extent of the amount that—
+- **(2)** For an affected class, the amount that may be depreciation recovery income of the person in or after the current year (the *suspended recovery income*) is the excess recovery that remains at the beginning of the current year after—
 
-  - **(a)** remains after adjustment under subsection (3) or (6) (the *suspended recovery income*); and
+  - **(a)** adjustment under subsections (3) and (6) for an earlier income year; and
 
-  - **(b)** is attributed to an income year by subsection (8).
+  - **(b)** attribution to an earlier income year by subsection (8).
+
+### Depreciation recovery income
+
+- **(2B)** The person has an amount of depreciation recovery income for the current year equal to the amount of suspended recovery income that is attributed to the current year by subsection (8).
 
 ### Effect of acquiring item of replacement property if suspended recovery income from affected property not in pool
 
-- **(3)** If the person acquires an item of replacement property (the *replacement item*) and links the replacement item with affected property for which the person does not use the pool method, the amount given by subsection (4)—
+- **(3)** If the person acquires an item of replacement property (the *replacement item*) and links the replacement item with an affected class of affected property for which the person does not use the pool method, the amount given by subsection (4)—
 
   - **(a)** is treated as not being included in the amount of the person's expenditure on the replacement item, for the purposes of determining—
 
@@ -38,13 +52,13 @@
 
     - **(ii)** under section EE 22 (Cases affecting pool) the cost of the replacement item, if the person uses the pool method for the replacement item; and
 
-  - **(b)** is a reduction in the amount of the suspended recovery income for the affected property.
+  - **(b)** is a reduction in the amount of the suspended recovery income for the affected class.
 
 ### Amount of reduction: expenditure on replacement item and suspended recovery income
 
-- **(4)** The amount of the reduction under subsection (3)(a) or (b) for a replacement item and affected property for which the person does not use the pool method is—
+- **(4)** The amount of the reduction under subsection (3)(a) or (b) for a replacement item and an affected class of affected property for which the person does not use the pool method is—
 
-  - **(a)** zero, if the cost of the affected property equals or is less than the person's total expenditure in acquiring, with or before the replacement item, other replacement property linked with the affected property; or
+  - **(a)** zero, if the cost of the affected class equals or is less than the person's total expenditure in acquiring, before the replacement item, other replacement property linked with the affected class; or
 
   - **(b)** the amount calculated using the formula—
 
@@ -58,7 +72,7 @@
 
   - **(a)** *limited replacement cost* is the lesser of the following:
 
-    - **(i)** the amount by which the cost of the affected property exceeds the total expenditure in acquiring, with or before the replacement item, other replacement property linked with the affected property:
+    - **(i)** the amount by which the cost of the affected class exceeds the total expenditure in acquiring, before the replacement item, other replacement property linked with the affected class:
 
     - **(ii)** the amount of the expenditure on the replacement item:
 
@@ -68,39 +82,39 @@
 
 ### Effect of acquiring item of replacement property if suspended recovery income from affected property in pool
 
-- **(6)** If the person acquires an item of replacement property (the *replacement item*) and links the replacement item with affected property for which the person uses the pool method,—
+- **(6)** If the person acquires an item of replacement property (the *replacement item*) and links the replacement item with an affected class of affected property for which the person uses the pool method,—
 
-  - **(a)** the amount of the person's expenditure on the replacement item is treated as being reduced, by the amount equal to the lesser of the amount of expenditure on the replacement item and the amount of suspended recovery income for the affected property after the acquisition of other replacement property with or before the replacement item, for the purposes of determining—
+  - **(a)** the amount of the person's expenditure on the replacement item is treated as being reduced, by the amount equal to the lesser of the amount of expenditure on the replacement item and the amount of suspended recovery income for the affected property after the acquisition of other replacement property before the replacement item, for the purposes of determining—
 
     - **(i)** the adjusted tax value of the replacement item, if subparagraphs (ii) or (iii) do not apply; or
 
-    - **(ii)** the cost of the replacement item for the straight-line method, if that method is used to determine depreciation loss for the replacement item; and
+    - **(ii)** the cost of the replacement item for the straight-line method, if that method is used to determine depreciation loss for the replacement item; or
 
     - **(iii)** the adjusted tax value of the pool of the replacement item, if the person uses the pool method for the replacement item; and
 
-  - **(b)** the amount of the suspended recovery income for the affected property is reduced by the amount of the treated reduction under paragraph (a).
+  - **(b)** the amount of the suspended recovery income for the affected class is reduced by the amount of the treated reduction under paragraph (a).
 
 ### Requirements for replacement property
 
 - **(7)** An item of replacement property for a person must—
 
-  - **(a)** be depreciable property that is not depreciable intangible property; and
+  - **(a)**
 
-  - **(b)** be acquired in or before the person's 2015–16 income year; and
+  - **(b)**
 
   - **(c)** be included in the same category under subsection (10)(b) as the affected class with which the person links the item, if the affected class is described in subsection (10)(b)(i) or (ii); and
 
   - **(d)** be located in greater Christchurch as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, if the item is a building, grandparented structure, or commercial fit-out.
 
-### Amount of depreciation recovery income
+### Attribution of suspended recovery income to income year: other events
 
-- **(8)** The person has, in an income year for affected property, an amount of depreciation recovery income equal to the amount of suspended recovery income for the affected property—
+- **(8)** The person has, in the current year, an amount of depreciation recovery income for an affected class equal to the amount of suspended recovery income for the affected class—
 
-  - **(a)** at the end of the income year, if that year is the 2015–16 income year and neither of paragraphs (b) and (c) apply earlier; or
+  - **(a)** at the end of the current year, if that year is the 2018–19 income year and neither of paragraphs (b) and (c) apply earlier; or
 
-  - **(b)** when in the income year the person decides not to acquire more replacement property, if neither of paragraphs (a) and (c) apply earlier; or
+  - **(b)** when in the current year the person decides not to acquire more replacement property, if neither of paragraphs (a) and (c) apply earlier; or
 
-  - **(c)** when in the income year the person goes into liquidation or becomes bankrupt, if neither of paragraphs (a) and (b) apply earlier.
+  - **(c)** when in the current year the person goes into liquidation or becomes bankrupt, if neither of paragraphs (a) and (b) apply earlier.
 
 ### Notice of election for affected property
 
@@ -140,6 +154,18 @@
 
 - **(11)** For the purposes of section EE 48, the amount by which a person's expenditure on a replacement item is treated as being reduced under subsection (3) or (6) is an amount of depreciation loss for the item for which the person has been allowed a deduction.
 
+### Removal of link by election under section EZ 23BB
+
+- **(11B)** If a person in the current year has an amount of suspended recovery income for an affected class of buildings or grandparented structures and has made an election under this section to link replacement property (the *linked property*) to the affected class and has not incurred expenditure in acquiring the linked property,—
+
+  - **(a)** the person may choose to make an election under section EZ 23BB linking the affected class with replacement property, which may include linked property:
+
+  - **(b)** a consequence of an election referred to in paragraph (a) is that the affected class and the linked property are treated as not being linked under this section for the current year.
+
+### Order of acquisition for items acquired at same time
+
+- **(11C)** If items of replacement property are acquired at the same time and the effect of this section depends on the order in which the items are acquired, the items are treated as being acquired in the order chosen by the person in the first return of income for which the order of acquisition is taken into account.
+
 ### Relationship to subpart EE
 
 - **(12)** This section overrides subpart EE (Depreciation).
@@ -149,5 +175,26 @@
 ## History
 
 - Section EZ 23B: inserted (with effect on 4 September 2010), on 29 August 2011, by section 43 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EZ 23B(1)(a): replaced (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by section 56(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EZ 23B(2)(b): amended (with effect on 4 September 2010), on 2 November 2012, by section 56(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 23B(1) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(1): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(2) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(2): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(2B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(2B): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(3): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(3)(b): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(2)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(4): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(4)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(5)(a)(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(6): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(6)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(6)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(6)(b): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(d) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(7)(a): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(7)(b): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(8) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(8): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(11B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(11B): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(11C) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(11C): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

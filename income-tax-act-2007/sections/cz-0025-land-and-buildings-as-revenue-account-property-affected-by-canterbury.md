@@ -2,29 +2,39 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a person and an income year (the *current year*) before the 2016–17 income year when the person,—
+- **(1)** This section applies for a person and an income year (the *current year*) before the 2019–20 income year when the person,—
 
   - **(a)** in or before the current year, derives for buildings or land (the *affected property*), all of which is revenue account property,—
 
-    - **(i)** insurance or compensation, if a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011 damages the land and damages each building, or the neighbourhood of the building, causing the building to be useless for the purpose of deriving income and consequently to be abolished or abandoned for later demolition:
+    - **(i)** insurance or compensation, if a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011 damages the land and damages each building, or the neighbourhood of the building, causing the building to be useless for the purpose of deriving income and consequently to be demolished or abandoned for later demolition:
 
-    - **(ii)** an amount from a purchase by the Government from the person under section 53(1) of the Canterbury Earthquake Recovery Act 2011; and
+    - **(ii)** an amount from a purchase by the Crown from the person under section 53(1), 54, or 55 of the Canterbury Earthquake Recovery Act 2011; and
 
-  - **(b)** in the absence of this section, would have in or before the current year a total amount of income under section CG 6 (Receipts from insurance, indemnity, or compensation for trading stock) from the insurance or compensation for the affected property that exceeds the total amount of deductions under section DB 23 (Cost of revenue account property) for the affected property; and
+  - **(b)** in the absence of this section, would have in or before the current year a total amount of income (the *insurance income*) under sections CB 6, CB 7, CB 12, CB 13, and CG 6 (which relate to income from certain disposals of land and from compensation for trading stock) from the consideration, compensation, or insurance for the affected property that exceeds the total amount of deductions under sections DB 23 and DB 27 (which relate to deductions for the cost or value of land) for the affected property; and
 
-  - **(c)** plans in the current year to acquire property (the *replacement property*) replacing affected property and meeting the requirements of subsection (4); and
+  - **(c)** plans, in the current year, to acquire property (the *replacement property*)—
+
+    - **(i)** replacing affected property; and
+
+    - **(ii)** meeting the requirements of subsection (4); and
+
+    - **(iii)** having a cost exceeding the total amount of deductions under sections DB 23 and DB 27 for the affected property; and
 
   - **(d)** gives written notice to the Commissioner under subsection (6) in relation to the affected property.
 
 ### Suspended recovery income
 
-- **(2)** The amount of the excess (the *excess recovery*) referred to in subsection (1)(a) is not income of the person except to the extent of the amount (the *suspended recovery income*) remaining after adjustment under subsection (3) that is attributed to an income year by subsection (5).
+- **(2)** The amount (the *excess recovery*) by which the insurance income referred to in subsection (1)(b) exceeds the deductions referred to in subsection (1)(b) is not income of the person except to the extent of the amount (the *suspended recovery income*) remaining after adjustment under subsection (3) that is attributed to an income year by subsection (5).
 
 ### Effect of purchase of replacement property
 
 - **(3)** If the person incurs expenditure (the *replacement cost*) to acquire replacement property,—
 
-  - **(a)** for the purposes of determining the value of the replacement property for section EA 2 (Other revenue account property), the amount of the person's expenditure on the replacement property, to the extent that it is less than or equal to the total amount of the income under section CG 6 for the affected property, is treated as being reduced by an amount calculated by multiplying the replacement cost by the excess recovery and dividing the result by the total amount of deductions under section DB 23 for the affected property; and
+  - **(a)** for the purposes of determining the value of the replacement property for section EA 2 (Other revenue account property), the amount of the person's expenditure on the replacement property is reduced by—
+
+    - **(i)** the amount calculated by dividing the replacement cost by the total amount of deductions under sections DB 23 and DB 27 for the affected property and multiplying the result by the excess of the insurance income over the replacement cost, if the insurance income exceeds the replacement cost and the calculated amount is less than or equal to the amount of insurance income; or
+
+    - **(ii)** the amount of the excess recovery, if the insurance income does not exceed the replacement cost or is less than the amount calculated in subparagraph (i); and
 
   - **(b)** the amount of the suspended recovery income immediately before the expenditure is reduced by an amount equal to the reduction of expenditure under paragraph (a) for the purposes of section EA 2.
 
@@ -32,15 +42,15 @@
 
 - **(4)** For an item of affected property, replacement property must be a building or land that is revenue account property—
 
-  - **(a)** acquired in or before the person's 2015–16 income year; and
+  - **(a)** acquired in or before the person's 2018–19 income year; and
 
   - **(b)** located in greater Christchurch as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011.
 
-### Amount remaining at end of 2015–16 income year or when person changes intentions, is liquidated, or becomes bankrupt
+### Amount remaining at end of 2018–19 income year or when person changes intentions, is liquidated, or becomes bankrupt
 
 - **(5)** The person has an amount of income for the affected property in the current year equal to the amount of suspended recovery income when—
 
-  - **(a)** the current year ends, if the current year is the 2015–16 income year:
+  - **(a)** the current year ends, if the current year is the 2018–19 income year:
 
   - **(b)** in the current year, the person decides not to replace the affected property:
 
@@ -79,3 +89,14 @@
 ## History
 
 - Section CZ 25: inserted (with effect on 4 September 2010), on 2 November 2012, by section 19 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CZ 25(1): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)(a)(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)(b): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)(c): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(2): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(3)(a): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(4)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(9) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(5) heading: amended (with effect on 4 September 2010), on 27 February 2014, by section 28(10) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(5)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(11) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

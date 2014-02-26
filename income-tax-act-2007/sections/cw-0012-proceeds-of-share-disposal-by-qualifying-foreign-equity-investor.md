@@ -142,7 +142,15 @@
 
     - **(i)** is resident in New Zealand:
 
-    - **(ii)** when treated as holding the interests of a person associated with the resident, holds a total direct or indirect interest of 10% or more.
+    - **(ii)** when treated as holding the interests of a person associated with the resident, holds a total direct or indirect interest of 10% or more
+
+  **qualifying foreign equity investor** means a person who is not resident in New Zealand and who is 1 or more of—
+
+  - **(a)** a foreign exempt entity:
+
+  - **(b)** a person who is part of a foreign exempt partnership:
+
+  - **(c)** a foreign exempt person.
 
 ### Residency of territory
 
@@ -165,6 +173,7 @@
 ## History
 
 - Section CW 12(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 42 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 12(4) *qualifying foreign equity investor*: inserted (with effect on 1 April 2008), on 27 February 2014, by section 17 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CW 12(5)(a): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 12(5)(b): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 12 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

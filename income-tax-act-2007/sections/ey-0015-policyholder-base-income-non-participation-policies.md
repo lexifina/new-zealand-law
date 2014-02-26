@@ -2,41 +2,41 @@
 
 ### What is included
 
-- **(1)** For an income year, a life insurer's income is included as their policyholder base income if it relates to life insurance policies that are not profit participation policies, and it—
+- **(1)** For an income year, a life insurer's income is included as their policyholder base income if it—
 
-  - **(a)** does not relate to life risk components of premiums and claims:
+  - **(a)** relates to life insurance policies that are savings product policies and not profit participation policies; and
 
-  - **(b)** is investment income that—
+  - **(b)** does not relate to life risk components of premiums and claims; and
 
-    - **(i)** is included in investment income gains or losses in the financial statements of the life insurer; and
+  - **(c)** is not a premium, or is a premium relating to income that is treated under subsection (5) as not relating to life risk components of premiums and claims; and
 
-    - **(ii)** is not a premium; and
-
-    - **(iii)** is fairly attributable to savings product policies.
+  - **(d)** is included in the amount of policyholder base income calculated under subsection (2) or (4).
 
 ### Certain income: basis of apportionment
 
-- **(2)** Despite subsection (1), if an amount of investment income is included in a life insurer's policyholder base income under subsection (1), but may also be shareholder base income under section EY 19, ignoring section EY 19(1)(d), then the investment income is included in policyholder base income to the extent provided by the formula—
+- **(2)** If an amount of income meets the requirements of subsection (1)(a) to (c), the amount of the income that is policyholder base income is calculated using the formula—
 
-| income |  | × |  | average surrender value |
-| --- | --- | --- | --- | --- |
-|  |  | average savings assets. |  |  |
+| investment |  | × |  | average surrender value |  | + |  | de minimis amounts. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | average savings assets |  |  |  |  |  |  |
 
 ### Definition of items in formula
 
 - **(3)** In the formula,—
 
-  - **(a)** *income* is the income described in subsection (2):
+  - **(a)** *investment* is the amount of income that meets the requirements of subsection (1)(a) to (c), other than income included in the item de minimis amounts:
 
   - **(b)** *average surrender value* is, for the savings product policies to which the income relates, the average surrender value of the policies for the income year.
     The life insurer may determine an equitable and reasonable basis for the measurement of the average:
 
   - **(c)** *average savings assets* is, for the savings product policies to which the income relates, the average market value of assets held by the life insurer for the policies for the income year.
-    The life insurer may determine an equitable and reasonable basis for the measurement of the average.
+    The life insurer may determine an equitable and reasonable basis for the measurement of the average:
+
+  - **(d)** *de minimis amounts* is the amount of income meeting the requirements of subsection (1)(a) to (c) that would be treated as relating to life risk components of premiums and life reinsurance claims in the absence of subsection (5).
 
 ### More equitable or reasonable basis of apportionment
 
-- **(4)** Despite subsections (2) and (3), for investment income described in subsection (2), the life insurer may use a basis of apportionment that is different from the one described in subsections (2) and (3), if that basis results in an amount, actuarially determined, that is more equitable and reasonable than an amount determined using the basis described in subsections (2) and (3).
+- **(4)** Despite subsections (2) and (3), for income included in the item investment in the formula in subsection (2), the life insurer may use a basis of apportionment that is different from the one described in subsections (2) and (3), if that basis results in an amount, actuarially determined, that is more equitable and reasonable than an amount determined using the basis described in subsections (2) and (3).
 
 ### Treatment of de minimis life risk component amounts
 
@@ -51,4 +51,11 @@
 ## History
 
 - Section EY 15: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 15(1): replaced (with effect on 1 July 2010), on 27 February 2014, by section 58(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(1)(c): replaced, on 27 February 2014, by section 58(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(2): amended (with effect on 1 July 2010), on 27 February 2014, by section 58(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(2) formula: replaced, on 27 February 2014, by section 58(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(3)(a): replaced, on 27 February 2014, by section 58(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(d): inserted, on 27 February 2014, by section 58(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(4): amended, on 27 February 2014, by section 58(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(5): amended, on 1 July 2010 (applying for income years beginning on or after 1 July 2010), by section 32(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

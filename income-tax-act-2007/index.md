@@ -631,6 +631,7 @@
 - [Section CW 54: Foreign-sourced amounts derived by trustees](sections/cw-0054-foreign-sourced-amounts-derived-by-trustees.md)
 - [Section CW 55: Maori authority distributions](sections/cw-0055-maori-authority-distributions.md)
 - [Section CW 55BA: Tertiary education institutions](sections/cw-0055ba-tertiary-education-institutions.md)
+- [Section CW 55BAB: Rebate of fees paid by FIF](sections/cw-0055bab-rebate-of-fees-paid-by-fif.md)
 - [Section CW 55BB: Minors' income, to limited extent](sections/cw-0055bb-minors-income-to-limited-extent.md)
 
 *Partners and partnerships*
@@ -842,7 +843,8 @@
 - [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
 - [Section CZ 25: Land and buildings as revenue account property affected by Canterbury earthquakes and replaced—insurance or compensation, Government purchase](sections/cz-0025-land-and-buildings-as-revenue-account-property-affected-by-canterbury.md)
-- [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 12 overridden for Government purchase](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
+- [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
+- [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
 
 ### Part D: Deductions
 
@@ -1204,7 +1206,7 @@
 - [Section DR 1: Policyholder base allowable deduction of life insurer](sections/dr-0001-policyholder-base-allowable-deduction-of-life-insurer.md)
 - [Section DR 2: Shareholder base allowable deduction of life insurer](sections/dr-0002-shareholder-base-allowable-deduction-of-life-insurer.md)
 - [Section DR 3: Life reinsurance outside New Zealand](sections/dr-0003-life-reinsurance-outside-new-zealand.md)
-- [Section DR 4: Life insurers' claims reserves](sections/dr-0004-life-insurers-claims-reserves.md)
+- [Section DR 4: Life insurers' claims](sections/dr-0004-life-insurers-claims.md)
 
 #### Subpart DS: Film industry expenditure
 
@@ -2375,6 +2377,7 @@
 - [Section EZ 22: Base value and total deductions in section EE 56: before 1 April 1995](sections/ez-0022-base-value-and-total-deductions-in-section-ee-56-before-1-april-1995.md)
 - [Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005](sections/ez-0023-economic-rate-for-plant-or-equipment-acquired-before-1-april-2005-and.md)
 - [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
+- [Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023bb-interest-in-property-acquired-after-depreciable-property-affected-by-c.md)
 - [Section EZ 23C: Insurance for Canterbury earthquake damage of property: deemed sale and purchase](sections/ez-0023c-insurance-for-canterbury-earthquake-damage-of-property-deemed-sale-and.md)
 - [Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0023d-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md)
 - [Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0023e-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md)
@@ -3975,6 +3978,8 @@
 
 #### Subpart LQ: Tax credits of conduit tax relief companies
 
+> Subpart LQ heading: repealed, on 27 February 2014, by section 131 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
 - [Section LQ 1: Tax credits of CTR companies](sections/lq-0001-tax-credits-of-ctr-companies.md) *(repealed)*
 - [Section LQ 2: Limitation on amount of credit](sections/lq-0002-limitation-on-amount-of-credit.md) *(repealed)*
 - [Section LQ 3: Determining percentage of non-resident shareholders](sections/lq-0003-determining-percentage-of-non-resident-shareholders.md) *(repealed)*
@@ -4229,7 +4234,7 @@
 *Introductory provisions*
 
 - [Section OB 1: General rules for companies with imputation credit accounts](sections/ob-0001-general-rules-for-companies-with-imputation-credit-accounts.md)
-- [Section OB 2: Australian companies with imputation credit accounts](sections/ob-0002-australian-companies-with-imputation-credit-accounts.md)
+- [Section OB 2: Australian companies choosing to have imputation credit accounts](sections/ob-0002-australian-companies-choosing-to-have-imputation-credit-accounts.md)
 - [Section OB 3: Imputation credit accounts](sections/ob-0003-imputation-credit-accounts.md)
 - [Section OB 3B: General rule for life insurer's policyholder base](sections/ob-0003b-general-rule-for-life-insurer-s-policyholder-base.md)
 
@@ -4786,6 +4791,8 @@
 
 > Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 113(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
+> Heading: repealed, on 27 February 2014, by section 131 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
 > Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 115(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 > Table O23: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 115(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -5125,6 +5132,8 @@
 - [Section RB 4: Using refunds to satisfy tax liabilities](sections/rb-0004-using-refunds-to-satisfy-tax-liabilities.md)
 
 #### Subpart RC: Provisional tax
+
+> Heading: repealed, on 27 February 2014, by section 131 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 
 *Introductory provisions*

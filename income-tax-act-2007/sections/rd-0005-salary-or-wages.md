@@ -56,6 +56,8 @@
 
   - **(b)** salary and principal allowances made to a judicial officer.
 
+### Sum payable after office of Governor-General becomes vacant
+
 - **(5B)** A payment to a person made under section 7 of the Governor-General Act 2010 is included in the salary and wages of that person.
 
 ### Certain benefits and grants
@@ -86,7 +88,7 @@
 
 - **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
 
-*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
+*Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
 
 ## History
 
@@ -100,6 +102,7 @@
 - Section RD 5(3B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 126(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(5) heading: amended, on 23 November 2010, by section 24(1) of the Governor-General Act 2010 (2010 No 122).
 - Section RD 5(5)(aa): inserted, on 23 November 2010, by section 24(2) of the Governor-General Act 2010 (2010 No 122).
+- Section RD 5(5B) heading: inserted (with effect on 1 April 2013), on 27 February 2014, by section 123(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5(5B): inserted, on 23 November 2010, by section 24(3) of the Governor-General Act 2010 (2010 No 122).
 - Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(6)(b): substituted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -113,5 +116,6 @@
 - Section RD 5(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(9): added (with effect on 1 April 2008), on 6 October 2009, by section 504(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5 list of defined terms *employee*: inserted (with effect on 1 April 2008), on 27 February 2014, by section 123(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 504(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
