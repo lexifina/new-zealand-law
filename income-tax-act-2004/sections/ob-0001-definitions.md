@@ -6587,7 +6587,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
   - **(iii)** an arrangement constituted under an Act of the Parliament of New Zealand, other than the Social Security Act 1964, mainly for the purpose of providing retirement benefits to natural persons; or
 
-  - **(iv)** an arrangement constituted under the legislation of a country, territory, state, or local authority outside New Zealand mainly for the purpose of providing retirement benefits to natural persons; and
+  - **(iv)** an arrangement constituted under the legislation of a country, territory, state, or local authority outside New Zealand mainly for the purpose of providing retirement benefits to natural persons other than retirement benefits resembling New Zealand superannuation; and
 
 - **(b)** when referring to a superannuation scheme that is a trust, means the trustees of the scheme
 
@@ -7512,6 +7512,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *stapled debt security*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(30) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *superannuation scheme* paragraph (a)(ib): repealed, on 19 December 2007, by section 12(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - superannuation scheme: paragraph (a)(ib) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section OB 1 *superannuation scheme* paragraph (a)(iv): amended (with effect on 1 April 2005), on 27 February 2014, by section 142 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 1 *surrender*: inserted, on 26 September 2008, by section 66(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *taxable period*: substituted, on 1 October 2007, by section 191(65) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *third instalment date*: repealed, on 1 October 2007, by section 191(66) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
