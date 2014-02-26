@@ -231,7 +231,7 @@
 - Section 81(4)﻿(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(4)﻿(d): amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
 - Section 81(4)﻿(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)﻿(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 81(4)﻿(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(4)﻿(f)﻿(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -257,7 +257,7 @@
 - Section 81(4)﻿(q): added, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 81(4)﻿(r): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 81(4)﻿(s): added, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 81(4)﻿(s): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
+- Section 81(4)﻿(s): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)﻿(s)﻿(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)﻿(t): added (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)﻿(u): added, on 21 December 2010, by section 150 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

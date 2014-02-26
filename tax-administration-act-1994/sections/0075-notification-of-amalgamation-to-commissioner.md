@@ -24,5 +24,5 @@ give notice to the Commissioner, in such form as the Commissioner may approve, d
 
 - Section 75: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 75(a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 75(ab): inserted (with effect on 30 September 2010), on 29 August 2011, by section 160(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 75(ab): inserted (with effect on 30 September 2010), on 29 August 2011, by section 160(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(e): amended (with effect on 30 September 2010), on 29 August 2011, by section 160(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

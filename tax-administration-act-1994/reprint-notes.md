@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): sections 133–139
+
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 16
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -75,7 +77,7 @@ Accident Compensation Amendment Act 2010 (2010 No 1): sections 5(1)﻿(b), 49
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 128–132, 134–143
 
-Immigration Act 2009 (2009 No 51): section 406(1)
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
 
@@ -133,7 +135,7 @@ Taxation (Working for Families) Act 2004 (2004 No 52): section 27
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 
-Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122): sections 103, 105–107, 109, 111, 113–125, 128, 129, 132–134, 136–138
+Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122): sections 103, 105–107, 109, 111, 113–125, 128, 129, 132–134, 136–138
 
 State Sector Amendment Act 2003 (2003 No 41): section 14
 
@@ -157,7 +159,7 @@ Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
 
 Taxation (Tax Rate Increase) Act 1999 (1999 No 143): section 16
 
-Personal Property Securities Act 1999 (1999 No 126): section 191(1)
+Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
 Taxation (Remedial Matters) Act 1999 (1999 No 98): sections 58–62, 65, 67–69, 71–73, 75, 76
 

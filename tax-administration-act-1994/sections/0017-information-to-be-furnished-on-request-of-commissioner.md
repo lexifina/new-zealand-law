@@ -16,7 +16,7 @@
 
 - **(1D)** If information in writing is required, or documents must be produced, the Commissioner may require that the information be furnished, or the documents be produced, to a particular office of the department.
 
-- **(2)** Without limiting subsection (1), the information in writing which may be required under this section shall include lists of shareholders of companies, with the amount of capital contributed by and dividends paid to each shareholder, copies of balance sheets and of profit and loss accounts and other accounts, and statements of assets and liabilities.
+- **(2)**
 
 - **(3)** The Commissioner may, if the Commissioner considers it reasonable to do so, remove and retain any documents produced for inspection under this section for so long as is necessary for a full and complete inspection of those documents.
 
@@ -37,6 +37,7 @@
 - Section 17(1C)﻿(a): substituted, on 1 April 2010, by section 599(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 17(1D): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1D): amended, on 29 August 2011, by section 146(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 17(2): repealed (applying for the income year after the income year in which the Financial Reporting Act 1993 is repealed, and later income years), on 27 February 2014, by section 133(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 17(3): amended, on 29 August 2011, by section 146(4)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(3): amended, on 29 August 2011, by section 146(4)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(4): amended, on 29 August 2011, by section 146(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

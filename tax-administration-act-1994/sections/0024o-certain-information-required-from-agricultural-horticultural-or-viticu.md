@@ -14,12 +14,15 @@
 
   - **(c)** the tax file number of the person who received the payment if the employer has been supplied the number; and
 
-  - **(d)** the gross amount of the payment; and
+  - **(d)** the gross amount of the payment.
 
-  - **(e)** the date of the payment; and
+  - **(e)**
 
-  - **(f)** the number of an exemption certificate or special tax rate certificate provided to the person who received the payment if the employer has been supplied the number.
+  - **(f)**
 
 ## History
 
+- Section 24O(4)﻿(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 136(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 24O(4)﻿(e): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 136(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 24O(4)﻿(f): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 136(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 24O: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

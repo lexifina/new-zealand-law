@@ -96,5 +96,5 @@
 - Section 51(5C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 220(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 51(5C)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 51(7): added (with effect on 21 December 2004), on 21 June 2005, by section 130 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 51(7): amended, on 2 November 2012, by section 187 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 51(7): amended, on 2 November 2012, by section 187 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 51(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

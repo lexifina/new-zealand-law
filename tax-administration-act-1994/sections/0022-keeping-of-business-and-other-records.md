@@ -2,6 +2,8 @@
 
 - **(1)** Without limiting the generality of subsection (7), the records required to be kept and retained under subsection (2) in respect of any business carried on during any income year by any person, shall contain—
 
+  - **(aa)** the financial statements required to be prepared by section 21B; and
+
   - **(a)** a record of the assets and liabilities of the person (in relation to that business); and
 
   - **(b)** a record of all entries from day to day of all sums of money received and expended by the person (in relation to that business) and the matters in respect of which the receipt and expenditure takes place; and
@@ -168,6 +170,7 @@
 
 - Section 22 heading: amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(1): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(1)﻿(aa): inserted, on 27 February 2014, by section 135 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(c)﻿(iii): added, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)﻿(c)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

@@ -6,7 +6,7 @@
 
   - **(b)** 4 years have passed from the end of the tax year in which the taxpayer provides the tax return,—
 
-  the Commissioner may not amend the assessment so as to increase the amount assessed.
+  the Commissioner may not amend the assessment so as to increase the amount assessed or decrease the amount of a net loss.
 
 - **(1A)** Unless subsection (2) or section 108B applies, the Commissioner must not issue an income statement under Part 3A if 4 years have passed since the end of the tax year that follows the tax year to which the income statement would apply.
 
@@ -47,10 +47,11 @@
 
 - Section 108: substituted, on 1 October 1996, by section 29 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 108 heading: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 213(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108(1): amended (with effect on 24 October 2001 and applying for the 2002–03 and later income years), on 27 February 2014, by section 139(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 108(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(1)﻿(a): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 213(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 108(1A): inserted, on 7 October 1998 (applying to income statements issued in 1999–2000 and subsequent income years), by section 28(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 108(1A): inserted, on 7 October 1998 (applying to income statements issued in 1999–2000 and subsequent income years), by section 28(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 108(1A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108(1B): substituted, on 19 December 2007 (applying for 2008–09 and 2009–10 income years), by section 232(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 108(1B)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 659(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

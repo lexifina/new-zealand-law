@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 108B: substituted, on 20 May 1999 (applying on and after 1 October 1996, but does not apply to a waiver made under this section if the waiver was signed and delivered to the Commissioner before 17 November 1998), by section 101(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 108B: substituted, on 20 May 1999 (applying on and after 1 October 1996, but does not apply to a waiver made under this section if the waiver was signed and delivered to the Commissioner before 17 November 1998), by section 101(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 108B(1): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(1B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(2): amended, on 18 December 2006, by section 194(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

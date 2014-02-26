@@ -64,8 +64,8 @@
 
 - Section 177C: inserted, on 17 October 2002, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 77C(5): replaced, on 2 November 2012, by section 204 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 177C(5B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

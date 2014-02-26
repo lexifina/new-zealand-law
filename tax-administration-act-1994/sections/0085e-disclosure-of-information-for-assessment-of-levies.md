@@ -30,7 +30,7 @@
 
   **earnings as a shareholder-employee** has the meaning given to it by section 15 of the Accident Compensation Act 2001
 
-  **earnings as an employee, employer, private domestic worker,** and **self-employed person** have the meanings given to them by section 6 of the Accident Compensation Act 2001.
+  **earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by section 6 of the Accident Compensation Act 2001.
 
 ## History
 
@@ -41,4 +41,4 @@
 - Section 85E(2)﻿(h): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(3) *earnings as a self-employed person*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(3) *earnings as a shareholder-employee*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 85E(3) *earnings as an employee, employer, private domestic worker*, and *self-employed person*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 85E(3) *earnings as an employee*, *employer*, *private domestic worker*, and *self-employed person*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

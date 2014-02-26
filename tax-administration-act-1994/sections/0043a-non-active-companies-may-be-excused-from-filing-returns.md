@@ -58,11 +58,11 @@
 
 ## History
 
-- Section 43A: inserted, on 10 April 1995, by section 8 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 43A: inserted, on 10 April 1995, by section 8 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 43A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)﻿(a): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)﻿(a): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)﻿(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

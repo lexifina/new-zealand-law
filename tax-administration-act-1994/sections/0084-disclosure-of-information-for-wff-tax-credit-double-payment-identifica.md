@@ -1,4 +1,4 @@
-# Section 84: Disclosure of information for family support double payment identification
+# Section 84: Disclosure of information for WFF tax credit double payment identification
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the Social Security Act 1964 for the purposes of—
 
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section 84 heading: amended (with effect on 1 April 2008), on 27 February 2014, by section 138 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 84(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 84(1)﻿(a): amended, on 1 April 2008, by section 223(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 84(1)﻿(a): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).

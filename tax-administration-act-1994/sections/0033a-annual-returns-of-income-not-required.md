@@ -165,7 +165,7 @@
 ## History
 
 - Section 33A: substituted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 9(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 33A heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 193(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 33A heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 193(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 33A(1): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 61(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)﻿(a): substituted, on 17 October 2002 (applying on and after 17 October 2002), by section 75(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -237,7 +237,7 @@
 - Section 33A(1)﻿(i): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)﻿(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(2): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 61(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 33A(2): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 61(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(2)﻿(a): substituted (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)﻿(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

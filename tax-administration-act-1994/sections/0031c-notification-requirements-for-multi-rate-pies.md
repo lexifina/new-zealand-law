@@ -8,7 +8,7 @@
 
 - **(2B)** Subsection (2C) applies when a PIE that calculates and pays tax using the quarterly calculation option makes a voluntary payment of tax under section HM 45 of that Act in relation to an exiting investor.
 
-- **(2C)** Despite subsection (2), the PIE may provide the notice referred to in subsection (2) by 30 June after the end of the tax year, as if it were a notice described in subsection (3).
+- **(2C)** Despite subsection (2), the PIE may provide the notice referred to in subsection (2) by 30 June after the end of the tax year, as if it were a notice described in subsection (3).
 
 - **(3)** For an investor not referred to in subsection (2) who invests in a PIE that calculates and pays tax using the provisional tax calculation option under section HM 44 of that Act, the PIE must notify the investor—
 

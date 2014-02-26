@@ -886,7 +886,7 @@
 
 - Section 3(1) *abusive tax position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *abusive tax position*: amended, on 17 October 2002 (applying on and after 1 December 2002), by section 73(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 3(1) *acceptable interpretation*: repealed, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) *acceptable interpretation*: repealed, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *acceptable tax position*: inserted, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *accounting period*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *activities as an airport operator*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1050,7 +1050,7 @@
 - Section 3(1) *non-qualifying objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(35) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *non-qualifying objection* paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *notice*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) *notice of proposed adjustment*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(36) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *notice of proposed adjustment*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(36) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *notice of proposed adjustment*: amended, on 26 November 1998 (applying on and after 1 April 1999), by section 25(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 3(1) *notice of proposed adjustment* paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *officer*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(37) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1120,7 +1120,7 @@
 - Section 3(1) *second PAYE period*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *second payment period*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *secondary employment earnings*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *security*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(55) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *security*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(55) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *separated person*: repealed, on 17 October 2002 (applying on 1 December 2002), by section 73(6) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *settlement*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *settlor*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1135,7 +1135,7 @@
 - Section 3(1) *status ruling*: inserted, on 20 May 1999 (applying on or after 20 May 1999), by section 62(1)﻿(g) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *student allowance*: inserted, on 21 December 2004, by section 88(9) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *tax*: substituted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(60) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *tax* paragraph (a)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 3(1) *tax* paragraph (a)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(B): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(f) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CB): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CC): inserted, on 1 April 2008, by section 14(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -1159,8 +1159,8 @@
 - Section 3(1) *tax* paragraph (ca)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (d): added, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by section 60(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1) *tax* paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by section 73(7)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 3(1) *tax* paragraph (d)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 3(1) *tax* paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by section 73(7)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) *tax* paragraph (d)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(CB): inserted, on 1 April 2008, by section 14(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(CC): inserted, on 1 April 2008, by section 14(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(D): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

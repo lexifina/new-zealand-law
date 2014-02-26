@@ -29,5 +29,5 @@
 - Section 183D(1)﻿(bb): inserted, on 1 April 2005, by section 139 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 183D(1)﻿(bc): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 183D(1)﻿(bc): amended, on 1 April 2009, by section 25 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 183D(1)﻿(bd): inserted, on 1 April 2008, by section 265 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 183D(1)﻿(bd): inserted, on 1 April 2008, by section 265 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 183D(2): substituted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

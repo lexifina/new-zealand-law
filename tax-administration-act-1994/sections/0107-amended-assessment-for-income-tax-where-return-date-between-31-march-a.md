@@ -1,4 +1,4 @@
-# Section 107: Amended assessment for income tax where return date between 31 March and 1 October
+# Section 107: Amended assessment for income tax where return date between 31 March and 1 October
 
 Where, whether before or after the commencement of this Act,—
 

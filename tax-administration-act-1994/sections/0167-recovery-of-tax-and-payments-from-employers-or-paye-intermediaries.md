@@ -48,6 +48,6 @@
 - Section 167(2B)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2C): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for pay periods beginning on and after 1 April 2004), by section 136(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 167(3): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 167(4) *floating charge*: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 167(4) *tax deduction* or *combined tax and earner-related payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 167(4) *tax deduction* or *combined tax and earner-related payment*: amended, on 26 July 1996, by section 49 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 167(4) *floating charge*: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 167(4) *tax deduction* or *combined tax and earner-related payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 167(4) *tax deduction* or *combined tax and earner-related payment*: amended, on 26 July 1996, by section 49 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

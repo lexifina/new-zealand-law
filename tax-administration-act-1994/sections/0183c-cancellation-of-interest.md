@@ -34,5 +34,5 @@
 - Section 183C(2): repealed, on 1 April 2003, by section 149 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 183C(4)﻿(b): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(5): substituted, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 183C(5): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 183C(5): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(6): added, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

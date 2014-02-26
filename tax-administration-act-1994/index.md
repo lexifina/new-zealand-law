@@ -127,6 +127,8 @@
 
 *Taxpayer's obligations to keep records*
 
+- [Section 21B: Preparing financial statements](sections/0021b-preparing-financial-statements.md)
+- [Section 21C: Preparing financial statements: Orders in Council](sections/0021c-preparing-financial-statements-orders-in-council.md)
 - [Section 22: Keeping of business and other records](sections/0022-keeping-of-business-and-other-records.md)
 - [Section 22A: Records required under subpart EW of Income Tax Act 2007](sections/0022a-records-required-under-subpart-ew-of-income-tax-act-2007.md)
 - [Section 22B: Further records required](sections/0022b-further-records-required.md)
@@ -385,7 +387,7 @@
 - [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
 - [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md)
 - [Section 83: Disclosure of information for purposes of entitlement card](sections/0083-disclosure-of-information-for-purposes-of-entitlement-card.md)
-- [Section 84: Disclosure of information for family support double payment identification](sections/0084-disclosure-of-information-for-family-support-double-payment-identifica.md)
+- [Section 84: Disclosure of information for WFF tax credit double payment identification](sections/0084-disclosure-of-information-for-wff-tax-credit-double-payment-identifica.md)
 - [Section 85: Disclosure of address information in relation to debtors](sections/0085-disclosure-of-address-information-in-relation-to-debtors.md)
 - [Section 85A: Disclosure of certain information in relation to fines defaulters](sections/0085a-disclosure-of-certain-information-in-relation-to-fines-defaulters.md)
 - [Section 85B: Disclosure of information for purposes of mutual assistance provision contained in social security agreement](sections/0085b-disclosure-of-information-for-purposes-of-mutual-assistance-provision.md)
@@ -611,7 +613,7 @@
 - [Section 104B: Determination of credits and debits in memorandum accounts](sections/0104b-determination-of-credits-and-debits-in-memorandum-accounts.md)
 - [Section 105: Assessments and determinations made by electronic means](sections/0105-assessments-and-determinations-made-by-electronic-means.md)
 - [Section 106: Assessment where default made in furnishing returns](sections/0106-assessment-where-default-made-in-furnishing-returns.md)
-- [Section 107: Amended assessment for income tax where return date between 31 March and 1 October](sections/0107-amended-assessment-for-income-tax-where-return-date-between-31-march-a.md)
+- [Section 107: Amended assessment for income tax where return date between 31 March and 1 October](sections/0107-amended-assessment-for-income-tax-where-return-date-between-31-march-a.md)
 - [Section 107A: Time bar for amendment of assessments](sections/0107a-time-bar-for-amendment-of-assessments.md)
 - [Section 108: Time bar for amendment of income tax assessment](sections/0108-time-bar-for-amendment-of-income-tax-assessment.md)
 - [Section 108A: Time bar for amending GST assessment](sections/0108a-time-bar-for-amending-gst-assessment.md)
