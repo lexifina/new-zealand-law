@@ -112,10 +112,6 @@ Subsection (3): repeal.
 
 Omit to the acceptance of an application for and substitute to a.
 
-### Section 89F(1)(a)(ii)
-
-Insert after income, (subject to sections 89C(1A) and 89D(1A)).
-
 ### Section 89N(1)(b)
 
 Omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
@@ -429,5 +425,7 @@ Subsection (2)(a)(i): omit the custodian and substitute any carer.
 Subsection (2)(a)(ii): omit spouse or partner in each place where it appears and substitute in each case parent.
 
 Subsection (9): omit returns of income supplied by and substitute income of.
+
+> Schedule 3: amended, on 27 February 2014, by section 164 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 > Schedule 3: amended, on 17 July 2013, by section 171 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

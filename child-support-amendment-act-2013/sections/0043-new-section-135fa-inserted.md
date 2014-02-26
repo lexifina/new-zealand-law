@@ -2,13 +2,13 @@
 
 The following section is inserted after section 135F:
 
-## 135FA: Discretionary relief from incremental penalties unpaid before agreement entered into on or after 1 April 2015
+## 135FA: Discretionary relief from incremental penalties unpaid before agreement entered into on or after 1 April 2016
 
 - **(1)** For the purposes of this section,—
 
   **initial debt**, in relation to a payment agreement, means the amount the liable person owes at the time that the agreement is entered into in respect of financial support and initial late payment penalties
 
-  **payment agreement** means an agreement entered into on or after 1 April 2015 between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
+  **payment agreement** means an agreement entered into on or after 1 April 2016 between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
 
   - **(a)** the amount of the initial debt; and
 
@@ -21,3 +21,8 @@ The following section is inserted after section 135F:
   - **(b)** involve an inefficient use of the Commissioner's resources.
 
 - **(3)** Before making a decision under subsection (2)(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
+
+## History
+
+- Section 43: amended, on 27 February 2014, by section 158(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 43: amended, on 27 February 2014, by section 158(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

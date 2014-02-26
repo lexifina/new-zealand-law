@@ -21,7 +21,7 @@ Sections 29 to 36 and the heading above section 32 are repealed and the followin
 - **(1)** The formula for assessing the annual amount of child support payable under a formula assessment by a liable parent in a child support year in respect of a qualifying child is the parent's income percentage minus the parent's care cost percentage, multiplied by the child expenditure amount for the child.
   This formula can be expressed as—
 
-> (i% – c%) × p
+> (i% − c%) × p
 
   where—
 
@@ -75,11 +75,11 @@ Sections 29 to 36 and the heading above section 32 are repealed and the followin
 
     - **(ii)** if the multi-group cap applies, the amount determined under the multi-group cap applying to the child, but only if it is less than the amount referred to in subparagraph (i); or
 
-    - **(iii)** the amount payable in respect of a receiving carer under section 36A, but only if it is less than each of the amounts referred to in subparagraph (i) or (ii).
+    - **(iii)** the amount payable in respect of a receiving carer under section 36A, but only if it is less thaneach of the amounts referred to in subparagraph (i) or (ii).
 
 - **(3)** The **multi-group cap** for a child is the amount determined as follows:
 
-> (100% – c%) × m
+> (100% − c%) × m
 
   where—
 
@@ -131,7 +131,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
   - **(c)** income referred to in section MB 12 of the Income Tax Act 2007 (non-residents' foreign-sourced income of the person's spouse or partner).
 
-- **(2)** However, for the purposes of an assessment of child support for the child support year commencing 1 April 2014 only, the adjustments referred to in subsection (1) must not be applied to a person's taxable income.
+- **(2)** However, for the purposes of an assessment of child support for the child support year commencing 1 April 2015 only, the adjustments referred to in subsection (1) must not be applied to a person's taxable income.
 
 - **(3)** A person's taxable income must be taken to be their income from employment for the calendar year immediately preceding the start of the child support year if, in the most recent tax year,—
 
@@ -303,4 +303,5 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 ## History
 
+- Section 12: amended, on 27 February 2014, by section 153 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 12: amended, on 17 July 2013, by section 169 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -6,7 +6,7 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
 ## 129: Financial support generally to be paid only by automatic deduction
 
-- **(1)** All financial support that an automatic deduction person is required by this Act to pay on or after 1 April 2015 must be paid only by way of automatic deduction under Part 10 except insofar as the Commissioner considers that method inappropriate.
+- **(1)** All financial support that an automatic deduction person is required by this Act to pay on or after 1 April 2016 must be paid only by way of automatic deduction under Part 10 except insofar as the Commissioner considers that method inappropriate.
 
 - **(2)** The Commissioner considers automatic deduction under Part 10 to be an inappropriate method of payment for some or all of the financial support specified in subsection (1) only if, and to the extent that, all or any of the following apply:
 
@@ -22,7 +22,7 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
   - **(a)** a person who is a PAYE or ACC income recipient, but only if or to the extent that he or she is not a person who is in receipt of a benefit specified in paragraph (c) or a grant specified in paragraph (d):
 
-  - **(b)** a person who, on or after 1 April 2015, defaults in a payment of financial support under this Act:
+  - **(b)** a person who, on or after 1 April 2016, defaults in a payment of financial support under this Act:
 
   - **(c)** a person who is in receipt of a benefit under the Social Security Act 1964, the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, Part 6 of the War Pensions Act 1954, or the New Zealand Superannuation and Retirement Income Act 2001:
 
@@ -34,7 +34,7 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
   - **(b)** earnings related compensation (as defined in section 82(9) of the Tax Administration Act 1994).
 
-- **(6)** A person mentioned in subsection (4)(a) to (d) is an automatic deduction person regardless of whether the person's liability to pay that financial support arises before, on, or after 1 April 2015.
+- **(6)** A person mentioned in subsection (4)(a) to (d) is an automatic deduction person regardless of whether the person's liability to pay that financial support arises before, on, or after 1 April 2016.
 
 - **(7)** A person mentioned in subsection (4)(a), (c), and (d) is an automatic deduction person regardless of whether the person defaults or has defaulted in a payment or payments of that financial support.
 
@@ -42,7 +42,7 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
 ## 130: Payments to be made by other methods if automatic deduction not required or inappropriate
 
-All financial support that a person is required by this Act to pay on or after 1 April 2015 must be paid by a payment method or methods (other than automatic deduction under Part 10) acceptable to the Commissioner to the extent that either or both of the following apply:
+All financial support that a person is required by this Act to pay on or after 1 April 2016 must be paid by a payment method or methods (other than automatic deduction under Part 10) acceptable to the Commissioner to the extent that either or both of the following apply:
 
 - **(a)** the person is not an automatic deduction person (as defined in section 129(4) to (7)):
 
@@ -134,4 +134,8 @@ All financial support that a person is required by this Act to pay on or after 1
 
 ## History
 
+- Section 38: amended, on 27 February 2014, by section 155(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 38: amended, on 27 February 2014, by section 155(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 38: amended, on 27 February 2014, by section 155(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 38: amended, on 27 February 2014, by section 155(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 38: amended, on 5 December 2013, by section 10 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

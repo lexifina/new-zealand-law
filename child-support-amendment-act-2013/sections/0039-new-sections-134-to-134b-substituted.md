@@ -6,9 +6,9 @@ Section 134 is repealed and the following sections are substituted:
 
 ### Late payment penalties (initial and incremental)
 
-- **(1)** A person liable to pay a financial support debt (whether that debt is incurred before, on, or after 1 April 2015) is liable to pay to the Commissioner a penalty of the amount stated in subsection (2), (3), (4), (5), or (6) if—
+- **(1)** A person liable to pay a financial support debt (whether that debt is incurred before, on, or after 1 April 2016) is liable to pay to the Commissioner a penalty of the amount stated in subsection (2), (3), (4), (5), or (6) if—
 
-  - **(a)** the time stated in that subsection (which is a time after the time at which all of the debt became due and payable) occurs on or after 1 April 2015; and
+  - **(a)** the time stated in that subsection (which is a time after the time at which all of the debt became due and payable) occurs on or after 1 April 2016; and
 
   - **(b)** at the time stated in that subsection, some or all of the debt remains unpaid.
 
@@ -63,3 +63,7 @@ A penalty payable under section 134—
 ## 134B: Act's provisions on liable person's financial support debt also apply to payees' debts arising from overpayments
 
 This Act's provisions on a liable person's financial support debt (including, without limitation, sections 134 and 135 to 135N) also apply, in accordance with sections 151(2) and 151AA(5) and (6), to payees' debts arising from overpayments.
+
+## History
+
+- Section 39: amended, on 27 February 2014, by section 156 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

@@ -40,6 +40,7 @@
 
 - [Section 18: Exemption for long-term hospital patients](sections/0018-exemption-for-long-term-hospital-patients.md)
 - [Section 19: Exemption for long-term prisoners](sections/0019-exemption-for-long-term-prisoners.md)
+- [Section 19A: Section 89F amended (Exemption does not apply at any time during child support year if income criteria not met at any time during relevant period)](sections/0019a-section-89f-amended-exemption-does-not-apply-at-any-time-during-child.md)
 
 *Amendments to Part 6 (objections)*
 

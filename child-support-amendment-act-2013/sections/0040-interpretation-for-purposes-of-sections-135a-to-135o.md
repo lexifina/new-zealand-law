@@ -6,14 +6,18 @@
 
   **incremental penalty** means a penalty that is imposed—
 
-  - **(a)** before 1 April 2015 under section 134(1)(b) or (c) (as repealed by the Child Support Amendment Act 2013); or
+  - **(a)** before 1 April 2016 under section 134(1)(b) or (c) (as repealed by the Child Support Amendment Act 2013); or
 
-  - **(b)** on or after 1 April 2015 under section 134(4), (5), or (6) (as substituted by the Child Support Amendment Act 2013)
+  - **(b)** on or after 1 April 2016 under section 134(4), (5), or (6) (as substituted by the Child Support Amendment Act 2013)
 
   **initial late payment penalty** means a penalty that is imposed—
 
-  - **(a)** before 1 April 2015 under section 134(1)(a) (as repealed by the Child Support Amendment Act 2013); or
+  - **(a)** before 1 April 2016 under section 134(1)(a) (as repealed by the Child Support Amendment Act 2013); or
 
-  - **(b)** on or after 1 April 2015 under section 134(2) or (3) (as substituted by the Child Support Amendment Act 2013)
+  - **(b)** on or after 1 April 2016 under section 134(2) or (3) (as substituted by the Child Support Amendment Act 2013)
 
   .
+
+## History
+
+- Section 40(2): amended, on 27 February 2014, by section 157 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
