@@ -434,13 +434,15 @@ A employee member may, at any time, take a contributions holiday in accordance w
 
 ## 17: Crown contributions: tax credits
 
-Despite rules 4 to 14, the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
+Despite rules 4 to 14C, the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
 
 - **(a)** before the member, the personal representative, or the relevant person under section 65 of the Administration Act 1969 (as the case may be) gives the provider a statutory declaration stating, to the best of their knowledge, the periods for which the member has their principal place of residence in New Zealand; and
 
 - **(b)** to the extent to which the provider has notice that their claim for a tax credit is wrong, because they have got the time for which the member meets the requirements of section MK 2 of the Income Tax Act 2007 wrong.
 
 > Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+
+> Schedule 1 clause 17: amended, on 27 February 2014, by section 140(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 > Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
