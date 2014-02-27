@@ -62,7 +62,7 @@
 
   - **(c)** information principles that apply to the Minister in developing regulations.
 
-- **(8)** Subpart 2 sets out the standard process for applying for a marine consent and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
+- **(8)** Subpart 2 sets out the standard process for applying for a marine consent for a non-notified activity, the standard process for applying for a marine consent for a publicly notifiable activity, and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
 
 - **(9)** Subpart 3 sets out the process for applying for consent for an activity that straddles the boundary between the territorial sea and the exclusive economic zone, including a cross-boundary activity that includes a matter of national significance.
 
@@ -99,3 +99,7 @@
 - **(13)** Subpart 2 sets out transitional arrangements.
 
 - **(14)** Subpart 3 makes a number of amendments to other Acts.
+
+## History
+
+- Section 3(8): amended, on 28 February 2014, by section 4(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

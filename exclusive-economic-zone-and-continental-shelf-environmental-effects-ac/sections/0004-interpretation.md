@@ -18,11 +18,35 @@
 
   **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
 
+  **customary marine title group** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
   **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+  **discharge**—
+
+  - **(a)** includes any release, disposal, spilling, leaking, pumping, emitting, or emptying; but
+
+  - **(b)** does not include dumping
 
   **discretionary activity** means an activity that is a discretionary activity under section 36(1)
 
   **disturb** includes excavate, drill, tunnel, or dredge
+
+  **dumping**—
+
+  - **(a)** means,—
+
+    - **(i)** in relation to waste or other matter, its deliberate disposal or storage; and
+
+    - **(ii)** in relation to a ship, an aircraft, or a structure, its deliberate disposal or abandonment; but
+
+  - **(b)** does not include—
+
+    - **(i)** the disposal into the sea of waste or other matter from a ship, an aircraft, or a structure, or the equipment of a ship, an aircraft, or a structure, if the disposal is incidental to, or derived from, the normal operation of the ship, aircraft, structure, or equipment; or
+
+    - **(ii)** the disposal or storage of waste or other matter directly arising from, or related to, a mining activity
+
+  **emergency dumping consent** means a marine consent granted under section 20H
 
   **enforcement officer** means an enforcement officer appointed under section 138
 
@@ -56,7 +80,15 @@
 
   - **(f)** a protected customary right or customary marine title recognised under the Marine and Coastal Area (Takutai Moana) Act 2011
 
+  **harmful substance** means any substance specified as a harmful substance by regulations made under this Act
+
   **impact assessment** means the impact assessment described in section 39
+
+  **incinerate at sea**—
+
+  - **(a)** means to deliberately dispose of waste or other matter by thermal destruction on board a ship or a structure at sea; but
+
+  - **(b)** does not include incinerating on board a ship or structure at sea waste or other matter that has been generated during the normal operation of a ship or a structure while at sea
 
   **information** includes analysis
 
@@ -66,6 +98,22 @@
 
   **marine consent** or **consent** means a consent granted under section 62
 
+  **marine discharge consent** means a marine consent granted under section 87F to discharge harmful substances
+
+  **marine dumping consent** means a marine consent granted under section 87F to dump waste or other matter
+
+  **mineral** has the meaning given in section 2(1) of the Crown Minerals Act 1991
+
+  **mining activity** means an activity carried out for, or in connection with,—
+
+  - **(a)** the identification of areas of the seabed likely to contain mineral deposits; or
+
+  - **(b)** the identification of mineral deposits; or
+
+  - **(c)** the taking or extraction of minerals from the sea or seabed, and associated processing of those minerals
+
+  **mining discharge**, in relation to a harmful substance, means a discharge made as an integral part of, or as a direct result of, a mining activity
+
   **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **natural resources**,—
@@ -74,7 +122,33 @@
 
   - **(b)** in relation to the continental shelf, means the mineral and other non-living resources of the seabed and subsoil and sedentary species
 
+  **New Zealand ship**—
+
+  - **(a)** means a ship that is registered under the Ship Registration Act 1992; and
+
+  - **(b)** includes a ship that is not registered under that Act but that is required or entitled to be registered under that Act
+
+  **New Zealand structure** means a structure that is owned by—
+
+  - **(a)** a New Zealand citizen; or
+
+  - **(b)** a person ordinarily resident in New Zealand; or
+
+  - **(c)** a company registered under the Companies Act 1993
+
+  **non-notified activity** means a discretionary activity that—
+
+  - **(a)** is described in regulations as non-notified; or
+
+  - **(b)** is an activity for which regulations provide that an application for a marine consent is not to be publicly notified
+
   **notice of review** means a notice served under section 78
+
+  **offshore installation**—
+
+  - **(a)** includes an artificial structure used or intended to be used in or on, or anchored or attached to, the seabed for the purpose of the exploration for, or the exploitation or associated processing of, any mineral; but
+
+  - **(b)** does not include a ship or a pipeline
 
   **permitted activity** means an activity that is permitted under section 35(1)
 
@@ -83,6 +157,8 @@
   **prescribed** means prescribed by regulations, and, in relation to forms, means prescribed by regulations or approved by the chief executive of the EPA
 
   **prohibited activity** means an activity that is prohibited under section 37(1)
+
+  **protected customary rights group** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
   **public notice** means a notice—
 
@@ -93,6 +169,10 @@
     - **(ii)** the region adjacent to the area that is the subject of an application for a marine consent; and
 
   - **(b)** which must also be published on the EPA's Internet site
+
+  **publicly notifiable activity** means a discretionary activity other than emergency dumping or a non-notified activity
+
+  **radioactive waste or other radioactive matter** means any waste or other matter that contains any radioactive material within the meaning of the Radiation Protection Act 1965
 
   **regional council**—
 
@@ -111,6 +191,8 @@
   - **(b)** are unable to move except in constant physical contact with the seabed or subsoil
 
   **serve** means serve in accordance with section 148 or 149, and **service** has a corresponding meaning
+
+  **ship** has the meaning given in section 2(1) of the Maritime Transport Act 1994
 
   **standard** means a standard prescribed by regulations made under section 27
 
@@ -140,11 +222,21 @@
 
   - **(b)** is declared to be a threatened species or an at-risk species by the Minister of Conservation under section 19
 
+  **toxic or hazardous waste** means any waste or other matter specified as toxic or hazardous waste by regulations made under this Act
+
   **wāhi tapu** has the same meaning as in section 2 of the Historic Places Act 1993
 
   **warship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
 
   **waste or other matter** has the same meaning as in section 257 of the Maritime Transport Act 1994.
+
+  **working day** means a day of the week other than—
+
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+
+  - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
+  - **(c)** a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
 - **(2)** The following terms have the same meanings as in section 2(1) of the Resource Management Act 1991:
 
@@ -155,3 +247,27 @@
   - **(c)** **region**:
 
   - **(d)** **tikanga Māori**.
+
+## History
+
+- Section 4(1) *customary marine title group*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *discharge*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *dumping*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *emergency dumping consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *harmful substance*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *incinerate at sea*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *marine discharge consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *marine dumping consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *mineral*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *mining activity*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *mining discharge*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *New Zealand ship*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *New Zealand structure*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *non-notified activity*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *offshore installation*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *protected customary rights group*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *publicly notifiable activity*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *radioactive waste or other radioactive matter*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *ship*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *toxic or hazardous waste*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *working day*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

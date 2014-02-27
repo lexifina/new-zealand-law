@@ -69,12 +69,26 @@
 
 #### Subpart 1: Regulations
 
+> Heading: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
 
 *Regulation of activities and environment of exclusive economic zone and continental shelf*
 
 - [Section 27: Regulations prescribing standards, methods, or requirements](sections/0027-regulations-prescribing-standards-methods-or-requirements.md)
 - [Section 28: Regulations classifying areas of exclusive economic zone or continental shelf](sections/0028-regulations-classifying-areas-of-exclusive-economic-zone-or-continenta.md)
 - [Section 29: Regulations classifying activities](sections/0029-regulations-classifying-activities.md)
+
+*Regulation of discharges and dumping*
+
+- [Section 29A: Regulations for discharges and dumping](sections/0029a-regulations-for-discharges-and-dumping.md)
+- [Section 29B: Regulations for emergency dumping](sections/0029b-regulations-for-emergency-dumping.md)
+- [Section 29C: Regulations implementing international obligations](sections/0029c-regulations-implementing-international-obligations.md)
+
+*Non-notified activities*
+
+- [Section 29D: Non-notified activities](sections/0029d-non-notified-activities.md)
 
 *Regulations generally*
 
@@ -84,7 +98,7 @@
 
 - [Section 31: Application of regulations](sections/0031-application-of-regulations.md)
 - [Section 32: Process for developing or amending regulations](sections/0032-process-for-developing-or-amending-regulations.md)
-- [Section 33: Matters to be considered for regulations](sections/0033-matters-to-be-considered-for-regulations.md)
+- [Section 33: Matters to be considered for regulations under section 27](sections/0033-matters-to-be-considered-for-regulations-under-section-27.md)
 - [Section 34: Information principles](sections/0034-information-principles.md)
 
 *Types of activity*
@@ -95,6 +109,10 @@
 
 #### Subpart 2: Marine consents
 
+> Heading: inserted, on 28 February 2014, by section 27 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 28 February 2014, by section 27 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
 
 *Application for marine consent*
 
@@ -103,8 +121,18 @@
 - [Section 40: Obligation to deal with application promptly](sections/0040-obligation-to-deal-with-application-promptly.md)
 - [Section 41: Environmental Protection Authority may return incomplete application](sections/0041-environmental-protection-authority-may-return-incomplete-application.md)
 - [Section 42: Request for further information](sections/0042-request-for-further-information.md)
+- [Section 42A: Joint processing and decision making on related applications](sections/0042a-joint-processing-and-decision-making-on-related-applications.md)
 - [Section 43: Response to request](sections/0043-response-to-request.md)
-- [Section 44: Environmental Protection Authority may obtain advice](sections/0044-environmental-protection-authority-may-obtain-advice.md)
+- [Section 44: Environmental Protection Authority may obtain advice or information](sections/0044-environmental-protection-authority-may-obtain-advice-or-information.md)
+
+*Disclosure and hearings of applications for marine consents for non-notified activities*
+
+- [Section 44A: Copy of consent applications for non-notified activities](sections/0044a-copy-of-consent-applications-for-non-notified-activities.md)
+- [Section 44B: Hearings in respect of consent applications for non-notified applications](sections/0044b-hearings-in-respect-of-consent-applications-for-non-notified-applicati.md)
+
+*Public notification and hearings of applications for marine consents for publicly notifiable activities*
+
+- [Section 44C: Application of sections 45 to 58](sections/0044c-application-of-sections-45-to-58.md)
 - [Section 45: Public notice of consent applications](sections/0045-public-notice-of-consent-applications.md)
 
 *Submissions*
@@ -159,7 +187,8 @@
 
 - [Section 76: Environmental Protection Authority may review duration and conditions](sections/0076-environmental-protection-authority-may-review-duration-and-conditions.md)
 - [Section 77: Contents of notice of review](sections/0077-contents-of-notice-of-review.md)
-- [Section 78: Notice of review to consent holder and public notice](sections/0078-notice-of-review-to-consent-holder-and-public-notice.md)
+- [Section 78: Public notice of review](sections/0078-public-notice-of-review.md)
+- [Section 78A: Copy of notice of review of non-notified activity](sections/0078a-copy-of-notice-of-review-of-non-notified-activity.md)
 - [Section 79: Further information, advice, submissions, and hearing](sections/0079-further-information-advice-submissions-and-hearing.md)
 - [Section 80: Matters to be considered in review](sections/0080-matters-to-be-considered-in-review.md)
 - [Section 81: Decisions on review of consent conditions](sections/0081-decisions-on-review-of-consent-conditions.md)
@@ -306,6 +335,8 @@
 *Protection of sensitive information*
 
 - [Section 158: Protection of sensitive information](sections/0158-protection-of-sensitive-information.md)
+- [Section 158A: EPA and Maritime New Zealand to share information](sections/0158a-epa-and-maritime-new-zealand-to-share-information.md)
+- [Section 158B: EPA may provide information to other regulatory agencies for purposes of this Act](sections/0158b-epa-may-provide-information-to-other-regulatory-agencies-for-purposes.md)
 
 *Waivers and extension of time limits*
 
@@ -313,6 +344,8 @@
 - [Section 160: Requirements for waivers and extensions](sections/0160-requirements-for-waivers-and-extensions.md)
 
 #### Subpart 2: Transitional provisions
+
+> Heading: inserted, on 28 February 2014, by section 45 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 
 *Existing activities*
@@ -333,6 +366,10 @@
 *Unauthorised activities*
 
 - [Section 167: Unauthorised activities must stop](sections/0167-unauthorised-activities-must-stop.md)
+
+*Transitional and savings provision relating to regulations*
+
+- [Section 167A: Transitional and savings provision relating to regulations](sections/0167a-transitional-and-savings-provision-relating-to-regulations.md)
 
 #### Subpart 3: Amendments to other Acts
 
@@ -370,3 +407,7 @@
 *Amendment to Search and Surveillance Act 2012*
 
 - [Section 177: Amendment to Search and Surveillance Act 2012](sections/0177-amendment-to-search-and-surveillance-act-2012.md)
+
+### Schedules
+
+- [Schedule : Hearings of applications for marine consents for non-notified activities](schedules/9999-hearings-of-applications-for-marine-consents-for-non-notified-activiti/index.md)

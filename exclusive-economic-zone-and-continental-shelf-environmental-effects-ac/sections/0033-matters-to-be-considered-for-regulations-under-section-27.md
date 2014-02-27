@@ -1,4 +1,4 @@
-# Section 33: Matters to be considered for regulations
+# Section 33: Matters to be considered for regulations under section 27
 
 - **(1)** This section and section 34 apply when the Minister is developing regulations for the purposes of section 27.
 
@@ -34,6 +34,11 @@
 
   - **(j)** best practice in relation to an industry or activity; and
 
-  - **(k)** in relation to whether an activity is classified as permitted or discretionary, the desirability of allowing the public to be heard in relation to the activity or type of activity; and
+  - **(k)** in relation to whether an activity is classified as permitted, discretionary, non-notified, or publicly notifiable, the desirability of allowing the public to be heard in relation to the activity or type of activity; and
 
   - **(l)** any other relevant matter.
+
+## History
+
+- Section 33 heading: amended, on 28 February 2014, by section 18(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 33(3)(k): amended, on 28 February 2014, by section 18(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

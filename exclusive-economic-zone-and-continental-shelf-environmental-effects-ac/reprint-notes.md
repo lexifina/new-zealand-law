@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013
+
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013

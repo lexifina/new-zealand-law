@@ -1,6 +1,6 @@
 # Section 27: Regulations prescribing standards, methods, or requirements
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe technical standards, methods, or requirements for—
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe requirements, methods, or technical standards for—
 
   - **(a)** activities that are carried out in the exclusive economic zone or in or on the continental shelf:
 
@@ -25,3 +25,7 @@
     - **(iii)** provide for any other matters necessary for facilitating or ensuring an orderly transition when applicable regulations are amended or replaced.
 
 - **(3)** However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of sections 32 to 34 have been met.
+
+## History
+
+- Section 27(1): amended, on 28 February 2014, by section 13(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

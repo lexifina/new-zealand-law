@@ -6,10 +6,15 @@
 
 - **(3)** In the case described in subsection (1), the EPA may decide—
 
-  - **(a)** not to proceed with the notification or hearing of the application for a marine consent until the application for resource consent is lodged with it and the relevant consent authority; or
+  - **(a)** not to continue with the processing or hearing of the application for a marine consent until the application for resource consent is lodged with it and the relevant consent authority; or
 
-  - **(b)** return the application for a marine consent to the applicant as incomplete under section 41.
+  - **(b)** to return the application for a marine consent to the applicant as incomplete under section 41.
 
 - **(4)** The EPA must inform the applicant of its decision under subsection (1) as soon as practicable after making the decision.
 
 - **(5)** If the EPA makes the decision in subsection (3)(a) and the applicant then lodges an application for a resource consent for the cross-boundary activity, the application for resource consent and the application for a marine consent are a new joint application for consent made on the date on which the application for a resource consent was lodged.
+
+## History
+
+- Section 93(3)(a): amended, on 28 February 2014, by section 34(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 93(3)(b): amended, on 28 February 2014, by section 34(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

@@ -6,7 +6,7 @@
 
   - **(a)** the EPA and the relevant consent authority agree that the applications are sufficiently unrelated that a joint process is not necessary; or
 
-  - **(b)** the application for resource consent does not require public notification under the Resource Management Act 1991; or
+  - **(b)** one application must be publicly notified, but not the other; or
 
   - **(c)** a hearing is required for one application but not the other; or
 
@@ -29,3 +29,7 @@
 - **(6)** In the case described in subsection (4)(b), sections 87F(2) to (5) and 87G to 87I of the Resource Management Act 1991 apply to the application for resource consent.
 
 - **(7)** In both cases described in subsection (4), the EPA must resume processing the application for a marine consent under subpart 2.
+
+## History
+
+- Section 94(2)(b): replaced, on 28 February 2014, by section 35 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
