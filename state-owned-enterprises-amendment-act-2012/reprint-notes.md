@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State-Owned Enterprises Amendment Act 2012 (Genesis Energy Limited) Commencement Order 2014
+
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4
 
 State-Owned Enterprises Amendment Act 2012 (Meridian Energy Limited) Commencement Order 2013
