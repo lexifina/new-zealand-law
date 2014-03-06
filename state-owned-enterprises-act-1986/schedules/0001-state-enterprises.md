@@ -10,8 +10,6 @@ AsureQuality Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Energy Limited
-
 KiwiRail Holdings Limited
 
 Kordia Group Limited
@@ -58,7 +56,7 @@ Transpower New Zealand Limited
 
 > Schedule 1 GCS Limited: repealed, on 18 November 1994, by section 5(1) of the Finance Act 1994 (1994 No 73).
 
-> Schedule 1 Genesis Energy Limited: amended, on 21 November 2013, by clause 3 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+> Schedule 1 Genesis Energy Limited: repealed, on 7 March 2014, by section 4(1) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 Government Computing Services Limited: repealed, on 8 August 1991, by section 8 of the Finance Act 1991 (1991 No 93).
 
