@@ -336,8 +336,6 @@ Gambling Commission
 
 Game Animal Council
 
-Genesis Energy Limited
-
 Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
@@ -708,7 +706,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 GCS Limited: repealed, on 29 December 1994, by section 6(1) of the Finance Act 1994 (1994 No 73).
 
-> Schedule 1 Part 2 Genesis Energy Limited: inserted, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+> Schedule 1 Part 2 Genesis Energy Limited: repealed, on 7 March 2014, by section 6(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 Part 2 Genesis Power Limited: repealed, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 
