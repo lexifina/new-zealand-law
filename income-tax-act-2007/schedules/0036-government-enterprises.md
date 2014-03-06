@@ -16,8 +16,6 @@ Crown Forestry Management Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Energy Limited
-
 Government Property Services Limited
 
 Housing New Zealand Corporation
@@ -50,7 +48,7 @@ Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
 
-> Schedule 36 Part A: amended, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+> Schedule 36 Part A: amended, on 7 March 2014, by section 10(1) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 36 Part A: amended, on 30 August 2013, by section 10(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
@@ -64,9 +62,13 @@ Works and Development Services Corporation (NZ)
 
 Air New Zealand Limited
 
+Genesis Energy Limited
+
 Meridian Energy Limited
 
 Mighty River Power Limited
+
+> Schedule 36 Part B: amended, on 7 March 2014, by section 11(1) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 36 Part B: amended, on 30 August 2013, by section 11(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 

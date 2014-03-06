@@ -28,8 +28,6 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
-State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4
-
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52):
 Part 1, section 172
 
@@ -58,7 +56,7 @@ Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50):
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): sections 10(2), (3), 11(2), (3)
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): sections 10(1), (2), (3), 11(1), (2), (3)
 
 Taxation (Budget Measures) Act 2012 (2012 No 38):
 Part 1
