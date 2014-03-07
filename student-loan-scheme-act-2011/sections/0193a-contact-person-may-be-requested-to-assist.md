@@ -8,7 +8,7 @@
 
   - **(b)** to ask the borrower to notify the Commissioner of the borrower's current address details.
 
-- **(3)** In subsection (2), **address details**, in relation to a borrower, means—
+- **(3)** In this section and section 193C, **address details**, in relation to a borrower, means—
 
   - **(a)** all postal addresses for the borrower; and
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 193A: inserted (with effect on 1 April 2012), on 12 April 2012, by section 48 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 193A(3): amended, on 8 March 2014, by section 10 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).

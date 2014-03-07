@@ -26,7 +26,11 @@
 
   **borrower** means a person who has received or been charged with a loan advance and who has not fully repaid his or her consolidated loan balance
 
-  **borrower deduction** means a deduction from a borrower's salary or wages in accordance with section 39
+  **borrower deduction** means—
+
+  - **(a)** a deduction from a borrower's salary or wages in accordance with section 39:
+
+  - **(b)** the amount of a standard deduction that exceeds the borrower's loan balance
 
   **challenge**, for the purposes of subpart 5 of Part 4, has the same meaning as in section 3(1) of the Tax Administration Act 1994
 
@@ -260,6 +264,7 @@
 
 - Section 4(1) *adjusted net income*: inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(7) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *borrower deduction*: replaced (with effect on 1 April 2012), on 8 March 2014, by section 4 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) *consolidated loan balance* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *consolidated loan balance* paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *declaration of adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -275,6 +275,7 @@
 - [Section 139: Late payment interest charged on unpaid amount](sections/0139-late-payment-interest-charged-on-unpaid-amount.md)
 - [Section 140: Notification of late payment interest](sections/0140-notification-of-late-payment-interest.md)
 - [Section 141: Late payment interest reduced if instalment arrangement complied with](sections/0141-late-payment-interest-reduced-if-instalment-arrangement-complied-with.md)
+- [Section 141A: Late payment interest reduced if deduction or extraction notice applies](sections/0141a-late-payment-interest-reduced-if-deduction-or-extraction-notice-applie.md)
 
 *Matters of general application to interest*
 
@@ -338,6 +339,8 @@
 *Offences*
 
 - [Section 162: Certain offence provisions in Tax Administration Act 1994 apply to borrowers](sections/0162-certain-offence-provisions-in-tax-administration-act-1994-apply-to-bor.md)
+- [Section 162A: Offence for default of overseas-based repayment obligation](sections/0162a-offence-for-default-of-overseas-based-repayment-obligation.md)
+- [Section 162B: Arrest of liable person](sections/0162b-arrest-of-liable-person.md)
 - [Section 163: Offence to prejudice employees because of student loan repayment liability](sections/0163-offence-to-prejudice-employees-because-of-student-loan-repayment-liabi.md)
 - [Section 164: Proceedings to be commenced by Commissioner](sections/0164-proceedings-to-be-commenced-by-commissioner.md)
 - [Section 165: Charging document may charge several offences](sections/0165-charging-document-may-charge-several-offences.md)

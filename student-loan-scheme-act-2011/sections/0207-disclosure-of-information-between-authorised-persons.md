@@ -6,6 +6,8 @@
 
   - **(b)** an authorised person from disclosing to another authorised person information required for the purpose of enabling the Commissioner to correctly identify a borrower who has received or been charged with a loan advance; or
 
+  - **(ba)** an authorised person from disclosing to another authorised person any information for the purpose of verifying any declaration made by an applicant for a student loan as to any unpaid amounts owed by the applicant where the declaration is a condition of obtaining the loan; or
+
   - **(c)** the Commissioner from disclosing to the chief executive information that is necessary to investigate circumstances in which an authorised person considers—
 
     - **(i)** a student loan may have been improperly obtained; or
@@ -45,3 +47,7 @@
   - **(e)** the loan manager, or an employee of the loan manager who is authorised by the chief executive to disclose and receive information under this section
 
   **specified department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964.
+
+## History
+
+- Section 207(1)(ba): inserted, on 8 March 2014, by section 12 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
