@@ -1,6 +1,6 @@
 # Section 16: Section 111 amended (Exceptions to repayment obligations of overseas-based borrowers)
 
-- **(1)** Replace section 111(5)(a) with:
+- **(1)** Replace section 111(5)﻿(a) with:
 
   - **(a)** for the first tax year during a period when section 110 applies to a borrower, the sum determined by—
 
@@ -10,9 +10,9 @@
 
   .
 
-- **(2)** In section 111(5)(b)(iii), after previous year, insert ; and.
+- **(2)** In section 111(5)﻿(b)﻿(iii), after previous year, insert ; and.
 
-- **(3)** In section 111(5)(b), after paragraph (iii), insert:
+- **(3)** In section 111(5)﻿(b), after paragraph (iii), insert:
 
   - **(iv)** subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 

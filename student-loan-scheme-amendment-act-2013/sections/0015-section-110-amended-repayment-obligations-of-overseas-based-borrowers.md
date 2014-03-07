@@ -8,7 +8,7 @@
 
     - **(b)** has not had his or her overseas-based repayment obligation reassessed under section 115A.
 
-- **(2)** Replace section 110(6)(a) and (b) with:
+- **(2)** Replace section 110(6)﻿(a) and (b) with:
 
   - **(a)** if a borrower was not overseas-based at the start of the tax year, the borrower's consolidated loan balance on the date on which the borrower became overseas-based; and
 

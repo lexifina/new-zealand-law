@@ -36,7 +36,7 @@ The adjusted net income of a borrower who is non-resident includes the net incom
 
 An amount derived by the borrower is not treated as exempt income if it is—
 
-- **(a)** an overseas pension within the meaning of section CW 28(2)(a) of the Act:
+- **(a)** an overseas pension within the meaning of section CW 28(2)﻿(a) of the Act:
 
 - **(b)** an amount of salary or wages that is exempt from income tax under an Act, or under a regulation or Order in Council made under an Act, that is listed in Schedule 38 of the Act (Acts exempting income from tax: income included in family scheme income).
 
@@ -56,21 +56,19 @@ A refund under sections EH 8 to EH 26 of the Act (which relate to refunds from m
 
 ## 8: Borrowers who are shareholders in close companies
 
-If a borrower is a major shareholder in a close company on the last day of the company’s balance date for financial purposes and the company has paid the major shareholder a dividend in the income year,—
+- **(1)** This clause applies to a borrower who is a major shareholder in a close company on the last day of the company’s income year.
 
-- **(a)** the amount of the borrower's adjusted net income calculated under the formula in paragraph (b) is reduced by the total dividends for the income year; and
+- **(2)** The borrower's adjusted net income for the income year includes an amount calculated using the following formula, if the amount is greater than zero,—
 
-- **(b)** the borrower's adjusted net income includes an amount calculated using the formula—
-
-> (a ÷ b) × c
+> a × (b – c)
 
   where—
 
-  - **(a)** is the number of shares issued by the company and held by the borrower, excluding fixed-rate shares, on the last day of the company's accounting year
+  - **(a)** is the voting interest (in percentage) in the company held by the borrower on the last day of the company's income year
 
-  - **(b)** is the number of shares issued by the company, excluding fixed-rate shares, on the last day of the company's accounting year
+  - **(b)** is the net income of the company for the company's income year
 
-  - **(c)** is the net income of the company for the company's accounting year.
+  - **(c)** is the total dividends paid by the company for the company's income year.
 
 ## 9: Treatment of distributions from superannuation schemes
 
@@ -122,27 +120,33 @@ If a borrower is a major shareholder in a close company on the last day of the c
 
 - **(3)** If this subclause applies, the adjusted net income of the borrower for that income year includes an amount calculated in accordance with the following formula:
 
-> (a + b − c) ÷ d
+> (a + b) ÷ d
 
   where—
 
   - **(a)** is the net income of the trustee of the borrower's trust for the income year reduced, to not less than zero, by the amount of the trustee’s income that vests or is paid by the trustee as beneficiary income for the income year
 
-  - **(b)** is the total of amounts calculated for companies in which, at the end of the company’s income year, the trustee of the borrower's trust and associated persons hold voting interests of 50% or more, or market value interests of 50% or more if there is a market value circumstance, with the amount for each company being calculated by multiplying the company’s net income for the income year by the trustee’s voting interest or market value interest in the company at the end of the income year
+  - **(b)** is the greater of zero and the total of amounts calculated in accordance with subclause (4) for each company in which the trustee of the borrower's trust and associated persons hold voting interests of 50% or more on the last day of the company’s income year
 
-  - **(c)** is the total amount, not exceeding b, of dividends that are derived by the trustee of the borrower’s trust in the income year from companies referred to in item b of the formula
+  - **(d)** is the number of settlors of the borrower’s trust who are alive at any time in the income year, including the borrower, to which this clause applies.
 
-  - **(d)** is the number of settlors of the borrower’s trust, including the borrower, to which this clause applies.
+- **(4)** The amount referred to in item b of the formula in subclause (3) is to be calculated for each company using the following formula:
+
+> x × (y – z)
+
+  where—
+
+  - **(x)** is the total of the voting interests (in percentage) held by the trustee on the last day of the company’s income year
+
+  - **(y)** is the net income of the company for the company's income year
+
+  - **(z)** is the total dividends paid by the company for the company's income year.
 
 ## 12: Income from fringe benefits
 
 - **(1)** Subclause (2) applies if—
 
-  - **(a)** a borrower is an employee of a company in which the borrower and associated persons hold—
-
-    - **(i)** voting interests of 50% or more; or
-
-    - **(ii)** market value interests of 50% or more (if a market value circumstance exists); and
+  - **(a)** a borrower is an employee of a company in which the borrower and associated persons hold voting interests of 50% or more on the last day of the income year; and
 
   - **(b)** the company provides a fringe benefit that must be attributed to the borrower under section RD 47 of the Act (Attribution of certain fringe benefits).
 
@@ -151,6 +155,14 @@ If a borrower is a major shareholder in a close company on the last day of the c
   - **(a)** the taxable value of the fringe benefits that the company must attribute to the borrower under sections RD 47 to RD 49 of the Act for the income year; and
 
   - **(b)** the company’s FBT liability in relation to the borrower under section RD 50 of the Act (Employer’s liability for attributed benefits) for the income year.
+
+## 12A: Income from employment benefits
+
+- **(1)** This clause applies to a borrower to whom clause 12 does not apply if the borrower's employer makes a motor vehicle or a short term charge facility available to the borrower in the income year.
+
+- **(2)** If the borrower's employer makes a motor vehicle available for the borrower’s private use (the **benefit**) and, under the terms of the borrower’s employment, the borrower would be entitled to a greater amount of employment income if the borrower chose not to receive the benefit, the borrower's adjusted net income for that income year includes an amount equal to the amount by which the borrower's employment income would be greater without the benefit.
+
+- **(3)** If the borrower's employer makes any short term charge facility available to the borrower (the **facility**), and the total value for the income year of any such facilities (excluding any fringe benefit tax) is more than the lesser of $1,200 or 5% of the borrower's salary or wages, then the borrower's adjusted net income for the income year includes the total value of the facilities including any fringe benefit tax.
 
 ## 13: Income from deposits in main income equalisation accounts
 
@@ -162,7 +174,7 @@ The adjusted net income of a borrower for an income year includes the amount of 
 
 - **(c)** a trustee of a trust that meets the requirements of section MB 7 for the borrower's adjusted net income to be affected by net income of the trustee for the accounting year:
 
-- **(d)** a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more, or a market value interest of 50% or more if a market value circumstance exists.
+- **(d)** a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more on the last day of the income year.
 
 ## 14: Income from certain pensions and annuities
 
@@ -181,3 +193,5 @@ If, in the income year, a borrower derives a pension or an annuity that is exemp
   - **(b)** the borrower is not the settlor of the trust.
 
 - **(2)** The Commissioner may, in his or her discretion, determine the circumstances in which payments from a trust should be excluded for the purposes of calculating adjusted net income.
+
+> Schedule 3: amended, on 8 March 2014, by Part 2 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).

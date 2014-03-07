@@ -10,6 +10,6 @@
 
     - **(c)** locate, when they enter or leave New Zealand, borrowers who are in serious default in relation to a student loan.
 
-- **(2)** After section 280H(4)(d), insert:
+- **(2)** After section 280H(4)﻿(d), insert:
 
   - **(e)** information provided by the borrower when arriving in or, as the case may be, departing from New Zealand.

@@ -64,7 +64,7 @@ This subpart applies to the following New Zealand-based borrowers, other than ne
 
 A borrower may apply to the Commissioner for an extension of time for the making of a declaration of adjusted net income in accordance with section 37(3) to (5) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
 
-- **(a)** the reference to the due date required under this section were a reference to the due date required under section 74(2)(b)(i) of the Student Loan Scheme Act 2011; and
+- **(a)** the reference to the due date required under this section were a reference to the due date required under section 74(2)﻿(b)﻿(i) of the Student Loan Scheme Act 2011; and
 
 - **(b)** every reference to a taxpayer were a reference to a borrower; and
 
@@ -228,7 +228,7 @@ A borrower must pay his or her terminal payment on or before the borrower's **te
 
   - **(b)** the amount calculated in accordance with paragraph (a) must not exceed the sum of the borrower's loan balance on 1 April of the relevant tax year plus any loan advances made or charged to the borrower for that tax year after that date.
 
-- **(4)** For the purposes of subsection (3)(b), the borrower's loan balance on 1 April of the relevant tax year must be determined by subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
+- **(4)** For the purposes of subsection (3)﻿(b), the borrower's loan balance on 1 April of the relevant tax year must be determined by subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
 ## 83: Commissioner may assess interim payments if information for preceding year not provided
 

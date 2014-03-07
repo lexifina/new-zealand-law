@@ -10,7 +10,7 @@ Replace section 146 with:
 
   - **(b)** regardless of whether that late payment interest has been paid, either in whole or in part; and
 
-  - **(c)** if an application is made under section 145(1)(a) for relief from late payment interest.
+  - **(c)** if an application is made under section 145(1)﻿(a) for relief from late payment interest.
 
 - **(2)** The Commissioner may, having regard to the circumstances of the case and if the Commissioner considers it equitable to do so, grant relief to the borrower by cancelling as much of the late payment interest as the Commissioner considers equitable.
 

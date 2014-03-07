@@ -1,6 +1,6 @@
 # Section 54: Section 4 amended (Interpretation)
 
-- **(1)** In section 4(1), definition of **loan balance**, after paragraph (a)(iv), insert:
+- **(1)** In section 4(1), definition of **loan balance**, after paragraph (a)﻿(iv), insert:
 
   - **(iva)** an underestimation penalty; and
 

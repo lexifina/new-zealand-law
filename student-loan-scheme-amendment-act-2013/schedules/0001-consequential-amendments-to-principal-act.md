@@ -4,19 +4,19 @@
 
 ### Section 54
 
-Replace section 54(1)(b)(ii) and (iii) with:
+Replace section 54(1)﻿(b)﻿(ii) and (iii) with:
 
 - **(ii)** in the case of a borrower to whom subpart 2 applies, adjusted net income.
 
 ### Section 115
 
-In section 115(1)(a),—
+In section 115(1)﻿(a),—
 
 - **(a)** replace subparts 1 to 3 with subparts 1 and 2; and
 
 - **(b)** replace subparts 2 and 3 with subpart 2.
 
-In section 115(1)(b), replace subparts 1 to 3 with subparts 1 and 2.
+In section 115(1)﻿(b), replace subparts 1 to 3 with subparts 1 and 2.
 
 ### Section 119
 
@@ -28,7 +28,7 @@ In section 119(3), definition of**total obligations**, replace paragraphs (d) an
 
 ### Section 144
 
-Repeal section 144(1)(b) and (d).
+Repeal section 144(1)﻿(b) and (d).
 
 ### Section 157
 
@@ -36,7 +36,7 @@ In section 157, definition of **repayment obligation shortfall**, paragraph (a),
 
 ### Section 190
 
-Replace section 190(1)(a) with:
+Replace section 190(1)﻿(a) with:
 
 - **(a)** derives adjusted net income; and
 
@@ -52,7 +52,7 @@ Replace section 191(2) with:
 
 ### Section 195
 
-In section 195(4)(b), replace pre-taxed payment obligation or other income repayment obligation for that tax year with end-of-year repayment obligation for that tax year.
+In section 195(4)﻿(b), replace pre-taxed payment obligation or other income repayment obligation for that tax year with end-of-year repayment obligation for that tax year.
 
 ### Section 202
 
@@ -62,4 +62,4 @@ In section 202(d), replace a declaration of pre-taxed income with a declaration 
 
 In Schedule 6, clause 14(3), replace other income payments with interim payments.
 
-In Schedule 6, clause 14(3)(b), replace other income repayment obligations with end-of-year repayment obligations.
+In Schedule 6, clause 14(3)﻿(b), replace other income repayment obligations with end-of-year repayment obligations.
