@@ -1,0 +1,27 @@
+# Section 17: Certain enactments do not apply
+
+- **(1)** The enactments listed in subsection (2) do not apply—
+
+  - **(a)** to a cultural early release property; or
+
+  - **(b)** to a cultural redress property; or
+
+  - **(c)** to the commercial property, but only on and from the date on which settlement of the property takes place; or
+
+  - **(d)** to a deferred selection property (other than a Ministry of Education property), but only on and from the date of transfer for that property to the trustees; or
+
+  - **(e)** to the RFR land; or
+
+  - **(f)** for the benefit of Raukawa or a representative entity.
+
+- **(2)** The enactments are—
+
+  - **(a)** Part 3 of the Crown Forest Assets Act 1989:
+
+  - **(b)** sections 211 to 213 of the Education Act 1989:
+
+  - **(c)** Part 3 of the New Zealand Railways Corporation Restructuring Act 1990:
+
+  - **(d)** sections 27A to 27C of the State-Owned Enterprises Act 1986:
+
+  - **(e)** sections 8A to 8HJ of the Treaty of Waitangi Act 1975.
