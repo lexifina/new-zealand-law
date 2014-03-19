@@ -46,13 +46,13 @@
 
 ## History
 
-- Section 8A: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- Section 8A(1): replaced, on 10 April 1992, by section 12(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Section 8A(2)(b): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 8A(2)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 8A(2)(b): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 8A(2)(c): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 8A(2)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 8A(2)(c): amended, on 23 July 1990, pursuant to section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 8A(3): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 8A(6): replaced, on 10 April 1992, by section 12(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8A: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 8A(1): replaced, on 10 April 1992, by section 12(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8A(2)(b): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 8A(2)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8A(2)(b): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8A(2)(c): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 8A(2)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8A(2)(c): amended, on 23 July 1990, pursuant to section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8A(3): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8A(6): replaced, on 10 April 1992, by section 12(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).

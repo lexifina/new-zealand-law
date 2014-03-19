@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 8G: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- Section 8G(3)(c): replaced, on 10 April 1992, by section 12(3) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Section 8G(3)(f): amended, on 23 July 1990, pursuant to section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8G: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 8G(3)(c): replaced, on 10 April 1992, by section 12(3) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8G(3)(f): amended, on 23 July 1990, pursuant to section 50(1) of the Education Amendment Act 1990 (1990 No 60).

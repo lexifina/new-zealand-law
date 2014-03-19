@@ -12,4 +12,4 @@ In respect of every claim submitted to the Tribunal under section 6 that relates
 
 ## History
 
-- Section 8HJ: inserted, on 28 August 1990, by section 43 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 8HJ: inserted, on 28 August 1990, by section 43 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).

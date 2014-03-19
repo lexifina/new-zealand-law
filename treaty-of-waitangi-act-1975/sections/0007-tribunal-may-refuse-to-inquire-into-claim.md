@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 7(1)(c): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
-- Section 7(1A): inserted, on 1 January 1989, by section 5(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 7(2): amended, on 1 January 1989, by section 5(2) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 7(1)(c): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+- Section 7(1A): inserted, on 1 January 1989, by section 5(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 7(2): amended, on 1 January 1989, by section 5(2) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).

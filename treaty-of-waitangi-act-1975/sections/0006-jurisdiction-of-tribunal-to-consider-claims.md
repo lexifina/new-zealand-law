@@ -42,7 +42,7 @@
 
   - **(a)** commercial fishing or commercial fisheries (within the meaning of the Fisheries Act 1983); or
 
-  - **(b)** the Deed of Settlement between the Crown and Maori dated 23 September 1992; or
+  - **(b)** the Deed of Settlement between the Crown and Maori dated 23 September 1992; or
 
   - **(c)** any enactment, to the extent that it relates to such commercial fishing or commercial fisheries.
 
@@ -102,34 +102,34 @@
 
 ## History
 
-- Section 6(1): replaced, on 6 January 1986, by section 3(1) of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
-- Section 6(2): replaced, on 13 December 2006, by section 5 of the Treaty of Waitangi Amendment Act 2006 (2006 No 77).
-- Section 6(4A): inserted, on 20 August 1993, by section 3 of the Treaty of Waitangi Amendment Act 1993 (1993 No 92).
-- Section 6(6): replaced, on 6 January 1986, by section 3(2) of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
-- Section 6(7): inserted, on 23 December 1992, by section 40 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
-- Section 6(8): replaced, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(9): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(10): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(11): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(12): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(13): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(14): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(15): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(16): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(17): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(18): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(19): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(20): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(21): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(22): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(23): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(24): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(25): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(26): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(27): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(28): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(29): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(30): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(31): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 6(32): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(1): replaced, on 6 January 1986, by section 3(1) of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
+- Section 6(2): replaced, on 13 December 2006, by section 5 of the Treaty of Waitangi Amendment Act 2006 (2006 No 77).
+- Section 6(4A): inserted, on 20 August 1993, by section 3 of the Treaty of Waitangi Amendment Act 1993 (1993 No 92).
+- Section 6(6): replaced, on 6 January 1986, by section 3(2) of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
+- Section 6(7): inserted, on 23 December 1992, by section 40 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
+- Section 6(8): replaced, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(9): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(10): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(11): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(12): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(13): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(14): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(15): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(16): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(17): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(18): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(19): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(20): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(21): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(22): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(23): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(24): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(25): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(26): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(27): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(28): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(29): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(30): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(31): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 6(32): repealed, on 23 May 2008, by section 5 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
 - Section 6 compare note: inserted, on 1 March 2001, by section 13 of the Pouakani Claims Settlement Act 2000 (2000 No 90).

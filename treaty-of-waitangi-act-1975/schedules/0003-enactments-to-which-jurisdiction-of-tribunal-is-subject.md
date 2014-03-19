@@ -48,6 +48,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 
 Pouakani Claims Settlement Act 2000, section 12(3) and (4)
 
+Raukawa Claims Settlement Act 2014, section 15(8) and (9)
+
 Rongowhakaata Claims Settlement Act 2012, section 15(4) and (5)
 
 Te Arawa Lakes Settlement Act 2006, section 15(4) and (5)
@@ -62,9 +64,11 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
-> Schedule 3: amended, on 13 June 2013, by section 13 of the Waitaha Claims Settlement Act 2013 (2013 No 38).
+> Schedule 3: amended, on 20 March 2014, by section 16 of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 
-> Schedule 3: amended, on 13 June 2013, by section 15 of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37)
+> Schedule 3: amended, on 13 June 2013, by section 13 of the Waitaha Claims Settlement Act 2013 (2013 No 38).
+
+> Schedule 3: amended, on 13 June 2013, by section 15 of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37)
 
 > Schedule 3: amended, on 1 February 2013, by section 14 of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 
@@ -90,14 +94,14 @@ Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
 > Schedule 3: amended, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 
-> Schedule 3: amended, on 5 August 2009, by section 11 of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
+> Schedule 3: amended, on 5 August 2009, by section 11 of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 
-> Schedule 3: amended, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
+> Schedule 3: amended, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
-> Schedule 3: amended, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
+> Schedule 3: amended, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 
-> Schedule 3: amended, on 30 September 2008, by section 33 of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
+> Schedule 3: amended, on 30 September 2008, by section 33 of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
 
 ## History
 
-- Schedule 3: inserted, on 23 May 2008, by section 6 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Schedule 3: inserted, on 23 May 2008, by section 6 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).

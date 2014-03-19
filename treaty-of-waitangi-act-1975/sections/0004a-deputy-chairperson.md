@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 4A: inserted, on 1 January 1989, by section 3 of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 4A(1): amended, on 11 December 1998, by section 3 of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
+- Section 4A: inserted, on 1 January 1989, by section 3 of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 4A(1): amended, on 11 December 1998, by section 3 of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).

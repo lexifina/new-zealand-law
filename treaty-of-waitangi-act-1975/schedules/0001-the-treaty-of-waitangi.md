@@ -55,4 +55,4 @@ Ka meatia tenei ki Waitangi i te ono o nga ra o Pepueri i te tau kotahi mano, e 
 
 Ko nga Rangatira o te wakaminenga.
 
-> Schedule 1 Text in Maori: replaced, on 6 January 1986, by section 4 of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
+> Schedule 1 Text in Maori: replaced, on 6 January 1986, by section 4 of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).

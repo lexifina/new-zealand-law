@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 8HE: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).
-- Section 8HE(1): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 8HE(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8HE: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 8HE(1): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 8HE(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

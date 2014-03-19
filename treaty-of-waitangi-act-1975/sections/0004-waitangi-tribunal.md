@@ -28,13 +28,13 @@
 
 ## History
 
-- Section 4(2): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 4(2)(a): replaced, on 11 December 1998, by section 2(1) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
-- Section 4(2)(b): amended, on 23 May 2008, by section 4 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
-- Section 4(2A): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 4(2B): inserted, on 11 December 1998, by section 2(2) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
-- Section 4(2C): inserted, on 11 December 1998, by section 2(2) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
-- Section 4(3): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 4(4): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 4(4): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 4(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 4(2): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 4(2)(a): replaced, on 11 December 1998, by section 2(1) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
+- Section 4(2)(b): amended, on 23 May 2008, by section 4 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 4(2A): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 4(2B): inserted, on 11 December 1998, by section 2(2) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
+- Section 4(2C): inserted, on 11 December 1998, by section 2(2) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
+- Section 4(3): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 4(4): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 4(4): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 4(5): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).

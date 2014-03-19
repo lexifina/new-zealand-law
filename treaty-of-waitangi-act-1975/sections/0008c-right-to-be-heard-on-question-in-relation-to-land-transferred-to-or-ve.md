@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 8C: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 8C: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).

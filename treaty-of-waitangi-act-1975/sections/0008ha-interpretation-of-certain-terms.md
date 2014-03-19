@@ -4,4 +4,4 @@ For the purposes of sections 8HB to 8HI, the expressions **Crown forestry assets
 
 ## History
 
-- Section 8HA: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 8HA: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).

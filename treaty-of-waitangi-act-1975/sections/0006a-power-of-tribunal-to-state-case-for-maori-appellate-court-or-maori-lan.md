@@ -42,5 +42,5 @@
 
 ## History
 
-- Section 6A: inserted, on 1 January 1989, by section 4 of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 6A(8): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 6A: inserted, on 1 January 1989, by section 4 of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 6A(8): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

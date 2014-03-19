@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 8HH: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 8HH: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).
