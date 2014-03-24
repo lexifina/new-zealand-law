@@ -8,6 +8,10 @@
 
 ### Part 1: Families Commission
 
+> Heading: replaced, on 25 March 2014, by section 10 of the Families Commission Amendment Act 2014 (2014 No 9).
+
+> Heading: inserted, on 25 March 2014, by section 13 of the Families Commission Amendment Act 2014 (2014 No 9).
+
 > Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 > Heading: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -44,8 +48,9 @@
 
 *Commission's functions*
 
-- [Section 7: Commission's main function](sections/0007-commission-s-main-function.md)
-- [Section 8: Commission's additional functions](sections/0008-commission-s-additional-functions.md)
+- [Section 7: Commission's main functions](sections/0007-commission-s-main-functions.md)
+- [Section 8: Commission's advocacy function](sections/0008-commission-s-advocacy-function.md)
+- [Section 8A: Commission's monitoring, evaluation, and research function](sections/0008a-commission-s-monitoring-evaluation-and-research-function.md)
 
 *Other matters to which Commission must have regard*
 
@@ -62,12 +67,18 @@
 
 - [Section 14: Referral to other official bodies or to statutory officers](sections/0014-referral-to-other-official-bodies-or-to-statutory-officers.md)
 
-*Nature and membership of Commission, and board's role*
+*Members of Commission*
 
 - [Section 15: Commission is body corporate](sections/0015-commission-is-body-corporate.md) *(repealed)*
 - [Section 16: Capacity and powers](sections/0016-capacity-and-powers.md) *(repealed)*
-- [Section 17: Commission is Crown entity](sections/0017-commission-is-crown-entity.md)
+- [Section 17: Commission is Crown entity](sections/0017-commission-is-crown-entity.md) *(repealed)*
 - [Section 18: Membership of Commission](sections/0018-membership-of-commission.md)
+- [Section 18A: Families Commissioner](sections/0018a-families-commissioner.md)
+
+*Social Science Experts Panel*
+
+- [Section 18B: Social Science Experts Panel](sections/0018b-social-science-experts-panel.md)
+- [Section 18C: Membership of Social Science Experts Panel](sections/0018c-membership-of-social-science-experts-panel.md)
 - [Section 19: Board's role](sections/0019-board-s-role.md) *(repealed)*
 - [Section 20: Further provisions relating to members and board](sections/0020-further-provisions-relating-to-members-and-board.md) *(repealed)*
 - [Section 21: Accountability of members to Minister](sections/0021-accountability-of-members-to-minister.md) *(repealed)*

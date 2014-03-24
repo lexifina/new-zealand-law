@@ -1,9 +1,7 @@
 # Section 17: Commission is Crown entity
 
-- **(1)** The Commission is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
-
-- **(2)** The Crown Entities Act 2004 applies to the Commission except to the extent that this Act expressly provides otherwise.
+*[repealed]*
 
 ## History
 
-- Section 17: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17: repealed, on 25 March 2014, by section 11 of the Families Commission Amendment Act 2014 (2014 No 9).

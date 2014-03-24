@@ -1,6 +1,6 @@
 # Section 13: Mechanisms for obtaining views of specified groups
 
-- **(1)** In the exercise and performance of its powers and functions, the Commission must maintain mechanisms (for example, by appointing advisory committees or forming consultation forums) to ensure that there are at all times readily accessible to it the views—
+- **(1)** In the exercise and performance of its advocacy function and associated powers, the Commission must maintain mechanisms (for example, by appointing advisory committees or forming consultation forums) to ensure that there are at all times readily accessible to it the views—
 
   - **(a)** of Māori as tangata whenua:
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section 13(1): amended, on 25 March 2014, by section 9 of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 13(2)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
