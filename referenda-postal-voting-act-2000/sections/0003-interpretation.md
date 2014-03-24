@@ -26,7 +26,7 @@
 
   - **(a)** means the forms that the Registrar keeps of applications for registration of persons registered under the Electoral Act 1993 as electors of that district; and
 
-  - **(b)** includes the forms deemed by section 83A and 83D of the Electoral Act 1993 to be applications for registration as an elector
+  - **(b)** includes the forms deemed by sections 89C and 89F of the Electoral Act 1993 to be applications for registration as an elector
 
   **electorate code** means a number indicating the district for which any elector is qualified to be enrolled
 
@@ -132,7 +132,7 @@
 
 - Section 3(1) *Chief Registrar*: repealed, on 1 July 2012, by section 60(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) *Electoral Commission*: inserted, on 1 July 2012, by section 60(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 3(1) *electoral roll* paragraph (b): amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) *electoral roll* paragraph (b): amended, on 25 March 2014, by section 49 of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 3(1) *Registrar of Births and Deaths*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) *roll identifier number*: amended, on 1 July 2012, by section 60(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
