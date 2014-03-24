@@ -1,6 +1,6 @@
 # Section 22AB: Date of indicative referendum conducted by postal voting
 
-- **(1)** This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)(b) specifying that the indicative referendum be conducted by postal voting.
+- **(1)** This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)﻿(b) specifying that the indicative referendum be conducted by postal voting.
 
 - **(2)** The Friday appointed by the Governor-General under section 30(2) of the Referenda (Postal Voting) Act 2000 must be within 12 months after the date on which the indicative referendum petition is presented to the House of Representatives.
 
@@ -30,7 +30,7 @@
 
 - **(7)** In the circumstances described in subsection (6), the date on which the voting period closes is polling day.
 
-- **(8)** If a writ for a general election is issued under section 125 of the Electoral Act 1993 after an Order in Council has been made in accordance with section 22(2)(b), the Governor-General may, by Order in Council, revoke the former Order in Council and appoint the polling day for the general election as the day on which the voting period closes.
+- **(8)** If a writ for a general election is issued under section 125 of the Electoral Act 1993 after an Order in Council has been made in accordance with section 22(2)﻿(b), the Governor-General may, by Order in Council, revoke the former Order in Council and appoint the polling day for the general election as the day on which the voting period closes.
 
 ## History
 

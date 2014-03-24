@@ -12,7 +12,7 @@
 
     - **(i)** the proposal submitted under section 6; and
 
-    - **(ii)** any comments received under section 7(2)(b); and
+    - **(ii)** any comments received under section 7(2)﻿(b); and
 
     - **(iii)** the consultation that took place under section 9; and
 

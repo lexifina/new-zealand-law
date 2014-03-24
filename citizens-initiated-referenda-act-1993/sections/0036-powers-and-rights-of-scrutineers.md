@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 36(1): amended, on 1 July 1995, by section 9(1)(a) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
-- Section 36(1): amended, on 1 July 1995, by section 9(1)(b) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
-- Section 36(2)(a): amended, on 1 July 1995, by section 9(2)(a) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
-- Section 36(2)(b): amended, on 1 July 1995, by section 9(2)(b) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
+- Section 36(1): amended, on 1 July 1995, by section 9(1)﻿(a) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
+- Section 36(1): amended, on 1 July 1995, by section 9(1)﻿(b) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
+- Section 36(2)﻿(a): amended, on 1 July 1995, by section 9(2)﻿(a) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
+- Section 36(2)﻿(b): amended, on 1 July 1995, by section 9(2)﻿(b) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
 - Section 36(3): added, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).

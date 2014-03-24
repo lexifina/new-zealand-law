@@ -13,6 +13,6 @@
 ## History
 
 - Section 45: substituted, on 6 December 1995, by section 15 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
-- Section 45(1)(a): substituted, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 45(2): amended, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 45(1)﻿(a): substituted, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 45(2): amended, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 45(3): repealed, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).

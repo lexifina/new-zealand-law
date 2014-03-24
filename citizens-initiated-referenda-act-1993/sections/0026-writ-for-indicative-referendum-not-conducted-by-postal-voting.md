@@ -1,6 +1,6 @@
 # Section 26: Writ for indicative referendum not conducted by postal voting
 
-- **(1)** This section applies when the Governor-General makes an Order in Council, under section 22(2)(a) or section 22AA(7), appointing the date on which an indicative referendum is to be held under this Act.
+- **(1)** This section applies when the Governor-General makes an Order in Council, under section 22(2)﻿(a) or section 22AA(7), appointing the date on which an indicative referendum is to be held under this Act.
 
 - **(2)** The Governor-General must issue a writ in form 2 of the Schedule to the Electoral Commission requiring the Electoral Commission to make all necessary arrangements for the conduct of the indicative referendum.
 
@@ -19,4 +19,4 @@
 ## History
 
 - Section 26: substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 26(2): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 26(2): amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).

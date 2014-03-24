@@ -23,5 +23,5 @@
 ## History
 
 - Section 27: substituted, on 6 December 1995, by section 10(1) of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
-- Section 27(2)(a): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 27(2)(b): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 27(2)﻿(a): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 27(2)﻿(b): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).

@@ -1,6 +1,6 @@
 # Section 26A: Writ for indicative referendum conducted by postal voting
 
-- **(1)** This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)(b) specifying the indicative referendum as a referendum that must be conducted by postal voting.
+- **(1)** This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)﻿(b) specifying the indicative referendum as a referendum that must be conducted by postal voting.
 
 - **(2)** The Governor-General must issue a writ in form 2A of the Schedule to the Electoral Commission requiring the Electoral Commission to conduct the indicative referendum.
 
@@ -15,5 +15,5 @@
 ## History
 
 - Section 26A: substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 26A(2): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 26A(2): amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 26A(6): replaced, on 25 February 2012, by section 4 of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).

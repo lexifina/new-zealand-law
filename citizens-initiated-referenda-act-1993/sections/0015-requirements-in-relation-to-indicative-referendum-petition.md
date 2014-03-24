@@ -12,7 +12,7 @@
 
 - **(2)** Failure by a signatory to comply with any of the requirements of subsection (1) shall not of itself prevent the signature of that signatory from being used for the purposes of determining the number of signatures that must be checked in accordance with section 19.
 
-- **(3)** The promoter shall deliver the indicative referendum petition to the Clerk of the House of Representatives within 12 months after the date of the publication in the *Gazette* of the notice required by section 13(1)(b).
+- **(3)** The promoter shall deliver the indicative referendum petition to the Clerk of the House of Representatives within 12 months after the date of the publication in the *Gazette* of the notice required by section 13(1)﻿(b).
 
 - **(4)** Subject to section 20, no pages or signatures shall be added to an indicative referendum petition after it has been delivered to the Clerk of the House of Representatives.
 

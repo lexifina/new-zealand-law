@@ -31,9 +31,9 @@
 ## History
 
 - Section 39: substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 39(1): amended, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 39(4): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 39(5): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 39(1): amended, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 39(4): amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 39(5): amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 39(5A): inserted, on 25 February 2012, by section 5(1) of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).
 - Section 39(5B): inserted, on 25 February 2012, by section 5(1) of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).
 - Section 39(6): amended, on 25 February 2012, by section 5(2) of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).

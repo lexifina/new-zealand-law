@@ -10,7 +10,7 @@
 
   which is exhibited in or in view of any public place.
 
-- **(2)** Nothing in subsection (1)(c) shall apply to ribbons, streamers, rosettes, or items of a similar nature which are worn or displayed by any person (whether on his or her person or on any vehicle) in colours that are identified with any answer to the question to which the indicative referendum relates or with any proponent of any such answer or to a lapel badge worn by any person.
+- **(2)** Nothing in subsection (1)﻿(c) shall apply to ribbons, streamers, rosettes, or items of a similar nature which are worn or displayed by any person (whether on his or her person or on any vehicle) in colours that are identified with any answer to the question to which the indicative referendum relates or with any proponent of any such answer or to a lapel badge worn by any person.
 
 - **(3)** Nothing in subsection (1) shall apply to a statement, name, emblem, slogan, or logo which does not relate specifically to the indicative referendum and which was so exhibited before the day on which the referendum is held in a fixed position and in relation to the New Zealand or regional or campaign headquarters (not being mobile headquarters) of a proponent of any answer to the question to which the indicative referendum relates.
 

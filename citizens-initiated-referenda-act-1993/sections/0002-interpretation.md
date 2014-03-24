@@ -28,7 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 **postal voting** has the same meaning as it has in the Referenda (Postal Voting) Act 2000
 
-**promoter**, in relation to an indicative referendum petition, means the person who, in accordance with section 13(2)(a)(ii), is the promoter of that petition
+**promoter**, in relation to an indicative referendum petition, means the person who, in accordance with section 13(2)﻿(a)﻿(ii), is the promoter of that petition
 
 **Registrar of the court** means the Registrar of the High Court where an application is filed
 
@@ -50,13 +50,13 @@ In this Act, unless the context otherwise requires,—
 
 > Section 2 *application*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
-> Section 2 *Chief Electoral Officer*: repealed, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+> Section 2 *Chief Electoral Officer*: repealed, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 > Section 2 *Clerk of the Writs*: repealed, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 
 > Section 2 *court*: inserted, on 15 November 2000, by section 83 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
-> Section 2 *Electoral Commission*: inserted, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+> Section 2 *Electoral Commission*: inserted, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 > Section 2*electoral district*: amended, on 1 July 1995, by section 2(2) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
 

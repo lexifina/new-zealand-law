@@ -50,7 +50,7 @@
 
     - **(ii)** permits or offers to permit any person to examine any copy of the main roll or any supplementary roll being used at the election.
 
-- **(2)** It shall be a defence to a prosecution for an offence against subsection (1)(g) that relates to the exhibition in or in view of a public place of a statement, name, emblem, slogan, or logo, if the defendant proves that—
+- **(2)** It shall be a defence to a prosecution for an offence against subsection (1)﻿(g) that relates to the exhibition in or in view of a public place of a statement, name, emblem, slogan, or logo, if the defendant proves that—
 
   - **(a)** the exhibition was inadvertent; and
 
@@ -61,7 +61,7 @@
 ## History
 
 - Section 52(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 52(1)(a): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 52(1)(c)(i): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 52(1)(j): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 52(1)﻿(a): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 52(1)﻿(c)﻿(i): amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 52(1)﻿(j): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 52(3): amended, on 1 July 1995, by section 13 of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).

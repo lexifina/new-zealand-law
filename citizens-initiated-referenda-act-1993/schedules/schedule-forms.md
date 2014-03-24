@@ -30,13 +30,13 @@ An Electoral Commissioner, on behalf of the Electoral Commission, is required—
 
 Signed by Her Excellency the Governor-General at [*place*] on [*date*].
 
-Signature of Minister of Justice:
-
 > Form 2: substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 
-> Form 2: amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+> Form 2: amended, on 25 March 2014, by section 48(2) of the Electoral Amendment Act 2014 (2014 No 8).
 
-> Form 2: amended, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+> Form 2: amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+> Form 2: amended, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 ## 2A: Writ for indicative referendum to be conducted by postal voting
 
@@ -58,13 +58,13 @@ An Electoral Commissioner, on behalf of the Electoral Commission, is required—
 
 Signed by Her Excellency the Governor-General at [*place*] on [*date*].
 
-Signature of Minister of Justice:
-
 > Form 2A: substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 
-> Form 2A: amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+> Form 2A: amended, on 25 March 2014, by section 48(3) of the Electoral Amendment Act 2014 (2014 No 8).
 
-> Form 2A: amended, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+> Form 2A: amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+
+> Form 2A: amended, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 ## 3: Nomination of scrutineers for purposes of indicative referendum on [*describe the question*]
 

@@ -17,5 +17,5 @@
 ## History
 
 - Section 40A: inserted, on 6 December 1995, by section 11 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
-- Section 40A(2)(b): substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 40A(2)(c): substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 40A(2)﻿(b): substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 40A(2)﻿(c): substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).

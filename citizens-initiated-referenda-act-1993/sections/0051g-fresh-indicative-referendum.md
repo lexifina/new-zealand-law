@@ -11,5 +11,5 @@
 ## History
 
 - Section 51G: inserted, on 15 November 2000, by section 97 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
-- Section 51G(2): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 51G(3): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 51G(2): amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 51G(3): amended, on 1 October 2010, by section 32(1)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).

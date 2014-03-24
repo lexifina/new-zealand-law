@@ -1,6 +1,6 @@
 # Section 22: Date of, or voting period for, indicative referendum
 
-- **(1)** This section applies when a petition that has been certified correct under section 18(1)(a) is presented to the House of Representatives under section 21.
+- **(1)** This section applies when a petition that has been certified correct under section 18(1)﻿(a) is presented to the House of Representatives under section 21.
 
 - **(2)** Within 1 month after the date on which the indicative referendum petition is presented to the House of Representatives, the Governor-General must either—
 

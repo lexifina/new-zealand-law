@@ -14,4 +14,4 @@
 
 - Section 22A: inserted, on 6 December 1995, by section 7 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
 - Section 22A(1): substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 22A(3)(a): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 22A(3)﻿(a): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).

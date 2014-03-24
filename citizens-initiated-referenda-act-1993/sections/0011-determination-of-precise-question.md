@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 11(2)(a)(iii): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 11(2)﻿(a)﻿(iii): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
