@@ -8,8 +8,6 @@
 
   **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
-  .
-
 - **(4)** The definition of **roll identifier number** in section 3(1) is amended by omitting Chief Registrar and substituting Electoral Commission.
 
 - **(5)** Section 10 is repealed and the following section substituted:
@@ -19,8 +17,6 @@
 - **(1)** The Electoral Commission is charged with the duty of implementing Part 4 (which relates to rolls of electors).
 
 - **(2)** For the purposes of implementing Part 4, the Electoral Commission may provide such computer and other services, and such facilities, as the Electoral Commission thinks necessary.
-
-  .
 
 - **(6)** The heading to section 11 is amended by omitting *Chief Registrar* and substituting *Electoral Commission*.
 
@@ -36,7 +32,7 @@
 
   - **(b)** section 17(3):
 
-  - **(c)** section 18(2)(a), (3), and (4):
+  - **(c)** section 18(2)﻿(a), (3), and (4):
 
   - **(d)** section 21(3):
 
@@ -44,16 +40,16 @@
 
   - **(f)** section 24:
 
-  - **(g)** section 27(2)(b):
+  - **(g)** section 27(2)﻿(b):
 
-  - **(h)** section 28(1), (2), (4)(b), and (5)(b):
+  - **(h)** section 28(1), (2), (4)﻿(b), and (5)﻿(b):
 
-  - **(i)** section 34(3)(c):
+  - **(i)** section 34(3)﻿(c):
 
-  - **(j)** section 51(1)(b)(iii):
+  - **(j)** section 51(1)﻿(b)﻿(iii):
 
   - **(k)** section 54(c):
 
-  - **(l)** section 63(1)(c).
+  - **(l)** section 63(1)﻿(c).
 
 - **(9)** Section 26(1) and (5) are amended by omitting Chief Registrar in each place where it appears and substituting in each case Electoral Commission.

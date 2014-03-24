@@ -12,7 +12,7 @@ Section 83A is repealed and the following section substituted:
 
   - **(c)** the form or the information supplied electronically is deemed to be an application for registration for the purposes of section 82; and
 
-  - **(d)** the Registrar for the old electoral district must, in accordance with section 98(1)(a), remove from the roll for that district the name of the elector.
+  - **(d)** the Registrar for the old electoral district must, in accordance with section 98(1)﻿(a), remove from the roll for that district the name of the elector.
 
 - **(2)** If, following an inquiry under section 83, the Registrar receives from an elector a form, or information supplied electronically under subsection (3), that contains a change to any particulars other than a change of place of residence referred to in subsection (1), the Registrar must amend the roll in accordance with the information supplied in the form or electronically.
 
@@ -30,4 +30,4 @@ Section 83A is repealed and the following section substituted:
 
   - **(a)** is not an application or declaration in respect of registration as an elector required by subsections (1) and (2) of section 85 to be signed or marked; but
 
-  - **(b)** may be rejected for incompleteness under section 85(4) (which applies with all necessary modifications) if it does not include all the particulars stated or referred to in section 85(3)(a), (b), (c), (f), and (i).
+  - **(b)** may be rejected for incompleteness under section 85(4) (which applies with all necessary modifications) if it does not include all the particulars stated or referred to in section 85(3)﻿(a), (b), (c), (f), and (i).

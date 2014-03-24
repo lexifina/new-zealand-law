@@ -4,7 +4,7 @@ The following section is inserted after section 87:
 
 ## 87A: Procedure if immigration status means applicant apparently not qualified to be registered
 
-- **(1)** This section applies in accordance with section 263A(6)(a) if the Chief Registrar under section 263A(5) advises the Registrar of an electoral district that a comparison carried out pursuant to section 263A(4) indicates that a person who has applied to be (but is not yet) registered as an elector of the electoral district is a person who the chief executive of the responsible department (as defined in section 263A(1)) believes is—
+- **(1)** This section applies in accordance with section 263A(6)﻿(a) if the Chief Registrar under section 263A(5) advises the Registrar of an electoral district that a comparison carried out pursuant to section 263A(4) indicates that a person who has applied to be (but is not yet) registered as an elector of the electoral district is a person who the chief executive of the responsible department (as defined in section 263A(1)) believes is—
 
   - **(a)** unlawfully in New Zealand; or
 

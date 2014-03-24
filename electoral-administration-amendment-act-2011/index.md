@@ -51,6 +51,8 @@
 
 #### Subpart 1: Provisions coming into force on day after assent
 
+> Heading: repealed, on 25 March 2014, pursuant to section 50 of the Electoral Amendment Act 2014 (2014 No 8).
+
 
 *Consequential amendments to principal Act*
 
@@ -65,7 +67,7 @@
 
 *Transitional provision approving electronic medium for online re-enrolment and updating*
 
-- [Section 38: Deemed approval of electronic medium called igovt logon service](sections/0038-deemed-approval-of-electronic-medium-called-igovt-logon-service.md)
+- [Section 38: Deemed approval of electronic medium called igovt logon service](sections/0038-deemed-approval-of-electronic-medium-called-igovt-logon-service.md) *(repealed)*
 
 *Transitional provisions relating to abolition of Chief Registrar of Electors*
 

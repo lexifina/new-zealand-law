@@ -2,9 +2,9 @@
 
 - **(1)** The definition of **Chief Registrar** in section 3(1) is repealed.
 
-- **(2)** Section 3A(2)(a)(i) (as inserted on 1 January 2011 by section 5 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010) is amended by omitting , the Chief Registrar of Electors,.
+- **(2)** Section 3A(2)﻿(a)﻿(i) (as inserted on 1 January 2011 by section 5 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010) is amended by omitting , the Chief Registrar of Electors,.
 
-- **(3)** Section 35(5) and (6)(b) are amended by omitting he or she and substituting in each case the Electoral Commission.
+- **(3)** Section 35(5) and (6)﻿(b) are amended by omitting he or she and substituting in each case the Electoral Commission.
 
 - **(4)** Section 39(1) (as amended on 1 October 2010 by section 14 and Schedule 1 of the Electoral (Administration) Amendment Act 2010) is amended by omitting , the Chief Registrar of Electors,.
 
@@ -20,7 +20,7 @@
 
 - **(10)** Section 113(9A) is amended by omitting Chief Registrar is and substituting Electoral Commission is.
 
-- **(11)** Section 114(2)(d) is repealed.
+- **(11)** Section 114(2)﻿(d) is repealed.
 
 - **(12)** The heading to section 114A is amended by omitting *Chief Registrar* and substituting *Electoral Commission*.
 
@@ -38,7 +38,7 @@
 
   - **(c)** section 105(1):
 
-  - **(d)** section 107(1)(a)(iii):
+  - **(d)** section 107(1)﻿(a)﻿(iii):
 
   - **(e)** section 111(1), (2), and (3):
 
@@ -46,17 +46,17 @@
 
 - **(17)** The following provisions are amended by omitting Chief Registrar and substituting in each case Electoral Commission:
 
-  - **(a)** section 35(5) and (6)(b):
+  - **(a)** section 35(5) and (6)﻿(b):
 
   - **(b)** section 77(6):
 
   - **(c)** section 82(4A) (as inserted by section 8 of this Act):
 
-  - **(d)** section 83(2)(b):
+  - **(d)** section 83(2)﻿(b):
 
   - **(e)** section 83A(3) (as substituted by section 9 of this Act):
 
-  - **(f)** section 83C(2)(a):
+  - **(f)** section 83C(2)﻿(a):
 
   - **(g)** section 87A(1) (as inserted by section 10 of this Act):
 
@@ -70,17 +70,17 @@
 
   - **(l)** section 96(5):
 
-  - **(m)** section 101(1), (3), and (5)(b):
+  - **(m)** section 101(1), (3), and (5)﻿(b):
 
   - **(n)** section 102(1), (2), and (4):
 
   - **(o)** section 103(1):
 
-  - **(p)** section 104(2)(b):
+  - **(p)** section 104(2)﻿(b):
 
   - **(q)** section 108:
 
-  - **(r)** section 114(1), (3)(a), (5), (6)(c), and (8):
+  - **(r)** section 114(1), (3)﻿(a), (5), (6)﻿(c), and (8):
 
   - **(s)** section 117A(1):
 
@@ -94,7 +94,7 @@
 
   - **(c)** section 112(1) and (5):
 
-  - **(d)** section 113(1), (4), (5), (6), (8)(a), (9), and (9C):
+  - **(d)** section 113(1), (4), (5), (6), (8)﻿(a), (9), and (9C):
 
   - **(e)** section 114A:
 

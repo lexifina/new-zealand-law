@@ -51,5 +51,3 @@ Section 22 is repealed and the following section substituted:
   - **(b)** in respect of which a roll has not been compiled.
 
 - **(10)** All appointments made under section 22 as repealed on 1 July 2012 by section 31 of the Electoral (Administration) Act 2011 and in force at the close of 30 June 2012 continue on and after 1 July 2012, and may be amended, revoked, or revoked and replaced, as if they had been made under this section.
-
-.

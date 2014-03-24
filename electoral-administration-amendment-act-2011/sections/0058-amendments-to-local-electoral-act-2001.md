@@ -8,11 +8,9 @@
 
   **Electoral Commission** means the Electoral Commission established by section 4B of the Electoral Act 1993
 
-  .
+- **(4)** Section 19ZC(2)﻿(c)﻿(i) is amended by omitting Chief Registrar and substituting Electoral Commission.
 
-- **(4)** Section 19ZC(2)(c)(i) is amended by omitting Chief Registrar and substituting Electoral Commission.
-
-- **(5)** Section 30(2)(b)(i) is amended by omitting Chief Registrar and substituting Electoral Commission.
+- **(5)** Section 30(2)﻿(b)﻿(i) is amended by omitting Chief Registrar and substituting Electoral Commission.
 
 - **(6)** Section 38(4) is amended by omitting Chief Registrar of Electors and substituting Electoral Commission.
 

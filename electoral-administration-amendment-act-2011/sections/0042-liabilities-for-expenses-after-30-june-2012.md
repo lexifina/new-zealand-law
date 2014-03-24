@@ -6,9 +6,9 @@
 
   - **(b)** the expenses (incurred after 30 June 2012 arising from commitments after 17 August 2009 and before 1 July 2012) to be paid under section 45.
 
-- **(2)** Liabilities in respect of expenses identified under subsection (1)(a) must be treated as having been vested in the Electoral Commission on 1 July 2012.
+- **(2)** Liabilities in respect of expenses identified under subsection (1)﻿(a) must be treated as having been vested in the Electoral Commission on 1 July 2012.
 
-- **(3)** Liabilities in respect of expenses identified under subsection (1)(b) must be treated as having been vested on 1 July 2012 in—
+- **(3)** Liabilities in respect of expenses identified under subsection (1)﻿(b) must be treated as having been vested on 1 July 2012 in—
 
   - **(a)** the Crown, if the Minister of Finance under section 45 approves them being paid by the Crown; or
 
