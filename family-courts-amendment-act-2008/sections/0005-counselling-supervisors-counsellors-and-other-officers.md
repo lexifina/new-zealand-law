@@ -1,9 +1,7 @@
 # Section 5: Counselling supervisors, counsellors, and other officers
 
-- **(1)** The heading to section 8 is amended by inserting *mediators,* after *counsellors,*.
+*[repealed]*
 
-- **(2)** Section 8(1) is amended by inserting , mediation, after counselling.
+## History
 
-- **(3)** Section 8(2) is amended by inserting mediators, after counsellors,.
-
-- **(4)** Section 8(3) is amended by inserting mediator, after counsellor,.
+- Section 5: repealed (without coming into force), on 31 March 2014, by section 17A of the Family Courts Act 1980 (1980 No 161).
