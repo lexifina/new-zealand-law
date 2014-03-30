@@ -42,7 +42,7 @@
 
   - **(b)** for the purposes of any other deed or instrument (except a will) made before the commencement of this Act, or of the will or intestacy of any testator or intestate who died before the commencement of this Act, or of any vested or contingent right of the adopted child or any other person under any such deed, instrument, will, or intestacy, this section shall not apply, and the adoption order shall have effect for the purposes of the deed, instrument, will, or intestacy according to the law existing at the date on which the deed, instrument, will, or intestacy took effect:
 
-  - **(c)** an adoption order made before 1 April 1954, shall not affect the operation of any rule of Maori custom as to intestate succession to Maori land.
+  - **(c)** an adoption order made before 1 April 1954 shall not affect the operation of any rule of Maori custom as to intestate succession to Maori land.
 
 - **(4)** Subsection (2)(i) applies to all maintenance orders, whether made before, on, or after 1 July 1992.
 

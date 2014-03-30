@@ -1,3 +1,7 @@
 # Section 24: Evidence in adoption cases
 
-The court to which any application is made under this Act may receive as evidence any statement, document, information, or matter that may in its opinion assist it to deal effectually with the application, whether or not the same would be otherwise admissible in a court of law.
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 31 March 2014, by section 17A(a) of the Family Courts Act 1980 (1980 No 161).

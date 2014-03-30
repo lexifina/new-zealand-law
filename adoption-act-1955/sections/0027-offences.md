@@ -1,6 +1,6 @@
 # Section 27: Offences
 
-- **(1)** Every person commits an offence against this section who,—
+- **(1)** Every person commits an offence against this section who—
 
   - **(a)** places or receives or keeps any child in the home of any person for the purpose of adoption in contravention of section 6:
 

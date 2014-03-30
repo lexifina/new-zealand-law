@@ -9,7 +9,8 @@ This is a reprint of the Adoption Act 1955 that incorporates all the amendments 
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -60,7 +61,7 @@ Constitution Act 1986 (1986 No 114): section 29(2)
 
 Adult Adoption Information Act 1985 (1985 No 127): section 15
 
-Family Courts Act 1980 (1980 No 161): section 17(1)
+Family Courts Act 1980 (1980 No 161): sections 17(1), 17A(a)
 
 District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 

@@ -42,7 +42,7 @@
 - [Section 22A: Publication of reports of proceedings](sections/0022a-publication-of-reports-of-proceedings.md)
 - [Section 23: Inspection of adoption records](sections/0023-inspection-of-adoption-records.md)
 - [Section 23A: Report on application for inspection](sections/0023a-report-on-application-for-inspection.md)
-- [Section 24: Evidence in adoption cases](sections/0024-evidence-in-adoption-cases.md)
+- [Section 24: Evidence in adoption cases](sections/0024-evidence-in-adoption-cases.md) *(repealed)*
 - [Section 25: Prohibition of payments in consideration of adoption](sections/0025-prohibition-of-payments-in-consideration-of-adoption.md)
 - [Section 26: Restriction upon advertisements](sections/0026-restriction-upon-advertisements.md)
 - [Section 27: Offences](sections/0027-offences.md)
