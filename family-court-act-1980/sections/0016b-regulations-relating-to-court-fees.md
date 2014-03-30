@@ -1,4 +1,4 @@
-# Section 16B: Regulations
+# Section 16B: Regulations relating to court fees
 
 - **(1)** The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
@@ -28,12 +28,14 @@
 
     - **(ii)** for restrictions to apply (after the expiry of the period of postponement and so long as the fee remains unpaid) on the steps that may be taken in the proceedings in respect of which the fee is payable:
 
-  - **(f)** providing for the manner in which an application for the exercise of a power specified in paragraph (b) or (d) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Ministry of Justice:
+  - **(f)** providing for the manner in which an application for the exercise of a power specified in paragraph (b) or (d) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Ministry of Justice.
 
-  - **(g)** prescribing the qualifications required to be held by persons appointed as Senior Family Court Registrars.
+  - **(g)**
 
 - **(2)** No fee is payable for an application for the exercise of a power specified in subsection (1)(b) or (d).
 
 ## History
 
 - Section 16B: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16B heading: amended, on 31 March 2014, by section 6(1) of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 16B(1)(g): repealed, on 31 March 2014, by section 6(2) of the Family Courts Amendment Act 2013 (2013 No 78).
