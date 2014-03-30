@@ -1,3 +1,7 @@
 # Section 77: Evidence
 
-In any proceedings under this Act, whether by way of hearing in the first instance or by way of appeal or otherwise, a court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
+*[repealed]*
+
+## History
+
+- Section 77: repealed, on 31 March 2014, by section 17A(i) of the Family Courts Act 1980 (1980 No 161).

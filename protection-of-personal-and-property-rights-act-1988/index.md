@@ -88,7 +88,9 @@
 
 - [Section 63: Service of copy of application required](sections/0063-service-of-copy-of-application-required.md)
 - [Section 64: Applications may be joined, etc](sections/0064-applications-may-be-joined-etc.md)
-- [Section 65: Appointment of barrister or solicitor by court or Registrar](sections/0065-appointment-of-barrister-or-solicitor-by-court-or-registrar.md)
+- [Section 65: Appointment of lawyer to represent person in respect of whom application made](sections/0065-appointment-of-lawyer-to-represent-person-in-respect-of-whom-applicati.md)
+- [Section 65A: Appointment of lawyer to assist court](sections/0065a-appointment-of-lawyer-to-assist-court.md)
+- [Section 65B: Payment of lawyer appointed under section 65A](sections/0065b-payment-of-lawyer-appointed-under-section-65a.md)
 
 *Pre-hearing conferences*
 
@@ -106,7 +108,7 @@
 - [Section 74: Attendance of person in respect of whom application is made](sections/0074-attendance-of-person-in-respect-of-whom-application-is-made.md)
 - [Section 75: Right of person to be heard and call evidence](sections/0075-right-of-person-to-be-heard-and-call-evidence.md)
 - [Section 76: Court may call for report on person](sections/0076-court-may-call-for-report-on-person.md)
-- [Section 77: Evidence](sections/0077-evidence.md)
+- [Section 77: Evidence](sections/0077-evidence.md) *(repealed)*
 - [Section 78: Power of court to call witnesses](sections/0078-power-of-court-to-call-witnesses.md)
 - [Section 79: Attendance at hearings](sections/0079-attendance-at-hearings.md)
 - [Section 80: Publication of reports of proceedings](sections/0080-publication-of-reports-of-proceedings.md)

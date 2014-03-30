@@ -12,7 +12,7 @@
 
   - **(e)** the lawyer representing the person in respect of whom the application is made:
 
-  - **(f)** a barrister or solicitor appointed under section 65(3) to assist the court:
+  - **(f)** a lawyer appointed under section 65A to assist the court:
 
   - **(g)** witnesses:
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 79: substituted, on 18 May 2009, by section 6 of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 79(1)(f): replaced, on 31 March 2014, by section 8 of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
