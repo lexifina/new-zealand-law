@@ -1,3 +1,7 @@
 # Section 228: Evidence
 
-In any proceeding under this Act (other than criminal proceedings), and whether by way of hearing in the first instance or by way of appeal, or otherwise, the court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
+*[repealed]*
+
+## History
+
+- Section 228: repealed, on 31 March 2014, by section 17A(c) of the Family Courts Act 1980 (1980 No 161).

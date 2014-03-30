@@ -2,6 +2,12 @@
 
 - **(1)** A party to the proceeding may appeal to the High Court against an order or declaration of a Family Court made under this Act.
 
+- **(1AA)** However, no appeal may be made to the High Court under subsection (1) in relation to a decision under—
+
+  - **(a)** section 226 to appoint a lawyer to represent a child; or
+
+  - **(b)** section 226A to appoint, or to direct the Registrar to appoint, a lawyer to assist the court.
+
 - **(1A)** The High Court Rules and sections 74 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 72 of that Act.
 
 - **(2)** On the *ex parte* application of the appellant, the Family Court may order that the appellant must not be required under section 74(1) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
@@ -31,6 +37,7 @@
 ## History
 
 - Section 120(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(1AA): inserted, on 31 March 2014, by section 4 of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
 - Section 120(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).

@@ -612,9 +612,13 @@
 - [Section 223: Service on protected person](sections/0223-service-on-protected-person.md)
 - [Section 224: Proceedings where respondent is absent from New Zealand or cannot be found](sections/0224-proceedings-where-respondent-is-absent-from-new-zealand-or-cannot-be-f.md)
 - [Section 225: Proceedings by or against minors](sections/0225-proceedings-by-or-against-minors.md)
-- [Section 226: Appointment of barrister or solicitor to assist court or represent children](sections/0226-appointment-of-barrister-or-solicitor-to-assist-court-or-represent-chi.md)
+- [Section 226: Appointment of lawyer to represent child in proceedings](sections/0226-appointment-of-lawyer-to-represent-child-in-proceedings.md)
+- [Section 226A: Appointment of lawyer to assist court](sections/0226a-appointment-of-lawyer-to-assist-court.md)
+- [Section 226B: Fees and expenses of lawyer appointed under section 226 or 226A](sections/0226b-fees-and-expenses-of-lawyer-appointed-under-section-226-or-226a.md)
+- [Section 226C: Order requiring reimbursement of costs payments](sections/0226c-order-requiring-reimbursement-of-costs-payments.md)
+- [Section 226D: Enforcement of orders made under section 226C](sections/0226d-enforcement-of-orders-made-under-section-226c.md)
 - [Section 227: Vexatious proceedings](sections/0227-vexatious-proceedings.md)
-- [Section 228: Evidence](sections/0228-evidence.md)
+- [Section 228: Evidence](sections/0228-evidence.md) *(repealed)*
 - [Section 229: Power of Family Court or District Court to call witnesses](sections/0229-power-of-family-court-or-district-court-to-call-witnesses.md)
 - [Section 230: Proof of certain matters](sections/0230-proof-of-certain-matters.md)
 - [Section 231: Standard of proof](sections/0231-standard-of-proof.md)
@@ -677,6 +681,8 @@
 
 > Heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 
+> Heading: inserted, on 31 March 2014, by section 8 of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+
 - [Section 253: No liability to pay financial support under this Act until 1 July 1992](sections/0253-no-liability-to-pay-financial-support-under-this-act-until-1-july-1992.md)
 
 *Enforcement of maintenance liabilities after Royal assent*
@@ -711,6 +717,10 @@
 
 - [Section 267: Enforcement of Department of Social Welfare administered maintenance orders and agreements](sections/0267-enforcement-of-department-of-social-welfare-administered-maintenance-o.md)
 - [Section 268: Enforcement of other maintenance orders and agreements](sections/0268-enforcement-of-other-maintenance-orders-and-agreements.md)
+
+*Child Support Amendment Act (No 3) 2013*
+
+- [Section 268A: Transitional provision for proceedings commenced before commencement of Child Support Amendment Act (No 3) 2013 but not completed](sections/0268a-transitional-provision-for-proceedings-commenced-before-commencement-o.md)
 
 *Miscellaneous provisions*
 

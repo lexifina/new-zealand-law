@@ -23,6 +23,8 @@ Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 9
 
+Child Support Amendment Act (No 3) 2013
+
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 65(2)–(4), 86, 97, 114, 129
@@ -136,3 +138,5 @@ Child Support Amendment Act 1993
 Child Support Amendment Act 1992 (1992 No 7)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
+
+Family Courts Act 1980 (1980 No 161): section 17A(c)

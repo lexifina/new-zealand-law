@@ -10,7 +10,7 @@
 
   - **(ca)**
 
-  - **(d)** prescribing the fees and expenses payable to any barrister or solicitor appointed under section 226:
+  - **(d)**
 
   - **(e)** prescribing the duties and functions of officers and other persons appointed or employed under this Act:
 
@@ -28,5 +28,6 @@
 - Section 235(1)(b): repealed, on 26 September 2006, by section 44 of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 235(1)(c): repealed, on 24 July 1999, by section 35(1)(a) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 235(1)(ca): repealed, on 24 July 1999, by section 17(2) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 235(1)(d): repealed, on 31 March 2014, by section 7 of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
 - Section 235(2): repealed, on 26 September 2006, by section 44 of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 235(3): repealed, on 24 July 1999, by section 35(1)(b) of the Child Support Amendment Act 1999 (1999 No 81).
