@@ -60,6 +60,38 @@
 
 - **(3)** Paragraphs (o) and (p) of subsection (1) do not restrict any other paragraph of that subsection.
 
+- **(3A)** Despite subsection (1), legal aid is only available in proceedings under the Care of Children Act 2004 that are to be heard and determined in a Family Court if—
+
+  - **(a)** a lawyer is acting in the proceedings as permitted by any of the following sections of that Act:
+
+    - **(i)** section 7A(2); or
+
+    - **(ii)** section 7A(4)(b)(ii) or (iii); or
+
+    - **(iii)** section 7A(4)(c); or
+
+    - **(iv)** section 7A(6); or
+
+  - **(b)** a lawyer is acting in the proceedings as permitted by section 7A(4)(a) or (b)(i) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
+
+  - **(c)** a lawyer is providing legal advice to a party who—
+
+    - **(i)** has indicated at a settlement conference an intention to consent to the making of an order settling 1 or more of the issues in dispute in the proceedings; and
+
+    - **(ii)** has been advised by the Judge to obtain legal advice before that order is made.
+
+- **(3B)** The kinds of proceedings referred to in subsection (3A)(b) are—
+
+  - **(a)** proceedings commenced by an application that—
+
+    - **(i)** affects the applicant only; or
+
+    - **(ii)** is in respect of a routine matter; or
+
+    - **(iii)** is about a matter that does not affect the interests of any other person; or
+
+  - **(b)** proceedings where every person in respect of whom the order is sought has either died or cannot be found.
+
 - **(4)** Despite subsection (1), but subject to subsection (5)(e), legal aid is not available in proceedings under Part 4 of the Family Proceedings Act 1980 (which relates to proceedings relating to the status of marriage or civil union) unless the Commissioner is of the opinion—
 
   - **(a)** that the unusual complexity of the case requires that the applicant be legally represented; or
@@ -83,3 +115,11 @@
   - **(g)** any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under section 154 of the Immigration Act 2009 (or any appeal to the Removal Review Authority under Part 2 of the Immigration Act 1987):
 
   - **(h)** proceedings before a Commission of Inquiry under the Commissions of Inquiry Act 1908 (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
+
+- **(6)** Subsections (3A) and (3B) do not apply in respect of any proceedings commenced under the Care of Children Act 2004 before the date of commencement of section 5 of the Care of Children Amendment Act (No 2) 2013.
+
+## History
+
+- Section 7(3A): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(3B): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(6): inserted, on 31 March 2014, by section 4(2) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
