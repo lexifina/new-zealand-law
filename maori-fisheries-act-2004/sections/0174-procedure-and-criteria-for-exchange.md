@@ -6,13 +6,13 @@
 
     - **(i)** the number of settlement quota shares it proposes to offer for exchange; and
 
-    - **(ii)** an estimate of the fair market value of those shares, determined in accordance with any rules made under section 176(2)(g); and
+    - **(ii)** an estimate of the fair market value of those shares, determined in accordance with any rules made under section 176(2)﻿(g); and
 
     - **(iii)** the stock and the number of shares to be received by the mandated iwi organisation in exchange for the settlement quota referred to in subparagraph (i); and
 
     - **(iv)** whether the quota to be received is settlement quota; and
 
-    - **(v)** an estimate of the fair market value of the quota shares to be received, determined in accordance with any rules made under section 176(2)(g); and
+    - **(v)** an estimate of the fair market value of the quota shares to be received, determined in accordance with any rules made under section 176(2)﻿(g); and
 
   - **(b)** obtain the consent of Te Ohu Kai Moana Trustee Limited to the exchange; and
 

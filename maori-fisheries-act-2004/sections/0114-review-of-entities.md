@@ -12,7 +12,7 @@
 
     - **(i)** a specified entity or entities; or
 
-    - **(ii)** the matters set out in section 122(1)(b).
+    - **(ii)** the matters set out in section 122(1)﻿(b).
 
 - **(4)** The entities referred to in subsections (2) and (3) are—
 

@@ -6,7 +6,7 @@
 
   - **(b)** the revenue that is necessary to enable Te Ohu Kai Moana Trustee Limited to carry out the activities identified under paragraph (a); and
 
-  - **(c)** whether, in order to meet the revenue requirements identified under paragraph (b), it is necessary for Te Ohu Kai Moana Trustee Limited to continue to hold and receive any of the funds relating to the loans referred to in section 75(4)(f), as follows:
+  - **(c)** whether, in order to meet the revenue requirements identified under paragraph (b), it is necessary for Te Ohu Kai Moana Trustee Limited to continue to hold and receive any of the funds relating to the loans referred to in section 75(4)﻿(f), as follows:
 
     - **(i)** the capital funds of the loans:
 
@@ -14,7 +14,7 @@
 
     - **(iii)** the accumulated income from the loans.
 
-- **(2)** If Te Ohu Kai Moana Trustee Limited determines under subsection (1)(c) that it is necessary that it continue to hold and receive some or all of the loan funds, it must—
+- **(2)** If Te Ohu Kai Moana Trustee Limited determines under subsection (1)﻿(c) that it is necessary that it continue to hold and receive some or all of the loan funds, it must—
 
   - **(a)** state the period of time for which it will continue to do so; and
 

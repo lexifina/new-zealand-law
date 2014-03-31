@@ -8,4 +8,4 @@
 
   - **(b)** if there is no agreement between the mandated iwi organisations of the iwi whose territory is wholly or partly within the quota management area, as identified under subsection (1), in the proportion that the population of each iwi living within the quota management area bears to the combined population of those iwi living within the quota management area.
 
-- **(3)** For the purpose of subsection (2)(b), the population of an iwi living within a quota management area must be determined from the 2001 census.
+- **(3)** For the purpose of subsection (2)﻿(b), the population of an iwi living within a quota management area must be determined from the 2001 census.

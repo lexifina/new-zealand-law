@@ -6,14 +6,14 @@
 
 - **(3)** Following verification under clause 10, an interim coastline claim may be used to determine under clause 11 a coastline entitlement that is then registered as an interim coastline entitlement.
 
-- **(4)** An interim coastline entitlement for a quota management stock satisfies the requirements of section 130(3)(b) for that stock.
+- **(4)** An interim coastline entitlement for a quota management stock satisfies the requirements of section 130(3)﻿(b) for that stock.
 
 > Example relating to clauses 4 and 5
 >
 > ### Interim and supplementary claims
 >
 > Iwi A and iwi B have overlapping claims to a section of coastline.
-> They sign an agreement to exclude the coastline between points X and Y. They may then make interim coastline claims as provided for by clause 3(3)(b), which may allow them to qualify for allocation of settlement assets.
+> They sign an agreement to exclude the coastline between points X and Y. They may then make interim coastline claims as provided for by clause 3(3)﻿(b), which may allow them to qualify for allocation of settlement assets.
 > The quota allocated on the basis of the coastline length between points X and Y must be held back by Te Ohu Kai Moana Trustee Limited until the dispute is resolved.
 >
 > Following allocation on this basis, where iwi are unable to agree on a boundary point within the section of coastline between points X and Y, they may be able to agree on a percentage split for that section without nominating a boundary point.
@@ -25,7 +25,7 @@
 >
 > 60% to iwi B.
 >
-> Both iwi could then submit a supplementary coastline claim to Te Ohu Kai Moana Trustee Limited as provided for by clause 3(3)(b), nominating points X and Y as the specified points and the agreed percentage for their iwi (40% for iwi A and 60% for iwi B).
+> Both iwi could then submit a supplementary coastline claim to Te Ohu Kai Moana Trustee Limited as provided for by clause 3(3)﻿(b), nominating points X and Y as the specified points and the agreed percentage for their iwi (40% for iwi A and 60% for iwi B).
 
 - **(5)** To avoid doubt, this clause does not apply to a claim for harbour quota.
 

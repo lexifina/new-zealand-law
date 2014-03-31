@@ -6,4 +6,4 @@
 
   - **(b)** any dividends that relate to those shares.
 
-- **(2)** Te Ohu Kai Moana Trustee Limited is entitled to withhold from any dividends held in trust under subsection (1)(b) the reasonable costs incurred in administering the income shares and dividends.
+- **(2)** Te Ohu Kai Moana Trustee Limited is entitled to withhold from any dividends held in trust under subsection (1)﻿(b) the reasonable costs incurred in administering the income shares and dividends.

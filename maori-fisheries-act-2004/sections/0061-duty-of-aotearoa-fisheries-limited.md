@@ -8,4 +8,4 @@
 
   - **(b)** other activities including, but not limited to, activities related to the seafood industry.
 
-- **(3)** However, Aotearoa Fisheries Limited and its subcompanies must not undertake activities referred to in subsection (2)(b) unless they do so in a manner consistent with the terms and conditions of an approval given under section 35(1)(c).
+- **(3)** However, Aotearoa Fisheries Limited and its subcompanies must not undertake activities referred to in subsection (2)﻿(b) unless they do so in a manner consistent with the terms and conditions of an approval given under section 35(1)﻿(c).

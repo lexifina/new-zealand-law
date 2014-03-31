@@ -10,4 +10,4 @@
 
   - **(a)** treated as the property of the mandated iwi organisation; and
 
-  - **(b)** held by another asset-holding company of the mandated iwi organisation, as required by section 16(1)(c).
+  - **(b)** held by another asset-holding company of the mandated iwi organisation, as required by section 16(1)﻿(c).

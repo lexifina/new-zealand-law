@@ -12,6 +12,6 @@
 
   - **(a)** the audit report; and
 
-  - **(b)** the plans referred to in subsection (1)(b) and (c), as relevant; and
+  - **(b)** the plans referred to in subsection (1)﻿(b) and (c), as relevant; and
 
   - **(c)** any comments from mandated iwi organisations or representative Maori organisations on the audit report or any plans.

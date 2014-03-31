@@ -163,19 +163,19 @@
 Where fewer than 10 000 000 shares are shown for any quota management stock, see section 149.
 Where the amount shown in column 4 is nil, that is because the value is less than $100.
 
-> Schedule 1 Part 1 BNS2: amended, on 13 December 2006, by section 7(1)(a) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 1 BNS2: amended, on 13 December 2006, by section 7(1)﻿(a) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 1 SCH3: amended, on 13 December 2006, by section 7(1)(b) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 1 SCH3: amended, on 13 December 2006, by section 7(1)﻿(b) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 1 SCH7: amended, on 13 December 2006, by section 7(1)(c) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 1 SCH7: amended, on 13 December 2006, by section 7(1)﻿(c) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 1 SCH8: amended, on 13 December 2006, by section 7(1)(d) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 1 SCH8: amended, on 13 December 2006, by section 7(1)﻿(d) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 1 SPO2: amended, on 13 December 2006, by section 7(1)(e) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 1 SPO2: amended, on 13 December 2006, by section 7(1)﻿(e) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 1 TAR2: amended, on 13 December 2006, by section 7(1)(f) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 1 TAR2: amended, on 13 December 2006, by section 7(1)﻿(f) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 1 TAR3: amended, on 13 December 2006, by section 7(1)(g) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 1 TAR3: amended, on 13 December 2006, by section 7(1)﻿(g) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
 ### Part 2: Quota shares allocated to Treaty of Waitangi Fisheries Commission under section 44 of the Fisheries Act 1996
 
@@ -467,23 +467,23 @@ Where the amount shown in column 4 is nil, that is because the value is less tha
 | * For the allocation of this inshore quota see sections 144 and 145. |  |  |
 | † For the allocation of this deepwater quota see sections 144 and 145. |  |  |
 
-> Schedule 1 Part 2 CHC1: amended, on 13 December 2006, by section 7(2)(a) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC1: amended, on 13 December 2006, by section 7(2)﻿(a) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC2: amended, on 13 December 2006, by section 7(2)(b) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC2: amended, on 13 December 2006, by section 7(2)﻿(b) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC3: amended, on 13 December 2006, by section 7(2)(c) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC3: amended, on 13 December 2006, by section 7(2)﻿(c) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC4: amended, on 13 December 2006, by section 7(2)(d) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC4: amended, on 13 December 2006, by section 7(2)﻿(d) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC5: amended, on 13 December 2006, by section 7(2)(e) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC5: amended, on 13 December 2006, by section 7(2)﻿(e) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC6: amended, on 13 December 2006, by section 7(2)(f) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC6: amended, on 13 December 2006, by section 7(2)﻿(f) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC7: amended, on 13 December 2006, by section 7(2)(g) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC7: amended, on 13 December 2006, by section 7(2)﻿(g) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC8: amended, on 13 December 2006, by section 7(2)(h) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC8: amended, on 13 December 2006, by section 7(2)﻿(h) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
-> Schedule 1 Part 2 CHC9: amended, on 13 December 2006, by section 7(2)(i) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+> Schedule 1 Part 2 CHC9: amended, on 13 December 2006, by section 7(2)﻿(i) of the Maori Fisheries Amendment Act 2006 (2006 No 78).
 
 ### Part 3: Quota shares referred to in section 146
 

@@ -10,7 +10,7 @@
 
   - **(b)** to participate in the process for offering annual catch entitlement provided for in section 152; and
 
-  - **(c)** to participate in the process for resolving a dispute referred to in section 180(1)(b), (d), (e), (g), (h), (i), (k), or (l); and
+  - **(c)** to participate in the process for resolving a dispute referred to in section 180(1)﻿(b), (d), (e), (g), (h), (i), (k), or (l); and
 
   - **(d)** to represent the iwi in consultation, negotiation, and proceedings relating to a matter listed in this subsection; and
 
@@ -34,8 +34,8 @@
 
   - **(h)** to nominate an entity with charitable status to receive distributions on the termination of—
 
-    - **(i)** Te Ohu Kai Moana, as provided for under section 36(1)(f)(ii):
+    - **(i)** Te Ohu Kai Moana, as provided for under section 36(1)﻿(f)﻿(ii):
 
-    - **(ii)** Te Putea Whakatupu Trust, as provided for under section 84(1)(g):
+    - **(ii)** Te Putea Whakatupu Trust, as provided for under section 84(1)﻿(g):
 
-    - **(iii)** Te Wai Maori Trust, as provided for under section 96(1)(g).
+    - **(iii)** Te Wai Maori Trust, as provided for under section 96(1)﻿(g).

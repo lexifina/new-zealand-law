@@ -8,7 +8,7 @@
 
 - **(2)** If a third party to a transaction or series of transactions referred to in subsection (1) exercises a right to sell or requires the sale of income shares,—
 
-  - **(a)** section 69(1)(a) and (b) applies as if the vendor were a mandated iwi organisation; and
+  - **(a)** section 69(1)﻿(a) and (b) applies as if the vendor were a mandated iwi organisation; and
 
   - **(b)** the third party proposing to sell must notify the proposal to—
 

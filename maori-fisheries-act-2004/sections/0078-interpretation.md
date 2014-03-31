@@ -16,13 +16,13 @@ In this subpart and in subpart 5,—
 
 - **(a)** in the case of Te Putea Whakatupu Trust—
 
-  - **(i)** settlement asset money transferred by Te Ohu Kai Moana Trustee Limited in accordance with section 137(1)(a); and
+  - **(i)** settlement asset money transferred by Te Ohu Kai Moana Trustee Limited in accordance with section 137(1)﻿(a); and
 
   - **(ii)** any further payments made under section 90(5); and
 
 - **(b)** in the case of Te Wai Maori Trust—
 
-  - **(i)** settlement asset money transferred by Te Ohu Kai Moana Trustee Limited in accordance with sections 103(3) and 137(1)(b); and
+  - **(i)** settlement asset money transferred by Te Ohu Kai Moana Trustee Limited in accordance with sections 103(3) and 137(1)﻿(b); and
 
   - **(ii)** any further payments made under section 103(6)
 
@@ -32,12 +32,12 @@ In this subpart and in subpart 5,—
 
 - **(a)** in the case of Te Putea Whakatupu Trust,—
 
-  - **(i)** funds transferred under section 137(1)(e)(ii); and
+  - **(i)** funds transferred under section 137(1)﻿(e)﻿(ii); and
 
   - **(ii)** earnings derived from the trust capital; and
 
 - **(b)** in the case of Te Wai Maori Trust—
 
-  - **(i)** funds transferred under section 137(1)(e)(iii); and
+  - **(i)** funds transferred under section 137(1)﻿(e)﻿(iii); and
 
   - **(ii)** earnings derived from trust capital.

@@ -10,7 +10,7 @@
 
     - **(ii)** not recommend that the restrictions be changed; and
 
-  - **(b)** a subsequent review must be carried out, as provided for by section 114(3)(a), not later than 5 years after the completion of the review under section 114(2).
+  - **(b)** a subsequent review must be carried out, as provided for by section 114(3)﻿(a), not later than 5 years after the completion of the review under section 114(2).
 
 - **(3)** If, in conducting a review of Te Putea Whakatupu Trustee Limited or Te Wai Maori Trustee Limited under section 114(2) or (3), a reviewer finds that the entity continues to fulfil its purpose under this Act, the reviewer must not recommend that the relevant trust be wound up.
 

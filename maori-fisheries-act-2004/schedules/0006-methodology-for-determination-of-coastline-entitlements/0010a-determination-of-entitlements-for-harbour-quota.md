@@ -2,11 +2,11 @@
 
 - **(1)** This clause applies when Te Ohu Kai Moana Trustee Limited, after receiving a coastline claim for harbour quota,—
 
-  - **(a)** has verified the matters set out in clause 10(1)(a) and (b); and
+  - **(a)** has verified the matters set out in clause 10(1)﻿(a) and (b); and
 
-  - **(b)** is satisfied as to the matters set out in clause 10(1)(c).
+  - **(b)** is satisfied as to the matters set out in clause 10(1)﻿(c).
 
-- **(2)** Te Ohu Kai Moana Trustee Limited must determine coastline entitlements for harbour quota by multiplying the percentage set out in the claim (as required by clause 3(2)(c)) by the total number of harbour quota shares for the relevant stock and harbour.
+- **(2)** Te Ohu Kai Moana Trustee Limited must determine coastline entitlements for harbour quota by multiplying the percentage set out in the claim (as required by clause 3(2)﻿(c)) by the total number of harbour quota shares for the relevant stock and harbour.
 
 - **(3)** For each harbour quota stock, the percentage set out in the claim and the number of shares resulting from the calculation made under subclause (2) together describe the coastline entitlement for the claimant iwi.
 

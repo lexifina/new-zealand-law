@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** distributions made under section 83(b) or section 95(b); or
 
-  - **(iii)** grants of assistance made under section 35(1)(h)
+  - **(iii)** grants of assistance made under section 35(1)﻿(h)
 
 **annual catch entitlement** has the meaning given to it in section 2(1) of the Fisheries Act 1996
 
@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **asset-holding company** means a company—
 
-- **(a)** established as required by section 12(1)(d); and
+- **(a)** established as required by section 12(1)﻿(d); and
 
 - **(b)** that complies with section 16(1) and (2); and
 
@@ -186,7 +186,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** is determined by Te Ohu Kai Moana Trustee Limited under section 11; and
 
-- **(b)** is recorded in the iwi register by Te Ohu Kai Moana Trustee Limited under section 11(2)(b); and
+- **(b)** is recorded in the iwi register by Te Ohu Kai Moana Trustee Limited under section 11(2)﻿(b); and
 
 - **(c)** represents the allocation, to a named iwi, of settlement quota for the stock, determined by coastline length under subpart 2 of Part 3
 
@@ -196,7 +196,7 @@ In this Act, unless the context otherwise requires,—
 
 **settlement assets** means—
 
-- **(a)** the assets transferred to Te Ohu Kai Moana Trustee Limited under section 194(1)(c) (including Aotearoa Fisheries Limited and all its assets); and
+- **(a)** the assets transferred to Te Ohu Kai Moana Trustee Limited under section 194(1)﻿(c) (including Aotearoa Fisheries Limited and all its assets); and
 
 - **(b)** any further quota shares allocated to Te Ohu Kai Moana Trustee Limited under section 44 of the Fisheries Act 1996; and
 

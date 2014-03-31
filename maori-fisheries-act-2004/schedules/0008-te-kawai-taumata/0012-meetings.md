@@ -8,7 +8,7 @@
 
     - **(ii)** appoint or remove directors of Te Ohu Kai Moana Trustee Limited under section 46 or section 49(2), as the case may be; and
 
-  - **(b)** must, if requested by at least 2 members, call a meeting of Te Kawai Taumata, provided the meeting relates to a matter referred to in subclause (1)(a).
+  - **(b)** must, if requested by at least 2 members, call a meeting of Te Kawai Taumata, provided the meeting relates to a matter referred to in subclause (1)﻿(a).
 
 - **(2)** The chairperson of Te Kawai Taumata must determine the date, time, and place of each meeting of Te Kawai Taumata and must give not less than 10 working days’ written notice to the members and alternate members of—
 

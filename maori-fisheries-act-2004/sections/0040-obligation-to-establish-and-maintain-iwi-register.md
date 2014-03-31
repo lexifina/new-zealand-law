@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 40(3)(d): amended, on 13 December 2006, by section 4 of the Maori Fisheries Amendment Act 2006 (2006 No 78).
+- Section 40(3)﻿(d): amended, on 13 December 2006, by section 4 of the Maori Fisheries Amendment Act 2006 (2006 No 78).

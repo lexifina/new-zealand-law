@@ -12,7 +12,7 @@
 
   - **(d)** an order directing Te Ohu Kai Moana Trustee Limited—
 
-    - **(i)** to recognise the new organisation as the mandated iwi organisation for the iwi in place of the existing organisation in accordance with section 18E(2)(a) and (b); or
+    - **(i)** to recognise the new organisation as the mandated iwi organisation for the iwi in place of the existing organisation in accordance with section 18E(2)﻿(a) and (b); or
 
     - **(ii)** to reverse any such recognition so that the existing organisation is reinstated as the mandated iwi organisation for the iwi:
 

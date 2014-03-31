@@ -8,7 +8,7 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
 
   - **(ii)** income shares and dividends referred to in section 153(1); and
 
-- **(b)** the matters referred to in section 152(5)(a) (which relates to the sale of annual catch entitlement) for the year to which the plan applies, unless those matters have been included in a panui; and
+- **(b)** the matters referred to in section 152(5)﻿(a) (which relates to the sale of annual catch entitlement) for the year to which the plan applies, unless those matters have been included in a panui; and
 
 - **(c)** the budget for Te Ohu Kai Moana Trustee Limited; and
 
@@ -16,7 +16,7 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
 
 - **(e)** when relevant, the budget for—
 
-  - **(i)** a review under section 114(2) and (3)(a); and
+  - **(i)** a review under section 114(2) and (3)﻿(a); and
 
   - **(ii)** a committee of representatives, as provided for under section 115(1), including the daily rate for meetings payable to the members of a committee under section 120(4); and
 

@@ -14,7 +14,7 @@
 
 - **(2)** Unless Te Ohu Kai Moana Trustee Limited is a party to the dispute, a party may refer the dispute to Te Ohu Kai Moana Trustee Limited for determination if—
 
-  - **(a)** the parties cannot agree on a dispute resolution process under subsection (1)(a); or
+  - **(a)** the parties cannot agree on a dispute resolution process under subsection (1)﻿(a); or
 
   - **(b)** the timetable for the dispute resolution process is not being complied with; or
 

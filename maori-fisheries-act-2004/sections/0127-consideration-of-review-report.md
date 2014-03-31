@@ -8,7 +8,7 @@
 
   - **(c)** any comments from mandated iwi organisations on the review report or on any plan; and
 
-  - **(d)** any comments from members or alternate members of Te Kawai Taumata on the review report, as provided for in section 56(2)(d).
+  - **(d)** any comments from members or alternate members of Te Kawai Taumata on the review report, as provided for in section 56(2)﻿(d).
 
 - **(2)** At the meeting referred to in subsection (1), the mandated iwi organisations may resolve to—
 

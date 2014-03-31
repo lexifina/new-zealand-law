@@ -16,7 +16,7 @@
 
   - **(b)** occur in the case of an extraordinary vacancy of a director, if the vacancy is filled within 3 months.
 
-- **(5)** To avoid doubt, subsection (1) does not apply to the appointment of an alternate for a director, as provided for in the constitution of Aotearoa Fisheries Limited under section 62(1)(b).
+- **(5)** To avoid doubt, subsection (1) does not apply to the appointment of an alternate for a director, as provided for in the constitution of Aotearoa Fisheries Limited under section 62(1)﻿(b).
 
 - **(6)** A person who is, or who has been within the previous 2 years, a member or alternate member of Te Kawai Taumata is not eligible for appointment as a director of Aotearoa Fisheries Limited.
 

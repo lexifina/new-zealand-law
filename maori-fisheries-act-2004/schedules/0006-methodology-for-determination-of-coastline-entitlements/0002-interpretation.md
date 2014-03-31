@@ -10,4 +10,4 @@ In this Part,—
 
 **harbour entrance point** means a point on the mean high-water mark on either the northern or southern entrance of the harbour, the co-ordinates of which are listed in Part 1 of Schedule 2
 
-**specified point** means a point on the coastline that complies with clause 3(2)(b).
+**specified point** means a point on the coastline that complies with clause 3(2)﻿(b).

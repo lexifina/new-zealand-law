@@ -1,6 +1,6 @@
 # Section 16: Functions and powers of asset-holding companies
 
-- **(1)** An asset-holding company required by section 12(1)(d) must—
+- **(1)** An asset-holding company required by section 12(1)﻿(d) must—
 
   - **(a)** be and remain wholly owned by the mandated iwi organisation that established the company; and
 
@@ -22,13 +22,13 @@
 
   - **(a)** establish 1 or more subsidiaries to be its subsidiary asset-holding companies; and
 
-  - **(b)** transfer to a subsidiary some or all of the assets received under subsection (1)(c).
+  - **(b)** transfer to a subsidiary some or all of the assets received under subsection (1)﻿(c).
 
-- **(4)** A subsidiary established under subsection (3)(a) must—
+- **(4)** A subsidiary established under subsection (3)﻿(a) must—
 
   - **(a)** be and remain wholly owned by the asset-holding company that established it, and
 
-  - **(b)** receive and hold, on behalf of the asset-holding company, settlement quota and income shares transferred to it by the asset-holding company under subsection (3)(b); and
+  - **(b)** receive and hold, on behalf of the asset-holding company, settlement quota and income shares transferred to it by the asset-holding company under subsection (3)﻿(b); and
 
   - **(c)** provide dividends solely to the mandated iwi organisation owning the asset-holding company that established the subsidiary; and
 

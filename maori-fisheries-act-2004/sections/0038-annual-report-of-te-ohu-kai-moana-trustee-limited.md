@@ -2,7 +2,7 @@
 
 - **(1)** The trust deed of Te Ohu Kai Moana must set out the reporting obligations of Te Ohu Kai Moana Trustee Limited, as provided for in this section and section 39.
 
-- **(2)** In measuring its performance against the annual plan and strategic plan referred to in section 36(1)(b), Te Ohu Kai Moana Trustee Limited must report annually, not later than 5 months after the end of each financial year, to—
+- **(2)** In measuring its performance against the annual plan and strategic plan referred to in section 36(1)﻿(b), Te Ohu Kai Moana Trustee Limited must report annually, not later than 5 months after the end of each financial year, to—
 
   - **(a)** mandated iwi organisations and representative Maori organisations; and
 
@@ -20,9 +20,9 @@
 
     - **(iii)** Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited; and
 
-  - **(c)** describe any special resolution passed or approval granted during that year in respect of the matters referred to in section 35(1)(c); and
+  - **(c)** describe any special resolution passed or approval granted during that year in respect of the matters referred to in section 35(1)﻿(c); and
 
-  - **(d)** separately describe each of the funds it has reserved under section 35(1)(i), the reason why each reserve fund is held, and any proposed applications of those reserves; and
+  - **(d)** separately describe each of the funds it has reserved under section 35(1)﻿(i), the reason why each reserve fund is held, and any proposed applications of those reserves; and
 
   - **(e)** separately describe each sale of income shares sold under section 71; and
 
@@ -30,7 +30,7 @@
 
   - **(g)** describe separately or collectively, as provided for in the annual plan, the income shares and dividends held under section 153(1); and
 
-  - **(h)** describe separately, in relation to any loan referred to in section 75(4)(f),—
+  - **(h)** describe separately, in relation to any loan referred to in section 75(4)﻿(f),—
 
     - **(i)** the capital sum of the loans; and
 
@@ -46,7 +46,7 @@
 
   - **(b)** a statement of—
 
-    - **(i)** the payments made under section 35(1)(g); and
+    - **(i)** the payments made under section 35(1)﻿(g); and
 
     - **(ii)** the fees (expressed in bands of $10,000) and the reimbursing allowances or actual and reasonable expenses paid to each of the directors of Te Ohu Kai Moana Trustee Limited, Te Putea Whakatupu Trustee Limited, and Te Wai Maori Trustee Limited; and
 

@@ -6,7 +6,7 @@
 
     - **(i)** the 2-year period referred to in section 161(2) has elapsed; and
 
-    - **(ii)** the mandated iwi organisation has obtained the approval required by section 162(1)(b); and
+    - **(ii)** the mandated iwi organisation has obtained the approval required by section 162(1)﻿(b); and
 
   - **(b)** in the case of a sale by a mandated iwi organisation or by an entity within Te Ohu Kai Moana Group, the offer of an option to purchase has been made as required by sections 163 to 166.
 

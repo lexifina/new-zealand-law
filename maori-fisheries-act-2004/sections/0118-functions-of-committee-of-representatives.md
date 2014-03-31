@@ -8,4 +8,4 @@
 
   - **(c)** to receive and distribute the review report in accordance with section 125.
 
-- **(2)** The committee of representatives must complete its functions in subsection (1)(a) and (b) not later than 60 working days after the date specified under section 117(2)(b).
+- **(2)** The committee of representatives must complete its functions in subsection (1)﻿(a) and (b) not later than 60 working days after the date specified under section 117(2)﻿(b).

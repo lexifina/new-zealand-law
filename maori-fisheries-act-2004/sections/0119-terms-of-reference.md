@@ -2,7 +2,7 @@
 
 - **(1)** The terms of reference required by section 118(1) must include—
 
-  - **(a)** the date for the commencement of the review (which must be not later than 6 months after the date of the notice given under section 117(2)(b)); and
+  - **(a)** the date for the commencement of the review (which must be not later than 6 months after the date of the notice given under section 117(2)﻿(b)); and
 
   - **(b)** the date by which the review report must be presented under section 125(1) (which must be not later than 6 months after the commencement date set under paragraph (a)).
 

@@ -2,7 +2,7 @@
 
 - **(1)** Aotearoa Fisheries Limited must have a constitution that includes—
 
-  - **(a)** a provision that prevents Aotearoa Fisheries Limited from passing a special resolution for the purpose of approving any transaction that would be likely to have the effect of breaching section 35(1)(c); and
+  - **(a)** a provision that prevents Aotearoa Fisheries Limited from passing a special resolution for the purpose of approving any transaction that would be likely to have the effect of breaching section 35(1)﻿(c); and
 
   - **(b)** a procedure for the appointment of an alternate for a director to attend and vote at meetings on behalf of that director; and
 

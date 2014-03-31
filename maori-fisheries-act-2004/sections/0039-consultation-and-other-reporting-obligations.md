@@ -10,6 +10,6 @@
 
     - **(ii)** the annual report required by section 38, together with information on where the report is publicly available; and
 
-    - **(iii)** the annual and strategic plans referred to in section 36(1)(b).
+    - **(iii)** the annual and strategic plans referred to in section 36(1)﻿(b).
 
 - **(2)** This section does not limit any reporting obligations arising under any other enactment or rule of law.

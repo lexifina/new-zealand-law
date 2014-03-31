@@ -6,7 +6,7 @@
 
   - **(b)** resolution is unable to be reached under section 181.
 
-- **(2)** A party to a dispute may, except in a dispute over a decision referred to in section 180(1)(g), refer the dispute to the Maori Land Court under section 26B of Te Ture Whenua Maori Act 1993 to obtain—
+- **(2)** A party to a dispute may, except in a dispute over a decision referred to in section 180(1)﻿(g), refer the dispute to the Maori Land Court under section 26B of Te Ture Whenua Maori Act 1993 to obtain—
 
   - **(a)** advice on an appropriate dispute resolution process for the purposes of section 181(1):
 

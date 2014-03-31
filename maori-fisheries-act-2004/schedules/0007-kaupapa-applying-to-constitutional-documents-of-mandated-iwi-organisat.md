@@ -75,11 +75,11 @@ All adult members of an iwi—
 
   - **(a)** must give a public notice that includes—
 
-    - **(i)** the information required under subclause (1)(a); and
+    - **(i)** the information required under subclause (1)﻿(a); and
 
     - **(ii)** the matter or issues on which the vote is to be taken; and
 
-  - **(b)** must give a private notice with the information required under subclause (2)(b) to any adult member of the iwi who,—
+  - **(b)** must give a private notice with the information required under subclause (2)﻿(b) to any adult member of the iwi who,—
 
     - **(i)** at the time of registering on the register of iwi members, made a written request to be sent a private notice and postal ballot papers for every meeting relating to 1 or more of the relevant provisions; or
 
@@ -247,6 +247,6 @@ Every mandated iwi organisation must exercise strategic governance over—
 
     - **(B)** reorganise the settlement quota held by asset-holding companies or their subsidiaries, as by buying and selling settlement quota in accordance with this Act.
 
-> Schedule 7 Kaupapa 2(a)(iia): inserted, on 16 September 2011, by section 9(1) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+> Schedule 7 Kaupapa 2(a)﻿(iia): inserted, on 16 September 2011, by section 9(1) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
 
 > Schedule 7 Kaupapa 4(4): added, on 16 September 2011, by section 9(2) of the Maori Fisheries Amendment Act 2011 (2011 No 74).

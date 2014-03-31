@@ -8,7 +8,7 @@ Te Ohu Kai Moana Trustee Limited must, if requested, recognise an iwi governance
 
 - **(c)** it complies with section 14(a); and
 
-- **(d)** it has established 1 or more asset-holding companies as required by section 12(1)(d); and
+- **(d)** it has established 1 or more asset-holding companies as required by section 12(1)﻿(d); and
 
 - **(e)** it has directors, trustees, or office holders, as the case may be, who are elected in a manner that complies with the kaupapa of Schedule 7; and
 

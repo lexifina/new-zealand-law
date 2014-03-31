@@ -1,6 +1,6 @@
 # Section 136: Limitations applying if mandated iwi organisation receives settlement quota under section 135
 
-- **(1)** If settlement quota is transferred to a mandated iwi organisation under section 135(1)(c), the mandated iwi organisation, or a new organisation recognised in place of that organisation under section 18E(2), must—
+- **(1)** If settlement quota is transferred to a mandated iwi organisation under section 135(1)﻿(c), the mandated iwi organisation, or a new organisation recognised in place of that organisation under section 18E(2), must—
 
   - **(a)** not sell, exchange, or otherwise transfer that quota until it holds registered coastline entitlements for the relevant quota management stock; and
 

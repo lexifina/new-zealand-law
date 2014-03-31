@@ -16,4 +16,4 @@
 
 - **(4)** Despite subsections (2) and (3), Te Ohu Kai Moana Trustee Limited may set aside up to $10 million from the net positive cash balance referred to in subsection (2) against its liability to Te Wai Maori Trustee Limited under section 103(3).
 
-- **(5)** In this section the forecast net positive cash balance referred to in subsection (1) must be determined according to generally accepted accounting practice, after taking into account the amounts allocated under section 137(1)(a) to (d) and (f), but yet to be paid.
+- **(5)** In this section the forecast net positive cash balance referred to in subsection (1) must be determined according to generally accepted accounting practice, after taking into account the amounts allocated under section 137(1)﻿(a) to (d) and (f), but yet to be paid.

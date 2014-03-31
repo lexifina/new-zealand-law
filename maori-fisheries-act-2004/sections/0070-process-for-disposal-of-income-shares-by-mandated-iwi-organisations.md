@@ -10,7 +10,7 @@
 
     - **(ii)** in a process prescribed in the constitutional documents of the mandated iwi organisation.
 
-- **(2)** A notice given under subsection (1)(a) must specify,—
+- **(2)** A notice given under subsection (1)﻿(a) must specify,—
 
   - **(a)** in a public notice,—
 
@@ -24,7 +24,7 @@
 
     - **(ii)** a reasonable estimate of the net present value or likely sale price of those shares.
 
-- **(3)** If approval to sell income shares is obtained under subsection (1)(b), the mandated iwi organisation must—
+- **(3)** If approval to sell income shares is obtained under subsection (1)﻿(b), the mandated iwi organisation must—
 
   - **(a)** offer the income shares to—
 
@@ -34,7 +34,7 @@
 
   - **(b)** accept the best price reasonably obtainable at the time of the sale, unless the offer permits the mandated iwi organisation to withdraw the income shares from sale.
 
-- **(4)** Approval obtained under subsection (1)(b) to sell income shares is valid for not more than 15 months from the date on which it is given.
+- **(4)** Approval obtained under subsection (1)﻿(b) to sell income shares is valid for not more than 15 months from the date on which it is given.
 
 - **(5)** As soon as is reasonably practicable after a mandated iwi organisation has sold any income shares under section 69, it must—
 

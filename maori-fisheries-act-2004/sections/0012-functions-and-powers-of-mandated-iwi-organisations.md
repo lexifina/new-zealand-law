@@ -20,7 +20,7 @@
 
 - **(2)** A mandated iwi organisation may—
 
-  - **(a)** directly receive and hold, on behalf of its iwi, settlement assets allocated and grants made to that iwi by Te Ohu Kai Moana Trustee Limited, other than assets referred to in section 16(1)(c):
+  - **(a)** directly receive and hold, on behalf of its iwi, settlement assets allocated and grants made to that iwi by Te Ohu Kai Moana Trustee Limited, other than assets referred to in section 16(1)﻿(c):
 
   - **(b)** receive distributions from Te Putea Whakatupu Trustee Limited and Te Wai Maori Trustee Limited, as provided for under subparts 4 and 5 of Part 2:
 

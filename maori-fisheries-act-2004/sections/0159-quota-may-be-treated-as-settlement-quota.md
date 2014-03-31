@@ -14,4 +14,4 @@
 
   - **(c)** obtained the approval of any party that holds a mortgage or caveat registered against the quota.
 
-- **(3)** A public notice given under subsection (2)(a) must specify the quota management stock and the number of quota shares affected by the proposal.
+- **(3)** A public notice given under subsection (2)﻿(a) must specify the quota management stock and the number of quota shares affected by the proposal.

@@ -12,7 +12,7 @@
 
   - **(b)** sell that annual catch entitlement on the open market; or
 
-  - **(c)** in the circumstances referred to in subsection (3)(c), determine the amount of annual catch entitlement to be offered to each affected mandated iwi organisation.
+  - **(c)** in the circumstances referred to in subsection (3)﻿(c), determine the amount of annual catch entitlement to be offered to each affected mandated iwi organisation.
 
 - **(3)** Subsection (2) applies only if—
 
@@ -22,15 +22,15 @@
 
   - **(c)** in the case of a particular group of iwi,—
 
-    - **(i)** there is sufficient information to satisfy subsection (1)(b) for the group as a whole, but not for 1 or more individual iwi of that group; and
+    - **(i)** there is sufficient information to satisfy subsection (1)﻿(b) for the group as a whole, but not for 1 or more individual iwi of that group; and
 
     - **(ii)** the mandated iwi organisations of the group as a whole are unable to agree on a division of the annual catch entitlement to be offered to them.
 
-- **(4)** Te Ohu Kai Moana Trustee Limited must hold in trust the net proceeds of a sale under subsection (2)(a) or (b) (after deducting its reasonable costs and expenses) to be transferred to the relevant mandated iwi organisation when it is established or when the matters referred to in subsection (3)(b) or (c) are remedied or settled.
+- **(4)** Te Ohu Kai Moana Trustee Limited must hold in trust the net proceeds of a sale under subsection (2)﻿(a) or (b) (after deducting its reasonable costs and expenses) to be transferred to the relevant mandated iwi organisation when it is established or when the matters referred to in subsection (3)﻿(b) or (c) are remedied or settled.
 
-- **(5)** Te Ohu Kai Moana Trustee Limited may prescribe the terms and conditions for offering annual catch entitlement under subsection (1) or subsection (2)(c)—
+- **(5)** Te Ohu Kai Moana Trustee Limited may prescribe the terms and conditions for offering annual catch entitlement under subsection (1) or subsection (2)﻿(c)—
 
-  - **(a)** by describing in its draft annual plan distributed in accordance with section 36(1)(c), or in a panui distributed to all mandated iwi organisations and recognised iwi organisations,—
+  - **(a)** by describing in its draft annual plan distributed in accordance with section 36(1)﻿(c), or in a panui distributed to all mandated iwi organisations and recognised iwi organisations,—
 
     - **(i)** the proposed terms and conditions for offering annual catch entitlements; and
 

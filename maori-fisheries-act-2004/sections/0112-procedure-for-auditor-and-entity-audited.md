@@ -20,4 +20,4 @@
 
   - **(b)** provide a copy of that plan to Te Ohu Kai Moana Trustee Limited.
 
-- **(3)** After an audit has been completed, an entity subject to audit must include in its next annual report a description of the progress it has made in addressing the matters specified in the plan prepared under subsection (2)(a).
+- **(3)** After an audit has been completed, an entity subject to audit must include in its next annual report a description of the progress it has made in addressing the matters specified in the plan prepared under subsection (2)﻿(a).

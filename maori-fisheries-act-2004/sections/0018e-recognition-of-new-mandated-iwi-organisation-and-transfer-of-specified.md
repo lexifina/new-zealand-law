@@ -6,7 +6,7 @@
 
   - **(b)** before the proposed transfer date, Te Ohu Kai Moana Trustee Limited—
 
-    - **(i)** has authorised (for the purposes of section 158(1)(a)) the transfer of the specified settlement quota to 1 or more asset-holding companies of the new organisation; and
+    - **(i)** has authorised (for the purposes of section 158(1)﻿(a)) the transfer of the specified settlement quota to 1 or more asset-holding companies of the new organisation; and
 
     - **(ii)** has authorised the transfer of the specified income shares to 1 or more asset-holding companies of the new organisation.
 
@@ -20,7 +20,7 @@
 
   - **(b)** remove its recognition of the existing organisation from the iwi register.
 
-- **(3)** The existing organisation must ensure that all the specified settlement assets are transferred to the 1 or more asset-holding companies of the new organisation on the proposed transfer date in accordance with the authorisations referred to in subsection (1)(b).
+- **(3)** The existing organisation must ensure that all the specified settlement assets are transferred to the 1 or more asset-holding companies of the new organisation on the proposed transfer date in accordance with the authorisations referred to in subsection (1)﻿(b).
 
 - **(4)** Te Ohu Kai Moana Trustee Limited must contribute its part of the joint application required by section 158(2) to transfer the specified settlement quota.
 

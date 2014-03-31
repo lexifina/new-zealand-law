@@ -2,7 +2,7 @@
 
 - **(1)** In this section and sections 42 and 43,—
 
-  **loan funds** means the funds identified in section 42(1)(c)
+  **loan funds** means the funds identified in section 42(1)﻿(c)
 
   **revenue review** means the review conducted in accordance with those sections.
 

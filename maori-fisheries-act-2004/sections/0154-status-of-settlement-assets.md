@@ -8,7 +8,7 @@
 
     - **(i)** mandated iwi organisations; or
 
-    - **(ii)** asset-holding companies required by section 12(1)(d); or
+    - **(ii)** asset-holding companies required by section 12(1)﻿(d); or
 
     - **(iii)** Te Putea Whakatupu Trustee Limited; or
 

@@ -8,9 +8,9 @@
 
   - **(c)** any coastline claim, agreement, or written statement of the existing organisation under Part 1 of Schedule 6 is to be treated as a coastline claim, agreement, or written statement of the new organisation.
 
-- **(2)** However, to avoid doubt, section 136(1)(b) does not require the specified settlement quota to be transferred to the new organisation under that provision.
+- **(2)** However, to avoid doubt, section 136(1)﻿(b) does not require the specified settlement quota to be transferred to the new organisation under that provision.
 
-- **(3)** Subpart 2 of Part 4 does not apply to, and section 136(1)(a) does not prevent, the transfer of the specified settlement quota under section 18E(3).
+- **(3)** Subpart 2 of Part 4 does not apply to, and section 136(1)﻿(a) does not prevent, the transfer of the specified settlement quota under section 18E(3).
 
 - **(4)** Sections 69 to 73 do not apply to the transfer of the specified income shares under section 18E(3).
 

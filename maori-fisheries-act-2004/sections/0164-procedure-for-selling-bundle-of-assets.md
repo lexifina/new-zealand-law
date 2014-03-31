@@ -2,7 +2,7 @@
 
 If bids have been received under section 163(1) to purchase a bundle of assets as a single lot, the mandated iwi organisation offering to sell must—
 
-- **(a)** calculate the sum of the highest bids received under section 163(2)(b) for each of the asset lots; and
+- **(a)** calculate the sum of the highest bids received under section 163(2)﻿(b) for each of the asset lots; and
 
 - **(b)** either—
 

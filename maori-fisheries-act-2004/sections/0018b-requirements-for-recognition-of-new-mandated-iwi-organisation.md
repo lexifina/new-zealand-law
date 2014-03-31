@@ -4,7 +4,7 @@
 
 - **(2)** The new organisation must—
 
-  - **(a)** meet the criteria in section 14, and have 1 or more asset-holding companies (as required by section 12(1)(d)); or
+  - **(a)** meet the criteria in section 14, and have 1 or more asset-holding companies (as required by section 12(1)﻿(d)); or
 
   - **(b)** have met the criteria in section 15 before the commencement of this Act.
 
@@ -20,7 +20,7 @@
 
     - **(ii)** by postal ballot.
 
-- **(5)** A notice given under subsection (4)(a) must—
+- **(5)** A notice given under subsection (4)﻿(a) must—
 
   - **(a)** specify the name of the new organisation; and
 

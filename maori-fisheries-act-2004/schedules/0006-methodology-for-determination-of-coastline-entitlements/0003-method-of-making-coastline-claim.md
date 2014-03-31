@@ -24,7 +24,7 @@
 
 - **(3)** A coastline claim submitted under this clause may—
 
-  - **(a)** contain all, or only some, of the coastline claims necessary to enable Te Ohu Kai Moana Trustee Limited to determine all the coastline entitlements for the mandated iwi organisation, as required by section 130(3)(b):
+  - **(a)** contain all, or only some, of the coastline claims necessary to enable Te Ohu Kai Moana Trustee Limited to determine all the coastline entitlements for the mandated iwi organisation, as required by section 130(3)﻿(b):
 
   - **(b)** be an interim coastline claim as provided for in clause 4 or a supplementary coastline claim as provided for in clause 5.
 

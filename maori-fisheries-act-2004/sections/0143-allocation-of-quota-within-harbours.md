@@ -12,7 +12,7 @@
 
     - **(ii)** used subsequently by the mandated iwi organisation of each iwi in submitting coastline claims for that harbour quota.
 
-- **(3)** If, after negotiating in good faith, mandated iwi organisations are unable to reach agreement under subsection (2)(b), they may enter into the dispute resolution process provided for in Part 5.
+- **(3)** If, after negotiating in good faith, mandated iwi organisations are unable to reach agreement under subsection (2)﻿(b), they may enter into the dispute resolution process provided for in Part 5.
 
 - **(4)** Harbour quota must be deducted from the total settlement quota for each relevant stock before the general allocation of that stock is made under section 140.
 
