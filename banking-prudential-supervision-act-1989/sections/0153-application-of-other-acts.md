@@ -6,7 +6,7 @@
 
 - **(3)**
 
-- **(4)** Nothing in sections 120, 196 to 209B, and 214 of the Companies Act 1993 shall apply to a registered bank that is subject to statutory management.
+- **(4)** Nothing in sections 120, 207P to 209B, and 214 of the Companies Act 1993 shall apply to a registered bank that is subject to statutory management.
 
 - **(5)** Nothing in the Receiverships Act 1993 shall apply to a company that is subject to statutory management.
 
@@ -24,6 +24,7 @@
 - Section 153(1): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(2): repealed, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(3): repealed, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(4): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 153(4): amended, on 18 June 2007, by section 17 of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 153(8): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(9): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

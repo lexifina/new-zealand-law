@@ -12,7 +12,7 @@
 
 - **(2)** An Order in Council made under section 81 may also—
 
-  - **(a)** prescribe the information that is required to be contained in accordance with generally accepted accounting practice (within the meaning of section 3 of the Financial Reporting Act 1993) in financial statements:
+  - **(a)** prescribe information that is required to be contained in financial statements:
 
   - **(b)** require the publication of financial statements and notes to those statements for any period or periods specified in the order:
 
@@ -39,5 +39,6 @@
 ## History
 
 - Section 81AA: inserted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81AA(2)(a): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81AA(2)(g): inserted, on 10 September 2008, by section 16(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 81AA(3): inserted, on 10 September 2008, by section 16(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

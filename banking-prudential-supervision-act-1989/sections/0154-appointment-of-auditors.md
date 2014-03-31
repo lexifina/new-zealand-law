@@ -1,6 +1,12 @@
 # Section 154: Appointment of auditors
 
-- **(1)** The statutory manager of a registered bank must appoint 1 or more persons (whether as individuals or as the members from time to time of any firm or firms) who are qualified for appointment as auditors of a company under the Companies Act 1993 and who have been approved by the Bank to be the auditor of that registered bank.
+- **(1)** The statutory manager of a registered bank must appoint 1 or more persons (whether as individuals or as the members from time to time of any firm or firms) to be the auditor of that registered bank.
+
+- **(1A)** The person or persons appointed to be the auditor under subsection (1) must be—
+
+  - **(a)** licensed auditors (within the meaning of section 6(1) of the Auditor Regulation Act 2011); and
+
+  - **(b)** approved by the Bank.
 
 - **(2)** Every such appointment shall be for a term not exceeding 2 years, but any person appointed as auditor shall continue in office until a successor comes into office.
 
@@ -19,6 +25,8 @@
 ## History
 
 - Section 154(1): replaced, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 154(1): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 154(1A): inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 154(4): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 154(4): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 154(8): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
