@@ -41,7 +41,9 @@
 - [Section 26: Proceedings of trustees](sections/0026-proceedings-of-trustees.md)
 - [Section 27: Property to vest in trustees](sections/0027-property-to-vest-in-trustees.md)
 - [Section 28: Finance](sections/0028-finance.md)
-- [Section 29: Accounts and audit](sections/0029-accounts-and-audit.md)
+- [Section 29: Accounting records must be kept](sections/0029-accounting-records-must-be-kept.md)
+- [Section 29A: Financial statements](sections/0029a-financial-statements.md)
+- [Section 29B: Financial statements must be audited](sections/0029b-financial-statements-must-be-audited.md)
 - [Section 30: Bylaws made by trustees](sections/0030-bylaws-made-by-trustees.md)
 
 ### Part 4: Burial grounds
