@@ -4,7 +4,7 @@
 
   - **(a)** means a person who receives a service (whether or not on payment of a charge); and
 
-  - **(b)** in relation to a broking service, means the person on whose behalf the financial product is acquired or disposed of or the client money or client property is held (but excludes the product provider); but
+  - **(b)** in relation to a broking service, means the person on whose behalf the client money or client property is received, held, paid, or transferred under the service (but excludes the product provider); but
 
   - **(c)** does not include a person who receives any service from another person if the service is both provided and received in the course of, and for the purposes of,—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 5A: inserted, on 1 July 2010, by section 9 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5A(1)(b): amended, on 1 April 2014, by section 13 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

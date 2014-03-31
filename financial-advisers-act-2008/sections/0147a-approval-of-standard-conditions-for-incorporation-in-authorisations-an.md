@@ -18,7 +18,9 @@
 
   - **(d)** is necessary to avoid an unfair commercial advantage being taken; or
 
-  - **(e)** is necessary to avoid the defeat of the purpose of this Act.
+  - **(e)** is necessary to avoid the defeat of the purpose of this Act; or
+
+  - **(f)** is necessary or desirable in order to ensure timely and consistent implementation of changes to standard conditions for discretionary investment management services in connection with the commencement or implementation of the Financial Markets (Repeals and Amendments) Act 2013.
 
 - **(4)** The notice in the *Gazette* need not set out the standard conditions, but those conditions must be—
 
@@ -31,4 +33,6 @@
 - Section 147A: inserted, on 1 July 2010, by section 41 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 147A(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 147A(3)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 147A(3)(e): amended, on 1 April 2014, by section 58 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 147A(3)(f): inserted, on 1 April 2014, by section 58 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 147A(4)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

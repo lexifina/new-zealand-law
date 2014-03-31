@@ -221,7 +221,7 @@
 
 > Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Heading: replaced, on 1 April 2014, by section 41 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
@@ -251,14 +251,15 @@
 - [Section 77K: Broker must exercise care, diligence, and skill](sections/0077k-broker-must-exercise-care-diligence-and-skill.md)
 - [Section 77L: Broker must not engage in misleading or deceptive conduct](sections/0077l-broker-must-not-engage-in-misleading-or-deceptive-conduct.md)
 - [Section 77M: Advertisement of broking services must not be misleading, deceptive, or confusing](sections/0077m-advertisement-of-broking-services-must-not-be-misleading-deceptive-or.md)
-- [Section 77N: Restriction on use of term sharebroker](sections/0077n-restriction-on-use-of-term-sharebroker.md)
+- [Section 77N: Restriction on use of term sharebroker](sections/0077n-restriction-on-use-of-term-sharebroker.md) *(repealed)*
 - [Section 77O: Broker must not receive client money if offer for subscription illegal](sections/0077o-broker-must-not-receive-client-money-if-offer-for-subscription-illegal.md)
 
-*Trust accounting obligations for services for retail clients*
+*Obligations for handling client money and client property*
 
-- [Section 77P: Broker must pay client money into separate trust account](sections/0077p-broker-must-pay-client-money-into-separate-trust-account.md)
+- [Section 77P: Broker must pay client money into separate trust account and hold client property on trust](sections/0077p-broker-must-pay-client-money-into-separate-trust-account-and-hold-clie.md)
 - [Section 77Q: Broker must account for client money and client property](sections/0077q-broker-must-account-for-client-money-and-client-property.md)
 - [Section 77R: Broker must keep records of client money and client property](sections/0077r-broker-must-keep-records-of-client-money-and-client-property.md)
+- [Section 77RA: Broker must report on client money and client property](sections/0077ra-broker-must-report-on-client-money-and-client-property.md)
 - [Section 77S: Restrictions on use of client money and client property](sections/0077s-restrictions-on-use-of-client-money-and-client-property.md)
 - [Section 77T: Protection of client money and client property held on trust](sections/0077t-protection-of-client-money-and-client-property-held-on-trust.md)
 
@@ -375,7 +376,7 @@
 
 - [Section 118: Offence of misleading or deceptive conduct by financial adviser or broker](sections/0118-offence-of-misleading-or-deceptive-conduct-by-financial-adviser-or-bro.md)
 - [Section 119: Offence of misleading, deceptive, or confusing advertisement by financial adviser or broker](sections/0119-offence-of-misleading-deceptive-or-confusing-advertisement-by-financia.md)
-- [Section 120: Offence of contravening restrictions on use of term sharebroker](sections/0120-offence-of-contravening-restrictions-on-use-of-term-sharebroker.md)
+- [Section 120: Offence of contravening restrictions on use of term sharebroker](sections/0120-offence-of-contravening-restrictions-on-use-of-term-sharebroker.md) *(repealed)*
 
 *Offences: Authorised financial advisers only*
 
@@ -401,9 +402,10 @@
 *Offences: Broking services only*
 
 - [Section 134B: Offence of receiving client money if offer for subscription illegal](sections/0134b-offence-of-receiving-client-money-if-offer-for-subscription-illegal.md)
-- [Section 134C: Offence of contravening requirement to pay client money into separate trust account](sections/0134c-offence-of-contravening-requirement-to-pay-client-money-into-separate.md)
+- [Section 134C: Offence of contravening requirement to pay client money into separate trust account and hold client property on trust](sections/0134c-offence-of-contravening-requirement-to-pay-client-money-into-separate.md)
 - [Section 134D: Offence of failing to account for client money and client property](sections/0134d-offence-of-failing-to-account-for-client-money-and-client-property.md)
 - [Section 134E: Offence in relation to records of client money and client property](sections/0134e-offence-in-relation-to-records-of-client-money-and-client-property.md)
+- [Section 134EA: Offence of failing to report on client money and client property](sections/0134ea-offence-of-failing-to-report-on-client-money-and-client-property.md)
 - [Section 134F: Offence of breaching restrictions on use of client money and client property](sections/0134f-offence-of-breaching-restrictions-on-use-of-client-money-and-client-pr.md)
 - [Section 134G: Offence of failing to comply with FMA's direction](sections/0134g-offence-of-failing-to-comply-with-fma-s-direction.md)
 
