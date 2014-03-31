@@ -1,7 +1,7 @@
 # Section 24A: Application of Financial Reporting Act 1993
 
-The Financial Reporting Act 1993 shall not apply to any trustee company or associated company to which this Act applies.
+*[repealed]*
 
 ## History
 
-- Section 24A: inserted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 24A: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
