@@ -12,7 +12,11 @@
 
     - **(iv)** subpart 3 of Part 2:
 
-  - **(b)** exempting a class of specified persons that have an annual gross premium income (as determined in the manner specified in the regulations) that is less than a specified amount from being an issuer for the purposes of the Financial Reporting Act 1993 by virtue of section 4(1)(da) of that Act:
+  - **(b)** exempting a class of specified persons that have an annual gross premium income (as determined in the manner specified in the regulations) that is less than a specified amount from being—
+
+    - **(i)** an FMC reporting entity for the purposes of the Financial Markets Conduct Act 2013 by virtue of section 451(h) of that Act:
+
+    - **(ii)** an issuer for the purposes of the Financial Reporting Act 1993 by virtue of section 4(1)(da) of that Act:
 
   - **(c)** prescribing terms and conditions that an exemption under paragraph (a) or (b) is subject to.
 
@@ -31,3 +35,7 @@
   - **(a)** a person that was carrying on insurance business in New Zealand immediately before the commencement of this section; or
 
   - **(b)** a friendly society (within the meaning of section 2 of the Friendly Societies and Credit Unions Act 1982).
+
+## History
+
+- Section 238(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

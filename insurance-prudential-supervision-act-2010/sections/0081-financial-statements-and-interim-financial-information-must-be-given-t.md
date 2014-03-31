@@ -1,6 +1,6 @@
 # Section 81: Financial statements and interim financial information must be given to Bank
 
-- **(1)** A licensed insurer must ensure that, on or before the date on which the financial statements of the insurer and any group financial statements are required to be registered under the Financial Reporting Act 1993,—
+- **(1)** A licensed insurer must ensure that, on or before the date on which the financial statements or group financial statements of the insurer are required to be registered or lodged under any Act,—
 
   - **(a)** copies of those statements together with a copy of the auditor's report on those statements are given to the Bank; and
 
@@ -14,7 +14,7 @@
 
     - **(i)** to the Bank; and
 
-    - **(ii)** for registration to the Registrar if this is required by the regulations.
+    - **(ii)** for registration to the Registrar of Companies if this is required by the regulations.
 
 - **(3)** The interim financial information must—
 
@@ -32,7 +32,7 @@
 
   - **(b)** a group comprising the insurer and its subsidiaries in any other case.
 
-- **(4A)** In this section, **generally accepted accounting practice**, **Registrar**, and **subsidiaries** have the same meanings as in the Financial Reporting Act 1993.
+- **(4A)**
 
 - **(5)** This section is subject to any exemption under section 238(1)(a)(iii) in respect of any provision of this section.
 
@@ -41,8 +41,10 @@
 ## History
 
 - Section 81 heading: amended, on 4 September 2013, by section 11(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 81(1): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(2): replaced, on 4 September 2013, by section 11(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 81(2)(b)(ii): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(3): replaced, on 4 September 2013, by section 11(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 81(4): replaced, on 4 September 2013, by section 11(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 81(4A): inserted, on 4 September 2013, by section 11(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 81(4A): repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -70,7 +70,7 @@
 
   **failing to maintain a solvency margin**, in relation to an insurer, means that the insurer is failing to comply with a condition of its licence imposed under section 21(2)(b) or (c)
 
-  **financial statements** has the same meaning as in section 8 of the Financial Reporting Act 1993
+  **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
 
   **financial strength rating**,—
 
@@ -79,6 +79,8 @@
   - **(b)** in relation to a Lloyd's underwriter, means a rating obtained by Lloyd's that applies to the Lloyd's market
 
   **fit and proper standard** means a fit and proper standard issued under section 36
+
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
   **governing body** means,—
 
@@ -92,7 +94,7 @@
 
   **Governor** means the Governor of the Bank appointed under the Reserve Bank of New Zealand Act 1989
 
-  **group financial statements** has the same meaning as in section 9 of the Financial Reporting Act 1993
+  **group financial statements** has the same meaning as in section 7 of the Financial Reporting Act 2013
 
   **health insurance** means insurance against a liability to pay fees or charges relating to the provision of a health service (within the meaning of section 5(1) of the Health Practitioners Competence Assurance Act 2003)
 
@@ -256,7 +258,11 @@
 
   **statutory fund** means a statutory fund maintained under subpart 3 of Part 2
 
-  **subsidiary** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993
+  **subsidiary**—
+
+  - **(a)** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
+
+  - **(b)** in section 81, includes any entity that is classified as a subsidiary in any applicable financial reporting standard (within the meaning of section 5 of the Financial Reporting Act 2013)
 
   **voluntary administration** means voluntary administration under Part 15A of the Companies Act 1993
 
@@ -285,3 +291,10 @@
   - **(a)** the form or context in which it is published or supplied; or
 
   - **(b)** the omission of any other information that is material in the form and context in which it is published or supplied.
+
+## History
+
+- Section 6(1) *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *group financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
