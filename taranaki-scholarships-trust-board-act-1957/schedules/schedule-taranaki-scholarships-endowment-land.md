@@ -1,5 +1,7 @@
 # Schedule: Taranaki Scholarships Endowment land
 
+*Made under s 9(1)*
+
 |  |  | *A* | *R* | *P* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Section 22, Block IV, Carlyle Survey District |  | 195 | 0 | 0 |  |  |  |

@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 16(1)(b): replaced, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 16(1)﻿(b): replaced, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
 - Section 16(2): inserted, on 18 November 1961, by section 2 of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
 - Section 16(3): inserted, on 18 November 1961, by section 2 of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).

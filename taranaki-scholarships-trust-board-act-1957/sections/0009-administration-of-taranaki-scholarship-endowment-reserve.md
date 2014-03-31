@@ -20,5 +20,5 @@
 
 - Section 9(1) proviso: inserted on 18 November 1961, by section 4(1) of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
 - Section 9(2): amended on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
-- Section 9(2)(a): amended on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139.
-- Section 9(2)(a): amended, on 1 January 1970, pursuant to section 28(1)(a) of the Public Bodies Leases Act 1969 (1969 No 141).
+- Section 9(2)﻿(a): amended on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139.
+- Section 9(2)﻿(a): amended, on 1 January 1970, pursuant to section 28(1)﻿(a) of the Public Bodies Leases Act 1969 (1969 No 141).

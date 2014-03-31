@@ -14,8 +14,8 @@ For the purpose of assisting post-graduate studies of graduates of any Universit
 
 ## History
 
-- Section 15: amended, on 1 January 1962, by section 5(2)(f) of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
-- Section 15(a): amended, on 1 January 1962, by section 5(2)(c) of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
+- Section 15: amended, on 1 January 1962, by section 5(2)﻿(f) of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
+- Section 15(a): amended, on 1 January 1962, by section 5(2)﻿(c) of the Taranaki Scholarships Trust Board Amendment Act 1961 (1961 No 63).
 - Section 15(c): replaced, on 1 January 1963, by section 4 of the Taranaki Scholarships Trust Board Amendment Act 1962 (1962 No 28).
 - Section 15(d): repealed, on 1 January 1963, by section 4 of the Taranaki Scholarships Trust Board Amendment Act 1962 (1962 No 28).
 - Section 15(e): repealed, on 1 January 1963, by section 4 of the Taranaki Scholarships Trust Board Amendment Act 1962 (1962 No 28).

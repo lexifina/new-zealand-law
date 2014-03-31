@@ -31,7 +31,9 @@
 - [Section 18: Fees and travelling allowances](sections/0018-fees-and-travelling-allowances.md)
 - [Section 19: Bylaws](sections/0019-bylaws.md)
 - [Section 20: Money to be paid into bank](sections/0020-money-to-be-paid-into-bank.md)
-- [Section 21: Accounts](sections/0021-accounts.md)
+- [Section 21: Accounting records must be kept](sections/0021-accounting-records-must-be-kept.md)
+- [Section 21A: Financial statements must be prepared](sections/0021a-financial-statements-must-be-prepared.md)
+- [Section 21B: Financial statements must be audited](sections/0021b-financial-statements-must-be-audited.md)
 - [Section 22: Annual report to Minister](sections/0022-annual-report-to-minister.md)
 - [Section 23: Repeals](sections/0023-repeals.md) *(repealed)*
 

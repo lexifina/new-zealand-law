@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 3(2)(b): repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 3(2)(c): repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 3(2)(d): repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 3(2)﻿(b): repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 3(2)﻿(c): repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 3(2)﻿(d): repealed, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 3(4): replaced, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).

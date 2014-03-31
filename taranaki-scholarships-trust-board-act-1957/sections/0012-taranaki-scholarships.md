@@ -12,15 +12,15 @@
 
 - **(4)** No candidate shall be awarded a Taranaki Scholarship unless, for a continuous period of at least 2 years, he either was enrolled at a school situated within the Provincial District of Taranaki, or was resident in that District and enrolled at a correspondence school established by the Minister of Education, and—
 
-  - **(a)** in the case of a candidate qualified under subsection (3)(a), that period included 31 July in the year in which he sat the examination concerned; or
+  - **(a)** in the case of a candidate qualified under subsection (3)﻿(a), that period included 31 July in the year in which he sat the examination concerned; or
 
-  - **(b)** in the case of a candidate qualified under subsection (3)(b), that period either—
+  - **(b)** in the case of a candidate qualified under subsection (3)﻿(b), that period either—
 
     - **(i)** included 31 July in the year before the year in which he first attended a tertiary institution; or
 
     - **(ii)** if the Board is satisfied that the candidate had good reason for delaying his enrolment at that institution, included 31 July in the year 2 years before the year in which he first attended a tertiary institution.
 
-- **(5)** Notwithstanding subsection (4)(b), where the Board is satisfied that special reasons exist for doing so, it may award a Taranaki Scholarship to a candidate who is qualified under subsection (3)(b) and who for any continuous period of at least 2 years either was enrolled at a secondary school situated in the Provincial District of Taranaki or was resident in that District and enrolled at a correspondence school established by the Minister of Education.
+- **(5)** Notwithstanding subsection (4)﻿(b), where the Board is satisfied that special reasons exist for doing so, it may award a Taranaki Scholarship to a candidate who is qualified under subsection (3)﻿(b) and who for any continuous period of at least 2 years either was enrolled at a secondary school situated in the Provincial District of Taranaki or was resident in that District and enrolled at a correspondence school established by the Minister of Education.
 
 - **(6)** A Taranaki Scholarship is tenable—
 

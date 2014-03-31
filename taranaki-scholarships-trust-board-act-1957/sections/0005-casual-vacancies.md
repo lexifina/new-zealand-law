@@ -25,4 +25,4 @@
 
 ## History
 
-- Section 5(1)(d): replaced, on 10 September 2008, by section 20(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 5(1)﻿(d): replaced, on 10 September 2008, by section 20(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
