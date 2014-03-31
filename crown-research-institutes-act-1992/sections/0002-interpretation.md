@@ -10,6 +10,14 @@ In this Act, unless the context otherwise requires,—
 
 **Crown Research Institute** means a company established as a Crown Research Institute under section 11
 
+**financial statements**, in relation to a Crown Research Institute, means—
+
+- **(a)** group financial statements within the meaning of section 7 of the Financial Reporting Act 2013 for the group comprising the Crown Research Institute and its Crown entity subsidiaries; or
+
+- **(b)** if the Crown Research Institute does not have any Crown entity subsidiaries, financial statements within the meaning of section 6 of the Financial Reporting Act 2013 for the Crown Research Institute
+
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
+
 **multi-parent subsidiary** has the same meaning as in section 10 of the Crown Entities Act 2004
 
 **parent Crown Research Institute** has the same meaning as in section 8 of the Crown Entities Act 2004, with any necessary modifications
@@ -35,6 +43,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *Crown entity subsidiary*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 *Crown Research Institute*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *financial statements*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *multi-parent subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *parent Crown Research Institute*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *parent Crown Research Institute*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).

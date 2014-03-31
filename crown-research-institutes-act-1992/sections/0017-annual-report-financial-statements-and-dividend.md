@@ -1,10 +1,10 @@
-# Section 17: Annual report, accounts, and dividend
+# Section 17: Annual report, financial statements, and dividend
 
 - **(1)** Within 3 months after the end of each financial year of a Crown Research Institute, the board of the Crown Research Institute shall deliver to the shareholding Ministers—
 
   - **(a)** a report of the operations of the Crown Research Institute and those of its Crown entity subsidiaries (if any) during that financial year; and
 
-  - **(b)** audited consolidated financial statements for that financial year consisting of statements of financial position, profit and loss, changes in financial position, and such other statements as may be necessary to show the financial position of the Crown Research Institute and its Crown entity subsidiaries and the financial results of their operations during the financial year; and
+  - **(b)** audited financial statements for that financial year prepared in accordance with generally accepted accounting practice; and
 
   - **(c)** the auditor's report on those financial statements; and
 
@@ -30,8 +30,9 @@
 
 ## History
 
+- Section 17 heading: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 17(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 17(1)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 17(1)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 17(1)(d): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 17(2)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
