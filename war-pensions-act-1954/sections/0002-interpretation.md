@@ -30,6 +30,10 @@
 
   **dependent child**, in relation to a member of the forces or any other person claiming a pension or allowance under this Act, means a child who is being cared for as a member of the family of the member of the forces or other such person
 
+  **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
+
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **member of the Emergency Reserve Corps** means any person who was at any time a member of the Emergency Reserve Corps established under the Emergency Reserve Corps Regulations 1941
@@ -77,6 +81,8 @@
 - Section 2(1) *Department*: substituted, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
 - Section 2(1) *dependant*: substituted, on 15 December 2001, by section 3(1) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Section 2(1) *dependent child*: substituted, on 1 April 1991, by section 2(1) of the War Pensions Amendment Act 1991 (1991 No 2).
+- Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member of the family*: substituted, on 15 December 2001, by section 3(1) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Section 2(1) *member of the forces* second definition: inserted, on 15 December 2001, by section 3(2) of the War Pensions Amendment Act 2001 (2001 No 97).

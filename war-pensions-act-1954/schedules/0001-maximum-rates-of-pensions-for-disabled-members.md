@@ -5,16 +5,16 @@
 |  | *Part 1—Members of forces* |  |
 | --- | --- | --- |
 | 1 | Under section 20— |  |
-|  | in every case | $214.00 a week. |
+|  | in every case | $216.95 a week. |
 | 2 | Under section 23— |  |
-|  | in certain cases of severe disablement (additional pension) | $128.40 a week. |
+|  | in certain cases of severe disablement (additional pension) | $130.17 a week. |
 | 3 | Under section 28— |  |
 |  | clothing allowance (additional pension) as follows— |  |
-|  | aloss of 2 limbs or parts | $22.73 a week. |
-|  | bloss of leg or part | $21.93 a week. |
-|  | closs of arm or part | $15.89 a week. |
-|  | duse of mechanical appliance, etc | $15.89 a week. |
-|  | esoiling of clothing | $15.89 a week. |
+|  | aloss of 2 limbs or parts | $23.04 a week. |
+|  | bloss of leg or part | $22.23 a week. |
+|  | closs of arm or part | $16.11 a week. |
+|  | duse of mechanical appliance, etc | $16.11 a week. |
+|  | esoiling of clothing | $16.11 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 4 | Under section 62— |  |
 |  | the same rates as those specified in Part 1. |  |
@@ -22,19 +22,19 @@
 | 5 | Under section 65— |  |
 |  | the same rates as those specified in Part 1. |  |
 
-> Schedule 1 item 1: amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
+> Schedule 1 item 1: amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
-> Schedule 1 item 2: amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
+> Schedule 1 item 2: amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
-> Schedule 1 item 3(a): amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
+> Schedule 1 item 3(a): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
-> Schedule 1 item 3(b): amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
+> Schedule 1 item 3(b): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
-> Schedule 1 item 3(c): amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
+> Schedule 1 item 3(c): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
-> Schedule 1 item 3(d): amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
+> Schedule 1 item 3(d): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
-> Schedule 1 item 3(e): amended, on 1 April 2013, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
+> Schedule 1 item 3(e): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
 ## History
 

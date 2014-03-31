@@ -81,7 +81,9 @@
 - [Section 18L: Authorised expenditure](sections/0018l-authorised-expenditure.md)
 - [Section 18M: Conditions of grants, awards, and fellowships](sections/0018m-conditions-of-grants-awards-and-fellowships.md)
 - [Section 18N: Money to be paid into bank](sections/0018n-money-to-be-paid-into-bank.md)
-- [Section 18O: Accounts](sections/0018o-accounts.md)
+- [Section 18O: Accounting records must be kept](sections/0018o-accounting-records-must-be-kept.md)
+- [Section 18OA: Financial statements must be prepared](sections/0018oa-financial-statements-must-be-prepared.md)
+- [Section 18OB: Financial statements must be audited](sections/0018ob-financial-statements-must-be-audited.md)
 - [Section 18P: Purposes of Fund declared to be charitable purposes](sections/0018p-purposes-of-fund-declared-to-be-charitable-purposes.md)
 - [Section 18Q: Travelling allowances](sections/0018q-travelling-allowances.md) *(repealed)*
 - [Section 18R: Members of Advisory Board not personally liable](sections/0018r-members-of-advisory-board-not-personally-liable.md)
