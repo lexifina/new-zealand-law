@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 23(4): amended, on 27 November 1970, by section 2(1)(a) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
-- Section 23(4) first proviso: amended, on 27 November 1970, by section 2(1)(b) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
+- Section 23(4): amended, on 27 November 1970, by section 2(1)﻿(a) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
+- Section 23(4) first proviso: amended, on 27 November 1970, by section 2(1)﻿(b) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
 - Section 23(4) second proviso: inserted, on 27 November 1970, by section 2(2) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
 - Section 23(5): amended, on 1 December 1950, by section 4(3) of the Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64).
 - Section 23(6): replaced, on 21 November 1973, by section 2(3) of the Patriotic and Canteen Funds Amendment Act 1973 (1973 No 84).

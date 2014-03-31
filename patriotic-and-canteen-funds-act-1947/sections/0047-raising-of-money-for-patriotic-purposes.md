@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 47(1): amended, on 17 May 2005, by section 18(1)(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 47(1): amended, on 17 May 2005, by section 18(1)(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 47(1): amended, on 17 May 2005, by section 18(1)(c) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 47(1): amended, on 17 May 2005, by section 18(1)﻿(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 47(1): amended, on 17 May 2005, by section 18(1)﻿(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 47(1): amended, on 17 May 2005, by section 18(1)﻿(c) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 47(1): amended, on 1 October 1987, by section 5(1) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 - Section 47(3): amended, on 17 May 2005, by section 18(2) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 47(3): amended, on 1 October 1987, by section 5(1) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).

@@ -10,8 +10,8 @@
 ## History
 
 - Section 42 heading: amended, on 17 May 2005, by section 14(1) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 42(1): amended, on 17 May 2005, by section 14(2)(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 42(1): amended, on 17 May 2005, by section 14(2)(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 42(1): amended, on 17 May 2005, by section 14(2)﻿(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 42(1): amended, on 17 May 2005, by section 14(2)﻿(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 42(1): amended, on 1 October 1987, by section 5(1) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 - Section 42(3): amended, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
 - Section 42(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

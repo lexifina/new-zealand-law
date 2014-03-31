@@ -68,7 +68,10 @@
 - [Section 37: Contracts of any Council](sections/0037-contracts-of-any-council.md)
 - [Section 38: Vesting, management, and investment of property](sections/0038-vesting-management-and-investment-of-property.md)
 - [Section 39: Travelling expenses of members of Councils](sections/0039-travelling-expenses-of-members-of-councils.md)
-- [Section 40: Accounts](sections/0040-accounts.md)
+- [Section 40: Accounting records must be kept](sections/0040-accounting-records-must-be-kept.md)
+- [Section 40A: Financial statements must be prepared](sections/0040a-financial-statements-must-be-prepared.md)
+- [Section 40B: Financial statements must be audited](sections/0040b-financial-statements-must-be-audited.md)
+- [Section 40C: Accounts for money expended or property applied under section 38(2)](sections/0040c-accounts-for-money-expended-or-property-applied-under-section-38-2.md)
 - [Section 41: Annual report to Minister](sections/0041-annual-report-to-minister.md) *(repealed)*
 - [Section 42: Investigation of administration and accounts of provincial Councils](sections/0042-investigation-of-administration-and-accounts-of-provincial-councils.md)
 - [Section 43: Rules](sections/0043-rules.md)

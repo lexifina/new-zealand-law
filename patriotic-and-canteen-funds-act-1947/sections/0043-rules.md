@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 43(1): amended, on 17 May 2005, by section 15(1)(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 43(1)(d): amended, on 17 May 2005, by section 15(1)(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 43(2): amended, on 17 May 2005, by section 15(2)(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 43(2): amended, on 17 May 2005, by section 15(2)(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 43(1): amended, on 17 May 2005, by section 15(1)﻿(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 43(1)﻿(d): amended, on 17 May 2005, by section 15(1)﻿(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 43(2): amended, on 17 May 2005, by section 15(2)﻿(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 43(2): amended, on 17 May 2005, by section 15(2)﻿(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).

@@ -20,10 +20,10 @@
 
 ## History
 
-- Section 34(1): amended, on 17 May 2005, by section 6(1)(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 34(1): amended, on 17 May 2005, by section 6(1)(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 34(2): amended, on 17 May 2005, by section 6(2)(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
-- Section 34(2): amended, on 17 May 2005, by section 6(2)(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(1): amended, on 17 May 2005, by section 6(1)﻿(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(1): amended, on 17 May 2005, by section 6(1)﻿(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(2): amended, on 17 May 2005, by section 6(2)﻿(a) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(2): amended, on 17 May 2005, by section 6(2)﻿(b) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 34(4): amended, on 17 May 2005, by section 6(3) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 34(5): amended, on 17 May 2005, by section 6(4) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 34(6): amended, on 17 May 2005, by section 6(5) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
