@@ -1,11 +1,13 @@
 # Section 15: Annual report
 
-- **(1)** As soon as practicable after the end of each financial year the Board shall furnish to the Minister a report of its operations and proceedings during that year, together with a copy of its statement of account for that year with the report of the Auditor-General thereon.
+- **(1)** As soon as practicable after the end of each financial year, the Board must provide to the Minister a report of its operations and proceedings during that year, together with a copy of its financial statements for that year with the audit report on those statements.
 
-- **(2)** A copy of the annual report and of the statement of account with the report of the Auditor-General thereon shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+- **(2)** The Minister must present a copy of the report, the financial statements, and the audit report to the House of Representatives—
+
+  - **(a)** not later than 10 working days after the Minister receives those documents; or
+
+  - **(b)** if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
 ## History
 
-- Section 15: inserted, on 12 September 1974, by section 4(1) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1974 (1974 No 52).
-- Section 15(1): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 15(2): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 15: replaced, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

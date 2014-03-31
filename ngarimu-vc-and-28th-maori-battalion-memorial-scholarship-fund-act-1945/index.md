@@ -18,5 +18,6 @@
 - [Section 11: Local authorities and others may contribute to Fund](sections/0011-local-authorities-and-others-may-contribute-to-fund.md)
 - [Section 12: Travelling expenses of Board](sections/0012-travelling-expenses-of-board.md)
 - [Section 13: Members of Board not personally liable](sections/0013-members-of-board-not-personally-liable.md)
-- [Section 14: Statement of account](sections/0014-statement-of-account.md)
+- [Section 14: Financial statements must be prepared](sections/0014-financial-statements-must-be-prepared.md)
+- [Section 14A: Financial statements must be audited](sections/0014a-financial-statements-must-be-audited.md)
 - [Section 15: Annual report](sections/0015-annual-report.md)
