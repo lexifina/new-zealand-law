@@ -9,7 +9,8 @@ This is a reprint of the Building Societies Act 1965 that incorporates all the a
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -20,17 +21,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
-Criminal Procedure Act 2011 (2011 No 81): section 413
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 5–15
 
-Auditor Regulation Act 2011 (2011 No 21): section 82
+Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Property Law Act 2007 (2007 No 91): section 364(1)
 
 Building Societies Amendment Act 2007
-
-Building Societies Amendment Act 2004
 
 Gambling Act 2003 (2003 No 51): section 374
 
@@ -47,8 +46,6 @@ Income Tax Act 1994 (1994 No 164): section YB 1
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
 Building Societies Amendment Act 1993
-
-Financial Reporting Act 1993 (1993 No 106): section 49
 
 Building Societies Amendment Act 1989 (1989 No 111)
 

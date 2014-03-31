@@ -196,6 +196,8 @@
 
 ### Part 7: Management and administration
 
+> Heading: replaced, on 1 April 2014, by section 6 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
 
 *Registered office*
 
@@ -230,24 +232,24 @@
 
 - [Section 89: Office management](sections/0089-office-management.md)
 
-*Accounts and audit*
+*Accounting records and financial reporting*
 
-- [Section 90: Accounts](sections/0090-accounts.md)
-- [Section 91: Annual financial statements](sections/0091-annual-financial-statements.md)
-- [Section 91A: Summary financial statements](sections/0091a-summary-financial-statements.md)
-- [Section 92: Half-yearly financial statements](sections/0092-half-yearly-financial-statements.md)
-- [Section 93: Form and content of financial statements](sections/0093-form-and-content-of-financial-statements.md)
-- [Section 94: Offences under sections 90 to 93](sections/0094-offences-under-sections-90-to-93.md)
-- [Section 95: Signing of financial statements](sections/0095-signing-of-financial-statements.md)
-- [Section 96: Documents required to be annexed to statements of financial position](sections/0096-documents-required-to-be-annexed-to-statements-of-financial-position.md)
-- [Section 97: Directors' report](sections/0097-directors-report.md)
-- [Section 97A: Distribution of copies of financial statements and reports](sections/0097a-distribution-of-copies-of-financial-statements-and-reports.md)
-- [Section 97B: Election to receive summary financial statements](sections/0097b-election-to-receive-summary-financial-statements.md)
+- [Section 90: Accounting records must be kept](sections/0090-accounting-records-must-be-kept.md)
+- [Section 91: Financial reporting](sections/0091-financial-reporting.md)
+- [Section 91A: Summary financial statements](sections/0091a-summary-financial-statements.md) *(repealed)*
+- [Section 92: Half-yearly financial statements must be prepared](sections/0092-half-yearly-financial-statements-must-be-prepared.md)
+- [Section 93: Form and content of financial statements](sections/0093-form-and-content-of-financial-statements.md) *(repealed)*
+- [Section 94: Offences under sections 90 to 93](sections/0094-offences-under-sections-90-to-93.md) *(repealed)*
+- [Section 95: Directors' report](sections/0095-directors-report.md)
+- [Section 96: Distribution of copies of financial statements and reports](sections/0096-distribution-of-copies-of-financial-statements-and-reports.md)
+- [Section 97: Depositors and members entitled to be supplied with copy of financial statements](sections/0097-depositors-and-members-entitled-to-be-supplied-with-copy-of-financial.md)
+- [Section 97A: Offences relating to laying financial statements before annual general meeting, half-yearly financial statements, directors' report, and distribution of financial statements](sections/0097a-offences-relating-to-laying-financial-statements-before-annual-general.md)
+- [Section 97B: Election to receive summary financial statements](sections/0097b-election-to-receive-summary-financial-statements.md) *(repealed)*
 - [Section 98: Appointment of auditors](sections/0098-appointment-of-auditors.md)
 - [Section 99: Resolutions as to appointment and removal of auditors](sections/0099-resolutions-as-to-appointment-and-removal-of-auditors.md)
-- [Section 100: Disqualifications for appointment as auditor](sections/0100-disqualifications-for-appointment-as-auditor.md)
-- [Section 101: Auditors' report, right of access to books, and right to attend meetings](sections/0101-auditors-report-right-of-access-to-books-and-right-to-attend-meetings.md)
-- [Section 102: Accounts of groups in terminating society](sections/0102-accounts-of-groups-in-terminating-society.md)
+- [Section 100: Qualifications of auditors and access to information](sections/0100-qualifications-of-auditors-and-access-to-information.md)
+- [Section 101: Auditors' report and right to attend meetings](sections/0101-auditors-report-and-right-to-attend-meetings.md)
+- [Section 102: Accounts of groups in terminating society](sections/0102-accounts-of-groups-in-terminating-society.md) *(repealed)*
 
 *Annual return*
 

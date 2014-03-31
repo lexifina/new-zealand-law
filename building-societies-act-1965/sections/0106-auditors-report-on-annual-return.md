@@ -10,4 +10,8 @@
 
   - **(b)** whether the annual return gives a true and fair view of the matters to which it is to be addressed, other than those with which the auditors, by virtue of regulations made under this Act, are not required to deal:
 
-  - **(c)** whether the annual return is in agreement with the books of account and records of the society.
+  - **(c)** whether the annual return is in agreement with the accounting and other records of the society.
+
+## History
+
+- Section 106(3)(c): amended, on 1 April 2014, by section 12 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

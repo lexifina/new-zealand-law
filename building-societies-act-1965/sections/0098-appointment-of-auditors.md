@@ -2,13 +2,9 @@
 
 - **(1)** Every society shall at each annual general meeting appoint an auditor or auditors to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
 
-- **(2)** The appointment of a partnership by the firm name to be the auditors of a society shall be taken to be the appointment of all the persons who are partners in the firm from time to time.
+- **(2)**
 
-- **(2A)** However, if the society is an issuer (within the meaning of section 4 of the Financial Reporting Act 1993),—
-
-  - **(a)** a partnership appointed by its firm name to be the auditors of the society must be a registered audit firm; and
-
-  - **(b)** the appointment of a registered audit firm by its firm name to be the auditors of the society is to be taken to be the appointment of all the partners in the firm, from time to time, who are licensed auditors.
+- **(2A)**
 
 - **(3)** At any annual general meeting a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
 
@@ -32,5 +28,5 @@
 
 ## History
 
-- Section 98(2): amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 98(2A): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 98(2): repealed, on 1 April 2014, by section 8 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 98(2A): repealed, on 1 April 2014, by section 8 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

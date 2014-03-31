@@ -6,6 +6,8 @@
 
   **annual return** means the annual return required to be made by a society pursuant to section 103
 
+  **applicable auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
   **board of directors**, in relation to a society managed by a committee of management, means that committee
 
   **bonus ballot** means a ballot, held by or on behalf of a society, of eligible bonus balloting shares for the purpose of ascertaining which of the holders of those shares are entitled to receive any prizes arising in respect of those shares
@@ -22,9 +24,13 @@
 
   **disposition**, in relation to any land, means any disposition of that land *inter vivos*, and includes the grant of a lease or underlease; and **acquisition** has a corresponding meaning
 
-  **financial year**, in relation to any society, means the period in respect of which any revenue and appropriation account of the society laid before it at the annual general meeting is made up, whether that period is a year or not
+  **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
+  **financial year**, in relation to a society, means a year ending on a balance date of the society (within the meaning of section 41 of the Financial Reporting Act 2013), and if, as a result of the date of the incorporation of the society or a change of the balance date of the society, the period ending on that date is longer or shorter than a year, that longer or shorter period is a financial year
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
   **instrument** includes—
 
@@ -43,8 +49,6 @@
     - **(ii)** a deferred payment licence (within the meaning of section 2 of the Land Act 1948)
 
   **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
-
-  **licensed auditor** has the same meaning as in section 6 of the Auditor Regulation Act 2011
 
   **member**, in relation to a society, includes—
 
@@ -72,8 +76,6 @@
 
   **purchase price**, in respect of any leasehold estate in land, means any sum payable as the consideration, or as part of the consideration, for the grant or assignment of the lease
 
-  **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
-
   **registered valuer** means a valuer for the time being registered under the Valuers Act 1948
 
   **Registrar** means the Registrar of Building Societies under this Act
@@ -99,12 +101,16 @@
 ## History
 
 - Section 2: replaced, on 1 September 1987, by section 2 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 2(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *appropriate District Registrar of Companies*: repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *financial year*: replaced, on 1 April 2014, by section 5(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *land*: replaced, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 2(1) *licensed auditor*: inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2(1) *licensed auditor*: repealed, on 1 April 2014, by section 5(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 2(1) *registered audit firm*: inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 2(1) *registered audit firm*: repealed, on 1 April 2014, by section 5(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *security*: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
