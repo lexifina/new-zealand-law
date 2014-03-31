@@ -7,3 +7,7 @@
 - **(3)** To the extent that it is not previously brought into force under subsection (1) or (2), the rest of this Act comes into force on 1 April 2017.
 
 - **(4)** In this section, **provision** includes any item, or any part of an item, in the Schedule.
+
+## History
+
+- Section 2(2): sections 6–9, 10, 11, 13, 35, 37–39, 41, 42(1)–(3), 43–47, 49, 52, 53, 58, 61(2)–(10), 42(4) (other than as far as it relates to new subsection (1A)), 62, 64, 65, 66(1), 67–69, 70(1), (4), and (6), 71, 150 (but only for the purpose of the items that are coming into force under paragraph (f)), and items in the Schedule brought into force, on 1 April 2014, by clause 3 of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).

@@ -92,12 +92,6 @@ Section 15A(1): omit superannuation scheme which is registered under the Superan
 
 Definition of **director** in section 6(1): omit section 2 of the Securities Act 1978 and substitute section 6(1) of the Financial Markets Conduct Act 2013.
 
-Paragraph (b) of the definition of **issuer audit** in section 6(1): repeal and substitute:
-
-- **(b)** includes any audit or review required to be carried out under the Financial Markets Conduct Act 2013 or the Securities Act 1978, or regulations made or exemptions granted under either of those Acts, by a qualified auditor (within the meaning of either of those Acts); but
-
-.
-
 Insert after section 10:
 
 ## 10A: Licence and registration requirements do not apply if FMA exemption applies
@@ -589,94 +583,6 @@ Section 5(3): repeal.
 Section 8: repeal.
 
 Section 9A: repeal.
-
-### Financial Reporting Act 1993 (1993 No 106)
-
-Paragraph (a) of the Long Title: omit *issuers of securities to the public* and substitute *certain issuers of financial products*.
-
-Paragraph (e) of the definition of **director** in section 2(1): repeal.
-
-Definition of **equity security** in section 2(1): repeal and substitute:
-
-**equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
-
-Section 2(1): insert in their appropriate alphabetical order:
-
-**financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
-
-**manager**, in relation to a registered scheme, has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
-
-**registered scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
-
-**regulated offer** has the same meaning as in section 41 of the Financial Markets Conduct Act 2013
-
-.
-
-Definition of **security** in section 2(1): repeal.
-
-Paragraphs (a) to (b) of the definition of **issuer** in section 4(1): repeal and substitute:
-
-- **(a)** every person who is an issuer of financial products that are, or have been, offered under a regulated offer (where issuer in this paragraph has the same meaning as in section 11 of the Financial Markets Conduct Act 2013):
-
-- **(b)** every person who is a manager of a registered scheme:
-
-.
-
-Paragraph (c) of the definition of **issuer** in section 4(1): repeal and substitute:
-
-- **(c)** every listed issuer that has financial products quoted on a licensed market (where listed issuer, quoted, and licensed market have the same meanings as in section 6(1) of the Financial Markets Conduct Act 2013):
-
-- **(ca)** every registered bank (within the meaning of section 2(1) of the Reserve Bank of New Zealand Act 1989):
-
-.
-
-Section 4(2) to (4): repeal and substitute:
-
-- **(2)** If an offer of financial products would require disclosure under Part 3 of the Financial Markets Conduct Act 2013 but for an exemption granted by the FMA under that Act, the person who is the issuer of the financial products under the offer for the purposes of that Act must be treated as being an issuer under subsection (1)(a) by virtue of that offer unless the exemption contains a statement that this subsection does not apply.
-
-- **(3)** In subsection (1)(a), a reference to financial products must be taken to be a reference to financial products that have not been cancelled, redeemed, forfeited, or in respect of which obligations owing under them have not been discharged.
-
-Section 4A(1)(b): repeal and substitute:
-
-- **(b)** the conduit issuer raises an amount of money by the issue of financial products under a regulated offer; and
-
-.
-
-Section 9A(1) to (3): repeal and substitute:
-
-- **(1)** For the purposes of this Act, a requirement on the directors of an issuer of financial products in relation to a registered scheme (other than a scheme to which subsection (2) applies) to prepare and register financial statements must be construed as including a requirement to prepare and register (in addition to financial statements in respect of the issuer itself),—
-
-  - **(a)** if the liabilities of the issuer and the scheme are not limited to a particular group of assets (a **separate fund**), financial statements in respect of the scheme; or
-
-  - **(b)** if the liabilities of the issuer or the scheme are limited to a separate fund, financial statements in respect of both the scheme and that fund.
-
-- **(2)** For the purposes of this Act, a requirement on the trustees of a restricted scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) to prepare and register financial statements must be construed as a requirement to prepare and register,—
-
-  - **(a)** if the liabilities of the trustees and the scheme are not limited to a separate fund, financial statements in respect of the scheme; or
-
-  - **(b)** if the liabilities of the trustees or the scheme are limited to a separate fund, financial statements in respect of both the scheme and that fund.
-
-Section 15(3): repeal.
-
-Section 18(1A): repeal and substitute:
-
-- **(1A)** Any financial statements to which subsection (1) applies and that are required for the purposes of this Act may also contain or be accompanied by financial statements, and any auditor's report on those statements, that are required for the purposes of a product disclosure statement, or register entry, under the Financial Markets Conduct Act 2013.
-
-Section 34B: insert after subsection (3):
-
-- **(3A)** Nothing in this Act prevents—
-
-  - **(a)** different tiers of financial reporting from applying in respect of different classes of issuers:
-
-  - **(b)** the tier of financial reporting that applies in respect of the financial statements of an issuer of managed investment products from being different from the tier of financial reporting that applies in respect of the financial statements of a scheme or separate fund referred to in section 9A(1).
-
-Section 35A(2)(a): repeal and substitute:
-
-- **(a)** the exemption would not cause significant detriment to subscribers for the financial products of the issuer in New Zealand, having regard to the financial reporting requirements that must be complied with in relation to the issuer under the law in force in the country where the issuer is incorporated or constituted; and
-
-.
 
 ### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
@@ -2196,5 +2102,7 @@ The trustee company is not required to make ongoing disclosure in respect of a q
 - **(a)** Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act, a product disclosure statement was given; or
 
 - **(b)** sections 33 and 37A of the Securities Act 1978 and regulations made under that Act, an investment statement was issued.
+
+> Schedule: amended, on 1 April 2014, by section 62 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 .
