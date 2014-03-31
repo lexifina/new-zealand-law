@@ -1,6 +1,6 @@
 # Section 95: Seizure and forfeiture of property
 
-- **(1)** Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in section 94(1)(f), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in section 93(5), if he has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act.
+- **(1)** Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in section 94(1)(f), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in section 93(5), if he or she has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act.
 
 - **(2)** If no proceedings are taken in respect of that offence within 6 months after that seizure, or if in proceedings taken within that period the charge is dismissed, then, despite subpart 6 of Part 4 of the Search and Surveillance Act 2012,—
 
@@ -26,13 +26,13 @@
 
   - **(c)** in the case of any other property, it shall be deemed to be forfeited to the administering body, or to the Crown if there is no administering body, and shall be disposed of as the administering body or, if there is no administering body, the Commissioner, directs.
 
-- **(4)** Where any person is convicted of an offence against this Act, the court may order that any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, taken by the defendant in the course of committing the offence and still in his possession or in the possession of any other person on his behalf shall—
+- **(4)** Where any person is convicted of an offence against this Act, the court may order that any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, taken by the defendant in the course of committing the offence and still in his or her possession or in the possession of any other person on his or her behalf shall—
 
-  - **(a)** in the case of any protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, be forfeited to the Crown, and the property shall be deemed to be forfeited to the Crown accordingly and shall forthwith be delivered to the Director-General by the defendant or person holding it on his behalf, and shall be dealt with pursuant to the Wildlife Act 1953:
+  - **(a)** in the case of any protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, be forfeited to the Crown, and the property shall be deemed to be forfeited to the Crown accordingly and shall forthwith be delivered to the Director-General by the defendant or person holding it on his or her behalf, and shall be dealt with pursuant to the Wildlife Act 1953:
 
-  - **(b)** in the case of any other property, be forfeited to the administering body, or to the Crown if there is no administering body, and the property shall be deemed to be forfeited to the administering body or to the Crown, as the case may be, accordingly, and shall forthwith be delivered to the administering body, or, if there is no administering body, to the Commissioner, by the defendant or person holding it on his behalf, and shall be disposed of as the administering body or the Commissioner directs.
+  - **(b)** in the case of any other property, be forfeited to the administering body, or to the Crown if there is no administering body, and the property shall be deemed to be forfeited to the administering body or to the Crown, as the case may be, accordingly, and shall forthwith be delivered to the administering body, or, if there is no administering body, to the Commissioner, by the defendant or person holding it on his or her behalf, and shall be disposed of as the administering body or the Commissioner directs.
 
-- **(5)** All buildings, signs, hoardings, or apparatus erected on any reserve without the consent in writing of the Minister or the administering body shall be deemed to be forfeited to the Crown or, as the case may be, the administering body, and shall be disposed of by the Commissioner or that body in such manner as he or it thinks fit.
+- **(5)** All buildings, signs, hoardings, or apparatus erected on any reserve without the consent in writing of the Minister or the administering body shall be deemed to be forfeited to the Crown or, as the case may be, the administering body, and shall be disposed of by the Commissioner or that body in such manner as he or she or it thinks fit.
 
 - **(6)** Any firearm, trap, net, or other like object found illegally in the possession of any person in any reserve, and any tool or instrument or other equipment found in the possession of any person in any reserve and used in committing an offence in the reserve may be seized by any officer (within the meaning of section 93(5)).
 

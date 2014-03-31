@@ -1,6 +1,6 @@
 # Section 54: Leasing powers in respect of recreation reserves (except farming, grazing, or afforestation leases)
 
-- **(1)** With the prior consent of the Minister, the administering body, in the case of a recreation reserve that is vested in the administering body, may from time to time, in the exercise of its functions under section 40, may from time to time, to the extent necessary to give effect to the principles set out in section 17,—
+- **(1)** With the prior consent of the Minister, the administering body, in the case of a recreation reserve that is vested in the administering body, may from time to time, in the exercise of its functions under section 40, to the extent necessary to give effect to the principles set out in section 17,—
 
   - **(a)** lease to any person, body, voluntary organisation, or society (whether incorporated or not) any area set apart under section 53(1)(h) for baths, a camping ground, a parking or mooring place, or other facilities for public recreation or enjoyment.
     The lease—
@@ -11,7 +11,7 @@
 
   - **(b)** lease to any voluntary organisation part of the reserve for the erection of stands, pavilions, gymnasiums, and, subject to sections 44 and 45, other buildings and structures associated with and necessary for the use of the reserve for outdoor sports, games, or other recreational activities, or lease to any voluntary organisation any such stands, pavilions, gymnasiums, and, subject to section 44, other buildings or structures already on the reserve, which lease shall be subject to the further provisions set out in Schedule 1 relating to leases of recreation reserves issued pursuant to this paragraph:
 
-    provided that a lease granted by the administering body may, with the prior consent of the Minister given on the ground that he considers it to be in the public interest, permit the erection of buildings and structures for sports, games, or public recreation not directly associated with outdoor recreation:
+    provided that a lease granted by the administering body may, with the prior consent of the Minister given on the ground that he or she considers it to be in the public interest, permit the erection of buildings and structures for sports, games, or public recreation not directly associated with outdoor recreation:
 
   - **(c)** lease to any voluntary organisation the whole or part of the reserve for the playing of any outdoor sport, games, or other recreational activity where the preparation and maintenance of the area for such sport, games, or other recreational activity requires the voluntary organisation to spend a sum of money that in the opinion of the administering body is substantial.
     The lease shall be subject to the further provisions set out in Schedule 1 relating to leases of recreation reserves issued pursuant to this paragraph:
@@ -50,11 +50,11 @@
 - Section 54(1)(b) proviso: amended, on 1 July 1996, by section 8(1)(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(1)(c): amended, on 1 July 1996, by section 8(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(1A): inserted, on 1 January 1980, by section 17 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 54(1A)(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 54(1A)(b): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 54(1A)(a): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 54(1A)(b): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 54(2): amended, on 1 July 1996, by section 8(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(2A): inserted, on 1 January 1980, by section 18(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 54(2A)(a): amended, on 1 July 1996, by section 8(1)(d) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 54(2A)(b): substituted, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
+- Section 54(2A)(b): replaced, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
 - Section 54(2A)(b): amended, on 1 August 2003, by section 99 of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 54(3): repealed, on 1 January 1980, by section 20(2) of the Reserves Amendment Act 1979 (1979 No 63).

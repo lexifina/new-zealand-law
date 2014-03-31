@@ -32,5 +32,5 @@
 ## History
 
 - Section 77(1): amended, on 1 January 1980, by section 22 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 77(1) proviso: substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 77(5): substituted, on 25 November 1994, by section 5 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 77(1) proviso: replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 77(5): replaced, on 25 November 1994, by section 5 of the Reserves Amendment Act 1994 (1994 No 110).

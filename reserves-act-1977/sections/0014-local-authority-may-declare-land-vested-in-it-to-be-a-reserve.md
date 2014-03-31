@@ -8,10 +8,10 @@
 
 - **(3)** A copy of the resolution shall be forwarded to the Commissioner for transmission to the Minister, together with all objections (if any) received as aforesaid and the comments of the local authority thereon.
 
-- **(4)** The Minister shall consider the resolution and such objections (if any) as have been received by the local authority and the comments of the local authority thereon, and shall then in his discretion either cause the resolution to be gazetted or refuse to do so.
+- **(4)** The Minister shall consider the resolution and such objections (if any) as have been received by the local authority and the comments of the local authority thereon, and shall then in his or her discretion either cause the resolution to be gazetted or refuse to do so.
 
 - **(5)** No resolution under this section shall have any force or effect until it is gazetted as aforesaid.
 
 ## History
 
-- Section 14(2) proviso: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 14(2) proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

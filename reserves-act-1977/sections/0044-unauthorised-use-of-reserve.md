@@ -12,7 +12,7 @@
 
   - **(d)** in a government purpose reserve or local purpose reserve, where living or sleeping accommodation is necessary because of the purposes specified in the classification of the reserve; or
 
-  - **(e)** in areas defined on management plans prepared under section 41 and for the time being in force; or
+  - **(e)** in areas defined on management plans prepared under section 41 and for the time being in force.
 
   - **(f)**
 

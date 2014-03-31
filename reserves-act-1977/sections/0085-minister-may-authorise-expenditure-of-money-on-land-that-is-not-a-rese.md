@@ -6,7 +6,7 @@
 
   - **(b)** agrees either—
 
-    - **(i)** to permit the land to be used for any of the purposes defined in the classification of reserves in section 16 on such terms and conditions as have been agreed on between himself and the administering body or, as the case may be, the Minister; or
+    - **(i)** to permit the land to be used for any of the purposes defined in the classification of reserves in section 16 on such terms and conditions as have been agreed on between himself or herself and the administering body or, as the case may be, the Minister; or
 
     - **(ii)** to co-operate in a scheme for the preservation or restoration of the character or amenity of a district or an environment.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 85(2): substituted, on 1 January 1980, by section 23 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 85(2): replaced, on 1 January 1980, by section 23 of the Reserves Amendment Act 1979 (1979 No 63).

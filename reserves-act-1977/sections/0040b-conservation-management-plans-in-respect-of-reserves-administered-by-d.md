@@ -25,4 +25,4 @@
 ## History
 
 - Section 40B: inserted, on 10 April 1990, by section 96 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40B(8): substituted, on 22 June 1993, by section 2 of the Reserves Amendment Act (No 2) 1993 (1993 No 42).
+- Section 40B(8): replaced, on 22 June 1993, by section 2 of the Reserves Amendment Act (No 2) 1993 (1993 No 42).

@@ -36,9 +36,9 @@
 
   - **(g)** with the prior consent of the Minister, set apart and use any part of the reserve as sites for residences for officers or servants of the administering body or for rangers, and for other buildings and structures necessary for the proper and beneficial management, administration, and control of the reserve, and for the protection, maintenance, and well-being of the reserve.
 
-- **(3)** The Minister shall not give his consent under any provision of paragraphs (d) to (g) of subsection (2), unless he is satisfied that the facilities or amenities or buildings or structures referred to in that provision are necessary for the purposes specified in the relevant paragraph and cannot readily be provided outside and in close proximity to the reserve.
+- **(3)** The Minister shall not give his or her consent under any provision of paragraphs (d) to (g) of subsection (2), unless he or she is satisfied that the facilities or amenities or buildings or structures referred to in that provision are necessary for the purposes specified in the relevant paragraph and cannot readily be provided outside and in close proximity to the reserve.
 
 ## History
 
-- Section 55(1)(d) first proviso: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 55(1)(d) first proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 55(2)(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

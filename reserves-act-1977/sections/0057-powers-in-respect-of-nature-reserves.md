@@ -4,7 +4,7 @@
 
 - **(2)** The Minister or the administering body of any nature reserve authorised by the Minister may, by notice in the *Gazette*, declare that access to all or part of any nature reserve in the North Island, South Island, Stewart Island, or Chatham Island (but not any other island of the Chatham group) is permitted without a permit during such times or periods as are specified in the notice, and subject to any other conditions that are specified in the notice.
 
-- **(3)** The Minister or the administering body of any nature reserve authorised by the Minister may, where he considers it necessary for the purposes specified in section 20(1), by notice in the *Gazette*, prohibit the anchoring or mooring of boats within a specified area not more than half a nautical mile of the shore of any island that is wholly or principally a nature reserve, otherwise than in accordance with a permit granted under subsection (7).
+- **(3)** The Minister or the administering body of any nature reserve authorised by the Minister may, where he or she considers it necessary for the purposes specified in section 20(1), by notice in the *Gazette*, prohibit the anchoring or mooring of boats within a specified area not more than half a nautical mile of the shore of any island that is wholly or principally a nature reserve, otherwise than in accordance with a permit granted under subsection (7).
 
 - **(4)** No notice given under subsection (3) shall specify any area that is within a marine reserve constituted under the Marine Reserves Act 1971.
 
@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 57: substituted, on 27 December 1983, by section 6(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 57: replaced, on 27 December 1983, by section 6(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 57(5): amended, on 1 October 2002, by section 5(3) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
 - Section 57(8): amended, on 10 April 1990, by section 100 of the Conservation Law Reform Act 1990 (1990 No 31).

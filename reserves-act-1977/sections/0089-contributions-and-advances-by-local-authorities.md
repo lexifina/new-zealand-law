@@ -4,7 +4,7 @@
 
   - **(a)** any local authority is the administering body of any reserve; or
 
-  - **(b)** any member of a local authority is by virtue of his office a member of the administering body of any reserve; or
+  - **(b)** any member of a local authority is by virtue of his or her office a member of the administering body of any reserve; or
 
   - **(c)** any reserve is generally used by the inhabitants of the district of a local authority,—
 

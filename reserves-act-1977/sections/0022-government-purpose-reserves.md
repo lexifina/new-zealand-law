@@ -4,7 +4,7 @@
 
 - **(2)** For the avoidance of doubt, and without limiting the purposes for which a government purpose reserve may be classified, it is hereby declared that a reserve may be classified as a government purpose reserve for wildlife management or for other specified wildlife purposes.
 
-- **(3)** Where any Minister of the Crown other than the Minister of Conservation is appointed to control and manage any government purpose reserve or any part thereof, the reserve or that part, as the case may be, may by that notice be made subject to the provisions of any other Act or Acts administered by the first-mentioned Minister in addition to being subject to this Act, but shall remain a reserve, and that Minister may expend out of the money appropriated by Parliament in respect of the administration of that other Act such sum or sums as he thinks fit on the maintenance and improvement and development of the reserve.
+- **(3)** Where any Minister of the Crown other than the Minister of Conservation is appointed to control and manage any government purpose reserve or any part thereof, the reserve or that part, as the case may be, may by that notice be made subject to the provisions of any other Act or Acts administered by the first-mentioned Minister in addition to being subject to this Act, but shall remain a reserve, and that Minister may expend out of the money appropriated by Parliament in respect of the administration of that other Act such sum or sums as he or she thinks fit on the maintenance and improvement and development of the reserve.
 
 - **(4)** It is hereby further declared that, having regard to the general purpose specified in subsection (1), every government purpose reserve shall be so administered and maintained under the appropriate provisions of this Act that—
 
@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 22(1): substituted, on 1 January 1980, by section 5 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 22(1): replaced, on 1 January 1980, by section 5 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 22(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 22(4)(a) proviso: amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
 - Section 22(5): amended, on 23 September 1981, by section 3(3) of the Reserves Amendment Act 1981 (1981 No 30).

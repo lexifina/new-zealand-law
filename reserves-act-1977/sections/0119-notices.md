@@ -23,11 +23,11 @@
     provided also that where under this subsection a notification is required to be published in a newspaper circulating in the area in which the reserve or proposed reserve is situated and there is no such newspaper, the notification shall be published once in the *Gazette*.
 
 - **(2)** Subject, in relation to Maori land owned in multiple ownership, to section 181 of Te Ture Whenua Maori Act 1993, a notice required by this Act to be given to any person may be sent by registered post to the last-known place of abode or business of that person, and shall be deemed to have been delivered when in the ordinary course of post it would be delivered.
-  If any such person is absent from New Zealand, the notice may be sent to his agent, and, if he has no known agent, the notice may be given to him by publishing it in a newspaper circulating in the district in which the land the subject matter of the notice is situated.
+  If any such person is absent from New Zealand, the notice may be sent to his or her agent, and, if he or she has no known agent, the notice may be given to him or her by publishing it in a newspaper circulating in the district in which the land the subject matter of the notice is situated.
 
 - **(3)** Every notice by the Minister under this Act shall come into force on the day of the date thereof or on such later date as may be specified in the notice.
 
 ## History
 
-- Section 119(1): substituted, on 1 January 1980, by section 27 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 119(1): replaced, on 1 January 1980, by section 27 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 119(2): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

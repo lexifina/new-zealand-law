@@ -24,7 +24,7 @@
 
   - **(e)** purchased out of money paid out of the Land for Settlements Account in accordance with section 14(2) of the Land Subdivision in Counties Act 1946; or
 
-  - **(f)** created under Part 20 of the Local Government Act 1974:
+  - **(f)** created under Part 20 of the Local Government Act 1974; or
 
   - **(g)** created under Part 10 of the Resource Management Act 1991—
 
@@ -134,10 +134,10 @@
 
 ## History
 
-- Section 16: substituted (with effect on 1 April 1978), on 1 January 1980, by section 4(1) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 16(2): substituted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 16: replaced (with effect on 1 April 1978), on 1 January 1980, by section 4(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 16(2): replaced, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2A): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 16(2A)(g): added, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 16(2A)(g): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 16(2B): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2C): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2D): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
@@ -145,9 +145,9 @@
 - Section 16(2F): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2G): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2H): inserted, on 13 March 1996, by section 3(1) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 16(5)(b): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 16(5)(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 16(5)(c): amended, on 13 March 1996, by section 3(2) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 16(5)(d): added, on 13 March 1996, by section 3(2) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 16(5)(d): inserted, on 13 March 1996, by section 3(2) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(8): amended, on 27 December 1983, by section 3(2) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(10): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 16(10A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).

@@ -6,7 +6,7 @@
 
   provided that, notwithstanding anything to the contrary in section 66 of the Land Transfer Act 1952, a memorial of variation of any lease in respect of which a certificate of title has been issued under that section shall be entered on all relevant instruments and on that certificate of title, which shall have full validity, subject to that variation.
 
-- **(3)** If the interest of the lessee or licensee is at the time of registration of the memorandum of variation subject to a mortgage, the memorandum shall not be binding on the mortgagee unless he has consented in writing thereto in the memorandum.
+- **(3)** If the interest of the lessee or licensee is at the time of registration of the memorandum of variation subject to a mortgage, the memorandum shall not be binding on the mortgagee unless he or she has consented in writing thereto in the memorandum.
 
 - **(4)** Nothing in the foregoing provisions of this section shall apply with respect to any lease over any government purpose reserve for railway purposes, and the appropriate provisions of the New Zealand Railways Corporation Act 1981 shall apply with respect to variations of such leases.
 
@@ -18,4 +18,4 @@
 - Section 114(1): amended, on 1 July 1996, by section 17(1)(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(2): amended, on 1 July 1996, by section 17(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(4): amended, on 1 April 1982, pursuant to section 120(1) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
-- Section 114(5): added, on 1 July 1996, by section 17(2) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 114(5): inserted, on 1 July 1996, by section 17(2) of the Reserves Amendment Act 1996 (1996 No 3).

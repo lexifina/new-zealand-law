@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 48: substituted, on 1 July 1996, by section 6(1) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 48: replaced, on 1 July 1996, by section 6(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 48(1)(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).

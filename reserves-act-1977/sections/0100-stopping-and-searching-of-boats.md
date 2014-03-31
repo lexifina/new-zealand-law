@@ -1,18 +1,18 @@
 # Section 100: Stopping and searching of boats
 
-- **(1)** Any officer who has good cause to suspect that an offence against this Act or any regulations made under section 123 or any bylaw made under section 106 has been committed on or from or in respect of any boat or by any person on any boat, he may, while that boat is within the territorial sea of New Zealand (as defined in section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977),—
+- **(1)** Any officer who has good cause to suspect that an offence against this Act or any regulations made under section 123 or any bylaw made under section 106 has been committed on or from or in respect of any boat or by any person on any boat, he or she may, while that boat is within the territorial sea of New Zealand (as defined in section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977),—
 
   - **(a)** stop, board, and search the boat; and
 
-  - **(b)** inspect, seize, and detain any specimens of flora or fauna or rock mineral or soil or protected New Zealand objects on board which he has good cause to suspect of having been taken from a reserve; and
+  - **(b)** inspect, seize, and detain any specimens of flora or fauna or rock mineral or soil or protected New Zealand objects on board which he or she has good cause to suspect of having been taken from a reserve; and
 
-  - **(c)** arrest without warrant any person whom he has good cause to suspect of having committed such an offence.
+  - **(c)** arrest without warrant any person whom he or she has good cause to suspect of having committed such an offence.
 
 - **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of any entry, search, or seizure conducted under this section.
 
-- **(3)** The production by any officer referred to in paragraph (b) or paragraph (c) or paragraph (d) of subsection (7) of his warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
+- **(3)** The production by any officer referred to in paragraph (b) or paragraph (c) or paragraph (d) of subsection (7) of his or her warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
 
-- **(4)** Where an officer arrests any person under subsection (1)(c), he shall cause that person to be brought before a court as soon as possible, to be dealt with according to law.
+- **(4)** Where an officer arrests any person under subsection (1)(c), he or she shall cause that person to be brought before a court as soon as possible, to be dealt with according to law.
 
 - **(5)** Without limiting the provisions of section 98, any person who in any way prevents or hinders any officer or any assistant of any officer in exercising any power conferred by this section commits an offence against this Act.
 

@@ -24,11 +24,11 @@
 
   - **(e)** grant the exclusive use of the reserve or any part thereof on any 1 or more of the days provided for in paragraph (d), but not for more than 6 days consecutively at any time, to any person, body, voluntary organisation, or society (whether incorporated or not) for the purpose of particular games, sports, or other activities or for public recreation or enjoyment, with authority for that person, body, organisation, or society to demand a fee or charge for admission on that day or those days to the reserve or part thereof so granted and also to any stand or enclosure, not exceeding the amount or amounts from time to time specified by the Minister:
 
-    provided that the Minister may from time to time approve with respect to any specified reserve the fixing of such other charges as he thinks fit, either generally or with respect to specified occasions:
+    provided that the Minister may from time to time approve with respect to any specified reserve the fixing of such other charges as he or she thinks fit, either generally or with respect to specified occasions:
 
     provided also that the Minister may consent to an increase in the number of consecutive days specified in this paragraph for the purposes of any specified occasion or event:
 
-  - **(f)** enter into an agreement with any such person, body, society, or voluntary organisation for the use by him or it of the reserve or any specified part thereof on a specified number of days in each year during the term of the agreement, which (save as otherwise authorised by the Minister in any particular case) shall not be for a longer period than 10 years at any one time, subject to—
+  - **(f)** enter into an agreement with any such person, body, society, or voluntary organisation for the use by him or her or it of the reserve or any specified part thereof on a specified number of days in each year during the term of the agreement, which (save as otherwise authorised by the Minister in any particular case) shall not be for a longer period than 10 years at any one time, subject to—
 
     - **(i)** the limitations imposed by paragraphs (d) and (e); and
 
@@ -68,5 +68,5 @@
 
 ## History
 
-- Section 53(1)(i) proviso: substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 53(1)(i) proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 53(1)(j): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

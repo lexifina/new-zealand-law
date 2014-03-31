@@ -29,4 +29,4 @@
 - Section 73(3): amended, on 1 July 1996, by section 12(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 73(3A): inserted, on 1 July 1996, by section 12(2) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 73(4): amended, on 1 July 1996, by section 12(3) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 73(6): substituted, on 1 July 1996, by section 12(4) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 73(6): replaced, on 1 July 1996, by section 12(4) of the Reserves Amendment Act 1996 (1996 No 3).

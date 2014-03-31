@@ -8,6 +8,8 @@
 
   **animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
 
+  **applicable financial reporting standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
   **Authority** means the New Zealand Conservation Authority established under section 6A of the Conservation Act 1987
 
   **board** means any reserves board, trust, trust board, or other special board appointed under this Act or any corresponding former Act
@@ -62,9 +64,13 @@
 
   **fauna** means animals of any kind
 
+  **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
   **flora** means plants of any kind
 
   **foreshore** means all land lying between the high-water mark of the sea at ordinary spring tides and its low-water mark at ordinary spring tides
+
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
   **Land Settlement Board** means the Land Settlement Board established by the Land Act 1948
 
@@ -126,6 +132,8 @@
 
   **Nga Whenua Rahui kawenata** means an agreement entered into under section 77A
 
+  **non-GAAP standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
   **owner**, in relation to any land, means the person who is the owner of an estate in fee simple in the land; and, in relation to Crown land that is subject to a lease or licence, means the lessee or licensee
 
   **permit**, in relation to section 59A,—
@@ -138,7 +146,7 @@
 
   **plant** means any angiosperm, gymnosperm, fern, or fern ally; and includes any moss, liverwort, algae, fungus, or related organism
 
-  **private land** means any land which is for the time being held in fee simple by any person other than Her Majesty; and includes any Maori land
+  **private land** means any land which is for the time being held in fee simple by any person other than the Sovereign; and includes any Maori land
 
   **protected New Zealand object** has the same meaning as in the Protected Objects Act 1975
 
@@ -182,6 +190,8 @@
 
   - **(m)** any Maori reservation
 
+  **specified not-for-profit entity** has the same meaning as in section 46 of the Financial Reporting Act 2013
+
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
   **trustees** includes a body corporate
@@ -201,19 +211,22 @@
 - Section 2(1) *activity*: inserted, on 1 July 1996, by section 2(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *administering body*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *antiquity*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 2(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Authority*: inserted, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *certified aerodrome*: inserted, on 1 July 1996, by section 2(2) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 2(1) *Commissioner*: substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *Commissioner*: replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *concession* or *concession document*: inserted, on 1 July 1996, by section 2(3) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *concessionaire*: inserted, on 1 July 1996, by section 2(3) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *conservation board*: inserted, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *conservation management plan*: inserted, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Department*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 2(1) *Director-General*: substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *Director-General*: replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *lease*: inserted, on 1 July 1996, by section 2(4) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *licence*: inserted, on 1 July 1996, by section 2(4) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *manawhenua*: inserted, on 24 March 1993, by section 2 of the Reserves Amendment Act 1993 (1993 No 8).
 - Section 2(1) *Maori* and *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) *Maori reservation*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
@@ -221,13 +234,15 @@
 - Section 2(1) *National Parks and Reserves Authority*: repealed, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Nature Conservation Council*: repealed, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Nga Whenua Rahui kawenata*: inserted, on 24 March 1993, by section 2 of the Reserves Amendment Act 1993 (1993 No 8).
+- Section 2(1) *non-GAAP standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *permit*: inserted, on 1 July 1996, by section 2(5) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *protected New Zealand object*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 2(1) *ranger*: inserted, on 27 December 1983, by section 2 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 2(1) *regional council*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *reserve* or *public reserve* paragraph (h): amended, on 1 April 1981, pursuant to section 80(2) of the National Parks Act 1980 (1980 No 66).
-- Section 2(1) *reserve* or *public reserve* paragraph (i): substituted, on 1 January 1980, by section 2(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 2(1) *reserve* or *public reserve* paragraph (i): replaced, on 1 January 1980, by section 2(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 2(1) *reserve* or *public reserve* paragraph (i): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 2(1) *reserve* or *public reserve* paragraph (j): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 2(1) *reserve* or *public reserve* paragraph (j): amended, on 1 January 1980, by section 2(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *specified not-for-profit entity*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *territorial authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

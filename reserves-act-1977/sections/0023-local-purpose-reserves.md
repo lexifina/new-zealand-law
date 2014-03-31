@@ -2,7 +2,7 @@
 
 - **(1)** It is hereby declared that the appropriate provisions of this Act shall have effect, in relation to reserves classified as local purpose reserves for the purpose of providing and retaining areas for such local purpose or purposes as are specified in any classification of the reserve.
 
-- **(2)** It is hereby further declared that, having regard to specific local purpose for which the reserve has been classified, every local purpose reserve shall be so administered and maintained under the appropriate provisions of this Act that—
+- **(2)** It is hereby further declared that, having regard to the specific local purpose for which the reserve has been classified, every local purpose reserve shall be so administered and maintained under the appropriate provisions of this Act that—
 
   - **(a)** where scenic, historic, archaeological, biological, or natural features are present on the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 23(1): substituted, on 1 January 1980, by section 6(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 23(1): replaced, on 1 January 1980, by section 6(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2): amended, on 1 January 1980, by section 6(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2) first proviso: amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
-- Section 23(2)(a) second proviso: substituted, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 23(2)(a) second proviso: replaced, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2)(a) second proviso: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

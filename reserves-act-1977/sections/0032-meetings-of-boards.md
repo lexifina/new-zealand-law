@@ -6,13 +6,13 @@
 
 - **(3)** Other meetings shall be held as the board determines from time to time.
 
-- **(4)** A special meeting of the board may at any time be convened by the chairman, and the chairman shall call a special meeting whenever requested to do so in writing by 2 members of the board:
+- **(4)** A special meeting of the board may at any time be convened by the chairperson, and the chairperson shall call a special meeting whenever requested to do so in writing by 2 members of the board:
 
   provided that not less than 7 clear days' notice of every special meeting and of the business to be transacted thereat shall be given to each member, and no business other than that specified in the notice shall be transacted at any such meeting.
 
-- **(5)** Where the chairman of the board has not been appointed by the Minister or by the Commissioner, as the case may be, under section 30(3), then, at the first meeting of the board and at every annual meeting and as often as the office of chairman becomes vacant, the members shall elect one of their number to be chairman, who, while he continues to be a member of the board, shall hold office as such until the appointment of his successor.
+- **(5)** Where the chairperson of the board has not been appointed by the Minister or by the Commissioner, as the case may be, under section 30(3), then, at the first meeting of the board and at every annual meeting and as often as the office of chairperson becomes vacant, the members shall elect one of their number to be chairperson, who, while he or she continues to be a member of the board, shall hold office as such until the appointment of his or her successor.
 
-- **(6)** The chairman shall preside at each meeting of the board at which he is present, but in his absence from any meeting the members present shall elect a member to act as chairman at that meeting.
+- **(6)** The chairperson shall preside at each meeting of the board at which he or she is present, but in his or her absence from any meeting the members present shall elect a member to act as chairperson at that meeting.
 
 - **(7)** The member presiding at any meeting shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 32(2): substituted, on 17 May 2005, by section 3 of the Reserves Amendment Act 2005 (2005 No 68).
+- Section 32(2): replaced, on 17 May 2005, by section 3 of the Reserves Amendment Act 2005 (2005 No 68).

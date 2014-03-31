@@ -40,4 +40,4 @@
 ## History
 
 - Section 77A: inserted, on 24 March 1993, by section 3 of the Reserves Amendment Act 1993 (1993 No 8).
-- Section 77A(4): substituted, on 25 November 1994, by section 6 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 77A(4): replaced, on 25 November 1994, by section 6 of the Reserves Amendment Act 1994 (1994 No 110).

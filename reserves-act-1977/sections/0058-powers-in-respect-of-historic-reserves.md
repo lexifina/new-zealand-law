@@ -6,7 +6,7 @@ The administering body of an historic reserve may from time to time, in the exer
 
 - **(b)** with the prior consent of the Minister, set apart and use part of the reserve as sites for residences for officers or servants of the administering body or for rangers, and for other buildings necessary for the proper and beneficial management, protection, and maintenance of the reserve, and for the provision of displays and information for visitors to the reserve:
 
-  provided that the Minister shall not give his consent under this paragraph, unless he is satisfied that the residences or buildings are necessary for the purposes specified in this paragraph and cannot readily be provided outside and in close proximity to the reserve:
+  provided that the Minister shall not give his or her consent under this paragraph, unless he or she is satisfied that the residences or buildings are necessary for the purposes specified in this paragraph and cannot readily be provided outside and in close proximity to the reserve:
 
 - **(c)** charge such fees for admission to the whole or any part of the reserve, and for the use of amenities and facilities thereon, as the Minister approves:
 

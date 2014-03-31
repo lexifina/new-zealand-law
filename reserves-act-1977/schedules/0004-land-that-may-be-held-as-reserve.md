@@ -12,5 +12,5 @@
 
 ## History
 
-- Schedule 4: added, on 13 March 1996, by section 20 of the Reserves Amendment Act 1996 (1996 No 3).
-- Schedule 4 heading: substituted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Schedule 4: inserted, on 13 March 1996, by section 20 of the Reserves Amendment Act 1996 (1996 No 3).
+- Schedule 4 heading: replaced, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).

@@ -1,6 +1,6 @@
 # Section 52: Union of reserves
 
-- **(1)** The Minister may, in the case of reserves of the same classification, by notice in the *Gazette*, declare that any 2 or more reserves, or parts of 2 or more reserves, or parts of 1 or more reserves and the whole of 1 or more other reserves, shall, as from a date to be specified in that behalf in the notice, be united to form 1 reserve, with such name as he thinks fit:
+- **(1)** The Minister may, in the case of reserves of the same classification, by notice in the *Gazette*, declare that any 2 or more reserves, or parts of 2 or more reserves, or parts of 1 or more reserves and the whole of 1 or more other reserves, shall, as from a date to be specified in that behalf in the notice, be united to form 1 reserve, with such name as he or she thinks fit:
 
   provided that where there is an administering body or bodies of 1 or more of those reserves, the consent of the administering body or bodies shall first be obtained.
 

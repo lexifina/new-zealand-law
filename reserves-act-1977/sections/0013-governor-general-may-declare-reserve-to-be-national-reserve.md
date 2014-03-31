@@ -11,7 +11,7 @@
 
   - **(b)** the Minister shall give to the Minister of Energy not less than 3 months' notice of the proposal.
 
-- **(4)** In any case where a reserve that the Minister considers should be declared a national reserve is one which another Minister of the Crown or the New Zealand Historic Places Trust has been appointed to control and manage, he shall obtain the consent of that other Minister or, as the case may be, of the Trust before making any recommendation to the Governor-General that an Order in Council be made under subsection (1).
+- **(4)** In any case where a reserve that the Minister considers should be declared a national reserve is one which another Minister of the Crown or the New Zealand Historic Places Trust has been appointed to control and manage, he or she shall obtain the consent of that other Minister or, as the case may be, of the Trust before making any recommendation to the Governor-General that an Order in Council be made under subsection (1).
 
 - **(5)** When a reserve has been declared by Order in Council to be a national reserve the reserve shall—
 
@@ -29,7 +29,7 @@
 
 ## History
 
-- Section 13: substituted, on 1 January 1980, by section 3(1) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 13: replaced, on 1 January 1980, by section 3(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 13(1): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(2): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(5)(a): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).

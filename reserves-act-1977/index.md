@@ -69,6 +69,7 @@
 - [Section 38: Control and management of land that is not a reserve](sections/0038-control-and-management-of-land-that-is-not-a-reserve.md)
 - [Section 39: Provision of technical assistance to administering body](sections/0039-provision-of-technical-assistance-to-administering-body.md)
 - [Section 39A: Annual financial statements](sections/0039a-annual-financial-statements.md)
+- [Section 39B: Financial statements may comply with standards rather than generally accepted accounting practice](sections/0039b-financial-statements-may-comply-with-standards-rather-than-generally-a.md)
 
 *Functions of administering body*
 
@@ -83,7 +84,7 @@
 - [Section 43: Fencing and maintenance of reserves](sections/0043-fencing-and-maintenance-of-reserves.md)
 - [Section 44: Unauthorised use of reserve](sections/0044-unauthorised-use-of-reserve.md)
 - [Section 45: Erection of shelters, huts, cabins, and lodges](sections/0045-erection-of-shelters-huts-cabins-and-lodges.md)
-- [Section 46: Grant of rights to Maoris](sections/0046-grant-of-rights-to-maoris.md)
+- [Section 46: Grant of rights to Maori](sections/0046-grant-of-rights-to-maori.md)
 - [Section 47: Wilderness areas](sections/0047-wilderness-areas.md)
 - [Section 48: Grants of rights of way and other easements](sections/0048-grants-of-rights-of-way-and-other-easements.md)
 - [Section 48A: Use of reserve for communications station](sections/0048a-use-of-reserve-for-communications-station.md)
@@ -150,7 +151,7 @@
 - [Section 85A: Minister may authorise certain administering bodies to spend proceeds from certain reserves for other purposes](sections/0085a-minister-may-authorise-certain-administering-bodies-to-spend-proceeds.md)
 - [Section 86: Payment of rates on Maori reservations](sections/0086-payment-of-rates-on-maori-reservations.md)
 - [Section 87: Payment of rates on protected private land](sections/0087-payment-of-rates-on-protected-private-land.md)
-- [Section 88: Annual statement and audit of accounts](sections/0088-annual-statement-and-audit-of-accounts.md)
+- [Section 88: Financial statements and audit](sections/0088-financial-statements-and-audit.md)
 - [Section 88A: Crown entities](sections/0088a-crown-entities.md)
 - [Section 89: Contributions and advances by local authorities](sections/0089-contributions-and-advances-by-local-authorities.md)
 - [Section 90: Borrowing powers of administering body](sections/0090-borrowing-powers-of-administering-body.md)

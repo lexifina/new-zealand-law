@@ -4,7 +4,7 @@
 
   - **(a)** confer on the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Tourist and Health Resorts Control Act 1908 the powers conferred by this Act on the Minister of Conservation for leasing a reserve of that classification:
 
-    provided that, notwithstanding anything in section 59A, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Tourist and Health Resorts Control Act 1908 may, where he considers that special circumstances exist, grant leases under that section of the whole or any part of any such reserve for such term not exceeding 30 years including renewals, or in exceptional circumstances for such term not exceeding 60 years including renewals, and upon such terms and conditions, and at such rents, as he thinks fit:
+    provided that, notwithstanding anything in section 59A, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Tourist and Health Resorts Control Act 1908 may, where he or she considers that special circumstances exist, grant leases under that section of the whole or any part of any such reserve for such term not exceeding 30 years including renewals, or in exceptional circumstances for such term not exceeding 60 years including renewals, and upon such terms and conditions, and at such rents, as he or she thinks fit:
 
     provided also that no lease shall be granted for an aggregate term, including renewals, exceeding 30 years without the written consent of the Minister of Conservation:
 
@@ -20,7 +20,7 @@
 
   - **(d)** apply to those reserves, with such modifications as may be necessary, the provisions of sections 106 to 108; and every reference in those sections to the Minister shall be deemed to be a reference to the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Tourist and Health Resorts Control Act 1908.
 
-- **(2)** Nothing in this section shall be construed to affect or modify the provisions of section 7 of the Tourist and Health Resorts Control Act 1908 as to money received in respect of reserves administered under that Act, and in particular the provisions of section 88 of this Act as to statements of assets and liabilities and accounts shall not apply with respect to those reserves.
+- **(2)** Nothing in this section shall be construed to affect or modify the provisions of section 7 of the Tourist and Health Resorts Control Act 1908 as to money received in respect of reserves administered under that Act, and in particular the provisions of section 88 of this Act as to financial statements shall not apply with respect to those reserves.
 
 - **(3)** The powers conferred by this section shall be in addition to and not in substitution for any existing powers in respect of reserves administered under the Tourist and Health Resorts Control Act 1908.
 
@@ -39,3 +39,4 @@
 - Section 122(1)(c): amended, on 1 July 1996, by section 19(e) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 122(1)(c): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Section 122(1)(d): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(2): amended, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

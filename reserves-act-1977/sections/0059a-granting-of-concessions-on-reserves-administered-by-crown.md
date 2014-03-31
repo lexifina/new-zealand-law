@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 59A: substituted, on 1 July 1996, by section 11(1) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 59A(9): added, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 59A: replaced, on 1 July 1996, by section 11(1) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 59A(9): inserted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).

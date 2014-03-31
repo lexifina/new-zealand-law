@@ -1,6 +1,6 @@
 # Section 6: Powers of Minister in cases of doubt
 
-- **(1)** If in the opinion of the Minister there is any doubt or uncertainty as to whether any land was immediately before the commencement of this Act a reserve within the meaning of section 2 of the Reserves and Domains Act 1953, he may, by notice in the *Gazette*, declare either that the land as defined in the notice is a reserve within the meaning of this Act for such purpose or purposes as are stated in the notice, or that it is not a reserve; and every such notice shall have effect according to its tenor.
+- **(1)** If in the opinion of the Minister there is any doubt or uncertainty as to whether any land was immediately before the commencement of this Act a reserve within the meaning of section 2 of the Reserves and Domains Act 1953, he or she may, by notice in the *Gazette*, declare either that the land as defined in the notice is a reserve within the meaning of this Act for such purpose or purposes as are stated in the notice, or that it is not a reserve; and every such notice shall have effect according to its tenor.
 
 - **(2)** The Minister may in like manner define the purpose for which any reserve (whether reserved or set apart before or after the commencement of this Act) shall be classified in any case where doubt exists as to that purpose.
 

@@ -17,5 +17,5 @@
 ## History
 
 - Section 82(1): amended (with effect on 1 April 1978), on 20 October 1978, by section 3(1) of the Reserves Amendment Act 1978 (1978 No 121).
-- Section 82(2): substituted (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).
-- Section 82(3): added (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).
+- Section 82(2): replaced (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).
+- Section 82(3): inserted (with effect on 1 April 1978), on 20 October 1978, by section 3(2) of the Reserves Amendment Act 1978 (1978 No 121).

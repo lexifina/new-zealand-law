@@ -1,15 +1,15 @@
 # Section 116: Certificate of title in respect of reserves
 
-- **(1)** The District Land Registrar for the land registration district in which is situated any reserve vested in the Crown shall, on the written request of the Commissioner, issue a certificate or certificates of title under the Land Transfer Act 1952 in the name of Her Majesty the Queen in respect of any land for the time being comprised in that reserve.
+- **(1)** The District Land Registrar for the land registration district in which is situated any reserve vested in the Crown shall, on the written request of the Commissioner, issue a certificate or certificates of title under the Land Transfer Act 1952 in the name of the Sovereign in respect of any land for the time being comprised in that reserve.
 
 - **(2)** In any case where the survey of the reserve is inadequate for the issue of an ordinary certificate of title, the District Land Registrar may issue a certificate of title limited as to description of parcels, and the provisions of Part 12 of the Land Transfer Act 1952 as to certificates of title limited as to description of parcels shall, as far as they are applicable and with any necessary modifications, apply with respect to that certificate of title.
 
-- **(3)** Where any District Land Registrar issues any certificate of title under this section, he shall not prepare a duplicate thereof, and the copy of the certificate of title embodied in the register shall be noted accordingly.
+- **(3)** Where any District Land Registrar issues any certificate of title under this section, he or she shall not prepare a duplicate thereof, and the copy of the certificate of title embodied in the register shall be noted accordingly.
 
 - **(4)** Where any land subject to the Land Transfer Act 1952 is acquired by or becomes vested in the Crown for the purposes of this Act, the duplicate certificate of title shall be cancelled by the District Land Registrar.
   The copy of the certificate of title embodied in the register shall be endorsed to the effect that the duplicate thereof has been cancelled.
 
-- **(5)** Where before the commencement of the Reserves and Domains Act 1953 a certificate of title had been issued for any land which at the commencement of this Act is subject to this Act and vested in the Crown, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to him of the duplicate certificate of title, cancel that duplicate certificate.
+- **(5)** Where before the commencement of the Reserves and Domains Act 1953 a certificate of title had been issued for any land which at the commencement of this Act is subject to this Act and vested in the Crown, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to him or her of the duplicate certificate of title, cancel that duplicate certificate.
   The certificate of title embodied in the register shall be endorsed to the effect that the duplicate thereof has been cancelled.
 
 - **(6)** Every certificate of title referred to in this section shall include a reference to the purpose for which the land is held.

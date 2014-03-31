@@ -2,9 +2,9 @@
 
 - **(1)** Where any boat is found in circumstances such that any person who is an officer within the meaning of section 100 (in this section called *the officer*) has good cause to suspect that the person in charge of the boat is committing an offence against paragraph (d) or paragraph (da) of section 94(2) and the officer has good cause to suspect that the person in charge of the vessel is likely to continue to commit the offence or is likely to commit a further offence against those provisions, the officer may, while the boat is within the territorial sea of New Zealand (as defined in section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977), seize the boat and remove it to the nearest practicable port or place of safe anchorage, or to a safe position more than half a nautical mile from the shore of the reserve.
 
-- **(2)** Any officer may exercise the powers conferred on him by subsection (1) with the aid of such assistants as he considers to be necessary for the purpose.
+- **(2)** Any officer may exercise the powers conferred on him or her by subsection (1) with the aid of such assistants as he or she considers to be necessary for the purpose.
 
-- **(3)** The production by any officer of his warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
+- **(3)** The production by any officer of his or her warrant, instrument of appointment, or other evidence of identification shall be sufficient evidence of the authority of that officer to exercise the powers conferred by subsection (1).
 
 - **(4)** Without limiting the provisions of section 98, any person who in any way prevents or hinders any officer or any assistant of any officer in exercising any power conferred by this section commits an offence against this Act.
 

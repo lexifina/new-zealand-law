@@ -9,7 +9,7 @@
 
   provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative district scheme under the Town and Country Planning Act 1977.
 
-- **(3)** The Minister in the name and on behalf of Her Majesty or the administering body, as the case may require, may do all things necessary to effect any exchange authorised as aforesaid, including the payment of or receipt of any money by way of equality of exchange.
+- **(3)** The Minister in the name and on behalf of the Sovereign or the administering body, as the case may require, may do all things necessary to effect any exchange authorised as aforesaid, including the payment of or receipt of any money by way of equality of exchange.
 
 - **(4)** Subject to sections 78, 82, 83, 84, 89, 90, 95, 105, and 110, any money payable by the Crown by way of equality of exchange shall be paid out of money appropriated by Parliament.
 
@@ -29,4 +29,4 @@
 
 ## History
 
-- Section 15(8): added, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 15(8): inserted, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).

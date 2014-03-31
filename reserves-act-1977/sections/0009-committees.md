@@ -1,6 +1,6 @@
 # Section 9: Committees
 
-- **(1)** The Minister may from time to time appoint 1 or more committees for the purposes of this Act, each such committee to exercise on his behalf such powers and functions under this Act as may be delegated to it pursuant to section 10, or to advise him either as to matters within his jurisdiction generally, or in any particular case or matter or any particular class of cases or matters, or on the administration of any reserves or group of reserves.
+- **(1)** The Minister may from time to time appoint 1 or more committees for the purposes of this Act, each such committee to exercise on his or her behalf such powers and functions under this Act as may be delegated to it pursuant to section 10, or to advise him or her either as to matters within his or her jurisdiction generally, or in any particular case or matter or any particular class of cases or matters, or on the administration of any reserves or group of reserves.
   In the exercise of its powers, every committee shall be under the control of the Minister.
 
 - **(2)** A committee may consist entirely of officers of the Department or partly of officers of the Department and partly of other persons, or may consist entirely of persons who are not officers of the Department.
@@ -11,4 +11,4 @@
 
 ## History
 
-- Section 9(3): substituted, on 10 April 1990, by section 93 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 9(3): replaced, on 10 April 1990, by section 93 of the Conservation Law Reform Act 1990 (1990 No 31).

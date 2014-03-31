@@ -4,7 +4,7 @@ The administering body, in the case of a reserve vested in that administering bo
 
 - **(a)** from time to time during the currency of the lease or licence, reduce the rent to be paid thereunder during the remainder or any part of the remainder of the term:
 
-- **(b)** from time to time during the currency or after the determination of the lease or licence compromise with the lessee or licensee for any rent due by him.
+- **(b)** from time to time during the currency or after the determination of the lease or licence compromise with the lessee or licensee for any rent due by him or her.
 
 ## History
 

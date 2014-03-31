@@ -2,7 +2,7 @@
 
 - **(1)** All charging documents in respect of offences against this Act or any regulations or bylaws under it must be filed in the name of—
 
-  - **(a)** the Commissioner, or some person appointed by him or by the Minister, in any case where the reserve is vested in the Crown and an administering body has not been appointed to control and manage the reserve; or
+  - **(a)** the Commissioner, or some person appointed by him or her or by the Minister, in any case where the reserve is vested in the Crown and an administering body has not been appointed to control and manage the reserve; or
 
   - **(b)** the principal administrative officer or chief executive of any administering body in which any reserve is vested or which has been appointed to control and manage any reserve, or some other person appointed in writing in that behalf by that administering body; or
 

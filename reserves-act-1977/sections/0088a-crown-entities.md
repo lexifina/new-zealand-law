@@ -8,4 +8,4 @@
 
 - Section 88A: inserted, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).
 - Section 88A(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 88A(2): substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
+- Section 88A(2): replaced, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).

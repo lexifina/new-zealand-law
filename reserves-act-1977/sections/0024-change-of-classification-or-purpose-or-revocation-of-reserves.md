@@ -6,7 +6,7 @@
 
   - **(b)** the local authority within whose district a reserve is situated or the administering body of any reserve notifies the Commissioner in writing that, pursuant to a resolution of the local authority or of the administering body, as the case may be, it considers for any reason, to be stated in the resolution, that the classification or purpose of the whole or part of the reserve should be changed to another classification or purpose, or that the reservation of the whole or part of the land as a reserve should be revoked,—
 
-  then, subject to the succeeding provisions of this section, the Minister may, in his discretion, by notice in the *Gazette*, change the classification or purpose of the whole or part of the reserve, which thereafter shall be held and administered for that changed classification or purpose, or revoke the reservation of the whole or part of the land as a reserve:
+  then, subject to the succeeding provisions of this section, the Minister may, in his or her discretion, by notice in the *Gazette*, change the classification or purpose of the whole or part of the reserve, which thereafter shall be held and administered for that changed classification or purpose, or revoke the reservation of the whole or part of the land as a reserve:
 
   provided that the classification of any government purpose reserve for railway purposes shall not be changed and the reservation of the land or any part thereof as such a reserve shall not be revoked except with the consent of the Minister of Railways.
 
@@ -16,7 +16,7 @@
 
   - **(b)** the administering body of the reserve after consulting the Commissioner, or the Commissioner if there is no administering body, shall publicly notify the proposed change of classification or purpose or proposed revocation of reservation, as the case may be, specifying the reason or reasons for the proposal:
 
-  - **(c)** every person claiming to be affected by the proposed change of classification or purpose or revocation shall have a right of objection to the change or revocation, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his objections to the proposed change or revocation and of the grounds thereof to the Commissioner if there is no administering body, and to the principal administrative officer or chief executive of the administering body in any other case, who shall forward all such objections to the Commissioner with a copy of the resolution of the administering body in relation to those objections, after the administering body has considered those objections:
+  - **(c)** every person claiming to be affected by the proposed change of classification or purpose or revocation shall have a right of objection to the change or revocation, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his or her objections to the proposed change or revocation and of the grounds thereof to the Commissioner if there is no administering body, and to the principal administrative officer or chief executive of the administering body in any other case, who shall forward all such objections to the Commissioner with a copy of the resolution of the administering body in relation to those objections, after the administering body has considered those objections:
 
     provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with 10 December in any year and ending with 10 January in the next succeeding year, notice of objection to the proposed change or revocation may be given at any time before 10 February next following that period:
 
@@ -24,7 +24,7 @@
 
   - **(e)** the Minister shall as soon as practicable consider the proposed change of classification or purpose or revocation and all objections received thereto and, in the case of objections made to an administering body, the resolution of the administering body thereon, and, in any case where paragraph (d) applies, the attitude of the administering body to the proposal:
 
-  - **(f)** the Minister shall have power to receive such submissions and make such inquiries as he thinks fit on the proposal:
+  - **(f)** the Minister shall have power to receive such submissions and make such inquiries as he or she thinks fit on the proposal:
 
   - **(g)** the procedure to be followed by the Minister in any matter arising under this section shall be as prescribed in regulations made under this Act or, where there are no such regulations or so far as the regulations do not extend, as the Minister determines:
 
@@ -35,13 +35,13 @@
 - **(4)**
 
 - **(5)** No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest.
-  The Minister shall obtain a report from the New Zealand Historic Places Trust before making his decision.
+  The Minister shall obtain a report from the New Zealand Historic Places Trust before making his or her decision.
 
 - **(6)** Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under section 22 or section 36 to control and manage that reserve.
 
 - **(7)** Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part 2 of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or Part 20 of the Local Government Act 1974 (as enacted by section 2 of the Local Government Amendment Act 1978) or as a condition of any resource consent under the Resource Management Act 1991:
 
-  provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
+  provided that the Minister may, after considering such evidence as may be submitted to him or her, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
 
 - **(8)** The Minister must not change the classification or purpose, or revoke the reservation status, of the whole or a part of a nature reserve or a scientific reserve under subsection (1).
 
@@ -64,7 +64,7 @@
 - Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24(2)(c) proviso: added, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(4): repealed, on 24 May 2013, by section 8(1) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(7): amended, on 17 December 1997, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).

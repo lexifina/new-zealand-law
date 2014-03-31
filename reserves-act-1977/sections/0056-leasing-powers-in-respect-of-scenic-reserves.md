@@ -1,6 +1,6 @@
 # Section 56: Leasing powers in respect of scenic reserves
 
-- **(1)** With the prior consent of the Minister, the administering body, in the case of a scenic reserve that is vested in the administering body, may from time to time, in the exercise of its functions under section 40, may from time to time, to the extent necessary to give effect to the principles set out in section 19,—
+- **(1)** With the prior consent of the Minister, the administering body, in the case of a scenic reserve that is vested in the administering body, may from time to time, in the exercise of its functions under section 40, to the extent necessary to give effect to the principles set out in section 19,—
 
   - **(a)** lease to any person, body, voluntary organisation, or society (whether incorporated or not) any area set apart under section 55(2)(d) for baths, a picnic ground, a camping ground, a parking or mooring place, or other facilities or amenities for public recreation and enjoyment.
     The lease shall be subject to the further provisions set out in Schedule 1 relating to leases of scenic reserves:
@@ -25,4 +25,4 @@
 - Section 56(2): amended, on 1 July 1996, by section 9(1)(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 56(3): inserted, on 1 January 1980, by section 18(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 56(3)(a): amended, on 1 July 1996, by section 9(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 56(3)(b): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 56(3)(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

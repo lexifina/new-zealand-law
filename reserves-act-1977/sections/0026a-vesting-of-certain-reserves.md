@@ -4,7 +4,7 @@
 
 - **(2)** All land so vested shall be held in trust for the purpose or purposes for which the reserve is classified.
 
-- **(3)** Where any such administering body wishes to have a certificate of title issued to it in respect of any reserve vested in that administering body pursuant to subsection (1), the administering body shall, if the District Land Registrar so requests, provide the District Land Registrar with such evidence as he may require of the classification of that reserve and the appointment of that administering body to control and manage that reserve.
+- **(3)** Where any such administering body wishes to have a certificate of title issued to it in respect of any reserve vested in that administering body pursuant to subsection (1), the administering body shall, if the District Land Registrar so requests, provide the District Land Registrar with such evidence as he or she may require of the classification of that reserve and the appointment of that administering body to control and manage that reserve.
 
 ## History
 

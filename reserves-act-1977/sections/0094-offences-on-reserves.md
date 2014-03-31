@@ -42,13 +42,13 @@
 
   - **(c)** without a concession, lease, licence, permit, or other right or authority, does or causes to be done any act, matter, or thing for which a lease, licence, permit, or other right or authority is required by this Act or by any regulations under this Act; or
 
-  - **(d)** not being an officer of the Department or a ranger, acting in either case in the course of his official duties, enters any nature reserve in breach of section 20(2)(c), or in breach of any condition imposed in any permit granted or notice given under section 57; or
+  - **(d)** not being an officer of the Department or a ranger, acting in either case in the course of his or her official duties, enters any nature reserve in breach of section 20(2)(c), or in breach of any condition imposed in any permit granted or notice given under section 57; or
 
   - **(da)** being a person in charge of any boat, anchors or moors that boat in breach of a notice given under section 57(3) or section 59(3) or in breach of any permit granted under section 57(7) or section 59(7); or
 
   - **(e)** while any scientific reserve or any part of such a reserve is subject to a notice under section 21(2)(b) prohibiting entry—
 
-    - **(i)** not being an officer of the Department or a ranger, acting in either case in the course of his official duties, or not being the holder of a permit issued under section 59, enters the reserve or that part, as the case may be, in breach of the said section 59; or
+    - **(i)** not being an officer of the Department or a ranger, acting in either case in the course of his or her official duties, or not being the holder of a permit issued under section 59, enters the reserve or that part, as the case may be, in breach of the said section 59; or
 
     - **(ii)** being the holder of such a permit, does not comply with any term or condition of the permit; or
 
@@ -72,7 +72,7 @@
 
 - **(5)** Where any person commits an offence against subsection (1)(j), the Minister or the Commissioner or the administering body, as the case may be, may cause the removal of any objects deposited or thrown in breach of that subsection, and the cost of that removal shall be assessed by a District Court Judge and shall be recoverable from that person in like manner as a fine.
 
-- **(6)** Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence, pay twice the full market value of any substance removed from the reserve or pay for the damage done to the reserve, or to any forest, wood, timber, flax, or scrub growing or being thereon; and, in the case of an offence against subsection (1)(a), for the cost of extinguishing the fire and the expenses incurred in investigating the origin of the fire.
+- **(6)** Any person convicted of an offence under this section shall, in addition to any penalty for which he or she may be liable for the offence, pay twice the full market value of any substance removed from the reserve or pay for the damage done to the reserve, or to any forest, wood, timber, flax, or scrub growing or being thereon; and, in the case of an offence against subsection (1)(a), for the cost of extinguishing the fire and the expenses incurred in investigating the origin of the fire.
   That value or damage or cost shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
   The full market value shall be deemed to be that amount which the Crown would have received by way of purchase price if the Crown had removed the substance from the reserve and offered it for sale on reasonable terms.
 
@@ -81,10 +81,10 @@
 - Section 94(1)(f): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 94(1)(h): amended, on 1 July 1996, by section 15(2) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(1)(j): amended, on 2 November 1979, by section 22(3) of the Litter Act 1979 (1979 No 41).
-- Section 94(1)(ka): substituted, on 1 July 1996, by section 15(1) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 94(1)(ka): replaced, on 1 July 1996, by section 15(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(1)(kb): inserted, on 1 July 1996, by section 15(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(2)(c): amended, on 1 July 1996, by section 15(3)(a) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 94(2)(d): substituted, on 27 December 1983, by section 11 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 94(2)(d): replaced, on 27 December 1983, by section 11 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 94(2)(da): inserted, on 27 December 1983, by section 11 of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 94(2)(f): amended, on 1 July 1996, by section 15(3)(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 94(3): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

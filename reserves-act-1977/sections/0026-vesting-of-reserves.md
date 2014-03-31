@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 26(3): added, on 13 March 1996, by section 4 of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 26(4): added, on 13 March 1996, by section 4 of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 26(3): inserted, on 13 March 1996, by section 4 of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 26(4): inserted, on 13 March 1996, by section 4 of the Reserves Amendment Act 1996 (1996 No 3).

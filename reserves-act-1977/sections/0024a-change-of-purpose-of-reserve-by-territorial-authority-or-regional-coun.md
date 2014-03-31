@@ -6,7 +6,7 @@
 
   - **(a)** the territorial authority or regional council shall publicly notify the proposed change of purpose, specifying the reason or reasons for the proposal:
 
-  - **(b)** every person claiming to be affected by the proposed change of purpose shall have a right of objection to the change, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his objections to the proposed change and of the grounds thereof to the chief executive of the territorial authority:
+  - **(b)** every person claiming to be affected by the proposed change of purpose shall have a right of objection to the change, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his or her objections to the proposed change and of the grounds thereof to the chief executive of the territorial authority:
 
     provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with 10 December in any year and ending with 10 January in the next succeeding year, notice of objection to the proposed change may be given at any time before 10 February next following that period:
 
@@ -28,6 +28,6 @@
 - Section 24A(2)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24A(3)(a): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 24A(3)(b): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)(a): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 24A(3)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

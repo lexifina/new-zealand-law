@@ -4,6 +4,6 @@
 
   - **(a)** to any person for any term or terms of years not exceeding 7 years at any one time:
 
-  - **(b)** with the prior consent of the Minister and subject to such conditions as he prescribes, to any racing club for a term of years not exceeding 33 years, with or without provision for renewal for 1 or more further similar terms.
+  - **(b)** with the prior consent of the Minister and subject to such conditions as he or she prescribes, to any racing club for a term of years not exceeding 33 years, with or without provision for renewal for 1 or more further similar terms.
 
 - **(2)** The powers of leasing conferred by this section are in addition to and not in substitution for the power of leasing conferred by sections 54 and 73.

@@ -15,7 +15,7 @@
 
     - **(iii)** is a motor vehicle and no licence to use the vehicle issued for the current licensing year is affixed to it,—
 
-    the administering body or the Commissioner, as the case may be, may give not less than 14 days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the reserve is situated, of its or his intention to sell or destroy the vehicle or boat, as the case may be:
+    the administering body or the Commissioner, as the case may be, may give not less than 14 days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the reserve is situated, of its or his or her intention to sell or destroy the vehicle or boat, as the case may be:
 
   - **(b)** if in the case of any vehicle—
 
@@ -23,7 +23,7 @@
 
     - **(ii)** a licence to use the vehicle issued for the current licensing year is attached to it,—
 
-    the administering body or the Commissioner, as the case may be, may give not less than 14 days' written notice to the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle of its or his intention to sell or destroy the vehicle, by delivering the notice to him personally or by posting it to him by registered letter addressed to him at his last-known place of abode or business in New Zealand.
+    the administering body or the Commissioner, as the case may be, may give not less than 14 days' written notice to the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle of its or his or her intention to sell or destroy the vehicle, by delivering the notice to him or her personally or by posting it to him or her by registered letter addressed to him or her at his or her last-known place of abode or business in New Zealand.
 
 - **(4)** Unless before the expiry of the notice given under subsection (3) the owner of the vehicle or boat—
 
