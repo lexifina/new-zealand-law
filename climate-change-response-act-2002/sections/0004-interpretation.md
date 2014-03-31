@@ -204,7 +204,7 @@
 
   - **(b)** includes any emissions return submitted under section 65, 66, 118, 186, 187, 189, 191, 192, or 193 that shows nil liability
 
-  **entity**, in relation to a group, means a reporting entity or reporting entity’s subsidiary, within the meaning of section 2(1) of the Financial Reporting Act 1993
+  **entity**, in relation to a group, means a reporting entity or a reporting entity's subsidiary, within the meaning of section 5 of the Financial Reporting Act 2013
 
   **Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
@@ -264,7 +264,7 @@
 
   **greenhouse gas** means a gas listed in Annex A of the Protocol
 
-  **group** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+  **group** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
   **holding account** means an account in the Registry for the purpose of holding units that have not been retired, surrendered, converted, or cancelled
 
@@ -713,7 +713,7 @@
 - Section 4(1) *emission reduction unit*: amended, on 26 September 2008, by section 6(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *emissions*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *emissions return*: replaced, on 1 January 2013, by section 7(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *entity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) ***entity***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) *Environmental Protection Authority* or *EPA*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *executive board*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *exempt land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -734,7 +734,7 @@
 - Section 4(1) *fugitive coal seam gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *goods*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *goods levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *group*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) ***group***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *import*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
