@@ -2,7 +2,7 @@
 
 - **(1)** Before the FMA publishes a notice in the *Gazette* under section 32, the FMA must consult the following about its proposal for the contents of the notice:
 
-  - **(a)** persons who the FMA considers are able to represent the views of auditors who carry out issuer audits (including the Institute); and
+  - **(a)** persons who the FMA considers are able to represent the views of auditors who carry out FMC audits (including the Institute); and
 
   - **(b)** organisations—
 
@@ -11,3 +11,7 @@
     - **(ii)** whose members the FMA considers will be substantially affected by the proposal.
 
 - **(2)** A failure to comply with subsection (1) does not affect the validity of any notice under section 32.
+
+## History
+
+- Section 36(1)(a): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

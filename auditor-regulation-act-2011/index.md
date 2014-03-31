@@ -20,9 +20,10 @@
 
 *Key provisions*
 
-- [Section 8: Auditors in respect of issuer audits must be licensed](sections/0008-auditors-in-respect-of-issuer-audits-must-be-licensed.md)
-- [Section 9: Audit firms engaged or appointed to act as auditor in respect of issuer audits must be registered](sections/0009-audit-firms-engaged-or-appointed-to-act-as-auditor-in-respect-of-issue.md)
-- [Section 10: Partners who are responsible if issuer audit not carried out in accordance with requirements](sections/0010-partners-who-are-responsible-if-issuer-audit-not-carried-out-in-accord.md)
+- [Section 8: Auditors in respect of FMC audits must be licensed](sections/0008-auditors-in-respect-of-fmc-audits-must-be-licensed.md)
+- [Section 9: Audit firms engaged or appointed to act as auditor in respect of FMC audits must be registered](sections/0009-audit-firms-engaged-or-appointed-to-act-as-auditor-in-respect-of-fmc-a.md)
+- [Section 10: Partners who are responsible if FMC audit not carried out in accordance with requirements](sections/0010-partners-who-are-responsible-if-fmc-audit-not-carried-out-in-accordanc.md)
+- [Section 10A: Licence and registration requirements do not apply if FMA exemption applies](sections/0010a-licence-and-registration-requirements-do-not-apply-if-fma-exemption-ap.md)
 
 ### Part 2: Licences, registration, accreditation, and role of FMA
 
@@ -62,7 +63,7 @@
 - [Section 20: Cancellation of licences](sections/0020-cancellation-of-licences.md)
 - [Section 21: Suspension of licences](sections/0021-suspension-of-licences.md)
 - [Section 22: Procedure relating to exercise of cancellation or suspension powers](sections/0022-procedure-relating-to-exercise-of-cancellation-or-suspension-powers.md)
-- [Section 23: FMA may authorise person to continue to act in respect of issuer audit despite cancellation or suspension of licence](sections/0023-fma-may-authorise-person-to-continue-to-act-in-respect-of-issuer-audit.md)
+- [Section 23: FMA may authorise person to continue to act in respect of FMC audit despite cancellation or suspension of licence](sections/0023-fma-may-authorise-person-to-continue-to-act-in-respect-of-fmc-audit-de.md)
 
 *Appeals in respect of licensing and related matters*
 

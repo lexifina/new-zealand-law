@@ -18,9 +18,9 @@
 
     - **(vi)** the person is otherwise not a fit and proper person to hold a licence; or
 
-  - **(c)** if the relevant authority is satisfied on reasonable grounds that 1 or more issuer audits carried out by the person are not being, or have not been, carried out—
+  - **(c)** if the relevant authority is satisfied on reasonable grounds that 1 or more FMC audits carried out by the person are not being, or have not been, carried out—
 
-    - **(i)** in accordance with this Act or any other enactment that relates to the conduct of an issuer audit; or
+    - **(i)** in accordance with this Act or any other enactment that relates to the conduct of an FMC audit; or
 
     - **(ii)** in accordance with auditing and assurance standards; or
 
@@ -43,3 +43,8 @@
   - **(a)** treated as cancelled under section 61:
 
   - **(b)** cancelled by the FMA under subpart 6 or 7.
+
+## History
+
+- Section 20(1)(c): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 20(1)(c)(i): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

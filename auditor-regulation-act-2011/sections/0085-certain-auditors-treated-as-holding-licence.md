@@ -10,7 +10,7 @@
 
   - **(a)** is recorded in the register; and
 
-  - **(b)** is subject to a condition that authorises the person to act as the auditor in respect of all kinds of issuer audits; and
+  - **(b)** is subject to a condition that authorises the person to act as the auditor in respect of all kinds of FMC audits; and
 
   - **(c)** expires on the earliest of—
 
@@ -23,3 +23,7 @@
 - **(3)** For the purpose of including information in the register in respect of a person that is treated as holding a licence under this section, the person must provide to the Registrar the prescribed information within 40 working days after the commencement of this section.
 
 - **(4)** If a person fails to comply with subsection (3), the licence may be cancelled under section 20 or suspended under section 21.
+
+## History
+
+- Section 85(2)(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -8,7 +8,7 @@
 
   **audit regulatory systems** means, in relation to an accredited body, the body's systems and processes for performing its regulatory functions
 
-  **auditing and assurance standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+  **auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
   **Auditor-General** has the same meaning as in section 4 of the Public Audit Act 2001
 
@@ -24,29 +24,41 @@
 
     - **(ii)** approved by the FMA to act as the disciplinary body
 
-  **engagement partner**, in respect of an issuer audit where an audit firm is acting, means the partner or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
+  **engagement partner**, in respect of an FMC audit where an audit firm is acting, means the partner or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
 
-  **financial statements** has the same meaning as in section 8 of the Financial Reporting Act 1993
+  **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
 
   **FMA** means the Financial Markets Authority established under the Financial Markets Authority Act 2011
 
-  **group financial statements** has the same meaning as in section 9 of the Financial Reporting Act 1993
-
-  **Institute** means the New Zealand Institute of Chartered Accountants constituted under the New Zealand Institute of Chartered Accountants Act 1996
-
-  **issuer** has the same meaning as in section 4 of the Financial Reporting Act 1993
-
-  **issuer audit**—
+  **FMC audit**—
 
   - **(a)** means the audit of—
 
-    - **(i)** the financial statements of an issuer and, if the issuer is required to complete group financial statements, of those group financial statements (being financial statements or group financial statements that are prepared under the Financial Reporting Act 1993); or
+    - **(i)** the financial statements or group financial statements of an FMC reporting entity that are prepared under the Financial Markets Conduct Act 2013; or
 
-    - **(ii)** the financial statements of a scheme, a fund, or a retirement village referred to in section 9A of the Financial Reporting Act 1993; and
+    - **(ii)** the financial statements of a scheme or a fund prepared under section 461A of the Financial Markets Conduct Act 2013; or
 
-  - **(b)** includes any audit or review required to be carried out under the Securities Act 1978, or regulations made or exemptions granted under that Act, by a qualified auditor (within the meaning of that Act); but
+    - **(iii)** the financial statements referred to in section 461B of the Financial Markets Conduct Act 2013; and
 
-  - **(c)** does not include any audit carried out under the Public Audit Act 2001 (whether the Auditor-General or any other person is acting as the auditor)
+  - **(b)** includes any audit or review required to be carried out under the regulations made, or exemptions granted, under the Financial Markets Conduct Act 2013 or the Securities Act 1978 by a qualified auditor (within the meaning of either of those Acts); and
+
+  - **(c)** includes any audit of the financial statements or group financial statements prepared under the Financial Reporting Act 1993 in accordance with section 55 of the Financial Reporting Act 2013; and
+
+  - **(d)** includes any issuer audit (as defined in this Act before the commencement of this paragraph); but
+
+  - **(e)** does not include any audit carried out under the Public Audit Act 2001 (whether the Auditor-General or any other person is acting as the auditor)
+
+  **FMC reporting entity**—
+
+  - **(a)** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013; and
+
+  - **(b)** includes a person to which section 55 of the Financial Reporting Act 2013 applies; and
+
+  - **(c)** includes any issuer (as defined in this Act before the commencement of this paragraph)
+
+  **group financial statements** has the same meaning as in section 7 of the Financial Reporting Act 2013
+
+  **Institute** means the New Zealand Institute of Chartered Accountants constituted under the New Zealand Institute of Chartered Accountants Act 1996
 
   **licence**—
 
@@ -106,7 +118,7 @@
 
 - **(2)** In this Act, unless the context otherwise requires, audit regulatory systems are **adequate and effective** if they are designed and operate in a manner that—
 
-  - **(a)** promotes, in respect of issuer audits, quality, expertise, and integrity in the profession of auditors; and
+  - **(a)** promotes, in respect of FMC audits, quality, expertise, and integrity in the profession of auditors; and
 
   - **(b)** promotes the recognition of the professional status of New Zealand auditors in overseas jurisdictions.
 
@@ -115,3 +127,15 @@
   - **(a)** is domiciled in the country, state, or territory; or
 
   - **(b)** is living in the country, state, or territory and the place where that person usually lives is, and has been for the immediately preceding 12 months, in the country, state, or territory, whether or not that person has on occasions been away from the country, state, or territory during that period.
+
+## History
+
+- Section 6(1) *auditing and assurance standard*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *engagement partner*: amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *FMC audit*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *group financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *issuer*: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *issuer audit*: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(2)(a): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

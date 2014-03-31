@@ -12,7 +12,7 @@
 
   - **(e)** the expiry date of each licence that is currently in force (and whether the licence continues in force under section 17(4)); and
 
-  - **(f)** the kinds of issuer audits in respect of which the licensed auditor is authorised to act under each licence; and
+  - **(f)** the kinds of FMC audits in respect of which the licensed auditor is authorised to act under each licence; and
 
   - **(g)** the conditions placed on each licence that is currently in force; and
 
@@ -43,3 +43,7 @@
   - **(c)** any other information or documentation that the Registrar considers necessary or desirable for the purposes of the register.
 
 - **(4)** The Registrar must remove from the register information about a former licensed auditor contained in the register under subsection (3)(a) if the last licence held by the person was cancelled or expired more than 7 years ago.
+
+## History
+
+- Section 41(1)(f): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

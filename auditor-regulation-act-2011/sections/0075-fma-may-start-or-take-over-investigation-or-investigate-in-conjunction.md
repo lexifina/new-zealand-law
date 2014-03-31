@@ -8,7 +8,7 @@
 
   - **(c)** conduct an investigation in conjunction with an accredited body.
 
-- **(2)** However, the FMA may not investigate, under this subpart, the conduct of a member of an accredited body in respect of an issuer audit unless—
+- **(2)** However, the FMA may not investigate, under this subpart, the conduct of a member of an accredited body in respect of an FMC audit unless—
 
   - **(a)** the FMA is satisfied on reasonable grounds that—
 
@@ -18,6 +18,11 @@
 
   - **(b)** the accredited body has asked the FMA to act under this subpart in respect of the matter.
 
-- **(3)** In this subpart, an **investigation** is an investigation into the conduct of a licensed auditor in respect of 1 or more issuer audits (whether he or she holds a licence issued under section 11 or 12).
+- **(3)** In this subpart, an **investigation** is an investigation into the conduct of a licensed auditor in respect of 1 or more FMC audits (whether he or she holds a licence issued under section 11 or 12).
 
 - **(4)** This subpart does not limit any other powers of the FMA, under any other enactment, to investigate or inquire into any matter.
+
+## History
+
+- Section 75(2): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 75(3): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

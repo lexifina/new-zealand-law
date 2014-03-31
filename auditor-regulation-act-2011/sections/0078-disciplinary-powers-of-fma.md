@@ -1,10 +1,10 @@
 # Section 78: Disciplinary powers of FMA
 
-- **(1)** The FMA may, after acting under section 75, make 1 or more of the orders specified in subsection (2) if it is satisfied on reasonable grounds that 1 or more issuer audits carried out by the licensed auditor are not being, or have not been, carried out—
+- **(1)** The FMA may, after acting under section 75, make 1 or more of the orders specified in subsection (2) if it is satisfied on reasonable grounds that 1 or more FMC audits carried out by the licensed auditor are not being, or have not been, carried out—
 
   - **(a)** in accordance with—
 
-    - **(i)** the requirements imposed by or under this Act or any other enactments that relate to the conduct of issuer audits; or
+    - **(i)** the requirements imposed by or under this Act or any other enactments that relate to the conduct of FMC audits; or
 
     - **(ii)** auditing and assurance standards; or
 
@@ -18,7 +18,7 @@
 
   - **(c)** an order that the licensed auditor's licence be suspended for the period that the FMA thinks fit:
 
-  - **(d)** an order prohibiting the licensed auditor from acting in respect of a specified issuer audit, or a specified class or classes of issuer audit,—
+  - **(d)** an order prohibiting the licensed auditor from acting in respect of a specified FMC audit, or a specified class or classes of FMC audit,—
 
     - **(i)** permanently; or
 
@@ -37,3 +37,9 @@
   - **(b)** the FMA gives the licensed auditor or his or her representative an opportunity to make written submissions and to be heard on the matter within that notice period.
 
 - **(4)** The FMA may order that an order under this section is to take effect immediately or at some later time.
+
+## History
+
+- Section 78(1): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 78(1)(a)(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 78(2)(d): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

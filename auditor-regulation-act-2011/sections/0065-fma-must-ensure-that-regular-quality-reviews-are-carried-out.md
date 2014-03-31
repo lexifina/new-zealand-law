@@ -10,11 +10,11 @@
 
   - **(a)** promoting compliance with—
 
-    - **(i)** the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; and
+    - **(i)** the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
 
     - **(ii)** auditing and assurance standards; and
 
-  - **(b)** otherwise promoting reasonable care, diligence, and skill in the carrying out of issuer audits.
+  - **(b)** otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits.
 
 - **(3)** A quality review must be carried out at least once in every 4-year period during which,—
 
@@ -23,3 +23,8 @@
   - **(b)** in the case of subsection (1)(b), the person holds a licence issued under section 11.
 
 - **(4)** The audit firm or licensed auditor (as the case may be) must pay to the FMA the prescribed fees and charges in respect of a quality review at the prescribed time or times.
+
+## History
+
+- Section 65(2)(a)(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(2)(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

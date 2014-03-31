@@ -10,7 +10,7 @@
 
 - **(3)** If 1 or more classes of licences issued by A continue in force as a result of an order under subsection (2), the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may perform regulatory functions in respect of those licences as if the other accredited body issued those licences (and that other accredited body may be the FMA acting under section 91).
 
-- **(4)** The FMA may authorise a person whose licence is suspended or cancelled under subsection (1) to act, or continue to act, in respect of an issuer audit under section 23.
+- **(4)** The FMA may authorise a person whose licence is suspended or cancelled under subsection (1) to act, or continue to act, in respect of an FMC audit under section 23.
 
 - **(5)** Subsection (1) is subject to subsections (2) and (4).
 
@@ -19,3 +19,7 @@
   - **(a)** the cancellation or suspension of A's accreditation under section 59 does not result in the cancellation or suspension of the registration of the audit firm; but
 
   - **(b)** the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may act as the relevant body under that subpart (and that other accredited body may be the FMA acting under section 91).
+
+## History
+
+- Section 61(4): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

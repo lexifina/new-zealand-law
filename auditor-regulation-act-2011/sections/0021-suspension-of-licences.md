@@ -10,9 +10,9 @@
 
     - **(iii)** has not satisfied the requirements of a competence programme that he or she is required to complete (in the case of a licence issued under section 11) or has failed to comply with the requirements referred to in section 12(1)(c) (in the case of a licence issued under section 12); or
 
-  - **(b)** that 1 or more issuer audits carried out by the person are not being, or have not been, carried out—
+  - **(b)** that 1 or more FMC audits carried out by the person are not being, or have not been, carried out—
 
-    - **(i)** in accordance with this Act or any other enactment that relates to the conduct of an issuer audit; or
+    - **(i)** in accordance with this Act or any other enactment that relates to the conduct of an FMC audit; or
 
     - **(ii)** in accordance with auditing and assurance standards; or
 
@@ -29,3 +29,8 @@
   - **(a)** treated as suspended under section 61:
 
   - **(b)** suspended by the FMA under subpart 6 or 7.
+
+## History
+
+- Section 21(1)(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 21(1)(b)(i): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -12,11 +12,11 @@
 
   - **(e)** the systems, policies, and procedures of the person's practice are satisfactory in terms of—
 
-    - **(i)** promoting compliance with the requirements imposed by or under this Act and other enactments that relate to the conduct of issuer audits; and
+    - **(i)** promoting compliance with the requirements imposed by or under this Act and other enactments that relate to the conduct of FMC audits; and
 
     - **(ii)** promoting compliance with auditing and assurance standards; and
 
-    - **(iii)** otherwise promoting reasonable care, diligence, and skill in the carrying out of issuer audits; and
+    - **(iii)** otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits; and
 
   - **(f)** the person is otherwise a fit and proper person to hold a licence.
 
@@ -37,3 +37,8 @@
 - **(4)** Every applicant under subsection (1) must provide to the FMA the information that is required by the FMA to assist it in determining the application.
 
 - **(5)** This section does not prevent a licence from being issued to an overseas auditor under section 11.
+
+## History
+
+- Section 12(1)(e)(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(1)(e)(iii): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
