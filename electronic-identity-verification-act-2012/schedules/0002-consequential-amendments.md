@@ -4,11 +4,11 @@
 
 ### Part 1: Amendments to Acts
 
-### Criminal Procedure Act 2011 (2011 No 81)
+### Criminal Procedure Act 2011 (2011 No 81)
 
 Schedule 3: insert:
 
-### Electronic Identity Verification Act 2012 (2012 No 123)
+### Electronic Identity Verification Act 2012 (2012 No 123)
 
 Section 7: omit the definition of **conviction on indictment**.
 
@@ -20,14 +20,14 @@ Section 62(4): omit on indictment.
 
 Section 63(2): omit on indictment.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 Schedule 3: insert in its appropriate alphabetical order:
 
 | Electronic Identity Verification Act 2012 | Section 39 |
 | --- | --- |
 
-### Search and Surveillance Act 2012 (2012 No 24)
+### Search and Surveillance Act 2012 (2012 No 24)
 
 New section 239A: insert:
 
@@ -37,7 +37,7 @@ New section 239A: insert:
 
 - **(2)** In section 25, replace A District Court Judge or Justice or Community Magistrate or Registrar who is not a constable may issue a search warrant under the Summary Proceedings Act 1957 with An issuing officer may issue a search warrant under the Search and Surveillance Act 2012.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 Part 2 of Schedule 1: insert in its appropriate alphabetical order:
 
