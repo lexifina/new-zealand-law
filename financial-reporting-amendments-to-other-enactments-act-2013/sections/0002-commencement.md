@@ -5,3 +5,7 @@
 - **(2)** To the extent that it is not previously brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
 
 - **(3)** In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+## History
+
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
