@@ -4,7 +4,7 @@ In this Act, **financial service** means any of the following financial services
 
 - **(a)** a financial adviser service:
 
-- **(ab)** a broking service:
+- **(ab)** a broking service (including a custodial service):
 
 - **(b)** acting as a deposit taker as defined in the Reserve Bank of New Zealand Act 1989:
 
@@ -51,6 +51,7 @@ In this Act, **financial service** means any of the following financial services
 ## History
 
 - Section 5(ab): inserted, on 1 July 2010, by section 8(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(ab): amended, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(i): substituted, on 1 July 2010, by section 8(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ia): inserted, on 1 July 2010, by section 8(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(ia)(ia): inserted, on 1 October 2011, by section 61(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
