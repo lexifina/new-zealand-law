@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **statement of intent** means the accountability document, the purpose of which is stated in section 27
 
-**subsidiary** means a subsidiary of the Service within the meaning of section 2 of the Financial Reporting Act 1993
+**subsidiary** means a subsidiary of the Service within the meaning of section 5 of the Financial Reporting Act 2013
 
 **Te Pūtahi Paoho** means the Māori Television Electoral College established by section 12
 
@@ -52,3 +52,4 @@ In this Act, unless the context otherwise requires,—
 - Section 6 *delivery platform*: inserted, on 28 November 2013, by section 6 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 6 *digital terrestrial television network*: inserted, on 28 November 2013, by section 6 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 6 *ōna tikanga*: inserted, on 28 November 2013, by section 6 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 ***subsidiary***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

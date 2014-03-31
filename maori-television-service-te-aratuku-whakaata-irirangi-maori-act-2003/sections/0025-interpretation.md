@@ -8,7 +8,7 @@ In this subpart, unless the context otherwise requires,—
 
 **financial report** means the report referred to in section 43
 
-**generally accepted accounting practice** has the same meaning it has in section 3 of the Financial Reporting Act 1993
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
 **group** means a group comprising the Service and its subsidiaries
 
@@ -25,3 +25,7 @@ In this subpart, unless the context otherwise requires,—
 **statement of responsibility** means the accountability document described in section 42
 
 **statement of service performance** means part of the annual report referred to in section 41(1)(c).
+
+## History
+
+- Section 25 ***generally accepted accounting practice***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
