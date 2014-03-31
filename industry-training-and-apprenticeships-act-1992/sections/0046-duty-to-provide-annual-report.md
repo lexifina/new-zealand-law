@@ -2,7 +2,7 @@
 
 - **(1)** As soon as is practicable after the end of a financial year during which a levy has been paid to an industry training organisation under a levy order, the organisation—
 
-  - **(a)** must prepare, in respect of that year, financial statements in accordance with generally accepted accounting practice; and
+  - **(a)** must prepare, in respect of that year, financial statements in accordance with generally accepted accounting practice (within the meaning of section 8 of the Financial Reporting Act 2013); and
 
   - **(b)** must include in the financial statements required by paragraph (a) all the necessary information to explain—
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 46: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+- Section 46(1)(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
