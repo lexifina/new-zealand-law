@@ -37,7 +37,9 @@
 - [Section 16: Application of fees received by Board](sections/0016-application-of-fees-received-by-board.md)
 - [Section 17: Fees and allowances](sections/0017-fees-and-allowances.md)
 - [Section 18: Unauthorised expenditure](sections/0018-unauthorised-expenditure.md)
-- [Section 19: Accounts](sections/0019-accounts.md)
+- [Section 19: Accounting records must be kept](sections/0019-accounting-records-must-be-kept.md)
+- [Section 19A: Financial statements must be prepared](sections/0019a-financial-statements-must-be-prepared.md)
+- [Section 19B: Financial statements must be audited](sections/0019b-financial-statements-must-be-audited.md)
 - [Section 20: Annual report](sections/0020-annual-report.md)
 
 ### Part 3: Licensing of cadastral surveyors

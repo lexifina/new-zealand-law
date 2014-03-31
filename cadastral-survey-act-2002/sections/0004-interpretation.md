@@ -2,6 +2,8 @@
 
 In this Act, unless the context otherwise requires,—
 
+**applicable auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
 **Board** means the Cadastral Surveyors Licensing Board of New Zealand established by section 10
 
 **cadastral survey** means the determination and description of the spatial extent (including boundaries) of interests under a tenure system
@@ -23,6 +25,10 @@ In this Act, unless the context otherwise requires,—
 **digital cadastral survey dataset** means cadastral survey dataset in digital form
 
 **document** has the same meaning as in the Official Information Act 1982
+
+**financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
 **geodetic system** means a system that enables positions on the surface of the Earth to be determined by reference to a mathematical model that describes the size and shape of the Earth
 
@@ -55,3 +61,9 @@ In this Act, unless the context otherwise requires,—
 **tenure system** means a system that provides for the creation and transfer of interests in land
 
 **tenure-system information** means the information necessary to enable the creation or transfer of interests under a tenure system.
+
+## History
+
+- Section 4 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
