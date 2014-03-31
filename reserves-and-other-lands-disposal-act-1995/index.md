@@ -19,7 +19,8 @@
 - [Section 7: Trust property](sections/0007-trust-property.md)
 - [Section 8: Term of office of members of Ngati Whakaue Education Endowment Trust Board](sections/0008-term-of-office-of-members-of-ngati-whakaue-education-endowment-trust-b.md)
 - [Section 9: Meetings of Ngati Whakaue Education Endowment Trust Board](sections/0009-meetings-of-ngati-whakaue-education-endowment-trust-board.md)
-- [Section 10: Accounts and audit](sections/0010-accounts-and-audit.md)
+- [Section 10: Financial statements must be prepared](sections/0010-financial-statements-must-be-prepared.md)
+- [Section 10A: Financial statements must be audited](sections/0010a-financial-statements-must-be-audited.md)
 - [Section 11: Annual report](sections/0011-annual-report.md)
 - [Section 12: Repeals](sections/0012-repeals.md)
 
