@@ -18,7 +18,7 @@
 *Consequential changes to overseas-based repayment obligation*
 
 - [Section 8: Section 110 amended (Repayment obligations of overseas-based borrowers)](sections/0008-section-110-amended-repayment-obligations-of-overseas-based-borrowers.md)
-- [Section 9: Section 111 amended (Exceptions to repayment obligations of overseas-based borrowers)](sections/0009-section-111-amended-exceptions-to-repayment-obligations-of-overseas-ba.md)
+- [Section 9: Section 111 amended (Exceptions to repayment obligations of overseas-based borrowers)](sections/0009-section-111-amended-exceptions-to-repayment-obligations-of-overseas-ba.md) *(repealed)*
 
 *Consequential repeals of spent amending provisions*
 
