@@ -1,16 +1,6 @@
 # Retirement Villages Act 2003: reprint notes
 
-### Reprints notes Contents
-
-- **(1)** General
-
-- **(2)** Legal status
-
-- **(3)** Editorial and format changes
-
-- **(4)** Amendments incorporated in this reprint
-
-### Notes
+### Reprints notes
 
 ### 1: General
 
@@ -28,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 113–116
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 

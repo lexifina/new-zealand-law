@@ -4,11 +4,11 @@
 
   - **(a)** for the purpose of—
 
-    - **(i)** ascertaining whether a retirement village or operator complies, or has complied, with this Act or the Financial Reporting Act 1993; or
+    - **(i)** ascertaining whether a retirement village or operator complies, or has complied, with this Act; or
 
-    - **(ii)** ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act or the Financial Reporting Act 1993; or
+    - **(ii)** ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act; or
 
-    - **(iii)** detecting offences against this Act or the Financial Reporting Act 1993; and
+    - **(iii)** detecting offences against this Act; and
 
   - **(b)** if, in the Registrar's opinion, it is in the public interest to do so,—
 
@@ -29,3 +29,9 @@
   - **(b)** money or other property that is, or has been, managed, supervised, controlled, or held in trust by or for the retirement village.
 
 - **(5)** Nothing in this section requires any person to produce a document if that person could refuse to produce that document in proceedings on the grounds of any privilege available in a court of law.
+
+## History
+
+- Section 97(1)(a)(i): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 97(1)(a)(ii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 97(1)(a)(iii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

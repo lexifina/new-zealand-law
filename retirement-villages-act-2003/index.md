@@ -19,6 +19,8 @@
 
 ### Part 2: Registration, occupation right agreements, and related requirements and rules
 
+> Heading: inserted, on 1 April 2014, by section 115 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
 
 *Registration of retirement villages*
 
@@ -78,6 +80,16 @@
 *Rights of residents in relation to occupancy right*
 
 - [Section 35: No legal impediments to occupation](sections/0035-no-legal-impediments-to-occupation.md)
+
+*Financial reporting*
+
+- [Section 35A: Accounting records](sections/0035a-accounting-records.md)
+- [Section 35B: Financial statements must be prepared](sections/0035b-financial-statements-must-be-prepared.md)
+- [Section 35C: Financial statements for retirement villages](sections/0035c-financial-statements-for-retirement-villages.md)
+- [Section 35D: Financial statements must be audited](sections/0035d-financial-statements-must-be-audited.md)
+- [Section 35E: Audit must be carried out in accordance with auditing and assurance standards](sections/0035e-audit-must-be-carried-out-in-accordance-with-auditing-and-assurance-st.md)
+- [Section 35F: Non-application of section 35B if alternative financial reporting duties under financial markets legislation](sections/0035f-non-application-of-section-35b-if-alternative-financial-reporting-duti.md)
+- [Section 35G: Financial reporting offences](sections/0035g-financial-reporting-offences.md)
 
 ### Part 3: Retirement Commissioner and statutory supervisors
 

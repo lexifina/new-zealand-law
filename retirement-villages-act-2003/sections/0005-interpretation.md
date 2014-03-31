@@ -2,6 +2,8 @@
 
 In this Act, unless the context otherwise requires,—
 
+**accounting period** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
 **advertisement**—
 
 - **(a)** means any publication to the public or to any section of the public or to any individual of any words, whether written or printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote a retirement village,—
@@ -11,6 +13,12 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** that is prepared with the co-operation of, or by arrangement with, the operator or promoter of that village; and
 
 - **(b)** includes a disclosure statement
+
+**applicable auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
+**applicable financial reporting standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
+**balance date** has the same meaning as in section 41 of the Financial Reporting Act 2013
 
 **capital sum**, in relation to a residential unit, means any of the following:
 
@@ -42,11 +50,15 @@ In this Act, unless the context otherwise requires,—
 
 **facilities**, in relation to a retirement village, means facilities of a shared or communal kind provided in the retirement village for the benefit of residents of the retirement village and includes recreational facilities and amenities
 
+**financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
 **former resident** means a person—
 
 - **(a)** who was a resident of a retirement village on or after the date on which this section comes into force; and
 
 - **(b)** whose occupation right agreement has since terminated
+
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
 **hospital care institution** has the meaning specified in section 58(4) of the Health and Disability Services (Safety) Act 2001
 
@@ -91,6 +103,8 @@ In this Act, unless the context otherwise requires,—
   - **(i)** acting solely in his or her professional capacity; or
 
   - **(ii)** who has ceased to have any involvement with the village
+
+**qualified auditor** has the same meaning as in section 35 of the Financial Reporting Act 2013
 
 **register** means the register maintained under Schedule 1
 
@@ -144,5 +158,12 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 5 *accounting period*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5 *applicable financial reporting standard*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5 *balance date*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5 *financial statements*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5 *qualified auditor*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 *resident* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

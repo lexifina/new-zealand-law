@@ -8,11 +8,13 @@
 
   - **(a)** the certificate referred to in section 16; and
 
-  - **(b)** a copy of the audited financial statements that the operator is required to prepare under the Financial Reporting Act 1993 (being statements that comply with that Act); and
+  - **(b)** a copy of the audited financial statements prepared by the operator under section 35B or under an Act referred to in section 35F; and
+
+  - **(ba)** a copy of the audited financial statements prepared by the operator under section 35C (if any); and
 
   - **(c)** if the operator is not exempt, under section 41, from the requirement to appoint a statutory supervisor, a certificate signed by the statutory supervisor stating that—
 
-    - **(i)** the operator has supplied to the supervisor a copy of the retirement village's audited financial statements (being statements that in the supervisor's opinion comply with the Financial Reporting Act 1993); and
+    - **(i)** the operator has supplied to the supervisor a copy of the financial statements of the operator and, if section 35C applies, financial statements of the village; and
 
     - **(ii)** the information contained in the annual return is, to the best of the supervisor's knowledge and belief, accurate; and
 
@@ -24,4 +26,6 @@
 
 ## History
 
-- Section 13(3)(b): substituted, on 15 December 2005, by section 4 of the Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 13(3)(b): replaced, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(3)(ba): inserted, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(3)(c)(i): replaced, on 1 April 2014, by section 114(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
