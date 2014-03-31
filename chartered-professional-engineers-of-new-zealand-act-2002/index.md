@@ -97,7 +97,7 @@
 - [Section 52: Registration Authority to provide annual performance report to Council](sections/0052-registration-authority-to-provide-annual-performance-report-to-council.md)
 - [Section 53: Council to provide annual performance reports on Registration Authority to Minister](sections/0053-council-to-provide-annual-performance-reports-on-registration-authorit.md)
 - [Section 54: Obligation for Council to prepare own annual report](sections/0054-obligation-for-council-to-prepare-own-annual-report.md)
-- [Section 55: Annual financial statements and statement of responsibility](sections/0055-annual-financial-statements-and-statement-of-responsibility.md)
+- [Section 55: Financial statements and statement of responsibility](sections/0055-financial-statements-and-statement-of-responsibility.md)
 - [Section 56: Audit](sections/0056-audit.md)
 - [Section 57: Obligation for Council to provide own annual report to Minister](sections/0057-obligation-for-council-to-provide-own-annual-report-to-minister.md)
 - [Section 58: Council to publish reports](sections/0058-council-to-publish-reports.md)
