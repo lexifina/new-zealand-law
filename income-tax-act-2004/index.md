@@ -299,6 +299,7 @@
 
 - [Section CF 1: Benefits, pensions, compensation, and government grants](sections/cf-0001-benefits-pensions-compensation-and-government-grants.md)
 - [Section CF 2: Remission of specified suspensory loans](sections/cf-0002-remission-of-specified-suspensory-loans.md)
+- [Section CF 3: Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014](sections/cf-0003-optional-treatment-of-withdrawals-from-foreign-superannuation-schemes.md)
 
 #### Subpart CG: Recoveries
 
