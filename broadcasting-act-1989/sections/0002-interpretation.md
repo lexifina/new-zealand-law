@@ -92,7 +92,7 @@
 
   - **(b)** does not include any news or current affairs programme
 
-  **total revenue** means all income classified as revenue by the applicable financial reporting standard issued under section 24 of the Financial Reporting Act 1993
+  **total revenue** means all income classified as revenue by the applicable financial reporting standard (within the meaning of section 5 of the Financial Reporting Act 2013)
 
   **transmit on demand** means the transmission of content, by any means, made on the demand of a particular person for reception by that person
 
@@ -127,8 +127,7 @@
 - Section 2(1) *Minister*: substituted, on 1 July 2000, by section 3(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 2(1) *series*: inserted, on 1 July 1996, by section 2 of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 2(1) *total operating revenue*: repealed, on 20 September 2007, by section 4(1) of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 2(1) *total revenue*: inserted, on 20 September 2007, by section 4(2) of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Section 2(1) *total revenue*: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 2(1) *total revenue*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *transmit on demand*: inserted, on 14 March 2008, by section 4 of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): added, on 28 August 1990, by section 3(3) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
