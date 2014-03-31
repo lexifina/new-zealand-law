@@ -20,7 +20,7 @@
 
   - **(e)** a Part 6 services provision (other than a provision specified in section 449(4)):
 
-  - **(f)** a Part 7 financial reporting provision (other than a provision specified in section 461(4)):
+  - **(f)** a Part 7 financial reporting provision (other than a provision specified in section 461M(4)):
 
   - **(g)** an unsolicited offer provision:
 
@@ -31,3 +31,7 @@
   - **(a)** $200,000 in the case of a contravention, or involvement in a contravention, by an individual; or
 
   - **(b)** $600,000 in any other case.
+
+## History
+
+- Section 490(2)(f): amended, on 1 April 2014, by section 51 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

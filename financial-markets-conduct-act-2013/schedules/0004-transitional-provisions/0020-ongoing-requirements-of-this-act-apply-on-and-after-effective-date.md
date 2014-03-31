@@ -14,6 +14,10 @@
 
 - **(2)** The provisions referred to in subclause (1) apply with all necessary modifications as if the security had been offered and allotted under a regulated offer under this Act.
 
+- **(2A)** For the purposes of subclause (1), the security must, on and after the effective date, be treated as being a regulated product under section 451(a) and, accordingly, the issuer must be treated as being an FMC reporting entity (unless section 452 applies).
+
+- **(2B)** *See* section 56 of the Financial Reporting Act 2013 (which provides for the former law to generally continue to apply to accounting periods that commence before the commencement of that Act).
+
 - **(3)** However, subclause (1) and clauses 21, 22, and 30 (obligations relating to registration of a scheme under this Act) do not apply to a security if,—
 
   - **(a)** before the effective date, the security is cancelled, redeemed, or forfeited, or all of the obligations owing under the security have been discharged; or
@@ -23,3 +27,8 @@
   - **(c)** under the 1978 Act, the security was a debt security but, as a result of section 5(2C) or (3) of that Act, section 33(2) of that Act did not apply to the security; or
 
   - **(d)** under the 1978 Act, the security was a participatory security but, as a result of section 5(3) of that Act, section 33(3) of that Act did not apply to the security.
+
+## History
+
+- Schedule 4 clause 20(2A): inserted, on 1 April 2014, by section 61(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 4 clause 20(2B): inserted, on 1 April 2014, by section 61(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

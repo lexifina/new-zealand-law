@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **accounting period** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
+
   **acquire**—
 
   - **(a)** includes obtain by buying, subscribing, or taking an assignment or transfer of; and
@@ -22,6 +24,10 @@
 
   **alternative disclosure obligation** means any provision of regulations made under section 351 that is stated by those regulations to be an alternative disclosure obligation
 
+  **applicable auditing and assurance standard** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
+
+  **applicable financial reporting standard** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
+
   **application**, in relation to financial products, includes an offer to acquire the financial products whether in writing or otherwise
 
   **associated person** or **associated** has the meaning set out in section 12(1)
@@ -32,7 +38,7 @@
 
   **authorised financial adviser** has the same meaning as in section 5 of the Financial Advisers Act 2008
 
-  **balance date** has the same meaning as in section 7 of the Financial Reporting Act 1993
+  **balance date** has the same meaning as in section 41 of the Financial Reporting Act 2013
 
   **broadcaster** has the same meaning as in section 2(1) of the Broadcasting Act 1989
 
@@ -232,7 +238,13 @@
 
   - **(c)** does not include, for the purposes of any provision of this Act, any class or classes of services declared by the regulations not to be financial services for the purposes of that provision
 
+  **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
   **FMA** means the Financial Markets Authority established by Part 2 of the Financial Markets Authority Act 2011
+
+  **FMC reporting entity** has the meaning set out in section 451
+
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
   **generally available to the market** has the meaning set out in section 232
 
@@ -245,6 +257,10 @@
   - **(b)** means (in the case of a managed investment scheme constituted as a trust) the 1 or more trust deeds that constitutes the scheme or (in the case of any other managed investment scheme) the 1 or more deeds, agreements, or instruments that constitute or govern the scheme (for example, a partnership agreement):
 
   - **(c)** includes (in each case) any amendments to a document referred to in paragraph (a) or (b)
+
+  **group**, in Part 7, means a group comprising an FMC reporting entity and its subsidiaries
+
+  **group financial statements** has the same meaning as in section 7 of the Financial Reporting Act 2013
 
   **in the business of**, in relation to any service or other activity, means carrying on a business of that type (whether or not the business is the person's only business or the person's principal business)
 
@@ -329,6 +345,12 @@
   **lawyer** has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006
 
   **licence** means a licence under this Act or, in relation to a supervisor, the Financial Markets Supervisors Act 2011, and **licensed** means having a licence, or being authorised under a licence, under this Act or, in relation to a supervisor, having a licence under the Financial Markets Supervisors Act 2011
+
+  **licensed insurer**—
+
+  - **(a)** has the same meaning as in section 6 of the Insurance (Prudential Supervision) Act 2010; but
+
+  - **(b)** in Part 7, does not include a Lloyd's underwriter (within the meaning of that Act) or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)(b) of that Act
 
   **licensed market** means a financial product market that is licensed under Part 5 (subject to any regulations made under section 351(1)(d))
 
@@ -446,7 +468,7 @@
 
   **Part 6 services provision** means any of the provisions specified in section 449(3) or (4)
 
-  **Part 7 financial reporting provision** means any of the provisions specified in section 461(3) or (4)
+  **Part 7 financial reporting provision** means any of the provisions specified in section 461M(3) or (4)
 
   **participant** means, in relation to a licensed market, a person authorised by the licensed market operator to participate in that market
 
@@ -472,7 +494,7 @@
 
   **QFE adviser** has the same meaning as in section 5 of the Financial Advisers Act 2008
 
-  **qualified auditor** has the meaning set out in section 458
+  **qualified auditor** has the meaning set out in section 461E
 
   **quoted**, in relation to—
 
@@ -594,7 +616,11 @@
 
   **stop order** means an order under section 462
 
-  **subsidiary** has the meaning set out in section 5 of the Companies Act 1993
+  **subsidiary**—
+
+  - **(a)** has the meaning set out in section 5 of the Companies Act 1993; and
+
+  - **(b)** in Part 7, includes any entity that is classified as a subsidiary in any applicable financial reporting standard
 
   **substantial holding** has the meaning set out in section 274
 
@@ -691,3 +717,19 @@
     - **(ii)** to be calculated by reference to a formula:
 
     - **(iii)** required to be fixed by a suitably qualified person who is not associated with or interested in the entity or manager of the scheme.
+
+## History
+
+- Section 6(1) *accounting period*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *balance date*: replaced, on 1 April 2014, by section 46(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *group*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *group financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *licensed insurer*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *Part 7 financial reporting provision*: replaced, on 1 April 2014, by section 46(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 46(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

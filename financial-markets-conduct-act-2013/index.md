@@ -618,7 +618,7 @@
 
 - [Section 349: FMA may give advice to Minister](sections/0349-fma-may-give-advice-to-minister.md)
 - [Section 350: Delegation of Minister's licensing functions and powers to FMA](sections/0350-delegation-of-minister-s-licensing-functions-and-powers-to-fma.md)
-- [Section 351: Regulations modifying Part for licensed markets](sections/0351-regulations-modifying-part-for-licensed-markets.md)
+- [Section 351: Regulations modifying this Part or Part 7 for licensed markets](sections/0351-regulations-modifying-this-part-or-part-7-for-licensed-markets.md)
 
 #### Subpart 8: Operation of licensed markets
 
@@ -801,30 +801,78 @@
 
 ### Part 7: Financial reporting
 
+> Part 7: replaced, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-#### Subpart 1: Overview
+
+#### Subpart 1: Overview, application, and interpretation
+
+> Subpart 1 heading: replaced, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 - [Section 450: Overview](sections/0450-overview.md)
-- [Section 451: Interpretation](sections/0451-interpretation.md)
+- [Section 451: Meaning of FMC reporting entity](sections/0451-meaning-of-fmc-reporting-entity.md)
+- [Section 452: Company that issues equity securities not FMC reporting entity if fewer than 50 shareholders](sections/0452-company-that-issues-equity-securities-not-fmc-reporting-entity-if-fewe.md)
+- [Section 453: Recipients of money from conduit issuers](sections/0453-recipients-of-money-from-conduit-issuers.md)
+- [Section 454: Miscellaneous provisions relating to application](sections/0454-miscellaneous-provisions-relating-to-application.md)
 
 #### Subpart 2: Accounting records
 
-- [Section 452: Issuer must keep proper accounting records](sections/0452-issuer-must-keep-proper-accounting-records.md)
-- [Section 453: Place where accounting records to be kept](sections/0453-place-where-accounting-records-to-be-kept.md)
-- [Section 454: Accounting records to be in English](sections/0454-accounting-records-to-be-in-english.md)
-- [Section 455: Period for which accounting records to be kept](sections/0455-period-for-which-accounting-records-to-be-kept.md)
-- [Section 456: Inspection of accounting records](sections/0456-inspection-of-accounting-records.md)
+> Subpart 2 heading: replaced, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
-#### Subpart 3: Audit of financial statements
+- [Section 455: FMC reporting entities must keep proper accounting records](sections/0455-fmc-reporting-entities-must-keep-proper-accounting-records.md)
+- [Section 456: Place where accounting records to be kept](sections/0456-place-where-accounting-records-to-be-kept.md)
+- [Section 457: Accounting records to be in English](sections/0457-accounting-records-to-be-in-english.md)
+- [Section 458: Period for which accounting records to be kept](sections/0458-period-for-which-accounting-records-to-be-kept.md)
+- [Section 459: Inspection of accounting records](sections/0459-inspection-of-accounting-records.md)
 
-- [Section 457: Financial statements to be audited](sections/0457-financial-statements-to-be-audited.md)
-- [Section 458: Meaning of qualified auditor](sections/0458-meaning-of-qualified-auditor.md)
-- [Section 459: Appointment of registered audit firm](sections/0459-appointment-of-registered-audit-firm.md)
-- [Section 460: Application of other Acts not affected](sections/0460-application-of-other-acts-not-affected.md)
+#### Subpart 3: Preparation, audit, and lodgement of financial statements
+
+> Subpart 3 heading: replaced, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Heading: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Heading: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Heading: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Heading: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Heading: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+
+*Preparation of financial statements*
+
+- [Section 460: Financial statements must be prepared](sections/0460-financial-statements-must-be-prepared.md)
+- [Section 461: Group financial statements must be prepared](sections/0461-group-financial-statements-must-be-prepared.md)
+- [Section 461A: Financial statements for registered schemes and funds](sections/0461a-financial-statements-for-registered-schemes-and-funds.md)
+- [Section 461B: Financial statements for overseas FMC reporting entity to include financial statements for New Zealand business](sections/0461b-financial-statements-for-overseas-fmc-reporting-entity-to-include-fina.md)
+- [Section 461C: Failure to comply with authoritative notice does not give rise to pecuniary penalty](sections/0461c-failure-to-comply-with-authoritative-notice-does-not-give-rise-to-pecu.md)
+
+*Audit of financial statements*
+
+- [Section 461D: Financial statements must be audited](sections/0461d-financial-statements-must-be-audited.md)
+- [Section 461E: Meaning of qualified auditor](sections/0461e-meaning-of-qualified-auditor.md)
+- [Section 461F: Audit must be carried out in accordance with auditing and assurance standards](sections/0461f-audit-must-be-carried-out-in-accordance-with-auditing-and-assurance-st.md)
+- [Section 461G: Auditor's report](sections/0461g-auditor-s-report.md)
+
+*Lodgement of financial statements*
+
+- [Section 461H: Lodgement of financial statements](sections/0461h-lodgement-of-financial-statements.md)
+
+*Offences*
+
+- [Section 461I: Offence to knowingly fail to comply with financial reporting standards](sections/0461i-offence-to-knowingly-fail-to-comply-with-financial-reporting-standards.md)
+
+*FMC reporting entities with higher level of public accountability*
+
+- [Section 461J: External Reporting Board must have regard to indication of level of public accountability](sections/0461j-external-reporting-board-must-have-regard-to-indication-of-level-of-pu.md)
+- [Section 461K: FMA reporting entities considered to have higher level of public accountability](sections/0461k-fma-reporting-entities-considered-to-have-higher-level-of-public-accou.md)
+- [Section 461L: FMA may issue notice relating to level of public accountability](sections/0461l-fma-may-issue-notice-relating-to-level-of-public-accountability.md)
 
 #### Subpart 4: Civil liability for certain contraventions of this Part
 
-- [Section 461: Part 7 financial reporting provisions](sections/0461-part-7-financial-reporting-provisions.md)
+> Subpart 4: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+- [Section 461M: Part 7 financial reporting provisions](sections/0461m-part-7-financial-reporting-provisions.md)
 
 ### Part 8: Enforcement, liability, and appeals
 
@@ -921,7 +969,7 @@
 
 - [Section 499: General defences for person in contravention](sections/0499-general-defences-for-person-in-contravention.md)
 - [Section 500: Disclosure defences for person in contravention](sections/0500-disclosure-defences-for-person-in-contravention.md)
-- [Section 501: Additional disclosure defence for directors who are treated as contravening](sections/0501-additional-disclosure-defence-for-directors-who-are-treated-as-contrav.md)
+- [Section 501: Additional disclosure or financial reporting defence for directors who are treated as contravening](sections/0501-additional-disclosure-or-financial-reporting-defence-for-directors-who.md)
 - [Section 502: Conduct still contravenes even if defence is available](sections/0502-conduct-still-contravenes-even-if-defence-is-available.md)
 
 *Defences for person involved in contravention of civil liability provisions*
@@ -993,7 +1041,7 @@
 *Accessories and attribution of liability*
 
 - [Section 533: Involvement in contraventions](sections/0533-involvement-in-contraventions.md)
-- [Section 534: Directors treated as having contravened in case of defective disclosure](sections/0534-directors-treated-as-having-contravened-in-case-of-defective-disclosur.md)
+- [Section 534: Directors treated as having contravened in case of defective disclosure or financial reporting contravention](sections/0534-directors-treated-as-having-contravened-in-case-of-defective-disclosur.md)
 - [Section 535: State of mind of directors, employees, or agents attributed to body corporate or other principal](sections/0535-state-of-mind-of-directors-employees-or-agents-attributed-to-body-corp.md)
 - [Section 536: Conduct of directors, employees, or agents attributed to body corporate or other principal](sections/0536-conduct-of-directors-employees-or-agents-attributed-to-body-corporate.md)
 
@@ -1033,6 +1081,7 @@
 - [Section 559: Breach of exemption conditions](sections/0559-breach-of-exemption-conditions.md)
 - [Section 560: Exemptions in respect of specified overseas jurisdictions](sections/0560-exemptions-in-respect-of-specified-overseas-jurisdictions.md)
 - [Section 561: Effect of exemptions on regulated offers](sections/0561-effect-of-exemptions-on-regulated-offers.md)
+- [Section 561A: Financial reporting exemptions](sections/0561a-financial-reporting-exemptions.md)
 
 #### Subpart 3: FMA's designation power
 

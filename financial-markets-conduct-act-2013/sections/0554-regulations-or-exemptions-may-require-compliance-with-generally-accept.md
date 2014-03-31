@@ -18,8 +18,10 @@
 
 - **(3)** In this section,—
 
-  **auditing and assurance standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+  **auditing and assurance standard** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
 
-  **financial reporting standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+  **financial reporting standard** has the same meaning as in section 5(1) of the Financial Reporting Act 2013.
 
-  **generally accepted accounting practice** has the same meaning as in section 3 of the Financial Reporting Act 1993.
+## History
+
+- Section 554(3): replaced, on 1 April 2014, by section 56 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -10,6 +10,8 @@
 
   - **(a)** a notice issued under section 69:
 
+  - **(ab)** a notice issued under section 461L in respect of a class of FMC reporting entities:
+
   - **(b)** a class exemption:
 
   - **(c)** a class declaration.
@@ -43,3 +45,7 @@
     - **(i)** a particular person or transaction; or
 
     - **(ii)** persons associated with, or transactions involving, a particular person.
+
+## History
+
+- Section 571(2)(ab): inserted, on 1 April 2014, by section 59 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

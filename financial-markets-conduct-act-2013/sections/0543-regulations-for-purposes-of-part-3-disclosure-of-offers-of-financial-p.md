@@ -68,6 +68,10 @@
 
   - **(l)** prescribing kinds of category 2 products or currency forwards for the purposes of clause 21(c) or (d) of Schedule 1:
 
+  - **(la)** prescribing circumstances for the purposes of section 453(b)(ii):
+
+  - **(lb)** prescribing circumstances for the purposes of clause 27A of Schedule 1:
+
   - **(m)** prescribing circumstances for the purposes of clause 31(1)(c)(ii) or (2)(d)(ii) or 34(1)(d)(ii) of Schedule 1:
 
   - **(n)** prescribing matters for the purposes of the definitions of relevant person, relevant time, and prescribed transaction in clause 49 of Schedule 1:
@@ -75,3 +79,8 @@
   - **(o)** prescribing forms and information for the purposes of clause 46 of Schedule 1.
 
 - **(2)** Subsection (1)(a)(v) and (x) and (f) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those provisions).
+
+## History
+
+- Section 543(1)(la): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 543(1)(lb): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

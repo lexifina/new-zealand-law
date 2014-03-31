@@ -98,7 +98,7 @@
 
 *Financial reporting*
 
-- [Clause 50: Issuers continue to be issuers under Financial Reporting Act 1993](0050-issuers-continue-to-be-issuers-under-financial-reporting-act-1993.md)
+- [Clause 50: Issuers continue to be issuers under Financial Reporting Act 1993](0050-issuers-continue-to-be-issuers-under-financial-reporting-act-1993.md) *(repealed)*
 - [Clause 51: Section 10A of Auditor Regulation Act 2011 also applies to exemptions granted under Securities Act 1978](0051-section-10a-of-auditor-regulation-act-2011-also-applies-to-exemptions.md)
 
 *Offences and contraventions under repealed, revoked, or amended enactments*

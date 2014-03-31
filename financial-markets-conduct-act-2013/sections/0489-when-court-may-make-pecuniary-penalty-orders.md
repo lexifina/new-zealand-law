@@ -10,6 +10,14 @@
 
   - **(c)** may order the person to pay to the Crown a pecuniary penalty that the court considers appropriate if it is satisfied that the person has contravened, or been involved in a contravention of, a civil liability provision.
 
-- **(3)** However, a pecuniary penalty order may not be made for a contravention, or involvement in a contravention, of section 19.
+- **(3)** However, a pecuniary penalty order may not be made—
+
+  - **(a)** for a contravention, or involvement in a contravention, of section 19:
+
+  - **(b)** in the circumstances referred to in section 461C.
 
 - **(4)** The court may make a pecuniary penalty order against a director who is treated as contravening a civil liability provision under section 534 (but only if the FMA has applied for the order against the director).
+
+## History
+
+- Section 489(3): replaced, on 1 April 2014, by section 50 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
