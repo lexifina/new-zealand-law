@@ -6,7 +6,7 @@
 
   - **(b)** if a general meeting of shareholders has by special resolution resolved that the incorporation be wound up; or
 
-  - **(c)** if default has been made in the submission to a general meeting of shareholders, or in the filing in the court, of the statement of financial position and other documents required by section 276 to be so submitted and filed; or
+  - **(c)** if default has been made in the submission to a general meeting of shareholders, or in the filing in the court, of the financial statements and other documents required by sections 276A and 276B to be so submitted and filed; or
 
   - **(d)** if the number of shareholders is reduced below 2; or
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 282(1)(c): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 282(1)(c): replaced, on 1 April 2014, by section 123 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

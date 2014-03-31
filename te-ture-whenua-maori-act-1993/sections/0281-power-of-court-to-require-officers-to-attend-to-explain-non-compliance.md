@@ -6,11 +6,11 @@
 
   - **(aa)** failure to comply with section 274A(2):
 
-  - **(b)** failure to keep accounts as required by section 276(1):
+  - **(b)** failure to keep accounting records as required by section 276:
 
-  - **(c)** failure to submit to a general meeting of shareholders a statement of financial position and statement of financial performance and such other statements and reports as are required by section 276:
+  - **(c)** failure to submit to a general meeting of shareholders financial statements and such other statements and reports as are required by section 276A:
 
-  - **(d)** failure to file in the court the statement of financial position and other documents as required by section 276(7):
+  - **(d)** failure to file in the court the financial statements and other documents as required by section 276B:
 
   - **(e)** failure to appoint an auditor as required by section 277:
 
@@ -35,6 +35,6 @@
 ## History
 
 - Section 281(1)(aa): inserted, on 1 July 2002, by section 42 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 281(1)(c): amended, on 13 December 2006, by section 14 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
-- Section 281(1)(c): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 281(1)(d): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 281(1)(b): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 281(1)(c): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 281(1)(d): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
