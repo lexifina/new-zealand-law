@@ -56,6 +56,12 @@
 
   **establishment plan**, in relation to an establishing authority, means the plan prepared by that establishing authority pursuant to section 18; and includes a revised establishment plan prepared pursuant to section 27
 
+  **financial statements**, in relation to an energy company, means—
+
+  - **(a)** group financial statements within the meaning of section 7 of the Financial Reporting Act 2013 for the group comprising the energy company and its subsidiaries; or
+
+  - **(b)** if the energy company does not have any subsidiaries, financial statements within the meaning of section 6 of the Financial Reporting Act 2013 for the energy company
+
   **gas** has the same meaning as it has in section 2 of the Gas Act 1992
 
   **gas undertaking**, in relation to a local authority, means the undertaking of that local authority as it relates to the manufacture, extraction, storage, processing, treatment, distribution, or supply of gas; and includes—
@@ -65,6 +71,8 @@
   - **(b)** the sale or supply of services in relation to equipment or appliances that consume gas; and
 
   - **(c)** all the assets of the local authority used for or in connection with the gas undertaking of that local authority, including all land, buildings, works, machinery, mains, apparatus, fittings, appliances, stocks, by-products, contracts, and every other property, right, or interest, whether real or personal and whether legal or equitable, that is an asset of that gas undertaking
+
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
   **Inland Revenue Acts** means the Acts specified in the Schedule of the Tax Administration Act 1994
 
@@ -140,7 +148,9 @@
 
 ## History
 
+- Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *gas*: amended, on 1 April 1993, by section 58(2) of the Gas Act 1992 (1992 No 124).
+- Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Inland Revenue Acts*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *rules*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

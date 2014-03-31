@@ -68,7 +68,7 @@
 - [Section 41: Obligation to make statement of corporate intent available](sections/0041-obligation-to-make-statement-of-corporate-intent-available.md)
 - [Section 42: Circumstances in which accountability provisions not to apply](sections/0042-circumstances-in-which-accountability-provisions-not-to-apply.md)
 - [Section 43: Savings of certain transactions](sections/0043-savings-of-certain-transactions.md)
-- [Section 44: Reports and accounts](sections/0044-reports-and-accounts.md)
+- [Section 44: Reports and financial statements](sections/0044-reports-and-financial-statements.md)
 - [Section 45: Auditor-General to be auditor of energy companies and subsidiaries](sections/0045-auditor-general-to-be-auditor-of-energy-companies-and-subsidiaries.md)
 - [Section 46: Protection from disclosure of sensitive information](sections/0046-protection-from-disclosure-of-sensitive-information.md)
 
