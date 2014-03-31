@@ -9,7 +9,8 @@ This is a reprint of the New Zealand Superannuation and Retirement Income Act 20
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -18,7 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clauses 5, 6(2), (3)
+
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 13
+
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Crown Entities Amendment Act 2013 (2013 No 51): section 42
 
@@ -28,8 +33,6 @@ Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No�
 
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11):
 Part 1
-
-Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19): clauses 5, 6(2)
 
 New Zealand Superannuation and Retirement Income (Indexation—Budget Measures) Amendment Act 2012
 
