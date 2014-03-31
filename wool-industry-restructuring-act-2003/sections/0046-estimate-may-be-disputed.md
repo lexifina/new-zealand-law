@@ -6,7 +6,7 @@
 
   - **(b)** the company is not satisfied that the levy return is complete and correct.
 
-- **(2)** A person who receives a demand under subsection (1) may dispute the estimated amount demanded within 10 days of the demand being made; however, this applies only to the initial demand and not to a substitute demand made under subsection (3)(c)(i).
+- **(2)** A person who receives a demand under subsection (1) may dispute the estimated amount demanded within 10 days of the demand being made; however, this applies only to the initial demand and not to a substitute demand made under subsection (3)﻿(c)﻿(i).
 
 - **(3)** Within 15 days of receiving a notice of dispute, the company must—
 

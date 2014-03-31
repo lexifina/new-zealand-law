@@ -8,4 +8,4 @@
 
 - **(2)** As soon as reasonably practicable after receiving the report and annual return, the Minister must present them to the House of Representatives.
 
-- **(3)** The directors of the company must send a copy of the report referred to in subsection 56(1)(a) to a person who was a grower immediately before the restructuring day who requests a copy of that report.
+- **(3)** The directors of the company must send a copy of the report referred to in subsection 56(1)﻿(a) to a person who was a grower immediately before the restructuring day who requests a copy of that report.

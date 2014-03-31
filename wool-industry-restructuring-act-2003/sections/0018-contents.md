@@ -28,7 +28,7 @@
 
   - **(i)** contain constitutions for Wool Equities Limited, Merino Grower Investments Limited, and the company that comply with the requirements of this Act.
 
-- **(2)** The restructuring plan may specify 2 portions for allocation under subsection (1)(c) and (d), one that assumes that the condition attaching to the allocation of assets to SheepCo referred to in subsection (1)(e) is satisfied, and a second that assumes that that condition is not satisfied.
+- **(2)** The restructuring plan may specify 2 portions for allocation under subsection (1)﻿(c) and (d), one that assumes that the condition attaching to the allocation of assets to SheepCo referred to in subsection (1)﻿(e) is satisfied, and a second that assumes that that condition is not satisfied.
 
 - **(3)** The restructuring plan must specify that the percentage of the Board's assets, as at the restructuring day, that will be allocated to merino wool growers will be 7.2%, adjusted to account for the following items:
 

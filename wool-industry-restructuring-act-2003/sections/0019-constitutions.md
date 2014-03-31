@@ -16,13 +16,13 @@
 
   - **(c)** a shareholder and an associated person must not acquire, hold, or control voting rights for, directly or indirectly, in concert or otherwise, more than 5% of the total number of shares in Merino Grower Investments Limited.
 
-- **(3)** A person who breaches subsection (1)(c) or subsection (2)(c) must—
+- **(3)** A person who breaches subsection (1)﻿(c) or subsection (2)﻿(c) must—
 
   - **(a)** take the steps that are necessary to ensure that the person is no longer in breach of either subsection; and
 
   - **(b)** while the person remains in breach, not exercise or control the exercise of any voting rights that exceed the 5% limit.
 
-- **(4)** An exercise of voting rights by or under the control of a person in breach of subsection (1)(c) or subsection (2)(c) is of no effect, and must be disregarded by the person responsible for counting the votes concerned.
+- **(4)** An exercise of voting rights by or under the control of a person in breach of subsection (1)﻿(c) or subsection (2)﻿(c) is of no effect, and must be disregarded by the person responsible for counting the votes concerned.
 
 - **(5)** Voting rights held or controlled by an associated person of a person are to be treated as voting rights held or controlled by that person.
 

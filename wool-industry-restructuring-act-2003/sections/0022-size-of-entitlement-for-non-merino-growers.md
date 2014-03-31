@@ -4,6 +4,8 @@
 
 - **(2)** The average number of non-merino sheep of a non-merino grower to be used in the calculation required by subsection (1) is to be calculated using the following formula:
 
+> a ÷ b
+
   where—
 
   - **(a)** is the greater of the numbers derived from the following:
@@ -20,7 +22,7 @@
 
   - **(b)** is—
 
-    - **(a)** 3, if the grower farmed sheep on all 3 of the dates specified in paragraph (a)(i) of item a; or
+    - **(a)** 3, if the grower farmed sheep on all 3 of the dates specified in paragraph (a)﻿(i) of item a; or
 
     - **(b)** 2, if the grower farmed sheep on 2 of those 3 dates; or
 
