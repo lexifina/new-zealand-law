@@ -2,9 +2,9 @@
 
 - **(1)** The board of a company registered under this Act must, not later than—
 
-  - **(a)** the date on which the annual report of the company is prepared under section 208 of the Companies Act 1993; or
+  - **(a)** the date on which the annual report of the company is prepared under section 208 of the Companies Act 1993 (if any); or
 
-  - **(b)** the date by which the annual report of the company is required to be prepared under that section,—
+  - **(b)** the date that is 5 months after the balance date of the company,—
 
   whichever is the earlier, resolve whether or not, in the opinion of the board, the company has, throughout the accounting period to which the report relates or would relate, as the case may be, been a co-operative company.
 
@@ -12,7 +12,7 @@
 
 - **(3)** Every director who does not vote in favour of the resolution must sign a certificate stating his or her reasons.
 
-- **(4)** The board of the company must ensure that there is attached to the annual report for, and the annual return of, the company, a statement setting out—
+- **(4)** The board of the company must ensure that there is attached to the annual report (if any) for, and the annual return of, the company, a statement setting out—
 
   - **(a)** the date and terms of the resolution; and
 
@@ -42,5 +42,8 @@
 
 ## History
 
+- Section 10(1)(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 10(4): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 10(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
