@@ -12,10 +12,14 @@ Without limiting what may be contained in a partnership agreement, a partnership
 
 - **(e)** when a meeting of partners must be held, and the procedure for conducting a meeting of partners:
 
-- **(f)** whether the financial statements of the limited partnership must be audited:
+- **(f)**
 
 - **(g)** how a partner may leave the limited partnership, including whether a partner may be expelled from the limited partnership, and how a new partner may be admitted to the limited partnership:
 
 - **(h)** when and how the limited partnership terminates:
 
 - **(i)** whether the limited partnership has a conflict of interest policy, and the nature of that policy.
+
+## History
+
+- Section 10(f): repealed, on 1 April 2014, by section 105 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

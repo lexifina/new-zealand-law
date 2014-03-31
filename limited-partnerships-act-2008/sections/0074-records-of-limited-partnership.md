@@ -20,7 +20,7 @@
 
     - **(ii)** at any time enable the financial position of the limited partnership to be determined with reasonable accuracy:
 
-  - **(f)** the limited partnership’s financial statements prepared in accordance with section 75 for—
+  - **(f)** the limited partnership’s financial statements prepared in accordance with section 75 (if any) for—
 
     - **(i)** the last 7 completed accounting periods of the limited partnership; or
 
@@ -38,5 +38,6 @@
 
 ## History
 
+- Section 74(1)(f): amended, on 1 April 2014, by section 106 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 74(4)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 74(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

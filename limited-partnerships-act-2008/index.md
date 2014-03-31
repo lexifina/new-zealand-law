@@ -15,6 +15,10 @@
 
 ### Part 2: General
 
+> Heading: inserted, on 1 April 2014, by section 107 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Heading: inserted, on 1 April 2014, by section 107 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
 
 *Nature of limited partnership*
 
@@ -123,7 +127,20 @@
 - [Section 72: Rectification or correction of address for service](sections/0072-rectification-or-correction-of-address-for-service.md)
 - [Section 73: Service of documents](sections/0073-service-of-documents.md)
 - [Section 74: Records of limited partnership](sections/0074-records-of-limited-partnership.md)
-- [Section 75: Obligation to prepare financial statements](sections/0075-obligation-to-prepare-financial-statements.md)
+
+*Financial reporting*
+
+- [Section 75: Financial statements must be prepared](sections/0075-financial-statements-must-be-prepared.md)
+- [Section 75A: Financial statements must be audited](sections/0075a-financial-statements-must-be-audited.md)
+- [Section 75B: Audit must be carried out in accordance with auditing and assurance standards](sections/0075b-audit-must-be-carried-out-in-accordance-with-auditing-and-assurance-st.md)
+- [Section 75C: Distribution of financial statements](sections/0075c-distribution-of-financial-statements.md)
+- [Section 75D: Financial reporting offences](sections/0075d-financial-reporting-offences.md)
+- [Section 75E: Non-application of provisions if alternative financial reporting duties under financial markets legislation](sections/0075e-non-application-of-provisions-if-alternative-financial-reporting-dutie.md)
+- [Section 75F: Limited partnership may opt in](sections/0075f-limited-partnership-may-opt-in.md)
+- [Section 75G: Large limited partnerships may opt out of audit requirement](sections/0075g-large-limited-partnerships-may-opt-out-of-audit-requirement.md)
+
+*Annual return*
+
 - [Section 76: Annual return](sections/0076-annual-return.md)
 - [Section 77: Registrar may alter register to conform with address contained in annual return](sections/0077-registrar-may-alter-register-to-conform-with-address-contained-in-annu.md)
 
