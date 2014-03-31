@@ -6,7 +6,7 @@
 
   - **(a)** is made by a company to another company if both companies are—
 
-    - **(i)** members of the same group (within the meaning of section 2(1) of the Financial Reporting Act 1993); or
+    - **(i)** members of the same group (within the meaning of section 5 of the Financial Reporting Act 2013); or
 
     - **(ii)** related companies (within the meaning of section 2(3) of the Companies Act 1993); or
 
@@ -23,3 +23,7 @@
   - **(b)** must, on being presented for registration under that Act, be accompanied by that certificate.
 
 - **(6)** If the certificate presented under subsection (5)(b) states that the freehold interest in reclaimed land has been disposed of in accordance with section 45, the Registrar must on registration of the transfer instrument remove from the computer register the record made under section 39(3)(b).
+
+## History
+
+- Section 44(2)(a)(i): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
