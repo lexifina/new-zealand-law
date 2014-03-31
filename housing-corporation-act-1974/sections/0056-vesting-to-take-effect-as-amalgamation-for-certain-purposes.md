@@ -16,9 +16,9 @@
 
   - **(b)** for the purposes of section FE 10 of that Act, the company must be treated as having been solvent immediately before the vesting day.
 
-- **(3)** For the purposes of the Financial Reporting Act 1993, the vesting of the assets and liabilities of an existing company under section 53 is an amalgamation under the Companies Act 1993 of the company and the Corporation.
+- **(3)**
 
-- **(4)** Subsections (1) to (3) apply as if the Corporation were a company within the meaning of the Companies Act 1993.
+- **(4)** Subsections (1) and (2) apply as if the Corporation were a company within the meaning of the Companies Act 1993.
 
 - **(5)** Subsections (1) and (2) override section 45.
 
@@ -26,3 +26,5 @@
 
 - Section 56: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 56(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 56(3): repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 56(4): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
