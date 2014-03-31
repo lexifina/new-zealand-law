@@ -45,7 +45,7 @@
 ## History
 
 - Section 5(1)(ia): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 5(1)(j): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 5(1)(k): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 5(1)(l): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 5(1)(j): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)(k): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)(l): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 5(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

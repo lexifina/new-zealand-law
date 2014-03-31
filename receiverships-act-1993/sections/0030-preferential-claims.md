@@ -58,13 +58,13 @@
 
 ## History
 
-- Section 30(1): substituted, on 1 May 2002, by section 5(1) of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 30(1)(b): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 30(1)(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 30(2): substituted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 30(2A): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 30(2B): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 30(3)(d): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 30(3)(e): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(1): substituted, on 1 May 2002, by section 5(1) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 30(1)(b): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(1)(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2): substituted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2A): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2B): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 30(3)(d): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(3)(e): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(4): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 30(5): added, on 1 May 2002, by section 5(3) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 30(5): added, on 1 May 2002, by section 5(3) of the Receiverships Amendment Act 2001 (2001 No 24).

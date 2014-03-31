@@ -110,18 +110,18 @@
 
 ## History
 
-- Section 2(1) *account receivable*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *account receivable*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *director* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(1) *inventory*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *inventory*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) *liquidator*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(1) *local authority*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *new value*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 2(1) *Official Assignee*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 2(1) *proceeds*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 2(1) *purchase money security interest*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 2(1) *receiver* paragraph (c): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 2(1) *local authority*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *new value*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *Official Assignee*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) *proceeds*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *purchase money security interest*: inserted, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *receiver* paragraph (c): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) *Registrar* paragraph (a): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(1) *security agreement*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 2(1) *security interest*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *security agreement*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) *security interest*: added, on 1 May 2002, by section 3 of the Receiverships Amendment Act 2001 (2001 No 24).

@@ -4,4 +4,4 @@ Subject to the Personal Property Securities Act 1999, and without limiting any o
 
 ## History
 
-- Section 40A: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 40A: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -1,4 +1,4 @@
-# Schedule: Modifications and exceptions that apply in relation to receivers of assets of local authorities
+# Schedule : Modifications and exceptions that apply in relation to receivers of assets of local authorities
 
 *Made under s 40C(2)*
 
@@ -14,13 +14,13 @@ Every reference to a director or the directors must be read as if it were a refe
 
 Every reference to a liquidator, except the reference in section 30(3), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
 
-> Schedule clause 3: amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+> Schedule clause 3: amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 ## 4: References to liquidation
 
 Every reference to a liquidation, except the references in section 30(3), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
 
-> Schedule clause 4: amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+> Schedule clause 4: amended, on 5 December 2012, by section 43 of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 ## 5: References to Registrar
 
@@ -90,4 +90,4 @@ Copies of the documents required by sections 8(3), 11(4), 28(1), and 29(1) to be
 
 ## History
 
-- Schedule: added, on 1 July 2003, by section 265 of the Local Government Act 2002 (2002 No 84).
+- Schedule: added, on 1 July 2003, by section 265 of the Local Government Act 2002 (2002 No 84).

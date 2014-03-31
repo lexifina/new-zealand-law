@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 41: substituted, on 1 July 1994, by section 6 of the Receiverships Amendment Act 1994 (1994 No 14).
+- Section 41: substituted, on 1 July 1994, by section 6 of the Receiverships Amendment Act 1994 (1994 No 14).
