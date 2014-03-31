@@ -6,7 +6,7 @@
 
   - **(b)** report on its compliance with that policy (including its equal employment opportunities programme) in its annual report.
 
-- **(2)** For the purposes of this section, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- **(2)** For the purposes of this clause, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
   - **(a)** good and safe working conditions; and
 
@@ -30,4 +30,4 @@
 
   - **(h)** recognition of the employment requirements of persons with disabilities.
 
-- **(3)** For the purposes of this section, an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+- **(3)** For the purposes of this clause, an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.

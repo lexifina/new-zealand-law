@@ -14,7 +14,7 @@
 
   - **(a)** the form of words, initials, and abbreviations that may be used to represent a person as a registered architect (without limiting any others that may be used consistently with this Act):
 
-  - **(b)** the form of words, initials, and abbreviations that must be used if the title registered architect (or words, initials, or abbreviations of that title to which section 7(1)(b) applies) or architect is used in representing qualifications or titles awarded by overseas agencies:
+  - **(b)** the form of words, initials, and abbreviations that must be used if the title registered architect (or words, initials, or abbreviations of that title to which section 7(1)﻿(b) applies) or architect is used in representing qualifications or titles awarded by overseas agencies:
 
 ### Registration of registered architects
 
@@ -60,6 +60,6 @@
 
 ## History
 
-- Section 67(2)(j): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
-- Section 67(2)(k): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
-- Section 67(2)(l): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
+- Section 67(2)﻿(j): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
+- Section 67(2)﻿(k): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).
+- Section 67(2)﻿(l): replaced, on 30 August 2013, by section 5 of the Registered Architects Amendment Act 2012 (2012 No 66).

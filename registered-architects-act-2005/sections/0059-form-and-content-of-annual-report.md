@@ -4,7 +4,7 @@
 
   - **(a)** a report on operations, including the information that is necessary to enable an informed assessment to be made of the Board’s performance during the financial year; and
 
-  - **(b)** annual financial statements and a statement of responsibility prepared in accordance with section 60; and
+  - **(b)** financial statements and a statement of responsibility prepared in accordance with section 60; and
 
   - **(c)** the auditor’s report in accordance with section 61; and
 
@@ -19,3 +19,7 @@
   - **(h)** the amount of the fee for an application for registration or renewal of registration that is set by the Board during the financial year.
 
 - **(2)** An annual report must be in writing, be dated, and be signed on behalf of the Board by 2 members.
+
+## History
+
+- Section 59(1)﻿(b): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

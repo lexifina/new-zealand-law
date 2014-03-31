@@ -20,11 +20,11 @@
 
 - **(2)** The Board may take only 1 type of action in subsection (1) in relation to a case, except that—
 
-  - **(a)** it may impose a fine under subsection (1)(f) in addition to taking the action under subsection (1)(b) or (c) or (e); or
+  - **(a)** it may impose a fine under subsection (1)﻿(f) in addition to taking the action under subsection (1)﻿(b) or (c) or (e); or
 
-  - **(b)** it may order that a person be censured in addition to taking the action under subsection (1)(d) or (e) or (f).
+  - **(b)** it may order that a person be censured in addition to taking the action under subsection (1)﻿(d) or (e) or (f).
 
-- **(3)** No fine may be imposed under subsection (1)(f) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
+- **(3)** No fine may be imposed under subsection (1)﻿(f) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
 
 - **(4)** In any case to which section 25 applies, the Board may order that the person must pay costs and expenses of, and incidental to, the inquiry by the Board.
 

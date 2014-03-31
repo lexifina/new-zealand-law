@@ -1,6 +1,6 @@
 # Section 27: Non-payment of fines or costs
 
-If money payable by a person under section 26(1)(f) or (4) remains unpaid for 60 days or more, the Board may—
+If money payable by a person under section 26(1)﻿(f) or (4) remains unpaid for 60 days or more, the Board may—
 
 - **(a)** cancel the person’s registration and remove the person’s name from the register; or
 
