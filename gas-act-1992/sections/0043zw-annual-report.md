@@ -6,7 +6,7 @@
 
   - **(b)** a report on the exercise of the powers conferred on it by this Part during the year; and
 
-  - **(c)** audited consolidated financial statements for the industry body for that financial year that have been prepared in accordance with the Financial Reporting Act 1993 as if the industry body were a reporting entity under that Act; and
+  - **(c)** audited financial statements for the industry body for that financial year that have been prepared in accordance with generally accepted accounting practice (within the meaning of section 8 of the Financial Reporting Act 2013); and
 
   - **(d)** the report on those financial statements that is signed by an auditor who was appointed or reappointed by the industry body within 12 months before the end of the period to which the statements relate; and
 
@@ -28,3 +28,4 @@
 
 - Section 43ZW: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 - Section 43ZW(1)(a): amended, on 12 December 2012, by section 17 of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZW(1)(c): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
