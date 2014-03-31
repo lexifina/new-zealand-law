@@ -25,7 +25,7 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sect
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
-Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 107, 108, 109, 110, 111, 113, 115–118
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 107–118
 
 State Sector Amendment Act 2013 (2013 No 49): section 61
 

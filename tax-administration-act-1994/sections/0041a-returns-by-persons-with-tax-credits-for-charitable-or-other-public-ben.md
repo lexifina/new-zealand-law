@@ -14,8 +14,11 @@
 
   - **(b)** the amount of a charitable or other public benefit gift to which sections LD 1 to LD 3 of that Act apply.
 
-- **(6)** A taxpayer with a standard balance date or an early balance date may apply for a refund for a tax year after 1 April that follows the end of the taxpayer’s income year.
-  A taxpayer with a late balance date may apply for a refund for a tax year on or after the first day of the taxpayer’s next accounting year.
+- **(6)** A taxpayer may apply for a refund for the tax year in which the gift is made in the 4-year period beginning with—
+
+  - **(a)** the 1 April following the end of the taxpayer's income year corresponding to the tax year, if the taxpayer has a standard balance date or an earlier balance date; or
+
+  - **(b)** the day after the end of the taxpayer's income year corresponding to the tax year, if the taxpayer has a late balance date.
 
 - **(7)** Despite subsection (6), the Commissioner may, in special circumstances, accept an application for a refund before the end of the tax year to which the application relates.
 
@@ -53,5 +56,6 @@
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(4)﻿(c) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)﻿(a): repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(5) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)﻿(b): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(6): replaced, on 1 April 2014 (applying to applications made in the 2014–15 and later tax years), by section 112(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 41A(10): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(6) of the Taxation (Budget Measures) Act 2012 (2012 No 38).

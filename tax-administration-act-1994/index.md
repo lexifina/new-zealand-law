@@ -1052,4 +1052,4 @@
 
 ### Schedules
 
-- [Schedule: Inland Revenue Acts](schedules/schedule-inland-revenue-acts.md)
+- [Schedule : Inland Revenue Acts](schedules/9999-inland-revenue-acts.md)

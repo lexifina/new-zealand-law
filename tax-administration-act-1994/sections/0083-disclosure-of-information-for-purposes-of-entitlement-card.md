@@ -16,9 +16,9 @@
 
   - **(d)** whether that credit of tax is a full credit or a partial credit; and
 
-  - **(e)** the expected net income of the qualifying person, or the combined expected net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
+  - **(e)** the expected family scheme income of the qualifying person, or the combined expected family scheme income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
 
-  - **(f)** the net income of the qualifying person, or the combined net income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
+  - **(f)** the family scheme income of the qualifying person, or the combined family scheme income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
 
   - **(g)** the amounts of all credits of tax by instalments payable to the qualifying person, or the combined amounts of all credits of tax by instalments payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
 
@@ -54,9 +54,11 @@
 - Section 83(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 83(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(2)﻿(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)﻿(e): amended, on 1 April 2014, by section 137(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)﻿(e): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)﻿(e): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)﻿(f): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)﻿(f): amended, on 1 April 2014, by section 137(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)﻿(f): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)﻿(f): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)﻿(g): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).

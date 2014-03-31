@@ -1,4 +1,4 @@
-# Schedule: Inland Revenue Acts
+# Schedule : Inland Revenue Acts
 
 *Made under s 3*
 

@@ -38,7 +38,7 @@
 
       - **(B)** the day after their last ratio instalment date; and
 
-  - **(c)** for a GST refund, means the latest of the following days:
+  - **(c)** for a GST refund, other than a refund for a non-resident person who is registered under section 54B of the Goods and Services Tax Act 1985, means the latest of the following days:
 
     - **(i)** the day after the earlier of—
 
@@ -110,6 +110,7 @@
 - Section 120C(1) *date interest starts* paragraph (b)﻿(iv): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(v): added, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(v)﻿(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (c): amended, on 1 April 2014, by section 114 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 120C(1) *date interest starts* paragraph (c)﻿(iii): amended, on 25 September 2000 (applying on and after 1 April 2000), by section 37(2) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) *date interest starts* paragraph (d): added, on 25 September 2000 (applying on and after 1 April 2000), by section 37(2) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) *date interest starts* paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
