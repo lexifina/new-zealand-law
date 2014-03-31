@@ -45,7 +45,8 @@
 *Financial provisions*
 
 - [Section 26: Application of fees, etc, received by Board](sections/0026-application-of-fees-etc-received-by-board.md)
-- [Section 27: Accounts and audit](sections/0027-accounts-and-audit.md)
+- [Section 27: Financial statements](sections/0027-financial-statements.md)
+- [Section 27A: Financial statements must be audited](sections/0027a-financial-statements-must-be-audited.md)
 - [Section 28: Associations to contribute to Board's funds](sections/0028-associations-to-contribute-to-board-s-funds.md)
 - [Section 29: Unauthorised expenditure](sections/0029-unauthorised-expenditure.md)
 
