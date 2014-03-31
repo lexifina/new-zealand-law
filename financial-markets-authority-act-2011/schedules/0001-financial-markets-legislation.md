@@ -46,7 +46,7 @@ Corporations (Investigation and Management) Act 1989
 
 Sections 220, 228, 229, 240, 242, and 256 to 260 of the Crimes Act 1961
 
-Financial Reporting Act 1993
+Financial Reporting Act 2013
 
 Friendly Societies and Credit Unions Act 1982
 
@@ -57,3 +57,5 @@ Limited Partnerships Act 2008
 Part 5C of the Reserve Bank of New Zealand Act 1989
 
 Trustee Companies Act 1967
+
+> Schedule 1 Part 2: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

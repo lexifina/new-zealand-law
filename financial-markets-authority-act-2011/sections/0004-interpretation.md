@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** a public issuer (within the meaning of section 2(1) of the Securities Markets Act 1988):
 
-  - **(iv)** an issuer (within the meaning of section 4 of the Financial Reporting Act 1993); and
+  - **(iv)** an FMC reporting entity (within the meaning of section 451 of the Financial Markets Conduct Act 2013); and
 
 - **(c)** also includes any of the following:
 
@@ -85,4 +85,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *financial markets participant* paragraph (a): amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 *financial markets participant* paragraph (b)(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *law enforcement or regulatory agency* paragraph (i): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).

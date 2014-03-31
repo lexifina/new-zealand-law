@@ -46,4 +46,12 @@
 
 - **(9)** The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the FMA, or to any other person prescribed for the purposes of this subsection, on behalf of the Crown.
 
-- **(10)** The FMA, or any other person prescribed for the purposes of this subsection, must ensure that each levy payment is paid into a Crown Bank Account and is separately accounted for.
+- **(10)** The FMA, or any other person prescribed for the purposes of this subsection, must ensure that—
+
+  - **(a)** each levy payment is paid into a Crown Bank Account and is separately accounted for; or
+
+  - **(b)** by the 20th day of the month after the month in which the FMA or other person receives a levy payment, the levy payment is paid into a Crown Bank Account.
+
+## History
+
+- Section 68(10): replaced, on 1 April 2014, by section 71 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

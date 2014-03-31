@@ -10,7 +10,7 @@
 
   - **(a)** proceedings under, or in respect of, any financial markets legislation (other than criminal proceedings):
 
-  - **(b)** proceedings seeking damages or other relief for fraud, negligence, default, breach of duty, or other misconduct, committed in connection with a matter to which the inquiry or investigation referred to in subsection (1) related.
+  - **(b)** proceedings seeking damages or other relief for a contravention, an involvement in a contravention, fraud, negligence, breach of duty, or other misconduct, committed in connection with a matter to which the inquiry or investigation referred to in subsection (1) related.
 
 - **(3)** In exercising a power under this section, the FMA must act in the public interest, but (subject to that duty) may take into account the interests of—
 
@@ -35,3 +35,7 @@
   - **(e)** the likelihood of person A commencing the proceedings (if those proceedings have not yet been commenced) and diligently continuing the proceedings; and
 
   - **(f)** any other matters it considers relevant.
+
+## History
+
+- Section 34(2)(b): amended, on 1 April 2014, by section 66(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

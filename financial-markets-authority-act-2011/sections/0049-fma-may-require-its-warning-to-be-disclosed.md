@@ -4,11 +4,7 @@
 
   - **(a)** prominently disclose a copy of the warning on 1 or more Internet sites maintained by or on behalf of the relevant person or any of those associated persons:
 
-  - **(b)** in the case of a relevant person that is an issuer, ensure that—
-
-    - **(i)** a registered prospectus specified in the order is promptly amended so that it contains a copy of the warning in a prominent position:
-
-    - **(ii)** every investment statement of the kind that is specified in the order and that is distributed by or on behalf of the issuer contains a copy of the warning in a prominent position or is accompanied by a copy of the warning:
+  - **(b)** ensure that every restricted communication of the kind that is specified in the order and that is distributed by or on behalf of the relevant person or any of those associated persons contains a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 
   - **(c)** ensure that any offer document of the kind that is specified in the order contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 
@@ -50,18 +46,18 @@
 
     - **(ii)** a person who is or has engaged in conduct that involves dealings in securities:
 
-  - **(b)** a person (**A**) is an **associated person** of a relevant person if—
+  - **(b)** **disclosure document**—
 
-    - **(i)** A and the relevant person are associated persons within the meaning of section 2(1) of the Securities Act 1978; or
+    - **(i)** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013; and
 
-    - **(ii)** A and the relevant person are acting jointly or in concert; or
-
-    - **(iii)** A acts, or is accustomed to act, in accordance with the wishes of the relevant person; or
-
-    - **(iv)** the relevant person is a director or senior manager of A (within the meaning of those terms in section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if A is not a financial service provider); or
-
-    - **(v)** A and the relevant person are related bodies corporate (within the meaning of section 5B(2) of the Securities Markets Act 1988):
+    - **(ii)** includes a register entry (within the meaning of that Act):
 
   - **(c)** **offer document** means a document that contains or refers to an offer to acquire or dispose of securities:
 
-  - **(d)** **issuer**, **registered prospectus**, **investment statement**, **offer**, and **distributed** have the same meaning as in section 2(1) of the Securities Act 1978.
+  - **(d)** **offer**, **restricted communication**, **associated person**, and **distributed** have the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
+
+## History
+
+- Section 49(1)(b): replaced, on 1 April 2014, by section 70(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(b): replaced, on 1 April 2014, by section 70(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(d): replaced, on 1 April 2014, by section 70(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

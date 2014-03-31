@@ -101,6 +101,8 @@
 
 #### Subpart 4: Other powers
 
+> Heading: inserted, on 1 April 2014, by section 69 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 
 *Power to make confidentiality orders*
 
@@ -110,11 +112,16 @@
 *Power to accept undertakings*
 
 - [Section 46: FMA may accept undertakings](sections/0046-fma-may-accept-undertakings.md)
+- [Section 46A: Undertaking may include requirements as to compensation or penalties](sections/0046a-undertaking-may-include-requirements-as-to-compensation-or-penalties.md)
 - [Section 47: Enforcement of undertakings](sections/0047-enforcement-of-undertakings.md)
 
 *Power to state case for opinion of High Court*
 
 - [Section 48: FMA may state case for opinion of High Court](sections/0048-fma-may-state-case-for-opinion-of-high-court.md)
+
+*Power to appear and be heard and adduce evidence*
+
+- [Section 48A: FMA may appear and be heard and adduce evidence](sections/0048a-fma-may-appear-and-be-heard-and-adduce-evidence.md)
 
 *Power to require warning to be disclosed*
 

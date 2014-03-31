@@ -12,9 +12,11 @@
 
     - **(iv)** providing, or facilitating the provision of, public information and education about any matter relating to those markets:
 
+    - **(v)** stating whether or not, or in what circumstances, the FMA intends to take or not take action over a particular state of affairs or particular conduct (for example, to give a person some level of certainty that the FMA will take no further action in relation to a matter):
+
   - **(b)** to perform and exercise the functions, powers, and duties conferred or imposed on it by or under the financial markets legislation and any other enactments:
 
-  - **(c)** to monitor compliance with, investigate conduct that constitutes or may constitute a contravention of, and enforce—
+  - **(c)** to monitor compliance with, investigate conduct that constitutes or may constitute a contravention or an involvement in a contravention of, and enforce—
 
     - **(i)** the Acts referred to in Part 1 of Schedule 1 (and the enactments made under those Acts); and
 
@@ -39,3 +41,8 @@
   - **(a)** this Act; and
 
   - **(b)** any other Act that expressly provides for the functions, powers, or duties of the FMA (other than the Crown Entities Act 2004).
+
+## History
+
+- Section 9(1)(a)(v): inserted, on 1 April 2014, by section 64(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 9(1)(c): amended, on 1 April 2014, by section 64(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
