@@ -12,7 +12,7 @@
 - [Section 3: Maori Purposes Fund established](sections/0003-maori-purposes-fund-established.md)
 - [Section 4: General objects of the Fund](sections/0004-general-objects-of-the-fund.md)
 - [Section 5: Maori Purposes Fund Account](sections/0005-maori-purposes-fund-account.md)
-- [Section 6: Annual accounts of Maori Purposes Fund](sections/0006-annual-accounts-of-maori-purposes-fund.md)
+- [Section 6: Financial statements and audit](sections/0006-financial-statements-and-audit.md)
 
 *Maori Purposes Fund Board*
 
