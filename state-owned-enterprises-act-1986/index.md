@@ -28,7 +28,7 @@
 ### Part 3: Accountability
 
 - [Section 14: Statement of corporate intent](sections/0014-statement-of-corporate-intent.md)
-- [Section 15: Annual report, accounts, and dividend](sections/0015-annual-report-accounts-and-dividend.md)
+- [Section 15: Annual report, financial statements, and dividend](sections/0015-annual-report-financial-statements-and-dividend.md)
 - [Section 16: Half-yearly reports](sections/0016-half-yearly-reports.md)
 - [Section 17: Information to be laid before House of Representatives](sections/0017-information-to-be-laid-before-house-of-representatives.md)
 - [Section 18: Other information](sections/0018-other-information.md)

@@ -18,23 +18,23 @@ Every reference in sections 11 and 27 to the Minister shall be deemed to include
 
 ## 2
 
-> Schedule 4 clause 2: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 2: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 3
 
-> Schedule 4 clause 3: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 3: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 4
 
-> Schedule 4 clause 4: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 4: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 5
 
-> Schedule 4 clause 5: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 5: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 6
 
-> Schedule 4 clause 6: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 6: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 7
 
@@ -42,11 +42,11 @@ Every reference in sections 11 and 27 to the Minister shall be deemed to include
 
 ## 8
 
-> Schedule 4 clause 8: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 8: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 9
 
-> Schedule 4 clause 9: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 9: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ### Other enactments
 
@@ -72,25 +72,25 @@ The following enactments shall have effect as if, for every reference therein to
 
 ## 12
 
-> Schedule 4 clause 12: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 12: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 13
 
-> Schedule 4 clause 13: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 13: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 14
 
-> Schedule 4 clause 14: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 14: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ### Part 3: Land Act 1948
 
 ## 15
 
-> Schedule 4 clause 15: repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+> Schedule 4 clause 15: repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 ## 16
 
-> Schedule 4 clause 16: repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+> Schedule 4 clause 16: repealed, on 1 February 1990, by section 8(b) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 ## 17
 
@@ -182,11 +182,11 @@ Section 106(3) of the Post Office Act 1959 shall have effect as if, before the w
 
 ## 32
 
-> Schedule 4 clause 32: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 32: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 33
 
-> Schedule 4 clause 33: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 33: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 34
 
@@ -194,7 +194,7 @@ Sections 85 and 111 of the Post Office Act 1959 shall have effect as if, after t
 
 ## 35
 
-> Schedule 4 clause 35: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 35: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 36
 
@@ -252,8 +252,8 @@ Section 245A of the Post Office Act 1959 (as inserted by section 11 of the Post 
 
 ## 43
 
-> Schedule 4 clause 43: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 43: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
 ## 44
 
-> Schedule 4 clause 44: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 44: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).

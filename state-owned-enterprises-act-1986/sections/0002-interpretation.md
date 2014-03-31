@@ -14,6 +14,14 @@ In this Act, unless the context otherwise requires,—
 
 **equity bond** means a State enterprise equity bond issued pursuant to section 12
 
+**financial statements**, in relation to a State enterprise, means—
+
+- **(a)** group financial statements within the meaning of section 7 of the Financial Reporting Act 2013 for the group comprising the State enterprise and its subsidiaries; or
+
+- **(b)** if the State enterprise does not have any subsidiaries, financial statements within the meaning of section 6 of the Financial Reporting Act 2013 for the State enterprise
+
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
+
 **Minister** means a Minister of the Crown
 
 **organisation** includes a company, a body corporate, a partnership, and a joint venture
@@ -52,6 +60,8 @@ and **shareholder** has a corresponding meaning
 
 - Section 2 *company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *equity bond*: inserted (with effect on 1 April 1987), on 1 July 1987, by section 2(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2 ***financial statements***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 ***generally accepted accounting practice***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *rules*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *share* paragraph (a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *share* paragraph (a): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
