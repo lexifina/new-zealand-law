@@ -1,6 +1,6 @@
 # Maori Community Development Act 1962: reprint notes
 
-### Notes
+### Reprints notes
 
 ### 1: General
 
@@ -9,7 +9,8 @@ This is a reprint of the Maori Community Development Act 1962 that incorporates 
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -18,21 +19,17 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
+
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
-
-Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1)
 
 Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
-
-New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): section 23
 
 Maori Community Development Amendment Act 1996 (1996 No 33)
 

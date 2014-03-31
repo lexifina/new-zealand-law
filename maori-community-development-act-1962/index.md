@@ -54,7 +54,7 @@
 - [Section 25: Subsidies](sections/0025-subsidies.md)
 - [Section 26: Expenses of Councils and Committees](sections/0026-expenses-of-councils-and-committees.md)
 - [Section 27: Money to be paid into bank](sections/0027-money-to-be-paid-into-bank.md)
-- [Section 28: Books of account](sections/0028-books-of-account.md)
+- [Section 28: Accounting records and financial reporting](sections/0028-accounting-records-and-financial-reporting.md)
 - [Section 29: Disposal of assets on dissolution](sections/0029-disposal-of-assets-on-dissolution.md)
 
 *Prevention of unruly behaviour*
