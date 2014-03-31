@@ -28,7 +28,7 @@
 
 - **(4)** Where any person has—
 
-  - **(a)** made application for registration pursuant to subsection (2) or subsection (3), and the Commissioner is satisfied that that person is eligible to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from such date as the Commissioner may determine; or
+  - **(a)** made application for registration pursuant to subsection (2), (3), or section 54B, and the Commissioner is satisfied that that person is eligible to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from such date as the Commissioner may determine; or
 
   - **(b)** not made application for registration pursuant to subsection (2), and the Commissioner is satisfied that that person is liable to be registered under this Act, that person shall be a registered person for the purposes of this Act with effect from the date on which that person first became liable to be registered under this Act:
 
@@ -49,5 +49,6 @@
 - Section 51(1)(d): amended, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 51(1)(e): added, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 51(1)(e): amended, on 25 November 2003, by section 162 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 51(4)(a): amended, on 1 April 2014, by section 137 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51(4)(b): amended, on 24 March 1988 (applying to every person who becomes liable to be registered under this Act on or after 24 March 1988), by section 15(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 51(7): added, on 19 December 1989, by section 14 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

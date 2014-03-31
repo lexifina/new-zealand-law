@@ -132,6 +132,8 @@
 - [Section 52: Cancellation of registration](sections/0052-cancellation-of-registration.md)
 - [Section 53: Registered person to notify change of status](sections/0053-registered-person-to-notify-change-of-status.md)
 - [Section 54: Liabilities not affected by ceasing to be registered person](sections/0054-liabilities-not-affected-by-ceasing-to-be-registered-person.md)
+- [Section 54B: Non-residents: registration](sections/0054b-non-residents-registration.md)
+- [Section 54C: Non-residents: cancellation of registration](sections/0054c-non-residents-cancellation-of-registration.md)
 
 ### Part 9: Special cases
 

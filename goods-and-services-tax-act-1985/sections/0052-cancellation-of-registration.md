@@ -20,7 +20,7 @@
 
 - **(6)**
 
-- **(7)** In subsections (5) and (5A), for a person who is a non-resident, a taxable activity means a taxable activity carried on in New Zealand.
+- **(7)** In subsections (5) and (5A), for a non-resident person who is not registered under section 54B, a taxable activity means a taxable activity carried on in New Zealand.
 
 ## History
 
@@ -33,3 +33,4 @@
 - Section 52(5A): inserted, on 1 August 1990, by section 13 of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 52(6): repealed (with effect on 3 December 1985), on 8 August 1986, by section 27(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 52(7): added, on 21 June 2005 (applying to a person who becomes registered under this Act on or after 21 June 2005), by section 160(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 52(7): amended, on 1 April 2014, by section 140 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

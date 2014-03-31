@@ -96,7 +96,13 @@
 
     - **(i)** for which there is no payment of a price; and
 
-    - **(ii)** that is chargeable at the rate of 0% under section 11A(1)(s) or (t).
+    - **(ii)** that is chargeable at the rate of 0% under section 11A(1)(s) or (t); or
+
+  - **(p)** the goods are—
+
+    - **(i)** jigs, patterns, templates, dies, punches, and similar machine tools to be used in New Zealand solely to manufacture goods that will be for export from New Zealand; and
+
+    - **(ii)** supplied to a recipient who is a non-resident, and is not registered.
 
 - **(2)** For the purpose of subsection (1)(n), if a person is both a refiner of and a dealer in fine metal, the new fine metal is treated as having been supplied to the dealer at a time immediately before the making of an exempt supply of the new fine metal.
 
@@ -211,6 +217,8 @@
 - Section 11(1)(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by section 79(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by section 10(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(1)(o)(ii): amended, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 11(1)(p): inserted, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 11(3B): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3C): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3D): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

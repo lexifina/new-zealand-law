@@ -18,6 +18,8 @@
 
     - **(ii)** in a 12-month period that includes the time, make a total value of taxable supplies to persons other than the companies that is at least 75% of the total value of all supplies made in that period by the companies to persons other than the companies.
 
+- **(1B)** Despite subsections (1) and (4)(a), a person registered under section 54B may not apply to be a member of a group of companies or for a further company to be a member of a group of companies, if the resulting group would have both resident and non-resident persons as members.
+
 - **(2)** Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection (1), they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
 
 - **(3)** In any application made under subsection (2) by 2 or more companies—
@@ -102,6 +104,7 @@
 - Section 55(1)(a): amended, on 1 April 2008, by section 279(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 55(1)(a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 223(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 55(1)(a)(iv): added, on 29 August 2011, by section 242 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 55(1B): inserted, on 1 April 2014, by section 142 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 55(3): substituted (with effect on 1 October 2001), on 18 December 2006, by section 218(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4): amended, on 18 December 2006, by section 218(6)(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4)(d): amended, on 18 December 2006, by section 218(6)(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
