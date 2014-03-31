@@ -8,28 +8,18 @@
 
   - **(a)** shall be made up for the financial year to which the return relates; and
 
-  - **(b)** shall contain,—
+  - **(b)** must contain a copy of the financial statements that are prepared in relation to the credit union for the financial year; and
 
-    - **(i)** in the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, the income and expenditure account or accounts of the credit union prepared in accordance with section 61(1) (as applied by section 121) for the financial year to which the return relates and a statement of financial position as at the end of that year; or
-
-    - **(ii)** in the case of a credit union which is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, the financial statements required to be completed in respect of the issuer under that Act for the financial year to which the return relates; and
-
-  - **(c)** shall not contain any other accounts unless they have been audited by the auditors for the credit union:
+  - **(c)**
 
   - **(d)** shall have attached a list containing the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the credit union; and
 
   - **(e)** shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to section 130.
 
-- **(4)** The annual return to the Registrar shall be accompanied,—
-
-  - **(a)** in the case of a credit union that is not an issuer within the meaning of section 4 of the Financial Reporting Act 1993, by the report of the auditors on the income and expenditure account or accounts and statement of financial position contained in the annual return; or
-
-  - **(b)** in the case of a credit union that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, by the report of the auditors on the financial statements contained in the annual return.
+- **(4)** The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)(b).
 
 ## History
 
-- Section 127(3)(b): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
-- Section 127(3)(b)(i): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 127(3)(c): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
-- Section 127(4): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
-- Section 127(4)(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 127(3)(b): replaced, on 1 April 2014, by section 79(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 127(3)(c): repealed, on 1 April 2014, by section 79(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 127(4): replaced, on 1 April 2014, by section 79(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -4,8 +4,8 @@
 
 - **(2)** Where the rules of a credit union are amended to alter its financial year, the amendment may provide that the financial year current at the date of amendment shall be extended for such period not exceeding 6 months as may be specified in its rules or that the financial year next following the financial year that is so current shall be for such period exceeding 12 months but not exceeding 18 months as may be specified in its rules.
 
-- **(3)** Nothing in this section limits or affects the requirements imposed by the Financial Reporting Act 1993 on a credit union that is an issuer within the meaning of section 4 of that Act.
+- **(3)**
 
 ## History
 
-- Section 120(3): added, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 120(3): repealed, on 1 April 2014, by section 77 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

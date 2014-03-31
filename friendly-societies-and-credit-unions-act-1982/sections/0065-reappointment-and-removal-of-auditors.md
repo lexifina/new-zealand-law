@@ -1,8 +1,12 @@
 # Section 65: Reappointment and removal of auditors
 
-- **(1)** Subject to this Act, a qualified auditor appointed to audit the accounts and statement of financial position of a registered society or branch for the preceding financial year shall be deemed to be reappointed as auditor of the society for the current financial year unless—
+- **(1)** Subject to this Act, a qualified auditor appointed to audit the financial statements of a registered society or branch for the preceding financial year shall be deemed to be reappointed as auditor of the society for the current financial year unless—
 
   - **(a)** a resolution has been passed at a general meeting of the society or branch appointing another auditor or other auditors or providing expressly that the present auditor shall not be reappointed; or
+
+  - **(ab)** financial statements for the current financial year are not required to be prepared; or
+
+  - **(ac)** the society or branch is not required under section 64A or any other enactment to appoint an auditor for the current financial year; or
 
   - **(b)** he has given to the society or branch notice in writing of his unwillingness to be reappointed; or
 
@@ -14,4 +18,6 @@
 
 ## History
 
-- Section 65(1): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 65(1): amended, on 1 April 2014, by section 70(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(1)(ab): inserted, on 1 April 2014, by section 70(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(1)(ac): inserted, on 1 April 2014, by section 70(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

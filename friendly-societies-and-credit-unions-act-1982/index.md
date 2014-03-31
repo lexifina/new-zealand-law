@@ -20,6 +20,8 @@
 
 ### Part 2: Friendly and other societies
 
+> Heading: replaced, on 1 April 2014, by section 67 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
 
 *Registration*
 
@@ -62,7 +64,7 @@
 - [Section 38: Members' subscriptions not generally recoverable](sections/0038-members-subscriptions-not-generally-recoverable.md)
 - [Section 39: Membership of minors](sections/0039-membership-of-minors.md)
 - [Section 40: Register of members](sections/0040-register-of-members.md)
-- [Section 41: Inspection of books and accounts of society](sections/0041-inspection-of-books-and-accounts-of-society.md)
+- [Section 41: Inspection of books and accounts of society](sections/0041-inspection-of-books-and-accounts-of-society.md) *(repealed)*
 
 *Benefits*
 
@@ -87,26 +89,31 @@
 - [Section 57: Powers of society or branch with respect to land](sections/0057-powers-of-society-or-branch-with-respect-to-land.md)
 - [Section 58: Public Trust or trustee company may hold securities and invest funds for societies](sections/0058-public-trust-or-trustee-company-may-hold-securities-and-invest-funds-f.md)
 
-*Accounts, audit, and auditors*
+*Accounting records and financial reporting*
 
 - [Section 59: Financial year](sections/0059-financial-year.md)
-- [Section 60: Accounting records to be kept](sections/0060-accounting-records-to-be-kept.md)
-- [Section 61: General provisions relating to accounts and statement of financial position](sections/0061-general-provisions-relating-to-accounts-and-statement-of-financial-pos.md)
-- [Section 62: Obligation to appoint auditors](sections/0062-obligation-to-appoint-auditors.md)
-- [Section 63: Qualifications for appointment as auditor](sections/0063-qualifications-for-appointment-as-auditor.md)
-- [Section 64: Audit of exempt societies and branches](sections/0064-audit-of-exempt-societies-and-branches.md)
+- [Section 60: Accounting records must be kept](sections/0060-accounting-records-must-be-kept.md)
+- [Section 61: Non-application of section 63 if alternative financial reporting duties under financial markets legislation](sections/0061-non-application-of-section-63-if-alternative-financial-reporting-dutie.md)
+- [Section 62: Meaning of specified not-for-profit entity](sections/0062-meaning-of-specified-not-for-profit-entity.md)
+- [Section 63: Financial statements must be prepared](sections/0063-financial-statements-must-be-prepared.md)
+- [Section 64: Registered society or branch may opt out](sections/0064-registered-society-or-branch-may-opt-out.md)
+- [Section 64A: Obligation to appoint auditors](sections/0064a-obligation-to-appoint-auditors.md)
+- [Section 64B: Registrar may appoint auditor](sections/0064b-registrar-may-appoint-auditor.md)
+- [Section 64C: Offences relating to accounting records and financial reporting](sections/0064c-offences-relating-to-accounting-records-and-financial-reporting.md)
+- [Section 64D: Audit must be carried out in accordance with auditing and assurance standards](sections/0064d-audit-must-be-carried-out-in-accordance-with-auditing-and-assurance-st.md)
+- [Section 64E: Auditor must report to society or branch](sections/0064e-auditor-must-report-to-society-or-branch.md)
 - [Section 65: Reappointment and removal of auditors](sections/0065-reappointment-and-removal-of-auditors.md)
 - [Section 66: Notice of resolution relating to appointment and removal of auditors](sections/0066-notice-of-resolution-relating-to-appointment-and-removal-of-auditors.md)
 - [Section 67: Proceedings subsequent to notice of intention to move resolution](sections/0067-proceedings-subsequent-to-notice-of-intention-to-move-resolution.md)
-- [Section 68: Auditors' report](sections/0068-auditors-report.md)
-- [Section 69: Auditors' rights of access](sections/0069-auditors-rights-of-access.md)
+- [Section 68: Auditors' report](sections/0068-auditors-report.md) *(repealed)*
+- [Section 69: Auditors' rights to attend and be heard at meetings](sections/0069-auditors-rights-to-attend-and-be-heard-at-meetings.md)
 
 *Annual returns and valuations*
 
 - [Section 70: Annual return](sections/0070-annual-return.md)
 - [Section 71: Annual return by society under dissolution, etc](sections/0071-annual-return-by-society-under-dissolution-etc.md)
 - [Section 72: Annual return to be supplied to members](sections/0072-annual-return-to-be-supplied-to-members.md)
-- [Section 73: Accounts and statement of financial position to be available](sections/0073-accounts-and-statement-of-financial-position-to-be-available.md)
+- [Section 73: Financial statements must be available](sections/0073-financial-statements-must-be-available.md)
 - [Section 74: Actuarial valuation and report](sections/0074-actuarial-valuation-and-report.md)
 - [Section 75: Obligation on branches to supply particulars for annual return or actuarial valuation and report](sections/0075-obligation-on-branches-to-supply-particulars-for-annual-return-or-actu.md)
 - [Section 76: Appropriation and transfer of surplus funds](sections/0076-appropriation-and-transfer-of-surplus-funds.md)
@@ -152,6 +159,8 @@
 
 > Heading: inserted, on 31 August 2012, by section 13 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
+> Heading: replaced, on 1 April 2014, by section 76 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
 > Heading: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 
@@ -194,15 +203,15 @@
 
 - [Section 118: Disputes in relation to credit unions](sections/0118-disputes-in-relation-to-credit-unions.md)
 
-*Accounts, audit, and auditors*
+*Accounting records and financial reporting*
 
 - [Section 119: Credit union to maintain general reserves](sections/0119-credit-union-to-maintain-general-reserves.md) *(repealed)*
 - [Section 120: Financial year of credit union](sections/0120-financial-year-of-credit-union.md)
-- [Section 121: Accounting records and statement of financial position](sections/0121-accounting-records-and-statement-of-financial-position.md)
-- [Section 122: Credit union to be audited](sections/0122-credit-union-to-be-audited.md)
-- [Section 123: Qualifications for appointment as auditor](sections/0123-qualifications-for-appointment-as-auditor.md)
-- [Section 124: Audit of certain exempt credit unions](sections/0124-audit-of-certain-exempt-credit-unions.md)
-- [Section 125: General matters relating to auditors, the auditors' report, and auditors' rights of access](sections/0125-general-matters-relating-to-auditors-the-auditors-report-and-auditors.md)
+- [Section 121: Accounting records must be kept](sections/0121-accounting-records-must-be-kept.md)
+- [Section 122: Financial reporting](sections/0122-financial-reporting.md)
+- [Section 123: Obligation to appoint auditors](sections/0123-obligation-to-appoint-auditors.md)
+- [Section 124: General matters relating to auditors](sections/0124-general-matters-relating-to-auditors.md)
+- [Section 125: General matters relating to auditors, the auditors' report, and auditors' rights of access](sections/0125-general-matters-relating-to-auditors-the-auditors-report-and-auditors.md) *(repealed)*
 - [Section 126: Registrar may advise credit union on financial position](sections/0126-registrar-may-advise-credit-union-on-financial-position.md)
 
 *Annual returns*
@@ -214,8 +223,8 @@
 *Miscellaneous provisions*
 
 - [Section 130: Register of members of credit union](sections/0130-register-of-members-of-credit-union.md)
-- [Section 131: Inspection of books and accounts of credit union](sections/0131-inspection-of-books-and-accounts-of-credit-union.md)
-- [Section 132: Accounts and statement of financial position to be available](sections/0132-accounts-and-statement-of-financial-position-to-be-available.md)
+- [Section 131: Inspection of books and accounts of credit union](sections/0131-inspection-of-books-and-accounts-of-credit-union.md) *(repealed)*
+- [Section 132: Financial statements must be available](sections/0132-financial-statements-must-be-available.md)
 - [Section 133: Credit union to be insured against fraud or other dishonesty](sections/0133-credit-union-to-be-insured-against-fraud-or-other-dishonesty.md)
 - [Section 134: Guarantee funds](sections/0134-guarantee-funds.md)
 - [Section 135: Amalgamation of credit unions and transfer of engagements](sections/0135-amalgamation-of-credit-unions-and-transfer-of-engagements.md)

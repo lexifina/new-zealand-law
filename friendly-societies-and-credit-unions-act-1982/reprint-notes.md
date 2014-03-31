@@ -9,7 +9,8 @@ This is a reprint of the Friendly Societies and Credit Unions Act 1982 that inco
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -18,19 +19,17 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 64–85
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Friendly Societies and Credit Unions Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Auditor Regulation Act 2011 (2011 No 21): section 82
-
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
-
-Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010
 
 Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008
 
@@ -52,8 +51,6 @@ Crimes Amendment Act 2003 (2003 No 39): section 34
 
 Public Trust Act 2001 (2001 No 100): section 170(1)
 
-Financial Reporting Amendment Act 1997 (1997 No 17): section 6(1)
-
 Arbitration Act 1996 (1996 No 99): section 17
 
 Co-operative Companies Act 1996 (1996 No 24): section 51
@@ -63,8 +60,6 @@ Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
 Companies Act Repeal Act 1993 (1993 No 126): section 2(1)
-
-Financial Reporting Act 1993 (1993 No 106): section 49
 
 Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21): sections 20, 23(1)
 

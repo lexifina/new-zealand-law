@@ -2,7 +2,7 @@
 
 The Registrar may from time to time prepare, cause to be circulated, or publish, for the use of registered societies or branches, or credit unions,—
 
-- **(a)** model forms (including forms of accounts, and statements of financial position) and model rules:
+- **(a)** model forms and model rules:
 
 - **(b)** information on the subject of the statistics of life and sickness and its application to the business of friendly societies:
 
@@ -10,4 +10,4 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 ## History
 
-- Section 9(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 9(a): amended, on 1 April 2014, by section 65 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

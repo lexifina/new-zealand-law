@@ -14,7 +14,7 @@
 
 - **(5)** The appointment and removal of a committee of management (by whatever name), of a treasurer and other officers and of trustees and, in the case of a society with branches, the composition and powers of the central body and the conditions under which a branch may secede or be expelled from the society.
 
-- **(6)** The investment of the funds, the keeping of the accounts, and the audit of the accounts at least once a year.
+- **(6)** The investment of the funds, the keeping of the accounts, and the audit (if any) of the financial statements.
 
 - **(7)** Annual returns to the Registrar relating to the affairs and numbers of members of the society.
 
@@ -31,3 +31,5 @@
 - **(13)** In the case of friendly societies, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
 
 - **(14)** Such other matters as may be specified by the Registrar.
+
+> Schedule 2 item 6: amended, on 1 April 2014, by section 84 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

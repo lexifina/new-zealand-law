@@ -22,8 +22,9 @@
 
   - **(d)** section 106 (except subsection (8)), and sections 107 and 108:
 
-  - **(e)** sections 124 and 142.
+  - **(e)** section 142.
 
 ## History
 
 - Section 146(3)(e): replaced, on 31 August 2012, by section 17 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 146(3)(e): amended, on 1 April 2014, by section 83 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
