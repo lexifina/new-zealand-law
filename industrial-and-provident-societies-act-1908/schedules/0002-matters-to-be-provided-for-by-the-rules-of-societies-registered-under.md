@@ -22,6 +22,8 @@ The appointment and removal of a committee of management, by whatever name, a se
 
 Determination of the amount of interest in the shares of the society which any member other than a registered society may hold.
 
+> Clause 5 was amended, as from 23 November 1967, by section 3(1) Industrial and Provident Societies Amendment Act 1967 (1967 No 82) by substituting the words two thousand dollars for the words six hundred dollars. This clause was further amended, as from 23 December 1977, by section 2(4) Industrial and Provident Societies Amendment Act 1977 (1977 No 155), by omitting the expression not exceeding $2,000.
+
 ## 6
 
 Determination whether the shares or any number thereof shall be transferable; and, if it is determined that the shares or any number of them shall be transferable, provision for the form of transfer and registration of the shares, and for the consent of the committee thereto; and, if it is determined that the shares or any of them shall be withdrawable, provision for paying the members the balance due thereon on withdrawing from the society.
@@ -45,5 +47,3 @@ Provision for the custody, use, and device of the seal of the society, which sha
 ## 11
 
 Determination whether and by what authority, and in what manner, any part of the capital may be invested.
-
-> Clause 5 was amended, as from 23 November 1967, by section 3(1) Industrial and Provident Societies Amendment Act 1967 (1967 No 82) by substituting the words two thousand dollars for the words six hundred dollars. This clause was further amended, as from 23 December 1977, by section 2(4) Industrial and Provident Societies Amendment Act 1977 (1977 No 155), by omitting the expression not exceeding $2,000.
