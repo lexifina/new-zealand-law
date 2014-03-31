@@ -27,7 +27,9 @@
 *Financial provisions*
 
 - [Section 12: Armed Forces Canteen Fund established](sections/0012-armed-forces-canteen-fund-established.md)
-- [Section 13: Accounts and annual report](sections/0013-accounts-and-annual-report.md)
+- [Section 13: Accounting records must be kept](sections/0013-accounting-records-must-be-kept.md)
+- [Section 13A: Financial statements and annual report](sections/0013a-financial-statements-and-annual-report.md)
+- [Section 13B: Financial statements must be audited](sections/0013b-financial-statements-must-be-audited.md)
 - [Section 14: Distribution of profits](sections/0014-distribution-of-profits.md)
 
 *Miscellaneous*
