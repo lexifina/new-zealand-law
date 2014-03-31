@@ -14,8 +14,12 @@
 
 - **(5)** This section does not limit the Secretary’s power to require other financial information in accordance with this Act.
 
-- **(6)** In this section, **auditor** means,—
+- **(6)** In this section and section 108A, **auditor** means,—
 
-  - **(a)** in the case of a public entity under the Public Audit Act 2001, the Auditor-General; or
+  - **(a)** in the case of a public entity under the Public Audit Act 2001, the Auditor-General; or
 
-  - **(b)** in any other case, a person who is eligible to be appointed as an auditor under section 199 of the Companies Act 1993.
+  - **(b)** in any other case, a person who is a qualified auditor within the meaning of section 35 of the Financial Reporting Act 2013.
+
+## History
+
+- Section 107(6): replaced, on 1 April 2014, by section 89 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
