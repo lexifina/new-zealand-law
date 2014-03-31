@@ -12,8 +12,11 @@
 
   - **(c)** the person applies for the exemption in accordance with section 89H.
 
+- **(1A)** For the purposes of subsection (1)(a), a liable person's income during a period of long-term imprisonment does not include any amounts received by the person during that imprisonment for, or in respect of, any time up to and including the day on which the period of imprisonment began.
+
 - **(2)** This section is subject to sections 89F and 89G.
 
 ## History
 
 - Section 89D: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89D(1A): inserted, on 1 April 2014, by section 19 of the Child Support Amendment Act 2013 (2013 No 12).

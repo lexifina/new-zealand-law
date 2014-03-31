@@ -23,7 +23,7 @@ Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 9
 
-Child Support Amendment Act (No 3) 2013
+Child Support Amendment Act (No 3) 2013
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
