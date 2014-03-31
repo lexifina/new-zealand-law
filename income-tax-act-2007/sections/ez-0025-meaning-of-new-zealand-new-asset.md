@@ -24,7 +24,7 @@
 
     - **(iii)** it qualified for a deduction for depreciation under section 108 of the Income Tax Act 1976 in the period starting on 16 December 1991 and ending with the close of 31 March 1993.
 
-### Used before 1 April 1994
+### Used before 1 April 1994
 
 - **(4)** The item is used by the person before 1 April 1994.
 

@@ -144,32 +144,32 @@
 - Section EX 46(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(5) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(5): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 46(6)(b): substituted, on 1 April 2008, by section 392(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 46(6)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(6)(b)(iv): added (with effect on 1 April 2008), on 6 October 2009, by section 173(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(6)(b): substituted, on 1 April 2008, by section 392(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(6)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(6)(b)(iv): added (with effect on 1 April 2008), on 6 October 2009, by section 173(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(6)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 46(6)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(6)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 32(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 46(8)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(8)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(9)(a): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(a): substituted (with effect on 30 June 2009), on 29 August 2011, by section 39(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EX 46(10)(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(10)(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(10)(c)(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 173(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 173(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(cb)(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 173(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(11) heading: amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 46(11): amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 46(12) heading: added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 46(12): added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(11) heading: amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(11): amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(12) heading: added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(12): added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 32(9)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 32(9)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms *fixed-rate foreign equity*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 173(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 173(12)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46 list of defined terms *foreign PIE*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 173(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms *foreign PIE*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 173(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 173(12)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *PIE*: inserted, on 1 April 2010, by section 173(12)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

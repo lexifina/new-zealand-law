@@ -36,7 +36,7 @@
 
 ### Transitional rule
 
-- **(6)** For the purposes of subsections (1) and (3), if a breach occurs and is not remedied before 1 April 2012, the PIE is treated as a multi-rate PIE that is not a foreign investment PIE.
+- **(6)** For the purposes of subsections (1) and (3), if a breach occurs and is not remedied before 1 April 2012, the PIE is treated as a multi-rate PIE that is not a foreign investment PIE.
 
 *Defined in this Act: amount, foreign investment PIE, foreign investment variable rate PIE, foreign investment zero-rate PIE, income, income year, multi-rate PIE, quarter*
 

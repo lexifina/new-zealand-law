@@ -60,7 +60,7 @@
 
   - **(b)** the person chooses, for the income year for which the relevant paragraph is applied or an earlier income year, that subsection (11) applies to all interests acquired before 1 January 2000.
 
-### Cost treated as half 1 April 2007 value
+### Cost treated as half 1 April 2007 value
 
 - **(11)** Despite subsections (1) to (9), the cost of the interest is treated as equal to half the market value of the interest on 1 April 2007.
 
@@ -72,9 +72,9 @@
 
 ## History
 
-- Section EX 68(2) heading: substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 68(2): substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 68(3) heading: repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 68(3): repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(2) heading: substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(2): substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(3) heading: repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(3): repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(12) heading: inserted (with effect on 1 October 2011), on 2 November 2012 (applying for the 2012–13 and later income years), by section 51(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 68(12): inserted (with effect on 1 October 2011), on 2 November 2012 (applying for the 2012–13 and later income years), by section 51(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

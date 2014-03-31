@@ -8,7 +8,7 @@
 
 - **(2)** A reference to a tax year that is identified by a reference, in full or short form, to 2 years is a reference to the tax year that—
 
-  - **(a)** starts on 1 April in the earlier of those years; and
+  - **(a)** starts on 1 April in the earlier of those years; and
 
   - **(b)** ends on 31 March in the later of those years.
 

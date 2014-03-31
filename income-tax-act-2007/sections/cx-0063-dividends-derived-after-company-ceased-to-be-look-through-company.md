@@ -8,7 +8,7 @@
 
 - **(2)** For the purposes of subsection (1), the amount is calculated using the following formula:
 
-> exit dividends – dividends after look-through.
+> exit dividends − dividends after look-through.
 
 ### Definition of items in formula
 

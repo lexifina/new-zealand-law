@@ -26,7 +26,11 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sect
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 92–97, 126
+
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
+
+Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): clause 3
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52):
 Part 1, section 172
@@ -41,14 +45,12 @@ Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 86, 97, 114, 129, 138
 
-Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16
+Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): clause 5
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88):
 Part 2
-
-Income Tax (Minimum Family Tax Credit) Order 2012 (SR 2012/325): clause 3(1)
 
 Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80): section 3
 
@@ -68,7 +70,7 @@ Income Tax (Family Tax Credit) Order 2011 (SR 2011/403): clause 3
 
 Local Government Borrowing Act 2011 (2011 No 77): section 14
 
-Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63):
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63):
 Part 1
 
 Student Loan Scheme Act 2011 (2011 No 62): section 223
@@ -77,8 +79,6 @@ Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24):
 Part 1
 
 Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): sections 6–14
-
-Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 

@@ -61,6 +61,6 @@
 - Section EX 63(2)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 63(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 63(4)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 53(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EX 63(5) heading: added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 63(5): added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 63(5) heading: added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 63(5): added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 63 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 42(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

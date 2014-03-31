@@ -12,7 +12,7 @@
 
 ## History
 
-- Section OZ 13: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 13: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 13(1): amended, on 1 October 2010, by section 20(1)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 13(1): amended, on 1 October 2010, by section 20(1)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 13(2): amended, on 1 October 2010, by section 20(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

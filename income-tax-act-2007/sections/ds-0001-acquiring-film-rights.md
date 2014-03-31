@@ -42,4 +42,4 @@
 ## History
 
 - Section DS 1(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 16(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section DS 1(4): amended, on 1 April 2008, by section 345(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 1(4): amended, on 1 April 2008, by section 345(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -4,7 +4,7 @@
 
 - **(1)** When a foreign-sourced amount is derived by a transitional resident, the following provisions apply to produce a result for income tax purposes that is the same as if the transitional resident were non-resident:
 
-  - **(a)** sections CD 45, CE 2, CQ 2, CQ 5, and CW 27 (which relate to income):
+  - **(a)** sections CD 45, CE 2, CF 3, CQ 2, CQ 5, and CW 27 (which relate to income):
 
   - **(b)** sections DN 2 and DN 6 (which relate to deductions):
 
@@ -82,6 +82,7 @@
 
 - Section HR 8(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(1)(a): amended, on 1 April 2014, by section 93 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HR 8(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(2)(b): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 8(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

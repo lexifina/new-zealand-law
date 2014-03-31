@@ -25,6 +25,6 @@
 
 ## History
 
-- Section EW 60(2)(b): amended, on 1 April 2009, by section 14(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 60(3): amended, on 1 April 2009, by section 14(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 60(4): amended, on 1 April 2009, by section 14(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 60(2)(b): amended, on 1 April 2009, by section 14(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 60(3): amended, on 1 April 2009, by section 14(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 60(4): amended, on 1 April 2009, by section 14(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

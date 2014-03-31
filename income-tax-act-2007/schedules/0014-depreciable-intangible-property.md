@@ -19,4 +19,4 @@
 
 ## History
 
-- Schedule 14 heading: amended, on 1 April 2008, by section 557 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 14 heading: amended, on 1 April 2008, by section 557 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

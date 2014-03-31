@@ -46,8 +46,8 @@
 
 ## History
 
-- Section ME 2(1): amended, on 1 April 2008, by section 481(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 2(1): amended, on 1 April 2008, by section 481(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 2(1)(a): amended (with effect on 5 January 2010), on 29 August 2011, by section 110 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section ME 2 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 481(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 2 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 481(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 2 list of defined terms *full-time earner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 362 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ME 2 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 481(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 2 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 481(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

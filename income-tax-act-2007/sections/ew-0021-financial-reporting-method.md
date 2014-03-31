@@ -24,4 +24,4 @@ A person who is a party to a financial arrangement may use a financial reporting
 
 ## History
 
-- Section EW 21: substituted (with effect on 1 April 2008), on 6 October 2009, by section 141 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 21: substituted (with effect on 1 April 2008), on 6 October 2009, by section 141 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

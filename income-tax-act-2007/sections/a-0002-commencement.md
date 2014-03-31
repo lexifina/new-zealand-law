@@ -1,8 +1,8 @@
 # Section A 2: Commencement
 
-### 1 April 2008
+### 1 April 2008
 
-- **(1)** This Act comes into force on 1 April 2008.
+- **(1)** This Act comes into force on 1 April 2008.
 
 ### Charitable entities
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section A 2(1B) heading: inserted, on 1 April 2008, by section 307 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section A 2(1B): inserted, on 1 April 2008, by section 307 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section A 2(1B) heading: inserted, on 1 April 2008, by section 307 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section A 2(1B): inserted, on 1 April 2008, by section 307 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

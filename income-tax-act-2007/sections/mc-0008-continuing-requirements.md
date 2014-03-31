@@ -25,12 +25,12 @@
 ## History
 
 - Section MC 8(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 356(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MC 8(e): amended, on 1 April 2008, by section 462(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 8(f): amended, on 1 April 2008, by section 462(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8(e): amended, on 1 April 2008, by section 462(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8(f): amended, on 1 April 2008, by section 462(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 8(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 356(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 8(2): added (with effect on 1 April 2008), on 6 October 2009, by section 356(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 8 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 462(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 8 list of defined terms *in-work tax credit*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 356(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 8 list of defined terms *protected family support*: repealed, on 1 April 2008, by section 462(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 8 list of defined terms *protected family tax credit*: inserted, on 1 April 2008, by section 462(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 8 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 462(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8 list of defined terms *protected family tax credit*: inserted, on 1 April 2008, by section 462(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 462(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

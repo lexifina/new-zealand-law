@@ -27,5 +27,5 @@
 - Section RM 10(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 2 November 2012, by section 153 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RM 10(4): amended, on 1 April 2008, by section 546 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RM 10(4): amended, on 1 April 2008, by section 546 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RM 10 list of defined terms *refundable tax credit*: added (with effect on 1 April 2008), on 6 October 2009, by section 543(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

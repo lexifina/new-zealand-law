@@ -1423,13 +1423,13 @@ Regulation 1(2)(a): after 2004, insert or the Income Tax Act 2007.
 
 Regulation 2, definition of *subvention payment*: section IG 1 of the Income Tax Act 2004 is replaced by sections IA 6 and IC 1 to IC 6 of the Income Tax Act 2007.
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners’ Levy) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners’ Levy) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 49 *Taxation (Abated Interim Payments of Part KD Credit) Regulations 2002* regulation 1: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 

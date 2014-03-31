@@ -18,7 +18,7 @@
 
     - **(i)** continues to exist at the commencement of this Act:
 
-    - **(ii)** is made after the commencement of this Act in relation to an old law before 1 April 2010:
+    - **(ii)** is made after the commencement of this Act in relation to an old law before 1 April 2010:
 
     - **(iii)** is made in relation to an old law provision of the Income Tax Act 2004 to which section ZA 4 (Saving of binding rulings) of the Income Tax Act 2007 applies, that continues to exist at the commencement of this Act; and
 

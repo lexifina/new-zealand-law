@@ -137,7 +137,7 @@
 
 ## History
 
-- Section HG 11: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 11: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 11(7)(a): replaced (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7)(ab): inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7B) heading: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

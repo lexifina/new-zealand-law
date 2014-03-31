@@ -38,5 +38,5 @@
 
 ## History
 
-- Section RH 3: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RH 3: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RH 3(2)(b)(i): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

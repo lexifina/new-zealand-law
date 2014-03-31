@@ -117,4 +117,4 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 ## History
 
-- Schedule 6: inserted, on 1 April 2010 (applying to income years beginning on or after 1 April 2010), by section 124(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 6: inserted, on 1 April 2010 (applying to income years beginning on or after 1 April 2010), by section 124(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

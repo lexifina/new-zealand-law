@@ -46,14 +46,14 @@
 
 ## History
 
-- Section EW 15F: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15F(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15F(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 37 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15F(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by section 37 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EW 15F(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15F(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15F(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(3) heading: repealed (with effect on 1 October 2008), on 6 October 2009, pursuant to section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(3): repealed (with effect on 1 October 2008), on 6 October 2009, by section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15F list of defined terms *associated person*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F list of defined terms *associated person*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms *NZIAS 39*: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

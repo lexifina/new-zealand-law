@@ -7,7 +7,7 @@
 
 ### Reduction for payment by employee
 
-- **(2)** If an employee pays an amount for receiving a fringe benefit, the value of the benefit is reduced by the amount paid.
+- **(2)** If an employee pays an amount for receiving a fringe benefit, the value of the benefit is reduced by the lesser of the value of the benefit and the amount paid.
 
 ### When associate pays amount
 
@@ -25,4 +25,5 @@
 
 ## History
 
+- Section RD 54(2): amended, on 1 April 2014, by section 85 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 54 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 516 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

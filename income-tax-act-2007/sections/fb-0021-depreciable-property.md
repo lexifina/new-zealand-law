@@ -6,7 +6,7 @@
 
 ### Persons to whom section does not apply
 
-- **(2)** This section does not apply if the person is a resident mining operator to whom section FB 20 applies.
+- **(2)**
 
 ### Transfer at cost or adjusted tax value
 
@@ -42,4 +42,10 @@
 
   - **(b)** if the item is a building or part of a building, it had not previously been occupied.
 
-*Defined in this Act: acquire, adjusted tax value, amount, date of transfer, deduction, depreciable property, depreciation loss, dispose, income year, resident mining operator, settlement of relationship property, year of transfer*
+*Defined in this Act: acquire, adjusted tax value, amount, date of transfer, deduction, depreciable property, depreciation loss, dispose, income year, settlement of relationship property, year of transfer*
+
+## History
+
+- Section FB 21(2) heading: repealed, on 1 April 2014, pursuant to section 70(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FB 21(2): repealed, on 1 April 2014, by section 70(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FB 21 list of defined terms *resident mining operator*: repealed, on 1 April 2014, by section 70(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

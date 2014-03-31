@@ -38,4 +38,4 @@
 
 ## History
 
-- Section RC 26(5): substituted, on 1 April 2008, by section 537 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 26(5): substituted, on 1 April 2008, by section 537 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

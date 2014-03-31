@@ -6,4 +6,4 @@ A person who is a partner has an amount of exempt income to the extent to which 
 
 ## History
 
-- Section CW 55B: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section CW 55B: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

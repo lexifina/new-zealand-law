@@ -58,7 +58,7 @@
 
 | attributable − attributable adjustments |
 | --- |
-| gross – gross adjustments. |
+| gross − gross adjustments. |
 
 ### Definition of items in formula
 

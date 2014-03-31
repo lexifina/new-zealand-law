@@ -75,8 +75,8 @@
 - Section OB 2 heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(1) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(1): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section OB 2(2)(a)(i): amended, on 1 April 2008, by section 493(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 2(2)(a)(ii): substituted, on 1 April 2008, by section 493(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 2(2)(a)(i): amended, on 1 April 2008, by section 493(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 2(2)(a)(ii): substituted, on 1 April 2008, by section 493(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 2(3) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(7)(a): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

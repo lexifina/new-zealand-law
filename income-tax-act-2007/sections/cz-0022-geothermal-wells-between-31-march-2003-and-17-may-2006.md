@@ -1,4 +1,4 @@
-# Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006
+# Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006
 
 ### When this section applies
 
@@ -6,9 +6,9 @@
 
   - **(a)** the well is—
 
-    - **(i)** both started and completed between 31 March 2003 and 17 May 2006:
+    - **(i)** both started and completed between 31 March 2003 and 17 May 2006:
 
-    - **(ii)** acquired between 31 March 2003 and 17 May 2006; and
+    - **(ii)** acquired between 31 March 2003 and 17 May 2006; and
 
   - **(b)** the person—
 

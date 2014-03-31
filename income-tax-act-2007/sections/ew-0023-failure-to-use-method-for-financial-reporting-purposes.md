@@ -28,10 +28,10 @@
 
 ## History
 
-- Section EW 23(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 143(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 23(1): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 23(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 143(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 23(2): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 23(4) heading: added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 23(4): added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 23 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 374(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 143(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 23(1): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 143(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 23(2): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(4) heading: added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(4): added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 374(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

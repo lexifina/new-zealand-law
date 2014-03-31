@@ -38,6 +38,37 @@
 
   - **(b)** *closing outstanding claims reserve* is the amount of the insurer’s outstanding claims reserve, calculated at the end of the current year.
 
+### Contracts transferred to insurer
+
+- **(4B)** If a person (the *transferor*) transfers a general insurance contract (the *contract*) to the insurer by a transfer to which section ED 3(1B) (Part-year tax calculations for transfers: general insurance OCR) applies, the amount of the item opening outstanding claims reserve for the contract under subsection (4) for the insurer is the amount calculated using the formula—
+
+| unreported claim events + reported claims unpaid + risk margin. |
+| --- |
+
+### Definition of items in formula in subsection (4B)
+
+- **(4C)** In the formula in subsection (4B),—
+
+  - **(a)** *unreported claim events* is the actuarially determined estimate of the present value of claims, not reported to the transferor before the transfer, for events occurring before the transfer,—
+
+    - **(i)** taking into account the probability of the claims being paid and the future expenses for administering the claims; and
+
+    - **(ii)** after subtracting the present value of relevant reinsurance claims of the insurer:
+
+  - **(b)** *reported claims unpaid* is the actuarially determined estimate of the present value of the claims reported to the transferor before the transfer and not paid before the transfer,—
+
+    - **(i)** taking into account the probability of the claims being paid and the future expenses for administering the claims; and
+
+    - **(ii)** after subtracting the present value of relevant reinsurance claims of the insurer:
+
+  - **(c)** *risk margin* is the appropriate margin for claims described in paragraph (a) or (b), to the extent to which the margin—
+
+    - **(i)** is actuarially determined; and
+
+    - **(ii)** reflects the uncertainty of the estimates arising from the use of the relevant best estimate assumptions; and
+
+    - **(iii)** is not already included in the risk components of the claims.
+
 ### Deduction for payments of current claims
 
 - **(5)** The insurer is allowed a deduction for the amount of expenditure or loss of a claim paid to an insured under a general insurance contract for the income year.
@@ -47,14 +78,23 @@
 - **(6)** This section supplements the general permission.
   The general limitations still apply, except that the capital limitation does not apply for general insurance contracts after they are transferred to an insurer.
 
-*Defined in this Act: amount, capital limitation, deduction, general limitation, general permission, IFRS 4, income year, insurer, life insurer, outstanding claims reserve, pay*
+*Defined in this Act: actuarially determined, amount, best estimate assumptions, capital limitation, deduction, general insurance, general limitation, general permission, IFRS 4, income year, insurer, life insurer, New Zealand resident, non-resident, outstanding claims reserve, pay*
 
 ## History
 
 - Section DW 4: added (with effect on 1 April 2008), on 6 October 2009, by section 109(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DW 4(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 36(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DW 4(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 36(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DW 4(4B) heading: inserted, on 1 April 2014, by section 42(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4(4B): inserted, on 1 April 2014, by section 42(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4(4C) heading: inserted, on 1 April 2014, by section 42(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4(4C): inserted, on 1 April 2014, by section 42(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4(6): amended (with effect on 7 September 2010), on 2 November 2012, by section 27(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 4 list of defined terms *actuarially determined*: inserted, on 1 April 2014, by section 42(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4 list of defined terms *best estimate assumptions*: inserted, on 1 April 2014, by section 42(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4 list of defined terms *capital limitation*: inserted (with effect on 7 September 2010), on 2 November 2012, by section 27(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 4 list of defined terms *general insurance*: inserted, on 1 April 2014, by section 42(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4 list of defined terms *general insurance contract*: repealed (with effect on 1 April 2008), on 7 September 2010, by section 26(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DW 4 list of defined terms *New Zealand resident*: inserted, on 1 April 2014, by section 42(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DW 4 list of defined terms *non-resident*: inserted, on 1 April 2014, by section 42(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DW 4 list of defined terms *pay*: inserted (with effect on 1 April 2008), on 7 September 2010, by section 26(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

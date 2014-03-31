@@ -95,10 +95,10 @@
 
 ## History
 
-- Section RC 8(3B) heading: inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 8(3B): inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 8(7B) heading: inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 8(7B): inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(3B) heading: inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(3B): inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(7B) heading: inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(7B): inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(9): amended (with effect on 1 October 2010), on 21 December 2010, by section 122 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 8(9): amended, on 1 October 2010, by section 26 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 8(9): amended, on 1 October 2008, by section 40 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

@@ -30,5 +30,5 @@
 
 ## History
 
-- Section EZ 52B: added (with effect on 1 April 2008), on 6 October 2009, by section 198 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 52B: added (with effect on 1 April 2008), on 6 October 2009, by section 198 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EZ 52B(2)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 40 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

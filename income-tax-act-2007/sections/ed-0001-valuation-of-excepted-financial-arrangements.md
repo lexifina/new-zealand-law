@@ -119,7 +119,7 @@
 - Section ED 1(5B)(db): inserted (with effect on 1 July 2010), on 7 September 2010, by section 28(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1(5C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(5C): substituted (with effect on 1 July 2010), on 7 September 2010, by section 28(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1(7B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(7B): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(7B)(a): substituted (with effect on 1 July 2010), on 21 December 2010, by section 47(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -133,7 +133,7 @@
 - Section ED 1 list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 28(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1 list of defined terms *forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 28(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section ED 1 list of defined terms *NZIAS 8*: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1 list of defined terms *NZIAS 8*: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 21 December 2010, by section 47(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ED 1 list of defined terms *post-1989 forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *pre-1990 forest land*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

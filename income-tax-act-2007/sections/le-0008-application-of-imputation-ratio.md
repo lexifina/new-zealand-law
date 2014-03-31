@@ -13,4 +13,4 @@
 
 ## History
 
-- Section LE 8(1): amended, on 1 April 2008, by section 443 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 8(1): amended, on 1 April 2008, by section 443 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

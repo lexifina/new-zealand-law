@@ -24,9 +24,9 @@
 
 - **(4)** The formula for the CFC's debt-asset ratio referred to in subsection (2)(a) is—
 
-| total CFC's debts – group funding |
+| total CFC's debts − group funding |
 | --- |
-| total CFC's assets – group funding. |
+| total CFC's assets − group funding. |
 
 ### Definition of items in formula
 

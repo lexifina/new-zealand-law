@@ -8,7 +8,7 @@
 
 - **(2)** The amount of tax for the payment that the Maori authority must withhold and pay to the Commissioner is calculated using the formula—
 
-> (tax rate × (distribution amount + credit attached)) – credit attached.
+> (tax rate × (distribution amount + credit attached)) − credit attached.
 
 ### Non-cash amounts
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section RE 16(4)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 16(4)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

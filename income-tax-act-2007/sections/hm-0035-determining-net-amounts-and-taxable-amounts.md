@@ -8,7 +8,7 @@
 
 - **(2)** The net amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
 
-> assessable income – deductions.
+> assessable income − deductions.
 
 ### Definition of items in formula
 
@@ -31,7 +31,7 @@
 
 - **(5)** The taxable amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
 
-> net income – net loss – other loss used.
+> net income − net loss − other loss used.
 
 ### Definition of items in formula
 

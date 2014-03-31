@@ -18,4 +18,4 @@ An entity is a retirement scheme contributor for a person for an income year ifâ
 
 ## History
 
-- Section RH 4: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RH 4: inserted, on 1Â April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

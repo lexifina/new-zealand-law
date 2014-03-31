@@ -1,8 +1,8 @@
-# Section CZ 14: Treatment of superannuation fund interests in group investment funds on 1 April 1999
+# Section CZ 14: Treatment of superannuation fund interests in group investment funds on 1 April 1999
 
 ### When this section applies
 
-- **(1)** This section applies when a superannuation fund has an interest in a group investment fund on 1 April 1999.
+- **(1)** This section applies when a superannuation fund has an interest in a group investment fund on 1 April 1999.
 
 ### Exclusions from dividends
 

@@ -73,7 +73,7 @@
 
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 26(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -265,6 +265,7 @@
 - [Section CD 34B: Distributions to members of co-operative companies](sections/cd-0034b-distributions-to-members-of-co-operative-companies.md)
 - [Section CD 35: Resident’s restricted amalgamations](sections/cd-0035-residents-restricted-amalgamations.md)
 - [Section CD 36: Foreign investment fund income](sections/cd-0036-foreign-investment-fund-income.md)
+- [Section CD 36B: Foreign superannuation withdrawals and pensions from foreign superannuation scheme](sections/cd-0036b-foreign-superannuation-withdrawals-and-pensions-from-foreign-superannu.md)
 - [Section CD 37: Maori authority distributions](sections/cd-0037-maori-authority-distributions.md)
 
 *Calculation rules*
@@ -329,10 +330,13 @@
 
 - [Section CE 12: Tax credits for personal service rehabilitation payments](sections/ce-0012-tax-credits-for-personal-service-rehabilitation-payments.md)
 
-#### Subpart CF: Income from living allowances, compensation, and government grants
+#### Subpart CF: Income from living allowances, foreign superannuation, compensation, and government grants
+
+> Subpart CF heading: amended, on 1 April 2014, by section 7 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 - [Section CF 1: Benefits, pensions, compensation, and government grants](sections/cf-0001-benefits-pensions-compensation-and-government-grants.md)
 - [Section CF 2: Remission of specified suspensory loans](sections/cf-0002-remission-of-specified-suspensory-loans.md)
+- [Section CF 3: Withdrawals from foreign superannuation scheme](sections/cf-0003-withdrawals-from-foreign-superannuation-scheme.md)
 
 #### Subpart CG: Recoveries
 
@@ -482,44 +486,22 @@
 
 #### Subpart CU: Income from mineral mining
 
+> Subpart CU: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 14(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-*Introductory provision*
+> Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 14(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-- [Section CU 1: Mining company’s 2 kinds of income](sections/cu-0001-mining-companys-2-kinds-of-income.md)
-
-*Income from mining*
-
-- [Section CU 2: Mining company that processes or manufactures](sections/cu-0002-mining-company-that-processes-or-manufactures.md)
-- [Section CU 3: Disposal of assets](sections/cu-0003-disposal-of-assets.md)
-- [Section CU 4: Compensation for lost, destroyed, or damaged assets](sections/cu-0004-compensation-for-lost-destroyed-or-damaged-assets.md)
-- [Section CU 5: Compensation and scrap payment: income from mining](sections/cu-0005-compensation-and-scrap-payment-income-from-mining.md)
-- [Section CU 6: Compensation and scrap payment: use to replace or repair asset](sections/cu-0006-compensation-and-scrap-payment-use-to-replace-or-repair-asset.md)
-- [Section CU 7: Compensation and scrap payment: not income from mining](sections/cu-0007-compensation-and-scrap-payment-not-income-from-mining.md)
-- [Section CU 8: Compensation and scrap payment: more than expenditure](sections/cu-0008-compensation-and-scrap-payment-more-than-expenditure.md)
-- [Section CU 9: Previous deduction for income appropriated](sections/cu-0009-previous-deduction-for-income-appropriated.md)
-- [Section CU 10: Mining asset used to derive income other than income from mining](sections/cu-0010-mining-asset-used-to-derive-income-other-than-income-from-mining.md)
-- [Section CU 11: Meaning of asset for sections CU 3 to CU 10](sections/cu-0011-meaning-of-asset-for-sections-cu-3-to-cu-10.md)
-- [Section CU 12: Application of sections to resident mining operators](sections/cu-0012-application-of-sections-to-resident-mining-operators.md)
-- [Section CU 13: Application of sections to non-resident mining operators](sections/cu-0013-application-of-sections-to-non-resident-mining-operators.md)
-- [Section CU 14: Recovery of reinvestment profit on disposal of mining shares](sections/cu-0014-recovery-of-reinvestment-profit-on-disposal-of-mining-shares.md)
-- [Section CU 15: Recovery of reinvestment profit not used for mining purposes](sections/cu-0015-recovery-of-reinvestment-profit-not-used-for-mining-purposes.md)
-- [Section CU 16: Recovery of reinvestment profit on repayment of loans](sections/cu-0016-recovery-of-reinvestment-profit-on-repayment-of-loans.md)
-- [Section CU 17: Repayment by mining company of amount written off](sections/cu-0017-repayment-by-mining-company-of-amount-written-off.md)
-- [Section CU 18: Amount treated as repayment for purposes of section CU 17: excess](sections/cu-0018-amount-treated-as-repayment-for-purposes-of-section-cu-17-excess.md)
-- [Section CU 19: Amount treated as repayment for purposes of section CU 17: net income](sections/cu-0019-amount-treated-as-repayment-for-purposes-of-section-cu-17-net-income.md)
-- [Section CU 20: Mining company or mining holding company liquidated](sections/cu-0020-mining-company-or-mining-holding-company-liquidated.md)
+- [Section CU 1: Mineral miner's income](sections/cu-0001-mineral-miner-s-income.md)
+- [Section CU 2: Treatment of mining land](sections/cu-0002-treatment-of-mining-land.md)
+- [Section CU 3: Disposal of mineral mining assets](sections/cu-0003-disposal-of-mineral-mining-assets.md)
+- [Section CU 4: Recovery of certain expenditure](sections/cu-0004-recovery-of-certain-expenditure.md)
+- [Section CU 5: Partnership interests and disposal of part of asset](sections/cu-0005-partnership-interests-and-disposal-of-part-of-asset.md)
 
 *Definitions*
 
-- [Section CU 21: Meaning of income from mining](sections/cu-0021-meaning-of-income-from-mining.md)
-- [Section CU 22: Meaning of mining company](sections/cu-0022-meaning-of-mining-company.md)
-- [Section CU 23: Meaning of mining development expenditure](sections/cu-0023-meaning-of-mining-development-expenditure.md)
-- [Section CU 24: Meaning of mining exploration expenditure](sections/cu-0024-meaning-of-mining-exploration-expenditure.md)
-- [Section CU 25: Meaning of mining operations](sections/cu-0025-meaning-of-mining-operations.md)
-- [Section CU 26: Meaning of mining venture](sections/cu-0026-meaning-of-mining-venture.md)
-- [Section CU 27: Meaning of resident mining operator](sections/cu-0027-meaning-of-resident-mining-operator.md)
-- [Section CU 28: Meaning of specified mineral](sections/cu-0028-meaning-of-specified-mineral.md)
-- [Section CU 29: Other definitions](sections/cu-0029-other-definitions.md)
+- [Section CU 6: Meaning of mineral miner](sections/cu-0006-meaning-of-mineral-miner.md)
+- [Section CU 7: Some definitions](sections/cu-0007-some-definitions.md)
+- [Section CU 8: Meaning of listed industrial mineral](sections/cu-0008-meaning-of-listed-industrial-mineral.md)
+- [Section CU 9: Some definitions](sections/cu-0009-some-definitions.md)
 
 #### Subpart CV: Income specific to certain entities
 
@@ -541,10 +523,13 @@
 - [Section CV 16: Non-resident shippers](sections/cv-0016-non-resident-shippers.md)
 - [Section CV 17: Non-resident film renters](sections/cv-0017-non-resident-film-renters.md) *(repealed)*
 - [Section CV 18: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests](sections/cv-0018-hedging-of-currency-movements-in-australian-non-attributing-shares-and.md)
+- [Section CV 19: Additional income for certain imputation credits](sections/cv-0019-additional-income-for-certain-imputation-credits.md)
 
 #### Subpart CW: Exempt income
 
-> Heading: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: amended, on 1 April 2014, by section 18 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+> Heading: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: inserted (with effect on 31 December 2012), on 17 July 2013, by section 18 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
@@ -596,9 +581,11 @@
 
 - [Section CW 27: Certain income derived by transitional resident](sections/cw-0027-certain-income-derived-by-transitional-resident.md)
 
-*Income from living allowances, compensation, and government grants*
+*Income from living allowances, foreign superannuation, compensation, and government grants*
 
 - [Section CW 28: Pensions](sections/cw-0028-pensions.md)
+- [Section CW 28B: Foreign superannuation withdrawal in initial period of residency](sections/cw-0028b-foreign-superannuation-withdrawal-in-initial-period-of-residency.md)
+- [Section CW 28C: Foreign superannuation withdrawal exceeding given amount](sections/cw-0028c-foreign-superannuation-withdrawal-exceeding-given-amount.md)
 - [Section CW 29: Reinvested amounts from foreign superannuation schemes in Australia](sections/cw-0029-reinvested-amounts-from-foreign-superannuation-schemes-in-australia.md)
 - [Section CW 29B: Amounts from Australian complying superannuation schemes reinvested in KiwiSaver schemes](sections/cw-0029b-amounts-from-australian-complying-superannuation-schemes-reinvested-in.md)
 - [Section CW 30: Annuities from Crown Bank Accounts](sections/cw-0030-annuities-from-crown-bank-accounts.md)
@@ -659,13 +646,15 @@
 
 #### Subpart CX: Excluded income
 
+> Heading: repealed, on 1 April 2014, by section 22 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
 > Heading: inserted (with effect on 1 October 2009), on 6 October 2009, by section 59 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 60(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted (with effect on 26 September 2008), on 6 October 2009, by section 61 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 36 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -736,13 +725,13 @@
 *Petroleum mining*
 
 - [Section CX 42: Disposal of ownership interests in controlled petroleum mining entities](sections/cx-0042-disposal-of-ownership-interests-in-controlled-petroleum-mining-entitie.md)
-- [Section CX 43: Farm-out arrangements for petroleum mining](sections/cx-0043-farm-out-arrangements-for-petroleum-mining.md)
+- [Section CX 43: Farm-out arrangements for mining operations](sections/cx-0043-farm-out-arrangements-for-mining-operations.md)
 
 *Mineral mining*
 
-- [Section CX 44: Disposal of mining shares](sections/cx-0044-disposal-of-mining-shares.md)
-- [Section CX 45: Disposal of mining shares acquired with reinvestment profit](sections/cx-0045-disposal-of-mining-shares-acquired-with-reinvestment-profit.md)
-- [Section CX 46: Repayment of loans made from reinvestment profit](sections/cx-0046-repayment-of-loans-made-from-reinvestment-profit.md)
+- [Section CX 44: Disposal of mining shares](sections/cx-0044-disposal-of-mining-shares.md) *(repealed)*
+- [Section CX 45: Disposal of mining shares acquired with reinvestment profit](sections/cx-0045-disposal-of-mining-shares-acquired-with-reinvestment-profit.md) *(repealed)*
+- [Section CX 46: Repayment of loans made from reinvestment profit](sections/cx-0046-repayment-of-loans-made-from-reinvestment-profit.md) *(repealed)*
 
 *Government grants*
 
@@ -817,9 +806,9 @@
 #### Subpart CZ: Terminating provisions
 
 - [Section CZ 1: Share purchase agreement income before 19 July 1968](sections/cz-0001-share-purchase-agreement-income-before-19-july-1968.md)
-- [Section CZ 2: Mining company’s 1970–71 tax year](sections/cz-0002-mining-companys-197071-tax-year.md)
+- [Section CZ 2: Mining company’s 1970–71 tax year](sections/cz-0002-mining-companys-197071-tax-year.md) *(repealed)*
 - [Section CZ 3: Exchange variations on 8 August 1975](sections/cz-0003-exchange-variations-on-8-august-1975.md)
-- [Section CZ 4: Mineral mining: company making loan before 1 April 1979](sections/cz-0004-mineral-mining-company-making-loan-before-1-april-1979.md)
+- [Section CZ 4: Mineral mining: company making loan before 1 April 1979](sections/cz-0004-mineral-mining-company-making-loan-before-1-april-1979.md) *(repealed)*
 - [Section CZ 5: Exempt interest: overseas money lent to government or local or public authority before 29 July 1983](sections/cz-0005-exempt-interest-overseas-money-lent-to-government-or-local-or-public-a.md)
 - [Section CZ 6: Commercial bills before 31 July 1986](sections/cz-0006-commercial-bills-before-31-july-1986.md)
 - [Section CZ 7: Primary producer co-operative companies: 1987–88 income year](sections/cz-0007-primary-producer-co-operative-companies-198788-income-year.md)
@@ -829,8 +818,8 @@
 - [Section CZ 10: Transitional relief for calculation of attributed repatriation dividends: 2 July 1992](sections/cz-0010-transitional-relief-for-calculation-of-attributed-repatriation-dividen.md)
 - [Section CZ 11: Recovery of deductions for software acquired before 1 April 1993](sections/cz-0011-recovery-of-deductions-for-software-acquired-before-1-april-1993.md)
 - [Section CZ 12: General insurance with risk period straddling 1 July 1993](sections/cz-0012-general-insurance-with-risk-period-straddling-1-july-1993.md)
-- [Section CZ 13: Treatment of units and interests in unit trusts and group investment funds on issue as at 1 April 1996](sections/cz-0013-treatment-of-units-and-interests-in-unit-trusts-and-group-investment-f.md)
-- [Section CZ 14: Treatment of superannuation fund interests in group investment funds on 1 April 1999](sections/cz-0014-treatment-of-superannuation-fund-interests-in-group-investment-funds-o.md)
+- [Section CZ 13: Treatment of units and interests in unit trusts and group investment funds on issue as at 1 April 1996](sections/cz-0013-treatment-of-units-and-interests-in-unit-trusts-and-group-investment-f.md)
+- [Section CZ 14: Treatment of superannuation fund interests in group investment funds on 1 April 1999](sections/cz-0014-treatment-of-superannuation-fund-interests-in-group-investment-funds-o.md)
 - [Section CZ 15: Accident insurance contracts before 1 July 2000](sections/cz-0015-accident-insurance-contracts-before-1-july-2000.md)
 - [Section CZ 16: Interest payable to exiting company: 2001](sections/cz-0016-interest-payable-to-exiting-company-2001.md)
 - [Section CZ 17: Dividend of exiting company: 2001](sections/cz-0017-dividend-of-exiting-company-2001.md)
@@ -838,13 +827,15 @@
 - [Section CZ 19: Community trust receipts in 2004–05 or 2005–06 tax year](sections/cz-0019-community-trust-receipts-in-200405-or-200506-tax-year.md)
 - [Section CZ 20: Disposal of personal property lease asset under specified lease](sections/cz-0020-disposal-of-personal-property-lease-asset-under-specified-lease.md)
 - [Section CZ 21: Superannuation fund loans made to members before 1 April 1989](sections/cz-0021-superannuation-fund-loans-made-to-members-before-1-april-1989.md)
-- [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
+- [Section CZ 21B: Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014](sections/cz-0021b-optional-treatment-of-withdrawals-from-foreign-superannuation-schemes.md)
+- [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section CZ 23: Insurance or compensation for buildings replaced as revenue account property affected by Canterbury earthquakes](sections/cz-0023-insurance-or-compensation-for-buildings-replaced-as-revenue-account-pr.md) *(repealed)*
 - [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
 - [Section CZ 25: Land and buildings as revenue account property affected by Canterbury earthquakes and replaced—insurance or compensation, Government purchase](sections/cz-0025-land-and-buildings-as-revenue-account-property-affected-by-canterbury.md)
 - [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
 - [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
+- [Section CZ 28: Transitional provision for mineral mining: previously appropriated mining expenditure](sections/cz-0028-transitional-provision-for-mineral-mining-previously-appropriated-mini.md)
 
 ### Part D: Deductions
 
@@ -863,11 +854,11 @@
 
 > Heading: inserted (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 21(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
-> Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 80 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+> Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 > Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -923,7 +914,7 @@
 - [Section DB 27: Amount from major development or division and not already in income](sections/db-0027-amount-from-major-development-or-division-and-not-already-in-income.md)
 - [Section DB 28: Amount from land affected by change and not already in income](sections/db-0028-amount-from-land-affected-by-change-and-not-already-in-income.md)
 - [Section DB 29: Apportionment when land acquired with other property](sections/db-0029-apportionment-when-land-acquired-with-other-property.md)
-- [Section DB 30: Cost of non-specified mineral](sections/db-0030-cost-of-non-specified-mineral.md)
+- [Section DB 30: Cost of certain minerals](sections/db-0030-cost-of-certain-minerals.md)
 
 *Bad debts*
 
@@ -1254,22 +1245,29 @@
 
 #### Subpart DU: Mineral mining expenditure
 
-- [Section DU 1: Mining exploration expenditure and mining development expenditure](sections/du-0001-mining-exploration-expenditure-and-mining-development-expenditure.md)
-- [Section DU 2: Mining exploration expenditure or mining development expenditure on acquisition of asset](sections/du-0002-mining-exploration-expenditure-or-mining-development-expenditure-on-ac.md)
-- [Section DU 3: Replacing or repairing asset](sections/du-0003-replacing-or-repairing-asset.md)
-- [Section DU 4: Income appropriated to expenditure](sections/du-0004-income-appropriated-to-expenditure.md)
-- [Section DU 5: Non-mining asset used to derive income from mining](sections/du-0005-non-mining-asset-used-to-derive-income-from-mining.md)
-- [Section DU 6: Depreciation](sections/du-0006-depreciation.md)
-- [Section DU 7: Limit on deduction](sections/du-0007-limit-on-deduction.md)
-- [Section DU 8: Meaning of asset for sections DU 1 to DU 7](sections/du-0008-meaning-of-asset-for-sections-du-1-to-du-7.md)
-- [Section DU 9: Application of sections to resident mining operators](sections/du-0009-application-of-sections-to-resident-mining-operators.md)
-- [Section DU 10: Application of sections to non-resident mining operators](sections/du-0010-application-of-sections-to-non-resident-mining-operators.md)
-- [Section DU 11: Disposal of mining shares by company](sections/du-0011-disposal-of-mining-shares-by-company.md)
-- [Section DU 12: Amount written off by holding company](sections/du-0012-amount-written-off-by-holding-company.md)
+> Subpart DU: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 41(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+> Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 41(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+- [Section DU 1: Mining expenditure: prospecting and exploration expenditure](sections/du-0001-mining-expenditure-prospecting-and-exploration-expenditure.md)
+- [Section DU 2: Mining expenditure: rehabilitation expenditure](sections/du-0002-mining-expenditure-rehabilitation-expenditure.md)
+- [Section DU 3: Acquisition of land for mining operations](sections/du-0003-acquisition-of-land-for-mining-operations.md)
+- [Section DU 4: Acquisition of mineral mining assets](sections/du-0004-acquisition-of-mineral-mining-assets.md)
+- [Section DU 5: Farm-out arrangements](sections/du-0005-farm-out-arrangements.md)
+- [Section DU 6: Deduction for certain mining expenditure spread over assumed life of mine](sections/du-0006-deduction-for-certain-mining-expenditure-spread-over-assumed-life-of-m.md)
+- [Section DU 7: Deduction for certain mining expenditure spread on basis of units of production](sections/du-0007-deduction-for-certain-mining-expenditure-spread-on-basis-of-units-of-p.md)
+
+*Classes of mining expenditure*
+
+- [Section DU 8: Classes of mineral mining expenditure](sections/du-0008-classes-of-mineral-mining-expenditure.md)
+- [Section DU 9: Some definitions](sections/du-0009-some-definitions.md)
+- [Section DU 10: Meaning of mining exploration expenditure](sections/du-0010-meaning-of-mining-exploration-expenditure.md)
+- [Section DU 11: Meaning of mining development expenditure: exclusion of operational expenditure](sections/du-0011-meaning-of-mining-development-expenditure-exclusion-of-operational-exp.md)
+- [Section DU 12: Meaning of mining rehabilitation expenditure](sections/du-0012-meaning-of-mining-rehabilitation-expenditure.md)
 
 #### Subpart DV: Expenditure specific to certain entities
 
-> Heading: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 45(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -1343,7 +1341,7 @@
 - [Section DZ 9: Premium paid on land leased before 1 April 1993](sections/dz-0009-premium-paid-on-land-leased-before-1-april-1993.md)
 - [Section DZ 10: General insurance with risk period straddling 1 July 1993](sections/dz-0010-general-insurance-with-risk-period-straddling-1-july-1993.md)
 - [Section DZ 11: Film reimbursement scheme on or before 30 June 2001](sections/dz-0011-film-reimbursement-scheme-on-or-before-30-june-2001.md)
-- [Section DZ 12: Mineral mining: 1954–2005](sections/dz-0012-mineral-mining-19542005.md)
+- [Section DZ 12: Mineral mining: 1954–2005](sections/dz-0012-mineral-mining-19542005.md) *(repealed)*
 - [Section DZ 13: Enhancements to land unamortised at end of 2004–05 year](sections/dz-0013-enhancements-to-land-unamortised-at-end-of-200405-year.md)
 - [Section DZ 14: Deductions under specified leases](sections/dz-0014-deductions-under-specified-leases.md)
 - [Section DZ 15: Patent applications before 1 April 2005](sections/dz-0015-patent-applications-before-1-april-2005.md)
@@ -1408,7 +1406,7 @@
 
 #### Subpart EC: Valuation of livestock
 
-> Heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -1497,7 +1495,7 @@
 - [Section ED 1: Valuation of excepted financial arrangements](sections/ed-0001-valuation-of-excepted-financial-arrangements.md)
 - [Section ED 1B: Valuation of emissions units issued for zero price](sections/ed-0001b-valuation-of-emissions-units-issued-for-zero-price.md)
 - [Section ED 2: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/ed-0002-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
-- [Section ED 3: Part-year tax calculations for transfers: general insurance OCR](sections/ed-0003-part-year-tax-calculations-for-transfers-general-insurance-ocr.md)
+- [Section ED 3: Part-year tax calculations for transfers: general insurance OCR](sections/ed-0003-part-year-tax-calculations-for-transfers-general-insurance-ocr.md)
 - [Section ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency](sections/ed-0004-valuation-of-certain-excepted-financial-arrangements-denominated-in-fo.md)
 
 #### Subpart EE: Depreciation
@@ -1829,6 +1827,8 @@
 
 #### Subpart EJ: Spreading of specific expenditure
 
+> Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 50 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
 
 *Farming and forestry*
 
@@ -1867,6 +1867,13 @@
 
 - [Section EJ 19: Meaning of offshore development](sections/ej-0019-meaning-of-offshore-development.md) *(repealed)*
 - [Section EJ 20: Meaning of petroleum mining development](sections/ej-0020-meaning-of-petroleum-mining-development.md)
+
+*Mineral mining*
+
+- [Section EJ 20B: Certain mining expenditure spread over assumed life of mine](sections/ej-0020b-certain-mining-expenditure-spread-over-assumed-life-of-mine.md)
+- [Section EJ 20C: Length of spreading period](sections/ej-0020c-length-of-spreading-period.md)
+- [Section EJ 20D: Measurement of assumed life of mine and application to rate](sections/ej-0020d-measurement-of-assumed-life-of-mine-and-application-to-rate.md)
+- [Section EJ 20E: Certain mining expenditure spread on basis of units of production](sections/ej-0020e-certain-mining-expenditure-spread-on-basis-of-units-of-production.md)
 
 *Superannuation contributions*
 
@@ -2146,7 +2153,7 @@
 - [Section EX 30: Direct income interests in FIFs](sections/ex-0030-direct-income-interests-in-fifs.md)
 - [Section EX 31: Exemption for ASX-listed Australian companies](sections/ex-0031-exemption-for-asx-listed-australian-companies.md)
 - [Section EX 32: Exemption for Australian unit trusts with adequate turnover or distributions](sections/ex-0032-exemption-for-australian-unit-trusts-with-adequate-turnover-or-distrib.md)
-- [Section EX 33: Exemption for Australian regulated superannuation savings](sections/ex-0033-exemption-for-australian-regulated-superannuation-savings.md)
+- [Section EX 33: Exemption for Australian regulated superannuation savings](sections/ex-0033-exemption-for-australian-regulated-superannuation-savings.md) *(repealed)*
 - [Section EX 34: CFC rules exemption](sections/ex-0034-cfc-rules-exemption.md)
 - [Section EX 35: Exemption for interest in FIF resident in Australia](sections/ex-0035-exemption-for-interest-in-fif-resident-in-australia.md)
 - [Section EX 36: Venture capital company emigrating to grey list country: 10-year exemption](sections/ex-0036-venture-capital-company-emigrating-to-grey-list-country-10-year-exempt.md)
@@ -2156,7 +2163,8 @@
 - [Section EX 39: Terminating exemption for grey list company with numerous New Zealand shareholders](sections/ex-0039-terminating-exemption-for-grey-list-company-with-numerous-new-zealand.md) *(repealed)*
 - [Section EX 40: Foreign exchange control exemption](sections/ex-0040-foreign-exchange-control-exemption.md)
 - [Section EX 41: Income interest of non-resident or transitional resident](sections/ex-0041-income-interest-of-non-resident-or-transitional-resident.md)
-- [Section EX 42: New resident’s accrued superannuation entitlement exemption](sections/ex-0042-new-residents-accrued-superannuation-entitlement-exemption.md)
+- [Section EX 42: New resident’s accrued superannuation entitlement exemption](sections/ex-0042-new-residents-accrued-superannuation-entitlement-exemption.md) *(repealed)*
+- [Section EX 42B: Interests in foreign superannuation scheme other than FIF superannuation interests](sections/ex-0042b-interests-in-foreign-superannuation-scheme-other-than-fif-superannuati.md)
 - [Section EX 43: Non-resident’s pension or annuity exemption](sections/ex-0043-non-residents-pension-or-annuity-exemption.md)
 
 *Calculation of FIF income or loss*
@@ -2181,7 +2189,7 @@
 
 - [Section EX 59: Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method](sections/ex-0059-codes-comparative-value-method-deemed-rate-of-return-method-fair-divid.md)
 - [Section EX 60: Top-up FIF income: deemed rate of return method](sections/ex-0060-top-up-fif-income-deemed-rate-of-return-method.md)
-- [Section EX 61: Top-up FIF income: 1 April 1993 uplift interests](sections/ex-0061-top-up-fif-income-1-april-1993-uplift-interests.md)
+- [Section EX 61: Top-up FIF income: 1 April 1993 uplift interests](sections/ex-0061-top-up-fif-income-1-april-1993-uplift-interests.md)
 
 *Changing calculation method*
 
@@ -2335,6 +2343,8 @@
 
 > Heading: inserted (with effect on 31 December 2012), on 17 July 2013, by section 54 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
+> Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 67 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
 
 *Life insurance*
 
@@ -2405,6 +2415,7 @@
 - [Section EZ 32C: Treatment in section EX 20C of currency effects on CFC's borrowing](sections/ez-0032c-treatment-in-section-ex-20c-of-currency-effects-on-cfc-s-borrowing.md) *(repealed)*
 - [Section EZ 32D: Value of asset fraction: CFC with excessive debt funding and loan entered before 21 June 2012](sections/ez-0032d-value-of-asset-fraction-cfc-with-excessive-debt-funding-and-loan-enter.md)
 - [Section EZ 32E: Change in section EX 20B for income of CFC insurer: interest on terminal tax](sections/ez-0032e-change-in-section-ex-20b-for-income-of-cfc-insurer-interest-on-termina.md)
+- [Section EZ 32F: Applicable accounting standard for section EX 21E: former generally accepted accounting practice without IFRS](sections/ez-0032f-applicable-accounting-standard-for-section-ex-21e-former-generally-acc.md)
 
 *Old financial arrangements rules*
 
@@ -2462,6 +2473,10 @@
 - [Section EZ 66: Prepayments](sections/ez-0066-prepayments.md)
 - [Section EZ 67: Leased assets](sections/ez-0067-leased-assets.md)
 - [Section EZ 68: Definitions](sections/ez-0068-definitions.md)
+
+*IFRS financial reporting method*
+
+- [Section EZ 69: IFRS financial reporting method: interest-free and low-interest loans](sections/ez-0069-ifrs-financial-reporting-method-interest-free-and-low-interest-loans.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -2526,7 +2541,7 @@
 - [Section FB 17: High-priced livestock](sections/fb-0017-high-priced-livestock.md)
 - [Section FB 18: Bloodstock](sections/fb-0018-bloodstock.md)
 - [Section FB 19: Leased assets](sections/fb-0019-leased-assets.md)
-- [Section FB 20: Mining assets](sections/fb-0020-mining-assets.md)
+- [Section FB 20: Mining assets](sections/fb-0020-mining-assets.md) *(repealed)*
 - [Section FB 21: Depreciable property](sections/fb-0021-depreciable-property.md)
 
 #### Subpart FC: Distribution, transmission, and gifts of property
@@ -2830,9 +2845,11 @@
 
 #### Subpart GB: Avoidance: specific
 
-> Heading: substituted, on 1 April 2008, by section 408(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: replaced, on 1 April 2014, by section 77 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-> Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: substituted, on 1 April 2008, by section 408(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 
 *Arrangements involving dividend stripping*
@@ -2880,9 +2897,9 @@
 - [Section GB 18: Arrangements to acquire film rights or incur production expenditure](sections/gb-0018-arrangements-to-acquire-film-rights-or-incur-production-expenditure.md)
 - [Section GB 19: When film production expenditure payments delayed or contingent](sections/gb-0019-when-film-production-expenditure-payments-delayed-or-contingent.md)
 
-*Arrangements involving petroleum mining*
+*Arrangements involving petroleum and mineral mining*
 
-- [Section GB 20: Arrangements involving petroleum mining](sections/gb-0020-arrangements-involving-petroleum-mining.md)
+- [Section GB 20: Arrangements involving petroleum and mineral mining](sections/gb-0020-arrangements-involving-petroleum-and-mineral-mining.md)
 
 *Arrangements involving financial arrangements*
 
@@ -2990,7 +3007,7 @@
 
 #### Subpart GZ: Terminating provisions
 
-- [Section GZ 1: Limitation on section GB 20: petroleum mining arrangements](sections/gz-0001-limitation-on-section-gb-20-petroleum-mining-arrangements.md)
+- [Section GZ 1: Limitation on section GB 20: petroleum and mineral mining arrangements](sections/gz-0001-limitation-on-section-gb-20-petroleum-and-mineral-mining-arrangements.md)
 - [Section GZ 2: Arrangements involving cancellation of conduit tax relief credits](sections/gz-0002-arrangements-involving-cancellation-of-conduit-tax-relief-credits.md) *(repealed)*
 - [Section GZ 3: Donations of trading stock for relief of Canterbury earthquakes](sections/gz-0003-donations-of-trading-stock-for-relief-of-canterbury-earthquakes.md)
 
@@ -3247,11 +3264,11 @@
 
 #### Subpart HG: Joint venturers, partners, and partnerships
 
-> Subpart HG: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Subpart HG: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
-> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
-> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 
 *Joint venturers*
@@ -3694,14 +3711,16 @@
 - [Section IQ 8: When group membership lacking in tax year of use](sections/iq-0008-when-group-membership-lacking-in-tax-year-of-use.md)
 - [Section IQ 9: When attributed CFC net loss becomes FIF net loss](sections/iq-0009-when-attributed-cfc-net-loss-becomes-fif-net-loss.md)
 
-#### Subpart IS: Mining companies’ and petroleum miners’ tax losses
+#### Subpart IS: Mineral miners' and petroleum miners' tax losses
 
-- [Section IS 1: General treatment of mining companies' net losses](sections/is-0001-general-treatment-of-mining-companies-net-losses.md)
+> Subpart IS heading: replaced, on 1 April 2014, by section 96 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+- [Section IS 1: General treatment of mineral miners' net losses](sections/is-0001-general-treatment-of-mineral-miners-net-losses.md)
 - [Section IS 2: Treatment of net losses resulting from certain expenditure](sections/is-0002-treatment-of-net-losses-resulting-from-certain-expenditure.md)
-- [Section IS 3: Holding companies’ tax losses](sections/is-0003-holding-companies-tax-losses.md)
-- [Section IS 4: Adjustments in certain circumstances](sections/is-0004-adjustments-in-certain-circumstances.md)
+- [Section IS 3: Holding companies’ tax losses](sections/is-0003-holding-companies-tax-losses.md) *(repealed)*
+- [Section IS 4: Adjustments in certain circumstances](sections/is-0004-adjustments-in-certain-circumstances.md) *(repealed)*
 - [Section IS 5: Petroleum miners’ tax losses](sections/is-0005-petroleum-miners-tax-losses.md)
-- [Section IS 6: When company stops being mining company](sections/is-0006-when-company-stops-being-mining-company.md)
+- [Section IS 6: When company stops being mineral miner](sections/is-0006-when-company-stops-being-mineral-miner.md)
 
 #### Subpart IT: Cancellation of life insurer's losses
 
@@ -3749,7 +3768,7 @@
 
 #### Subpart LB: Tax credits for payments, deductions, and family payments
 
-> Subpart LB heading: substituted, on 1 April 2008, by section 436 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart LB heading: substituted, on 1 April 2008, by section 436 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section LB 1: Tax credits for PAYE income payments](sections/lb-0001-tax-credits-for-paye-income-payments.md)
 - [Section LB 2: Tax credits for provisional tax payments](sections/lb-0002-tax-credits-for-provisional-tax-payments.md)
@@ -3762,7 +3781,7 @@
 
 #### Subpart LC: Tax credits for natural persons
 
-> Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 > Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
@@ -3774,7 +3793,7 @@
 
 > Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(i) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 
 *Tax credits for persons on low incomes*
@@ -3846,6 +3865,7 @@
 - [Section LE 7: Credit transfer notices](sections/le-0007-credit-transfer-notices.md)
 - [Section LE 7B: Credit of RSCT for imputation credit](sections/le-0007b-credit-of-rsct-for-imputation-credit.md)
 - [Section LE 8: Application of imputation ratio](sections/le-0008-application-of-imputation-ratio.md)
+- [Section LE 8B: Dividends from certain FIF interests](sections/le-0008b-dividends-from-certain-fif-interests.md)
 - [Section LE 9: Application of combined imputation and FDP ratio](sections/le-0009-application-of-combined-imputation-and-fdp-ratio.md)
 - [Section LE 10: When income tax unpaid](sections/le-0010-when-income-tax-unpaid.md)
 - [Section LE 11: Evidential requirements](sections/le-0011-evidential-requirements.md)
@@ -3865,7 +3885,7 @@
 
 #### Subpart LH: Tax credits for expenditure on research and development
 
-> Subpart LH: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart LH: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section LH 1: Who this subpart applies to](sections/lh-0001-who-this-subpart-applies-to.md) *(repealed)*
 - [Section LH 2: Tax credits relating to expenditure on research and development](sections/lh-0002-tax-credits-relating-to-expenditure-on-research-and-development.md) *(repealed)*
@@ -3988,7 +4008,9 @@
 
 #### Subpart LR: Tax credits for policyholder income
 
-- [Section LR 1: Tax credits for policyholder income](sections/lr-0001-tax-credits-for-policyholder-income.md)
+> Subpart LR: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by section 105 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+- [Section LR 1: Tax credits for policyholder income](sections/lr-0001-tax-credits-for-policyholder-income.md) *(repealed)*
 
 #### Subpart LS: Tax credits for multi-rate PIEs and investors
 
@@ -3998,6 +4020,12 @@
 - [Section LS 2: Tax credits for investors in multi-rate PIEs](sections/ls-0002-tax-credits-for-investors-in-multi-rate-pies.md)
 - [Section LS 3: Tax credits for zero-rated investors](sections/ls-0003-tax-credits-for-zero-rated-investors.md)
 - [Section LS 4: Tax credits for certain exiting investors](sections/ls-0004-tax-credits-for-certain-exiting-investors.md)
+
+#### Subpart LU: Tax credits for mineral miners
+
+> Subpart LU: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 106(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+- [Section LU 1: Tax credits for mineral miners](sections/lu-0001-tax-credits-for-mineral-miners.md)
 
 #### Subpart LZ: Terminating provisions
 
@@ -4049,7 +4077,8 @@
 - [Section MB 5: Treatment of distributions from superannuation schemes](sections/mb-0005-treatment-of-distributions-from-superannuation-schemes.md)
 - [Section MB 6: Treatment of distributions from retirement savings schemes](sections/mb-0006-treatment-of-distributions-from-retirement-savings-schemes.md)
 - [Section MB 7: Family scheme income of settlor of trust](sections/mb-0007-family-scheme-income-of-settlor-of-trust.md)
-- [Section MB 8: Family scheme income from fringe benefits](sections/mb-0008-family-scheme-income-from-fringe-benefits.md)
+- [Section MB 7B: Family scheme income from employment benefits: employees not controlling shareholders](sections/mb-0007b-family-scheme-income-from-employment-benefits-employees-not-controllin.md)
+- [Section MB 8: Family scheme income from fringe benefits: controlling shareholders](sections/mb-0008-family-scheme-income-from-fringe-benefits-controlling-shareholders.md)
 - [Section MB 9: Family scheme income from deposits in main income equalisation accounts](sections/mb-0009-family-scheme-income-from-deposits-in-main-income-equalisation-account.md)
 - [Section MB 10: Family scheme income from certain pensions and annuities](sections/mb-0010-family-scheme-income-from-certain-pensions-and-annuities.md)
 - [Section MB 11: Family scheme income from amounts derived by dependent children](sections/mb-0011-family-scheme-income-from-amounts-derived-by-dependent-children.md)
@@ -4072,13 +4101,13 @@
 
 #### Subpart MD: Abating WFF tax credits
 
-> Subpart MD heading: substituted, on 1 April 2008, by section 465 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart MD heading: substituted, on 1 April 2008, by section 465 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: substituted, on 1 April 2008, by section 468(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: substituted, on 1 April 2008, by section 468(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: substituted, on 1 April 2008, by section 469(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: substituted, on 1 April 2008, by section 469(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: substituted, on 1 April 2008, by section 476(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: substituted, on 1 April 2008, by section 476(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 
 *Calculating amount of credit*
@@ -4114,7 +4143,7 @@
 
 #### Subpart ME: Minimum family tax credit
 
-> Subpart ME heading: substituted, on 1 April 2008, by section 479 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart ME heading: substituted, on 1 April 2008, by section 479 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section ME 1: Minimum family tax credit](sections/me-0001-minimum-family-tax-credit.md)
 - [Section ME 2: Meaning of employment for this subpart](sections/me-0002-meaning-of-employment-for-this-subpart.md)
@@ -4126,7 +4155,7 @@
 - [Section MF 2: When person not entitled to payment by instalment](sections/mf-0002-when-person-not-entitled-to-payment-by-instalment.md)
 - [Section MF 3: Calculating amount of interim WFF tax credit](sections/mf-0003-calculating-amount-of-interim-wff-tax-credit.md)
 - [Section MF 4: Requirements for calculating instalment of tax credit](sections/mf-0004-requirements-for-calculating-instalment-of-tax-credit.md)
-- [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md) *(repealed)*
+- [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md) *(repealed)*
 - [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md) *(repealed)*
 - [Section MF 4D: Calculation of instalments: 1 April 2010 to 30 September 2010](sections/mf-0004d-calculation-of-instalments-1-april-2010-to-30-september-2010.md)
 - [Section MF 4E: Calculation of instalments: 1 October 2010 to 31 March 2011](sections/mf-0004e-calculation-of-instalments-1-october-2010-to-31-march-2011.md)
@@ -4136,9 +4165,9 @@
 
 #### Subpart MK: Tax credits for KiwiSaver schemes and complying superannuation funds
 
-> Heading: inserted, on 1 April 2008, by section 126 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Heading: inserted, on 1 April 2008, by section 126 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Heading: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Heading: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 - [Section MK 1: Tax credits for superannuation contributions](sections/mk-0001-tax-credits-for-superannuation-contributions.md)
 
@@ -5458,9 +5487,9 @@
 
 #### Subpart RH: Withholding tax on retirement scheme contributions
 
-> Subpart RH: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart RH: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section RH 1: RSCT rules and their application](sections/rh-0001-rsct-rules-and-their-application.md)
 - [Section RH 2: Retirement scheme contributions](sections/rh-0002-retirement-scheme-contributions.md)
@@ -5770,6 +5799,7 @@
 - [Schedule 29: Portfolio investment entities: listed investors](schedules/0029-portfolio-investment-entities-listed-investors.md)
 - [Schedule 31: Annualised equivalent amount for Part M](schedules/0031-annualised-equivalent-amount-for-part-m.md)
 - [Schedule 32: Recipients of charitable or other public benefit gifts](schedules/0032-recipients-of-charitable-or-other-public-benefit-gifts.md)
+- [Schedule 33: Default fractions of foreign superannuation withdrawals](schedules/0033-default-fractions-of-foreign-superannuation-withdrawals.md)
 - [Schedule 36: Government enterprises](schedules/0036-government-enterprises.md)
 - [Schedule 37: Statutory producer boards](schedules/0037-statutory-producer-boards.md)
 - [Schedule 38: Acts exempting income from tax: income included in family scheme income](schedules/0038-acts-exempting-income-from-tax-income-included-in-family-scheme-income.md)

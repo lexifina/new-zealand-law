@@ -9,7 +9,7 @@
 
 - **(2)** The excess debt entity is treated under section CH 9 (Interest apportionment: excess debt entity) as deriving in the income year an amount of income calculated for the income year using the formula—
 
-| (total deduction + FRD – adjust) |  | × |  | total debt – concession |  | × |  | group debt percentage – threshold amount |
+| (total deduction + FRD − adjust) |  | × |  | total debt − concession |  | × |  | group debt percentage − threshold amount |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | total debt |  |  | group debt percentage. |  |  |  |
 

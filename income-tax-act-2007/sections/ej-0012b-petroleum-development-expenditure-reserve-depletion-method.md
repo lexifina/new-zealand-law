@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to a petroleum miner's petroleum development expenditure that relates to petroleum mining developments in a permit area, when the expenditure is incurred—
 
-  - **(a)** on or after 1 April 2008; and
+  - **(a)** on or after 1 April 2008; and
 
   - **(b)** an election to apply this section, described in subsection (2), is made for the permit area.
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Section EJ 12B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 127(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 12B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 127(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

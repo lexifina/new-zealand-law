@@ -44,6 +44,6 @@
 - Section LE 2(2)(a): amended, on 1 July 2010, by section 325(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2(3): amended, on 1 July 2010, by section 325(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2(4)(a): amended, on 1 July 2010, by section 325(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LE 2(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 2(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 2 list of defined terms *life insurer*: inserted, on 1 July 2010, by section 325(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2 list of defined terms *shareholder base*: inserted, on 1 July 2010, by section 325(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

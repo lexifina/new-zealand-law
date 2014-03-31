@@ -34,6 +34,6 @@
 
 ## History
 
-- Section EW 18(1)(f): amended, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 18(1)(g): added, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 18 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 369(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 18(1)(f): amended, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 18(1)(g): added, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 18 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 369(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

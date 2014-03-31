@@ -44,4 +44,4 @@
 
 ## History
 
-- Section FA 11B: inserted, on 1 April 2008, by section 406 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FA 11B: inserted, on 1 April 2008, by section 406 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

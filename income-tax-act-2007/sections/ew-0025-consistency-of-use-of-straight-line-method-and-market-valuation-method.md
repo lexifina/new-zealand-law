@@ -28,5 +28,5 @@
 
 ## History
 
-- Section EW 25(3) heading: amended, on 1 April 2009, by section 8(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 25(3): amended, on 1 April 2009, by section 8(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 25(3) heading: amended, on 1 April 2009, by section 8(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 25(3): amended, on 1 April 2009, by section 8(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

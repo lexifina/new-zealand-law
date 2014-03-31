@@ -6,4 +6,4 @@ A person who is a partner is allowed a deduction for expenditure or loss to the 
 
 ## History
 
-- Section DV 20: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section DV 20: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

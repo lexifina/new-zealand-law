@@ -1,4 +1,4 @@
-# Section EX 61: Top-up FIF income: 1 April 1993 uplift interests
+# Section EX 61: Top-up FIF income: 1 April 1993 uplift interests
 
 ### When this section applies
 

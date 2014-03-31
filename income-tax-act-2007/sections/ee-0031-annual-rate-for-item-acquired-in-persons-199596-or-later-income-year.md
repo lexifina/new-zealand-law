@@ -79,8 +79,8 @@
 - Section EE 31(2): amended (with effect on 20 May 2010), on 21 December 2010, by section 49(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(2): amended (with effect on 20 May 2010), on 28 May 2010, by section 77(2)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2)(a): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 31(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 119(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EE 31(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 119(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 31(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 119(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EE 31(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 119(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EE 31(2)(c): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2)(d): added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(3A) heading: inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

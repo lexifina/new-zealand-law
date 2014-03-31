@@ -12,7 +12,7 @@
 
 - **(2)** The amount of tax for the payment is calculated using the formula—
 
-> (tax rate × (alternative amount + tax paid or credit attached)) – tax paid or credit attached.
+> (tax rate × (alternative amount + tax paid or credit attached)) − tax paid or credit attached.
 
 ### Definition of items in formula
 
@@ -40,7 +40,7 @@
 
 - Section RE 15 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15(1): replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section RE 15(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 15(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 15(3)(b) *alternative amount*: replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms *Commissioner*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

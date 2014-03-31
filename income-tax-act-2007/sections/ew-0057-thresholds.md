@@ -67,8 +67,8 @@
 
 ## History
 
-- Section EW 57(1): amended, on 1 April 2009, by section 11(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 57(2): amended, on 1 April 2009, by section 11(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 57(3): amended, on 1 April 2009, by section 11(3) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 57(10) heading: added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 57(10): added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(1): amended, on 1 April 2009, by section 11(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(2): amended, on 1 April 2009, by section 11(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(3): amended, on 1 April 2009, by section 11(3) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(10) heading: added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(10): added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

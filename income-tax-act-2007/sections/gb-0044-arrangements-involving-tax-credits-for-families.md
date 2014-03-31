@@ -16,7 +16,7 @@
 
 ## History
 
-- Section GB 44 heading: amended, on 1 April 2008, by section 408(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 44 heading: amended, on 1 April 2008, by section 408(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 44(1)(a): replaced, on 27 February 2014, by section 80(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section GB 44(1)(b): amended, on 27 February 2014, by section 80(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section GB 44(2): amended, on 27 February 2014, by section 80(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

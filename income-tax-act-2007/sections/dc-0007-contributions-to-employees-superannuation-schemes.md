@@ -26,7 +26,7 @@
 ## History
 
 - Section DC 7(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 82(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DC 7(1B) heading: repealed, on 1 April 2009, pursuant to section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section DC 7(1B): repealed, on 1 April 2009, by section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section DC 7(1B) heading: repealed, on 1 April 2009, pursuant to section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section DC 7(1B): repealed, on 1 April 2009, by section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section DC 7 list of defined terms *superannuation contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 82(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DC 7 list of defined terms *tax credit*: inserted, on 1 April 2008, by section 124(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section DC 7 list of defined terms *tax credit*: inserted, on 1 April 2008, by section 124(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

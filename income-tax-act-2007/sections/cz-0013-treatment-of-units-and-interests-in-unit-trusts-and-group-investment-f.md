@@ -1,4 +1,4 @@
-# Section CZ 13: Treatment of units and interests in unit trusts and group investment funds on issue as at 1 April 1996
+# Section CZ 13: Treatment of units and interests in unit trusts and group investment funds on issue as at 1 April 1996
 
 ### Units and interests in unit trusts and group investment funds
 

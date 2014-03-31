@@ -91,9 +91,9 @@
 
 - **(8)** *Asset fraction* is the amount calculated using the formula—
 
-| attributable CFC's assets – group funding |
+| attributable CFC's assets − group funding |
 | --- |
-| total CFC's assets – group funding. |
+| total CFC's assets − group funding. |
 
 ### Definition of items in formula
 

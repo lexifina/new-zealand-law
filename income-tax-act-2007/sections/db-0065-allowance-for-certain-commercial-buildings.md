@@ -36,7 +36,7 @@
 
 - **(4)** For the purposes of subsection (3)(a), the amount is calculated using the formula—
 
-> (0.15 × building atv) – fitout atv.
+> (0.15 × building atv) − fitout atv.
 
 ### Definition of items in formula
 

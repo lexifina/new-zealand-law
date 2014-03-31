@@ -18,10 +18,19 @@
 
   - **(a)** **prescribed amount** is $1,200 for each dependent child born on or after 1 October 1999:
 
-  - **(b)** **days** is the number of days in the parental entitlement period, up to a maximum of 56 days, for which the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
+  - **(b)** *days* is the number of days in the parental entitlement period for which the person meets the requirements of section MD 11.
 
 ### Order in Council increasing amount
 
 - **(4)** In subsection (3)(a), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under section MF 7 (Orders in Council).
 
-*Defined in this Act: amount, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse*
+*Defined in this Act: amount, dependent child, parental entitlement period, parental tax credit*
+
+## History
+
+- Section MD 12(3)(b): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 116(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms *civil union partner*: repealed, on 1 April 2014, by section 116(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms *de facto partner*: repealed, on 1 April 2014, by section 116(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms *income-tested benefit*: repealed, on 1 April 2014, by section 116(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms *social assistance payment*: repealed, on 1 April 2014, by section 116(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 12 list of defined terms *spouse*: repealed, on 1 April 2014, by section 116(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

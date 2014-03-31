@@ -36,10 +36,10 @@
 
 ## History
 
-- Section EJ 8 heading: substituted, on 1 April 2008, by section 363(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 8 heading: substituted, on 1 April 2008, by section 363(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 8 heading: amended (with effect on 1 January 2010), on 7 September 2010, by section 35(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 8 heading: amended, on 1 January 2010, by section 126(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EJ 8(1): substituted, on 1 April 2008, by section 363(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 8(1): substituted, on 1 April 2008, by section 363(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EJ 8(1)(a): substituted, on 1 January 2010, by section 126(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EJ 8(1)(a): amended (with effect on 1 January 2010), on 7 September 2010, by section 35(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 8 list of defined terms *government screen production payment*: repealed (with effect on 1 January 2010), on 7 September 2010, by section 35(3)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

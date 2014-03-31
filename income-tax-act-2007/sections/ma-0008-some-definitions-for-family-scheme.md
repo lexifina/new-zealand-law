@@ -16,7 +16,7 @@ In subparts MB to MF and MZ,—
 
 **family scheme** means all the entitlements and tax credits arising under subparts MB to MF and MZ
 
-**family scheme income** means an amount calculated under subpart MB (Adjustment of net income for family scheme) on which an entitlement and a tax credit under the family scheme is based
+**family scheme income** means the amount, described in section MB 1 (Adjustments for calculation of family scheme income), based on a person's net income and adjusted as provided by subpart MB (Adjustment of net income for family scheme), on which an entitlement and a tax credit under the family scheme is based
 
 **family support**
 
@@ -62,22 +62,23 @@ In subparts MB to MF and MZ,—
 
 ## History
 
-- Section MA 8 *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *child tax credit*: amended, on 1 April 2008, by section 455(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *family assistance credit*: repealed, on 1 April 2008, by section 455(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *family credit abatement*: amended, on 1 April 2008, by section 455(1)(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *family plus*: repealed, on 1 April 2008, by section 455(1)(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *family support*: repealed, on 1 April 2008, by section 455(1)(f) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *family tax credit*: substituted, on 1 April 2008, by section 455(1)(g) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *in-work payment*: repealed, on 1 April 2008, by section 455(1)(h) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *in-work tax credit*: inserted, on 1 April 2008, by section 455(1)(h) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *minimum family tax credit*: inserted, on 1 April 2008, by section 455(1)(i) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *net family scheme income*: repealed, on 1 April 2008, by section 455(1)(j) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *child tax credit*: amended, on 1 April 2008, by section 455(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family assistance credit*: repealed, on 1 April 2008, by section 455(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family credit abatement*: amended, on 1 April 2008, by section 455(1)(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family plus*: repealed, on 1 April 2008, by section 455(1)(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family scheme income*: amended, on 1 April 2014 (applying for the 2014–15 and later income years), by section 107(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MA 8 *family support*: repealed, on 1 April 2008, by section 455(1)(f) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family tax credit*: substituted, on 1 April 2008, by section 455(1)(g) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *in-work payment*: repealed, on 1 April 2008, by section 455(1)(h) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *in-work tax credit*: inserted, on 1 April 2008, by section 455(1)(h) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *minimum family tax credit*: inserted, on 1 April 2008, by section 455(1)(i) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *net family scheme income*: repealed, on 1 April 2008, by section 455(1)(j) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *New Zealand resident*: substituted, on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section MA 8 *parental tax credit*: amended, on 1 April 2008, by section 455(1)(k) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 *WFF tax credit*: added, on 1 April 2008, by section 455(1)(l) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *parental tax credit*: amended, on 1 April 2008, by section 455(1)(k) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *WFF tax credit*: added, on 1 April 2008, by section 455(1)(l) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms *full-time earner*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 350 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MA 8 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 455(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 455(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

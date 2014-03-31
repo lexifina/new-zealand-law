@@ -32,4 +32,4 @@
 
 ## History
 
-- Section RC 19(2): substituted, on 1 April 2008, by section 534 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 19(2): substituted, on 1 April 2008, by section 534 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

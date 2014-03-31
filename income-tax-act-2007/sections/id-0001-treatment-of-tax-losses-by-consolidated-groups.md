@@ -7,6 +7,11 @@
 
 ### Ring-fenced tax losses
 
-- **(2)** Nothing in this subpart applies to a consolidated group whose companies are mining companies.
+- **(2)** Nothing in this subpart applies to a consolidated group whose companies are mining companies or mineral miners.
 
-*Defined in this Act: company, consolidated group, mining company, tax loss*
+*Defined in this Act: company, consolidated group, mineral miner, mining company, tax loss*
+
+## History
+
+- Section ID 1(2): amended, on 1 April 2014, by section 95(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ID 1 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 95(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

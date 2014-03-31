@@ -12,7 +12,7 @@
 
 - **(2)** Subsections (3) to (8) apply to an amount (the *restricted refund amount*) for the ICA company and the new group that is greater than zero and calculated using the formula—
 
-> refund amount – ICA credit balance.
+> refund amount − ICA credit balance.
 
 ### Definition of items in formula
 

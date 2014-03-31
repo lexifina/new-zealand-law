@@ -13,6 +13,11 @@
 
   - **(ab)** borrowing costs are not capitalised under NZIAS 23:
 
+  - **(ac)** if the financial arrangement is an interest-free loan, no amount is allocated to equity or to profit or loss when the loan is initially entered into, and no interest is allocated subsequent to the initial entry:
+
+  - **(ad)** if the financial arrangement is a loan with a fair value (the *loan initial value*) when the loan is initially entered into that, because of the loan's interest rate, is less than the face value (the *consideration initial value*) at that time, then no amount is allocated to equity or to profit or loss, to the extent to which the amount relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value.
+    Also, no interest is allocated subsequent to the initial entry on account of a movement in the fair value of the loan, to the extent to which the movement relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value:
+
   - **(b)** even though an amount arising from the use of the fair value method may be allocated to equity reserves under IFRSs, the amount must be allocated to an income year for tax purposes.
 
 ### Fair value method not used for certain financial arrangements
@@ -40,11 +45,13 @@
 
 ## History
 
-- Section EW 15D: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15D(2)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 135(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15D(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15D(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15D(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15D(2)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 135(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(2)(ac): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 51(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EW 15D(2)(ad): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 51(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EW 15D(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B)(b): substituted (with effect on 1 April 2008), on 29 August 2011, by section 32 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EW 15D list of defined terms *derivative instrument*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15D list of defined terms *NZIAS 23*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D list of defined terms *derivative instrument*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D list of defined terms *NZIAS 23*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

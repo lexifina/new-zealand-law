@@ -143,21 +143,21 @@
 
 ## History
 
-- Section EX 56(3)(ab): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(3)(ac)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(3)(ac)(iii): added (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(3)(ac): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(3)(b): amended, on 1 April 2008, by section 396(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(3)(b)(i): amended, on 1 April 2008, by section 396(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(3)(c): amended, on 1 April 2008, by section 396(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(3)(d): amended, on 1 April 2008, by section 396(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(3)(e): amended, on 1 April 2008, by section 396(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(4) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(5) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(6) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(9) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(9): repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(11)(a): amended, on 1 April 2008, by section 396(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(15) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(18)(a): amended, on 1 April 2008, by section 396(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56 list of defined terms *close of trading spot exchange rate*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(3)(ab): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(ac)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(3)(ac)(iii): added (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(3)(ac): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(b): amended, on 1 April 2008, by section 396(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(b)(i): amended, on 1 April 2008, by section 396(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(c): amended, on 1 April 2008, by section 396(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(d): amended, on 1 April 2008, by section 396(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(e): amended, on 1 April 2008, by section 396(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(4) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(5) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(6) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(9) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(9): repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(11)(a): amended, on 1 April 2008, by section 396(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(15) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(18)(a): amended, on 1 April 2008, by section 396(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56 list of defined terms *close of trading spot exchange rate*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

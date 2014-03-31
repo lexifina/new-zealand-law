@@ -8,7 +8,7 @@
 
 - **(2)** The amount is calculated using the formula—
 
-| tax rate |  | × |  | contribution to scheme |  | – |  | tax already paid. |
+| tax rate |  | × |  | contribution to scheme |  | − |  | tax already paid. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 − tax rate |  |  |  |  |  |  |  |  |
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section RH 6: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RH 6: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

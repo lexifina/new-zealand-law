@@ -16,16 +16,19 @@
 
   - **(b)** a person with a direct voting interest of 100% in the registered bank.
 
-### Resident member of financial reporting group under Financial Reporting Act 1993
+### Resident member of financial reporting group under Financial Reporting Act 2013
 
 - **(3)** A resident person is included in the banking group if the person,—
 
-  - **(a)** under the Financial Reporting Act 1993, is a member of the financial reporting group for which the registered bank is the reporting member:
+  - **(a)** under the Financial Reporting Act 2013, or under section 55 of that Act and the Financial Reporting Act 1993, is a member of the group for which the registered bank is the reporting entity:
 
-  - **(b)** would be a member of the financial reporting group referred to in paragraph (a) but for the relevant materiality thresholds.
+  - **(b)** would be a member of the group referred to in paragraph (a) but for the relevant materiality thresholds.
 
 *Defined in this Act: direct voting interest, New Zealand, New Zealand banking group, registered bank, resident*
 
 ## History
 
 - Section FE 36B: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 65(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 36B(3) heading: amended, on 1 April 2014, by section 96(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section FE 36B(3)(a): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section FE 36B(3)(b): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

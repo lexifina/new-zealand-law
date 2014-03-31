@@ -85,6 +85,6 @@
 - Section IC 3 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section IC 3 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *portfolio land company*: repealed, on 1 April 2010, by section 298(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IC 3 list of defined terms *portfolio land company*: inserted, on 1 April 2008, by section 432(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section IC 3 list of defined terms *portfolio land company*: inserted, on 1 April 2008, by section 432(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 298(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IC 3 list of defined terms *voting interest*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms *voting interest*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

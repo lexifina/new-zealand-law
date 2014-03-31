@@ -40,12 +40,12 @@
 
 ## History
 
-- Section MD 10 heading: amended, on 1 April 2008, by section 475(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 10(1): amended, on 1 April 2008, by section 475(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 10(3)(c)(ii): amended, on 1 April 2008, by section 475(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10 heading: amended, on 1 April 2008, by section 475(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(1): amended, on 1 April 2008, by section 475(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(3)(c)(ii): amended, on 1 April 2008, by section 475(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)(d)(i): amended (with effect on 1 April 2011), on 2 November 2012, by section 127(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2008), on 2 November 2012, by section 127(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2011), on 2 November 2012, by section 127(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 361(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MD 10 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 475(4)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 10 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 475(4)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 475(4)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 475(4)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person acquired an item of depreciable property that is not a building—
 
-  - **(a)** on or after 1 April 2005; and
+  - **(a)** on or after 1 April 2005; and
 
   - **(b)** before the commencement of the person’s income year corresponding to the 2006–07 tax year.
 

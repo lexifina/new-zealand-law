@@ -18,7 +18,7 @@
 
     - **(ii)** the exemption for Australian unit trusts with 25% turnover in section EX 32 (Exemption for Australian unit trusts with 25% turnover):
 
-    - **(iii)** the exemption for Australian regulated superannuation savings in section EX 33 (Exemption for Australian regulated superannuation savings):
+    - **(iii)**
 
     - **(iv)** the CFC rules exemption in section EX 34 (CFC rules exemption):
 
@@ -38,7 +38,7 @@
 
     - **(xii)** the exemption for a non-resident or transitional resident in section EX 41 (Income interest of non-resident or transitional resident):
 
-    - **(xiii)** the immigrant’s accrued superannuation entitlement exemption in section EX 42 (New resident’s accrued superannuation entitlement exemption):
+    - **(xiii)**
 
     - **(xiv)** the non-resident’s annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exception):
 
@@ -108,13 +108,15 @@
 
 ## History
 
+- Subpart CQ 5(1)(c)(iii): repealed, on 1 April 2014, by section 9 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CQ 5(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Subpart CQ 5(1)(c)(xiii): repealed, on 1 April 2014, by section 9 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CQ 5(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CQ 5(1B) heading: inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CQ 5(1B): inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(1B) heading: inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(1B): inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CQ 5(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 30(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 5(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 30(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

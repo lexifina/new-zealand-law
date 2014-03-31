@@ -8,7 +8,7 @@
 
 - **(2)** The amount of tax for the payment that the person must withhold and pay to the Commissioner is calculated using the formula—
 
-> (tax rate × (dividend paid + tax paid or credit attached)) – tax paid or credit attached.
+> (tax rate × (dividend paid + tax paid or credit attached)) − tax paid or credit attached.
 
 ### Definition of items in formula
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Section RE 13(3)(a) *tax rate*: amended (with effect from 1 April 2008), on 29 May 2008, by section 45 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section RE 13(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 13(3)(a) *tax rate*: amended (with effect from 1 April 2008), on 29 May 2008, by section 45 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RE 13(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

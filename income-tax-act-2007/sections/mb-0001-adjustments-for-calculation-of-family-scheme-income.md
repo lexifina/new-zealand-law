@@ -1,8 +1,10 @@
 # Section MB 1: Adjustments for calculation of family scheme income
 
-### Assessable income derived at uniform daily rate
+### Family scheme income: derivation
 
-- **(1)** To determine the net income (the **family scheme income**) on which the calculation of an entitlement and tax credit under the family scheme is based, the following paragraphs apply in relation to the assessable income derived by the person in a relationship period in an income year:
+- **(1)** The calculation of an entitlement and tax credit under the family scheme is based on a person's family scheme income.
+  A person's family scheme income is an amount based on their net income, and is adjusted as provided by this subpart.
+  The following paragraphs apply in relation to assessable income derived by the person in a relationship period in an income year:
 
   - **(a)** to the extent to which the income is derived from employment during all or part of the income year, it is treated as derived at a uniform daily rate during the period of the employment; and
 
@@ -71,14 +73,16 @@
 
 ## History
 
+- Section MB 1(1) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 108(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 1(1): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by section 108(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 1(2): substituted, on 1 April 2011, by section 111(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(2)(a): amended, on 17 July 2013, by section 75 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(4) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(4): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(5) heading: substituted, on 1 April 2011, by section 111(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(5): substituted, on 1 April 2011, by section 111(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section MB 1(5B) heading: inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 1(5B): inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1(5B) heading: inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1(5B): inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5C) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1(5C): inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1(5D) heading: inserted, on 1 April 2011, by section 111(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -95,6 +99,6 @@
 - Section MB 1 list of defined terms *portfolio investment entity*: inserted, on 1 April 2010, by section 351(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1 list of defined terms *portfolio investor allocated income*: repealed, on 1 April 2010, by section 351(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1 list of defined terms *retirement savings scheme*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section MB 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 456(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 456(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1 list of defined terms *salary or wages*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *superannuation fund*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

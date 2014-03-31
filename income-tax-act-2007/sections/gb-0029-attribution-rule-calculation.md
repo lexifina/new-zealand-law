@@ -67,6 +67,6 @@
 ## History
 
 - Section GB 29(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 69(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section GB 29(2)(b): amended, on 1 April 2008, by section 16(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section GB 29(2)(b): amended, on 1 April 2008, by section 16(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section GB 29(2)(c): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 69(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section GB 29 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 69(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

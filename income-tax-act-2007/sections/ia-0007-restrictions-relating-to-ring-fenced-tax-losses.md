@@ -36,8 +36,8 @@
 
 ### Mining net losses
 
-- **(7)** The general rules do not apply to a net loss of a mining company, a resident mining operator, or a non-resident mining operator to the extent to which the net loss relates to a mining permit area.
-  The provisions that deal with these net losses are sections IS 1 to IS 4 and IS 6 (which relate to mining companies’ tax losses).
+- **(7)** The general rules do not apply to a net loss of a mineral miner to the extent to which the net loss relates to a permit area.
+  The provisions that deal with these net losses are sections IS 1 to IS 4 and IS 6 (which relate to mineral miner's tax losses).
 
 ### Petroleum net losses
 
@@ -52,7 +52,7 @@
 
 - **(10)** The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
 
-*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mining company, mining permit area, multi-rate PIE, net loss, new start grant, non-resident mining operator, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, resident mining operator, tax, tax loss component*
+*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, new start grant, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component*
 
 ## History
 
@@ -65,15 +65,23 @@
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by section 59(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(7): amended, on 1 April 2014, by section 94(1)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7(7): amended, on 1 April 2014, by section 94(1)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7(7): amended, on 1 April 2014, by section 94(1)(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms *life insurer*: repealed, on 1 July 2010, by section 296(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *loss-attributing qualifying company*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms *loss balance*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 7 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 94(2)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7 list of defined terms *mining company*: repealed, on 1 April 2014, by section 94(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7 list of defined terms *mining permit area*: repealed, on 1 April 2014, by section 94(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *non-resident mining operator*: repealed, on 1 April 2014, by section 94(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms *PIE*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *policyholder net loss*: repealed, on 1 July 2010, by section 296(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 296(6)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *provisional tax*: inserted, on 1 April 2010, by section 296(6)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *resident mining operator*: repealed, on 1 April 2014, by section 94(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms *ring-fenced tax loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

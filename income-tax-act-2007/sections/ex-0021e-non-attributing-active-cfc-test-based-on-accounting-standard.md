@@ -78,9 +78,9 @@
 
 - **(5)** The amount that determines whether the CFC is a non-attributing active CFC is calculated using the formula—
 
-| reported passive + added passive – removed passive |
+| reported passive + added passive − removed passive |
 | --- |
-| reported revenue + added revenue – removed revenue. |
+| reported revenue + added revenue − removed revenue. |
 
 ### Definition of items in formula
 
@@ -160,7 +160,7 @@
 
   - **(a)** included under the applicable accounting standard in—
 
-    - **(i)** operating revenue, if the applicable accounting standard is generally accepted accounting practice without IFRS; or
+    - **(i)** operating revenue, if the applicable accounting standard is former generally accepted accounting practice without IFRS; or
 
     - **(ii)** revenue, if subparagraph (i) does not apply:
 
@@ -184,7 +184,7 @@
 
     - **(iii)** to the extent to which the gain or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
 
-  - **(e)** income or a gain from a business of insurance, including from property used to back insurance assets, if the applicable accounting standard is not generally accepted accounting practice without IFRS.
+  - **(e)** income or a gain from a business of insurance, including from property used to back insurance assets, if the applicable accounting standard is not former generally accepted accounting practice without IFRS.
 
 ### Added revenue
 
@@ -224,7 +224,7 @@
 
     - **(iii)** could be consolidated with the CFC for the purposes of this section if appropriate audited accounts were prepared:
 
-  - **(f)** if the applicable standard is generally accepted accounting practice without IFRS, income from a liability, other than income derived in the normal course of business from a sale or supply of services, in the form of—
+  - **(f)** if the applicable standard is former generally accepted accounting practice without IFRS, income from a liability, other than income derived in the normal course of business from a sale or supply of services, in the form of—
 
     - **(i)** a reduction in the liability:
 
@@ -232,7 +232,7 @@
 
     - **(iii)** a foreign exchange gain on the liability:
 
-  - **(g)** if the applicable standard is generally accepted accounting practice without IFRS, income from an asset that is not a financial asset under NZIAS 32 and not revenue account property as defined in section YA 1 (Definitions) in the form of—
+  - **(g)** if the applicable standard is former generally accepted accounting practice without IFRS, income from an asset that is not a financial asset under NZIAS 32 and not revenue account property as defined in section YA 1 (Definitions) in the form of—
 
     - **(i)** an increase in the fair value of the asset:
 
@@ -254,7 +254,7 @@
 
     - **(iii)** incompetence of the auditor.
 
-*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, financial arrangement, finance lease, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection*
+*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, financial arrangement, finance lease, former generally accepted accounting practice without IFRS, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection*
 
 ## History
 
@@ -264,6 +264,11 @@
 - Section EX 21E(8)(e): added, on 29 August 2011, by section 38 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 21E(9)(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)(a)(i): amended, on 1 April 2014, by section 94(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(10)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)(e): amended, on 1 April 2014, by section 94(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)(f): amended, on 1 April 2014, by section 94(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)(g): amended, on 1 April 2014, by section 94(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E list of defined terms *former generally accepted accounting practice without IFRS*: inserted, on 1 April 2014, by section 94(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 27(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

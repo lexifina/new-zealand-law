@@ -6,4 +6,4 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 ## History
 
-- Section MK 16: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 16: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

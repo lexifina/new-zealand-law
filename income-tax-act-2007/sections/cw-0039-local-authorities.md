@@ -34,4 +34,4 @@
 
 ## History
 
-- Section CW 39(4)(c)(i): substituted, on 1 April 2008, by section 330 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 39(4)(c)(i): substituted, on 1 April 2008, by section 330 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

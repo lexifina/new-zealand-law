@@ -28,5 +28,5 @@
 
 ## History
 
-- Section CB 13(2) heading: substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CB 13(2): substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 13(2) heading: substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 13(2): substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

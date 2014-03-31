@@ -1,11 +1,7 @@
 # Section CX 46: Repayment of loans made from reinvestment profit
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies when an amount would, in the absence of this section, be income of a company under section CU 16 (Recovery of reinvestment profit on repayment of loans).
+## History
 
-### Excluded income
-
-- **(2)** The amount is excluded income of the company to the extent to which it is, or is to be, used for mining purposes in the prescribed period.
-
-*Defined in this Act: amount, company, excluded income, income, mining purposes, prescribed period*
+- Section CX 46: repealed, on 1 April 2014, by section 24 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

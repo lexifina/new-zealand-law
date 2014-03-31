@@ -8,10 +8,13 @@ The family scheme income of a person for an income year includes the amount of a
 
 - **(c)** a trustee of a trust that meets the requirements of section MB 7 for the person's family scheme income to be affected by net income of the trustee for the accounting year:
 
-- **(d)** a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more, or a market value interest of 50% or more if a market value circumstance exists.
+- **(d)** a company in which a trustee referred to in paragraph (c) and associated persons hold, on the last day of the income year, voting interests of 50% or more.
 
-*Defined in this Act: accounting year, business, close company, Commissioner, company, family scheme income, income year, market value circumstance, market value interest, net income, pay, voting interest*
+*Defined in this Act: accounting year, business, close company, Commissioner, company, family scheme income, income year, net income, pay, voting interest*
 
 ## History
 
 - Section MB 9: added, on 1 April 2011, by section 112 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 9(d): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 112(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 9 list of defined terms *market value circumstance*: repealed, on 1 April 2014, by section 112(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 9 list of defined terms *market value interest*: repealed, on 1 April 2014, by section 112(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

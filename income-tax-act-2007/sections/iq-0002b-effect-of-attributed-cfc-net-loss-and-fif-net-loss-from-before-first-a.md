@@ -172,4 +172,4 @@
 - Section IQ 2B list of defined terms *close of trading spot exchange rate*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 77(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section IQ 2B list of defined terms *company*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2B list of defined terms *FIF net loss*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 2B list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 2B list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

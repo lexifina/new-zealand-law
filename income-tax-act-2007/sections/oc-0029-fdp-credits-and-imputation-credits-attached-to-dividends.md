@@ -28,7 +28,7 @@
 
 - **(5)** A breach of the maximum ratio referred to in subsection (4) gives rise to an excess credit amount that is calculated using the formula—
 
-> net dividends × (combined ratio – maximum ratio).
+> net dividends × (combined ratio − maximum ratio).
 
 ### Definition of items in formula
 
@@ -48,5 +48,5 @@
 
 ## History
 
-- Section OC 29(7) heading: added, on 1 April 2008, by section 504 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OC 29(7): added, on 1 April 2008, by section 504 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OC 29(7) heading: added, on 1 April 2008, by section 504 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OC 29(7): added, on 1 April 2008, by section 504 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

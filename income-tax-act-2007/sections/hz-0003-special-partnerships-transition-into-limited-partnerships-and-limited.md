@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a special partnership under Part 2 of the Partnership Act 1908—
 
-  - **(a)** is in existence on 1 April 2008; and
+  - **(a)** is in existence on 1 April 2008; and
 
   - **(b)** is terminated and a limited partnership registered under the Limited Partnerships Act 2008 (the new **limited partnership**) succeeds to that special partnership.
 
@@ -29,4 +29,4 @@
 
 ## History
 
-- Section HZ 3: added, on 1 April 2008, by section 21(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HZ 3: added, on 1 April 2008, by section 21(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

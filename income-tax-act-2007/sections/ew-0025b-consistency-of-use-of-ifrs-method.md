@@ -33,11 +33,11 @@
 
 ## History
 
-- Section EW 25B: inserted, on 1 April 2008, by section 376 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 25B: inserted, on 1 April 2008, by section 376 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 25B(3): amended (with effect on 1 April 2008), on 7 December 2009, by section 20 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EW 25B(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 144(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 144(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 25B(3)(a): substituted (with effect on 1 April 2008), on 7 December 2009, by section 20 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 25B(3)(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 20 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EW 25B(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 144(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 25B(4): added (with effect on 1 April 2008), on 6 October 2009, by section 144(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 25B list of defined terms *creditor workout*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 144(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 144(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B(4): added (with effect on 1 April 2008), on 6 October 2009, by section 144(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 25B list of defined terms *creditor workout*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 144(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for the purposes of section CS 18 (Value of loan treated as fund income) in the case of a loan made by a superannuation fund to a member if—
 
-  - **(a)** it was made before 1 April 1989; and
+  - **(a)** it was made before 1 April 1989; and
 
   - **(b)** the rate of interest payable on the loan cannot be reviewed.
 

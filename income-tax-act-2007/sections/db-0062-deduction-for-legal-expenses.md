@@ -21,4 +21,4 @@
 
 ## History
 
-- Section DB 62: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section DB 62: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

@@ -28,6 +28,10 @@
 
   - **(c)** a profit from the realisation of a capital asset or another capital gain; or
 
+  - **(cb)** a foreign superannuation withdrawal; or
+
+  - **(cc)** a pension; or
+
   - **(d)** a payment or a transaction that represents a distribution of either the corpus of the trust referred to in paragraph (b) or a capital gain referred to in paragraph (c).
 
 ### Determining amount of gain
@@ -50,11 +54,14 @@
 
 - **(7)** If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under section HC 16, the distribution is a taxable distribution.
 
-*Defined in this Act: amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*
+*Defined in this Act: amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign superannuation withdrawal, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*
 
 ## History
 
+- Section HC 15(4)(cb): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 15(4)(cc): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 15(5)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 262(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15 list of defined terms *foreign superannuation withdrawal*: inserted, on 1 April 2014, by section 83(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

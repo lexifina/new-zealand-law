@@ -24,5 +24,5 @@
 
 ## History
 
-- Section LE 9(3) heading: added, on 1 April 2008, by section 444 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LE 9(3): added, on 1 April 2008, by section 444 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 9(3) heading: added, on 1 April 2008, by section 444 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 9(3): added, on 1 April 2008, by section 444 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -36,7 +36,7 @@
 
 ### Property acquired before last day of 1982–83 income year
 
-- **(7)** For property acquired on or before the last day of the 1982–83 income year, the property sum is calculated by subtracting the specified base cost for 1983 income year property from the market value of the property on 1 April 1988.
+- **(7)** For property acquired on or before the last day of the 1982–83 income year, the property sum is calculated by subtracting the specified base cost for 1983 income year property from the market value of the property on 1 April 1988.
 
 ### Property acquired after end of 1982–83 income year: not financial arrangement
 

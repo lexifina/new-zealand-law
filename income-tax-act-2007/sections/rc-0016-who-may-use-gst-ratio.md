@@ -30,6 +30,6 @@
 
 ## History
 
-- Section RC 16(2): amended, on 1 April 2008, by section 531(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 16(2)(b): amended, on 1 April 2008, by section 531(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 16(5): amended, on 1 April 2008, by section 531(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 16(2): amended, on 1 April 2008, by section 531(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 16(2)(b): amended, on 1 April 2008, by section 531(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 16(5): amended, on 1 April 2008, by section 531(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -6,7 +6,9 @@
 
   - **(a)** the amount that the organisation pays for or towards buying or hiring the goods and services obtained by the employee under the short-term charge facility:
 
-  - **(b)** any interest incurred in relation to buying or hiring the goods and services:
+  - **(ab)** the amount that the organisation pays for or towards consideration, other than money or money's worth, for goods and services obtained by the employee under the short-term charge facility:
+
+  - **(b)** any interest incurred in relation to buying or hiring the goods and services or obtaining other consideration for the goods and services:
 
   - **(c)** when the short-term charge facility is a credit card or charge card provided for an employee’s use solely for purposes unconnected with the organisation or its operations, the associated account or service fee.
 
@@ -18,11 +20,11 @@
 
   - **(b)** the employer is required to pay FBT for the tax year on a quarterly basis; and
 
-  - **(c)** the value of the benefit in the short-term charge facility in the first quarter of the tax year is no more than 5% of the employee’s salary or wages for the tax year.
+  - **(c)** the value of the benefit in the short-term charge facility in the first quarter of the tax year is no more than the lesser of $1,200 and 5% of the employee’s salary or wages for the tax year.
 
 ### Employer’s liability
 
-- **(3)** The employer’s liability to pay FBT on a benefit provided in a quarter of the tax year depends on whether the taxable value of all the benefits (the **accumulated value**) that the employer provides to the employee in the period from the start of the tax year to the end of the quarter is more than 5% of the employee’s salary or wages for the tax year (the **threshold value**).
+- **(3)** The employer’s liability to pay FBT on a benefit provided in a quarter of the tax year depends on whether the taxable value of all the benefits (the **accumulated value**) that the employer provides to the employee in the period from the start of the tax year to the end of the quarter is more than the lesser of $1,200 and 5% of the employee’s salary or wages for the tax year (the **threshold value**).
 
 ### Calculation of liability
 
@@ -32,6 +34,14 @@
 
   - **(b)** the accumulated value if the quarter is the first in the tax year for which the accumulated value is more than the threshold value:
 
-  - **(c)** the taxable value of all the benefits provided in the quarter, if neither paragraph (a) or (b) applies.
+  - **(c)** the taxable value of all the benefits provided in the quarter, if neither of paragraph (a) and (b) applies.
 
 *Defined in this Act: amount, charitable organisation, employee, employer, FBT, fringe benefit, interest, quarter, salary or wages, short-term charge facility, tax year*
+
+## History
+
+- Section RD 39(1)(ab): inserted, on 1 April 2014, by section 84(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(1)(b): amended, on 1 April 2014, by section 84(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(2)(c): amended, on 1 April 2014, by section 84(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(3): amended, on 1 April 2014, by section 84(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(4)(c): amended, on 1 April 2014, by section 84(5) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

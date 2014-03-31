@@ -32,7 +32,7 @@
 
 - **(4)** The first amount is calculated using the formula—
 
-> credits attached – imputation debits.
+> credits attached − imputation debits.
 
 ### Definition of items in formula
 

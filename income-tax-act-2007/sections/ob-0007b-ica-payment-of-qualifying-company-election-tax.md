@@ -16,4 +16,4 @@
 
 ## History
 
-- Section OB 7B: inserted, on 1 April 2008, by section 495 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 7B: inserted, on 1 April 2008, by section 495 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

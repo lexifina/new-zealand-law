@@ -52,8 +52,8 @@
 
 ## History
 
-- Section RC 21(2)(a): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(2)(b): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(2)(c): added, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(3)(b): amended, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(3)(c): added, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)(a): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)(b): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)(c): added, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(3)(b): amended, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(3)(c): added, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

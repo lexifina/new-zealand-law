@@ -1,17 +1,7 @@
 # Section EX 33: Exemption for Australian regulated superannuation savings
 
-A person’s rights in a FIF are not an attributing interest if—
+*[repealed]*
 
-- **(a)** the person is a natural person; and
+## History
 
-- **(b)** the FIF is a foreign superannuation scheme that is—
-
-  - **(i)** an Australian approved deposit fund:
-
-  - **(ii)** an Australian exempt public sector superannuation scheme:
-
-  - **(iii)** an Australian regulated superannuation fund:
-
-  - **(iv)** an Australian retirement savings account.
-
-*Defined in this Act: attributing interest, Australian approved deposit fund, Australian exempt public sector superannuation scheme, Australian regulated superannuation fund, Australian retirement savings account, FIF, foreign superannuation scheme*
+- Section EX 33: repealed, on 1 April 2014, by section 54 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

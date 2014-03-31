@@ -62,7 +62,7 @@
 
 - **(4D)** If subsection (4C) applies for a debt (the *debt*), then the person is allowed a deduction, at the time that the person performs a base price adjustment for the relevant limited-recourse arrangement, equal to the positive amount calculated using the following formula:
 
-|  | consideration paid to person – consideration paid by person. |  |
+|  | consideration paid to person − consideration paid by person. |  |
 | --- | --- | --- |
 
 ### Definition of items in formula
@@ -115,7 +115,7 @@
 
     - **(iii)** the other general limitations still apply.
 
-*Defined in this Act: agreement for the sale and purchase of property or services, amount, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, supplement, tax loss, tax year*
+*Defined in this Act: agreement for the sale and purchase of property or services, amount, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, limited-recourse arrangement, supplement, tax loss, tax year*
 
 ## History
 

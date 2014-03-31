@@ -45,7 +45,7 @@
 
 ## History
 
-- Section OZ 11: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 11: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 11(1)(a): substituted, on 1 October 2010, by section 18(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(1)(b)(i): amended, on 1 October 2010, by section 18(2)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(1)(b)(i): amended, on 1 October 2010, by section 18(2)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

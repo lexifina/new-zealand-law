@@ -262,7 +262,7 @@ but does not include an agreement for the sale and purchase of property or a spe
 
   - **(iii)** it is not contemplated that the holder may advance further sums to the issuer upon demand or call under the financial arrangement,—
 
-  1 April 1987; and
+  1 April 1987; and
 
 - **(e)** in every other case, 8.30 pm New Zealand Standard Time on 31 July 1986
 

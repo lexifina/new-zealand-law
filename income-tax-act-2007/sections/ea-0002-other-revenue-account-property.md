@@ -16,6 +16,8 @@
 
   - **(f)** property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which sections EJ 12 to EJ 20 (which relate to petroleum mining) apply:
 
+  - **(fb)** property that arises as a result of mining development expenditure or mining exploration expenditure to which sections EJ 20B to EJ 20E (which relate to mineral mining) apply:
+
   - **(g)** a financial arrangement valued under subpart EW (Financial arrangements rules).
 
 ### Timing of deduction
@@ -27,3 +29,7 @@
   - **(b)** the income year in which the property ceases to exist.
 
 *Defined in this Act: deduction, excepted financial arrangement, film, film right, financial arrangement, income year, lease, pay, petroleum development expenditure, petroleum exploration expenditure, revenue account property, specified lease, trading stock*
+
+## History
+
+- Section EA 2(1)(fb): inserted, on 1 April 2014, by section 45 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

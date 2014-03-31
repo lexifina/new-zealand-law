@@ -449,7 +449,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 - **(4)** A tax code notification must provide for an employee’s statement of their entitlement under the Immigration Act 1987 to work for their employer.
 
-- **(5)** A tax code notification or tax code certificate delivered to an employer before the start of the tax year but expressed to relate to the tax year, is treated as if it is delivered on 1 April in the tax year.
+- **(5)** A tax code notification or tax code certificate delivered to an employer before the start of the tax year but expressed to relate to the tax year, is treated as if it is delivered on 1 April in the tax year.
 
 ### PAYE certificates, notification, and applications
 
@@ -3542,14 +3542,14 @@ Schedule: add Income Tax Act 2007.
 
 > Schedule 50 Part 2B: item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 50 section 33A(1)(a)(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 33A(1)(a)(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 50 section 33C(1)(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 33C(1)(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 50 section 61: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 50 section 120KE(6)(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 120KE(6)(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 50 section 125(d): item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 50 section 141B: item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 141B: item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

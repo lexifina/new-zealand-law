@@ -22,19 +22,19 @@
 
 ### Credit abatements
 
-- **(3)** Section MD 16 overrides this section in relation to the amount of the family credit abatement and the parental tax credit abatement.
+- **(3)**
 
 *Defined in this Act: amount, child tax credit, Commissioner, family credit abatement, family tax credit, in-work tax credit, parental tax credit, tax credit*
 
 ## History
 
-- Section MD 2(1): amended, on 1 April 2008, by section 467(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(2)(a): amended, on 1 April 2008, by section 467(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(2)(c)(i): amended, on 1 April 2008, by section 467(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(2)(c)(ii): amended, on 1 April 2008, by section 467(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(3) heading: added, on 1 April 2008, by section 467(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(3): added, on 1 April 2008, by section 467(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2 list of defined terms *family support*: repealed, on 1 April 2008, by section 467(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 467(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 467(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 467(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(1): amended, on 1 April 2008, by section 467(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(2)(a): amended, on 1 April 2008, by section 467(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(2)(c)(i): amended, on 1 April 2008, by section 467(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(2)(c)(ii): amended, on 1 April 2008, by section 467(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(3) heading: repealed, on 1 April 2014, pursuant to section 115 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 2(3): repealed, on 1 April 2014, by section 115 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 2 list of defined terms *family support*: repealed, on 1 April 2008, by section 467(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 467(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 467(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 467(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

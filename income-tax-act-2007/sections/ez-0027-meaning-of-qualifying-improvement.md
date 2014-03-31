@@ -8,7 +8,7 @@
 
     - **(i)** in the period starting on 16 December 1991 and ending with the close of 31 March 1993, other than under a binding contract they entered into before 16 December 1991; or
 
-    - **(ii)** in the period starting on 1 April 1993 and ending with the close of 31 March 1994, under a binding contract they entered into in the period starting on 16 December 1991 and ending with the close of 31 March 1993; and
+    - **(ii)** in the period starting on 1 April 1993 and ending with the close of 31 March 1994, under a binding contract they entered into in the period starting on 16 December 1991 and ending with the close of 31 March 1993; and
 
   - **(b)** the person used the item in its improved form before 1 April 1994; and
 

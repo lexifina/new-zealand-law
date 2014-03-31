@@ -8,7 +8,7 @@
 
     - **(i)** are not buildings, fixed life intangible property, excluded depreciable property, or property for which an economic rate is set under section EE 29 or EE 30; and
 
-    - **(ii)** are acquired on or after 1 April 2005:
+    - **(ii)** are acquired on or after 1 April 2005:
 
   - **(b)** section EE 28, for items that are buildings and—
 

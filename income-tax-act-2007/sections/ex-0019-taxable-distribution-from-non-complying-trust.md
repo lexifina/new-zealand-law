@@ -32,7 +32,7 @@
 
 - Section EX 19(1)(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 155(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 19(2): amended (with effect on 30 June 2009), on 6 October 2009, by section 155(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 19(4): amended, on 1 April 2008, by section 384 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 19(4): amended, on 1 April 2008, by section 384 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 19(5) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 155(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 19(5): repealed (with effect on 30 June 2009), on 6 October 2009, by section 155(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 19 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 155(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -63,7 +63,7 @@ To the extent to which a trustee does not have a basic rate under clause 4 or 5,
 
 - **(c)** a widely-held superannuation fund.
 
-> Schedule 1 part A clause 6 heading: inserted, on 1 April 2008, by section 554(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 1 part A clause 6 heading: inserted, on 1 April 2008, by section 554(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 1 part A clause 6: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -101,7 +101,7 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 
 ### Part B: Low income amount
 
-> Schedule 1 part B: repealed (with effect from 1 April 2008), on 29 May 2008, by section 50(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 1 part B: repealed (with effect from 1 April 2008), on 29 May 2008, by section 50(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 ### Part C: Basic rates for attributed fringe benefits
 
@@ -207,7 +207,7 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 
 > Schedule 1 part D clause 3: amended (with effect on 1 April 2008), on 7 December 2009, by section 122(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Schedule 1 part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 1 part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 > Schedule 1 part D table 2: substituted, on 1 October 2010, by section 32 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -242,9 +242,9 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 
 > Schedule 1 part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 part D table 3 row 3: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -336,4 +336,4 @@ CB 28, CD 53, CS 1, EK 8, EK 12, EK 23, EX 20, EX 50, EY 43, FE 22, FM 28, HA 
 
 ## History
 
-- Schedule 1 heading: amended, on 1 April 2008, by section 554(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 1 heading: amended, on 1 April 2008, by section 554(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

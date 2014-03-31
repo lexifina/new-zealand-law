@@ -10,4 +10,4 @@ The Commissioner may treat a person who would otherwise be a cash basis person f
 
 ## History
 
-- Section EW 59: substituted, on 1 April 2009, by section 13(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 59: substituted, on 1 April 2009, by section 13(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

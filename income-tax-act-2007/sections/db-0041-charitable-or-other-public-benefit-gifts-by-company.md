@@ -21,12 +21,12 @@
 
 ## History
 
-- Section DB 41(1) heading: repealed, on 1 April 2008, pursuant to section 340(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 41(1): repealed, on 1 April 2008, by section 340(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(1) heading: repealed, on 1 April 2008, pursuant to section 340(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(1): repealed, on 1 April 2008, by section 340(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 41(2): amended, on 6 January 2010, by section 74(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 41(2): amended, on 1 April 2008, by section 340(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 41(2): amended, on 1 April 2008, by section 340(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 41(3): amended, on 1 April 2008, by section 340(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(2): amended, on 1 April 2008, by section 340(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(2): amended, on 1 April 2008, by section 340(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(3): amended, on 1 April 2008, by section 340(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 41 list of defined terms *close company*: repealed, on 6 January 2010, by section 74(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 41 list of defined terms *company*: repealed, on 6 January 2010, by section 74(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 41 list of defined terms *recognised exchange*: repealed, on 6 January 2010, by section 74(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

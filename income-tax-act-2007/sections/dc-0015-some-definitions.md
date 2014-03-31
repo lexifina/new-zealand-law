@@ -26,7 +26,7 @@
 
   - **(a)** for an employee other than one to whom paragraph (b) applies, no less than 60 years of age:
 
-  - **(b)** for a female employee who is entitled under a contract of employment entered into before 1 April 1978 with the employing company to retire before 60 years of age, no less than 55 years of age:
+  - **(b)** for a female employee who is entitled under a contract of employment entered into before 1 April 1978 with the employing company to retire before 60 years of age, no less than 55 years of age:
 
   - **(c)** for any employee, an age that is earlier than the age referred to in paragraph (a) or (b) and that the Commissioner considers reasonable given the nature of the employment or the general terms of employment in the business or occupation of the employee
 

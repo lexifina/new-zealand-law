@@ -16,7 +16,7 @@
 
 ## History
 
-- Section MD 14 heading: amended, on 1 April 2008, by section 477(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 14(1): amended, on 1 April 2008, by section 477(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 14 list of defined terms *protected family support*: repealed, on 1 April 2008, by section 477(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 14 list of defined terms *protected family tax credit*: inserted, on 1 April 2008, by section 477(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 14 heading: amended, on 1 April 2008, by section 477(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 14(1): amended, on 1 April 2008, by section 477(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 14 list of defined terms *protected family support*: repealed, on 1 April 2008, by section 477(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 14 list of defined terms *protected family tax credit*: inserted, on 1 April 2008, by section 477(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

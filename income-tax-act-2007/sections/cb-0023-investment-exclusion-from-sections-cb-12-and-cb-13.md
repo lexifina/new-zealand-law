@@ -10,5 +10,5 @@ Sections CB 12 and CB 13 do does not apply if—
 
 ## History
 
-- Section CB 23: amended, on 1 April 2008, by section 312(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CB 23 heading: amended, on 1 April 2008, by section 312(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 23: amended, on 1 April 2008, by section 312(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 23 heading: amended, on 1 April 2008, by section 312(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

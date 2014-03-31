@@ -8,7 +8,7 @@
 
   - **(b)** the items are—
 
-    - **(i)** plant or equipment acquired before 1 April 2005:
+    - **(i)** plant or equipment acquired before 1 April 2005:
 
     - **(ii)** buildings acquired before 19 May 2005:
 

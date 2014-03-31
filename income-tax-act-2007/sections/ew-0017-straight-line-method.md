@@ -32,7 +32,7 @@
 
 ## History
 
-- Section EW 17(1)(a): amended, on 1 April 2009, by section 7(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 17(1)(b): amended, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 17(1)(c): added, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 17 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 368(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17(1)(a): amended, on 1 April 2009, by section 7(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 17(1)(b): amended, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17(1)(c): added, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 368(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
