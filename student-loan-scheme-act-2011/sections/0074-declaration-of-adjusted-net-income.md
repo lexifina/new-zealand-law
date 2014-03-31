@@ -1,6 +1,6 @@
 # Section 74: Declaration of adjusted net income
 
-- **(1)** If this subpart applies to a borrower and the borrower is not required to file a return of his or her income for the tax year or provide details of his or her annual gross income and annual total deductions under section 114, the borrower must make a declaration of the borrower's adjusted net income.
+- **(1)** If this subpart applies to a borrower and the borrower is not required to file a return of his or her income for the tax year or provide details of his or her adjusted net income under section 114, the borrower must make a declaration of the borrower's adjusted net income.
 
 - **(2)** The declaration of adjusted net income must be made—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 74: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 74(1): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

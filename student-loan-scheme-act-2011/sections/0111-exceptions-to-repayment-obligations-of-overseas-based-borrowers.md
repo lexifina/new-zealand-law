@@ -26,7 +26,7 @@
 
     - **(ii)** including the amount of any annual administration fee charged under section 189 for the previous year; and
 
-    - **(iii)** subtracting any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year; and
+    - **(iii)**
 
     - **(iv)** subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
 
@@ -34,3 +34,4 @@
 
 - Section 111(4): replaced, on 30 March 2013, by section 16(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 111(5): replaced, on 30 March 2013, by section 16(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 111(5)(b)(iii): repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 75 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

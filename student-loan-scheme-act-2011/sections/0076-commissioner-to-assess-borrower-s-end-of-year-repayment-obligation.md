@@ -4,7 +4,7 @@
 
   - **(a)** his or her return of income for that tax year; or
 
-  - **(b)** details of his or her annual gross income and annual total deductions under section 114; or
+  - **(b)** details of his or her adjusted net income under section 114; or
 
   - **(c)** his or her declaration of adjusted net income.
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 76: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 76(1)(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

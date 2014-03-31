@@ -4,15 +4,11 @@
 
   **adjusted net income** has the meaning given to it in section 73
 
-  **annual gross income** has the same meaning as in section BC 2 of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced income as if the borrower were a New Zealand resident
-
   **annual repayment threshold** means—
 
   - **(a)** $19,084 for the tax year commencing on 1 April 2012 and for each subsequent tax year to which regulations referred to in paragraph (b) do not apply; or
 
   - **(b)** the amount prescribed by regulations for a tax year and subsequent tax years
-
-  **annual total deduction** has the same meaning as in section BC 3 of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced deductions that may be offset against the borrower's non-residents' foreign-sourced income as if the borrower were a New Zealand resident
 
   **base interest rate** means the interest rate that applies for a tax year, calculated in accordance with the formula—
 
@@ -144,18 +140,6 @@
 
   **PAYE rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **pre-taxed income** means annual gross income derived from 1 or more of the following:
-
-  - **(a)** interest, as defined in section YA 1 of the Income Tax Act 2007:
-
-  - **(b)** a dividend, as defined in sections CD 3 to CD 20 of the Income Tax Act 2007:
-
-  - **(c)** a taxable Māori authority distribution, as defined in section HF 7 of the Income Tax Act 2007:
-
-  - **(d)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
-
-  - **(e)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
-
   **primary employment earnings** has the same meaning as in section 3(1) of the Tax Administration Act 1994, except that it—
 
   - **(a)** includes an extra pay paid to the borrower in the pay period; but
@@ -264,6 +248,8 @@
 
 - Section 4(1) *adjusted net income*: inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(7) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *annual gross income*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *annual total deduction*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *borrower deduction*: replaced (with effect on 1 April 2012), on 8 March 2014, by section 4 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) *consolidated loan balance* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *consolidated loan balance* paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
@@ -276,6 +262,7 @@
 - Section 4(1) *new borrower*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *other income*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *other income repayment obligation*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *pre-taxed income*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *pre-taxed repayment obligation*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *remaining repayment*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *repayment obligation* paragraph (c): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -6,7 +6,7 @@
 
   - **(b)** only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under subparts 1 and 2; and
 
-  - **(c)** section 110(4) or 111 (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in section 106); and
+  - **(c)** section 110(3) or 111 (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in section 106); and
 
   - **(d)** the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 

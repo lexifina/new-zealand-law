@@ -456,7 +456,7 @@
 
 - [Schedule 1: Conditions to borrower being treated as being physically in New Zealand](schedules/0001-conditions-to-borrower-being-treated-as-being-physically-in-new-zealan/index.md)
 - [Schedule 2: Application of PAYE rules for purposes of section 70](schedules/0002-application-of-paye-rules-for-purposes-of-section-70.md)
-- [Schedule 3: Application of provisional tax rules for purposes of section 86](schedules/0003-application-of-provisional-tax-rules-for-purposes-of-section-86.md) *(repealed)*
+- [Schedule 3: Adjustments to net income for purposes of section 73, applying from 1 April 2014 for 2014–2015 and later tax years](schedules/0003-adjustments-to-net-income-for-purposes-of-section-73-applying-from-1-a/index.md)
 - [Schedule 4: Application of provisional tax rules for purposes of section 86](schedules/0004-application-of-provisional-tax-rules-for-purposes-of-section-86.md)
 - [Schedule 5: Transitional provisions concerning loan manager and loan advances](schedules/0005-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
 - [Schedule 6: Application, savings, and transitional provisions](schedules/0006-application-savings-and-transitional-provisions/index.md)
