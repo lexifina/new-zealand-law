@@ -56,8 +56,6 @@
 
   **approved evidence of age system** means a system of a kind approved by regulations made under this Act for the purposes of this definition; and **using an approved evidence of age system in the approved manner** means using an approved evidence of age system in the manner approved for it by the regulations that approved the system
 
-  **approved financial reporting standard** has the meaning given by section 2(1) of the Financial Reporting Act 1993
-
   **banned alcohol product** means a product—
 
   - **(a)** declared by regulations made under this Act to be a banned product; or
@@ -174,15 +172,7 @@
 
   - **(c)** available free from a tap to which customers have easy access, together with clean drinking vessels that are also available free nearby
 
-  **generally accepted accounting practice**, in relation to a community trust or a licensing trust,—
-
-  - **(a)** means approved financial reporting standards (so far as they apply to community trusts or licensing trusts (as the case requires)); and
-
-  - **(b)** in relation to matters that are not provided for in approved financial reporting standards and are not subject to any applicable rule of law, includes accounting policies that—
-
-    - **(i)** are appropriate to the community trust or a licensing trust; and
-
-    - **(ii)** have authoritative support within the accounting profession in New Zealand
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
   **grocery store** has the meaning given by section 33(1)
 
@@ -375,3 +365,8 @@
   - **(b)** a day in the period commencing on 20 December in one year and ending with 15 January in the next year.
 
 - **(2)** Any term or expression that is defined in the Local Electoral Act 2001 and used in any of sections 300 to 396 (which relate to licensing trusts and community trusts), but not defined in this Act, has the same meaning as in the Local Electoral Act 2001.
+
+## History
+
+- Section 5(1) ***approved financial reporting standard***: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5(1) ***generally accepted accounting practice***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

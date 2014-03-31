@@ -534,7 +534,7 @@
 - [Section 330: Procedure at meetings](sections/0330-procedure-at-meetings.md)
 - [Section 331: Trusts may determine own procedure](sections/0331-trusts-may-determine-own-procedure.md)
 - [Section 332: Financial year](sections/0332-financial-year.md)
-- [Section 333: Records of financial transactions](sections/0333-records-of-financial-transactions.md)
+- [Section 333: Accounting records](sections/0333-accounting-records.md)
 - [Section 334: Financial statements](sections/0334-financial-statements.md)
 - [Section 335: Annual meeting of electors](sections/0335-annual-meeting-of-electors.md)
 - [Section 336: Power to compromise with creditors](sections/0336-power-to-compromise-with-creditors.md)
@@ -613,7 +613,7 @@
 *Conduct of business*
 
 - [Section 381: Financial year](sections/0381-financial-year.md)
-- [Section 382: Records of financial transactions](sections/0382-records-of-financial-transactions.md)
+- [Section 382: Accounting records](sections/0382-accounting-records.md)
 - [Section 383: Financial statements](sections/0383-financial-statements.md)
 - [Section 384: Annual meeting of electors](sections/0384-annual-meeting-of-electors.md)
 
