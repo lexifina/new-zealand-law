@@ -16,7 +16,7 @@
 
     - **(i)** in respect of land that is not subject to a customary marine title order or agreement; and
 
-    - **(ii)** in accordance with an access arrangement agreed in writing between the permit holder, the Minister, and the appropriate Minister in relation to an activity set out in section 61(1A)(a) to (e).
+    - **(ii)** in accordance with an access arrangement agreed in writing between the permit holder, the Minister, and the appropriate Minister in relation to an activity set out in section 61(1A)﻿(a) to (e).
 
 ## History
 

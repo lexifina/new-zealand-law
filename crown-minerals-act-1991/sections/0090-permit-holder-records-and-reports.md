@@ -24,7 +24,7 @@
 
   - **(b)** the expiry of the permit and every subsequent permit in respect of that permit (in so far as the information relates to land covered by both the initial and any subsequent permit):
 
-  - **(c)** if the permit holder surrenders the permit and is concurrently granted (under section 36(2)(b)) an extension of land for an equivalent permit and the extension includes land to which the surrendered permit applied, the expiry of the extended permit and every subsequent permit in respect of the extended permit (in so far as the information relates to land covered by the surrendered permit, the extended permit, and any subsequent permit in respect of the extended permit).
+  - **(c)** if the permit holder surrenders the permit and is concurrently granted (under section 36(2)﻿(b)) an extension of land for an equivalent permit and the extension includes land to which the surrendered permit applied, the expiry of the extended permit and every subsequent permit in respect of the extended permit (in so far as the information relates to land covered by the surrendered permit, the extended permit, and any subsequent permit in respect of the extended permit).
 
 - **(7)** The information supplied by a permit holder under subsections (1) to (3) in respect of a prospecting permit for petroleum, or a non-exclusive prospecting permit for a mineral other than petroleum, must be made available by the chief executive to any person who requests it, on the payment of a reasonable charge for the costs incurred in making the information available, on and from the earlier of the following events:
 

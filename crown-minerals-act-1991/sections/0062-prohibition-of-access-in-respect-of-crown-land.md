@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 62(4)(b): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 62(4)﻿(b): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

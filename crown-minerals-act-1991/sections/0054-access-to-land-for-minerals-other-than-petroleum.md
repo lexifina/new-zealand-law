@@ -16,10 +16,10 @@
 
     - **(i)** in respect of land that is not subject to a customary marine title order or agreement; and
 
-    - **(ii)** in accordance with an access arrangement agreed in writing between the permit holder and the appropriate Minister in relation to an activity set out in section 61(1A)(a) to (e).
+    - **(ii)** in accordance with an access arrangement agreed in writing between the permit holder and the appropriate Minister in relation to an activity set out in section 61(1A)﻿(a) to (e).
 
 ## History
 
-- Section 54(2)(a): substituted, on 28 September 1993, by section 10 of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 54(2)(b): substituted, on 28 September 1993, by section 10 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 54(2)﻿(a): substituted, on 28 September 1993, by section 10 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 54(2)﻿(b): substituted, on 28 September 1993, by section 10 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 54(3): replaced, on 24 May 2013, by section 39 of the Crown Minerals Amendment Act 2013 (2013 No 14).

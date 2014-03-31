@@ -6,7 +6,7 @@
 
   - **(b)** providing an opportunity for discussion between the chief executive, the permit holder, the appropriate Minister (but only if the permit relates to Crown land), and any regulatory agency that the chief executive has invited to attend the meeting.
 
-- **(2)** Without limiting subsection (1)(b), the chief executive must invite any regulatory agency that he or she thinks is likely to have regulatory oversight of the activities under the permit to attend a review meeting.
+- **(2)** Without limiting subsection (1)﻿(b), the chief executive must invite any regulatory agency that he or she thinks is likely to have regulatory oversight of the activities under the permit to attend a review meeting.
   However, the chief executive may limit the agency's attendance at the meeting to only those parts of the meeting that are relevant to its oversight.
 
 - **(3)** Unless otherwise agreed between the chief executive and a permit holder, a review meeting must be—

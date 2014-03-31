@@ -16,15 +16,15 @@
 
   - **(b)** where an Order in Council has been made under section 66 declaring that an arbitrator may determine an access arrangement, once the amount has been assessed in accordance with that Act and this section, the arbitrator shall also assess it in the light of any consideration agreed to be paid by the person desiring access, or any other person, to an owner or occupier in any comparable situation in respect of the same or a similar prospecting, exploration, or mining proposal, and shall then determine that the amount to be paid is to be the higher of the amounts so assessed.
 
-- **(3)** For the purposes of subsection (2)(b)—
+- **(3)** For the purposes of subsection (2)﻿(b)—
 
   - **(a)** the owner and occupier and any other person may give such information to the arbitrator as they possess:
 
   - **(b)** the arbitrator may require the person desiring access to give such information to the arbitrator as the arbitrator determines regarding the consideration agreed to be paid by that person for an access arrangement entered into with any other owner and occupier in any comparable situation.
 
-- **(4)** Any information provided by a person to an arbitrator pursuant to subsection (3)(b) shall be treated as confidential by the arbitrator, and section 75 shall not apply in respect of any breach of such confidentiality by the arbitrator.
+- **(4)** Any information provided by a person to an arbitrator pursuant to subsection (3)﻿(b) shall be treated as confidential by the arbitrator, and section 75 shall not apply in respect of any breach of such confidentiality by the arbitrator.
 
-- **(5)** If a person desiring access fails or refuses to give any information pursuant to subsection (3)(b) to the arbitrator's satisfaction, within such reasonable period as is specified by the arbitrator, the arbitrator shall refuse to determine an access arrangement.
+- **(5)** If a person desiring access fails or refuses to give any information pursuant to subsection (3)﻿(b) to the arbitrator's satisfaction, within such reasonable period as is specified by the arbitrator, the arbitrator shall refuse to determine an access arrangement.
 
 - **(6)** In considering the provision of compensation as part of an access arrangement, an arbitrator shall have regard to any monetary or non-monetary compensation offered to the owner or occupier by a person desiring access.
 

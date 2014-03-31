@@ -8,6 +8,6 @@
 
 - **(2)** The Minister may revoke—
 
-  - **(a)** a notice issued under section 24(1)(aa) of the Mining Act 1971, only with the concurrence of the Minister of Conservation:
+  - **(a)** a notice issued under section 24(1)﻿(aa) of the Mining Act 1971, only with the concurrence of the Minister of Conservation:
 
-  - **(b)** a notice issued under section 24(1)(b) of that Act, only with the concurrence of the Minister of Lands.
+  - **(b)** a notice issued under section 24(1)﻿(b) of that Act, only with the concurrence of the Minister of Lands.

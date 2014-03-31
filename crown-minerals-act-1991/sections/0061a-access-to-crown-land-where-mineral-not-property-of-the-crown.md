@@ -6,10 +6,10 @@
 
 - **(3)** For the purposes of section 61B, in sections 60, 76, and 83 to 88,—
 
-  - **(a)** the term **permit** includes any form of authorisation by the owner of the mineral to prospect, explore, or mine any mineral that is not the property of Crown:
+  - **(a)** the term **permit** includes any form of authorisation by the owner of the mineral to prospect, explore, or mine any mineral that is not the property of the Crown:
 
   - **(b)** the term **permit holder** includes the holder of an authorisation under paragraph (a).
 
 ## History
 
-- Section 61A: inserted, on 29 October 1997, by section 3 of the Crown Minerals Amendment Act 1997 (1997 No 82).
+- Section 61A: inserted, on 29 October 1997, by section 3 of the Crown Minerals Amendment Act 1997 (1997 No 82).

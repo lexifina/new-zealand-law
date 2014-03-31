@@ -4,17 +4,17 @@
 
   - **(a)** a Tier 1 permit for exploration is offered for allocation by public tender under section 24(1); and
 
-  - **(b)** a tender made in response to the offer under section 24(1) states that it is to be considered in accordance with this section; and
+  - **(b)** a tender made in response to the offer under section 24(1) states that it is to be considered in accordance with this section; and
 
   - **(c)** the proposed work programme provided with the tender contains an exploration drilling committal date.
 
-- **(2)** If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in section 29A(2)(b) and (d) only in relation to work that will be undertaken before the exploration drilling committal date.
+- **(2)** If this section applies, the Minister must, when considering whether to grant the permit to the tenderer, be satisfied of the matters set out in section 29A(2)﻿(b) and (d) only in relation to work that will be undertaken before the exploration drilling committal date.
 
 - **(3)** If a permit is granted in accordance with this section,—
 
   - **(a)** work cannot be undertaken after the exploration drilling committal date unless, before that date,—
 
-    - **(i)** the Minister has, upon application by the permit holder, satisfied himself or herself of the matters set out in section 29A(2)(b) and (d) in relation to that work; and
+    - **(i)** the Minister has, upon application by the permit holder, satisfied himself or herself of the matters set out in section 29A(2)﻿(b) and (d) in relation to that work; and
 
     - **(ii)** the permit holder has committed, in accordance with the permit, to drilling for exploration purposes; and
 

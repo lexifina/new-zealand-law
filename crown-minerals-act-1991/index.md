@@ -259,7 +259,49 @@
 
 > Part 2: replaced, on 24 May 2013, by section 59 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
+> Heading: repealed, on 24 May 2013, by section 59 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+> Heading: repealed, on 24 May 2013, by section 59 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+> Heading: repealed, on 24 May 2013, by section 59 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+> Heading: repealed, on 24 May 2013, by section 59 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
 - [Section 106: Savings and transitional provisions](sections/0106-savings-and-transitional-provisions.md)
+
+*Existing privileges*
+
+- [Section 107: Existing privileges to continue](sections/0107-existing-privileges-to-continue.md) *(repealed)*
+- [Section 108: Administration of existing privileges](sections/0108-administration-of-existing-privileges.md) *(repealed)*
+- [Section 109: Bonds and monetary deposits](sections/0109-bonds-and-monetary-deposits.md) *(repealed)*
+- [Section 110: Fees payable by holders of existing privileges](sections/0110-fees-payable-by-holders-of-existing-privileges.md) *(repealed)*
+- [Section 110A: Data lodgement requirements in respect of petroleum licences](sections/0110a-data-lodgement-requirements-in-respect-of-petroleum-licences.md) *(repealed)*
+- [Section 110B: Extension of term of petroleum prospecting licences](sections/0110b-extension-of-term-of-petroleum-prospecting-licences.md) *(repealed)*
+- [Section 111: Right to new permits](sections/0111-right-to-new-permits.md) *(repealed)*
+- [Section 111A: No application under section 103D of Mining Act 1971 for extension of duration of mining privilege](sections/0111a-no-application-under-section-103d-of-mining-act-1971-for-extension-of.md) *(repealed)*
+
+*Existing applications*
+
+- [Section 112: Existing applications under Mining Act 1971](sections/0112-existing-applications-under-mining-act-1971.md) *(repealed)*
+- [Section 113: Existing applications under Coal Mines Act 1979](sections/0113-existing-applications-under-coal-mines-act-1979.md) *(repealed)*
+- [Section 114: Existing applications under Petroleum Act 1937](sections/0114-existing-applications-under-petroleum-act-1937.md) *(repealed)*
+- [Section 114A: Priority of existing applications under Mining Act 1971, Coal Mines Act 1979, and Petroleum Act 1937](sections/0114a-priority-of-existing-applications-under-mining-act-1971-coal-mines-act.md) *(repealed)*
+
+*Transitional arrangements regarding access to land*
+
+- [Section 115: Existing agreements regarding land access not affected](sections/0115-existing-agreements-regarding-land-access-not-affected.md) *(repealed)*
+
+*Miscellaneous provisions*
+
+- [Section 116: Notices under section 24 of Mining Act 1971](sections/0116-notices-under-section-24-of-mining-act-1971.md) *(repealed)*
+- [Section 117: Minister's obligations in respect of minerals programmes](sections/0117-minister-s-obligations-in-respect-of-minerals-programmes.md) *(repealed)*
+- [Section 118: Granting of petroleum permits before minerals programme issued](sections/0118-granting-of-petroleum-permits-before-minerals-programme-issued.md) *(repealed)*
+- [Section 119: Restriction on granting of permits](sections/0119-restriction-on-granting-of-permits.md) *(repealed)*
+- [Section 119A: No compensation](sections/0119a-no-compensation.md) *(repealed)*
+- [Section 120: Repeals and revocations](sections/0120-repeals-and-revocations.md) *(repealed)*
+- [Section 121: Consequential amendments](sections/0121-consequential-amendments.md) *(repealed)*
+- [Section 122: Savings as to compensation claims](sections/0122-savings-as-to-compensation-claims.md) *(repealed)*
+- [Section 123: Savings as to court proceedings](sections/0123-savings-as-to-court-proceedings.md) *(repealed)*
 
 ### Schedules
 

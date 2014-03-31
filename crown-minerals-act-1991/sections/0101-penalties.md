@@ -17,13 +17,13 @@
 ## History
 
 - Section 101(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 101(1): amended, on 24 May 2013, by section 54(1)(a) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 101(1): amended, on 24 May 2013, by section 54(1)(b) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(1): amended, on 24 May 2013, by section 54(1)﻿(a) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(1): amended, on 24 May 2013, by section 54(1)﻿(b) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 101(2): amended, on 24 May 2013, by section 54(2)(a) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 101(2): amended, on 24 May 2013, by section 54(2)(b) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(2): amended, on 24 May 2013, by section 54(2)﻿(a) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(2): amended, on 24 May 2013, by section 54(2)﻿(b) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(3): amended, on 24 May 2013, by section 54(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(3A): inserted, on 24 May 2013, by section 54(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(3A): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
-- Section 101(4): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 101(4): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

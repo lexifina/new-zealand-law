@@ -14,7 +14,7 @@
 
 - **(3)** The Minister may provide to the Environmental Protection Authority (established by section 7 of the Environmental Protection Authority Act 2011) and to any consent authority any information, or a copy of any document, that the Minister—
 
-  - **(a)** holds in relation to the matters referred to in section 29A(2)(d) (whether obtained under section 24, 29A, or 29B); and
+  - **(a)** holds in relation to the matters referred to in section 29A(2)﻿(d) (whether obtained under section 24, 29A, or 29B); and
 
   - **(b)** considers may assist—
 
@@ -42,4 +42,4 @@
 
 - Section 90E: inserted, on 24 May 2013, by section 43 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 90E(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 90E(1)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 90E(1)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

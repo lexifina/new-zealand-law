@@ -20,7 +20,7 @@
 
   - **(c)** in the case of a change of control of a guarantor, a statement from the guarantor that it has the financial capability to meet its obligations under the guarantee.
 
-- **(4)** A statement for the purposes of subsection (3)(b) or (c) must be signed,—
+- **(4)** A statement for the purposes of subsection (3)﻿(b) or (c) must be signed,—
 
   - **(a)** if the permit participant or guarantor is a company, on behalf of all the directors by at least 2 directors of the company or, if the company has only 1 director, by that director; or
 
@@ -30,7 +30,7 @@
 
   - **(a)** general information about that person's financial capability; or
 
-  - **(b)** information specific to the matters referred to in subsection (3)(b) and (c).
+  - **(b)** information specific to the matters referred to in subsection (3)﻿(b) and (c).
 
 - **(6)** However, the permit participant must do so only if the Minister requests the information or documents no later than 3 months from the date on which the permit participant notifies the Minister of the change of control in accordance with this section.
 
@@ -40,7 +40,7 @@
 
   - **(b)** revokes the permit no later than 3 months from the date on which the permit participant notifies the change of control in accordance with this section.
 
-- **(8)** In subsection (1)(b), a **specified person**, in relation to person A, means—
+- **(8)** In subsection (1)﻿(b), a **specified person**, in relation to person A, means—
 
   - **(a)** a person who is acting or will act jointly or in concert with person A in respect of exercising, or controlling the exercise of, the voting rights of the permit participant; or
 

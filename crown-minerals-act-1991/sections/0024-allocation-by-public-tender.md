@@ -29,6 +29,6 @@
 ## History
 
 - Section 24(1): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 24(2)(ca): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 24(2)(cb): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 24(2)﻿(ca): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 24(2)﻿(cb): inserted, on 24 May 2013, by section 20A(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by section 20A(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).

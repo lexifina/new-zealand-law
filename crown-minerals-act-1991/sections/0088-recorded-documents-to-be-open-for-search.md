@@ -5,4 +5,4 @@ Any person may, for the purpose of inspection, have access to any document recor
 ## History
 
 - Section 88: amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 88: amended, on 21 August 2003, by section 16 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 88: amended, on 21 August 2003, by section 16 of the Crown Minerals Amendment Act 2003 (2003 No 45).

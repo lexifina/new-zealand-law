@@ -16,7 +16,7 @@
 
     - **(ii)** 3 years from the date on which the notice is published in the *Gazette*.
 
-- **(3)** The Minister must not accept a permit application that is contrary to a notice under subsection (1) while the notice has effect, unless the application relates to a subsequent permit referred to in subsection (4)(c).
+- **(3)** The Minister must not accept a permit application that is contrary to a notice under subsection (1) while the notice has effect, unless the application relates to a subsequent permit referred to in subsection (4)﻿(c).
 
 - **(4)** A notice under subsection (1) does not affect any—
 

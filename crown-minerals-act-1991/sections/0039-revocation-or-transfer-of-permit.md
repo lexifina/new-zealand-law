@@ -24,7 +24,7 @@
 
   - **(a)** the grounds for revocation or transfer have not been removed; or
 
-  - **(b)** after having considered reasons provided in accordance with subsection (2)(b)(ii), the Minister still considers there are grounds for revoking or transferring the permit.
+  - **(b)** after having considered reasons provided in accordance with subsection (2)﻿(b)﻿(ii), the Minister still considers there are grounds for revoking or transferring the permit.
 
 - **(4)** If the Minister transfers a permit in accordance with subsection (3),—
 
@@ -61,5 +61,5 @@
 - Section 39(6): replaced, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(6A): inserted, on 24 May 2013, by section 31(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 39(8): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 39(9): added, on 21 August 2003, by section 6 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 39(9): added, on 21 August 2003, by section 6 of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 39(9): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

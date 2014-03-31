@@ -27,7 +27,7 @@
 - Section 86(1): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 86(2): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 86(3): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 86(3)(b): repealed, on 21 August 2003, by section 14(1) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 86(3)﻿(b): repealed, on 21 August 2003, by section 14(1) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 86(4): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 86(5): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 86(5): amended, on 21 August 2003, by section 14(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 86(5): amended, on 21 August 2003, by section 14(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).

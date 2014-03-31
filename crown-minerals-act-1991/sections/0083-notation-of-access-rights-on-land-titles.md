@@ -1,6 +1,6 @@
 # Section 83: Notation of access rights on land titles
 
-- **(1)** On entering into an access arrangement that is of more than 6 months duration from its date of commencement, the permit holder or applicant for a permit who entered into the arrangement shall forthwith lodge with the Registrar-General of Land 3 copies of a notice of the particulars of the arrangement with a copy of the arrangement attached, and any fee prescribed by regulations under the Land Transfer Act 1952.
+- **(1)** On entering into an access arrangement that is of more than 6 months’ duration from its date of commencement, the permit holder or applicant for a permit who entered into the arrangement shall forthwith lodge with the Registrar-General of Land 3 copies of a notice of the particulars of the arrangement with a copy of the arrangement attached, and any fee prescribed by regulations under the Land Transfer Act 1952.
 
 - **(2)** A copy of an arrangement attached to a notice under subsection (1) may have excluded from it any monetary sums paid or agreed to be paid under it.
 

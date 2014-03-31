@@ -26,13 +26,13 @@
 
   - **(b)** must, if paragraph (a) applies, give notice in the *Gazette* stating that the proposed material is available in other ways and giving details of where or how it can be accessed or obtained.
 
-- **(3)** The chief executive may comply with subsection (1)(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the administrating department to a copy of the proposed material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
+- **(3)** The chief executive may comply with subsection (1)﻿(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the administrating department to a copy of the proposed material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
 
 - **(4)** A failure to comply with this section does not invalidate an instrument that incorporates material by reference in reliance on section 105C.
 
-- **(5)** For the purposes of subsection (1)(c), a chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
+- **(5)** For the purposes of subsection (1)﻿(c), a chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
 
-- **(6)** Nothing in this section applies to material proposed to be incorporated by reference described in section 105C(1)(a).
+- **(6)** Nothing in this section applies to material proposed to be incorporated by reference described in section 105C(1)﻿(a).
 
 - **(7)** In this section, **proposed material** means—
 

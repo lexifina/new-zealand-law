@@ -53,13 +53,13 @@
 
 ## History
 
-- Section 105(1)(a): replaced, on 24 May 2013, by section 57(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(ca): inserted, on 24 May 2013, by section 57(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(cb): inserted, on 24 May 2013, by section 57(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(f): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(g): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(ga): inserted, on 18 October 2004, by section 5 of the Crown Minerals Amendment Act 2004 (2004 No 84).
-- Section 105(1)(gb): inserted, on 18 October 2004, by section 5 of the Crown Minerals Amendment Act 2004 (2004 No 84).
-- Section 105(1)(gb): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(p): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(r): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(a): replaced, on 24 May 2013, by section 57(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(ca): inserted, on 24 May 2013, by section 57(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(cb): inserted, on 24 May 2013, by section 57(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(f): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(g): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(ga): inserted, on 18 October 2004, by section 5 of the Crown Minerals Amendment Act 2004 (2004 No 84).
+- Section 105(1)﻿(gb): inserted, on 18 October 2004, by section 5 of the Crown Minerals Amendment Act 2004 (2004 No 84).
+- Section 105(1)﻿(gb): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(p): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)﻿(r): amended, on 24 May 2013, by section 57(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).

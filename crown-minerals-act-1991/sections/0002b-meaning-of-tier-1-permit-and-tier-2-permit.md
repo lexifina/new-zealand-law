@@ -18,7 +18,7 @@
 
 - **(2)** In this Act, **Tier 2 permit** means a permit that is not a Tier 1 permit.
 
-- **(3)** For the purposes of the Minister making an estimate for the purposes of subsection (1)(c) or (d), the life of a permit includes any extensions of duration to the permit granted under this Act.
+- **(3)** For the purposes of the Minister making an estimate for the purposes of subsection (1)﻿(c) or (d), the life of a permit includes any extensions of duration to the permit granted under this Act.
 
 ## History
 

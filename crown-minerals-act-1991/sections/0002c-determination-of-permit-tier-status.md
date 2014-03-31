@@ -1,6 +1,6 @@
 # Section 2C: Determination of permit tier status
 
-- **(1)** This section applies to each exploration permit and mining permit whose Tier 1 (or, by default, Tier 2) status must be determined in accordance with section 2B(1)(c) or (d).
+- **(1)** This section applies to each exploration permit and mining permit whose Tier 1 (or, by default, Tier 2) status must be determined in accordance with section 2B(1)﻿(c) or (d).
 
 - **(2)** The Minister must determine the tier status of a permit—
 
@@ -10,7 +10,7 @@
 
 - **(3)** The Minister may determine the tier status of a permit at any other time as he or she thinks fit.
 
-- **(4)** For the purposes of subsection (2)(a), a determination made because of a change to the permit may, in the Minister's complete discretion, be treated as the required determination for the following permit year.
+- **(4)** For the purposes of subsection (2)﻿(a), a determination made because of a change to the permit may, in the Minister's complete discretion, be treated as the required determination for the following permit year.
 
 ## History
 

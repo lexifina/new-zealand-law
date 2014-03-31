@@ -18,13 +18,13 @@
 
   - **(d)** extend the duration of the permit.
 
-- **(3)** An application under subsection (1)(b) to extend the duration of an exploration permit for petroleum may only be made as provided by section 35A.
+- **(3)** An application under subsection (1)﻿(b) to extend the duration of an exploration permit for petroleum may only be made as provided by section 35A.
 
-- **(4)** An application under subsection (1)(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under section 35A, must be received by the Minister not later than 6 months before the expiry of the permit.
+- **(4)** An application under subsection (1)﻿(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under section 35A, must be received by the Minister not later than 6 months before the expiry of the permit.
 
 - **(4A)** However, if the Minister is satisfied that there are compelling reasons why a permit holder could not comply with subsection (4), the Minister may receive an application by a later date agreed by the Minister.
 
-- **(4B)** All other applications under subsection (1)(b) must be received by the Minister not later than 90 days before—
+- **(4B)** All other applications under subsection (1)﻿(b) must be received by the Minister not later than 90 days before—
 
   - **(a)** the expiry date of the permit; or
 
@@ -34,7 +34,7 @@
 
 - **(4C)** However, if the Minister is satisfied that there are compelling reasons why a permit holder could not comply with subsection (4B), the Minister may receive an application by a later date agreed by the Minister (which date must not be later than the date of expiry of the permit or the specified date by which the specified work must be done).
 
-- **(4D)** If a permit holder makes an application to which subsection (4B)(b) or (c) applies, the permit holder does not contravene the condition that the permit holder has applied to change if the condition—
+- **(4D)** If a permit holder makes an application to which subsection (4B)﻿(b) or (c) applies, the permit holder does not contravene the condition that the permit holder has applied to change if the condition—
 
   - **(a)** must be complied with or fulfilled while the application is being considered by the Minister; and
 
@@ -71,11 +71,11 @@
 - Section 36(4C): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4D): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4E): inserted, on 24 May 2013, by section 29(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 36(5)(a): amended, on 24 May 2013, by section 29(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 36(5A): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5)﻿(a): amended, on 24 May 2013, by section 29(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(5A): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 36(5A): amended, on 24 May 2013, by section 29(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 36(5B): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5B): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 36(5B): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 36(5C): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5C): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 36(5C): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 36(5D): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5D): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).

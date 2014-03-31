@@ -26,13 +26,13 @@
 
 - Section 32(1): amended, on 24 May 2013, by section 25(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(1): amended, on 24 May 2013, by section 25(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 32(1): amended, on 28 September 1993, by section 6(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(1): amended, on 28 September 1993, by section 6(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(3): amended, on 24 May 2013, by section 25(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(3): amended, on 24 May 2013, by section 25(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 32(3): amended, on 28 September 1993, by section 6(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(3): amended, on 28 September 1993, by section 6(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(4): amended, on 24 May 2013, by section 25(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5): replaced, on 24 May 2013, by section 25(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 32(5A): inserted, on 24 May 2013, by section 25(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(7): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 32(8): inserted, on 24 May 2013, by section 25(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).

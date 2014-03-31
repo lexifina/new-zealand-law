@@ -6,7 +6,7 @@
 
   - **(b)** the manner in which any applications, returns, information, or other documents must be submitted or notified if the manner of submission or notification is not otherwise prescribed in regulations made under this Act.
 
-- **(2)** For the purposes of subsection (1)(a), the chief executive may prescribe different forms or formats for different classes of permits or minerals.
+- **(2)** For the purposes of subsection (1)﻿(a), the chief executive may prescribe different forms or formats for different classes of permits or minerals.
 
 - **(3)** The chief executive must publish any form or format prescribed under subsection (1) on an Internet site maintained by or on behalf of the chief executive.
 

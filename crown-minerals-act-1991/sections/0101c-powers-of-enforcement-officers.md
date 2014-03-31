@@ -12,11 +12,11 @@
 
   - **(e)** without warrant, arrest a person.
 
-- **(2)** If an enforcement officer described in subsection (6)(b) or (c) arrests a person under subsection (1)(e), the enforcement officer must cause the person to be delivered into the custody of a constable as soon as practicable.
+- **(2)** If an enforcement officer described in subsection (6)﻿(b) or (c) arrests a person under subsection (1)﻿(e), the enforcement officer must cause the person to be delivered into the custody of a constable as soon as practicable.
 
 - **(3)** An enforcement officer who exercises a power under this section may be accompanied by any person or persons reasonably necessary to assist the enforcement officer to exercise the power.
 
-- **(4)** A person who provides assistance under subsection (3) may exercise the powers provided to an enforcement officer under subsection (1)(a) to (d).
+- **(4)** A person who provides assistance under subsection (3) may exercise the powers provided to an enforcement officer under subsection (1)﻿(a) to (d).
 
 - **(5)** No enforcement officer, or person called upon to assist an enforcement officer, who does an act, or omits to do an act, when exercising a power under this section is under any civil or criminal liability in respect of the act or omission, unless the person has acted, or omitted to act, in bad faith.
 

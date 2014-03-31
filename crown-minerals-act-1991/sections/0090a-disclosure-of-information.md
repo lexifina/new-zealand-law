@@ -16,9 +16,9 @@
 
   - **(g)** the information is disclosed to a regulatory agency under section 90E.
 
-- **(2)** Any information that is disclosed under subsection (1)(a) for the purposes of, or in connection with, the Minister's function of attracting permit applications under section 5(a) must be disclosed only to external advisers to the Minister.
+- **(2)** Any information that is disclosed under subsection (1)﻿(a) for the purposes of, or in connection with, the Minister's function of attracting permit applications under section 5(a) must be disclosed only to external advisers to the Minister.
 
-- **(3)** All disclosures that are made under subsection (1)(a) to an external adviser to the Minister must be made on a confidential basis.
+- **(3)** All disclosures that are made under subsection (1)﻿(a) to an external adviser to the Minister must be made on a confidential basis.
 
 ## History
 

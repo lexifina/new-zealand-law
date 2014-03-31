@@ -8,11 +8,11 @@
 
   - **(c)** the draft minerals programme is available on an Internet site maintained by or on behalf of the chief executive.
 
-- **(2)** Every notice under subsection (1)(a) must—
+- **(2)** Every notice under subsection (1)﻿(a) must—
 
   - **(a)** give reasonable notice of the contents of the draft minerals programme; and
 
-  - **(b)** specify the Internet site referred to in subsection (1)(c) where the draft minerals programme may be inspected; and
+  - **(b)** specify the Internet site referred to in subsection (1)﻿(c) where the draft minerals programme may be inspected; and
 
   - **(c)** indicate that submissions may be made on the draft minerals programme, how submissions may be made, and by what date.
 

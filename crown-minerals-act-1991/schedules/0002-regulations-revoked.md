@@ -6,4 +6,4 @@
 
 *Amendment(s) incorporated in the regulations.*
 
-### Mining Regulations 1981, Amendment No 3 (SR 1988/329)
+### Mining Regulations 1981, Amendment No 3 (SR 1988/329)

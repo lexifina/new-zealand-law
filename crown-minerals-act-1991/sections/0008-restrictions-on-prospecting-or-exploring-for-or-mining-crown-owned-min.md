@@ -6,7 +6,7 @@
 
   - **(b)** complies with sections 49, 50, 51, 53, and 54.
 
-- **(2)** Subsection (1)(a) does not apply to the taking by any person of—
+- **(2)** Subsection (1)﻿(a) does not apply to the taking by any person of—
 
   - **(a)** any Crown owned mineral that—
 
@@ -36,4 +36,4 @@
 
 - Section 8(2A): inserted, on 24 May 2013, by section 15(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 8(3): amended, on 24 May 2013, by section 15(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 8(4): added, on 25 March 2005, by section 87 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 8(4): added, on 25 March 2005, by section 87 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).

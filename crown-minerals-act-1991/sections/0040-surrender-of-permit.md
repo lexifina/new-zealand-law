@@ -14,7 +14,7 @@
 
   - **(b)** takes effect when the chief executive accepts it.
 
-- **(2A)** Despite subsection (1)(b) and (c), the chief executive may accept a surrender application even though the permit holder has not paid to the Crown all the money owing to the Crown or has not provided to the chief executive all the information and records required to be provided.
+- **(2A)** Despite subsection (1)﻿(b) and (c), the chief executive may accept a surrender application even though the permit holder has not paid to the Crown all the money owing to the Crown or has not provided to the chief executive all the information and records required to be provided.
 
 - **(3)** For the purposes of subsections (5) and (6), if a permit vests in the Crown under this section,—
 
@@ -61,6 +61,6 @@
 - Section 40(7A): inserted, on 24 May 2013, by section 32(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(8): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(9): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 40(9A): inserted, on 21 August 2003, by section 7 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 40(9A): inserted, on 21 August 2003, by section 7 of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 40(9A): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 40(10): amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).

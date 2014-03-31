@@ -18,7 +18,7 @@
 
 - **(6)** A local authority has, for the purposes of exercising or performing its functions, powers, and duties in relation to an existing privilege under this section, all of the powers conferred on an enforcement officer by section 332 of the Resource Management Act 1991.
 
-- **(7)** Despite clause 12(1)(d) or section 4 of the Health and Safety in Employment Act 1992, the functions, powers, and duties that—
+- **(7)** Despite clause 12(1)﻿(d) or section 4 of the Health and Safety in Employment Act 1992, the functions, powers, and duties that—
 
   - **(a)** before the commencement of the Health and Safety in Employment Act 1992, would have been exercisable or performable by any person in respect of an existing privilege; and
 
@@ -26,7 +26,7 @@
 
   are exercisable or performable by an Inspector in relation to the existing privilege and that Act applies accordingly with any necessary modifications.
 
-- **(8)** Despite clause 12(1)(d), the functions, powers, and duties—
+- **(8)** Despite clause 12(1)﻿(d), the functions, powers, and duties—
 
   - **(a)** that before the commencement of the principal Act would have been exercisable or performable by an Inspector and that would have arisen in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
 

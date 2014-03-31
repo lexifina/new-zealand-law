@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 42A: inserted, on 28 September 1993, by section 8 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 42A: inserted, on 28 September 1993, by section 8 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 42A(2): amended, on 24 May 2013, by section 34 of the Crown Minerals Amendment Act 2013 (2013 No 14).

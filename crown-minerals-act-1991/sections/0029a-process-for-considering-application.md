@@ -32,7 +32,7 @@
 
   - **(d)** in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
 
-- **(3)** For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)(d), the Minister—
+- **(3)** For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)﻿(d), the Minister—
 
   - **(a)** is only required to undertake a high-level preliminary assessment; and
 
@@ -42,7 +42,7 @@
 
   - **(d)** is not required to duplicate any assessment process that a regulatory agency may be required to undertake in accordance with a specified Act.
 
-- **(4)** To avoid doubt, subsection (2)(d) does not limit, have any effect on, or have any bearing on—
+- **(4)** To avoid doubt, subsection (2)﻿(d) does not limit, have any effect on, or have any bearing on—
 
   - **(a)** whether the permit holder or permit operator is required to obtain any permit, consent, or other permission under any health and safety or environmental legislation:
 
@@ -53,4 +53,4 @@
 ## History
 
 - Section 29A: inserted, on 24 May 2013, by section 24 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 29A(3)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 29A(3)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 100(2)(a): amended, on 24 May 2013, by section 53(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 100(2)﻿(a): amended, on 24 May 2013, by section 53(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(3A): inserted, on 24 May 2013, by section 53(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 100(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

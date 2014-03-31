@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 59(2)(e): amended, on 24 May 2013, by section 40(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 59(2)(f): inserted, on 24 May 2013, by section 40(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 59(2)﻿(e): amended, on 24 May 2013, by section 40(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 59(2)﻿(f): inserted, on 24 May 2013, by section 40(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).

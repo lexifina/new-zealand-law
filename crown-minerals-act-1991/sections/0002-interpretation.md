@@ -308,7 +308,7 @@
 
   - **(f)** a regional motorway within the meaning of section 374 of the Local Government Act 1974
 
-  **royalties** means money payable to the Crown under section 33(1)(c) in accordance with—
+  **royalties** means money payable to the Crown under section 33(1)﻿(c) in accordance with—
 
   - **(a)** section 34(b); or
 
@@ -392,25 +392,25 @@
 - Section 2(1) *draft minerals programme*: amended, on 24 May 2013, by section 64 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **enforcement officer**: replaced, on 24 May 2013, by section 9(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *existing privilege*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)﻿(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *gold fossicking area*: amended, on 24 May 2013, by section 9(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *good industry practice* inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Health and Safety Regulator*: repealed, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)﻿(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *internal waters*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *local authority*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 2(1) *metallic minerals*: amended, on 28 September 1993, by section 2(2)(c) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *metallic minerals*: amended, on 28 September 1993, by section 2(2)﻿(c) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *minerals programme*: amended, on 24 May 2013, by section 9(5) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *minimum impact activity* paragraph (ba): inserted, on 24 May 2013, by section 9(6) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *mining*: replaced, on 24 May 2013, by section 9(7) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *mining operations*: replaced, on 24 May 2013, by section 9(8) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *mining permit*: amended, on 28 September 1993, by section 2(2)(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *mining permit*: amended, on 28 September 1993, by section 2(2)﻿(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *Minister*: replaced, on 24 May 2013, by section 9(9) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) *occupier* paragraph (b): amended, on 24 May 2013, by section 9(10) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *offshore*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)﻿(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *participating interest*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *permit holder*: replaced, on 24 May 2013, by section 9(11) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *permit operator*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -418,7 +418,7 @@
 - Section 2(1) *permit year*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *petroleum*: amended, on 24 May 2013, by section 9(12) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *prospecting*: replaced, on 24 May 2013, by section 9(13) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)﻿(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *regulatory agency*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *regulatory agency* paragraph (d): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -428,7 +428,7 @@
 - Section 2(1) *special purpose mining activity*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *speculative prospector*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *Tier 1 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *Tier 2 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *underground gas storage facility*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).

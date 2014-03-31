@@ -14,11 +14,11 @@
 
 - **(3)** The holder of a permit may grant a charge over that permit as if it were personal property, but the permit may only be transferred to the chargee, or by or on behalf of the chargee, to the same extent as it could be so transferred by the holder.
 
-- **(4)** In the case of a participating interest to which subsection (2)(a) applies, the participating interest must be treated as property for the purposes of the distribution of the permit participant's estate and the permit participant's personal representative may transfer the participating interest to a beneficiary of the permit participant's estate without obtaining consent under section 41.
+- **(4)** In the case of a participating interest to which subsection (2)﻿(a) applies, the participating interest must be treated as property for the purposes of the distribution of the permit participant's estate and the permit participant's personal representative may transfer the participating interest to a beneficiary of the permit participant's estate without obtaining consent under section 41.
 
 ## History
 
-- Section 92(2)(a): replaced, on 24 May 2013, by section 45(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 92(2)(c): amended, on 24 May 2013, by section 45(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 92(2)(d): inserted, on 24 May 2013, by section 45(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 92(2)﻿(a): replaced, on 24 May 2013, by section 45(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 92(2)﻿(c): amended, on 24 May 2013, by section 45(2) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 92(2)﻿(d): inserted, on 24 May 2013, by section 45(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 92(4): inserted, on 24 May 2013, by section 45(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).

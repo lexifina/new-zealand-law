@@ -2,7 +2,7 @@
 
 - **(1)** Regulations made under section 105 or 105A may incorporate by reference 1 or more of the following:
 
-  - **(a)** financial reporting standards made under the Financial Reporting Act 1993, as those standards are defined in section 2(1) of that Act (**financial reporting standards**):
+  - **(a)** financial reporting standards in effect under the Financial Reporting Act 2013, as those standards are defined in section 5(1) of that Act (**financial reporting standards**):
 
   - **(b)** a standard, framework, code of practice, recommended practice, or requirement of an international organisation or a national organisation:
 
@@ -22,7 +22,7 @@
 
   - **(b)** forms part of the regulations for all purposes and has legal effect accordingly.
 
-- **(4)** An amendment to, or replacement of, a financial reporting standard in regulations made under section 105 or 105A (the **initial regulations**) has legal effect as part of the initial regulations on and from the date on which the amendment or regulation takes effect and commences to apply under section 28 of the Financial Reporting Act 1993, if—
+- **(4)** An amendment to, or replacement of, a financial reporting standard in regulations made under section 105 or 105A (the **initial regulations**) has legal effect as part of the initial regulations on and from the date on which the amendment or regulation takes effect and commences to apply under sections 27 and 28 of the Financial Reporting Act 2013, if—
 
   - **(a)** the amendment or replacement is made by the External Reporting Board in accordance with that Act; and
 
@@ -63,6 +63,8 @@
 ## History
 
 - Section 105C: inserted, on 24 May 2013, by section 58 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105C(1)﻿(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 105C(4): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 105C(11): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105C(12): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105C(13): replaced, on 5 August 2013, by section 63(3) of the Crown Minerals Amendment Act 2013 (2013 No 14).
