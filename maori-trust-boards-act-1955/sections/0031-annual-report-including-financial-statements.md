@@ -6,15 +6,7 @@
 
 - **(3)** The annual report must include—
 
-  - **(a)** the following financial statements for the Board for the accounting period:
-
-    - **(i)** a statement of financial position as at the balance date; and
-
-    - **(ii)** an income and expenditure statement; and
-
-    - **(iii)** a statement of cash flows, if required by an applicable financial reporting standard; and
-
-    - **(iv)** any notes or documents giving information relating to the statements; and
+  - **(a)** financial statements for the Board for the accounting period; and
 
   - **(b)** the auditor's report on the financial statements.
 
@@ -24,10 +16,12 @@
 
 - **(6)** In this section,—
 
-  **applicable financial reporting standard** has the meaning given by section 2(1) of the Financial Reporting Act 1993 as if a Board were a reporting entity under that Act
+  **financial statements** has the meaning given by section 6 of the Financial Reporting Act 2013
 
-  **generally accepted accounting practice** has the meaning given by section 3 of the Financial Reporting Act 1993 as if a Board were a reporting entity under that Act.
+  **generally accepted accounting practice** has the meaning given by section 8 of the Financial Reporting Act 2013.
 
 ## History
 
 - Section 31: replaced, on 16 September 2011, by section 7 of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
+- Section 31(3)(a): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 31(6): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
