@@ -1,6 +1,6 @@
 # Section 27: Division of surplus assets on winding up
 
-- **(1)** On the liquidation of a society or on its dissolution by the Registrar all surplus assets after the payment of all costs, debts, and liabilities shall, subject to any trust affecting the same, be disposed of in manner provided by the rules of the society or if such assets cannot be disposed of in accordance with the rules, then as the Registrar directs.
+- **(1)** On the liquidation of a society or on its dissolution by the Registrar, all surplus assets after the payment of all costs, debts, and liabilities shall, subject to any trust affecting the same, be disposed of in manner provided by the rules of the society or, if such assets cannot be disposed of in accordance with the rules, then as the Registrar directs.
 
 - **(2)** If the said surplus assets are subject to any trust, they shall be disposed of as the High Court or a Judge thereof directs in the case where a liquidator was appointed by the court, or as the Registrar directs in a case where a liquidator was appointed by a resolution of the members or in the case of a dissolution by the Registrar, but an appeal shall lie from any such decision of the Registrar to the High Court at the suit of any person interested.
   No appeal under this subsection or under subsection (1) of this section from any decision of the Registrar shall lie unless notice thereof is delivered to the Registrar within one month after the date on which the decision was given.
@@ -17,7 +17,7 @@
 
   - **(a)** on the date specified therein if that date commences after the time determined under paragraph (b) of this subsection:
 
-  - **(b)** on any case where no date on which the direction is to become final is specified therein, or where the date for finality that is specified therein does not commence after the time specified in this paragraph—
+  - **(b)** on any case where no date on which the direction is to become final is specified therein, or where the date for finality that is specified therein does not commence after the time specified in this paragraph,—
 
     - **(i)** when the direction under the said subsection (3) is given, if at that time no right of appeal without special leave is subsisting in respect of the direction providing for the distribution of the said surplus assets, and all appeals duly made against that direction have been determined; or
 
@@ -32,12 +32,12 @@
 ## History
 
 - Section 27(1): amended, on 1 July 1994, by section 4 of the Incorporated Societies Amendment Act 1993 (1993 No 114).
-- Section 27(1): amended, on 17 October 1922, by section 4(2)(a) and (b) of the Incorporated Societies Amendment Act 1922 (1922 No 27).
+- Section 27(1): amended, on 17 October 1922, by section 4(2)﻿(a) and (b) of the Incorporated Societies Amendment Act 1922 (1922 No 27).
 - Section 27(2): amended, on 10 December 1976, by section 2(1) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
-- Section 27(2): amended, on 17 October 1922, by section 4(2)(c) of the Incorporated Societies Amendment Act 1922 (1922 No 27).
+- Section 27(2): amended, on 17 October 1922, by section 4(2)﻿(c) of the Incorporated Societies Amendment Act 1922 (1922 No 27).
 - Section 27(2): amended, on 1 July 1994, by section 4(2) of the Incorporated Societies Amendment Act 1993 (1993 No 114).
 - Section 27(3): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
-- Section 27(3)(b): amended, on 1 July 1994, by section 4 of the Incorporated Societies Amendment Act 1993 (1993 No 114).
+- Section 27(3)﻿(b): amended, on 1 July 1994, by section 4 of the Incorporated Societies Amendment Act 1993 (1993 No 114).
 - Section 27(4): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
 - Section 27(5): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).
 - Section 27(6): inserted, on 10 December 1976, by section 2(2) of the Incorporated Societies Amendment Act 1976 (1976 No 93).

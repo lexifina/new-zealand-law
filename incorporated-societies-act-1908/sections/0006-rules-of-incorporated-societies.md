@@ -26,10 +26,10 @@
 
   - **(l)** such other matters as the Registrar may require to be provided for in any particular instance.
 
-- **(2)** The rules of the society may contain any other provisions which are not inconsistent with this Act or with law.
+- **(2)** The rules of the society may contain any other provisions that are not inconsistent with this Act or with law.
 
 - **(3)** The rules of the society and any amendment of those rules shall be printed or typewritten.
 
 ## History
 
-- Section 6(1)(k): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 6(1)﻿(k): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

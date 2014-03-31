@@ -4,7 +4,7 @@
 
   - **(a)** Through inadvertence or otherwise, a society at its first registration, or on its registration by a new name, is registered by a name which is in contravention of section 11 of this Act, or of any enactment, other than this Act, relating to restrictions on the use of any name; or
 
-  - **(b)** A society is for the time being registered by a name which, in the opinion of the Registrar, is undesirable,—
+  - **(b)** A society is for the time being registered by a name that, in the opinion of the Registrar, is undesirable,—
 
   the society shall, within a period of 6 weeks from the date of its being required by the Registrar to do so, or such longer period as he may allow, change its name in accordance with section 21 of this Act to a name that is not in contravention as aforesaid and is not, in the opinion of the Registrar, undesirable.
 

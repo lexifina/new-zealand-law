@@ -1,6 +1,6 @@
 # Section 34B: Appeals from decisions of Registrar
 
-- **(1)** Any person who is aggrieved by the refusal of the Registrar to register a society, or to register or receive any document submitted to him under this Act or who is aggrieved by any other act or decision of the Registrar under this Act, may appeal to the High Court within 21 days after the date of the refusal or other act or decision, or within such further time as the High Court may allow.
+- **(1)** Any person who is aggrieved by the refusal of the Registrar to register a society, or to register or receive any document submitted to him under this Act, or who is aggrieved by any other act or decision of the Registrar under this Act, may appeal to the High Court within 21 days after the date of the refusal or other act or decision, or within such further time as the High Court may allow.
 
 - **(2)** On hearing the appeal, the High Court may confirm the refusal or other act or decision of the Registrar, or give such directions or make such determination in the matter as the High Court thinks fit.
 
@@ -14,7 +14,7 @@
 
   Provided that, to the extent that an appeal or application in respect of any such act or decision is allowed or granted, as the case may be,—
 
-  - **(a)** the Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him, or by a person authorised by him for that purpose, under section 34A(1)(c) of this Act in respect of that act or decision are destroyed or expunged; and
+  - **(a)** the Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him, or by a person authorised by him for that purpose, under section 34A(1)﻿(c) of this Act in respect of that act or decision are destroyed or expunged; and
 
   - **(b)** no information acquired under paragraph (a) or paragraph (b) of section 34A(1) of this Act in respect of that act or decision shall be admissible in evidence in any proceedings.
 

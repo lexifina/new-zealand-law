@@ -1,6 +1,6 @@
 # Section 34A: Powers of inspection of Registrar
 
-- **(1)** Subject to subsection (3) of this section, the Registrar or any person authorised by him may, for the purpose of ascertaining whether a society or any officer of a society is complying or has complied with this Act, or of ascertaining whether the Registrar should exercise any of his rights or powers under this Act, or of detecting offences against this Act—
+- **(1)** Subject to subsection (3) of this section, the Registrar or any person authorised by him may, for the purpose of ascertaining whether a society or any officer of a society is complying or has complied with this Act, or of ascertaining whether the Registrar should exercise any of his rights or powers under this Act, or of detecting offences against this Act,—
 
   - **(a)** require a society or any officer of a society to produce for inspection any registers, records, accounts, books, or papers that are kept by the society; and
 
@@ -50,8 +50,8 @@
 - Section 34(1A): inserted, on 7 July 2010, by section 6 of the Incorporated Societies Amendment Act 2010 (2010 No 68).
 - Section 34A(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 34A(3): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 34A(5)(a): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 34A(5)(b): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 34A(5)﻿(a): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 34A(5)﻿(b): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 34A(6): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 34A(7): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 34A(8): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).

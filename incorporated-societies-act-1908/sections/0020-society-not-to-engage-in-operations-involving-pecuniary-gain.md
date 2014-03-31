@@ -1,6 +1,6 @@
 # Section 20: Society not to engage in operations involving pecuniary gain
 
-- **(1)** No society shall do any act of such a nature that if the doing thereof were one of the objects for which the society was established the members of the society would be deemed to be associated for pecuniary gain within the meaning of sections 4 and 5 hereof.
+- **(1)** No society shall do any act of such a nature that, if the doing thereof were one of the objects for which the society was established, the members of the society would be deemed to be associated for pecuniary gain within the meaning of sections 4 and 5 hereof.
 
 - **(2)** Every society which does any such act shall be liable to a fine not exceeding 100 pounds.
 

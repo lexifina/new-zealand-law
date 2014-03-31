@@ -6,9 +6,9 @@
 
 - **(3)** Subject to this Act and to any regulations made under it, Parts 16 and 17 of the Companies Act 1993 shall apply, with such modifications as may be necessary,—
 
-  - **(a)** to the application for the appointment of a liquidator as if the application was an application under section 241(2)(c) of that Act; and
+  - **(a)** to the application for the appointment of a liquidator as if the application was an application under section 241(2)﻿(c) of that Act; and
 
-  - **(b)** to the liquidation as if the liquidator had been appointed under section 241(2)(c) of that Act.
+  - **(b)** to the liquidation as if the liquidator had been appointed under section 241(2)﻿(c) of that Act.
 
 ## History
 

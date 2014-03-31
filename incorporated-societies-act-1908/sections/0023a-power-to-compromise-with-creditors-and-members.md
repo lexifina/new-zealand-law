@@ -9,7 +9,7 @@
 
 - **(4)** If a society makes default in complying with subsection (3) of this section, the society and every officer of the society who is in default shall be liable on conviction to a fine not exceeding $2 for each copy in respect of which default is made.
 
-- **(5)** In this section and in section 23B of this Act—
+- **(5)** In this section and in section 23B of this Act,—
 
   **creditor** includes every person who has a claim that in the liquidation of a society would be admitted as a claim in accordance with Part 16 of the Companies Act 1993 (as applied by section 24(3) and section 26(3) of this Act)
 
