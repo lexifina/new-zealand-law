@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
+
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): section 21(1)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -42,8 +44,6 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
-
 Biosecurity Amendment Act 2009
 
 Policing Act 2008 (2008 No 72): section 116(a)(ii)
@@ -62,8 +62,6 @@ Biosecurity Amendment Act 2005
 
 Biosecurity Amendment Act 2004
 
-Biosecurity Amendment Act (No 2) 2003
-
 Biosecurity Amendment Act 2003
 
 Local Government Act 2002 (2002 No 84): section 262
@@ -76,21 +74,13 @@ Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): 
 
 Biosecurity Amendment Act 1999
 
-District Courts Amendment Act 1998 (1998 No 76): section 7
-
 Biosecurity (Rabbit Calicivirus) Amendment Act 1998
-
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(d)
 
 Biosecurity Amendment Act 1997
 
 Biosecurity Amendment Act (No 2) 1996 (1996 No 78)
 
-Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
-
 Customs and Excise Act 1996 (1996 No 27): section 289(1)
-
-Biosecurity Amendment Act 1996
 
 Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123): regulation 5
 
@@ -99,5 +89,3 @@ Chatham Islands Council Act 1995 (1995 No 41): section 36
 Biosecurity Amendment Act 1994
 
 Biosecurity Amendment Act 1993 (1993 No 129)
-
-Public Finance Act 1989 (1989 No 44): section 65R(3)

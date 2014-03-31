@@ -2,7 +2,7 @@
 
 - **(1)** The Director-General may apply to the High Court for an order that a person pay the Crown a pecuniary penalty under this Act.
 
-- **(2)** The Court may make the order if it is satisfied that the person failed to comply with—
+- **(2)** The court may make the order if it is satisfied that the person failed to comply with—
 
   - **(a)** section 16A:
 
@@ -44,7 +44,7 @@
 
     - **(ii)** a requirement in a rule.
 
-- **(3)** The Court must not make the order if the person satisfies the Court—
+- **(3)** The court must not make the order if the person satisfies the Court—
 
   - **(a)** that the failure was necessary for the purpose of—
 
@@ -68,7 +68,7 @@
 
 - **(4)** The standard of proof in proceedings under this section is the standard of proof that applies in civil proceedings.
 
-- **(5)** The Director-General may apply for an order of the Court to obtain discovery and administer interrogatories.
+- **(5)** The Director-General may apply for an order of the court to obtain discovery and administer interrogatories.
 
 ## History
 

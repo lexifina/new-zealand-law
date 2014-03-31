@@ -38,12 +38,12 @@
 
 - Section 109(1)(a): amended, on 26 November 1997, by section 73(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(a): amended, on 26 November 1997, by section 73(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 109(1)(a)(iii): substituted, on 26 November 1997, by section 73(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 109(1)(a)(iii): replaced, on 26 November 1997, by section 73(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(a)(iv): repealed, on 26 November 1997, by section 73(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(b): amended, on 26 November 1997, by section 73(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(b): amended, on 26 November 1997, by section 73(d) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(1)(b)(ii): amended, on 18 September 2012, by section 44(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 109(1)(c): added, on 8 July 2003, by section 16(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 109(1)(c): inserted, on 8 July 2003, by section 16(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 109(1)(c): amended, on 18 September 2012, by section 44(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 109(2): amended, on 26 November 1997, by section 73(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 109(2)(b): amended, on 26 November 1997, by section 73(e) of the Biosecurity Amendment Act 1997 (1997 No 89).

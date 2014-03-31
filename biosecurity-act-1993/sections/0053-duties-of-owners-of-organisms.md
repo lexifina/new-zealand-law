@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 53(1): substituted, on 26 November 1997, by section 28(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 53(2): substituted, on 26 November 1997, by section 28(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 53(3): added, on 26 November 1997, by section 28(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(1): replaced, on 26 November 1997, by section 28(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(2): replaced, on 26 November 1997, by section 28(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 53(3): inserted, on 26 November 1997, by section 28(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

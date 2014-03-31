@@ -76,7 +76,7 @@
 
 ## History
 
-- Section 161: substituted, on 26 November 1997, by section 105 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 161: replaced, on 26 November 1997, by section 105 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 161(2)(a)(i): amended, on 18 September 2012, by section 72(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(a)(ii): amended, on 18 September 2012, by section 72(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(d)(ii): amended, on 18 September 2012, by section 72(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).

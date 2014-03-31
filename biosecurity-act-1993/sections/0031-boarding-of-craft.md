@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 31(1): substituted, on 1 August 1996, by section 2 of the Biosecurity Amendment Act (No 2) 1996 (1996 No 78).
+- Section 31(1): replaced, on 1 August 1996, by section 2 of the Biosecurity Amendment Act (No 2) 1996 (1996 No 78).
 - Section 31(1)(d): replaced, on 18 September 2012, by section 27 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 31(1)(e): inserted, on 18 September 2012, by section 27 of the Biosecurity Law Reform Act 2012 (2012 No 73).

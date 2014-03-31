@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 126: substituted, on 26 November 1997, by section 85 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 126: replaced, on 26 November 1997, by section 85 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 126(1): amended, on 18 September 2012, by section 53(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 126(1): amended, on 18 September 2012, by section 53(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 126(2)(a): amended, on 18 September 2012, by section 53(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).

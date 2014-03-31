@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 50(1): substituted, on 26 November 1997, by section 26(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 50(4): substituted, on 26 November 1997, by section 26(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 50(5): added, on 26 November 1997, by section 26(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(1): replaced, on 26 November 1997, by section 26(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(4): replaced, on 26 November 1997, by section 26(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 50(5): inserted, on 26 November 1997, by section 26(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

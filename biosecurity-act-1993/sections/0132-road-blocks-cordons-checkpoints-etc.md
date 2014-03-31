@@ -74,14 +74,14 @@
 
 ## History
 
-- Section 132(2): substituted, on 26 November 1997, by section 91(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 132(2): replaced, on 26 November 1997, by section 91(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 132(2)(a): amended, on 18 September 2012, by section 55(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 132(2)(d)(i): amended, on 18 September 2012, by section 55(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 132(2)(d)(ii): amended, on 18 September 2012, by section 55(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 132(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 132(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 132(7): amended, on 26 November 1997, by section 91(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 132(8): substituted, on 26 November 1997, by section 91(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 132(8): replaced, on 26 November 1997, by section 91(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 132(8): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 132(8A): inserted, on 26 November 1997, by section 91(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 132(8B): inserted, on 26 November 1997, by section 91(3) of the Biosecurity Amendment Act 1997 (1997 No 89).

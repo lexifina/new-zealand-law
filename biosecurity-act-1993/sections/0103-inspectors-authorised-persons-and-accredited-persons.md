@@ -32,14 +32,14 @@
 
 ## History
 
-- Section 103(1): substituted, on 26 November 1997, by section 68(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(1): replaced, on 26 November 1997, by section 68(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(1)(b): amended, on 18 September 2012, by section 40(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 103(2): substituted, on 26 November 1997, by section 68(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 103(2): replaced, on 26 November 1997, by section 68(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(2)(b): amended, on 18 September 2012, by section 40(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 103(3): amended, on 18 September 2012, by section 40(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 103(3): amended, on 26 November 1997, by section 68(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(4): amended, on 8 July 2003, by section 13(1)(a) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(5): amended, on 8 July 2003, by section 13(1)(b) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(6): amended, on 26 November 1997, by section 68(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 103(7): substituted, on 8 July 2003, by section 13(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 103(7): replaced, on 8 July 2003, by section 13(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(7): amended, on 18 September 2012, by section 40(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).

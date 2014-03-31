@@ -1,6 +1,6 @@
 # Section 154K: Other orders instead of or in addition to pecuniary penalty order
 
-In proceedings under section 154H, the Court may, instead of or in addition to making a pecuniary penalty order, make—
+In proceedings under section 154H, the court may, instead of or in addition to making a pecuniary penalty order, make—
 
 - **(a)** an order that the person mitigate or remedy any adverse effects, on persons or a natural and physical resource, that are caused by or on behalf of the person:
 

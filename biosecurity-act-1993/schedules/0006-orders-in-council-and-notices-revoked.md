@@ -52,8 +52,8 @@
 
 ### Revocation of the Grape Vine Disease Regulations (SR 1985/169)
 
-### Revocation of the Nursery Registration Regulations (SR 1981/101)
+### Revocation of the Nursery Registration Regulations 1981 (SR 1981/101)
 
-### Revocation of the Potato Cyst Nematode Regulations (SR 1989/153)
+### Revocation of the Potato Cyst Nematode Regulations 1974 (SR 1989/153)
 
 ### Revocation of the Sausage Casing Importation Regulations (SR 1985/306)

@@ -26,17 +26,7 @@
 
 - **(5)** The purpose of the audit is to ascertain the matters of fact that are in dispute, to the extent to which it is practicable to ascertain them, and report them to the arbitrator, the persons involved, and the Minister.
 
-- **(6)** A person is qualified for appointment as an auditor only if the person is—
-
-  - **(a)** a chartered accountant within the meaning of the New Zealand Institute of Chartered Accountants Act 1996; or
-
-  - **(b)** a member, fellow, or associate of an association of accountants that is—
-
-    - **(i)** constituted in a Commonwealth country outside New Zealand; and
-
-    - **(ii)** approved to audit company financial statements by the Minister of the Crown responsible under a warrant or as authorised by the Prime Minister for the administration of the Companies Act 1993; and
-
-    - **(iii)** named as approved under subparagraph (ii) in a notice published in the *Gazette* and current at the time of the appointment.
+- **(6)** No person is qualified for appointment as an auditor unless the person is a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013).
 
 - **(7)** No officer or employee of any of the following may be appointed an auditor:
 
@@ -51,3 +41,4 @@
 ## History
 
 - Section 100P: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100P(6): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

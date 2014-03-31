@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 106(2): added, on 26 November 1997, by section 71 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 106(2): inserted, on 26 November 1997, by section 71 of the Biosecurity Amendment Act 1997 (1997 No 89).

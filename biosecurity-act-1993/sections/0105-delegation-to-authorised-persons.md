@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 105(1): substituted, on 15 December 2005, by section 5 of the Biosecurity Amendment Act 2005 (2005 No 91).
+- Section 105(1): replaced, on 15 December 2005, by section 5 of the Biosecurity Amendment Act 2005 (2005 No 91).

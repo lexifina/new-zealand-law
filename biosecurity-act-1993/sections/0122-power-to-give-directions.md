@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 122: substituted, on 26 November 1997, by section 83 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 122: replaced, on 26 November 1997, by section 83 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 122(3): inserted, on 18 September 2012, by section 52 of the Biosecurity Law Reform Act 2012 (2012 No 73).

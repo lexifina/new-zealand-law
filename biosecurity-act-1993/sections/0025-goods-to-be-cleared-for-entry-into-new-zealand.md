@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 25: substituted, on 26 November 1997, by section 14 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 25: replaced, on 26 November 1997, by section 14 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 25(2): replaced, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 25(3): replaced, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 25(4): inserted, on 18 September 2012, by section 21 of the Biosecurity Law Reform Act 2012 (2012 No 73).

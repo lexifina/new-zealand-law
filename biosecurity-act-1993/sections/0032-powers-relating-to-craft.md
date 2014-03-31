@@ -12,9 +12,8 @@
 
   - **(a)** the New Zealand Customs Service; and
 
-  - **(b)** the Ministry of Agriculture and Forestry.
+  - **(b)** the Ministry for Primary Industries.
 
 ## History
 
 - Section 32(2)(a): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 32(2)(b): amended, on 1 March 1998, pursuant to section 5(1)(d) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).

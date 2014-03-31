@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 6: substituted, on 26 November 1997, by section 3 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 6: replaced, on 26 November 1997, by section 3 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 6(1): amended, on 18 September 2012, by section 9(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 6(2): amended, on 18 September 2012, by section 9(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).

@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 112: substituted, on 26 November 1997, by section 76 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 112: replaced, on 26 November 1997, by section 76 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 112(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 112(1)(a)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 112(1)(a)(ii): amended, on 1 October 2012, by section 203(7) of the Search and Surveillance Act 2012 (2012 No 24).

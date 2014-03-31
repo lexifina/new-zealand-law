@@ -16,4 +16,4 @@ No person shall knowingly communicate, cause to be communicated, release, or cau
 - Section 52: amended, on 26 November 1997, by section 27(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 52(a): amended, on 18 September 2012, by section 38(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 52(c): amended, on 18 September 2012, by section 38(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 52(d): added, on 26 November 1997, by section 27(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 52(d): inserted, on 26 November 1997, by section 27(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

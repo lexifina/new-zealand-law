@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 101(2): substituted, on 26 November 1997, by section 66 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 101(2): replaced, on 26 November 1997, by section 66 of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 101(2A): inserted, on 8 July 2003, by section 11 of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 101(3): added, on 26 November 1997, by section 66 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 101(4): added, on 15 December 2005, by section 3 of the Biosecurity Amendment Act 2005 (2005 No 91).
+- Section 101(3): inserted, on 26 November 1997, by section 66 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 101(4): inserted, on 15 December 2005, by section 3 of the Biosecurity Amendment Act 2005 (2005 No 91).

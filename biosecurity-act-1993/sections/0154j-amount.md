@@ -1,6 +1,6 @@
 # Section 154J: Amount
 
-- **(1)** In determining the appropriate amount of a pecuniary penalty under section 154H, the Court must have regard to all relevant matters, including—
+- **(1)** In determining the appropriate amount of a pecuniary penalty under section 154H, the court must have regard to all relevant matters, including—
 
   - **(a)** the nature and extent of the contravention:
 
@@ -14,7 +14,7 @@
 
   - **(f)** the steps taken by the person to avoid, remedy, or mitigate the effects of the contravention.
 
-- **(2)** Subsections (3) to (7) state the limits on the amounts of pecuniary penalty that the Court may order.
+- **(2)** Subsections (3) to (7) state the limits on the amounts of pecuniary penalty that the court may order.
 
 - **(3)** For an individual, the limit is $500,000.
 
@@ -22,17 +22,17 @@
 
   - **(a)** subsection (5) states the limit that applies if—
 
-    - **(i)** the Court is satisfied that the contravention occurred in the course of producing a commercial gain; and
+    - **(i)** the court is satisfied that the contravention occurred in the course of producing a commercial gain; and
 
     - **(ii)** the commercial gain can be readily ascertained:
 
   - **(b)** subsection (6) states the limit that applies if—
 
-    - **(i)** the Court is satisfied that the contravention occurred in the course of producing a commercial gain; and
+    - **(i)** the court is satisfied that the contravention occurred in the course of producing a commercial gain; and
 
     - **(ii)** the commercial gain cannot be readily ascertained:
 
-  - **(c)** subsection (7) states the limit that applies if the Court is not satisfied that the contravention occurred in the course of producing a commercial gain.
+  - **(c)** subsection (7) states the limit that applies if the court is not satisfied that the contravention occurred in the course of producing a commercial gain.
 
 - **(5)** For the purposes of subsection (4)(a), the limit is the greater of—
 
