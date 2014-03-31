@@ -1,3 +1,7 @@
 # Section 32: Exceptions to repayment obligations of overseas-based borrowers
 
-Section 111(5)(b)(iii) is amended by omitting excluding and substituting subtracting.
+*[repealed]*
+
+## History
+
+- Section 32: repealed, on 1 April 2014, by section 10(2) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).

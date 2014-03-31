@@ -38,7 +38,7 @@
 - [Section 29: Heading and sections 101 to 104 repealed](sections/0029-heading-and-sections-101-to-104-repealed.md)
 - [Section 30: New sections 106 to 108A and heading substituted](sections/0030-new-sections-106-to-108a-and-heading-substituted.md)
 - [Section 31: Repayment obligations of overseas-based borrowers](sections/0031-repayment-obligations-of-overseas-based-borrowers.md)
-- [Section 32: Exceptions to repayment obligations of overseas-based borrowers](sections/0032-exceptions-to-repayment-obligations-of-overseas-based-borrowers.md)
+- [Section 32: Exceptions to repayment obligations of overseas-based borrowers](sections/0032-exceptions-to-repayment-obligations-of-overseas-based-borrowers.md) *(repealed)*
 - [Section 33: Repayment to be made by instalments](sections/0033-repayment-to-be-made-by-instalments.md)
 - [Section 34: New section 114A inserted](sections/0034-new-section-114a-inserted.md)
 - [Section 35: Repayment obligations of borrowers who are overseas-based for part of tax year](sections/0035-repayment-obligations-of-borrowers-who-are-overseas-based-for-part-of.md)
