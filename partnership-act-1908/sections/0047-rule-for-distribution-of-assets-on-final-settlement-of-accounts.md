@@ -1,4 +1,4 @@
-# Section 47: Distribution of assets on final settlement of accounts
+# Section 47: Rule for distribution of assets on final settlement of accounts
 
 In settling accounts between the partners after a dissolution of partnership the following rules shall, subject to any agreement, be observed:
 
@@ -8,8 +8,8 @@ In settling accounts between the partners after a dissolution of partnership the
 
   - **(i)** in paying the debts and liabilities of the firm to persons who are not partners therein:
 
-  - **(ii)** in paying to each partner rateably what is due from the firm to him for advances as distinguished from capital:
+  - **(ii)** in paying to each partner rateably what is due from the firm to him or her for advances as distinguished from capital:
 
-  - **(iii)** in paying to each partner rateably what is due from the firm to him in respect of capital:
+  - **(iii)** in paying to each partner rateably what is due from the firm to him or her in respect of capital:
 
   - **(iv)** the ultimate residue, if any, shall be divided among the partners in the proportion in which profits are divisible.

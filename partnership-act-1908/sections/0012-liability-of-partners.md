@@ -1,3 +1,3 @@
 # Section 12: Liability of partners
 
-Every partner in a firm is liable jointly with the other partners for all debts and obligations of the firm incurred while he is a partner; and after his death his estate is also severally liable in a due course of administration for such debts and obligations as far as they remain unsatisfied, but subject to the prior payment of his separate debts.
+Every partner in a firm is liable jointly with the other partners for all debts and obligations of the firm incurred while he or she is a partner; and after his or her death his or her estate is also severally liable in a due course of administration for such debts and obligations as far as they remain unsatisfied, but subject to the prior payment of his or her separate debts.

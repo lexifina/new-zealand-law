@@ -1,4 +1,4 @@
-# Section 30: Conditions of partnership where term continued over
+# Section 30: Where partnership for term is continued over, continuance on old terms presumed
 
 - **(1)** Where a partnership entered into for a fixed term is continued after the term has expired, and without any expressed new agreement, the rights and duties of the partners remain the same as they were at the expiration of the term, so far as is consistent with the incidents of a partnership at will.
 

@@ -6,9 +6,9 @@ In determining whether a partnership does or does not exist regard shall be had 
 
 - **(b)** the sharing of gross returns does not of itself create a partnership, whether the persons sharing such returns have or have not a joint or common right or interest in any property from which or from the use of which the returns are derived:
 
-- **(c)** the receipt by a person of a share of the profits of a business is prima facie evidence that he is a partner in the business, but the receipt of such a share or of a payment contingent on or varying with the profits of a business does not of itself make him a partner in the business and, in particular,—
+- **(c)** the receipt by a person of a share of the profits of a business is prima facie evidence that he or she is a partner in the business, but the receipt of such a share or of a payment contingent on or varying with the profits of a business does not of itself make him or her a partner in the business; and, in particular,—
 
-  - **(i)** the receipt by a person of a debt or other liquidated amount, by instalments or otherwise, out of the accruing profits of a business does not of itself make him a partner in the business or liable as such:
+  - **(i)** the receipt by a person of a debt or other liquidated amount, by instalments or otherwise, out of the accruing profits of a business does not of itself make him or her a partner in the business or liable as such:
 
   - **(ii)** a contract for the remuneration of a servant or agent of a person engaged in a business by a share of the profits of the business does not of itself make the servant or agent a partner in the business or liable as such:
 
@@ -16,10 +16,10 @@ In determining whether a partnership does or does not exist regard shall be had 
 
   - **(iv)** the advance of money by way of loan to a person engaged or about to engage in any business on a contract with that person that the lender shall receive a rate of interest varying with the profits, or shall receive a share of the profits arising from carrying on the business, does not of itself make the lender a partner with the person or persons carrying on the business, or liable as such:
 
-  Provided that the contract is in writing, and signed by or on behalf of all the parties thereto:
+    provided that the contract is in writing, and signed by or on behalf of all the parties thereto:
 
-  - **(v)** a person receiving by way of annuity or otherwise a portion of the profits of a business in consideration of the sale by him of the goodwill of the business is not, by reason only of such receipt, a partner in the business or liable as such.
+  - **(v)** a person receiving by way of annuity or otherwise a portion of the profits of a business in consideration of the sale by him or her of the goodwill of the business is not, by reason only of such receipt, a partner in the business or liable as such.
 
 ## History
 
-- Section 5(c)(iii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 5(c)﻿(iii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

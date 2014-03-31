@@ -1,6 +1,6 @@
-# Section 39: Rights of persons dealing with firm against apparent members
+# Section 39: Rights of persons dealing with firm against apparent members of firm
 
-- **(1)** Where a person deals with a firm after a change in its constitution, he is entitled to treat all apparent members of the old firm as still being members of the firm until he has notice of the change.
+- **(1)** Where a person deals with a firm after a change in its constitution, he or she is entitled to treat all apparent members of the old firm as still being members of the firm until he or she has notice of the change.
 
 - **(2)** An advertisement in the *Gazette* shall be notice as to persons who had not dealings with the firm before the date of the dissolution or change so advertised.
 
