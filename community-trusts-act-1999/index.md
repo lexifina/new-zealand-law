@@ -25,7 +25,10 @@
 
 *Operational requirements relating to community trusts*
 
-- [Section 13: Community trusts must comply with Financial Reporting Act 1993](sections/0013-community-trusts-must-comply-with-financial-reporting-act-1993.md)
+- [Section 13: Community trusts must prepare financial statements](sections/0013-community-trusts-must-prepare-financial-statements.md)
+- [Section 13A: Financial statements must be audited](sections/0013a-financial-statements-must-be-audited.md)
+- [Section 13B: Distribution and publication of financial statements](sections/0013b-distribution-and-publication-of-financial-statements.md)
+- [Section 13C: Financial reporting offences](sections/0013c-financial-reporting-offences.md)
 - [Section 14: Trustees must hold public meeting](sections/0014-trustees-must-hold-public-meeting.md)
 
 *Contents of trust deeds*

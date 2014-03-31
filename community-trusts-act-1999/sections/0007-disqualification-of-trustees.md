@@ -10,7 +10,7 @@ A person must not be appointed or reappointed, or hold office as a trustee of a 
 
 - **(d)** subject to an order made under section 383 of the Companies Act 1993:
 
-- **(e)** a person to whom section 151(2)(ba) or section 151(2)(c) of the Companies Act 1993 applies:
+- **(e)** a person to whom section 151(2)⁠(ba) or section 151(2)⁠(c) of the Companies Act 1993 applies:
 
 - **(f)**
 

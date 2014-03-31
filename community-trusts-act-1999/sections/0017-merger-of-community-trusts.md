@@ -48,6 +48,6 @@
 
   - **(e)** the trustees of the existing community trusts cease to hold office as trustees of those trusts.
 
-- **(7)** The area or region of the new community trust established under subsection (6)(a) must correspond with the area or region of the existing community trusts referred to in subsection (2)(a).
+- **(7)** The area or region of the new community trust established under subsection (6)⁠(a) must correspond with the area or region of the existing community trusts referred to in subsection (2)⁠(a).
 
 - **(8)** This Act applies with any necessary modifications to every new community trust established under this section and to the trustees of those trusts.
