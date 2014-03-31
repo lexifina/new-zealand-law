@@ -2,6 +2,8 @@
 
 In this Act, unless the context otherwise requires,—
 
+**applicable auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
 **association** means the Building Research Association of New Zealand (Incorporated), a society incorporated under the Incorporated Societies Act 1908; and, where appropriate, includes the board of the association
 
 **builder**, in relation to any construction work, means—
@@ -24,7 +26,11 @@ In this Act, unless the context otherwise requires,—
 
 **employer** means any owner or other person who contracts with a builder for the performance of construction work by the builder, or at whose request, or on whose behalf or on whose credit, with his privity or consent, construction work is performed; and includes all persons claiming under him whose rights are acquired after the commencement of the work
 
+**financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
 **financial year** means the period of 12 months ending with 31 March in any year
+
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
 **local authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -36,6 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 2 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *builder*: substituted, on 9 October 1975, by section 2(1) of the Building Research Levy Amendment Act 1975 (1975 No 62).
 - Section 2 *building consent*: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 2 *building consent*: amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
@@ -44,5 +51,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *construction work* or *work*: substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 2 *construction work* or *work*: amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 2 *Director-General*: repealed, on 2 August 1990, by section 14(1) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
+- Section 2 *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Minister*: substituted, on 2 August 1990, by section 14(1) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).

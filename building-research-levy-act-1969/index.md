@@ -23,9 +23,11 @@
 
 *Financial provisions*
 
-- [Section 11: Annual accounts, etc](sections/0011-annual-accounts-etc.md)
-- [Section 12: Auditors and auditing of accounts](sections/0012-auditors-and-auditing-of-accounts.md)
-- [Section 13: Copy of statement of financial position to be sent to Minister and members](sections/0013-copy-of-statement-of-financial-position-to-be-sent-to-minister-and-mem.md)
+- [Section 11: Accounting records must be kept](sections/0011-accounting-records-must-be-kept.md)
+- [Section 11A: Financial statements must be prepared](sections/0011a-financial-statements-must-be-prepared.md)
+- [Section 12: Appointment of auditor](sections/0012-appointment-of-auditor.md)
+- [Section 12A: Auditing of financial statements](sections/0012a-auditing-of-financial-statements.md)
+- [Section 13: Copy of financial statements to be sent to Minister and members](sections/0013-copy-of-financial-statements-to-be-sent-to-minister-and-members.md)
 - [Section 14: Copy of rules to be sent to Minister](sections/0014-copy-of-rules-to-be-sent-to-minister.md)
 - [Section 15: Financial provisions to apply notwithstanding anything to the contrary in association's rules](sections/0015-financial-provisions-to-apply-notwithstanding-anything-to-the-contrary.md)
 
