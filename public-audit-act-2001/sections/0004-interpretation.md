@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **appointed auditor** means an auditor appointed under either of section 32 or section 33
 
-**auditing and assurance standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+**auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
 **Auditor-General** means the Controller and Auditor-General appointed under section 7 and, in sections 21 and 24 to 30, includes every employee of the Controller and Auditor-General or every appointed auditor who has been authorised under this Act to act under the section concerned
 
@@ -38,9 +38,9 @@ In this Act, unless the context otherwise requires,—
 
 **entity** means any person, whether corporate or unincorporate
 
-**financial reporting standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+**financial reporting standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
-**issuer** has the same meaning as in section 4 of the Financial Reporting Act 1993
+**FMC reporting entity** has the same meaning as in section 451 of the Financial Markets Conduct Act 2013
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -59,8 +59,9 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *approved financial reporting standard*: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 4 *auditing and assurance standard*: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 4 *financial reporting standard*: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 4 *issuer*: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 4 ***auditing and assurance standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 ***financial reporting standard***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 ***FMC reporting entity***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 ***issuer***: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *subsidiary* paragraph (b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

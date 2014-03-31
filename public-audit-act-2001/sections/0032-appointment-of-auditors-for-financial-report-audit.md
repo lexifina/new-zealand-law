@@ -4,17 +4,17 @@
 
   - **(a)** an employee of the Auditor-General:
 
-  - **(b)** a person qualified to be an auditor of a company under section 199 of the Companies Act 1993, regardless of whether the entity concerned is a company:
+  - **(b)** a person qualified to be an auditor of an entity under section 36(1) and (4) of the Financial Reporting Act 2013:
 
-  - **(c)** subject to subsection (2), a partnership, if all or some of the partners are persons who are qualified to be appointed as auditors of a company under section 199 of the Companies Act 1993.
+  - **(c)** a partnership, if all or some of the partners are persons who are qualified to be appointed as auditors of an entity under section 36(1) and (4) of the Financial Reporting Act 2013.
 
-- **(1A)** The Auditor-General must, before appointing a person to act as the auditor of an issuer under subsection (1)(a) or (b), be satisfied that the person—
+- **(1A)** The Auditor-General must, before appointing a person to act as the auditor of an FMC reporting entity under subsection (1)(a) or (b), be satisfied that the person—
 
   - **(a)** meets the prescribed minimum standards for the issue of a licence prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
 
   - **(b)** has the competence, qualifications, and experience that are equivalent to, or as satisfactory as, those standards.
 
-- **(1B)** The Auditor-General must, before appointing a partnership to act as the auditor of an issuer under subsection (1)(c), be satisfied that the partnership—
+- **(1B)** The Auditor-General must, before appointing a partnership to act as the auditor of an FMC reporting entity under subsection (1)(c), be satisfied that the partnership—
 
   - **(a)** meets the prescribed minimum standards for the registration of an audit firm prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
 
@@ -26,12 +26,17 @@
 
   - **(a)** the appointment of the partnership is to be treated as an appointment of all the persons who are partners in the firm from time to time; and
 
-  - **(b)** if the partnership includes persons who are not qualified to be appointed as auditors of a company under section 199 of the Companies Act 1993, the persons who are not qualified to be appointed as auditors must not act as auditors.
+  - **(b)** if the partnership includes persons who are not qualified to be appointed as auditors of an entity under section 36(1) and (4) of the Financial Reporting Act 2013, the persons who are not qualified to be appointed as auditors must not act as auditors.
 
 - **(3)** An appointment must be in writing and may be made subject to any restrictions and conditions that the Auditor-General thinks fit.
 
 ## History
 
+- Section 32(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 32(1)(c): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 32(1A): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 32(1A): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 32(1B): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 32(1B): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 32(1C): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 32(2)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
