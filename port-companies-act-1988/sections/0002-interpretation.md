@@ -10,6 +10,14 @@
 
   **equity security** has the same meaning as in the Securities Act 1978
 
+  **financial statements**, in relation to a port company, means—
+
+  - **(a)** group financial statements within the meaning of section 7 of the Financial Reporting Act 2013 for the group comprising the port company and its subsidiaries; or
+
+  - **(b)** if the port company does not have any subsidiaries, financial statements within the meaning of section 6 of the Financial Reporting Act 2013 for the port company
+
+  **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
+
   **Harbour Board** means a Harbour Board specified in Schedule 1; and, in relation to any port company, means the Harbour Board in respect of whose port related commercial undertakings the port company is established
 
   **instrument**—
@@ -73,6 +81,8 @@
 ## History
 
 - Section 2(1) *council-controlled organisation*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) ***financial statements***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) ***generally accepted accounting practice***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *local authority trading enterprise*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *port company*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

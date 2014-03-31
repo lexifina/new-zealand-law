@@ -25,7 +25,7 @@
 - [Section 13: Circumstances in which statement of corporate intent not required](sections/0013-circumstances-in-which-statement-of-corporate-intent-not-required.md)
 - [Section 14: Power of Minister to direct certain provisions not to apply](sections/0014-power-of-minister-to-direct-certain-provisions-not-to-apply.md)
 - [Section 15: Saving of certain transactions](sections/0015-saving-of-certain-transactions.md)
-- [Section 16: Reports and accounts](sections/0016-reports-and-accounts.md)
+- [Section 16: Reports and financial statements](sections/0016-reports-and-financial-statements.md)
 - [Section 17: Protection from disclosure of sensitive information](sections/0017-protection-from-disclosure-of-sensitive-information.md)
 - [Section 18: Non-commercial activities](sections/0018-non-commercial-activities.md)
 - [Section 19: Auditor-General to be auditor of port companies and subsidiaries](sections/0019-auditor-general-to-be-auditor-of-port-companies-and-subsidiaries.md)
