@@ -24,6 +24,10 @@
 
 - **(6)** The body corporate must comply with any reasonable request by a person appointed to undertake any of the functions described in subsection (2), that the body corporate answer questions or provide information within 20 working days after receiving the request.
 
-- **(7)** Any person appointed to undertake any of the functions described in subsection (2) must be a person who is qualified to act as an auditor for a company in accordance with section 199 of the Companies Act 1993.
+- **(7)** Any person appointed to undertake any of the functions described in subsection (2) must be a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013).
 
 - **(8)** The body corporate may, at the annual general meeting, decide by special resolution that subsection (2) does not apply for a particular year.
+
+## History
+
+- Section 132(7): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
