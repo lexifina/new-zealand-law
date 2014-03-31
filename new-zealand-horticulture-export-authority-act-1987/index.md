@@ -83,8 +83,9 @@
 - [Section 54: Borrowing powers](sections/0054-borrowing-powers.md)
 - [Section 55: Financial year](sections/0055-financial-year.md)
 - [Section 56: Unauthorised expenditure](sections/0056-unauthorised-expenditure.md)
-- [Section 57: Audit of accounts](sections/0057-audit-of-accounts.md)
-- [Section 58: Annual report and statement of accounts](sections/0058-annual-report-and-statement-of-accounts.md)
+- [Section 57: Financial statements must be prepared](sections/0057-financial-statements-must-be-prepared.md)
+- [Section 57A: Financial statements must be audited](sections/0057a-financial-statements-must-be-audited.md)
+- [Section 58: Annual report and financial statements](sections/0058-annual-report-and-financial-statements.md)
 - [Section 59: Taxation](sections/0059-taxation.md) *(repealed)*
 
 ### Part 5: Miscellaneous provisions

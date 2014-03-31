@@ -14,6 +14,10 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** product which forms part of the personal baggage of a passenger
 
+**financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+
+**generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
+
 **grade** means an indication of the degree of refinement of a product
 
 **licence**, or **export licence**, in relation to a product, means an export licence granted in respect of that product under section 36; and includes a provisional licence granted under that section
@@ -61,6 +65,10 @@ In this Act, unless the context otherwise requires,—
 and, in relation to a prescribed product, means the product group recognised for or declared in relation to that product
 
 **sale** includes every method of disposition for valuable consideration including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and **sell** and **sold** have corresponding meanings.
+
+> Section 2 *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+> Section 2 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 > Section 2 *Minister*: substituted, on 19 December 2002, by section 3(1) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 
