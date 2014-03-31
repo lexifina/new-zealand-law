@@ -19,7 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
+
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): section 60
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Bail Amendment Act 2013 (2013 No 66): section 45
 
@@ -106,8 +110,6 @@ Gas Amendment Act 2006 (2006 No 71): section 18
 Electricity Amendment Act 2006 (2006 No 70): section 43
 
 Evidence Act 2006 (2006 No 69): section 215
-
-Financial Reporting Amendment Act 2006 (2006 No 64): section 22
 
 Insolvency Act 2006 (2006 No 55): section 445
 

@@ -56,7 +56,9 @@
 
   - **(b)** section 14 of the Litter Act 1979; or
 
-  - **(ba)** section 41B of the Financial Reporting Act 1993; or
+  - **(baa)** section 514 of the Financial Markets Conduct Act 2013; or
+
+  - **(ba)** section 207Z of the Companies Act 1993; or
 
   - **(c)** section 32A of the Weights and Measures Act 1987; or
 
@@ -111,7 +113,8 @@
 - Section 2(1) *infringement fee*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *infringement notice*: replaced, on 1 July 1996, by section 79 of the Dog Control Act 1996 (1996 No 13).
 - Section 2(1) *infringement notice* paragraph (a): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *infringement notice* paragraph (ba): inserted, on 18 June 2007 (applying in respect of accounting periods that commence after that date), by section 22(2) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) *infringement notice* paragraph (baa): inserted, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *infringement notice* paragraph (ba): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *infringement notice* paragraph (e): replaced, on 7 May 1999, by section 6 of the Biosecurity Amendment Act 1999 (1999 No 29).
