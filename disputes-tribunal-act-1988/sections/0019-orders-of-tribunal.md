@@ -16,6 +16,34 @@
 
   - **(g)** the Tribunal may make an order dismissing the claim.
 
+- **(1A)** The Tribunal may record in an order made under subsection (1)(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the District Courts Act 1947 if—
+
+  - **(a)** the money order was made at a hearing at which both parties were present; and
+
+  - **(b)** the party ordered to pay money consented to the payment of the money being enforced by way of an attachment order; and
+
+  - **(c)** both parties agreed on the terms of the attachment order, including the details specified in subsection (1B).
+
+- **(1B)** If subsection (1A) applies, the money order must include the following details:
+
+  - **(a)** the employer to whom the attachment order will relate; and
+
+  - **(b)** whether deductions are to be made every week, fortnight, or month, or by reference to some other period (the **earnings period**); and
+
+  - **(c)** the amount or percentage to be deducted from salary or wages for the earnings period; and
+
+  - **(d)** the amount or percentage below which the net amount paid for the earnings period must not fall; and
+
+  - **(e)** the name and address of the person to whom the amounts deducted are to be paid; and
+
+  - **(f)** that the attachment order is to remain in force until the amount specified in the money order has been paid in full or, if the attachment order is to remain in force for a fixed period, that period.
+
+- **(1C)** Nothing in subsection (1B)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from section 84I(3) of the District Courts Act 1947.
+
+- **(1D)** If subsection (1B) is complied with, the money order may be filed in any District Court and, if so filed, sections 79(5C) and 84F to 84N of the District Courts Act 1947 apply to the extent they are applicable and subject to any necessary modifications.
+
+- **(1E)** In this section, **employer** and **salary or wages** have the same meanings as in section 84F of the District Courts Act 1947.
+
 - **(2)** Any order made by a Tribunal may be unconditional, or subject to such conditions (whether as to the time for, or mode of, compliance, or otherwise) as the Tribunal thinks fit to impose.
 
 - **(3)** Where a Tribunal makes a work order against a party, it shall, where the order is made under section 18(8) or section 46(2), at the same time make an order under subsection (1)(a) of this section to be complied with as an alternative to compliance with the work order.
@@ -42,6 +70,11 @@
 
 ## History
 
+- Section 19(1A): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1B): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1C): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1D): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1E): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 19(5)(a): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(b): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(c): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).

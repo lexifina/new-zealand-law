@@ -8,6 +8,10 @@
 
 - **(4)** In approving an agreed settlement pursuant to subsection (3), a Tribunal shall not be bound by the monetary restrictions provided for by subsections (4) to (7) of section 19.
 
+- **(4A)** An agreed settlement approved by the Tribunal under subsection (3) may include the terms of any agreement between the parties for payment of any amount specified in the agreed settlement to be enforced by way of an attachment order made under the District Courts Act 1947.
+
+- **(4B)** If subsection (4A) applies, then section 19(1A) to (1C) apply.
+
 - **(5)** Where—
 
   - **(a)** it appears to the Tribunal that it would not be appropriate for it to assist the parties to negotiate an agreed settlement in relation to the claim; or
@@ -27,3 +31,8 @@
   - **(b)** any right, duty, liability, or remedy that would arise or accrue in the circumstances of the dispute if there were no such exclusion or limitation.
 
 - **(8)** To give effect to its determination of the dispute under subsection (5), or in granting relief in respect of any claim that is not disputed (except where subsection (3) applies), the Tribunal shall make 1 or more of the orders that it is empowered to make under section 19 or under any other enactment.
+
+## History
+
+- Section 18(4A): inserted, on 14 April 2014, by section 4 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 18(4B): inserted, on 14 April 2014, by section 4 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
