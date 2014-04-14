@@ -9,7 +9,8 @@ This is a reprint of the Housing Restructuring and Tenancy Matters Act 1992 that
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -34,17 +35,13 @@ Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
 
-Relationships (Statutory References) Act 2005 (2005 No 3): sections 3(1), 7
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Taxation (Working for Families) Act 2004 (2004 No 52): section 23(1)
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 
-State Sector Amendment Act 2003 (2003 No 41): section 12(1)
-
 War Pensions Amendment Act 2003 (2003 No 18): section 12(1)
-
-District Courts Amendment Act 2002 (2002 No 63): section 4
 
 New Zealand Superannuation Act 2001 (2001 No 84): section 77
 

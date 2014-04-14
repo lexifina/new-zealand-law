@@ -1,6 +1,6 @@
 # Clause 11: Assessable assets
 
-- **(1)** For the purposes of section 50(2), **assessable assets**,—
+- **(1)** For the purposes of section 111(2), **assessable assets**,—
 
   - **(a)** in the case of a person with a spouse or partner or a single person with a dependent child or children, means any cash assets (within the meaning of section 61E of the Social Security Act 1964) in excess of $5,400:
 
@@ -10,6 +10,7 @@
 
 ## History
 
+- Schedule 2 clause 11: amended, on 14 April 2014, by section 23(13) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 2 clause 11(1)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 2 clause 11(2): added, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Schedule 2 clause 11(2): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

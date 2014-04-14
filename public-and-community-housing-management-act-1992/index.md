@@ -65,117 +65,115 @@
 
 ### Part 5: Income-related rents, housing eligibility, and other matters
 
-> Part 5: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+> Part 5: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Part 5 heading: replaced, on 28 November 2013, by section 5 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: replaced, on 28 November 2013, by section 11 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: inserted, on 28 November 2013, by section 13 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: inserted, on 28 November 2013, by section 15 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: replaced, on 28 November 2013, by section 15 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: inserted, on 28 November 2013, by section 17 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: inserted, on 28 November 2013, by section 18 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: inserted, on 28 November 2013, by section 18 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-
-- [Section 42: Interpretation](sections/0042-interpretation.md)
-- [Section 43: Income-related rent](sections/0043-income-related-rent.md)
-- [Section 44: Backdating](sections/0044-backdating.md)
-- [Section 45: Changes in rent](sections/0045-changes-in-rent.md)
+- [Section 42: Interpretation](sections/0042-interpretation.md) *(repealed)*
+- [Section 43: Income-related rent](sections/0043-income-related-rent.md) *(repealed)*
+- [Section 44: Backdating](sections/0044-backdating.md) *(repealed)*
+- [Section 45: Changes in rent](sections/0045-changes-in-rent.md) *(repealed)*
 
 *Calculating income-related rents*
 
-- [Section 46: Calculating income-related rents](sections/0046-calculating-income-related-rents.md)
-- [Section 47: Assessable income](sections/0047-assessable-income.md)
-- [Section 48: Certain amounts included in weekly income](sections/0048-certain-amounts-included-in-weekly-income.md)
-- [Section 49: Calculation mechanism may include amounts in or exclude amounts from weekly income](sections/0049-calculation-mechanism-may-include-amounts-in-or-exclude-amounts-from-w.md)
+- [Section 46: Calculating income-related rents](sections/0046-calculating-income-related-rents.md) *(repealed)*
+- [Section 47: Assessable income](sections/0047-assessable-income.md) *(repealed)*
+- [Section 48: Certain amounts included in weekly income](sections/0048-certain-amounts-included-in-weekly-income.md) *(repealed)*
+- [Section 49: Calculation mechanism may include amounts in or exclude amounts from weekly income](sections/0049-calculation-mechanism-may-include-amounts-in-or-exclude-amounts-from-w.md) *(repealed)*
 
 *Assessable assets, and deprivation of income or property*
 
-- [Section 50: Assessable assets](sections/0050-assessable-assets.md)
-- [Section 51: Assessable income may be adjusted in certain cases](sections/0051-assessable-income-may-be-adjusted-in-certain-cases.md)
+- [Section 50: Assessable assets](sections/0050-assessable-assets.md) *(repealed)*
+- [Section 51: Assessable income may be adjusted in certain cases](sections/0051-assessable-income-may-be-adjusted-in-certain-cases.md) *(repealed)*
 
 *Estimating weekly income, and regulations for purposes of calculation mechanism*
 
-- [Section 52: Estimating weekly income](sections/0052-estimating-weekly-income.md)
-- [Section 53: Regulations for purposes of calculation mechanism](sections/0053-regulations-for-purposes-of-calculation-mechanism.md)
+- [Section 52: Estimating weekly income](sections/0052-estimating-weekly-income.md) *(repealed)*
+- [Section 53: Regulations for purposes of calculation mechanism](sections/0053-regulations-for-purposes-of-calculation-mechanism.md) *(repealed)*
 
 *Transitional matters*
 
-- [Section 54: Transitional arrangements for certain tenants](sections/0054-transitional-arrangements-for-certain-tenants.md)
-- [Section 55: Responsible department may verify entitlement](sections/0055-responsible-department-may-verify-entitlement.md)
+- [Section 54: Transitional arrangements for certain tenants](sections/0054-transitional-arrangements-for-certain-tenants.md) *(repealed)*
+- [Section 55: Responsible department may verify entitlement](sections/0055-responsible-department-may-verify-entitlement.md) *(repealed)*
 
 *Administrative matters and review*
 
 - [Section 56: Tenant’s duty to advise change of circumstances](sections/0056-tenants-duty-to-advise-change-of-circumstances.md)
-- [Section 57: Reviews of income-related rents](sections/0057-reviews-of-income-related-rents.md)
-- [Section 57A: HNZ may review housing eligibility](sections/0057a-hnz-may-review-housing-eligibility.md)
+- [Section 57: Reviews of income-related rents](sections/0057-reviews-of-income-related-rents.md) *(repealed)*
+- [Section 57A: HNZ may review housing eligibility](sections/0057a-hnz-may-review-housing-eligibility.md) *(repealed)*
 
 *Investigations and information-gathering powers*
 
-- [Section 57B: HNZ may investigate circumstances relevant to income-related rent](sections/0057b-hnz-may-investigate-circumstances-relevant-to-income-related-rent.md)
-- [Section 57C: HNZ may investigate circumstances of prospective tenant](sections/0057c-hnz-may-investigate-circumstances-of-prospective-tenant.md)
-- [Section 57D: HNZ may investigate circumstances relevant to continued eligibility](sections/0057d-hnz-may-investigate-circumstances-relevant-to-continued-eligibility.md)
-- [Section 57E: HNZ may investigate circumstances of applicant for financial product](sections/0057e-hnz-may-investigate-circumstances-of-applicant-for-financial-product.md)
-- [Section 58: HNZ may ask questions, etc](sections/0058-hnz-may-ask-questions-etc.md)
-- [Section 58A: Actions that may be taken by HNZ](sections/0058a-actions-that-may-be-taken-by-hnz.md)
-- [Section 59: HNZ may seek information](sections/0059-hnz-may-seek-information.md)
-- [Section 59A: HNZ may require information for certain purposes](sections/0059a-hnz-may-require-information-for-certain-purposes.md)
-- [Section 60: Recovery where rate of rent too low](sections/0060-recovery-where-rate-of-rent-too-low.md)
-- [Section 61: Allocation of HNZ housing](sections/0061-allocation-of-hnz-housing.md)
+- [Section 57B: HNZ may investigate circumstances relevant to income-related rent](sections/0057b-hnz-may-investigate-circumstances-relevant-to-income-related-rent.md) *(repealed)*
+- [Section 57C: HNZ may investigate circumstances of prospective tenant](sections/0057c-hnz-may-investigate-circumstances-of-prospective-tenant.md) *(repealed)*
+- [Section 57D: HNZ may investigate circumstances relevant to continued eligibility](sections/0057d-hnz-may-investigate-circumstances-relevant-to-continued-eligibility.md) *(repealed)*
+- [Section 57E: HNZ may investigate circumstances of applicant for financial product](sections/0057e-hnz-may-investigate-circumstances-of-applicant-for-financial-product.md) *(repealed)*
+- [Section 58: HNZ may ask questions, etc](sections/0058-hnz-may-ask-questions-etc.md) *(repealed)*
+- [Section 58A: Actions that may be taken by HNZ](sections/0058a-actions-that-may-be-taken-by-hnz.md) *(repealed)*
+- [Section 59: HNZ may seek information](sections/0059-hnz-may-seek-information.md) *(repealed)*
+- [Section 59A: HNZ may require information for certain purposes](sections/0059a-hnz-may-require-information-for-certain-purposes.md) *(repealed)*
+- [Section 60: Recovery where rate of rent too low](sections/0060-recovery-where-rate-of-rent-too-low.md) *(repealed)*
+- [Section 61: Allocation of HNZ housing](sections/0061-allocation-of-hnz-housing.md) *(repealed)*
 
 *Offences*
 
-- [Section 61A: Offence not to provide information or to provide false or misleading information](sections/0061a-offence-not-to-provide-information-or-to-provide-false-or-misleading-i.md)
-- [Section 61B: Offence to mislead HNZ for certain purposes or results](sections/0061b-offence-to-mislead-hnz-for-certain-purposes-or-results.md)
+- [Section 61A: Offence not to provide information or to provide false or misleading information](sections/0061a-offence-not-to-provide-information-or-to-provide-false-or-misleading-i.md) *(repealed)*
+- [Section 61B: Offence to mislead HNZ for certain purposes or results](sections/0061b-offence-to-mislead-hnz-for-certain-purposes-or-results.md) *(repealed)*
 
 *Appeals*
 
-- [Section 62: Rights of appeal](sections/0062-rights-of-appeal.md)
-- [Section 62A: Tenant may appeal](sections/0062a-tenant-may-appeal.md)
-- [Section 62B: Powers of appeal body](sections/0062b-powers-of-appeal-body.md)
-- [Section 62C: Where appeal body established by regulations](sections/0062c-where-appeal-body-established-by-regulations.md)
-- [Section 63: Regulations for purposes other than calculation mechanism](sections/0063-regulations-for-purposes-other-than-calculation-mechanism.md)
+- [Section 62: Rights of appeal](sections/0062-rights-of-appeal.md) *(repealed)*
+- [Section 62A: Tenant may appeal](sections/0062a-tenant-may-appeal.md) *(repealed)*
+- [Section 62B: Powers of appeal body](sections/0062b-powers-of-appeal-body.md) *(repealed)*
+- [Section 62C: Where appeal body established by regulations](sections/0062c-where-appeal-body-established-by-regulations.md) *(repealed)*
+- [Section 63: Regulations for purposes other than calculation mechanism](sections/0063-regulations-for-purposes-other-than-calculation-mechanism.md) *(repealed)*
 
 *Delegation*
 
-- [Section 64: Delegation of powers under this Part](sections/0064-delegation-of-powers-under-this-part.md)
-- [Section 65: Reimbursement of company](sections/0065-reimbursement-of-company.md)
+- [Section 64: Delegation of powers under this Part](sections/0064-delegation-of-powers-under-this-part.md) *(repealed)*
+- [Section 65: Reimbursement of company](sections/0065-reimbursement-of-company.md) *(repealed)*
 
 *Code of conduct*
 
-- [Section 65A: Code of conduct applying to obtaining information under section 59A](sections/0065a-code-of-conduct-applying-to-obtaining-information-under-section-59a.md)
-- [Section 65B: Who must comply with code of conduct](sections/0065b-who-must-comply-with-code-of-conduct.md)
-- [Section 65C: Regulations authorising information to be obtained](sections/0065c-regulations-authorising-information-to-be-obtained.md)
-- [Section 65D: Complaints](sections/0065d-complaints.md)
-- [Section 65E: Matters to be included in code of conduct](sections/0065e-matters-to-be-included-in-code-of-conduct.md)
+- [Section 65A: Code of conduct applying to obtaining information under section 59A](sections/0065a-code-of-conduct-applying-to-obtaining-information-under-section-59a.md) *(repealed)*
+- [Section 65B: Who must comply with code of conduct](sections/0065b-who-must-comply-with-code-of-conduct.md) *(repealed)*
+- [Section 65C: Regulations authorising information to be obtained](sections/0065c-regulations-authorising-information-to-be-obtained.md) *(repealed)*
+- [Section 65D: Complaints](sections/0065d-complaints.md) *(repealed)*
+- [Section 65E: Matters to be included in code of conduct](sections/0065e-matters-to-be-included-in-code-of-conduct.md) *(repealed)*
 
 *Deduction notices*
 
-- [Section 65F: Interpretation of deduction notice sections of this Part](sections/0065f-interpretation-of-deduction-notice-sections-of-this-part.md)
-- [Section 65G: Deduction of overdue Crown debt](sections/0065g-deduction-of-overdue-crown-debt.md)
-- [Section 65H: Matters relating to deduction notice](sections/0065h-matters-relating-to-deduction-notice.md)
-- [Section 65I: Issue of deduction notice to State sector employer](sections/0065i-issue-of-deduction-notice-to-state-sector-employer.md)
-- [Section 65J: Discharge of debt](sections/0065j-discharge-of-debt.md)
-- [Section 65K: Deduction notices issued to banks](sections/0065k-deduction-notices-issued-to-banks.md)
-- [Section 65L: Making of deductions](sections/0065l-making-of-deductions.md)
-- [Section 65M: Offences in relation to deduction notices](sections/0065m-offences-in-relation-to-deduction-notices.md)
-- [Section 65N: Protected earnings](sections/0065n-protected-earnings.md)
-- [Section 65O: Penalty for late deductions](sections/0065o-penalty-for-late-deductions.md)
-- [Section 65P: How notice may be given](sections/0065p-how-notice-may-be-given.md)
+- [Section 65F: Interpretation of deduction notice sections of this Part](sections/0065f-interpretation-of-deduction-notice-sections-of-this-part.md) *(repealed)*
+- [Section 65G: Deduction of overdue Crown debt](sections/0065g-deduction-of-overdue-crown-debt.md) *(repealed)*
+- [Section 65H: Matters relating to deduction notice](sections/0065h-matters-relating-to-deduction-notice.md) *(repealed)*
+- [Section 65I: Issue of deduction notice to State sector employer](sections/0065i-issue-of-deduction-notice-to-state-sector-employer.md) *(repealed)*
+- [Section 65J: Discharge of debt](sections/0065j-discharge-of-debt.md) *(repealed)*
+- [Section 65K: Deduction notices issued to banks](sections/0065k-deduction-notices-issued-to-banks.md) *(repealed)*
+- [Section 65L: Making of deductions](sections/0065l-making-of-deductions.md) *(repealed)*
+- [Section 65M: Offences in relation to deduction notices](sections/0065m-offences-in-relation-to-deduction-notices.md) *(repealed)*
+- [Section 65N: Protected earnings](sections/0065n-protected-earnings.md) *(repealed)*
+- [Section 65O: Penalty for late deductions](sections/0065o-penalty-for-late-deductions.md) *(repealed)*
+- [Section 65P: How notice may be given](sections/0065p-how-notice-may-be-given.md) *(repealed)*
 
 ### Part 6: Information matching
 
@@ -186,50 +184,312 @@
 - [Section 68: Disclosure of tenancy information for benefit purposes](sections/0068-disclosure-of-tenancy-information-for-benefit-purposes.md)
 - [Section 69: Information and details to be disclosed](sections/0069-information-and-details-to-be-disclosed.md)
 
+### Part 7: HNZ housing
+
+> Part 7: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+- [Section 70: Purpose of this Part and Parts 8 to 10](sections/0070-purpose-of-this-part-and-parts-8-to-10.md)
+- [Section 71: Interpretation of terms used in this Part](sections/0071-interpretation-of-terms-used-in-this-part.md)
+- [Section 72: Income-related rent](sections/0072-income-related-rent.md)
+- [Section 73: Changes in rent](sections/0073-changes-in-rent.md)
+- [Section 74: Increase in rent due to change in tenant's circumstances](sections/0074-increase-in-rent-due-to-change-in-tenant-s-circumstances.md)
+- [Section 75: HNZ may review placement](sections/0075-hnz-may-review-placement.md)
+- [Section 76: Limits on obligations of HNZ](sections/0076-limits-on-obligations-of-hnz.md)
+
+*Financial products*
+
+- [Section 77: HNZ may investigate circumstances of applicant for financial product](sections/0077-hnz-may-investigate-circumstances-of-applicant-for-financial-product.md)
+- [Section 78: HNZ may ask questions, take actions, etc](sections/0078-hnz-may-ask-questions-take-actions-etc.md)
+- [Section 79: HNZ may seek information](sections/0079-hnz-may-seek-information.md)
+- [Section 80: HNZ may require information for certain purposes](sections/0080-hnz-may-require-information-for-certain-purposes.md)
+
+*Placement in HNZ housing*
+
+- [Section 81: Placement in HNZ housing](sections/0081-placement-in-hnz-housing.md)
+
+*Offences*
+
+- [Section 82: Offence not to provide information or to provide false or misleading information](sections/0082-offence-not-to-provide-information-or-to-provide-false-or-misleading-i.md)
+- [Section 83: Offence to mislead HNZ for certain purposes or results](sections/0083-offence-to-mislead-hnz-for-certain-purposes-or-results.md)
+
+*Delegations*
+
+- [Section 84: Delegation of powers under this Part](sections/0084-delegation-of-powers-under-this-part.md)
+
+*Reimbursement*
+
+- [Section 85: Reimbursement of HNZ](sections/0085-reimbursement-of-hnz.md)
+
+*Code of conduct*
+
+- [Section 86: Code of conduct applying to obtaining information required under section 80](sections/0086-code-of-conduct-applying-to-obtaining-information-required-under-secti.md)
+- [Section 87: Who must comply with code of conduct](sections/0087-who-must-comply-with-code-of-conduct.md)
+- [Section 88: Regulations authorising information to be obtained](sections/0088-regulations-authorising-information-to-be-obtained.md)
+- [Section 89: Complaints](sections/0089-complaints.md)
+- [Section 90: Matters to be included in code of conduct](sections/0090-matters-to-be-included-in-code-of-conduct.md)
+
+### Part 8: Community housing
+
+> Part 8: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+- [Section 91: Interpretation of terms used in this Part](sections/0091-interpretation-of-terms-used-in-this-part.md)
+- [Section 92: Income-related rent](sections/0092-income-related-rent.md)
+- [Section 93: Changes in rent](sections/0093-changes-in-rent.md)
+- [Section 94: Increase in rent due to change in tenant's circumstances](sections/0094-increase-in-rent-due-to-change-in-tenant-s-circumstances.md)
+- [Section 95: Placement in community housing](sections/0095-placement-in-community-housing.md)
+- [Section 96: Registered community housing provider may review placement](sections/0096-registered-community-housing-provider-may-review-placement.md)
+- [Section 97: Limits on obligations of registered community housing provider](sections/0097-limits-on-obligations-of-registered-community-housing-provider.md)
+- [Section 98: Reimbursement of registered community housing providers](sections/0098-reimbursement-of-registered-community-housing-providers.md)
+
 ### Part 9: Social housing agency
 
 > Part 9: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
-> Heading: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 > Heading: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+
+*Preliminary provisions*
+
+- [Section 99: Interpretation of terms used in this Part](sections/0099-interpretation-of-terms-used-in-this-part.md)
 
 *Appointment, functions, and operation of social housing agency*
 
 - [Section 100: Social housing agency](sections/0100-social-housing-agency.md)
+- [Section 101: Functions of agency](sections/0101-functions-of-agency.md)
+- [Section 102: Ministerial directions to agency](sections/0102-ministerial-directions-to-agency.md)
+
+*Eligibility, housing needs, and income-related rent*
+
+- [Section 103: Agency to notify social housing providers of eligibility and housing needs](sections/0103-agency-to-notify-social-housing-providers-of-eligibility-and-housing-n.md)
+- [Section 104: Income-related rent](sections/0104-income-related-rent.md)
+- [Section 105: Backdating of applications for calculation of income-related rent](sections/0105-backdating-of-applications-for-calculation-of-income-related-rent.md)
+- [Section 106: Agency must notify social housing providers of tenant’s income-related rent](sections/0106-agency-must-notify-social-housing-providers-of-tenants-income-related.md)
+
+*Calculating income-related rents*
+
+- [Section 107: Calculating income-related rents](sections/0107-calculating-income-related-rents.md)
+- [Section 108: Assessable income](sections/0108-assessable-income.md)
+- [Section 109: Certain amounts included in weekly income](sections/0109-certain-amounts-included-in-weekly-income.md)
+- [Section 110: Calculation mechanism may include amounts in or exclude amounts from weekly income](sections/0110-calculation-mechanism-may-include-amounts-in-or-exclude-amounts-from-w.md)
+
+*Assessable assets, and deprivation of income or property*
+
+- [Section 111: Assessable assets](sections/0111-assessable-assets.md)
+- [Section 112: Assessable income may be adjusted in certain cases](sections/0112-assessable-income-may-be-adjusted-in-certain-cases.md)
+
+*Estimating weekly income, and regulations for purposes of calculation mechanism*
+
+- [Section 113: Estimating weekly income](sections/0113-estimating-weekly-income.md)
+- [Section 114: Regulations for purposes of calculation mechanism](sections/0114-regulations-for-purposes-of-calculation-mechanism.md)
+
+*Administrative matters and review*
+
+- [Section 115: Tenant's duty to advise changes of circumstances](sections/0115-tenant-s-duty-to-advise-changes-of-circumstances.md)
+- [Section 116: Reviews of income-related rents](sections/0116-reviews-of-income-related-rents.md)
+- [Section 117: Agency may review housing eligibility](sections/0117-agency-may-review-housing-eligibility.md)
+- [Section 118: Agency may review housing needs of tenant](sections/0118-agency-may-review-housing-needs-of-tenant.md)
+
+*Investigations and information-gathering powers*
+
+- [Section 119: Agency may investigate circumstances relevant to income-related rent](sections/0119-agency-may-investigate-circumstances-relevant-to-income-related-rent.md)
+- [Section 120: Agency may investigate circumstances of prospective tenant](sections/0120-agency-may-investigate-circumstances-of-prospective-tenant.md)
+- [Section 121: Agency may investigate circumstances relevant to continued eligibility](sections/0121-agency-may-investigate-circumstances-relevant-to-continued-eligibility.md)
+- [Section 122: Agency may ask questions](sections/0122-agency-may-ask-questions.md)
+- [Section 123: Actions that may be taken by agency](sections/0123-actions-that-may-be-taken-by-agency.md)
+- [Section 124: Agency may seek information](sections/0124-agency-may-seek-information.md)
+- [Section 125: Agency may require information for certain purposes](sections/0125-agency-may-require-information-for-certain-purposes.md)
+- [Section 126: Powers of agency to use information](sections/0126-powers-of-agency-to-use-information.md)
+- [Section 127: Recovery where rate of rent too low](sections/0127-recovery-where-rate-of-rent-too-low.md)
+- [Section 128: Recovery of debt where agency is Ministry](sections/0128-recovery-of-debt-where-agency-is-ministry.md)
+
+*Allocation of social housing*
+
+- [Section 129: Allocation of social housing](sections/0129-allocation-of-social-housing.md)
+
+*Offences*
+
+- [Section 130: Offence not to provide information or to provide false or misleading information](sections/0130-offence-not-to-provide-information-or-to-provide-false-or-misleading-i.md)
+- [Section 131: Offence to mislead agency for certain purposes or results](sections/0131-offence-to-mislead-agency-for-certain-purposes-or-results.md)
+
+*Appeals*
+
+- [Section 132: Rights of appeal](sections/0132-rights-of-appeal.md)
+- [Section 133: Tenant may appeal](sections/0133-tenant-may-appeal.md)
+- [Section 134: Powers of appeal body](sections/0134-powers-of-appeal-body.md)
+- [Section 135: Where appeal body established by regulations](sections/0135-where-appeal-body-established-by-regulations.md)
 
 *Regulations*
 
 - [Section 136: Regulations relating to appeals and other matters](sections/0136-regulations-relating-to-appeals-and-other-matters.md)
 
+*Delegations*
+
+- [Section 137: Delegation of powers under this Part](sections/0137-delegation-of-powers-under-this-part.md)
+
+*Code of conduct*
+
+- [Section 138: Code of conduct applying to obtaining information under section 125](sections/0138-code-of-conduct-applying-to-obtaining-information-under-section-125.md)
+- [Section 139: Who must comply with code of conduct](sections/0139-who-must-comply-with-code-of-conduct.md)
+- [Section 140: Regulations authorising information to be obtained](sections/0140-regulations-authorising-information-to-be-obtained.md)
+- [Section 141: Complaints](sections/0141-complaints.md)
+- [Section 142: Matters to be included in code of conduct](sections/0142-matters-to-be-included-in-code-of-conduct.md)
+
+*Debt recovery by agency other than Ministry*
+
+- [Section 143: Debt recovery by agency other than Ministry](sections/0143-debt-recovery-by-agency-other-than-ministry.md)
+- [Section 144: Application of sections 145 to 155](sections/0144-application-of-sections-145-to-155.md)
+
+*Deduction notices*
+
+- [Section 145: Interpretation of deduction notice sections of this Part](sections/0145-interpretation-of-deduction-notice-sections-of-this-part.md)
+- [Section 146: Deduction of overdue Crown debt](sections/0146-deduction-of-overdue-crown-debt.md)
+- [Section 147: Matters relating to deduction notice](sections/0147-matters-relating-to-deduction-notice.md)
+- [Section 148: Issue of deduction notice to State sector employer](sections/0148-issue-of-deduction-notice-to-state-sector-employer.md)
+- [Section 149: Discharge of debt](sections/0149-discharge-of-debt.md)
+- [Section 150: Deduction notices issued to banks](sections/0150-deduction-notices-issued-to-banks.md)
+- [Section 151: Making of deductions](sections/0151-making-of-deductions.md)
+- [Section 152: Offences in relation to deduction notices](sections/0152-offences-in-relation-to-deduction-notices.md)
+- [Section 153: Protected earnings](sections/0153-protected-earnings.md)
+- [Section 154: Penalty for late deductions](sections/0154-penalty-for-late-deductions.md)
+- [Section 155: How notice may be given](sections/0155-how-notice-may-be-given.md)
+
+*Transitional matters*
+
+- [Section 156: Transitional arrangements for certain tenants](sections/0156-transitional-arrangements-for-certain-tenants.md)
+- [Section 157: Responsible department may verify entitlement](sections/0157-responsible-department-may-verify-entitlement.md)
+
 ### Part 10: Regulatory authority
 
 > Part 10: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
 > Heading: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 > Heading: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 > Heading: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
+> Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+
+*Preliminary provisions*
+
+- [Section 158: Interpretation of terms used in this Part](sections/0158-interpretation-of-terms-used-in-this-part.md)
 
 *Appointment, objectives, functions, and operation of authority*
 
 - [Section 159: Regulatory authority](sections/0159-regulatory-authority.md)
+- [Section 160: Authority's main objectives](sections/0160-authority-s-main-objectives.md)
+- [Section 161: Authority's functions](sections/0161-authority-s-functions.md)
+- [Section 162: Ministerial directions to authority](sections/0162-ministerial-directions-to-authority.md)
+
+*Registration of community housing providers*
+
+- [Section 163: Application for registration](sections/0163-application-for-registration.md)
+- [Section 164: Further information to be provided with registration application](sections/0164-further-information-to-be-provided-with-registration-application.md)
+- [Section 165: Authority must decide application for registration](sections/0165-authority-must-decide-application-for-registration.md)
+- [Section 166: Approval of registration](sections/0166-approval-of-registration.md)
+- [Section 167: Refusal of registration](sections/0167-refusal-of-registration.md)
+- [Section 168: Registration continuous so long as criteria continue to be met](sections/0168-registration-continuous-so-long-as-criteria-continue-to-be-met.md)
+- [Section 169: Suspension of registration](sections/0169-suspension-of-registration.md)
+- [Section 170: When registration may be revoked](sections/0170-when-registration-may-be-revoked.md)
+- [Section 171: Procedure for revocation](sections/0171-procedure-for-revocation.md)
+- [Section 172: Register of community housing providers](sections/0172-register-of-community-housing-providers.md)
+- [Section 173: Certain community housing providers deemed to be registered](sections/0173-certain-community-housing-providers-deemed-to-be-registered.md)
+
+*Provisions relating to registered community housing providers*
+
+- [Section 174: Authority to monitor registered community housing providers](sections/0174-authority-to-monitor-registered-community-housing-providers.md)
+- [Section 175: Reporting requirements of registered community housing providers](sections/0175-reporting-requirements-of-registered-community-housing-providers.md)
+- [Section 176: Annual reports provided by registered community housing providers](sections/0176-annual-reports-provided-by-registered-community-housing-providers.md)
+- [Section 177: Complaints about registered community housing providers](sections/0177-complaints-about-registered-community-housing-providers.md)
+- [Section 178: Authority may require person to supply information or produce documents](sections/0178-authority-may-require-person-to-supply-information-or-produce-document.md)
+
+*Intervention powers in respect of registered community housing providers*
+
+- [Section 179: Use of intervention powers by authority](sections/0179-use-of-intervention-powers-by-authority.md)
+- [Section 180: Authority may appoint to governing body of registered community housing provider](sections/0180-authority-may-appoint-to-governing-body-of-registered-community-housin.md)
+- [Section 181: Authority may give binding instructions to registered community housing provider](sections/0181-authority-may-give-binding-instructions-to-registered-community-housin.md)
+
+*Other reporting*
+
+- [Section 182: Reporting obligations](sections/0182-reporting-obligations.md)
 
 *Appeals*
 
+- [Section 183: Rights of appeal](sections/0183-rights-of-appeal.md)
+- [Section 184: Community housing provider may appeal](sections/0184-community-housing-provider-may-appeal.md)
+- [Section 185: Powers of appeal body](sections/0185-powers-of-appeal-body.md)
+- [Section 186: Where appeal body established by regulations](sections/0186-where-appeal-body-established-by-regulations.md)
 - [Section 187: Regulations relating to appeals](sections/0187-regulations-relating-to-appeals.md)
+- [Section 188: Appeal body may make interim order pending determination of appeal](sections/0188-appeal-body-may-make-interim-order-pending-determination-of-appeal.md)
+- [Section 189: Delegation of powers under this Part](sections/0189-delegation-of-powers-under-this-part.md)
 
 *Regulations under this Part*
 
 - [Section 190: Regulations relating to community housing providers](sections/0190-regulations-relating-to-community-housing-providers.md)
 - [Section 191: Consultation requirements for making regulations](sections/0191-consultation-requirements-for-making-regulations.md)
 
+*Notice*
+
+- [Section 192: How notice may be given](sections/0192-how-notice-may-be-given.md)
+
 ### Schedules
 
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Prescribed elements of calculation mechanism](schedules/0002-prescribed-elements-of-calculation-mechanism/index.md)
-- [Schedule 3: Transitional matters](schedules/0003-transitional-matters/index.md)
+- [Schedule 3: Transitional matters relating to certain HNZ tenants](schedules/0003-transitional-matters-relating-to-certain-hnz-tenants/index.md)
 - [Schedule 4: Transitional and savings provisions relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](schedules/0004-transitional-and-savings-provisions-relating-to-social-housing-reform/index.md)

@@ -1,4 +1,4 @@
-# Schedule 3: Transitional matters
+# Schedule 3: Transitional matters relating to certain HNZ tenants
 
 *Made under s 54*
 
@@ -13,3 +13,4 @@
 ## History
 
 - Schedule 3: added, on 9 August 2000, by section 6 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Schedule 3 heading: amended, on 14 April 2014, by section 24(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

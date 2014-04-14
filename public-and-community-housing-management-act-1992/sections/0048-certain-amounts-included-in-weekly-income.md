@@ -1,17 +1,7 @@
 # Section 48: Certain amounts included in weekly income
 
-- **(1)** For the purposes of section 47, a person's weekly income includes—
-
-  - **(a)** the appropriate weekly proportion of any periodical payment, whether capital or not, made to the person on a regular basis by any other person for income-related purposes and used by the person for income-related purposes; and
-
-  - **(b)** the appropriate weekly proportion of the value of any goods, service, transport, or accommodation (other than accommodation provided by the company) supplied to the person on a regular basis by any other person.
-
-- **(2)** A person's weekly income includes contributions from additional residents to the extent only required by the calculation mechanism.
-
-- **(3)** Subsection (1) does not limit the generality of section 47.
-
-- **(4)** Subsection (2) overrides subsection (1) and section 47.
+*[repealed]*
 
 ## History
 
-- Section 48: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 48: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

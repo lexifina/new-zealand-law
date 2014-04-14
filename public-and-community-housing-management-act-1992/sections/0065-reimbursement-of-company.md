@@ -1,11 +1,7 @@
 # Section 65: Reimbursement of company
 
-Section 7 has effect as if—
-
-- **(a)** this Part, the calculation mechanism, and Schedule 3 were a requirement by the Crown for the company to enter into agreements (as the circumstances from time to time require) for the provision by the company of housing and related services to persons who are required to pay income-related rents rather than market rents for the housing, in return for the payment by the Crown of the price to the company of doing so; and
-
-- **(b)** that price were the difference between the amounts of market rents for the housing and the income-related rents charged.
+*[repealed]*
 
 ## History
 
-- Section 65: added, on 9 August 2000, by section 5 of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 65: repealed, on 14 April 2014, by section 22 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
