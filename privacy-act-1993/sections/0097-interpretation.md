@@ -88,7 +88,9 @@ In this Part, unless the context otherwise requires,—
 
 - **(k)** the Ministry of Education:
 
-- **(l)** the New Zealand Teachers Council established under Part 10A of the Education Act 1989.
+- **(l)** the New Zealand Teachers Council established under Part 10A of the Education Act 1989:
+
+- **(la)** the agency or agencies appointed under section 100 of the Housing Restructuring and Tenancy Matters Act 1992.
 
 ## History
 
@@ -116,3 +118,4 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (ia): inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 *specified agency* paragraph (k): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 97 *specified agency* paragraph (l): added, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 97 *specified agency* paragraph (la): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
