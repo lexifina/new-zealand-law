@@ -2,7 +2,7 @@
 
 Section 78 is amended by inserting the following subsections after subsection (2A):
 
-- **(2AB)** The Tribunal may record in an order made under subsection (1)(d) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the District Courts Act 1947 if—
+- **(2AB)** The Tribunal may record in an order made under subsection (1)﻿(d) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the District Courts Act 1947 if—
 
   - **(a)** the money order was made at a hearing at which both parties were present; and
 
@@ -24,10 +24,10 @@ Section 78 is amended by inserting the following subsections after subsection (2
 
   - **(f)** that the attachment order is to remain in force until the amount specified in the money order has been paid in full or, if the attachment order is to remain in force for a fixed period, that period.
 
-- **(2AD)** Nothing in subsection (2AC)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from section 84I(3) of the District Courts Act 1947.
+- **(2AD)** Nothing in subsection (2AC)﻿(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from section 84I(3) of the District Courts Act 1947.
 
 - **(2AE)** If subsection (2AC) is complied with, the money order may be filed in any District Court and, if so filed, sections 79(5C) and 84F to 84N of the District Courts Act 1947 apply to the extent they are applicable and subject to any necessary modifications.
 
-- **(2AF)** For the purposes of subsection (2AB)(a), **hearing** includes mediation.
+- **(2AF)** For the purposes of subsection (2AB)﻿(a), **hearing** includes mediation.
 
 - **(2AG)** In this section, **employer** and **salary or wages** have the same meanings as in section 84F of the District Courts Act 1947.

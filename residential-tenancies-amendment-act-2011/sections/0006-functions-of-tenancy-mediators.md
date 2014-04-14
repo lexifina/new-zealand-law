@@ -2,7 +2,7 @@
 
 Section 88 is amended by adding the following subsection:
 
-- **(8)** If a Tenancy Mediator makes an order under section 78(1)(d) to give effect to an agreed settlement, section 78(2AB) to (2AD) apply to the order, subject to the following modifications:
+- **(8)** If a Tenancy Mediator makes an order under section 78(1)﻿(d) to give effect to an agreed settlement, section 78(2AB) to (2AD) apply to the order, subject to the following modifications:
 
   - **(a)** section 78(2AB) and (2AD) must be read as if—
 
@@ -12,4 +12,4 @@ Section 88 is amended by adding the following subsection:
 
     - **(iii)** the reference to a hearing were a reference to mediation:
 
-  - **(b)** the order made by the Tenancy Mediator under section 78(1)(d) may be filed in any District Court to be enforced as an attachment order only if it is sealed under this section.
+  - **(b)** the order made by the Tenancy Mediator under section 78(1)﻿(d) may be filed in any District Court to be enforced as an attachment order only if it is sealed under this section.
