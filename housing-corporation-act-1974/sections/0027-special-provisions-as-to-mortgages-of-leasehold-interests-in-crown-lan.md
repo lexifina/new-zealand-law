@@ -41,6 +41,6 @@
 
 ## History
 
-- Section 27(2) *Corporation*: inserted, on 8 August 1991, by section 10 of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 27(2) *Corporation*: inserted, on 8 August 1991, by section 10 of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 27(2) *Corporation*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 27(6) proviso: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

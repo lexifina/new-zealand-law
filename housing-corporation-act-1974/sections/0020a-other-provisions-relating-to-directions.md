@@ -14,9 +14,9 @@
 
 ## History
 
-- Section 20A: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 20A heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 20A(1): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 20A(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 20A(3)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 20A(3)(b): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20A heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(1): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)(b): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

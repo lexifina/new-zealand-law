@@ -4,5 +4,5 @@ Sections 20 to 20B apply to Crown entity subsidiaries of the Corporation as if e
 
 ## History
 
-- Section 20C: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 20C: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20C: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20C: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

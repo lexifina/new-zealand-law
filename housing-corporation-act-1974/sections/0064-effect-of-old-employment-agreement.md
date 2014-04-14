@@ -8,4 +8,4 @@ Unless it provides otherwise, a transferred employee's old agreement continues t
 
 ## History
 
-- Section 64: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 64: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).

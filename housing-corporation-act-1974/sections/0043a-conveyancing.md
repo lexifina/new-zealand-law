@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 43A: inserted, on 29 April 1987, by section 4 of the Housing Corporation Amendment Act 1987 (1987 No 68).
-- Section 43A(1): amended, on 1 May 1993, by section 14 of the Housing Corporation Amendment Act 1992 (1992 No 78).
-- Section 43A(3): repealed, on 1 July 2001, by section 25(1)(b) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 43A(5): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 43A(6): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 43A: inserted, on 29 April 1987, by section 4 of the Housing Corporation Amendment Act 1987 (1987 No 68).
+- Section 43A(1): amended, on 1 May 1993, by section 14 of the Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 43A(3): repealed, on 1 July 2001, by section 25(1)(b) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43A(5): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 43A(6): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

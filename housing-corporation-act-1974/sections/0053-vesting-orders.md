@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 53: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 53: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).

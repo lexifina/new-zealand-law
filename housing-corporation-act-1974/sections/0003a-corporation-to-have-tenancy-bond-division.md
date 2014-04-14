@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 3A: repealed, on 18 August 1992, by section 3 of the Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 3A: repealed, on 18 August 1992, by section 3 of the Housing Corporation Amendment Act 1992 (1992 No 78).

@@ -10,7 +10,7 @@
 
 ### Part 1: Housing New Zealand Corporation
 
-> Part 1 heading: amended, on 1 July 2001, by section 5(3) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 1 heading: amended, on 1 July 2001, by section 5(3) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 3: Establishment of Corporation](sections/0003-establishment-of-corporation.md)
 - [Section 3AA: Membership of Corporation](sections/0003aa-membership-of-corporation.md)
@@ -117,7 +117,7 @@
 
 ### Part 7: Transfer of employees to Corporation
 
-> Part 7: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 7: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 61: Interpretation](sections/0061-interpretation.md)
 - [Section 62: Transfer of employees to Corporation](sections/0062-transfer-of-employees-to-corporation.md)

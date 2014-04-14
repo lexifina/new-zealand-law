@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 26(2) *Corporation*: inserted, on 8 August 1991, by section 9 of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 26(2) *Corporation*: inserted, on 8 August 1991, by section 9 of the Housing Corporation Amendment Act 1991 (1991 No 91).

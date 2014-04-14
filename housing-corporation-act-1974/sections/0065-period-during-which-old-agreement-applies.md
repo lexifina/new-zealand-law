@@ -12,4 +12,4 @@ The period during which a transferred employee's old agreement continues to appl
 
 ## History
 
-- Section 65: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 65: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).

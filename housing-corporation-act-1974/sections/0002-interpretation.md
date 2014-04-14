@@ -48,21 +48,21 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *appointed member*: repealed, on 8 August 1991, by section 2(1) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 2 *committee*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 2 *Corporation*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *Corporation*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *Crown entity subsidiary*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 2 *Director-General*: repealed, on 1 May 1993, by section 2(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
-- Section 2 *existing company*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *HNZ*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *HNZ*: amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 2 *land*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *Minister*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *Minister of Housing*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *property*: amended, on 8 August 1991, by section 2(2) of the Housing Corporation Amendment Act 1991 (1991 No 91).
-- Section 2 *security*: inserted, on 8 August 1991, by section 2(3) of the Housing Corporation Amendment Act 1991 (1991 No 91).
-- Section 2 *solicitor*: replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2 *State Services Commissioner*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *statement of intent*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *statement of intent*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 2 *subsidiary*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *vesting day*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *Director-General*: repealed, on 1 May 1993, by section 2(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 2 *existing company*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *HNZ*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *HNZ*: amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 2 *land*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *Minister*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *Minister of Housing*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *property*: amended, on 8 August 1991, by section 2(2) of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 2 *security*: inserted, on 8 August 1991, by section 2(3) of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 2 *solicitor*: replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2 *State Services Commissioner*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *statement of intent*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *statement of intent*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *subsidiary*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 *vesting day*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).

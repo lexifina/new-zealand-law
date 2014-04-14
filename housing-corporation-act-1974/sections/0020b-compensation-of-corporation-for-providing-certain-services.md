@@ -8,15 +8,17 @@
 
 - **(2)** If, because its statement of intent requires it to do so, the Corporation provides services that it cannot provide on normal business terms, the Crown may wholly or partly recompense it for doing so.
 
-- **(3)** In subsection (1)(b), **income-related rents** and **market rents** have the meanings given to those terms by section 42(1) of the Housing Restructuring and Tenancy Matters Act 1992.
+- **(3)** In subsection (1)(b), **income-related rents** and **market rents** have the meanings given to those terms by section 2(1) of the Housing Restructuring and Tenancy Matters Act 1992.
 
-- **(4)** After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under section 7 of the Housing Restructuring and Tenancy Matters Act 1992 (or under that section as applied by section 65 of that Act) has effect as if it were an agreement entered into under a direction under section 20(1)(b).
+- **(4)** After the vesting day in relation to HNZ, every agreement between the Crown and HNZ entered into by virtue of a requirement under section 7 of the Housing Restructuring and Tenancy Matters Act 1992 (or under that section as applied by section 85 of that Act) has effect as if it were an agreement entered into under a direction under section 20(1)(b).
 
 - **(5)** Nothing in this section limits or affects the generality of section 20.
 
 ## History
 
-- Section 20B: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 20B(3): amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 20B(4): amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 20B(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20B: inserted, on 1 July 2001, by section 10 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 20B(3): amended, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 20B(3): amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 20B(4): amended, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 20B(4): amended, on 1 July 2006, by section 5(2)(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 20B(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

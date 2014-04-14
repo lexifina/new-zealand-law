@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 29 heading: amended, on 1 July 2001, by section 11(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 29(1): amended, on 1 July 2001, by section 11(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 29(2): amended, on 1 July 2001, by section 11(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 29 heading: amended, on 1 July 2001, by section 11(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 29(1): amended, on 1 July 2001, by section 11(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 29(2): amended, on 1 July 2001, by section 11(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).

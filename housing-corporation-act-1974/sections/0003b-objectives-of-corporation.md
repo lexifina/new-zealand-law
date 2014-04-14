@@ -16,6 +16,6 @@ The Corporation's objectives are—
 
 ## History
 
-- Section 3B: inserted, on 1 July 2001, by section 6 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 3B(b): amended, on 6 August 2010, by section 6(2)(a) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
-- Section 3B(c): repealed, on 6 August 2010, by section 6(2)(b) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 3B: inserted, on 1 July 2001, by section 6 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3B(b): amended, on 6 August 2010, by section 6(2)(a) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 3B(c): repealed, on 6 August 2010, by section 6(2)(b) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).

@@ -8,4 +8,4 @@ The conditions of employment of a person appointed to a position in the employme
 
 ## History
 
-- Section 66: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 66: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).

@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 40: replaced, on 1 July 2001, by section 16 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 40(1): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 40: replaced, on 1 July 2001, by section 16 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 40(1): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

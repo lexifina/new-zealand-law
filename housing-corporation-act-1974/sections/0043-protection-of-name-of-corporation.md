@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 43(1): replaced, on 1 July 2001, by section 18(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 43(2): replaced, on 1 July 2001, by section 18(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 43(2A): inserted, on 1 July 2001, by section 18(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(1): replaced, on 1 July 2001, by section 18(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(2): replaced, on 1 July 2001, by section 18(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 43(2A): inserted, on 1 July 2001, by section 18(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 43(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

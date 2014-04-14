@@ -8,4 +8,4 @@ The Corporation may appoint to a position in its employment a person who is—
 
 ## History
 
-- Section 62: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 62: inserted, on 1 July 2001, by section 22 of the Housing Corporation Amendment Act 2001 (2001 No 37).

@@ -4,4 +4,4 @@ Every reference to the Corporation under its former name of the Housing Corporat
 
 ## History
 
-- Section 49A: inserted, on 1 July 2001, by section 21 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49A: inserted, on 1 July 2001, by section 21 of the Housing Corporation Amendment Act 2001 (2001 No 37).

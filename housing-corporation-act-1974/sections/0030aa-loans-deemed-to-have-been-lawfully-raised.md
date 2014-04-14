@@ -16,10 +16,10 @@ So far as concerns any lender or holder,—
 
 ## History
 
-- Section 30AA: inserted, on 1 July 2001, by section 13 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 30AA(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 30AA(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 30AA(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 30AA(c)(i): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 30AA(c)(ii): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 30AA(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA: inserted, on 1 July 2001, by section 13 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 30AA(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c)(i): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c)(ii): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
