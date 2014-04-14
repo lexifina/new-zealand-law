@@ -39,6 +39,6 @@
 ## History
 
 - Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b)), by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
-- Section 167A(1)(b)(i): not yet in force.
+- Section 167A(1)(b)(i): brought into force, on 14 April 2014, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 167A(1)(b)(ii): brought into force, on 1 August 2012, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 167A(1)(b)(iv): not yet in force.
