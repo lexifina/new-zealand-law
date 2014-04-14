@@ -284,7 +284,7 @@
 
       - **(B)** to pay any essential costs arising as a consequence of the applicant's health or disability (being costs arising from the contingency in respect of which the payment was made) to the extent that assistance towards those costs is not available under this Act or any other Act:
 
-    - **(xvi)** any income-related rent within the meaning of section 42(1) of the Housing Restructuring and Tenancy Matters Act 1992:
+    - **(xvi)** any income-related rent within the meaning of the Housing Restructuring and Tenancy Matters Act 1992:
 
     - **(xvii)** any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under section 132:
 
@@ -781,6 +781,7 @@
 - Section 3(1) *income* paragraph (f)(xiv)(A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income* paragraph (f)(xv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (f)(xvi): inserted, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 3(1) *income* paragraph (f)(xvi): amended, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 3(1) *income* paragraph (f)(xvi): amended, on 1 July 2006, by section 5(2)(h) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 3(1) *income* paragraph (f)(xvii): inserted, on 26 September 2002, by section 4(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *income* paragraph (f)(xviii): inserted, on 4 June 2004, by section 4 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

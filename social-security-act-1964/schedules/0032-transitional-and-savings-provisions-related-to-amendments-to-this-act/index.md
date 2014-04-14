@@ -1,4 +1,4 @@
-# Schedule 32: Transitional and savings provisions related to amendments to this Act
+# Schedule 32: Transitional and savings provisions related to amendments to this Act
 
 *Made under s 3C*
 

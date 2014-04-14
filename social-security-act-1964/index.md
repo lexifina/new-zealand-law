@@ -19,7 +19,7 @@
 - [Section 3C: Transitional and savings provisions relating to amendments to this Act](sections/0003c-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md)
 - [Section 4: Social Security Department](sections/0004-social-security-department.md) *(repealed)*
 
-### Part 1A: Administration: Ministerial directions, reviews, and appeals
+### Part 1A: Administration: Ministerial directions, reviews, and appeals
 
 > Part 1A heading: inserted, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
@@ -151,7 +151,7 @@
 - [Section 27G: Domestic purposes benefits for care at home of the sick or infirm](sections/0027g-domestic-purposes-benefits-for-care-at-home-of-the-sick-or-infirm.md) *(repealed)*
 - [Section 27H: Rates of domestic purposes benefits](sections/0027h-rates-of-domestic-purposes-benefits.md) *(repealed)*
 
-### Part 1C: Orphans' benefits, and unsupported child's benefit
+### Part 1C: Orphans' benefits, and unsupported child's benefit
 
 > Part 1C heading: inserted, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
@@ -880,4 +880,4 @@
 - [Schedule 29: Powers, functions, and discretions of the Director-General that may be delegated to the chief executive of the Department of Labour](schedules/0029-powers-functions-and-discretions-of-the-director-general-that-may-be-d.md) *(repealed)*
 - [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69FA](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b/index.md)
 - [Schedule 31: Asset and income limits that may be applied to certain assistance](schedules/0031-asset-and-income-limits-that-may-be-applied-to-certain-assistance.md)
-- [Schedule 32: Transitional and savings provisions related to amendments to this Act](schedules/0032-transitional-and-savings-provisions-related-to-amendments-to-this-act/index.md)
+- [Schedule 32: Transitional and savings provisions related to amendments to this Act](schedules/0032-transitional-and-savings-provisions-related-to-amendments-to-this-act/index.md)
