@@ -536,7 +536,7 @@
 - [Section 180: Payee may uplift financial support debt](sections/0180-payee-may-uplift-financial-support-debt.md)
 - [Section 181: Application of tax overpayments](sections/0181-application-of-tax-overpayments.md)
 - [Section 182: Bankruptcy](sections/0182-bankruptcy.md)
-- [Section 183: Warrant of distress](sections/0183-warrant-of-distress.md)
+- [Section 183: Warrant to seize property](sections/0183-warrant-to-seize-property.md)
 
 *Charging orders*
 

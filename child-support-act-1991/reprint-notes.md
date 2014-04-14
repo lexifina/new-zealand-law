@@ -35,6 +35,8 @@ Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50):
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
+District Courts Amendment Act 2011 (2011 No 30): section 43
+
 Limitation Act 2010 (2010 No 110): section 58
 
 Child Support Amendment Act 2008 (2008 No 75)
