@@ -4,7 +4,7 @@
 
 - **(2)** In the case of a contract for sale by sample there is an implied condition—
 
-  - **(a)** that the bulk shall correspond with the sample in quality;
+  - **(a)** that the bulk shall correspond with the sample in quality; and
 
   - **(b)** that the buyer shall have a reasonable opportunity of comparing the bulk with the sample; and
 

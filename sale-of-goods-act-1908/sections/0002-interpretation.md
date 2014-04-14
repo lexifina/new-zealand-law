@@ -38,7 +38,7 @@
 
   **warranty** means an agreement with reference to goods which are the subject of a contract of sale, but collateral to the main purpose of such contract, the breach of which gives rise to a claim for damages, but not to a right to reject the goods and treat the contract as repudiated
 
-  **writ of execution** means any writ of sale, warrant of distress, or other writ or warrant of execution under which chattels of any kind may be seized or taken to satisfy process issued out of any court.
+  **writ of execution** means any writ of sale, warrant to seize property, or other writ or warrant of execution under which chattels of any kind may be seized or taken to satisfy process issued out of any court.
 
 - **(2)** A thing is deemed to be done **in good faith** within the meaning of this Act when it is in fact done honestly, whether it is done negligently or not.
 
@@ -48,4 +48,5 @@
 
 ## History
 
-- Section 2(1) *goods*: replaced, on 8 July 2003, by section 3 of the Sale of Goods Amendment Act 2003 (2003 No 35).
+- Section 2(1) *goods*: replaced, on 8 July 2003, by section 3 of the Sale of Goods Amendment Act 2003 (2003 No 35).
+- Section 2(1) *writ of execution*: amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).

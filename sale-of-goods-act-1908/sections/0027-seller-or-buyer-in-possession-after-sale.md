@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 27(1A): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 27(2) first proviso: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 27(2) second proviso: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 27(2A): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 27(3): replaced, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 27(1A): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 27(2) first proviso: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 27(2) second proviso: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 27(2A): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 27(3): replaced, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).

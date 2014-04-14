@@ -4,4 +4,4 @@ The buyer is deemed to have accepted the goods when he intimates to the seller t
 
 ## History
 
-- Section 37: amended, on 1 April 1980, by section 14(1)(b) of the Contractual Remedies Act 1979 (1979 No 11).
+- Section 37: amended, on 1 April 1980, by section 14(1)﻿(b) of the Contractual Remedies Act 1979 (1979 No 11).

@@ -11,4 +11,4 @@
 
 ## History
 
-- Section 13(3): amended, on 1 April 1980, by section 14(1)(a) of the Contractual Remedies Act 1979 (1979 No 11).
+- Section 13(3): amended, on 1 April 1980, by section 14(1)﻿(a) of the Contractual Remedies Act 1979 (1979 No 11).

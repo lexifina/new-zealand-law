@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 23(2)(c): replaced, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 23(2)﻿(c): replaced, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).

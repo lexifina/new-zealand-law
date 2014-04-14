@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 4(1) proviso: amended, on 1 January 1970, by section 18 of the Minors' Contracts Act 1969 (1969 No 41).
-- Section 4(2): amended, on 1 January 1970, by section 18 of the Minors' Contracts Act 1969 (1969 No 41).
+- Section 4(1) proviso: amended, on 1 January 1970, by section 18 of the Minors' Contracts Act 1969 (1969 No 41).
+- Section 4(2): amended, on 1 January 1970, by section 18 of the Minors' Contracts Act 1969 (1969 No 41).
