@@ -12,9 +12,9 @@ The following section is inserted after section 167:
 
     - **(i)** section 89, 91, or 93 of the District Courts Act 1947; or
 
-    - **(ii)** section 137(1), 138, or 141(3)(b) of the Sentencing Act 2002; or
+    - **(ii)** section 137(1), 138, or 141(3)﻿(b) of the Sentencing Act 2002; or
 
-    - **(iii)** section 100L(1)(a) or 100P(1) of the Summary Proceedings Act 1957; or
+    - **(iii)** section 100L(1)﻿(a) or 100P(1) of the Summary Proceedings Act 1957; or
 
     - **(iv)** a sale order issued under rule 17.63 of the High Court Rules.
 
