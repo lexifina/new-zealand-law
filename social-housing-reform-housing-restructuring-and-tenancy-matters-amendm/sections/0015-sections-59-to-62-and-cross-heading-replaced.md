@@ -66,7 +66,7 @@ Replace sections 59 to 62 and the cross-heading above section 62 with:
 
   - **(b)** that is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the lawyer.
 
-- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)(a) or (b),—
+- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)﻿(a) or (b),—
 
   - **(a)** HNZ or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and
 
@@ -102,7 +102,7 @@ Replace sections 59 to 62 and the cross-heading above section 62 with:
 
 - **(1)** The matters to which HNZ may have regard in doing any of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that tenants, people who are or might be applicable persons in relation to those tenants, and other people who are or might be residing in the housing concerned, are treated differently on the basis of—
 
-  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in section 21(1)(b), (h), (i), and (l) of the Human Rights Act 1993); or
+  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in section 21(1)﻿(b), (h), (i), and (l) of the Human Rights Act 1993); or
 
   - **(b)** whether or not they are resident, or ordinarily resident, or permanently resident, or lawfully resident, in New Zealand; or
 
@@ -232,7 +232,7 @@ A tenant may, in accordance with regulations made under section 63, appeal again
 
 ## 62C: Where appeal body established by regulations
 
-If regulations under section 63(1)(a) establish a body to dispose of appeals under sections 62 to 62B, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court, and in that case,—
+If regulations under section 63(1)﻿(a) establish a body to dispose of appeals under sections 62 to 62B, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court, and in that case,—
 
 - **(a)** within 14 days after the date of the determination, the appellant must—
 

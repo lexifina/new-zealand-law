@@ -8,7 +8,7 @@ Replace section 64 with:
 
 - **(1)** HNZ—
 
-  - **(a)** may not delegate a power under section 57(2)(b), 58(b), 58A(1) or (2), or section 60, except to the Corporation or an employee of HNZ or the Corporation; and
+  - **(a)** may not delegate a power under section 57(2)﻿(b), 58(b), 58A(1) or (2), or section 60, except to the Corporation or an employee of HNZ or the Corporation; and
 
   - **(b)** may not delegate any other power under this Part, the calculation mechanism, or Schedule 3, except to—
 
@@ -20,7 +20,7 @@ Replace section 64 with:
 
 - **(3)** An employee to whom a power has been delegated by HNZ in accordance with subsection (1) may, with the consent of HNZ, subdelegate that power to another employee of HNZ or the Corporation.
 
-- **(4)** If HNZ delegates a power under this Part, the calculation mechanism, or Schedule 3 (not being a power referred to in subsection (1)(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
+- **(4)** If HNZ delegates a power under this Part, the calculation mechanism, or Schedule 3 (not being a power referred to in subsection (1)﻿(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
 
   - **(a)** the body corporate cannot subdelegate it except to a person who is an employee of the body corporate; and
 

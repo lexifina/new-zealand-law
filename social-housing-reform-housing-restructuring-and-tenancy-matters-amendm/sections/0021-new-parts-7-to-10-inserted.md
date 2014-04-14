@@ -108,7 +108,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(c)** HNZ must give the notice to the tenant at least 2 weeks before the effective date.
 
-- **(2)** The income-related rent notified under subsection (1)(a) for any HNZ housing must not exceed the market rent for the time being for that housing.
+- **(2)** The income-related rent notified under subsection (1)﻿(a) for any HNZ housing must not exceed the market rent for the time being for that housing.
 
 - **(3)** The agency may recover from the tenant as a debt due to the Crown, the difference (if any) between—
 
@@ -118,7 +118,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(4)** HNZ must change the rent charged following receipt of a notification from the agency unless, in HNZ’s opinion, it would not result in a material difference to the rent charged for the housing concerned.
 
-- **(5)** Section 24(1)(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
+- **(5)** Section 24(1)﻿(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
 - **(6)** Amounts recoverable under subsection (3) are not rent in arrear for the purpose of the Residential Tenancies Act 1986.
 
@@ -189,11 +189,11 @@ HNZ may investigate the circumstances of—
 
   - **(a)** any person whose circumstances it may investigate—
 
-    - **(i)** fails or refuses to answer (or, in HNZ's opinion, fails or refuses to answer fully) any question asked under subsection (1)(a); or
+    - **(i)** fails or refuses to answer (or, in HNZ's opinion, fails or refuses to answer fully) any question asked under subsection (1)﻿(a); or
 
-    - **(ii)** fails or refuses to verify any information by statutory declaration when asked to do so under subsection (1)(b); or
+    - **(ii)** fails or refuses to verify any information by statutory declaration when asked to do so under subsection (1)﻿(b); or
 
-  - **(b)** it believes on reasonable grounds that any person whose circumstances it may investigate under section 77 has deliberately given a false or misleading answer to any question asked under subsection (1)(a).
+  - **(b)** it believes on reasonable grounds that any person whose circumstances it may investigate under section 77 has deliberately given a false or misleading answer to any question asked under subsection (1)﻿(a).
 
 - **(3)** The actions are to—
 
@@ -227,7 +227,7 @@ HNZ may investigate the circumstances of—
 
   - **(c)** for the purpose of determining and detecting the cost of fraud under section 82 or 83:
 
-  - **(d)** for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under section 78(1)(a).
+  - **(d)** for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under section 78(1)﻿(a).
 
 - **(2)** HNZ when requiring any information under subsection (1) must do so in accordance with the code of conduct.
 
@@ -257,7 +257,7 @@ HNZ may investigate the circumstances of—
 
   - **(b)** is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the lawyer.
 
-- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)(a) or (b),—
+- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)﻿(a) or (b),—
 
   - **(a)** HNZ or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
 
@@ -349,7 +349,7 @@ HNZ may investigate the circumstances of—
 
 - **(1)** HNZ—
 
-  - **(a)** may not delegate a power under section 78(1)(b), (2), or (3), except to the Corporation, the agency, the chief executive of the agency, or to an employee of HNZ or the Corporation; and
+  - **(a)** may not delegate a power under section 78(1)﻿(b), (2), or (3), except to the Corporation, the agency, the chief executive of the agency, or to an employee of HNZ or the Corporation; and
 
   - **(b)** may not delegate any other power under this Part except to—
 
@@ -367,7 +367,7 @@ HNZ may investigate the circumstances of—
 
 - **(4)** The agency or the chief executive of the agency to whom a power has been delegated by HNZ in accordance with subsection (1), may with the consent of HNZ, subdelegate that power to an employee of the agency.
 
-- **(5)** If HNZ delegates a power under this Part (not being a power referred to in subsection (1)(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
+- **(5)** If HNZ delegates a power under this Part (not being a power referred to in subsection (1)﻿(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
 
   - **(a)** the body corporate cannot subdelegate the power except to a person who is an employee of the body corporate; and
 
@@ -458,7 +458,7 @@ The following persons must comply with the code of conduct when requiring inform
 
   - **(e)** provisions otherwise restricting requirements under section 80 being made to an employer to information specified in the code relating to the employment and the address of an employee or a former employee of that employer.
 
-- **(2)** In subsection (1)(c), **reasonable cause** includes—
+- **(2)** In subsection (1)﻿(c), **reasonable cause** includes—
 
   - **(a)** cause to suspect that the person—
 
@@ -466,7 +466,7 @@ The following persons must comply with the code of conduct when requiring inform
 
     - **(ii)** has obtained by fraud any financial product:
 
-  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused, to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)(a).
+  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused, to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)﻿(a).
 
 ### 8: Community housing
 
@@ -566,11 +566,11 @@ In this Part, unless the context otherwise requires,—
 
   - **(b)** the income-related rent applying to that period that the agency had calculated for the tenant for the housing and set out in its previous notification.
 
-- **(3)** The income-related rent notified under subsection (1)(a) for the housing must not exceed its market rent for the time being.
+- **(3)** The income-related rent notified under subsection (1)﻿(a) for the housing must not exceed its market rent for the time being.
 
 - **(4)** A registered community housing provider must change the rent charged following receipt of a notification from the agency unless, in the provider’s opinion, it would not result in a material difference to the rent charged for the housing concerned.
 
-- **(5)** Section 24(1)(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
+- **(5)** Section 24(1)﻿(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
 - **(6)** Amounts recoverable under subsection (2) are not rent in arrear for the purposes of the Residential Tenancies Act 1986.
 
@@ -719,7 +719,7 @@ The functions of the agency include the following:
 
   - **(b)** any social housing provider that, in the Minister's opinion, will be materially affected by the direction.
 
-- **(5)** The requirement in subsection (4)(b) does not apply to the first directions to be made under subsection (2) or (3).
+- **(5)** The requirement in subsection (4)﻿(b) does not apply to the first directions to be made under subsection (2) or (3).
 
 - **(6)** The agency must, in carrying out functions under this Act, give effect to any directions that are given to it under this section and that are signed by the joint Ministers and, if applicable, any other Minister responsible for the agency.
 
@@ -901,9 +901,9 @@ The assessable income of an applicable person is the agency's estimate of the pe
 
   - **(b)** does not include any amount or payment (or, as the case requires, the appropriate weekly proportion of any amount or payment) of a prescribed description.
 
-- **(2)** Subsection (1)(a) does not limit section 108.
+- **(2)** Subsection (1)﻿(a) does not limit section 108.
 
-- **(3)** Subsection (1)(b) overrides sections 108 and 109(1).
+- **(3)** Subsection (1)﻿(b) overrides sections 108 and 109(1).
 
 ### Assessable assets, and deprivation of income or property
 
@@ -1009,6 +1009,8 @@ For the purposes of section 108, a person's weekly income is the person's estima
 
   - **(b)** needing to be allocated, assigned, or let any particular social housing.
 
+> Section 115(2): not yet in force.
+
 ## 116: Reviews of income-related rents
 
 - **(1)** The agency may at any time, of its own motion or on application by a tenant of the social housing concerned, review any income-related rent to ascertain—
@@ -1035,11 +1037,11 @@ For the purposes of section 108, a person's weekly income is the person's estima
 
 - **(4)** The agency—
 
-  - **(a)** does not have to calculate that other income-related rent under subsection (2)(a) unless, in the agency's opinion, it would result in a material difference to the existing income-related rent; and
+  - **(a)** does not have to calculate that other income-related rent under subsection (2)﻿(a) unless, in the agency's opinion, it would result in a material difference to the existing income-related rent; and
 
   - **(b)** does not have to give a notification under section 103 or 106 unless the agency has calculated the income-related rent and, in the agency's opinion, the result is a material difference from the existing income-related rent; and
 
-  - **(c)** does not have to act under subsection (2)(b) unless in the agency's opinion, there has been a material under-payment of rent for the housing concerned.
+  - **(c)** does not have to act under subsection (2)﻿(b) unless in the agency's opinion, there has been a material under-payment of rent for the housing concerned.
 
 ## 117: Agency may review housing eligibility
 
@@ -1049,9 +1051,9 @@ For the purposes of section 108, a person's weekly income is the person's estima
 
   - **(b)** subject to and in accordance with any directions given under section 102(3), at any time, on its own motion or on the application of a social housing provider, review the continued eligibility of a tenant for social housing.
 
-- **(2)** The agency must conduct a review under subsection (1)(a) in accordance with directions given under section 102(2).
+- **(2)** The agency must conduct a review under subsection (1)﻿(a) in accordance with directions given under section 102(2).
 
-- **(3)** The agency must conduct a review under subsection (1)(b) in accordance with directions (if any) given under section 102(2)(b).
+- **(3)** The agency must conduct a review under subsection (1)﻿(b) in accordance with directions (if any) given under section 102(2)﻿(b).
 
 - **(4)** Nothing in this section limits or affects any power of the agency to conduct a review under any other enactment.
 
@@ -1129,7 +1131,7 @@ For the purpose of any investigation conducted under section 119, 120, or 121, t
 
   - **(b)** it believes on reasonable grounds that any person whose circumstances it may investigate has deliberately given a false or misleading answer to any question asked under section 122(a); or
 
-  - **(c)** for the purpose of a review under section 117 or 118, the agency requires information from a tenant under section 125(1)(d), and—
+  - **(c)** for the purpose of a review under section 117 or 118, the agency requires information from a tenant under section 125(1)﻿(d), and—
 
     - **(i)** the tenant fails or refuses to comply fully with the requirement for information; or
 
@@ -1225,7 +1227,7 @@ For the purpose of any investigation conducted under section 119, 120, or 121, t
 
   - **(b)** is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the lawyer.
 
-- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)(a) or (b),—
+- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)﻿(a) or (b),—
 
   - **(a)** the agency or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
 
@@ -1279,7 +1281,7 @@ For the purpose of section 74(3), 94(2), or 127(2), if the agency is the Ministr
 
 - **(1)** The matters to which the agency may have regard in doing any of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that tenants, people who are or might be applicable persons in relation to those tenants, and other people who are or might be residing in the housing concerned are treated differently on the basis of—
 
-  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in section 21(1)(b), (h), (i), and (l) of the Human Rights Act 1993); or
+  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in section 21(1)﻿(b), (h), (i), and (l) of the Human Rights Act 1993); or
 
   - **(b)** whether or not they are resident, or ordinarily resident, or permanently resident, or lawfully resident, in New Zealand; or
 
@@ -1403,7 +1405,7 @@ A tenant may, in accordance with regulations made under section 136, appeal agai
 
 ## 135: Where appeal body established by regulations
 
-If the agency is not the Ministry and regulations under section 136(1)(a) establish a body to dispose of appeals under sections 132 to 134, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
+If the agency is not the Ministry and regulations under section 136(1)﻿(a) establish a body to dispose of appeals under sections 132 to 134, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
 
 - **(a)** within 14 days after the date of the determination, the appellant must—
 
@@ -1431,13 +1433,13 @@ If the agency is not the Ministry and regulations under section 136(1)(a) establ
 
   - **(b)** providing for any other matters contemplated by the provisions of this Part (other than sections 107 to 113), necessary for their administration, or necessary for giving them full effect.
 
-- **(2)** Any body established under subsection (1)(a)(i) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
+- **(2)** Any body established under subsection (1)﻿(a)﻿(i) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
 
   - **(a)** remuneration by way of fees, salary, or allowances for the member's services as a member of it:
 
   - **(b)** payment of travelling allowances and expenses in respect of time spent travelling in its service.
 
-- **(3)** If regulations made under subsection (1) provide for the matters described in subsection (1)(a)(ii) (relating to the Social Security Appeal Authority), regulations may—
+- **(3)** If regulations made under subsection (1) provide for the matters described in subsection (1)﻿(a)﻿(ii) (relating to the Social Security Appeal Authority), regulations may—
 
   - **(a)** provide for the function of the Benefits Review Committees in relation to appeals under this Act; and
 
@@ -1449,7 +1451,7 @@ If the agency is not the Ministry and regulations under section 136(1)(a) establ
 
 - **(1)** The agency—
 
-  - **(a)** may not delegate a power under section 116(2)(b), 122(b), 123, or 127, except to a person who is an employee of the agency; and
+  - **(a)** may not delegate a power under section 116(2)﻿(b), 122(b), 123, or 127, except to a person who is an employee of the agency; and
 
   - **(b)** may not delegate any other power under this Part, the calculation mechanism, or Schedule 3, except to a person who is—
 
@@ -1469,7 +1471,7 @@ If the agency is not the Ministry and regulations under section 136(1)(a) establ
 
   - **(d)** by an employee of the agency, to another employee of the agency.
 
-- **(4)** If the agency delegates a power under this Part, the calculation mechanism, or Schedule 3 (not being a power referred to in subsection (1)(a)) to a body corporate engaged by the agency under a contract for services,—
+- **(4)** If the agency delegates a power under this Part, the calculation mechanism, or Schedule 3 (not being a power referred to in subsection (1)﻿(a)) to a body corporate engaged by the agency under a contract for services,—
 
   - **(a)** the body corporate cannot subdelegate it except to a person who is an employee of the body corporate; and
 
@@ -1558,7 +1560,7 @@ The following persons must comply with the code of conduct when requiring inform
 
   - **(e)** provisions otherwise restricting requirements under section 125 being made to an employer to information specified in the code relating to the employment and the address of an employee or former employee of that employer.
 
-- **(2)** In subsection (1)(c), **reasonable cause** includes—
+- **(2)** In subsection (1)﻿(c), **reasonable cause** includes—
 
   - **(a)** cause to suspect that the person—
 
@@ -1568,7 +1570,7 @@ The following persons must comply with the code of conduct when requiring inform
 
     - **(iii)** as a result of committing fraud, pays or continues to pay an income-related rent or remains in social housing or particular social housing:
 
-  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)(a).
+  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)﻿(a).
 
 ### Debt recovery by agency other than Ministry
 
@@ -1824,9 +1826,9 @@ In this Part, unless the context otherwise requires,—
 
 **prescribed** means prescribed in regulations made under section 190
 
-**prescribed eligibility criteria** means the eligibility criteria prescribed under section 190(1)(d) that a community housing provider must meet to be registered or obtain registration of a specified class
+**prescribed eligibility criteria** means the eligibility criteria prescribed under section 190(1)﻿(d) that a community housing provider must meet to be registered or obtain registration of a specified class
 
-**prescribed performance standards** means the performance standards prescribed under section 190(1)(e) that a community housing provider must meet to maintain registration or registration of a specified class
+**prescribed performance standards** means the performance standards prescribed under section 190(1)﻿(e) that a community housing provider must meet to maintain registration or registration of a specified class
 
 **register** means the register of community housing providers established under section 172.
 
@@ -1888,7 +1890,7 @@ The functions of the authority are to—
 
   - **(b)** any social housing provider that, in the Minister's opinion, will be materially affected by the direction.
 
-- **(3)** The requirement in subsection (2)(b) does not apply to the first directions to be made under this section.
+- **(3)** The requirement in subsection (2)﻿(b) does not apply to the first directions to be made under this section.
 
 - **(4)** The authority must, in carrying out functions under this Act, give effect to any directions that are given to it under this section and that are signed by the joint Ministers and if applicable, any other Minister responsible for the authority.
 
@@ -1986,7 +1988,7 @@ The authority must, as soon as practicable after receiving an application for re
 
   - **(d)** the provider may not apply for any further assets of the Crown or of a Crown entity.
 
-- **(4)** If the provider does not satisfy the authority for the purposes of subsection (1)(a) within 12 months after the suspension, or any further period that the authority may determine, the authority must revoke the provider’s registration in accordance with sections 170 and 171.
+- **(4)** If the provider does not satisfy the authority for the purposes of subsection (1)﻿(a) within 12 months after the suspension, or any further period that the authority may determine, the authority must revoke the provider’s registration in accordance with sections 170 and 171.
 
 ## 170: When registration may be revoked
 
@@ -2114,7 +2116,7 @@ The authority—
 
   - **(c)** if necessary, to reproduce, or assist in reproducing, in usable form, information recorded or stored in any document or class of documents specified in the notice (within the time and in the manner specified in the notice).
 
-- **(2)** Information supplied in response to a notice under subsection (1)(a) must be—
+- **(2)** Information supplied in response to a notice under subsection (1)﻿(a) must be—
 
   - **(a)** given in writing; and
 
@@ -2270,7 +2272,7 @@ A community housing provider may, in accordance with regulations made under sect
 
 ## 186: Where appeal body established by regulations
 
-If regulations under section 187(1)(a) establish a body to dispose of appeals under sections 183 to 188, any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
+If regulations under section 187(1)﻿(a) establish a body to dispose of appeals under sections 183 to 188, any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
 
 - **(a)** within 14 days after the date of the determination, the appellant must—
 
@@ -2290,7 +2292,7 @@ If regulations under section 187(1)(a) establish a body to dispose of appeals un
 
   - **(b)** providing that such appeals are to be made to a District Court, and providing that the District Courts Act 1947 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals.
 
-- **(2)** Any body established under subsection (1)(a) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
+- **(2)** Any body established under subsection (1)﻿(a) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
 
   - **(a)** remuneration by way of fees, salary, or allowances for the member's services as a member of it:
 
@@ -2412,7 +2414,7 @@ If regulations under section 187(1)(a) establish a body to dispose of appeals un
 
   - **(j)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Any fee prescribed under subsection (1)(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
+- **(2)** Any fee prescribed under subsection (1)﻿(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
 
 ## 191: Consultation requirements for making regulations
 

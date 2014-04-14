@@ -6,7 +6,7 @@
 
 *Made under s 3A*
 
-### Part 1: Transitional and savings provisions
+### 1: Transitional and savings provisions
 
 ## 1: Interpretation of this Part
 
@@ -152,7 +152,7 @@ The definition of income in section 3(1) of the Social Security Act 1964, as it 
 
   - **(b)** in the heading above regulation 4, the reference to section 62 must be read as a reference to section 62A; and
 
-  - **(c)** in regulations 4(1), 16(2), and 17(1)(a), the reference to section 62(2) must be read as a reference to section 62A.
+  - **(c)** in regulations 4(1), 16(2), and 17(1)﻿(a), the reference to section 62(2) must be read as a reference to section 62A.
 
 - **(2)** The Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000 may continue to be amended as if section 63 had not been repealed by section 22 of the 2013 Amendment Act.
 
@@ -162,7 +162,7 @@ The definition of income in section 3(1) of the Social Security Act 1964, as it 
 
 - **(2)** For the purpose of any such prosecution, the functions, powers, and duties of HNZ immediately before the transfer date continue to apply.
 
-### Part 2: Transitional provisions relating to transfer of employees of Corporation to agency
+### 2: Transitional provisions relating to transfer of employees of Corporation to agency
 
 ## 16: Transfer of employees of Corporation to agency
 
@@ -202,7 +202,7 @@ The definition of income in section 3(1) of the Social Security Act 1964, as it 
 
   - **(b)** the employee is offered and accepts employment in the agency.
 
-- **(2)** In subclause (1)(a), **employment in an equivalent position** means employment that is—
+- **(2)** In subclause (1)﻿(a), **employment in an equivalent position** means employment that is—
 
   - **(a)** in substantially the same position; and
 
@@ -226,13 +226,13 @@ The definition of income in section 3(1) of the Social Security Act 1964, as it 
 
   **relevant thing** means any thing that relates to a function or power of HNZ or the Corporation that, on the commencement of Part 7, is a function or power of the agency.
 
-- **(3)** The transfer of information from HNZ or the Corporation to the agency under subclause (1)(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(3)** The transfer of information from HNZ or the Corporation to the agency under subclause (1)﻿(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
 ## 19: No claims for breach of contract
 
 No claim for breach of contract lies against HNZ, the Corporation, the agency, or any of their employees in respect of any information, knowledge, intellectual property, or goods to which the agency has gained access or has acquired as a result of the transfer of functions of HNZ and the Corporation to the agency.
 
-### Part 3: Transitional and savings regulations
+### 3: Transitional and savings regulations
 
 ## 20: Transitional and savings regulations
 
@@ -244,7 +244,7 @@ No claim for breach of contract lies against HNZ, the Corporation, the agency, o
 
 - **(2)** The Minister must not recommend the making of regulations under subclause (1) unless satisfied that those regulations—
 
-  - **(a)** are reasonably necessary for either or both of the purposes in subclause (1)(a) and (b); and
+  - **(a)** are reasonably necessary for either or both of the purposes in subclause (1)﻿(a) and (b); and
 
   - **(b)** are consistent with the purposes of this Act.
 
@@ -254,6 +254,6 @@ No claim for breach of contract lies against HNZ, the Corporation, the agency, o
 
   - **(b)** provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments to this Act are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
 
-  - **(c)** provide for any other matter necessary for either or both of the purposes in subclause (1)(a) and (b).
+  - **(c)** provide for any other matter necessary for either or both of the purposes in subclause (1)﻿(a) and (b).
 
-- **(4)** No regulations made under this clause may be made, or continue in force, after the close of 14 April 2017.
+- **(4)** No regulations made under this clause may be made, or continue in force, after the close of 14 April 2017.

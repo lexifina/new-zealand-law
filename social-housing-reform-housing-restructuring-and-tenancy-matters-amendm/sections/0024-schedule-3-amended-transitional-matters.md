@@ -6,20 +6,20 @@
 
 - **(3)** In Schedule 3, clause 2, after calculation mechanism, insert (capped at the market rent for the housing).
 
-- **(4)** In Schedule 3, clause 3(2) and (3)(a), after calculation mechanism, insert (capped at the market rent for the housing).
+- **(4)** In Schedule 3, clause 3(2) and (3)﻿(a), after calculation mechanism, insert (capped at the market rent for the housing).
 
 - **(5)** In Schedule 3, clause 3(4), replace company with agency.
 
-- **(6)** In Schedule 3, clause 3(4)(a), replace section 57 with section 116.
+- **(6)** In Schedule 3, clause 3(4)﻿(a), replace section 57 with section 116.
 
-- **(7)** In Schedule 3, clause 4(1)(a) and (b) and 2(a), after calculation mechanism insert (capped at the market rent for the housing).
+- **(7)** In Schedule 3, clause 4(1)﻿(a) and (b) and 2(a), after calculation mechanism insert (capped at the market rent for the housing).
 
-- **(8)** In Schedule 3, clause 4(1)(a)(i), replace section 55 with section 157.
+- **(8)** In Schedule 3, clause 4(1)﻿(a)﻿(i), replace section 55 with section 157.
 
 - **(9)** In Schedule 3, clause 4(3), replace company with agency.
 
-- **(10)** In Schedule 3, clause 4(3)(a), replace section 57 with section 116.
+- **(10)** In Schedule 3, clause 4(3)﻿(a), replace section 57 with section 116.
 
-- **(11)** In Schedule 3, clause 5(1)(a), replace replacement HNZ housing with replacement social housing.
+- **(11)** In Schedule 3, clause 5(1)﻿(a), replace replacement HNZ housing with replacement social housing.
 
 - **(12)** In Schedule 3, clause 5(2), replace replacement HNZ housing with replacement social housing.

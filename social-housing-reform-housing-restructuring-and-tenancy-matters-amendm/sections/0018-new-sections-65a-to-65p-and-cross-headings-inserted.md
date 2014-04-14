@@ -81,7 +81,7 @@ The following persons must comply with the code of conduct when requiring inform
 
   - **(e)** provisions otherwise restricting requirements under section 59A being made to an employer to information specified in the code relating to the employment and the address of an employee or a former employee of that employer.
 
-- **(2)** In subsection (1)(c), **reasonable cause** includes—
+- **(2)** In subsection (1)﻿(c), **reasonable cause** includes—
 
   - **(a)** cause to suspect that the person—
 
@@ -91,7 +91,7 @@ The following persons must comply with the code of conduct when requiring inform
 
     - **(iii)** as a result of committing fraud, pays or continues to pay an income-related rent or remains a tenant of HNZ housing or particular HNZ housing:
 
-  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)(a).
+  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)﻿(a).
 
 ### Deduction notices
 
