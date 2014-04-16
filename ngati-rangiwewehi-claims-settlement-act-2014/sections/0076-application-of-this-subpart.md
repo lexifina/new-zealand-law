@@ -1,0 +1,19 @@
+# Section 76: Application of this subpart
+
+- **(1)** This subpart takes effect on and from a date specified by Order in Council made on the recommendation of the Minister of Conservation.
+
+- **(2)** The Minister must not make a recommendation unless and until—
+
+  - **(a)** legislation is enacted to settle the historical claims of all the iwi described in subsection (3); and
+
+  - **(b)** that legislation, in each case, provides for the vesting, on a date specified by Order in Council, of the fee simple estate in Ōtanewainuku and Pūwhenua as undivided equal shares in the persons described in sections 77(2) and 78(2) as tenants in common.
+
+- **(3)** The iwi are:
+
+  - **(a)** Ngāi Te Rangi:
+
+  - **(b)** Ngāti Ranginui:
+
+  - **(c)** Ngāti Pūkenga:
+
+  - **(d)** Tapuika.
