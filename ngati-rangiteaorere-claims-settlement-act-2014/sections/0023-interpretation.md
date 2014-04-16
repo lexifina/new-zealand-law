@@ -1,0 +1,25 @@
+# Section 23: Interpretation
+
+In this subpart,—
+
+**protocol**—
+
+- **(a)** means each of the following protocols issued under section 24(1):
+
+  - **(i)** the conservation protocol:
+
+  - **(ii)** the Crown minerals protocol:
+
+  - **(iii)** the taonga tūturu protocol; and
+
+- **(b)** includes any amendments made under section 24(2)
+
+**responsible Minister** means,—
+
+- **(a)** for the conservation protocol, the Minister of Conservation:
+
+- **(b)** for the Crown minerals protocol, the Minister of Energy and Resources:
+
+- **(c)** for the taonga tūturu protocol, the Minister for Arts, Culture and Heritage:
+
+- **(d)** for any protocol, any other Minister of the Crown authorised by the Prime Minister to perform duties and exercise powers and rights in relation to it.
