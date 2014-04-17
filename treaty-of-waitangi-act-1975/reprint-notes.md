@@ -19,6 +19,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tapuika Claims Settlement Act 2014 (2014 No 15): section 16
+
+Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14): section 17
+
+Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13): section 17
+
+Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12): section 15
+
 Raukawa Claims Settlement Act 2014 (2014 No 7): section 16
 
 Waitaha Claims Settlement Act 2013 (2013 No 38): section 13

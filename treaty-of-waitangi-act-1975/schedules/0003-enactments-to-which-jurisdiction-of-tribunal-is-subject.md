@@ -8,6 +8,8 @@ Central North Island Forests Land Collective Settlement Act 2008, section 7
 
 Maraeroa A and B Blocks Claims Settlement Act 2012, section 14(4) and (5)
 
+Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, section 14(4) and (5)
+
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
@@ -29,6 +31,10 @@ Ngāti Mutunga Claims Settlement Act 2006, section 15(2) and (3)
 Ngāti Pāhauwera Treaty Claims Settlement Act 2012, section 14(4) and (5)
 
 Ngati Porou Claims Settlement Act 2012, section 13(4) and (5)
+
+Ngāti Rangiteaorere Claims Settlement Act 2014, section 16(4) and (5)
+
+Ngāti Rangiwewehi Claims Settlement Act 2014, section 16(4) and (5)
 
 Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4)
 
@@ -52,6 +58,8 @@ Raukawa Claims Settlement Act 2014, section 15(8) and (9)
 
 Rongowhakaata Claims Settlement Act 2012, section 15(4) and (5)
 
+Tapuika Claims Settlement Act 2014, section 15(4) and (5)
+
 Te Arawa Lakes Settlement Act 2006, section 15(4) and (5)
 
 Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
@@ -63,6 +71,14 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 17 April 2014, by section 16 of the Tapuika Claims Settlement Act 2014 (2014 No 15).
+
+> Schedule 3: amended, on 17 April 2014, by section 17 of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
+
+> Schedule 3: amended, on 17 April 2014, by section 17 of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
+
+> Schedule 3: amended, on 17 April 2014, by section 15 of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
 
 > Schedule 3: amended, on 20 March 2014, by section 16 of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 
