@@ -1,0 +1,25 @@
+# Section 191: Assignment of rights and obligations under this subpart
+
+- **(1)** Subsection (3) applies if an RFR holder—
+
+  - **(a)** assigns the RFR holder's rights and obligations under this subpart to 1 or more persons in accordance with the RFR holder's constitutional documents; and
+
+  - **(b)** has given the notices required by subsection (2).
+
+- **(2)** Notices must be given to each RFR landowner—
+
+  - **(a)** stating that the RFR holder's rights and obligations under this subpart are being assigned under this section; and
+
+  - **(b)** specifying the date of the assignment; and
+
+  - **(c)** specifying the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
+
+  - **(d)** specifying the street address, postal address, or fax number for notices to the assignees.
+
+- **(3)** This subpart and Schedule 4 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees of the relevant offer trust, with all necessary modifications.
+
+- **(4)** In this section, **RFR holder** means the 1 or more persons who have the rights and obligations of the trustees of an offer trust under this subpart, either because—
+
+  - **(a)** they are the trustees of the offer trust; or
+
+  - **(b)** they have previously been assigned those rights and obligations under this section.

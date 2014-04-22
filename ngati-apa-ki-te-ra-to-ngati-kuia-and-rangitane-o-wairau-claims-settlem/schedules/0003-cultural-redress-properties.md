@@ -1,0 +1,44 @@
+# Schedule 3: Cultural redress properties
+
+*Made under ss 72, 98, 100*
+
+### Sites that vest in fee simple
+
+| *Name of site* |  | *Description* |  | *Interests* |
+| --- | --- | --- | --- | --- |
+| St Arnaud |  | *Nelson Land District—Tasman District*0.1000 hectare, more or less, being Section 1 SO 426794. Part *Gazette* notice 337629.1. |  |  |
+| Te Tai Tapu (Tombstone) |  | *Nelson Land District—Tasman District*10.7419 hectares, more or less, being Section 2 SO 426795. Part computer freehold register NL7B/167. |  | Together with a right of way easement created by transfer 193282.2.Together with a right of way easement created by transfer 20989. |
+| Port Gore |  | *Marlborough Land District—Marlborough District*1.5000 hectares, more or less, being Section 1 SO 430551. Part computer freehold register MB55/62. |  | Together with a right of way easement created by transfer 114811.Together with a right of way easement created by transfer 162935.Subject to an unregistered grazing licence with concession number LAN 009C to D J and R S Drake. |
+| Titiraukawa (Pelorus Bridge) |  | *Marlborough Land District—Marlborough District*5.0055 hectares, more or less, being Section 1 SO 427361. All Proclamation 778 and part computer freehold register MB50/234. |  | Subject to the right of way easement referred to in section 76(3)(a).Subject to the easement in gross for a right to convey water referred to in section 76(3)(b).Subject to an easement in gross for a right to convey electricity, in favour of Transpower New Zealand Limited, created by deed of easement 8515093.1.Subject to an unregistered grazing licence with concession number PAC 10–01–056 to P E, R J, and J P Bryant. |
+|  |  |  |  | Together with water rights and incidental rights created by transfer 22889 (which affects former Part Section 63 Block VIII Heringa Survey District). |
+| Ngā Tai Whakaū (Kawai, World's End) |  | *Marlborough Land District—Marlborough District*1.6921 hectares, more or less, being Sections 1, 2, 3, and 4 SO 427401. Part *Gazette* 1923, p 1859. |  |  |
+| Waimea Pā (Appleby School) |  | *Nelson Land District—Tasman District*0.3946 hectares, more or less, being Lot 1 DP 1989. All computer freehold register 530444.0.2023 hectares, more or less, being Lot 2 DP 1989. All computer freehold register NL67/233.0.2023 hectares, more or less, being Part Section 10 Waimea West District as defined on DP 4494. All computer freehold register NL112/19.0.6100 hectares, more or less, being Section 1 SO 10170. All Proclamation 73043. |  | Subject to the lease to the Crown referred to in section 78(2). |
+| Te Hora (Canvastown School) |  | *Marlborough Land District—Marlborough District*1.6125 hectares, more or less, being Section 1 SO 426938. Part *Gazette* 1897, p 8. |  | Subject to the lease to the Crown referred to in section 79(5). |
+| Picton Recreation Reserve |  | *Marlborough Land District—Marlborough District*0.2090 hectares, more or less, being Section 1 SO 427071. Part *Gazette* 1887, p 578. |  |  |
+| Tuamatene Marae, Grovetown |  | *Marlborough Land District—Marlborough District*0.3907 hectares, more or less, being Section 1 SO 6002. All computer freehold register MB4D/1109. |  | Subject to *Gazette* notice 84820 declaring adjoining State Highway 1 to be a limited access road. |
+| Rārangi |  | *Marlborough Land District—Marlborough District*0.2500 hectares, more or less, being Section 2 SO 426990. Part transfer 123115. |  |  |
+| Wairau Lagoons (reinterment) |  | *Marlborough Land District—Marlborough District*2.0165 hectares, more or less, being Sections 1 and 2 SO 437606. Part *Gazette* 1994, p 2481. |  | Subject to an unregistered guiding concession with concession number NM–26404–GUI to Driftwood Ecotours Limited. |
+
+### Site that vests in fee simple subject to conservation covenant
+
+| *Name of site* |  | *Description* |  | *Interests* |
+| --- | --- | --- | --- | --- |
+| Tītīrangi Bay site |  | *Marlborough Land District—Marlborough District* 1.2471 hectares, more or less, being Section 1 SO 433149. Part computer freehold register MB55/62. |  | Together with the right of way easement referred to in section 84(3).Subject to the conservation covenant referred to in section 84(5).Together with a right of way easement created by transfer 114811.Together with a right of way easement created by transfer 162935. |
+
+### Sites that vest in fee simple to be administered as reserves
+
+| *Name of site* |  | *Description* |  | *Interests* |
+| --- | --- | --- | --- | --- |
+| Aorere Scenic Reserve |  | *Nelson Land District—Tasman District*17.6370 hectares, more or less, being Lot 11 DP 14875. Part computer freehold register NL9C/1364. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977.Subject to the resolution under section 321(3)(b) of the Local Government Act 1974 in document 314247.3.Subject to section 308(4) of the Local Government Act 1974.Subject to section 3 of the Petroleum Act 1937.Subject to section 8 of the Atomic Energy Act 1945.Subject to section 3 of the Geothermal Energy Act 1953.Subject to sections 6 and 8 of the Mining Act 1971.Subject to sections 5 and 261 of the Coal Mines Act 1979. |
+| Cullen Point (Havelock) |  | *Marlborough Land District—Marlborough District*3.3560 hectares, more or less, being Section 1 SO 429494. Part computer freehold register MB38/278. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977. |
+| Moenui |  | *Marlborough Land District—Marlborough District*0.2327 hectares, more or less, being Lot 24 DP 2198. All computer freehold register MB3D/1218. |  | Recreation reserve subject to section 17 of the Reserves Act 1977.Subject to the right of way easement in gross referred to in section 87(5)(a).Subject to the easement in gross for a right to convey water referred to in section 87(5)(b).Subject to the easement in gross for a right to convey electricity referred to in section 87(5)(c). |
+|  |  |  |  |  |
+| Tarakaipa Island urupā |  | *Marlborough Land District—Marlborough District*1.1640 hectares, more or less, being Section 1 SO 429304. Part *Gazette* notice 132289.1. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977. |
+| Te Pokohiwi |  | *Marlborough Land District—Marlborough District*10.6140 hectares, more or less, being Section 3 SO 437606. Part *Gazette* 1994, p 2481. |  | Historic reserve subject to section 18 of the Reserves Act 1977.Subject to any unregistered access agreement granted under section 89.Subject to the right of way easement in gross referred to in section 90(5).Subject to an unregistered guiding concession with concession number NM–26404–GUI to Driftwood Ecotours Limited. |
+| Waikutakuta / Robin Hood Bay |  | *Marlborough Land District—Marlborough District*2.0769 hectares, more or less, being Section 1 SO 428338. All computer freehold register MB3E/912 and part computer freehold register MB5A/271. |  | Recreation reserve subject to section 17 of the Reserves Act 1977.Subject to an easement in gross for a right to convey electricity and telecommunications in favour of Transpower New Zealand Limited with concession number NM–28568–TEL, registered as deed of easement 9021918.1.The following affect the part formerly held in computer freehold register MB5A/271:Subject to section 3 of the Petroleum Act 1937.Subject to section 8 of the Atomic Energy Act 1945.Subject to section 3 of the Geothermal Energy Act 1953.Subject to sections 6 and 8 of the Mining Act 1971.Subject to sections 5 and 261 of the Coal Mines Act 1979. |
+| Ngākuta Bay |  | *Marlborough Land District—Marlborough District*0.0667 hectares, more or less, being Section 1 SO 428892. Part *Gazette* notice 69676. |  | Recreation reserve subject to section 17 of the Reserves Act 1977. |
+| Momorangi |  | *Marlborough Land District—Marlborough District*0.1770 hectares, more or less, being Lot 2 DP 1557. Part *Gazette* 1982, p 3016. |  | Recreation reserve subject to section 17 of the Reserves Act 1977. |
+| Endeavour Inlet site |  | *Marlborough Land District—Marlborough District*1.1923 hectares, more or less, being Section 1 SO 428870. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977. |
+| Mātangi Āwhio (Nelson) |  | *Nelson Land District—Nelson City*0.2061 hectares, more or less, being Section 1212 City of Nelson. All *Gazette* 1952, p 1290. |  | Recreation reserve subject to section 17 of the Reserves Act 1977. |
+| Pukatea / Whites Bay |  | *Marlborough Land District—Marlborough District*1.3160 hectares, more or less, being Section 1 SO 429266. Part *Gazette* notice 30056 and part *Gazette* notice 54787. |  | Recreation reserve subject to section 17 of the Reserves Act 1977. |
+| Horahora-kākahu |  | *Marlborough Land District—Marlborough District*2.3470 hectares, more or less, being Section 1 SO 447529. All *Gazette* 1913, p 2821. |  | Historic reserve subject to section 18 of the Reserves Act 1977. |
