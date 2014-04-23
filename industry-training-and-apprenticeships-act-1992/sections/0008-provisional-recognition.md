@@ -1,22 +1,29 @@
 # Section 8: Provisional recognition
 
-- **(1)** Notwithstanding section 6, if not satisfied that an organisation seeking recognition meets all the requirements of that section, but satisfied that—
+- **(1)** The Minister may, by notice in the *Gazette*, grant provisional recognition to an industry training organisation that does not satisfy the matters described in section 5(3)﻿(c).
 
-  - **(a)** by taking certain actions the organisation will be able to meet all those requirements; and
+- **(2)** Before granting provisional recognition, the Minister must be satisfied that—
 
-  - **(b)** in all the circumstances, it is appropriate that in the meantime the Commission should be able to fund the organisation,—
+  - **(a)** the organisation has, or will have, the skill and knowledge to be able to carry out the core activities of an industry training organisation under section 11B(1)﻿(a); and
 
-  the Minister may, by written notice to the organisation, provisionally recognise it.
+  - **(b)** if the applicant completes the actions specified in the *Gazette*notice, the applicant will satisfy the Minister that it should be recognised under section 5(1); and
 
-- **(2)** The notice shall specify—
+  - **(c)** in all the circumstances, it is appropriate that the Commission should be able to fund the applicant via a plan.
 
-  - **(a)** the actions the organisation should take to meet the requirements of section 6; and
+- **(3)** A *Gazette* notice under subsection (1) must specify—
 
-  - **(b)** the period (not exceeding 3 years) from the date of the notice for which provisional recognition has been granted.
+  - **(a)** the name of the organisation; and
+
+  - **(b)** the specified industry; and
+
+  - **(c)** any conditions of recognition; and
+
+  - **(d)** that the applicant has been granted provisional recognition; and
+
+  - **(e)** the actions that the applicant must take in order to satisfy the Minister that it should be recognised under section 5(1); and
+
+  - **(f)** the period (not exceeding 3 years) for which provisional recognition has been granted.
 
 ## History
 
-- Section 8(1): amended, on 1 January 2004, by section 8(1) of the Industry Training Amendment Act 2002 (2002 No 51).
-- Section 8(1): amended, on 1 January 2004, by section 8(3) of the Industry Training Amendment Act 2002 (2002 No 51).
-- Section 8(1)(b): amended, on 1 January 2004, by section 8(2) of the Industry Training Amendment Act 2002 (2002 No 51).
-- Section 8(1)(b): amended, on 1 January 2003, by section 20 of the Industry Training Amendment Act 2002 (2002 No 51).
+- Section 8: replaced, on 23 April 2014, by section 11 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).

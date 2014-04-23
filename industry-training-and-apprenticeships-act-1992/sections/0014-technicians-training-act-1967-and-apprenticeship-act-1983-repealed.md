@@ -1,7 +1,7 @@
 # Section 14: Technicians Training Act 1967 and Apprenticeship Act 1983 repealed
 
-- **(1)** The Technicians Training Act 1967 and the Apprenticeship Act 1983 are hereby repealed.
+*[repealed]*
 
-- **(2)** The enactments specified in Schedule 1 are hereby consequentially repealed.
+## History
 
-- **(3)** The Orders in Council specified in Schedule 3 are hereby consequentially revoked.
+- Section 14: repealed, on 23 April 2014, by section 18 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).

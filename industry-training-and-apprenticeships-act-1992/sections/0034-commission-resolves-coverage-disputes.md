@@ -1,6 +1,6 @@
 # Section 34: Commission resolves coverage disputes
 
-If the returning officer is notified by a person under section 33(2)(d) that the person wishes to raise a coverage dispute, the returning officer must refer that issue to the Commission for determination in accordance with section 49.
+If the returning officer is notified by a person under section 33(2)﻿(d) that the person wishes to raise a coverage dispute, the returning officer must refer that issue to the Commission for determination in accordance with section 49.
 
 ## History
 

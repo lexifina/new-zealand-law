@@ -25,4 +25,4 @@
 ## History
 
 - Section 46: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
-- Section 46(1)(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 46(1)﻿(a): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

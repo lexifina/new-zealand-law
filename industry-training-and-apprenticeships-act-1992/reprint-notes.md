@@ -1,10 +1,10 @@
-# Industry Training Act 1992: reprint notes
+# Industry Training and Apprenticeships Act 1992: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Industry Training Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Industry Training and Apprenticeships Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Industry Training and Apprenticeships Amendment Act 2014
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Legislation Act 2012 (2012 No 119): section 77(3)
@@ -30,5 +32,3 @@ Insolvency Act 2006 (2006 No 55): section 445
 Industry Training Amendment Act 2002 (2002 No 51)
 
 Employment Relations Act 2000 (2000 No 24): section 240
-
-Industry Training Amendment Act 1993 (1993 No 52)

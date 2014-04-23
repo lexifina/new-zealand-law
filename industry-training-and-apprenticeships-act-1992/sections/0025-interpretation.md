@@ -2,7 +2,7 @@
 
 For the purposes of this Part,—
 
-**ballot** means a ballot under section 27(1)(a)
+**ballot** means a ballot under section 27(1)﻿(a)
 
 **closing date** means the date, specified in the ballot paper under section 36(b), by which ballot papers must be returned
 

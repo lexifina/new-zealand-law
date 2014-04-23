@@ -11,4 +11,4 @@
 ## History
 
 - Section 52: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
-- Section 52(1)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 52(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
