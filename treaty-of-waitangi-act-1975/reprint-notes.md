@@ -19,6 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20): section 26
+
+Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19): section 23
+
+Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17): section 17
+
 Tapuika Claims Settlement Act 2014 (2014 No 15): section 16
 
 Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14): section 17

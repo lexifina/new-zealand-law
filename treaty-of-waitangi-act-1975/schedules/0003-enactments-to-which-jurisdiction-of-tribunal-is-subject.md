@@ -16,9 +16,13 @@ Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
 
 Ngai Tāmanuhiri Claims Settlement Act 2012, section 13(4) and (5)
 
+Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014, section 22(4) and (5)
+
 Ngāti Apa (North Island) Claims Settlement Act 2010, section 13(3) and (4)
 
 Ngāti Awa Claims Settlement Act 2005, section 15(3) and (4)
+
+Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, section 25(4) and (5)
 
 Ngāti Mākino Claims Settlement Act 2012, section 11(4) and (5)
 
@@ -39,6 +43,8 @@ Ngāti Rangiwewehi Claims Settlement Act 2014, section 16(4) and (5)
 Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4)
 
 Ngati Tama Claims Settlement Act 2003, section 12(3) and (4)
+
+Ngati Toa Rangatira Claims Settlement Act 2014, section 16(4) and (5)
 
 Ngāti Tūrangitukua Claims Settlement Act 1999, section 9(3) and (4)
 
@@ -71,6 +77,12 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 23 April 2014, by section 26 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
+
+> Schedule 3: amended, on 23 April 2014, by section 23 of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19).
+
+> Schedule 3: amended, on 23 April 2014, by section 17 of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 
 > Schedule 3: amended, on 17 April 2014, by section 16 of the Tapuika Claims Settlement Act 2014 (2014 No 15).
 
