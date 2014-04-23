@@ -12,7 +12,7 @@
 
   - **(d)** refuse the request.
 
-- **(3)** The RUC collector may refuse a request for an instalment arrangement under subsection (2)(d) if the RUC collector is satisfied on reasonable grounds that—
+- **(3)** The RUC collector may refuse a request for an instalment arrangement under subsection (2)﻿(d) if the RUC collector is satisfied on reasonable grounds that—
 
   - **(a)** entering into an instalment arrangement would not maximise the recovery of unpaid road user charges from the person; or
 
@@ -36,4 +36,4 @@
 
 - **(6)** A person who has entered into an instalment arrangement with the RUC collector under subsection (1) may request a renegotiation of the arrangement at any time and, if a request for renegotiation of the instalment arrangement is made, subsection (2) applies to that request.
 
-- **(7)** An interest charge may be applied to any payments made under an instalment arrangement entered into under this section at the rate determined under section 120E(1)(a) of the Tax Administration Act 1994.
+- **(7)** An interest charge may be applied to any payments made under an instalment arrangement entered into under this section at the rate determined under section 120E(1)﻿(a) of the Tax Administration Act 1994.

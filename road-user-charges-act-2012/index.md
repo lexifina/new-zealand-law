@@ -25,6 +25,7 @@
 - [Section 10: Reading of distance recorder must not exceed maximum reading](sections/0010-reading-of-distance-recorder-must-not-exceed-maximum-reading.md)
 - [Section 11: RUC vehicle must have RUC vehicle type and RUC weight](sections/0011-ruc-vehicle-must-have-ruc-vehicle-type-and-ruc-weight.md)
 - [Section 12: RUC vehicles issued with permit must have distance licence for RUC vehicle type H or additional licence](sections/0012-ruc-vehicles-issued-with-permit-must-have-distance-licence-for-ruc-veh.md)
+- [Section 12A: Agreement to pay road user charges in relation to combination of vehicles](sections/0012a-agreement-to-pay-road-user-charges-in-relation-to-combination-of-vehic.md)
 
 *Other offences relating to distance recorders*
 
@@ -37,7 +38,7 @@
 - [Section 16: Application must be accompanied by payment of road user charges](sections/0016-application-must-be-accompanied-by-payment-of-road-user-charges.md)
 - [Section 17: Issue of RUC licence](sections/0017-issue-of-ruc-licence.md)
 - [Section 18: Form of licence](sections/0018-form-of-licence.md)
-- [Section 19: Display of RUC licence](sections/0019-display-of-ruc-licence.md)
+- [Section 19: Display or carriage of RUC licence](sections/0019-display-or-carriage-of-ruc-licence.md)
 - [Section 20: Proof of purchase if RUC licence issued but not received by operator](sections/0020-proof-of-purchase-if-ruc-licence-issued-but-not-received-by-operator.md)
 - [Section 21: RUC licence must be produced on demand](sections/0021-ruc-licence-must-be-produced-on-demand.md)
 - [Section 22: Current distance licence to be provided to person who acquires RUC vehicle](sections/0022-current-distance-licence-to-be-provided-to-person-who-acquires-ruc-veh.md)
@@ -75,6 +76,7 @@
 
 - [Section 37: Exemption of light electric RUC vehicles by Order in Council](sections/0037-exemption-of-light-electric-ruc-vehicles-by-order-in-council.md)
 - [Section 38: Exemption of RUC vehicles unsuitable for regular road use by Order in Council](sections/0038-exemption-of-ruc-vehicles-unsuitable-for-regular-road-use-by-order-in.md)
+- [Section 38A: Exemption of RUC vehicles not required to be registered](sections/0038a-exemption-of-ruc-vehicles-not-required-to-be-registered.md)
 
 *Exemptions granted by RUC collector*
 
@@ -123,7 +125,7 @@
 *Penalties*
 
 - [Section 56: Penalty for failure to pay after assessment](sections/0056-penalty-for-failure-to-pay-after-assessment.md)
-- [Section 57: Penalty for failure to pay after receipt of notice under section 55(5)(a)](sections/0057-penalty-for-failure-to-pay-after-receipt-of-notice-under-section-55-5.md)
+- [Section 57: Penalty for failure to pay after receipt of notice under section 55(5)﻿(a)](sections/0057-penalty-for-failure-to-pay-after-receipt-of-notice-under-section-55-5.md)
 - [Section 58: Penalty for failure to pay after issue of amended assessment or new assessment](sections/0058-penalty-for-failure-to-pay-after-issue-of-amended-assessment-or-new-as.md)
 - [Section 59: RUC collector may cancel penalty](sections/0059-ruc-collector-may-cancel-penalty.md)
 
@@ -149,14 +151,14 @@
 
 #### Subpart 2: Appeal against review of assessment
 
-- [Section 68: Appeal to District Court against notice issued under section 55(5)(a)](sections/0068-appeal-to-district-court-against-notice-issued-under-section-55-5-a.md)
+- [Section 68: Appeal to District Court against notice issued under section 55(5)﻿(a)](sections/0068-appeal-to-district-court-against-notice-issued-under-section-55-5-a.md)
 - [Section 69: Procedure for appeal](sections/0069-procedure-for-appeal.md)
 
 *Further appeals*
 
 - [Section 70: Appeal to High Court on question of law](sections/0070-appeal-to-high-court-on-question-of-law.md)
 - [Section 71: Further appeals to Court of Appeal or Supreme Court](sections/0071-further-appeals-to-court-of-appeal-or-supreme-court.md)
-- [Section 72: Notice issued under section 55(5)(a) to continue in force pending appeal](sections/0072-notice-issued-under-section-55-5-a-to-continue-in-force-pending-appeal.md)
+- [Section 72: Notice issued under section 55(5)﻿(a) to continue in force pending appeal](sections/0072-notice-issued-under-section-55-5-a-to-continue-in-force-pending-appeal.md)
 - [Section 73: Obligation to pay penalty not suspended by appeal](sections/0073-obligation-to-pay-penalty-not-suspended-by-appeal.md)
 - [Section 74: RUC collector must refund overpayment of road user charges](sections/0074-ruc-collector-must-refund-overpayment-of-road-user-charges.md)
 
@@ -179,7 +181,7 @@
 *Search warrants*
 
 - [Section 79: Power to issue search warrant in respect of alleged offence](sections/0079-power-to-issue-search-warrant-in-respect-of-alleged-offence.md)
-- [Section 80: Offence relating to disclosing information acquired during inspection or search](sections/0080-offence-relating-to-disclosing-information-acquired-during-inspection.md)
+- [Section 80: Offence relating to disclosing information acquired during inspection](sections/0080-offence-relating-to-disclosing-information-acquired-during-inspection.md)
 
 *Infringement offences*
 
@@ -190,6 +192,8 @@
 
 #### Subpart 2: Other matters
 
+> Heading: inserted, on 23 April 2014, by section 15 of the Road User Charges Amendment Act 2014 (2014 No 23).
+
 
 *Regulations*
 
@@ -199,6 +203,11 @@
 - [Section 88: Regulations relating to administration fees](sections/0088-regulations-relating-to-administration-fees.md)
 - [Section 89: Other regulations](sections/0089-other-regulations.md)
 - [Section 90: Transitional regulations](sections/0090-transitional-regulations.md)
+
+*RUC collector specifying rates of road user charges*
+
+- [Section 90A: RUC collector may, in certain cases, specify rate of road user charges](sections/0090a-ruc-collector-may-in-certain-cases-specify-rate-of-road-user-charges.md)
+- [Section 90B: RUC collector to issue assessment for vehicles in respect of which rate specified under section 90A](sections/0090b-ruc-collector-to-issue-assessment-for-vehicles-in-respect-of-which-rat.md)
 
 *Delegations*
 

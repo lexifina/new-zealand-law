@@ -24,6 +24,6 @@
 
   - **(c)** may be varied or revoked by the RUC collector by notice in writing to the electronic system provider concerned.
 
-- **(4)** The RUC collector may, by notice in the *Gazette*, issue a code of practice to assist electronic system providers in complying with the requirement in subsection (2)(b)(i) for an electronic distance recorder to be fit for the purpose.
+- **(4)** The RUC collector may, by notice in the *Gazette*, issue a code of practice to assist electronic system providers in complying with the requirement in subsection (2)﻿(b)﻿(i) for an electronic distance recorder to be fit for the purpose.
 
 - **(5)** If a code of practice is issued under subsection (4), the RUC collector must make a copy of the code of practice available on an Internet site maintained by, or on behalf of, the RUC collector.

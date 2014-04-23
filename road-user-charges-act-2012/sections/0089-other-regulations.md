@@ -20,7 +20,7 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 ### Display of RUC licence
 
-- **(g)** specifying requirements for the display of a licence, including specifying different display requirements for different classes of RUC vehicle or different types or forms of licence:
+- **(g)** specifying requirements for the display or carriage of a licence, including specifying different display or carriage requirements for different classes of RUC vehicle or different types or forms of licence:
 
 ### Payments
 
@@ -38,7 +38,7 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 - **(l)** prescribing or specifying, in relation to exemptions that may be granted under section 40,—
 
-  - **(i)** 1 or more classes of light RUC vehicles for which an exemption may be granted:
+  - **(i)** that an exemption may be granted for any light RUC vehicle or for 1 or more classes of light RUC vehicles as specified in the regulations:
 
   - **(ii)** any other criteria that a light RUC vehicle must satisfy in order for the vehicle to qualify for an exemption:
 
@@ -85,3 +85,9 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 ### General
 
 - **(r)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+## History
+
+- Section 89(g): amended, on 23 April 2014, by section 14(1)﻿(a) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 89(g): amended, on 23 April 2014, by section 14(1)﻿(b) of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 89(l)﻿(i): replaced, on 23 April 2014, by section 14(2) of the Road User Charges Amendment Act 2014 (2014 No 23).

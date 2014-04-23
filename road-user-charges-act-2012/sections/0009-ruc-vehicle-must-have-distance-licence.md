@@ -26,8 +26,23 @@
 
   - **(b)** operates a heavy RUC vehicle where the distance licence issued for the vehicle has expired in accordance with this Act.
 
+- **(4A)** For the purposes of subsection (4), a person has a reasonable excuse if—
+
+  - **(a)** a RUC licence is displayed or carried on the RUC vehicle concerned; and
+
+  - **(b)** the RUC licence is not the correct licence for the vehicle's RUC vehicle type and RUC weight; but
+
+  - **(c)** having regard to the RUC licence displayed or carried, sufficient payment has been made to cover the RUC charges that applied to the vehicle at the time of the offence.
+
+- **(4B)** Subsection (4A) does not limit what constitutes a reasonable excuse for the purposes of subsection (4).
+
 - **(5)** A person who commits an offence against subsection (4) is liable on conviction,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $3,000:
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $15,000.
+
+## History
+
+- Section 9(4A): inserted, on 23 April 2014, by section 4 of the Road User Charges Amendment Act 2014 (2014 No 23).
+- Section 9(4B): inserted, on 23 April 2014, by section 4 of the Road User Charges Amendment Act 2014 (2014 No 23).

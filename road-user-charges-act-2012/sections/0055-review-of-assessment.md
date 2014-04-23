@@ -20,7 +20,7 @@
 
 - **(3)** If the RUC collector receives an application for a review, the RUC collector must, within 3 working days of receiving the application, confirm receipt of the application and specify the date on which the application was received.
 
-- **(4)** The RUC collector must, within 20 working days of receiving an application for a review (or any longer period that the RUC collector considers to be necessary or appropriate), arrange for an appropriately qualified independent person to review the assessment within a time specified by the RUC collector, taking into account any evidence provided under subsection (2)(e) by the applicant.
+- **(4)** The RUC collector must, within 20 working days of receiving an application for a review (or any longer period that the RUC collector considers to be necessary or appropriate), arrange for an appropriately qualified independent person to review the assessment within a time specified by the RUC collector, taking into account any evidence provided under subsection (2)﻿(e) by the applicant.
 
 - **(5)** If, following a review under subsection (4), the RUC collector—
 
@@ -28,4 +28,4 @@
 
   - **(b)** increases the amount of the original assessment of unpaid road user charges, the RUC collector must issue a new assessment under section 53(1) to the owner or operator of the RUC vehicle.
 
-- **(6)** For the purposes of subsection (5)(b), the new assessment must be calculated using the rate of road user charges in force on the date on which the original assessment was issued.
+- **(6)** For the purposes of subsection (5)﻿(b), the new assessment must be calculated using the rate of road user charges in force on the date on which the original assessment was issued.

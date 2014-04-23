@@ -10,7 +10,7 @@
 
   - **(c)** remove the records or other information if the RUC collector is satisfied that it is impracticable to copy the records or other information at the place of inspection.
 
-- **(3)** If the RUC collector removes any records or other information under subsection (2)(c), the RUC collector must—
+- **(3)** If the RUC collector removes any records or other information under subsection (2)﻿(c), the RUC collector must—
 
   - **(a)** issue a receipt for the records or other information to the person from whom the records or other information was taken; and
 

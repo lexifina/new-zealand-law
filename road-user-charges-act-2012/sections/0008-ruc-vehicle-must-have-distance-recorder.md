@@ -18,7 +18,7 @@
 
     - **(ii)** accurately records the distance travelled by the RUC vehicle at all times.
 
-- **(3)** However, in the case of a heavy RUC vehicle that is not fitted with an electronic distance recorder under subsection (2)(a), the RUC collector may dispense with the requirement for the vehicle to be fitted with a hubodometer under subsection (2)(b), if the RUC collector is satisfied that—
+- **(3)** However, in the case of a heavy RUC vehicle that is not fitted with an electronic distance recorder under subsection (2)﻿(a), the RUC collector may dispense with the requirement for the vehicle to be fitted with a hubodometer under subsection (2)﻿(b), if the RUC collector is satisfied that—
 
   - **(a)** because of the construction of the heavy RUC vehicle it is impracticable to affix a hubodometer to the vehicle; and
 

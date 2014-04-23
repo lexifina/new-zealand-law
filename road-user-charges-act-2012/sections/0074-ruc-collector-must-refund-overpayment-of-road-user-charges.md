@@ -1,6 +1,6 @@
 # Section 74: RUC collector must refund overpayment of road user charges
 
-- **(1)** If a person has received a notice under section 55(5)(a) that reduces or cancels the person's liability for unpaid road user charges or the person is successful in an appeal under section 68, 70, or 71, the RUC collector must refund to the person—
+- **(1)** If a person has received a notice under section 55(5)﻿(a) that reduces or cancels the person's liability for unpaid road user charges or the person is successful in an appeal under section 68, 70, or 71, the RUC collector must refund to the person—
 
   - **(a)** any amount of road user charges that the person has paid but was not required to pay (an **overpayment**); and
 

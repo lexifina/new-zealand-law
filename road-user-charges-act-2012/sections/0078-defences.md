@@ -12,7 +12,7 @@
 
 - **(2)** For the purposes of subsection (1), a lifting axle is an axle that is fitted with a device to alter the distribution of weight between the axles of a heavy RUC vehicle.
 
-- **(3)** It is a defence in proceedings for an offence of operating a RUC vehicle without a properly working distance recorder under section 8(5)(a) or 13(1)(a) if the defendant proves that—
+- **(3)** It is a defence in proceedings for an offence of operating a RUC vehicle without a properly working distance recorder under section 8(5)﻿(a) or 13(1)﻿(a) if the defendant proves that—
 
   - **(a)** a distance recorder was fitted to the RUC vehicle at the time; and
 

@@ -4,9 +4,9 @@
 
   - **(a)** has been issued with—
 
-    - **(i)** an amended assessment for unpaid road user charges as provided in section 54(2)(b); or
+    - **(i)** an amended assessment for unpaid road user charges as provided in section 54(2)﻿(b); or
 
-    - **(ii)** a new assessment for unpaid road user charges following a review as provided in section 55(5)(b); and
+    - **(ii)** a new assessment for unpaid road user charges following a review as provided in section 55(5)﻿(b); and
 
   - **(b)** fails to pay the amount of unpaid road user charges specified in the amended assessment or new assessment (as the case may be).
 

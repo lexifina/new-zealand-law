@@ -24,7 +24,7 @@
 
   - **(c)** the right to seek a review of the assessment under section 55.
 
-- **(4)** For the purposes of subsection (3)(b), the assessment must be calculated using the rate of road user charges in force on the date on which the assessment is issued.
+- **(4)** For the purposes of subsection (3)﻿(b), the assessment must be calculated using the rate of road user charges in force on the date on which the assessment is issued.
 
 - **(5)** The owner or operator of a RUC vehicle who is issued with an assessment must—
 

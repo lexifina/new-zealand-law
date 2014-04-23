@@ -6,7 +6,7 @@
 
   - **(a)** be made in the form approved by the RUC collector for the purpose; and
 
-  - **(b)** contain any information required by the terms and conditions of the electronic system provider's approval under section 43(3)(b).
+  - **(b)** contain any information required by the terms and conditions of the electronic system provider's approval under section 43(3)﻿(b).
 
 - **(3)** If an electronic system provider has made a report to the RUC collector under subsection (1), the electronic system provider must not disclose to any person other than the RUC collector—
 

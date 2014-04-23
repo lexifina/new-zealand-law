@@ -14,7 +14,7 @@
 
 - **(2)** The holder of the RUC licence may surrender the licence to the RUC collector.
 
-- **(3)** The RUC collector must, as soon as practicable after a licence has been surrendered under subsection (2), refund (or cause to be refunded) to the holder of the licence the amount of road user charges paid for the licence calculated in accordance with the following formula:
+- **(3)** The RUC collector must, as soon as practicable after being satisfied that subsection (1) applies in relation to a RUC licence, refund (or cause to be refunded) to the holder of the licence the amount of road user charges paid for the licence calculated in accordance with the following formula:
 
 > (a − b) × c = d
 
@@ -27,3 +27,7 @@
   - **(c)** is the road user charges per kilometre rate at the time the licence was purchased
 
   - **(d)** is the amount of the refund.
+
+## History
+
+- Section 32(3): amended, on 23 April 2014, by section 8 of the Road User Charges Amendment Act 2014 (2014 No 23).

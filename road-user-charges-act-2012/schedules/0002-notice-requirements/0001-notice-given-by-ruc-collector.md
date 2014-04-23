@@ -28,4 +28,4 @@
 
     - **(iii)** to any other address, if the addressee has notified the RUC collector that the person accepts notices at that address.
 
-- **(4)** For the purposes of subclause (3)(d), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+- **(4)** For the purposes of subclause (3)﻿(d), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.

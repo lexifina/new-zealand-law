@@ -14,7 +14,7 @@
 
 - **(3)** However, subsection (2) does not apply if there is evidence that the RUC vehicle is registered under an appropriate alternative payment scheme.
 
-- **(4)** An additional licence specified in subsection (2)(b) must—
+- **(4)** An additional licence specified in subsection (2)﻿(b) must—
 
   - **(a)** cover the difference between—
 
@@ -24,7 +24,7 @@
 
   - **(b)** contain the information prescribed by regulations made under section 89 and be displayed in accordance with regulations made under that section.
 
-- **(5)** A person commits an offence if the person, without reasonable excuse, operates a RUC vehicle to which this section applies on a road without a distance licence specifically for RUC vehicle type H, or an additional licence, or without evidence of being registered under an alternative payment scheme (as the case may be).
+- **(5)** A person commits an offence if the person, without reasonable excuse, operates a RUC vehicle to which this section applies on a road without a distance licence specifically for RUC vehicle type H, or an additional licence, or in accordance with an agreement under section 12A, or without evidence of being registered under an alternative payment scheme (as the case may be).
 
 - **(6)** A person who commits an offence against subsection (5) is liable on conviction,—
 
@@ -34,4 +34,5 @@
 
 ## History
 
-- Section 12(4)(a)(i): replaced, on 5 December 2013, by section 5 of the Road User Charges Amendment Act 2013 (2013 No 130).
+- Section 12(4)﻿(a)﻿(i): replaced, on 5 December 2013, by section 5 of the Road User Charges Amendment Act 2013 (2013 No 130).
+- Section 12(5): amended, on 23 April 2014, by section 5 of the Road User Charges Amendment Act 2014 (2014 No 23).

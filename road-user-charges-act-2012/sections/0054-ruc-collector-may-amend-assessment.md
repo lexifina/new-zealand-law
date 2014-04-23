@@ -8,7 +8,7 @@
 
   - **(b)** imposing any fresh liability or increasing any existing liability for unpaid road user charges, the RUC collector must issue a new assessment under section 53(1) to the owner or operator liable to pay the unpaid road user charges.
 
-- **(3)** If an amended assessment has the effect of reducing or cancelling any liability of the owner or operator that has already been paid, the RUC collector must, within 5 working days of the date specified on the notice issued under subsection (2)(a), refund the difference between—
+- **(3)** If an amended assessment has the effect of reducing or cancelling any liability of the owner or operator that has already been paid, the RUC collector must, within 5 working days of the date specified on the notice issued under subsection (2)﻿(a), refund the difference between—
 
   - **(a)** the amount specified in the original assessment issued to the operator under section 53(1); and
 

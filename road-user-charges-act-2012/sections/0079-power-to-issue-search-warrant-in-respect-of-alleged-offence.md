@@ -1,21 +1,15 @@
 # Section 79: Power to issue search warrant in respect of alleged offence
 
-- **(1)** A search warrant may be issued in accordance with section 198 of the Summary Proceedings Act 1957 in relation to an alleged specified offence against this Act.
+- **(1)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) may issue a search warrant in relation to a place, vehicle, or other thing if, on application made by a constable in the manner provided in subpart 3 of Part 4 of that Act, he or she is satisfied that there are reasonable grounds—
 
-- **(2)** Subsection (1) applies even though the offence is not punishable by imprisonment.
+  - **(a)** to suspect that an offence has been, is being, or will be committed against this Act; and
 
-- **(3)** If a search warrant is issued under section 198 of the Summary Proceedings Act 1957, as provided for by subsection (1), the following provisions of that Act apply as far as they are applicable and with any necessary modifications:
+  - **(b)** to believe that the search will find evidential material in respect of the offence in the place, vehicle, or other thing.
 
-  - **(a)** section 198B (which relates to computer access assistance):
+- **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
-  - **(b)** section 199 (which relates to the disposal of things seized).
+- **(3)** Despite subsection (2), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
-- **(4)** It is declared that a person who, under section 199 of the Summary Proceedings Act 1957 (as applied by subsection (3)), has custody of any thing seized under a warrant provided for by subsection (1) may disclose any information contained in or derived from the thing only—
+## History
 
-  - **(a)** for the purposes of section 199 of that Act (as so applied); or
-
-  - **(b)** for the purposes of investigating or prosecuting an offence; or
-
-  - **(c)** for the purpose of an appeal or other application that relates to an offence; or
-
-  - **(d)** for the purposes of complying with any enactment or any order or direction of a court of competent jurisdiction.
+- Section 79: replaced, on 23 April 2014, by section 12 of the Road User Charges Amendment Act 2014 (2014 No 23).

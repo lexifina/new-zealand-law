@@ -6,11 +6,9 @@
 
 ### Canterbury Earthquake Recovery Act 2011 (2011 No 12)
 
-Section 71(3)(s): repeal and substitute:
+Section 71(3)﻿(s): repeal and substitute:
 
 - **(s)** the Road User Charges Act 2012:
-
-.
 
 ### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
@@ -38,9 +36,9 @@ Section 30ZH: insert after subsection (1):
 
 - **(1A)** Despite anything in subsection (1), if the logbook only contains entries for a light RUC vehicle (as defined in section 5(1) of the Road User Charges Act 2012), the driver must retain the logbook only for a period of 12 months.
 
-Section 113(1)(a): omit Road User Charges Act 1977 and substitute Road User Charges Act 2012.
+Section 113(1)﻿(a): omit Road User Charges Act 1977 and substitute Road User Charges Act 2012.
 
-Section 125(1)(c): omit Road User Charges Act 1977 and substitute Road User Charges Act 2012.
+Section 125(1)﻿(c): omit Road User Charges Act 1977 and substitute Road User Charges Act 2012.
 
 Section 146(1): omit Road User Charges Act 1977 and substitute Road User Charges Act 2012 (or any regulations made under that Act).
 
@@ -48,17 +46,15 @@ Section 147(1): omit Road User Charges Act 1977 and substitute Road User Charges
 
 Section 147(7): omit Road User Charges Act 1977 and substitute Road User Charges Act 2012 (or any regulations made under that Act).
 
-Section 167(1)(e)(iii): repeal.
+Section 167(1)﻿(e)﻿(iii): repeal.
 
-Section 168(1)(a): omit the Road User Charges Act 1977,.
+Section 168(1)﻿(a): omit the Road User Charges Act 1977,.
 
 Section 168(6): repeal.
 
-Section 208(1)(a): omit ; or and substitute : and add:
+Section 208(1)﻿(a): omit ; or and substitute : and add:
 
 - **(iv)** the Road User Charges Act 2012; or
-
-.
 
 Section 218(4): omit (other than rates of road user charges), which regulation is made under the Transport Act 1962, the Road User Charges Act 1977 and substitute under the Transport Act 1962.
 
@@ -84,7 +80,7 @@ Third column of item relating to New Zealand Transport Agency records in Schedul
 
 ### Sentencing Amendment Act 2011 (2011 No 47)
 
-Section 27(4): new section 137(3)(fb) of the Sentencing Act 2002: omit section 9 of the Road User Charges Act 1977 and substitute the Road User Charges Act 2012.
+Section 27(4): new section 137(3)﻿(fb) of the Sentencing Act 2002: omit section 9 of the Road User Charges Act 1977 and substitute the Road User Charges Act 2012.
 
 ### Summary Proceedings Act 1957 (1957 No 87)
 
@@ -94,7 +90,7 @@ Paragraph (a) of the definition of**traffic offence** in section 100A(1): omit R
 
 Section 10: paragraph (a) of the definition of**traffic offence** in new section 79(1) of the Summary Proceedings Act 1957: omit Road User Charges Act 1977 and substitute Road User Charges Act 2012.
 
-Section 32: new section 100R(1)(i) of the Summary Proceedings Act 1957: omit section 9 of the Road User Charges Act 1977 and substitute Road User Charges Act 2012.
+Section 32: new section 100R(1)﻿(i) of the Summary Proceedings Act 1957: omit section 9 of the Road User Charges Act 1977 and substitute Road User Charges Act 2012.
 
 ### Part 2: Amendments to regulations
 
@@ -109,11 +105,11 @@ Road User Charges Act 1977 and substitute Road User Charges Act 2012.
 
 ### Land Transport Rule: Vehicle Dimensions and Mass 2002
 
-Section 5.1(4)(b): omit Road User Charges Act 1977, have a current licence issued under that Act for the actual gross weight of the vehicle and substitute Road User Charges Act 2012, have a current licence issued under that Act (including any licence required by section 12 of that Act).
+Section 5.1(4)﻿(b): omit Road User Charges Act 1977, have a current licence issued under that Act for the actual gross weight of the vehicle and substitute Road User Charges Act 2012, have a current licence issued under that Act (including any licence required by section 12 of that Act).
 
-Section 5.2(7)(c): omit Road User Charges Act 1977, have a current licence issued under that Act for the actual gross weight of the vehicle and substitute Road User Charges Act 2012, have a current licence issued under that Act (including any licence required by section 12 of that Act).
+Section 5.2(7)﻿(c): omit Road User Charges Act 1977, have a current licence issued under that Act for the actual gross weight of the vehicle and substitute Road User Charges Act 2012, have a current licence issued under that Act (including any licence required by section 12 of that Act).
 
-Part B of Schedule 2: omit Ref. 5.1(1)(b) and substitute Ref. 5.2(6)(a).
+Part B of Schedule 2: omit Ref. 5.1(1)﻿(b) and substitute Ref. 5.2(6)﻿(a).
 
 ### Land Transport Rule: Work Time and Logbooks 2007
 

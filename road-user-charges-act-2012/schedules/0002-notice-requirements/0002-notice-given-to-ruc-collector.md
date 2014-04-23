@@ -16,4 +16,4 @@
 
   - **(c)** by post to the street address or post office box number for the office.
 
-- **(4)** For the purposes of subclause (3)(c), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+- **(4)** For the purposes of subclause (3)﻿(c), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
