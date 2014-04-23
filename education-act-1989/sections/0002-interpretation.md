@@ -34,7 +34,7 @@
 
   **hostel** means a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school
 
-  **industry training organisation** has the same meaning as in section 2 of the Industry Training Act 1992
+  **industry training organisation** has the same meaning as in section 2 of the Industry Training and Apprenticeships Act 1992
 
   **institution** has the same meaning as it has in section 159
 
@@ -104,7 +104,7 @@
 
   **student**, in relation to a school or institution, means a person enrolled at the school or institution
 
-  **tertiary component**, in relation to a secondary-tertiary programme, means the portion of the programme that consists of the participating student's apprenticeship training (as defined in section 5 of the Modern Apprenticeship Training Act 2000), or participation in tertiary education that—
+  **tertiary component**, in relation to a secondary-tertiary programme, means the portion of the programme that consists of the participating student's apprenticeship training (as defined in section 13C of the Industry Training and Apprenticeships Act 1992), or participation in tertiary education that—
 
   - **(a)** is provided by any 1 or more of the following:
 
@@ -163,6 +163,7 @@
 - Section 2(1) *government training establishment*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *hostel*: inserted, on 25 October 2001, by section 3 of the Education Standards Act 2001 (2001 No 88).
 - Section 2(1) *industry training organisation*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) *industry training organisation*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 2(1) *institution*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *intermediate school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *international student*: inserted, on 30 August 2011, by section 4(3) of the Education Amendment Act 2011 (2011 No 66).
@@ -188,6 +189,7 @@
 - Section 2(1) *sponsor*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) *State school*: amended, on 20 May 2010, by section 4(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(1) *tertiary component*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) *tertiary component*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 2(2): replaced, on 20 May 2010, by section 4(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(3): repealed, on 30 August 2011, by section 4(4) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(4): inserted, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

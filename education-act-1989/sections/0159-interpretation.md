@@ -80,7 +80,7 @@
 
   **grant**, in relation to an award, includes confer and issue
 
-  **industry training organisation** means a body corporate for the time being recognised under section 5 or section 8(1) of the Industry Training Act 1992
+  **industry training organisation** means a body corporate for the time being recognised under section 5 or section 8(1) of the Industry Training and Apprenticeships Act 1992
 
   **institution** means—
 
@@ -226,6 +226,7 @@
 - Section 159(1) *government training establishment*: replaced, on 25 June 1993, by section 13(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) *government training establishment* paragraph (a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 159(1) *industry training organisation*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *industry training organisation*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 159(1) *institution* paragraph (ba): inserted, on 1 January 2003, by section 7(4) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *international student*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *Minister*: replaced, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).

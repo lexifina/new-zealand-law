@@ -2,7 +2,7 @@
 
 - **(1)** An approved standard-setting body includes—
 
-  - **(a)** an industry training organisation within the meaning of the Industry Training Act 1992; and
+  - **(a)** an industry training organisation within the meaning of the Industry Training and Apprenticeships Act 1992; and
 
   - **(b)** the Ministry of Education; and
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 248B: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 248B(1)﻿(a): amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).

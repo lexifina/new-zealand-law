@@ -36,6 +36,10 @@
 
   - **(g)** prescribing the quality assurance requirements that must be met by providers of adult and community education:
 
+  - **(ga)** prescribing the amount of, or the method for determining, the annual registration fee required under section 11F of the Industry Training and Apprenticeships Act 1992, and when and how that fee is payable:
+
+  - **(gb)** prescribing quality assurance requirements for industry training organisations, including, without limitation, requirements relating to the matters described in section 13B of the Industry Training and Apprenticeships Act 1992:
+
   - **(h)** providing for the review, amendment, removal, or alteration of the status of qualifications and standards, including their components (including where amendments to titles occur, consequential amendments to programmes of study or training titles, accreditations, and consents to assess against standards):
 
   - **(i)** providing any special requirements for NCEA and other secondary school qualifications or awards for the purposes of the Qualifications Framework:
@@ -93,3 +97,5 @@
 ## History
 
 - Section 253: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 253(1)﻿(ga): inserted, on 23 April 2014, by section 25 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 253(1)﻿(gb): inserted, on 23 April 2014, by section 25 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
