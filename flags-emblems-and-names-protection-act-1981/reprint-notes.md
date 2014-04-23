@@ -9,7 +9,8 @@ This is a reprint of the Flags, Emblems, and Names Protection Act 1981 that inco
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -23,6 +24,9 @@ Flags, Emblems, and Names Protection Amendment Act 2013
 New Zealand International Convention Centre Act 2013 (2013 No 92): section 19
 
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 46
+
+Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96):
+Part 2
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

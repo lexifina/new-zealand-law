@@ -10,7 +10,7 @@
 | Cultural Property (Protection in Armed Conflict) Act 2012: section 36 |  | Distinctive emblem of the Convention for the Protection of Cultural Property in the Event of Armed Conflict |
 | Gambling Act 2003: section 267 |  | New Zealand Lotteries Commission |
 | Gambling Act 2003: section 268 |  | Golden Kiwi |
-| Geneva Conventions Act 1958: section 8 |  | Red Cross or Geneva CrossRed CrescentRed Lion and Sun |
+| Geneva Conventions Act 1958: section 8 |  | Red Cross or Geneva CrossRed CrescentRed CrystalRed Lion and Sun |
 | Housing Corporation Act 1974: section 43 |  | Housing New Zealand Corporation and Housing Corporation of New Zealand |
 | Local Government Act 1974: section 696 |  | Coats of arms of city, borough, county, district, town, regional, and united councils |
 | Museum of New Zealand Te Papa Tongarewa Act 1992: section 23 |  | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
@@ -48,6 +48,8 @@
 > Schedule 3 Gaming and Lotteries Act 1977: section 116: repealed, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 
 > Schedule 3 Gaming and Lotteries Act 1977: section 139: repealed, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+
+> Schedule 3 Geneva Conventions Act 1958: section 8: amended, on 23 April 2014, by section 14 of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 
 > Schedule 3 Housing Corporation Act 1974: section 43: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
