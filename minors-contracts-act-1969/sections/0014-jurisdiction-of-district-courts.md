@@ -14,8 +14,8 @@
 
 - Section 14 heading: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 14(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(1)(b): amended, on 1 July 1992, by section 19(1) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 14(1)(c): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(1)(c): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 14(1)﻿(b): amended, on 1 July 1992, by section 19(1) of the District Courts Amendment Act 1991 (1991 No 61).
+- Section 14(1)﻿(c): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 14(1)﻿(c): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 14(2): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 14(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

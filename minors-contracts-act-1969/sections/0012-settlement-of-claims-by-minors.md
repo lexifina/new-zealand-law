@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 12(1)(a): substituted, on 27 November 1970, by section 3(1) of the Minors' Contracts Amendment Act 1970 (1970 No 88).
-- Section 12(1)(b): amended, on 27 November 1970, by section 3(2) of the Minors' Contracts Amendment Act 1970 (1970 No 88).
+- Section 12(1)﻿(a): substituted, on 27 November 1970, by section 3(1) of the Minors' Contracts Amendment Act 1970 (1970 No 88).
+- Section 12(1)﻿(b): amended, on 27 November 1970, by section 3(2) of the Minors' Contracts Amendment Act 1970 (1970 No 88).
 - Section 12(4): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 12(4): amended (with effect on 1 January 1970), on 27 November 1970, by section 3(3) of the Minors' Contracts Amendment Act 1970 (1970 No 88).
 - Section 12(5): amended, on 26 April 2005, by section 7(1) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
@@ -51,8 +51,8 @@
 - Section 12(6): repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 12(7): amended, on 1 March 1989, by section 80 of the Disputes Tribunals Act 1988 (1988 No 110).
 - Section 12(7): amended, on 1 November 1976, by section 45 of the Small Claims Tribunals Act 1976 (1976 No 35).
-- Section 12(8)(b): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 12(8)(c): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 12(8)(c): amended, on 1 April 2011, by section 40 of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 12(8)(c): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 12(8)(d): added, on 1 April 2011, by section 40 of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 12(8)﻿(b): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(8)﻿(c): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 12(8)﻿(c): amended, on 1 April 2011, by section 40 of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 12(8)﻿(c): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 12(8)﻿(d): added, on 1 April 2011, by section 40 of the Employment Relations Amendment Act 2010 (2010 No 125).

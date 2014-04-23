@@ -23,8 +23,8 @@
 ## History
 
 - Section 14A: substituted, on 1 March 1989, by section 81 of the Disputes Tribunals Act 1988 (1988 No 110).
-- Section 14A(1)(b): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 14A(2)(a): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 14A(2)(b): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 14A(2)(c): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(1)﻿(b): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(2)﻿(a): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(2)﻿(b): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(2)﻿(c): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 14A(3): amended, on 1 August 2009, by section 8 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).

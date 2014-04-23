@@ -22,7 +22,7 @@
 
 - **(4)** Nothing in subsection (2) shall apply to—
 
-  - **(a)** any contract of apprenticeship to which the Industry Training Act 1992 applies; or
+  - **(a)**
 
   - **(b)** any indenture of apprenticeship to which section 29 of the Shipping and Seamen Act 1952 applies; or
 
@@ -39,9 +39,9 @@
 ## History
 
 - Section 5 heading: substituted, on 26 April 2005, by section 5(1) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
-- Section 5(1)(a): repealed, on 26 April 2005, by section 5(2) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
-- Section 5(1)(b): substituted, on 1 April 1986, by section 10 of the Insurance Law Reform Act 1985 (1985 No 117).
-- Section 5(4)(a): amended, on 1 July 1992, pursuant to section 14(1) of the Industry Training Act 1992 (1992 No 55).
-- Section 5(4)(c): amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
-- Section 5(4)(c): amended (with effect on 1 January 1970), on 8 November 1974, by section 2 of the Minors' Contracts Amendment Act 1974 (1974 No 107).
-- Section 5(5)(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 5(1)﻿(a): repealed, on 26 April 2005, by section 5(2) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
+- Section 5(1)﻿(b): substituted, on 1 April 1986, by section 10 of the Insurance Law Reform Act 1985 (1985 No 117).
+- Section 5(4)﻿(a): repealed, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 5(4)﻿(c): amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
+- Section 5(4)﻿(c): amended (with effect on 1 January 1970), on 8 November 1974, by section 2 of the Minors' Contracts Amendment Act 1974 (1974 No 107).
+- Section 5(5)﻿(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
