@@ -6,4 +6,8 @@
 
   - **(b)** in fixing any penalty other than imprisonment in respect of the offence, take that period of custody into account.
 
-- **(2)** Where the Minister of Justice is satisfied that a protected prisoner of war accused of an offence has been in custody in connection with that offence, while awaiting trial, in a place other than a camp or place in which protected prisoners of war are detained, for an aggregate period of not less than 3 months, that Minister may direct that the prisoner shall be transferred from that custody to the custody of an officer of the New Zealand armed forces and thereafter remain in military custody at a camp or place in which protected prisoners of war are detained, and be brought before the court at the time appointed for his trial.
+- **(2)** Where the Minister of Justice is satisfied that a protected prisoner of war accused of an offence has been in custody in connection with that offence, while awaiting trial, in a place other than a camp or place in which protected prisoners of war are detained, for an aggregate period of not less than 3 months, that Minister may direct that the prisoner shall be transferred from that custody to the custody of an officer of the New Zealand armed forces and thereafter remain in military custody at a camp or place in which protected prisoners of war are detained, and be brought before the court at the time appointed for his or her trial.
+
+## History
+
+- Section 7(2): amended, on 23 April 2014, by section 9 of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).

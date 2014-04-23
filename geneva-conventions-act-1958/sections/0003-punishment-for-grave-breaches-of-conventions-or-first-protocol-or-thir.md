@@ -1,6 +1,6 @@
-# Section 3: Punishment for grave breaches of Conventions or First Protocol
+# Section 3: Punishment for grave breaches of Conventions or First Protocol or Third Protocol
 
-- **(1)** Any person who in New Zealand or elsewhere commits, or aids or abets or procures the commission by another person of, a grave breach of any of the Conventions or of the First Protocol is guilty of an offence.
+- **(1)** Any person who in New Zealand or elsewhere commits, or aids or abets or procures the commission by another person of, a grave breach of any of the Conventions or of the First Protocol or the Third Protocol is guilty of an offence.
 
 - **(2)** For the purposes of this section—
 
@@ -20,7 +20,9 @@
 
     - **(iii)** an act referred to in paragraph 3 of Article 85 of that Protocol committed against persons or property protected by that paragraph; or
 
-    - **(iv)** an act or omission referred to in paragraph 4 of Article 85 of that Protocol committed against or omitted in respect of persons or property protected by that paragraph.
+    - **(iv)** an act or omission referred to in paragraph 4 of Article 85 of that Protocol committed against or omitted in respect of persons or property protected by that paragraph:
+
+  - **(f)** a grave breach of the Third Protocol is a breach of that Protocol involving the perfidious use, in violation of Article 37 of the First Protocol, of the distinctive emblem of the red crystal (as if it were a distinctive emblem specified in paragraph (3)﻿(f) of Article 85 of the First Protocol).
 
 - **(3)** This section applies to persons regardless of their nationality or citizenship.
 
@@ -47,7 +49,10 @@
 ## History
 
 - Section 3: replaced, on 10 July 1987, by section 4 of the Geneva Conventions Amendment Act 1987 (1987 No 144).
+- Section 3 heading: amended, on 23 April 2014, by section 5(1) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
+- Section 3(1): amended, on 23 April 2014, by section 5(2) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 3(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 3(2)﻿(f): inserted, on 23 April 2014, by section 5(3) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 3(4)﻿(b): replaced, on 1 October 2000, by section 185 of the International Crimes and International Criminal Court Act 2000 (2000 No 26).
 - Section 3(7): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 3(8): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

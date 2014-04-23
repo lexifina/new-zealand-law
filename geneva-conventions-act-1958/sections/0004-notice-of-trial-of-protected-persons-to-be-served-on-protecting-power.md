@@ -4,17 +4,17 @@
 
   - **(a)** a protected prisoner of war is brought up for trial for any offence; or
 
-  - **(b)** a protected internee is brought up for trial for an offence for which that court has power to sentence him to imprisonment for a term of 2 years or more—
+  - **(b)** a protected internee is brought up for trial for an offence for which that court has power to sentence him or her to imprisonment for a term of 2 years or more—
 
   shall not proceed with the trial until it is proved to the satisfaction of the court that a notice containing the particulars mentioned in subsection (2), so far as they are known to the prosecutor, has been served not less than 3 weeks previously on the Protecting Power (if there is a Protecting Power), on the accused, and (if the accused is a protected prisoner of war) on the prisoners' representative.
 
 - **(2)** The particulars referred to in subsection (1) are—
 
-  - **(a)** the full name and description of the accused, including the date of his birth and his profession or trade, if any, and, if the accused is a protected prisoner of war, his rank and his army, regimental, personal, or serial number;
+  - **(a)** the full name and description of the accused, including the date of his or her birth and his or her profession or trade, if any, and, if the accused is a protected prisoner of war, his or her rank and his or her army, regimental, personal, or serial number;
 
-  - **(b)** his place of detention, internment, or residence;
+  - **(b)** his or her place of detention, internment, or residence;
 
-  - **(c)** the offence with which he is charged; and
+  - **(c)** the offence with which he or she is charged; and
 
   - **(d)** the court before which the trial is to take place and the time and place appointed for the trial.
 
@@ -33,4 +33,8 @@
 ## History
 
 - Section 4 heading: amended, on 17 May 2005, by section 3 of the Geneva Conventions Amendment Act 2005 (2005 No 54).
+- Section 4(1)﻿(b): amended, on 23 April 2014, by section 6(1) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
 - Section 4(1)﻿(b): amended, on 17 May 2005, by section 3 of the Geneva Conventions Amendment Act 2005 (2005 No 54).
+- Section 4(2)﻿(a): amended, on 23 April 2014, by section 6(2) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
+- Section 4(2)﻿(b): amended, on 23 April 2014, by section 6(2) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
+- Section 4(2)﻿(c): amended, on 23 April 2014, by section 6(3) of the Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96).
