@@ -34,4 +34,8 @@
 
 - **(2)** The Authority may, where it considers it appropriate to do so, consult with representatives of the real estate industry about any matter that relates to the functions of the Authority.
 
-- **(3)** For the avoidance of doubt, nothing in subsection (1) affects the role of an industry training organisation for the time being recognised under the Industry Training Act 1992 as an industry training organisation for the real estate industry.
+- **(3)** For the avoidance of doubt, nothing in subsection (1) affects the role of an industry training organisation for the time being recognised under the Industry Training and Apprenticeships Act 1992 as an industry training organisation for the real estate industry.
+
+## History
+
+- Section 12(3): amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
