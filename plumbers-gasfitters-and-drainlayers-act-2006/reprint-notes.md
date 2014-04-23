@@ -19,13 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Plumbers, Gasfitters, and Drainlayers Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
-Local Government Act 2002 Amendment Act 2012 (SR 2012 No 93): section 43
+Local Government Act 2002 Amendment Act 2012 (2012 No 93): section 43
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
