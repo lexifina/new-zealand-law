@@ -780,6 +780,7 @@
 *Regulations*
 
 - [Section 269: Regulations](sections/0269-regulations.md)
+- [Section 269A: Additional fee for certain RUC vehicles](sections/0269a-additional-fee-for-certain-ruc-vehicles.md)
 - [Section 270: Fees and charges identified as land transport revenue](sections/0270-fees-and-charges-identified-as-land-transport-revenue.md)
 
 *Appointment*
