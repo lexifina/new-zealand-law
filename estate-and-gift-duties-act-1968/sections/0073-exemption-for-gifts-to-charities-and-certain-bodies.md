@@ -12,7 +12,7 @@
 
   - **(ba)** any gift to the Museum of New Zealand Te Papa Tongarewa Board for the purposes of the Museum of New Zealand Te Papa Tongarewa Act 1992:
 
-  - **(c)** any gift to the Arts Council of New Zealand Toi Aotearoa for the purposes of the Arts Council of New Zealand Toi Aotearoa Act 1994:
+  - **(c)** any gift to the Arts Council of New Zealand Toi Aotearoa for the purposes of the Arts Council of New Zealand Toi Aotearoa Act 2014:
 
   - **(d)** any gift to the Health Research Council of New Zealand for the purposes of health research:
 
@@ -73,8 +73,7 @@
 - Section 73(2)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 73(2)(b): amended, on 1 April 1976, by section 23(b) of the Protected Objects Act 1975 (1975 No 41).
 - Section 73(2)(ba): inserted, on 1 July 1992, by section 31 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
-- Section 73(2)(c): amended, on 1 July 1994, pursuant to section 33 of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
-- Section 73(2)(c): amended, on 1 July 1994, pursuant to section 35 of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Section 73(2)(c): replaced, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Section 73(2)(d): replaced, on 1 October 1990, by section 54 of the Health Research Council Act 1990 (1990 No 68).
 - Section 73(2)(da): replaced, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Section 73(2)(e): amended, on 1 October 1987, pursuant to section 3 of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
