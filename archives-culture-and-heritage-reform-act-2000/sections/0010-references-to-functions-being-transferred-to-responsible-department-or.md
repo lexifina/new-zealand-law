@@ -4,4 +4,4 @@
 
 - **(2)** Every reference to the Secretary for Internal Affairs, when used in relation to the National Archives, is a reference to the chief executive of the responsible department.
 
-- **(3)** Every reference to the Secretary for Internal Affairs, when used in relation the Heritage Property Unit, Historical Branch of the Department of Internal Affairs, or the Dictionary of New Zealand Biography, is a reference to the chief executive of the responsible ministry.
+- **(3)** Every reference to the Secretary for Internal Affairs, when used in relation to the Heritage Property Unit, Historical Branch of the Department of Internal Affairs, or the Dictionary of New Zealand Biography, is a reference to the chief executive of the responsible ministry.
