@@ -4,8 +4,6 @@
 
 Armed Forces Canteen Council
 
-Arts boards
-
 Auckland Aotea Centre Board of Management
 
 Building Practitioners Board
@@ -107,6 +105,8 @@ Winston Churchill Memorial Trust
 > Schedule 2: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 > Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
+
+> Schedule 2 Arts boards: repealed, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 
 > Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 
