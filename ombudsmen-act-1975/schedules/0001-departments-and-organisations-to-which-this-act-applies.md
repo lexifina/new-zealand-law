@@ -294,7 +294,7 @@ Civil Aviation Authority of New Zealand
 
 Commerce Commission
 
-Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994
+Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994 or the Arts Council of New Zealand Toi Aotearoa Act 2014
 
 Companies named in Schedule 4A of the Public Finance Act 1989
 
@@ -623,6 +623,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Commissioner for Children: repealed, on 26 November 2003, by section 37 of the Children's Commissioner Act 2003 (2003 No 121).
 
 > Schedule 1 Part 2 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+
+> Schedule 1 Part 2 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994: amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 
 > Schedule 1 Part 2 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 
