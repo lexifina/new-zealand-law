@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 15(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 15(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(1): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 15(3): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 15(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

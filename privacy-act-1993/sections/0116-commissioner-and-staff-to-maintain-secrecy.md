@@ -8,7 +8,7 @@
 
   - **(a)** any matter that might prejudice—
 
-    - **(i)** the security, defence, or international relations of New Zealand (including New Zealand's relations with the government of any other country or with any international organisation); or
+    - **(i)** the security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation); or
 
     - **(ii)** any interest protected by section 7 of the Official Information Act 1982; or
 

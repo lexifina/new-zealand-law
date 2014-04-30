@@ -6,7 +6,7 @@
 
   - **(b)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by—
 
-    - **(i)** the government of any other country or any agency of such a government; or
+    - **(i)** the Government of any other country or any agency of such a Government; or
 
     - **(ii)** any international organisation; or
 
@@ -18,9 +18,9 @@
 
   - **(a)** to prejudice the security or defence of—
 
-    - **(i)** the self-governing state of the Cook Islands; or
+    - **(i)** the self-governing State of the Cook Islands; or
 
-    - **(ii)** the self-governing state of Niue; or
+    - **(ii)** the self-governing State of Niue; or
 
     - **(iii)** Tokelau; or
 
@@ -30,12 +30,12 @@
 
     - **(i)** New Zealand:
 
-    - **(ii)** the self-governing state of the Cook Islands:
+    - **(ii)** the self-governing State of the Cook Islands:
 
-    - **(iii)** the self-governing state of Niue; or
+    - **(iii)** the self-governing State of Niue; or
 
   - **(c)** to prejudice the international relations of the Governments of—
 
-    - **(i)** the self-governing state of the Cook Islands; or
+    - **(i)** the self-governing State of the Cook Islands; or
 
-    - **(ii)** the self-governing state of Niue.
+    - **(ii)** the self-governing State of Niue.

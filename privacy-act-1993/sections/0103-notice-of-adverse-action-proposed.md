@@ -74,7 +74,7 @@
 
   - **(d)**
 
-  - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002
+  - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002.
 
 ## History
 
@@ -93,7 +93,7 @@
 - Section 103(2A): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
 - Section 103(3): amended, on 1 April 2005, by section 24(4) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(3): amended, on 30 June 1993, by section 2(3)(b) of the Privacy Amendment Act 1993 (1993 No 59).
-- Section 103(5): added, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(5): inserted, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(5) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) *fine*: replaced, on 13 February 2012, by section 4(1) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

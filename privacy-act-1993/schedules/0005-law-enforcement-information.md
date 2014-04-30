@@ -112,4 +112,4 @@
 
 ## History
 
-- Schedule 5: substituted, on 27 June 1997, by clause 2 of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
+- Schedule 5: replaced, on 27 June 1997, by clause 2 of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).

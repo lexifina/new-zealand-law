@@ -86,7 +86,7 @@
 
   - **(b)** the Government Communications Security Bureau
 
-  **international organisation** means any organisation of states or governments of states or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
+  **international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
 
   **local authority**—
 
@@ -200,14 +200,14 @@
 
 - Section 2(1) *agency* paragraph (b)(viii): amended, on 3 September 1996, by section 2(1) of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 2(1) *agency* paragraph (b)(xiv): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
-- Section 2(1) *Commissioner*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) *Commissioner*: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) *Complaints Review Tribunal* or *Tribunal*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *Director of Human Rights Proceedings*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *enactment* paragraph (b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) *Human Rights Review Tribunal* or *Tribunal*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *news medium*: amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
-- Section 2(1) *permanent resident of New Zealand*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 2(1) *personal information*: substituted, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 2(1) *permanent resident of New Zealand*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) *personal information*: replaced, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 2(1) *personal information*: amended, on 27 February 2013, by section 4(1) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 2(1) *personal information*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *Proceedings Commissioner*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).

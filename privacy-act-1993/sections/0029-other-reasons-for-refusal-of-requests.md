@@ -74,4 +74,4 @@
 
 - Section 29(1)(g): amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Section 29(1)(ia): inserted, on 29 June 2009, by section 39(1) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Section 29(4): added, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 29(4): inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | Agricultural Compounds and Veterinary Medicines Act 1997 |  | Section 44ZH |
 | Animal Products Act 1999 |  | Sections 18, 52, 73, and 112S |
+| Arts Council of New Zealand Toi Aotearoa Act 2014 |  | Section 12 |
 | Auditor Regulation Act 2011 |  | Section 38 |
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 5, 7(2), 8, 21B, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62A, and 62C |
 | Building Act 2004 |  | Sections 216, 273, and 298 |
@@ -58,6 +59,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 
 > Schedule 2 Part 1: amended, on 16 December 2013, by section 26 of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
 

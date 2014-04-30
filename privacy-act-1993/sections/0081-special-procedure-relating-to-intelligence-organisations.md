@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 81: substituted (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 81: replaced (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).

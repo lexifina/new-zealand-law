@@ -19,9 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
-Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97) section 25
+Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): section 25
 
 Health and Safety in Employment Amendment Act 2013 (2013 No 95): section 26
 
@@ -271,6 +273,6 @@ Human Rights Act 1993 (1993 No 82): section 145
 
 Privacy Amendment Act 1993 (1993 No 59)
 
-Privacy Act 1993 (1993 No 28): section 129B
+Privacy Act 1993 (1993 No 28): sections 114, 129B
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

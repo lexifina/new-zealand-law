@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Accident Compensation Act 2001 |  | Sections 246, 280, and 281 |
 | Accident Insurance Act 1998 |  | Sections 370 and 371 (as saved by section 343 of the Accident Compensation Act 2001) |
-| Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Section 78A and 78B |
+| Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 78A and 78B |
 | Citizenship Act 1977 |  | Section 26A |
 | Corrections Act 2004 |  | Sections 180 to 180D, 181, 182, and 204 |
 | Customs and Excise Act 1996 |  | Sections 280 to 280D, 280K, 280L and 280H |
