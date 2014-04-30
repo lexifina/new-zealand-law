@@ -14,7 +14,7 @@
 |  |  |  |
 | Cemetery trustees |  | Burial and Cremation Act 1964 (1964 No 75) |
 |  |  |  |
-| Community Arts Councils |  | Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19) |
+| Community Arts Councils |  | Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1) |
 |  |  |  |
 | Community Boards |  | Local Government Act 2002 (2002 No 84) |
 |  |  |  |
@@ -62,6 +62,8 @@
 |  |  |  |
 | Town Councils |  | Local Government Act 1974 (1974 No 66) |
 |  |  |  |
+
+> Schedule 1 Part 1: amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 
 > Schedule 1 Part 1: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
