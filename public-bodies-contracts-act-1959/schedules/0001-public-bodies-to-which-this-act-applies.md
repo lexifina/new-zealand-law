@@ -96,7 +96,7 @@
 | --- | --- | --- |
 | Accident Compensation Corporation |  | Accident Compensation Act 2001 (2001 No 49) |
 | Aotea Centre Board of Management |  | Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)) |
-| Arts Council of New Zealand Toi Aotearoa |  | Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19) |
+| Arts Council of New Zealand Toi Aotearoa |  | Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1) |
 | Broadcasting Commission |  | Broadcasting Act 1989 (1989 No 25) |
 | Christchurch Town Hall Board of Management |  | Christchurch Town Hall Board of Management Act 1976 (1976 No 2 (L)) |
 | Decimal Currency Board |  | Decimal Currency Act 1964 (1964 No 27) |
@@ -142,6 +142,8 @@
 > Schedule 1 Part 2 Aotea Centre Board of Management: inserted, on 17 December 1985, by section 19(1) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
 
 > Schedule 1 Part 2 Arts Council of New Zealand Toi Aotearoa: inserted, on 1 July 1994, by section 34(2) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+
+> Schedule 1 Part 2 Arts Council of New Zealand Toi Aotearoa: amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 
 > Schedule 1 Part 2 Auckland Electric Power Board: repealed, on 1 October 1993, by section 95(2) of the Energy Companies Act 1992 (1992 No 56).
 
