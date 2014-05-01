@@ -21,7 +21,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Road User Charges Amendment Act 2014 (2014 No 23): section 16
 
-Government Communications Security Bureau Amendment Act 2013 (2013 No 57): section 29
+Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
+
+Government Communications Security Bureau Amendment Act 2013 (2013 No 57): section 29
 
 Search and Surveillance Act Commencement Order 2013
 
