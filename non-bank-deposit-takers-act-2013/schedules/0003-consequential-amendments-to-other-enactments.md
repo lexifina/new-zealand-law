@@ -115,7 +115,7 @@ Enacting statement: omit section 157E and substitute section 76.
 
 Enacting statement: omit section 157F and substitute section 8.
 
-New regulation 2A: insert after regulation 1:
+New regulation 2A: insert after regulation 2:
 
 ## 2A: Interpretation
 
