@@ -14,7 +14,7 @@
 
   Financial Markets Supervisors Act 2011
 
-  Financial Service Providers (Registration and Dispute Resolution) Act 2008
+  Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
   Part 4 and Schedule 1 of the KiwiSaver Act 2006
 
@@ -24,6 +24,6 @@
 
 - **(2)** Part 2 of Schedule 1 is amended by inserting the following item in its appropriate alphabetical order:
 
-  Trustee Companies Management Act 1975
+  Trustee Companies Management Act 1975
 
   .

@@ -1447,58 +1447,6 @@ Section 156ZG(3): omit Securities Act 1978 and substitute Financial Markets Con
 
 Definitions of **collective investment scheme**, **debt security**, **trust deed**, and **trustee** in section 157B(1): repeal.
 
-Section 157B(1): insert in their appropriate alphabetical order:
-
-**regulated offer** has the same meaning as in section 41 of the Financial Markets Conduct Act 2013
-
-**trust deed**, in relation to a deposit taker, means—
-
-- **(a)** a trust deed required by subpart 1 of Part 4 of the Financial Markets Conduct Act 2013 in respect of any debt security offered under a regulated offer by the deposit taker; or
-
-- **(b)** a trust deed required by section 33(2)(a) of the Securities Act 1978 in respect of any debt security offered to the public by the deposit taker
-
-**trustee**, in relation to a deposit taker, means—
-
-- **(a)** a licensed supervisor who, for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013, is designated or appointed as the trustee under a trust deed (or under the Financial Markets Supervisors Act 2011) in respect of any debt security offered under a regulated offer by the deposit taker; or
-
-- **(b)** a person appointed as trustee in accordance with the Securities Act 1978 in respect of any debt security offered to the public by the deposit taker
-
-.
-
-Section 157C(1)(a)(i): repeal and substitute:
-
-- **(i)** makes regulated offers of debt securities in New Zealand; and
-
-.
-
-Section 157C(1)(c)(i): repeal.
-
-Section 157C(2) to (4): repeal and substitute:
-
-- **(2)** A person must be treated as satisfying the requirement in subsection (1)(a)(i) if—
-
-  - **(a)** either—
-
-    - **(i)** the person has, before this subsection comes into force, offered debt securities to the public in New Zealand; or
-
-    - **(ii)** the person makes an offer of debt securities to the public in New Zealand to which the Securities Act 1978 continues to apply in accordance with Part 1 of Schedule 4 of the Financial Markets Conduct Act 2013; and
-
-  - **(b)** any of those debt securities remain unpaid.
-
-- **(3)** For the purposes of subsection (2), a reference to an offer of debt securities to the public has the same meaning as an offer of debt securities to the public as set out in section 3 of the Securities Act 1978.
-
-- **(4)** A person remains a deposit taker until all debt securities offered by the person under regulated offers (or offers referred to in subsection (2)) are repaid.
-
-Section 157D: repeal and substitute:
-
-## 157D: Application of Part
-
-This Part, in so far as it applies to trust deeds, applies to every trust deed—
-
-- **(a)** whether or not the trust deed was registered under the Securities Act 1978 or lodged under the Financial Markets Conduct Act 2013; and
-
-- **(b)** regardless of when it was so registered or lodged.
-
 Section 173(f): omit securities and substitute financial products.
 
 ### Retirement Villages Act 2003 (2003 No 112)
@@ -1850,6 +1798,8 @@ Section 31: add:
 ### Winston Churchill Memorial Trust Act 1965 (1965 No 39)
 
 Section 27(3): omit superannuation scheme which is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+
+> Schedule Part 1 Reserve Bank of New Zealand Act 1989: amended, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
 ### Part 2: Amendments to regulations
 

@@ -21,4 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): clause 3
 
+Non-bank Deposit Takers Act 2013 (2013 No 104): section 102
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 62
