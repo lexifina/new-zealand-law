@@ -18,9 +18,10 @@
 
   - **(e)** be accompanied by the prescribed fee or levy (if any).
 
-- **(2)** If the application relates to a licensed service, it must be accompanied by any information required, by or under the licensing enactment, to become a licensed provider.
+- **(2)** If the application relates to a licensed service, it must be accompanied by any information required, by or under the licensing enactment, to become a licensed provider, unless otherwise agreed by the relevant licensing authority and the Registrar.
 
 ## History
 
 - Section 15(1)(e): amended, on 1 July 2010, by section 14(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 15(2): amended, on 1 May 2014, by section 91(3) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 15(2): amended, on 1 July 2010, by section 14(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

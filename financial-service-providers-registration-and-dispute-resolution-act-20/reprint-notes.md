@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Non-bank Deposit Takers Act 2013 (2013 No 104): section 91(3)
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

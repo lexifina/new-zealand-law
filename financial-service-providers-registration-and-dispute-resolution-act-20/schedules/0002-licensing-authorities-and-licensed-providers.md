@@ -10,13 +10,13 @@ This schedule identifies—
 
 - **(c)** the enactments that require the relevant financial service to be provided only by a person who is licensed, registered, authorised, or otherwise approved by that licensing authority.
 
-| **Licensing authority** | *Licensed provider* | *Enactment* |
-| --- | --- | --- |
-| Financial Markets Authority | Authorised financial advisers and qualifying financial entities | Financial Advisers Act 2008 |
-| Reserve Bank of New Zealand | Registered banks | Reserve Bank of New Zealand Act 1989 |
-| Financial Markets Authority | Licensed trustees in respect of debt securities, licensed statutory supervisors in respect of participatory securities, and licensed unit trustees | Securities Trustees and Statutory Supervisors Act 2011 |
-| Reserve Bank of New Zealand | Licensed insurers | Insurance (Prudential Supervision) Act 2010 |
-| Financial Markets Authority | Persons who hold, or are authorised bodies under, a market services licence | Financial Markets Conduct Act 2013 |
+| **Licensing authority** |  | *Licensed provider* |  | *Enactment* |
+| --- | --- | --- | --- | --- |
+| Financial Markets Authority |  | Authorised financial advisers and qualifying financial entities |  | Financial Advisers Act 2008 |
+| Reserve Bank of New Zealand |  | Registered banks |  | Reserve Bank of New Zealand Act 1989 |
+| Financial Markets Authority |  | Licensed trustees in respect of debt securities, licensed statutory supervisors in respect of participatory securities, and licensed unit trustees |  | Securities Trustees and Statutory Supervisors Act 2011 |
+| Reserve Bank of New Zealand |  | Licensed insurers |  | Insurance (Prudential Supervision) Act 2010 |
+| Financial Markets Authority |  | Persons who hold, or are authorised bodies under, a market services licence |  | Financial Markets Conduct Act 2013 |
 
 > Schedule 2: amended, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
