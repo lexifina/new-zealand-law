@@ -338,7 +338,7 @@
 
   - **(e)** the KiwiSaver Act 2006:
 
-  - **(f)** Part 5D of the Reserve Bank of New Zealand Act 1989
+  - **(f)** the Non-bank Deposit Takers Act 2013
 
   **KiwiSaver scheme** means a scheme that is registered on the register of managed investment schemes as a KiwiSaver scheme
 
@@ -441,6 +441,8 @@
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **money** includes money's worth (except in the definitions of debt security, investor money, and investor property)
+
+  **NBDT** has the same meaning as in section 5 of the Non-bank Deposit Takers Act 2013
 
   **New Zealand resident for tax purposes** means a person that is a New Zealand resident, as determined under sections YD 1 and YD 2 of the Income Tax Act 2007
 
@@ -729,7 +731,9 @@
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *issuer obligation* paragraph (f): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *licensed insurer*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *NBDT*: inserted, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *Part 7 financial reporting provision*: replaced, on 1 April 2014, by section 46(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 46(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

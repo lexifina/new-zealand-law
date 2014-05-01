@@ -104,6 +104,6 @@
 
 - **(2)** Subsection (1)(b), (d)(i), (ii), (iii), and (v), and (h) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
 
-- **(3)** Subsection (1)(d)(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
+- **(3)** Subsection (1)(d)(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
 
 - **(4)** Nothing in sections 543 to 547, or in any other provision that authorises regulations to be made under this Act, limits subsection (1)(p).

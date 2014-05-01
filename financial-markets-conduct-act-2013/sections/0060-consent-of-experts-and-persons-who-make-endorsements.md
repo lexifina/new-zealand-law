@@ -12,7 +12,7 @@
 
 - **(3)** In this section and section 83(3),—
 
-  **approved rating agency** means a rating agency nominated or approved under section 80 of the Reserve Bank of New Zealand Act 1989 or section 62 of the Insurance (Prudential Supervision) Act 2010
+  **approved rating agency** means a rating agency nominated or approved under section 80 of the Reserve Bank of New Zealand Act 1989, section 86 of the Non-bank Deposit Takers Act 2013, or section 62 of the Insurance (Prudential Supervision) Act 2010
 
   **endorsement** means a statement that—
 
@@ -27,3 +27,7 @@
   - **(b)** does not include a person acting in his or her capacity as a director or senior manager of an entity
 
   **expert statement** means a statement purporting to be made by an expert.
+
+## History
+
+- Section 60(3) *approved rating agency*: amended, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).

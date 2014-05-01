@@ -16,7 +16,7 @@
 
   - **(b)** a registered bank; or
 
-  - **(c)** a deposit taker (within the meaning of section 157C of the Reserve Bank of New Zealand Act 1989); or
+  - **(c)** an NBDT; or
 
   - **(d)** a licensed insurer (within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010); or
 
@@ -29,3 +29,7 @@
 - **(2)** Subclause (1)(a) does not apply to an entity if the entity was established or acquired with a view to using it as an entity to which offers of financial products may be made in reliance upon the exclusion in clause 3.
 
 - **(3)** Subclause (2) does not limit clause 9.
+
+## History
+
+- Schedule 1 clause 37(1)(c): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
